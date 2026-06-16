@@ -1,0 +1,202 @@
+{
+  "company": "Altius Telecom Infrastructure Trust",
+  "model": "utility-psu",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a regulated utility or government-owned business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting Altius Telecom Infrastructure Trust's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Favor investing in businesses whose long-term economics are predictable and unlikely to be disrupted by technological or other major change.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-predictable-businesses.md",
+      "slug": "seek-predictable-businesses",
+      "citation": "[[seek-predictable-businesses]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.0328,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03202,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Monopolistic institutions tend to reduce service quality and efficiency, making them poor investments.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+      "slug": "beware-institutional-monopolies",
+      "citation": "[[beware-institutional-monopolies]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[billionaire-millionaire-dropouts-on-education-in-their-own-words-featuring-elon]]",
+      "applies_to_model": [
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "management",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.0315,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03105,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Building in a margin of safety is essential in both utility operations and investment decisions to protect against rare but severe adverse events.",
+      "path": "vault/mentors/warren-buffett/atomic/margin-of-safety-essential-in-utility-and-investment-decisions.md",
+      "slug": "margin-of-safety-essential-in-utility-and-investment-decisions",
+      "citation": "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]",
+      "applies_to_model": [
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03054,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Avoid systems that encourage unsustainable government dependency, as they can erode economic resilience and lead to crisis.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-of-unsustainable-government-dependency.md",
+      "slug": "beware-of-unsustainable-government-dependency",
+      "citation": "[[beware-of-unsustainable-government-dependency]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[munger-i-m-afraid-of-liberal-crazies]]",
+      "applies_to_model": [
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02967,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Utilize the world's cheapest source of funding to acquire hard assets with intrinsic value.",
+      "path": "vault/mentors/warren-buffett/atomic/capitalize-on-cheap-funding-for-hard-assets.md",
+      "slug": "capitalize-on-cheap-funding-for-hard-assets",
+      "citation": "[[capitalize-on-cheap-funding-for-hard-assets]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-is-ahead-of-the-game-with-japanese-investments-laductrading-found]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02942,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Ignore quarterly or annual gains and losses in securities and derivatives; focus instead on operating earnings and estimate intrinsic value, including intangible assets like goodwill.",
+      "path": "vault/mentors/warren-buffett/atomic/intrinsic-value-over-accounting-figures.md",
+      "slug": "intrinsic-value-over-accounting-figures",
+      "citation": "[[intrinsic-value-over-accounting-figures]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02831,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

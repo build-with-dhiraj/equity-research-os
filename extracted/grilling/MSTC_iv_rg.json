@@ -1,0 +1,190 @@
+{
+  "company": "MSTC Limited",
+  "model": "platform",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a platform / network-effects business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting MSTC Limited's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Accurate intrinsic value estimation requires a stable and predictable business, as instability in earnings or book value undermines reliable forecasts.",
+      "path": "vault/mentors/warren-buffett/atomic/stability-required-for-intrinsic-value-estimation.md",
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03078,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investment decisions should be based on estimating future cash flows and intrinsic value, not on simplistic formulas or relative valuation metrics.",
+      "path": "vault/mentors/warren-buffett/atomic/intrinsic-value-over-formulas.md",
+      "slug": "intrinsic-value-over-formulas",
+      "citation": "[[intrinsic-value-over-formulas]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-why-you-must-own-bank-stocks-qmpVABboOKQ]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03008,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should use conservative assumptions and require a margin of safety when valuing businesses, discounting future cash flows at an appropriate rate and only buying at a significant discount to intrinsic value.",
+      "path": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-valuations.md",
+      "slug": "demand-margin-of-safety-in-valuations",
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02991,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Proper valuation requires thoughtful, individualized analysis rather than relying solely on automated tools or formulas.",
+      "path": "vault/mentors/warren-buffett/atomic/thoughtful-analysis-trumps-automated-calculators.md",
+      "slug": "thoughtful-analysis-trumps-automated-calculators",
+      "citation": "[[thoughtful-analysis-trumps-automated-calculators]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[29pe-return-on-equity-practical-exercise]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02917,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Use long-term averages and conservative growth rates when forecasting future cash flows to avoid overestimating intrinsic value.",
+      "path": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+      "slug": "use-long-term-averages-and-conservative-estimates",
+      "citation": "[[use-long-term-averages-and-conservative-estimates]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02844,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investment decisions should be based on the intrinsic business value and earning power, not on accounting figures or market prices.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-business-value.md",
+      "slug": "focus-on-intrinsic-business-value",
+      "citation": "[[focus-on-intrinsic-business-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1987]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.0284,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The intrinsic value of a business should be estimated by discounting the future expected owner earnings at an appropriate interest rate, typically the long-term government rate, and comparing that value to the market price.",
+      "path": "vault/mentors/warren-buffett/atomic/calculate-intrinsic-value-using-discounted-earnings.md",
+      "slug": "calculate-intrinsic-value-using-discounted-earnings",
+      "citation": "[[calculate-intrinsic-value-using-discounted-earnings]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1999]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Investment decisions should be based on estimating a company's intrinsic value, using future cash flows and an appropriate discount rate.",
+      "path": "vault/mentors/warren-buffett/atomic/intrinsic-value-estimation.md",
+      "slug": "intrinsic-value-estimation",
+      "citation": "[[intrinsic-value-estimation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[supplemental-youtube-6qjlynugc5e-6qJlYnUGc5E]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    }
+  ]
+}
