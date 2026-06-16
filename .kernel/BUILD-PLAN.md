@@ -43,7 +43,7 @@ Items: **A4, B3, F3, F4, F5, F6** (all under `~/.claude` → EM-mode exception; 
 - Gate: read-back each; `git -C ~/.claude/skills/obsidian-brain-eval log -1` works.
 - Commit (in /invest, captures this tracker's checkbox): `build(phase 1): config-zone housekeeping (A4,B3,F3,F4,F5,F6)`
 
-## [ ] Phase 2 — A3 reconciliation regen · Data/AI Engineer · **Sonnet**
+## [x] Phase 2 — A3 reconciliation regen · Data/AI Engineer · **Sonnet**
 Items: **A3**
 - Read the live Action Dashboard col-B (read-only) + `extracted/research/*grades*.json` → rewrite `extracted/research/reconciliation_148.json` + `.md` with true onboarded/remaining + per-writer counts.
 - Gate: onboarded count == live-124 cross-ref; spot-check 5 names; remaining set internally consistent.
