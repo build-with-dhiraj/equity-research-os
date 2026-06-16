@@ -67,7 +67,7 @@ Items: **D5, D7** (deferred; original plan kept for when we revisit)
 - Gate: re-distill → reindex → reload → Recall holds + graph A.
 - Commit: `build(phase 4): AGM/DJCO ingestion second pass (D5,D7)`
 
-## [ ] Phase 5 — Sheet tooling (future-add-only; NEVER the live sheet) · Senior Developer (JS) · **Sonnet** → review: **Sonnet**
+## [x] Phase 5 — Sheet tooling (future-add-only; NEVER the live sheet) · Senior Developer (JS) · **Sonnet** → review: **Sonnet**
 Items: **E1, E3, E5, E2, E4**
 - E1: widen hardcoded ranges (`republish.js` A4:P75, `lock-dashboard-style.js` BUFFER=75, `link-authors.js` legend row 72) to ≥ row 130 or auto-detect last row.
 - E3: carry the exchange (NSE/BOM) in `multi_insert_dashboard.js buildNewRow` instead of hardcoding `NSE:`.
