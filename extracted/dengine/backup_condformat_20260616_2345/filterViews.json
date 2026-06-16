@@ -1,0 +1,146 @@
+[
+  {
+    "filterViewId": 1577150456,
+    "title": "vaibhav",
+    "range": {
+      "sheetId": 1722681272,
+      "startRowIndex": 2,
+      "endRowIndex": 70,
+      "startColumnIndex": 0,
+      "endColumnIndex": 16
+    },
+    "sortSpecs": [
+      {
+        "dimensionIndex": 1,
+        "sortOrder": "DESCENDING",
+        "foregroundColor": {
+          "red": 0.09803922,
+          "green": 0.44705883,
+          "blue": 0.9098039
+        },
+        "foregroundColorStyle": {
+          "rgbColor": {
+            "red": 0.09803922,
+            "green": 0.44705883,
+            "blue": 0.9098039
+          }
+        }
+      }
+    ],
+    "criteria": {
+      "1": {
+        "visibleForegroundColor": {
+          "red": 0.09803922,
+          "green": 0.44705883,
+          "blue": 0.9098039
+        },
+        "visibleForegroundColorStyle": {
+          "rgbColor": {
+            "red": 0.09803922,
+            "green": 0.44705883,
+            "blue": 0.9098039
+          }
+        }
+      }
+    },
+    "filterSpecs": [
+      {
+        "columnIndex": 1,
+        "filterCriteria": {
+          "visibleForegroundColor": {
+            "red": 0.09803922,
+            "green": 0.44705883,
+            "blue": 0.9098039
+          },
+          "visibleForegroundColorStyle": {
+            "rgbColor": {
+              "red": 0.09803922,
+              "green": 0.44705883,
+              "blue": 0.9098039
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "filterViewId": 30823060,
+    "title": "Green",
+    "range": {
+      "sheetId": 1722681272,
+      "startRowIndex": 2,
+      "endRowIndex": 172,
+      "startColumnIndex": 0,
+      "endColumnIndex": 16
+    },
+    "criteria": {
+      "10": {
+        "visibleBackgroundColor": {
+          "green": 1
+        },
+        "visibleBackgroundColorStyle": {
+          "rgbColor": {
+            "green": 1
+          }
+        }
+      }
+    },
+    "filterSpecs": [
+      {
+        "columnIndex": 10,
+        "filterCriteria": {
+          "visibleBackgroundColor": {
+            "green": 1
+          },
+          "visibleBackgroundColorStyle": {
+            "rgbColor": {
+              "green": 1
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "filterViewId": 1568404423,
+    "title": "Yellow",
+    "range": {
+      "sheetId": 1722681272,
+      "startRowIndex": 2,
+      "endRowIndex": 172,
+      "startColumnIndex": 0,
+      "endColumnIndex": 16
+    },
+    "criteria": {
+      "10": {
+        "visibleBackgroundColor": {
+          "red": 1,
+          "green": 1
+        },
+        "visibleBackgroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 1
+          }
+        }
+      }
+    },
+    "filterSpecs": [
+      {
+        "columnIndex": 10,
+        "filterCriteria": {
+          "visibleBackgroundColor": {
+            "red": 1,
+            "green": 1
+          },
+          "visibleBackgroundColorStyle": {
+            "rgbColor": {
+              "red": 1,
+              "green": 1
+            }
+          }
+        }
+      }
+    ]
+  }
+]
