@@ -1,0 +1,98 @@
+{
+  "question": "For a buy-and-build distributor turning EBITDA-positive after years of losses, how does Buffett distinguish between genuine owner earnings improvement and accounting-driven margin inflation, and what quality-of-earnings tests apply to roll-up businesses with inorganic revenue?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett distinguishes genuine owner earnings improvement from accounting-driven margin inflation by focusing on \"owner earnings\" rather than reported EBITDA or accounting profits. Owner earnings are defined as reported earnings plus non-cash charges minus the capital required to maintain the business's competitive position, which better approximates economic reality than GAAP figures alone[[owner-earnings-vs-accounting-earnings]]. He emphasizes that \"owner earnings are what really count\" and that not all accounting earnings (such as EPS or EBITDA) necessarily translate into actual cash available to shareholders[[owner-earnings-focus]][[owners-earnings-vs-accounting-earnings]][[owner-earnings-are-key-metric]].\n\nFor roll-up businesses with inorganic revenue, Buffett\u2019s quality-of-earnings tests would require careful scrutiny of whether the reported improvements are sustainable and reflect true cash flow, not just accounting adjustments or acquisition-driven boosts. He stresses the importance of understanding the difference between owner\u2019s earnings and accounting earnings, warning that accounting profits can be inflated by non-cash items or acquisition accounting, which may not represent real economic value[[owners-earnings-vs-accounting-earnings]].\n\nAdditionally, Buffett insists on stability and predictability in earnings for reliable intrinsic value estimation; unstable or rapidly changing earnings (as often seen in roll-ups) undermine the ability to forecast true economic value[[stability-required-for-intrinsic-value-estimation]]. He also advises staying within one's circle of competence, meaning investors should only act when they fully understand the business and its earnings quality[[circle-of-competence-stay-inside]].\n\nIn summary, Buffett\u2019s approach is to:\n- Focus on owner earnings, not just EBITDA or accounting profits[[owner-earnings-vs-accounting-earnings]][[owner-earnings-focus]][[owner-earnings-are-key-metric]].\n- Adjust for non-cash charges and required maintenance capital.\n- Demand stability and predictability in earnings[[stability-required-for-intrinsic-value-estimation]].\n- Ensure understanding of the business and its earnings quality, especially in roll-ups with inorganic growth[[circle-of-competence-stay-inside]].\n\nThese principles help distinguish genuine improvements from mere accounting-driven margin inflation in buy-and-build distributors.",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.463002473115921,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "real-return-must-exceed-inflation-and-tax",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49072766304016113,
+      "citation": "[[real-return-must-exceed-inflation-and-tax]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4950881600379944,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4952832758426666,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4979022145271301,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49907588958740234,
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "distinguish-accounting-vs-economic-goodwill",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5297555327415466,
+      "citation": "[[distinguish-accounting-vs-economic-goodwill]]",
+      "source_note": "[[33-what-is-goodwill-on-a-balance-sheet]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5021145343780518,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5139035582542419,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    }
+  ]
+}

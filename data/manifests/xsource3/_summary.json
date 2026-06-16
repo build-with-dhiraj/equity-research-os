@@ -1,0 +1,1386 @@
+[
+ {
+  "question": "How does opportunity cost shape capital allocation?",
+  "src_types": {
+   "youtube": 11,
+   "letter": 5,
+   "meeting_transcript": 1
+  },
+  "n_types": 3,
+  "n_notes": 13,
+  "source_notes": {
+   "how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-7-mind-tricks-billionaires-won-t-tell-you": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-mental-models-for-the-rest-of-your-life-part-2": [
+    "youtube",
+    "2021"
+   ],
+   "timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no": [
+    "youtube",
+    "2022"
+   ],
+   "berkshire-letter-1998": [
+    "letter",
+    "1998"
+   ],
+   "buffett-partnership-letter-1957": [
+    "letter",
+    "1957"
+   ],
+   "1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a": [
+    "youtube",
+    "2018"
+   ],
+   "timesaver-2023-berkshire-hathaway-annual-meeting-with-charlie-munger-warren-buff": [
+    "youtube",
+    "2023"
+   ],
+   "buffett-partnership-letter-1969": [
+    "letter",
+    "1969"
+   ],
+   "2002-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "berkshire-letter-2010": [
+    "letter",
+    "2010"
+   ],
+   "djco-meeting-2016": [
+    "meeting_transcript",
+    "2016"
+   ],
+   "berkshire-letter-1977": [
+    "letter",
+    "1977"
+   ]
+  },
+  "atomics": [
+   [
+    "opportunity-cost-and-concentration",
+    "how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-compounding",
+    "charlie-munger-7-mind-tricks-billionaires-won-t-tell-you",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-as-investment-filter",
+    "charlie-munger-mental-models-for-the-rest-of-your-life-part-2",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-central",
+    "timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no",
+    "youtube"
+   ],
+   [
+    "capital-allocation-activity-vs-achievement",
+    "berkshire-letter-1998",
+    "letter"
+   ],
+   [
+    "portfolio-allocation-based-on-opportunity",
+    "buffett-partnership-letter-1957",
+    "letter"
+   ],
+   [
+    "capital-cost-awareness-in-management",
+    "1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a",
+    "youtube"
+   ],
+   [
+    "opportunity-from-others-mistakes",
+    "timesaver-2023-berkshire-hathaway-annual-meeting-with-charlie-munger-warren-buff",
+    "youtube"
+   ],
+   [
+    "size-and-environment-limit-opportunity",
+    "buffett-partnership-letter-1969",
+    "letter"
+   ],
+   [
+    "invest-in-understandable-businesses-not-macroeconomic-forecasts",
+    "2002-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-awareness",
+    "charlie-munger-7-mind-tricks-billionaires-won-t-tell-you",
+    "youtube"
+   ],
+   [
+    "capital-allocation-flexibility",
+    "berkshire-letter-2010",
+    "letter"
+   ],
+   [
+    "be-sure-you-are-right-before-acting-boldly",
+    "how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-in-investing",
+    "djco-meeting-2016",
+    "meeting_transcript"
+   ],
+   [
+    "responsible-risk-management",
+    "how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi",
+    "youtube"
+   ],
+   [
+    "capital-allocation-matters",
+    "berkshire-letter-1977",
+    "letter"
+   ],
+   [
+    "charge-cost-of-capital",
+    "1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+   "opportunity-cost-new-investment-versus-cash-or-holding",
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine"
+  ],
+  "_f": "q01",
+  "_target": 2,
+  "_order": 3,
+  "_synth_orders": {
+   "insurance-float-and-disciplined-capital-allocation-compounding": 2,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco": 2,
+   "opportunity-cost-new-investment-versus-cash-or-holding": 2,
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine": 3
+  },
+  "_meta": 2,
+  "_direct_djco": [
+   "djco-meeting-2016"
+  ],
+  "_direct_meeting": [
+   "djco-meeting-2016"
+  ]
+ },
+ {
+  "question": "How do opportunity cost, patience, and capital allocation combine to drive long-term compounding?",
+  "src_types": {
+   "youtube": 12,
+   "letter": 3
+  },
+  "n_types": 2,
+  "n_notes": 14,
+  "source_notes": {
+   "charlie-munger-the-100k-trap-no-one-talks-about": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-on-his-aspiring-legacy-may-16-2011": [
+    "youtube",
+    "2020"
+   ],
+   "warren-buffett-we-had-a-record-year-may-6-2013": [
+    "youtube",
+    "2013"
+   ],
+   "top-5-wealth-killers-you-need-to-avoid-at-all-costs-charlie-munger": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ],
+   "buffett-partnership-letter-1957": [
+    "letter",
+    "1957"
+   ],
+   "buffett-partnership-letter-1964": [
+    "letter",
+    "1964"
+   ],
+   "think-like-the-rich-charlie-munger-s-psychology": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-charlie-munger-on-what-makes-them-successful-investors": [
+    "youtube",
+    "2017"
+   ],
+   "2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-mental-models-for-the-rest-of-your-life-part-2": [
+    "youtube",
+    "2021"
+   ],
+   "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co": [
+    "youtube",
+    "2024"
+   ],
+   "berkshire-letter-2021": [
+    "letter",
+    "2021"
+   ]
+  },
+  "atomics": [
+   [
+    "compounding-requires-patience-and-consistency",
+    "charlie-munger-the-100k-trap-no-one-talks-about",
+    "youtube"
+   ],
+   [
+    "patience-and-rationality-win",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ],
+   [
+    "capital-allocation-as-core-advantage",
+    "warren-buffett-on-his-aspiring-legacy-may-16-2011",
+    "youtube"
+   ],
+   [
+    "power-of-compounding-over-time",
+    "warren-buffett-we-had-a-record-year-may-6-2013",
+    "youtube"
+   ],
+   [
+    "start-investing-early-and-stay-invested",
+    "top-5-wealth-killers-you-need-to-avoid-at-all-costs-charlie-munger",
+    "youtube"
+   ],
+   [
+    "compounding-requires-patience",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ],
+   [
+    "value-of-owner-aligned-capital-allocation",
+    "warren-buffett-we-had-a-record-year-may-6-2013",
+    "youtube"
+   ],
+   [
+    "patience-in-acquisition",
+    "buffett-partnership-letter-1957",
+    "letter"
+   ],
+   [
+    "compounding-small-edges-matters",
+    "buffett-partnership-letter-1964",
+    "letter"
+   ],
+   [
+    "patience-compounds-over-decades",
+    "think-like-the-rich-charlie-munger-s-psychology",
+    "youtube"
+   ],
+   [
+    "emotional-control-and-patience",
+    "warren-buffett-charlie-munger-on-what-makes-them-successful-investors",
+    "youtube"
+   ],
+   [
+    "long-term-relationships",
+    "2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-as-investment-filter",
+    "charlie-munger-mental-models-for-the-rest-of-your-life-part-2",
+    "youtube"
+   ],
+   [
+    "long-term-compounding",
+    "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co",
+    "youtube"
+   ],
+   [
+    "capital-allocation-requires-patience-and-value-discipline",
+    "berkshire-letter-2021",
+    "letter"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+   "opportunity-cost-new-investment-versus-cash-or-holding",
+   "patience-and-long-holding-periods-drive-compounding-djco",
+   "shareholder-letters-on-patience-and-the-compounding-machine"
+  ],
+  "_f": "q02",
+  "_target": 3,
+  "_order": 3,
+  "_synth_orders": {
+   "insurance-float-and-disciplined-capital-allocation-compounding": 2,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco": 2,
+   "opportunity-cost-new-investment-versus-cash-or-holding": 2,
+   "patience-and-long-holding-periods-drive-compounding-djco": 2,
+   "shareholder-letters-on-patience-and-the-compounding-machine": 3
+  },
+  "_meta": 2,
+  "_direct_djco": [],
+  "_direct_meeting": []
+ },
+ {
+  "question": "How do temperament, opportunity cost, a durable moat, and patience together build a compounding machine?",
+  "src_types": {
+   "youtube": 8,
+   "meeting_transcript": 2,
+   "letter": 1
+  },
+  "n_types": 3,
+  "n_notes": 9,
+  "source_notes": {
+   "charlie-munger-the-100k-trap-no-one-talks-about": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-charlie-munger-on-what-makes-them-successful-investors": [
+    "youtube",
+    "2017"
+   ],
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-cnbc-meeting-2019": [
+    "meeting_transcript",
+    "2019"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-saying-no-made-me-rich": [
+    "youtube",
+    "2025"
+   ],
+   "5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger": [
+    "youtube",
+    "2026"
+   ],
+   "berkshire-letter-2000": [
+    "letter",
+    "2000"
+   ],
+   "djco-meeting-2020": [
+    "meeting_transcript",
+    "2020"
+   ]
+  },
+  "atomics": [
+   [
+    "compounding-requires-patience-and-consistency",
+    "charlie-munger-the-100k-trap-no-one-talks-about",
+    "youtube"
+   ],
+   [
+    "emotional-control-and-patience",
+    "warren-buffett-charlie-munger-on-what-makes-them-successful-investors",
+    "youtube"
+   ],
+   [
+    "patience-and-rationality-win",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ],
+   [
+    "seek-businesses-with-wide-moats",
+    "berkshire-cnbc-meeting-2019",
+    "meeting_transcript"
+   ],
+   [
+    "compounding-requires-patience",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ],
+   [
+    "prioritize-durability-and-compounding",
+    "charlie-munger-saying-no-made-me-rich",
+    "youtube"
+   ],
+   [
+    "temperament-over-intellect",
+    "charlie-munger-the-100k-trap-no-one-talks-about",
+    "youtube"
+   ],
+   [
+    "define-purpose-to-activate-compounding",
+    "5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger",
+    "youtube"
+   ],
+   [
+    "compounding-requires-clear-purpose",
+    "5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger",
+    "youtube"
+   ],
+   [
+    "small-annual-advantages-compound-to-large-long-term-results",
+    "berkshire-letter-2000",
+    "letter"
+   ],
+   [
+    "patience-in-difficult-ventures",
+    "djco-meeting-2020",
+    "meeting_transcript"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "moat-pricing-power-and-inflation-protection",
+   "opportunity-cost-new-investment-versus-cash-or-holding",
+   "patience-and-long-holding-periods-drive-compounding-djco",
+   "shareholder-letters-on-patience-and-the-compounding-machine",
+   "temperament-in-the-shareholder-letters-holding-through-panics",
+   "temperament-to-hold-through-panics-djco"
+  ],
+  "_f": "q03",
+  "_target": 4,
+  "_order": 3,
+  "_synth_orders": {
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "moat-pricing-power-and-inflation-protection": 2,
+   "opportunity-cost-new-investment-versus-cash-or-holding": 2,
+   "patience-and-long-holding-periods-drive-compounding-djco": 2,
+   "shareholder-letters-on-patience-and-the-compounding-machine": 3,
+   "temperament-in-the-shareholder-letters-holding-through-panics": 3,
+   "temperament-to-hold-through-panics-djco": 2
+  },
+  "_meta": 3,
+  "_direct_djco": [
+   "djco-meeting-2020"
+  ],
+  "_direct_meeting": [
+   "berkshire-cnbc-meeting-2019",
+   "djco-meeting-2020"
+  ]
+ },
+ {
+  "question": "How do circle of competence, temperament, margin of safety, Mr. Market, and patience keep an investor rational and compounding through a crash?",
+  "src_types": {
+   "youtube": 13,
+   "meeting_transcript": 1
+  },
+  "n_types": 2,
+  "n_notes": 13,
+  "source_notes": {
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-charlie-rose-october-22-2013": [
+    "youtube",
+    "2020"
+   ],
+   "warren-buffett-lecture-university-of-florida-1998": [
+    "youtube",
+    "2020"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-s-first-1-000-000-the-story-you-ve-never-heard": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-cnbc-meeting-2010": [
+    "meeting_transcript",
+    "2010"
+   ],
+   "charlie-munger-the-100k-trap-no-one-talks-about": [
+    "youtube",
+    "2025"
+   ],
+   "how-to-invest-like-buffett-grow-your-circle-of-competence": [
+    "youtube",
+    "2024"
+   ],
+   "charlie-munger-reveals-secrets-to-getting-rich": [
+    "youtube",
+    "2012"
+   ],
+   "timesaver-edit-2020-daily-journal-annual-meeting-full-introduction-q-a-with-char": [
+    "youtube",
+    "2022"
+   ],
+   "charlie-munger-how-i-beat-envy-greed-and-fomo": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-charlie-rose-november-26-2012": [
+    "youtube",
+    "2020"
+   ],
+   "charlie-munger-why-calculating-cash-flow-is-a-waste-of-time": [
+    "youtube",
+    "2025"
+   ]
+  },
+  "atomics": [
+   [
+    "patience-and-rationality-win",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ],
+   [
+    "fear-and-greed-drive-markets",
+    "warren-buffett-charlie-rose-october-22-2013",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-stay-inside",
+    "warren-buffett-lecture-university-of-florida-1998",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-margin-of-safety",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ],
+   [
+    "temperament-over-iq",
+    "charlie-munger-s-first-1-000-000-the-story-you-ve-never-heard",
+    "youtube"
+   ],
+   [
+    "contrarian-temperament-during-panic",
+    "berkshire-cnbc-meeting-2010",
+    "meeting_transcript"
+   ],
+   [
+    "temperament-over-intellect",
+    "charlie-munger-the-100k-trap-no-one-talks-about",
+    "youtube"
+   ],
+   [
+    "grow-your-circle-of-competence-through-lifelong-learning",
+    "how-to-invest-like-buffett-grow-your-circle-of-competence",
+    "youtube"
+   ],
+   [
+    "temperament-to-withstand-volatility",
+    "charlie-munger-reveals-secrets-to-getting-rich",
+    "youtube"
+   ],
+   [
+    "stay-sane-amidst-excess-and-folly",
+    "timesaver-edit-2020-daily-journal-annual-meeting-full-introduction-q-a-with-char",
+    "youtube"
+   ],
+   [
+    "cultivate-emotional-restraint",
+    "charlie-munger-how-i-beat-envy-greed-and-fomo",
+    "youtube"
+   ],
+   [
+    "maintain-rationality-and-discipline",
+    "warren-buffett-charlie-rose-november-26-2012",
+    "youtube"
+   ],
+   [
+    "master-emotional-restraint",
+    "charlie-munger-how-i-beat-envy-greed-and-fomo",
+    "youtube"
+   ],
+   [
+    "proper-attitude-toward-market-movements",
+    "charlie-munger-why-calculating-cash-flow-is-a-waste-of-time",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "inversion-and-circle-of-competence-as-paired-risk-reducers",
+   "margin-of-safety-volatility-and-the-sell-decision",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "temperament-in-the-shareholder-letters-holding-through-panics",
+   "temperament-to-hold-through-panics-djco"
+  ],
+  "_f": "q04",
+  "_target": 5,
+  "_order": 3,
+  "_synth_orders": {
+   "inversion-and-circle-of-competence-as-paired-risk-reducers": 3,
+   "margin-of-safety-volatility-and-the-sell-decision": 3,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "temperament-in-the-shareholder-letters-holding-through-panics": 3,
+   "temperament-to-hold-through-panics-djco": 2
+  },
+  "_meta": 4,
+  "_direct_djco": [],
+  "_direct_meeting": [
+   "berkshire-cnbc-meeting-2010"
+  ]
+ },
+ {
+  "question": "How do moats, owner earnings, capital allocation, insurance float, patience, and temperament interlock into Berkshire's compounding engine?",
+  "src_types": {
+   "youtube": 7,
+   "meeting_transcript": 2,
+   "letter": 3
+  },
+  "n_types": 3,
+  "n_notes": 12,
+  "source_notes": {
+   "warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018": [
+    "youtube",
+    "2020"
+   ],
+   "warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway": [
+    "youtube",
+    "2025"
+   ],
+   "from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography": [
+    "youtube",
+    "2023"
+   ],
+   "berkshire-cnbc-meeting-1996": [
+    "meeting_transcript",
+    "1996"
+   ],
+   "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co": [
+    "youtube",
+    "2024"
+   ],
+   "warren-buffett-s-most-important-lessons-on-investing-and-portfolio-growth-accord": [
+    "youtube",
+    "2023"
+   ],
+   "berkshire-letter-2000": [
+    "letter",
+    "2000"
+   ],
+   "berkshire-cnbc-meeting-2002": [
+    "meeting_transcript",
+    "2002"
+   ],
+   "berkshire-letter-1978": [
+    "letter",
+    "1978"
+   ],
+   "2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu": [
+    "youtube",
+    "2018"
+   ],
+   "warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012": [
+    "youtube",
+    "2020"
+   ],
+   "berkshire-letter-2020": [
+    "letter",
+    "2020"
+   ]
+  },
+  "atomics": [
+   [
+    "capital-allocation-from-insurance-float",
+    "warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018",
+    "youtube"
+   ],
+   [
+    "patience-and-compounding",
+    "warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway",
+    "youtube"
+   ],
+   [
+    "use-float-for-compounding",
+    "from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography",
+    "youtube"
+   ],
+   [
+    "insurance-float-as-an-investment-advantage",
+    "berkshire-cnbc-meeting-1996",
+    "meeting_transcript"
+   ],
+   [
+    "long-term-compounding",
+    "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co",
+    "youtube"
+   ],
+   [
+    "use-insurance-float-for-capital-allocation",
+    "warren-buffett-s-most-important-lessons-on-investing-and-portfolio-growth-accord",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-not-market-mood",
+    "berkshire-letter-2000",
+    "letter"
+   ],
+   [
+    "wait-for-the-fat-pitch",
+    "berkshire-cnbc-meeting-2002",
+    "meeting_transcript"
+   ],
+   [
+    "owner-oriented-thinking-in-investment",
+    "berkshire-letter-1978",
+    "letter"
+   ],
+   [
+    "value-of-insurance-float",
+    "2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-not-short-term-stock-movements",
+    "warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-and-owner-earnings",
+    "berkshire-letter-2020",
+    "letter"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+   "owner-earnings-versus-reported-accounting-earnings",
+   "shareholder-letters-on-patience-and-the-compounding-machine"
+  ],
+  "_f": "q05",
+  "_target": 6,
+  "_order": 3,
+  "_synth_orders": {
+   "insurance-float-and-disciplined-capital-allocation-compounding": 2,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine": 3,
+   "owner-earnings-versus-reported-accounting-earnings": 2,
+   "shareholder-letters-on-patience-and-the-compounding-machine": 3
+  },
+  "_meta": 3,
+  "_direct_djco": [],
+  "_direct_meeting": [
+   "berkshire-cnbc-meeting-1996",
+   "berkshire-cnbc-meeting-2002"
+  ]
+ },
+ {
+  "question": "How do circle of competence, inversion, psychology of misjudgment, temperament, margin of safety, Mr. Market, and opportunity cost form a complete decision discipline?",
+  "src_types": {
+   "video_transcript": 1,
+   "youtube": 11
+  },
+  "n_types": 2,
+  "n_notes": 12,
+  "source_notes": {
+   "supplemental-youtube-oixj9-7w6ii-OIXJ9-7W6II": [
+    "video_transcript",
+    ""
+   ],
+   "the-charlie-munger-mental-model-that-keeps-emotions-out-of-money": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-mental-models-for-the-rest-of-your-life-part-7": [
+    "youtube",
+    "2021"
+   ],
+   "charlie-munger-tricks-to-achieve-financial-success-redlands-forum-2020-c-c-m-ep": [
+    "youtube",
+    "2022"
+   ],
+   "charlie-munger-explained-the-mental-model-behind-every-big-fortune": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-on-how-he-became-a-modern-day-guru-final-interview-with-cnbc-2023": [
+    "youtube",
+    "2024"
+   ],
+   "charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep": [
+    "youtube",
+    "2022"
+   ],
+   "charlie-munger-interview-you-ve-got-to-learn-how-to-recognize-rare-opportunities": [
+    "youtube",
+    "2015"
+   ],
+   "charlie-munger-500-000-is-all-you-need": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-s-misjudgment-13-overoptimism-tendency": [
+    "youtube",
+    "2023"
+   ]
+  },
+  "atomics": [
+   [
+    "use-multidisciplinary-mental-models",
+    "supplemental-youtube-oixj9-7w6ii-OIXJ9-7W6II",
+    "video_transcript"
+   ],
+   [
+    "evaluate-process-not-outcome",
+    "the-charlie-munger-mental-model-that-keeps-emotions-out-of-money",
+    "youtube"
+   ],
+   [
+    "multidisciplinary-mental-models",
+    "charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid",
+    "youtube"
+   ],
+   [
+    "two-track-analysis",
+    "charlie-munger-mental-models-for-the-rest-of-your-life-part-7",
+    "youtube"
+   ],
+   [
+    "return-to-fundamentals",
+    "charlie-munger-tricks-to-achieve-financial-success-redlands-forum-2020-c-c-m-ep",
+    "youtube"
+   ],
+   [
+    "process-over-prediction",
+    "charlie-munger-explained-the-mental-model-behind-every-big-fortune",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-margin-of-safety",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ],
+   [
+    "use-multiple-mental-models",
+    "charlie-munger-on-how-he-became-a-modern-day-guru-final-interview-with-cnbc-2023",
+    "youtube"
+   ],
+   [
+    "institutional-dysfunction-from-combined-biases",
+    "charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep",
+    "youtube"
+   ],
+   [
+    "master-multiple-mental-models",
+    "charlie-munger-interview-you-ve-got-to-learn-how-to-recognize-rare-opportunities",
+    "youtube"
+   ],
+   [
+    "discipline-beats-brilliance",
+    "charlie-munger-500-000-is-all-you-need",
+    "youtube"
+   ],
+   [
+    "focus-on-downside-and-margin-of-safety",
+    "charlie-munger-s-misjudgment-13-overoptimism-tendency",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "circle-of-competence-as-a-shield-against-misjudgment-biases",
+   "inversion-and-circle-of-competence-as-paired-risk-reducers",
+   "margin-of-safety-volatility-and-the-sell-decision",
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+   "opportunity-cost-new-investment-versus-cash-or-holding"
+  ],
+  "_f": "q06",
+  "_target": 7,
+  "_order": 3,
+  "_synth_orders": {
+   "circle-of-competence-as-a-shield-against-misjudgment-biases": 3,
+   "inversion-and-circle-of-competence-as-paired-risk-reducers": 3,
+   "margin-of-safety-volatility-and-the-sell-decision": 3,
+   "opportunity-cost-as-the-master-capital-allocation-filter-djco": 2,
+   "opportunity-cost-new-investment-versus-cash-or-holding": 2
+  },
+  "_meta": 3,
+  "_direct_djco": [],
+  "_direct_meeting": []
+ },
+ {
+  "question": "How do moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, opportunity cost, patience, and compounding constitute a full theory of business value?",
+  "src_types": {
+   "youtube": 8,
+   "letter": 4
+  },
+  "n_types": 2,
+  "n_notes": 11,
+  "source_notes": {
+   "charlie-munger-the-moment-he-outgrew-warren-buffett": [
+    "youtube",
+    "2025"
+   ],
+   "2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "35-warren-buffett-dcf-intrinsic-value-calculator": [
+    "youtube",
+    "2014"
+   ],
+   "2000-berkshire-hathaway-annual-meeting-full-version": [
+    "youtube",
+    "2020"
+   ],
+   "berkshire-letter-2006": [
+    "letter",
+    "2006"
+   ],
+   "2001-berkshire-hathaway-annual-meeting-evening-session-warren-buffett-charlie-mu": [
+    "youtube",
+    "2018"
+   ],
+   "berkshire-letter-1982": [
+    "letter",
+    "1982"
+   ],
+   "berkshire-letter-1980": [
+    "letter",
+    "1980"
+   ],
+   "berkshire-letter-2011": [
+    "letter",
+    "2011"
+   ],
+   "5-tips-on-investing-for-beginners-by-warren-buffett-warren-buffett-investment-st": [
+    "youtube",
+    "2017"
+   ]
+  },
+  "atomics": [
+   [
+    "focus-on-incentives-and-structure",
+    "charlie-munger-the-moment-he-outgrew-warren-buffett",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-not-book-value",
+    "2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "intrinsic-value-as-discounted-cash-flows",
+    "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "focus-on-owners-earnings",
+    "35-warren-buffett-dcf-intrinsic-value-calculator",
+    "youtube"
+   ],
+   [
+    "intrinsic-value-is-discounted-future-cash",
+    "2000-berkshire-hathaway-annual-meeting-full-version",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-not-accounting-metrics",
+    "berkshire-letter-2006",
+    "letter"
+   ],
+   [
+    "focus-on-intrinsic-value-over-market-prices",
+    "2001-berkshire-hathaway-annual-meeting-evening-session-warren-buffett-charlie-mu",
+    "youtube"
+   ],
+   [
+    "intrinsic-value-over-market-price",
+    "berkshire-letter-1982",
+    "letter"
+   ],
+   [
+    "owner-oriented-analysis",
+    "berkshire-letter-1980",
+    "letter"
+   ],
+   [
+    "owner-earnings-matter-more-than-reported-earnings",
+    "berkshire-letter-2011",
+    "letter"
+   ],
+   [
+    "focus-on-business-intrinsic-value-not-market-price",
+    "5-tips-on-investing-for-beginners-by-warren-buffett-warren-buffett-investment-st",
+    "youtube"
+   ],
+   [
+    "value-business-before-price",
+    "5-tips-on-investing-for-beginners-by-warren-buffett-warren-buffett-investment-st",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+   "shareholder-letters-on-patience-and-the-compounding-machine",
+   "when-to-sell-versus-hold-through-a-steep-decline"
+  ],
+  "_f": "q07",
+  "_target": 8,
+  "_order": 3,
+  "_synth_orders": {
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine": 3,
+   "shareholder-letters-on-patience-and-the-compounding-machine": 3,
+   "when-to-sell-versus-hold-through-a-steep-decline": 2
+  },
+  "_meta": 3,
+  "_direct_djco": [],
+  "_direct_meeting": []
+ },
+ {
+  "question": "How do mental models, circle of competence, inversion, psychology of misjudgment, temperament, patience, margin of safety, opportunity cost, and Mr. Market form Munger's latticework for rational investing?",
+  "src_types": {
+   "youtube": 8,
+   "speech": 1
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "charlie-munger-how-he-turned-1-000-into-billions": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-the-moment-he-outgrew-warren-buffett": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to": [
+    "youtube",
+    "2025"
+   ],
+   "i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep": [
+    "youtube",
+    "2022"
+   ],
+   "charlie-munger-elementary-worldly-wisdom": [
+    "speech",
+    "1994"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-mental-models-for-the-rest-of-your-life-part-7": [
+    "youtube",
+    "2021"
+   ]
+  },
+  "atomics": [
+   [
+    "read-across-disciplines-build-mental-models",
+    "charlie-munger-how-he-turned-1-000-into-billions",
+    "youtube"
+   ],
+   [
+    "multidisciplinary-mental-architecture",
+    "charlie-munger-the-moment-he-outgrew-warren-buffett",
+    "youtube"
+   ],
+   [
+    "build-lattice-of-mental-models",
+    "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to",
+    "youtube"
+   ],
+   [
+    "cross-disciplinary-thinking-improves-investing",
+    "i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep",
+    "youtube"
+   ],
+   [
+    "latticework-of-mental-models",
+    "charlie-munger-elementary-worldly-wisdom",
+    "speech"
+   ],
+   [
+    "build-latticework-of-mental-models",
+    "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-margin-of-safety",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ],
+   [
+    "lollapalooza-effects-of-multiple-biases",
+    "charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud",
+    "youtube"
+   ],
+   [
+    "two-track-analysis",
+    "charlie-munger-mental-models-for-the-rest-of-your-life-part-7",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "circle-of-competence-as-a-shield-against-misjudgment-biases",
+   "inversion-and-circle-of-competence-as-paired-risk-reducers",
+   "margin-of-safety-volatility-and-the-sell-decision",
+   "psychology-of-human-misjudgment-in-real-investing-mistakes",
+   "temperament-in-the-shareholder-letters-holding-through-panics",
+   "temperament-to-hold-through-panics-djco"
+  ],
+  "_f": "q08",
+  "_target": 9,
+  "_order": 3,
+  "_synth_orders": {
+   "circle-of-competence-as-a-shield-against-misjudgment-biases": 3,
+   "inversion-and-circle-of-competence-as-paired-risk-reducers": 3,
+   "margin-of-safety-volatility-and-the-sell-decision": 3,
+   "psychology-of-human-misjudgment-in-real-investing-mistakes": 2,
+   "temperament-in-the-shareholder-letters-holding-through-panics": 3,
+   "temperament-to-hold-through-panics-djco": 2
+  },
+  "_meta": 4,
+  "_direct_djco": [],
+  "_direct_meeting": []
+ },
+ {
+  "question": "Unify moats, intrinsic value, owner earnings, capital allocation, margin of safety, circle of competence, temperament, patience, opportunity cost, and compounding into one coherent Buffett-Munger philosophy.",
+  "src_types": {
+   "youtube": 7
+  },
+  "n_types": 1,
+  "n_notes": 7,
+  "source_notes": {
+   "charlie-munger-the-moment-he-outgrew-warren-buffett": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-how-he-turned-1-000-into-billions": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-s-approach-to-investing-life-and-businesses-made-him-just-as-powe": [
+    "youtube",
+    "2023"
+   ],
+   "warren-buffett-lecture-university-of-florida-1998": [
+    "youtube",
+    "2020"
+   ],
+   "buffett-munger-value-investing-and-four-filters-innovation": [
+    "youtube",
+    "2011"
+   ],
+   "berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort": [
+    "youtube",
+    "2023"
+   ],
+   "charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary": [
+    "youtube",
+    "2021"
+   ]
+  },
+  "atomics": [
+   [
+    "multidisciplinary-mental-architecture",
+    "charlie-munger-the-moment-he-outgrew-warren-buffett",
+    "youtube"
+   ],
+   [
+    "read-across-disciplines-build-mental-models",
+    "charlie-munger-how-he-turned-1-000-into-billions",
+    "youtube"
+   ],
+   [
+    "power-of-constructive-partnership",
+    "charlie-munger-s-approach-to-investing-life-and-businesses-made-him-just-as-powe",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-stay-inside",
+    "warren-buffett-lecture-university-of-florida-1998",
+    "youtube"
+   ],
+   [
+    "invest-in-understandable-businesses",
+    "buffett-munger-value-investing-and-four-filters-innovation",
+    "youtube"
+   ],
+   [
+    "focus-on-compounding-and-business-quality",
+    "berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort",
+    "youtube"
+   ],
+   [
+    "stick-to-circle-of-competence",
+    "charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary",
+    "youtube"
+   ]
+  ],
+  "pass": false,
+  "synthesis_hits": [
+   "margin-of-safety-volatility-and-the-sell-decision",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "opportunity-cost-new-investment-versus-cash-or-holding",
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine"
+  ],
+  "_f": "q09",
+  "_target": 10,
+  "_order": 3,
+  "_synth_orders": {
+   "margin-of-safety-volatility-and-the-sell-decision": 3,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "opportunity-cost-new-investment-versus-cash-or-holding": 2,
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine": 3
+  },
+  "_meta": 3,
+  "_direct_djco": [],
+  "_direct_meeting": []
+ },
+ {
+  "question": "Synthesize the whole worldview: how do circle of competence, mental models, inversion, psychology of misjudgment, moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, margin of safety, temperament, patience, opportunity cost, and compounding all interconnect into one philosophy of rational lifelong wealth-building?",
+  "src_types": {
+   "youtube": 10,
+   "meeting_transcript": 1
+  },
+  "n_types": 2,
+  "n_notes": 7,
+  "source_notes": {
+   "charlie-munger-500-000-is-all-you-need": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to": [
+    "youtube",
+    "2025"
+   ],
+   "djco-meeting-2020": [
+    "meeting_transcript",
+    "2020"
+   ],
+   "charlie-munger-how-he-turned-1-000-into-billions": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-7-secrets-that-billionaires-will-never-tell-you": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-hathaway-2023-warren-buffett-s-insights-on-the-future-of-investing-202": [
+    "youtube",
+    "2023"
+   ]
+  },
+  "atomics": [
+   [
+    "discipline-beats-brilliance",
+    "charlie-munger-500-000-is-all-you-need",
+    "youtube"
+   ],
+   [
+    "focus-on-rationality-and-discipline",
+    "charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money",
+    "youtube"
+   ],
+   [
+    "discipline-and-patience-compound-wealth",
+    "charlie-munger-500-000-is-all-you-need",
+    "youtube"
+   ],
+   [
+    "build-a-latticework-of-mental-models",
+    "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to",
+    "youtube"
+   ],
+   [
+    "build-latticework-of-mental-models",
+    "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to",
+    "youtube"
+   ],
+   [
+    "rationality-and-objectivity",
+    "djco-meeting-2020",
+    "meeting_transcript"
+   ],
+   [
+    "simplicity-outperforms-complexity",
+    "charlie-munger-500-000-is-all-you-need",
+    "youtube"
+   ],
+   [
+    "read-across-disciplines-build-mental-models",
+    "charlie-munger-how-he-turned-1-000-into-billions",
+    "youtube"
+   ],
+   [
+    "patience-and-compounding",
+    "charlie-munger-7-secrets-that-billionaires-will-never-tell-you",
+    "youtube"
+   ],
+   [
+    "long-term-focus-in-short-term-market",
+    "berkshire-hathaway-2023-warren-buffett-s-insights-on-the-future-of-investing-202",
+    "youtube"
+   ],
+   [
+    "build-lattice-of-mental-models",
+    "charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "margin-of-safety-volatility-and-the-sell-decision",
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine"
+  ],
+  "_f": "q10",
+  "_target": 11,
+  "_order": 3,
+  "_synth_orders": {
+   "margin-of-safety-volatility-and-the-sell-decision": 3,
+   "moat-float-patience-as-a-self-reinforcing-compounding-machine": 3,
+   "owner-earnings-and-capital-allocation-as-intrinsic-value-engine": 3
+  },
+  "_meta": 3,
+  "_direct_djco": [
+   "djco-meeting-2020"
+  ],
+  "_direct_meeting": [
+   "djco-meeting-2020"
+  ]
+ }
+]

@@ -1,0 +1,249 @@
+{
+  "as_of": "2026-06-09T19:54:18.536581+00:00",
+  "letters": {
+    "1977": {
+      "status": "ingested",
+      "chars": 20579,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1977.md",
+      "ingestion_path": "primary"
+    },
+    "1978": {
+      "status": "ingested",
+      "chars": 29499,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1978.md",
+      "ingestion_path": "primary"
+    },
+    "1979": {
+      "status": "ingested",
+      "chars": 43009,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1979.md",
+      "ingestion_path": "primary"
+    },
+    "1980": {
+      "status": "ingested",
+      "chars": 49276,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1980.md",
+      "ingestion_path": "primary"
+    },
+    "1981": {
+      "status": "ingested",
+      "chars": 45611,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1981.md",
+      "ingestion_path": "primary"
+    },
+    "1982": {
+      "status": "ingested",
+      "chars": 53186,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1982.md",
+      "ingestion_path": "primary"
+    },
+    "1983": {
+      "status": "ingested",
+      "chars": 74987,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1983.md",
+      "ingestion_path": "primary"
+    },
+    "1984": {
+      "status": "ingested",
+      "chars": 82451,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1984.md",
+      "ingestion_path": "primary"
+    },
+    "1985": {
+      "status": "ingested",
+      "chars": 86904,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1985.md",
+      "ingestion_path": "primary"
+    },
+    "1986": {
+      "status": "ingested",
+      "chars": 87968,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+      "ingestion_path": "primary"
+    },
+    "1987": {
+      "status": "ingested",
+      "chars": 79068,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1987.md",
+      "ingestion_path": "primary"
+    },
+    "1988": {
+      "status": "ingested",
+      "chars": 74451,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1988.md",
+      "ingestion_path": "primary"
+    },
+    "1989": {
+      "status": "ingested",
+      "chars": 89875,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1989.md",
+      "ingestion_path": "primary"
+    },
+    "1990": {
+      "status": "ingested",
+      "chars": 104225,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1990.md",
+      "ingestion_path": "primary"
+    },
+    "1991": {
+      "status": "ingested",
+      "chars": 60291,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1991.md",
+      "ingestion_path": "primary"
+    },
+    "1992": {
+      "status": "ingested",
+      "chars": 73102,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+      "ingestion_path": "primary"
+    },
+    "1993": {
+      "status": "ingested",
+      "chars": 71807,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1993.md",
+      "ingestion_path": "primary"
+    },
+    "1994": {
+      "status": "ingested",
+      "chars": 62644,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1994.md",
+      "ingestion_path": "primary"
+    },
+    "1995": {
+      "status": "ingested",
+      "chars": 74656,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1995.md",
+      "ingestion_path": "primary"
+    },
+    "1996": {
+      "status": "ingested",
+      "chars": 74861,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1996.md",
+      "ingestion_path": "primary"
+    },
+    "1997": {
+      "status": "ingested",
+      "chars": 79313,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1997.md",
+      "ingestion_path": "primary"
+    },
+    "1998": {
+      "status": "no_text_extractor",
+      "bytes": 669
+    },
+    "1999": {
+      "status": "ingested",
+      "chars": 101173,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-1999.md",
+      "ingestion_path": "manual_alt_url",
+      "source_url": "https://www.berkshirehathaway.com/1999ar/1999final.html"
+    },
+    "2000": {
+      "status": "no_text_extractor",
+      "bytes": 675
+    },
+    "2001": {
+      "status": "no_text_extractor",
+      "bytes": 675
+    },
+    "2002": {
+      "status": "ingested",
+      "chars": 101996,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2002.md",
+      "ingestion_path": "primary"
+    },
+    "2003": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2003.md"
+    },
+    "2004": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2004.md"
+    },
+    "2005": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2005.md"
+    },
+    "2006": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2006.md"
+    },
+    "2007": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2007.md"
+    },
+    "2008": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2008.md"
+    },
+    "2009": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2009.md"
+    },
+    "2010": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2010.md"
+    },
+    "2011": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2011.md"
+    },
+    "2012": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2012.md"
+    },
+    "2013": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2013.md"
+    },
+    "2014": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2014.md"
+    },
+    "2015": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2015.md"
+    },
+    "2016": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2016.md"
+    },
+    "2017": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2017.md"
+    },
+    "2018": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2018.md"
+    },
+    "2019": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2019.md"
+    },
+    "2020": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2020.md"
+    },
+    "2021": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2021.md"
+    },
+    "2022": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2022.md"
+    },
+    "2023": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2023.md"
+    },
+    "2024": {
+      "status": "exists",
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-letter-2024.md"
+    }
+  },
+  "stats": {
+    "ingested": 19,
+    "skipped_existing": 0,
+    "failed": 1
+  }
+}

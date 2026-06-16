@@ -1,0 +1,98 @@
+{
+  "question": "For a niche defence/optics manufacturer with unique technical capabilities (only private maker of certain products), how durable is a moat built on rare know-how and government relationships? What inversion kills it and how do I stay within my circle of competence?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A moat built on rare technical know-how and government relationships can be durable, but it is not permanent. Technological change and competition can erode even strong advantages, so you must continuously defend and improve your moat to maintain long-term success[[recognize-the-limits-of-moats]][[defend-and-improve-your-moat]][[moats-are-hard-to-maintain]]. An inversion that could kill this moat is the commoditization of your niche\u2014if competitors develop similar capabilities or if government relationships become less exclusive, your advantage may disappear[[moats-are-hard-to-maintain]]. Additionally, being charmed by a strong market position alone is risky if the underlying business remains highly competitive or vulnerable[[do-not-be-charmed-by-moats-alone]].\n\nTo stay within your circle of competence, invest only in businesses and industries you truly understand, and be acutely aware of the boundaries of your knowledge[[know-the-edge-of-competence]][[circle-of-competence-discipline]]. This discipline helps avoid mistakes that arise from venturing into areas where you lack expertise.",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4000755846500397,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "know-the-edge-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[know-the-edge-of-competence]]",
+      "source_note": "[[charlie-munger-interview-you-ve-got-to-learn-how-to-recognize-rare-opportunities]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.466538667678833,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49391472339630127,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49875402450561523,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5140343308448792,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5165848135948181,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5207399129867554,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-discipline]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5218391418457031,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    }
+  ]
+}

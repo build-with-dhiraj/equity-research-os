@@ -1,0 +1,80 @@
+{
+  "question": "Castrol India lubricants: is a business with a structural EV threat to its core market (automotive lubricants) still a durable moat? Should we pay up for high ROCE when the runway is shrinking?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A business like Castrol India, whose core market (automotive lubricants) faces a structural threat from electric vehicles (EVs), cannot be assumed to have a durable moat simply because of its historical high ROCE. Charlie Munger emphasizes that not all moats are permanent; technological change and competition can erode even strong competitive advantages[[recognize-the-limits-of-moats]]. He further warns that even dominant businesses with strong moats can lose their advantage due to technological change, making it very difficult to sustain high returns over time[[moats-are-hard-to-maintain]]. \n\nMunger also advises investors to remain vigilant for significant changes in industry dynamics that could undermine a business's long-term prospects[[be-alert-to-major-industry-changes]]. In this context, the rise of EVs represents a major industry change that could shrink the runway for automotive lubricants.\n\nTherefore, paying up for high ROCE in a business with a shrinking core market and a potentially eroding moat is risky. A strong market position or moat does not guarantee investment success if the underlying business remains highly competitive or vulnerable to disruption[[do-not-be-charmed-by-moats-alone]]. \n\nIn summary, you should be cautious about paying a premium for high ROCE when the business's moat is threatened by structural changes like EV adoption[[recognize-the-limits-of-moats]][[moats-are-hard-to-maintain]][[be-alert-to-major-industry-changes]][[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5148184895515442,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5190510153770447,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5206747651100159,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5227850675582886,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5498030185699463,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-alert-to-major-industry-changes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5528634786605835,
+      "citation": "[[be-alert-to-major-industry-changes]]",
+      "source_note": "[[charlie-munger-how-to-identify-the-best-stocks-to-hold-forever]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5762860178947449,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5768503546714783,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    }
+  ]
+}

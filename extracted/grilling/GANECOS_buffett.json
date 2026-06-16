@@ -1,0 +1,98 @@
+{
+  "question": "What does Buffett say about owner earnings and quality of earnings for a capital-intensive manufacturing business with volatile margins \u2014 how do you judge whether trough earnings reflect temporary or permanent impairment, and what margin of safety is appropriate?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes that for capital-intensive businesses with volatile margins, owner earnings\u2014defined as reported earnings plus non-cash charges minus the capital required to maintain the competitive position\u2014are a better measure of economic reality than GAAP earnings alone. This approach helps investors focus on the true earning power of the business rather than accounting noise or short-term fluctuations [[owner-earnings-vs-accounting-earnings]].\n\nWhen judging whether trough earnings reflect a temporary setback or a permanent impairment, Buffett stresses the importance of understanding the stability and predictability of the business. Accurate intrinsic value estimation requires a stable and predictable business; if earnings are highly unstable, it is difficult to make reliable forecasts about future earning power [[stability-required-for-intrinsic-value-estimation]]. Therefore, investors should focus on normalized earning power and intrinsic value, not short-term accounting fluctuations [[focus-on-intrinsic-value-not-accounting-noise]].\n\nBuffett also notes that the margin of safety should be larger when uncertainty is higher. If you understand a business perfectly, you need little margin of safety, but for volatile businesses, a much larger margin is required to protect against the risk of permanent capital loss [[circle-of-competence-and-margin-of-safety]]. He distinguishes volatility from risk, defining true risk as the possibility of permanent capital loss, not just earnings volatility [[volatility-is-not-risk]].\n\nIn summary, for a capital-intensive manufacturing business with volatile margins:\n- Use owner earnings, not just GAAP earnings, to assess quality of earnings [[owner-earnings-vs-accounting-earnings]].\n- Focus on normalized earning power and intrinsic value, not short-term results [[focus-on-intrinsic-value-not-accounting-noise]].\n- Only invest if you can reasonably estimate future cash flows; otherwise, require a much larger margin of safety [[circle-of-competence-and-margin-of-safety]].\n- Be cautious: instability in earnings makes intrinsic value estimation unreliable, so err on the side of conservatism [[stability-required-for-intrinsic-value-estimation]].\n- The margin of safety must be significant when uncertainty is high to guard against permanent impairment [[circle-of-competence-and-margin-of-safety]].\n\nIf you cannot confidently determine whether trough earnings are temporary or permanent, Buffett\u2019s approach would be to either pass on the investment or demand a very large margin of safety [[circle-of-competence-and-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4073913097381592,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.446209192276001,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-alignment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4941328167915344,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-alignment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4656280279159546,
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46847113966941833,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-with-margin-of-safety-using-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4695759415626526,
+      "citation": "[[buy-with-margin-of-safety-using-intrinsic-value]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47344276309013367,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4753403067588806,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-capital-allocation-test",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4819149971008301,
+      "citation": "[[owner-earnings-capital-allocation-test]]",
+      "source_note": "[[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-is-not-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[volatility-is-not-risk]]",
+      "source_note": "[[berkshire-cnbc-meeting-2006]]",
+      "resolves": true
+    }
+  ]
+}

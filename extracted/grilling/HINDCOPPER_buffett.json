@@ -1,0 +1,98 @@
+{
+  "question": "normalised owner earnings and margin of safety for a commodity miner with peak-cycle profits",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating a commodity miner with peak-cycle profits, Warren Buffett\u2019s approach emphasizes using normalized owner earnings rather than reported profits. Owner earnings are calculated as reported earnings plus non-cash charges minus the capital required to maintain the business\u2019s competitive position, and they provide a better approximation of economic reality than GAAP earnings, especially for cyclical businesses like commodity miners [[owner-earnings-vs-accounting-earnings]].\n\nFor a commodity miner at peak-cycle profits, it is crucial to normalize earnings\u2014do not assume peak profits will persist. Instead, estimate what owner earnings would be across the cycle, not just at the top. This helps avoid overestimating intrinsic value and reduces the risk of overpaying [[owner-earnings-focus]].\n\nRegarding margin of safety, Buffett insists on purchasing assets at a significant discount to their intrinsic value, and the required margin of safety should be larger when business volatility or uncertainty is high\u2014as is the case with commodity miners [[demand-a-margin-of-safety]] [[circle-of-competence-and-margin-of-safety]]. Only invest if you can confidently estimate future cash flows; if uncertainty is high, demand a much larger margin of safety [[circle-of-competence-and-margin-of-safety]].\n\nIn summary:\n- Use normalized owner earnings (not peak-cycle profits) to estimate intrinsic value [[owner-earnings-vs-accounting-earnings]].\n- Require a substantial margin of safety due to the inherent volatility and uncertainty in commodity mining [[demand-a-margin-of-safety]] [[circle-of-competence-and-margin-of-safety]].\n- Only proceed if you truly understand the business and can reasonably forecast its normalized cash flows [[owner-earnings-vs-accounting-earnings]] [[circle-of-competence-and-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5027435421943665,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.550947368144989,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5374663472175598,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-margin-of-safety-in-undervalued-securities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5608327388763428,
+      "citation": "[[seek-margin-of-safety-in-undervalued-securities]]",
+      "source_note": "[[buffett-partnership-letter-1958]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5424525737762451,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.54765784740448,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5920806527137756,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-margin-of-safety-by-comparing-book-value-and-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[use-margin-of-safety-by-comparing-book-value-and-market-price]]",
+      "source_note": "[[4-pe-finding-basic-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5847933888435364,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    }
+  ]
+}

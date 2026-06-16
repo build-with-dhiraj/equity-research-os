@@ -1,0 +1,98 @@
+{
+  "question": "Does Solar Industries India (explosives + defence propellants) have a durable moat? Government is the sole customer for defence \u2014 pricing power concerns, lumpy orders, capex-heavy build-out. Is this circle of competence for a long-term investor?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address Solar Industries India or its specific moat. However, they provide relevant principles from Charlie Munger and Warren Buffett on evaluating moats and circles of competence:\n\n- Not all moats are permanent; technological change, competition, and commoditization can erode even strong advantages. Businesses serving a single customer (like a government) may face pricing power concerns and lumpy orders, which can make their moat less durable [[recognize-the-limits-of-moats]] [[moats-are-hard-to-maintain]].\n- A strong market position or moat does not guarantee investment success if the underlying business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]].\n- Sustainable competitive advantages\u2014such as economies of scale, brand, or being the low-cost producer\u2014can create more durable moats [[advantages-of-scale-and-moats]] [[recognize-limits-of-innovation-as-moat]].\n- Investors should focus on businesses with durable competitive advantages that can persist over the long term [[focus-on-quality-businesses-with-durable-competitive-advantages]] [[invest-in-businesses-with-durable-moats]].\n- It is crucial to stay within your circle of competence; only invest in businesses you truly understand, especially when the business model involves significant government dependence and capex intensity [[focus-on-quality-businesses-with-durable-competitive-advantages]].\n\nIn summary, while a government contract can provide some stability, the concerns you mention (single customer, pricing power, lumpy orders, capex-heavy) suggest the moat may not be highly durable and the business could be vulnerable to external risks. This may not fit the ideal profile for a long-term investor seeking a truly durable moat, unless you have deep understanding of the industry and its risks [[do-not-be-charmed-by-moats-alone]] [[moats-are-hard-to-maintain]] [[focus-on-quality-businesses-with-durable-competitive-advantages]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5305145978927612,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5840790271759033,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5951263904571533,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "account-for-political-risk-in-foreign-investments",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6008559465408325,
+      "citation": "[[account-for-political-risk-in-foreign-investments]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6080138683319092,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6160083413124084,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6178227663040161,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6223006248474121,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.62577223777771,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6272247433662415,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:personas/",
+      "color": {
+        "a": 1,
+        "rgb": 15281915
+      }
+    },
+    {
+      "query": "path:_moc/themes/",
+      "color": {
+        "a": 1,
+        "rgb": 16719993
+      }
+    },
+    {
+      "query": "path:_synthesis/",
+      "color": {
+        "a": 1,
+        "rgb": 11032055
+      }
+    },
+    {
+      "query": "path:positions/",
+      "color": {
+        "a": 1,
+        "rgb": 16436245
+      }
+    },
+    {
+      "query": "path:mentors/charlie-munger/atomic/",
+      "color": {
+        "a": 1,
+        "rgb": 1096065
+      }
+    },
+    {
+      "query": "path:mentors/warren-buffett/atomic/",
+      "color": {
+        "a": 1,
+        "rgb": 1048463
+      }
+    },
+    {
+      "query": "path:mentors/charlie-munger/raw/",
+      "color": {
+        "a": 1,
+        "rgb": 58879
+      }
+    },
+    {
+      "query": "path:mentors/warren-buffett/raw/",
+      "color": {
+        "a": 1,
+        "rgb": 2450411
+      }
+    },
+    {
+      "query": "path:_system/",
+      "color": {
+        "a": 1,
+        "rgb": 9741240
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 2.9,
+  "nodeSizeMultiplier": 0.786297743055556,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.04165113503860592,
+  "close": false
+}

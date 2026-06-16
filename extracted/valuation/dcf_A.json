@@ -1,0 +1,254 @@
+{
+  "valuations": [
+    {
+      "company": "International Gemmological Institute (IGI)",
+      "current_price": 368.0,
+      "shares_out_cr": 43.24,
+      "net_debt_cr": -130.0,
+      "wacc": 0.1508,
+      "assumptions": {
+        "rev_growth": [
+          0.3,
+          0.26,
+          0.22,
+          0.16,
+          0.1
+        ],
+        "ebitda_margin": 0.6,
+        "capex_pct": 0.08,
+        "nwc_pct": 0.1,
+        "terminal_growth": 0.05,
+        "beta": 1.1,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 9038.1,
+      "equity_value_cr": 9168.1,
+      "fair_value_base": 212.0,
+      "fair_value_bear": 146.7,
+      "fair_value_bull": 280.2,
+      "upside_pct_base": -42.4,
+      "terminal_pct_of_ev": 68.2,
+      "sensitivity_note": "Grid rows=WACC [13.58, 14.33, 15.08, 15.83, 16.58]% (base 15.08% center), cols=terminal [4.0, 4.5, 5.0, 5.5]%. FV/share grid: [[230.9, 240.4, 251.1, 263.1], [213.2, 221.1, 230.0, 239.8], [197.9, 204.6, 212.0, 220.2], [184.6, 190.3, 196.6, 203.5], [172.9, 177.8, 183.2, 189.0]]",
+      "sensitivity_grid": {
+        "wacc_rows_pct": [
+          13.58,
+          14.33,
+          15.08,
+          15.83,
+          16.58
+        ],
+        "terminal_growth_cols_pct": [
+          4.0,
+          4.5,
+          5.0,
+          5.5
+        ],
+        "fair_value_grid": [
+          [
+            230.9,
+            240.4,
+            251.1,
+            263.1
+          ],
+          [
+            213.2,
+            221.1,
+            230.0,
+            239.8
+          ],
+          [
+            197.9,
+            204.6,
+            212.0,
+            220.2
+          ],
+          [
+            184.6,
+            190.3,
+            196.6,
+            203.5
+          ],
+          [
+            172.9,
+            177.8,
+            183.2,
+            189.0
+          ]
+        ]
+      },
+      "data_sources": [
+        "screener.in/company/IGIL/consolidated/ (rev Dec22-25: 491/639/1053/1229; OPM 68/71/57/60%; PAT 242/325/427/532; investing CF -43/-85/-1634/-307; borrowings 143cr)",
+        "stockanalysis.com/quote/nse/IGIL (cash 272.8cr, debt 142.8cr, net cash 130cr)",
+        "enriched/batch_4.json (price 368, mcap 15921cr, shares ~43.24cr, OPM 73% TTM, Dec FY-end)"
+      ],
+      "caveats": "December (calendar) year-end; FY26=CY2025. FY24 capex of 1634cr was a one-off acquisition of IGI Belgium/Netherlands+US arms (IPO-funded), excluded from normalized capex% (used 8% organic). EBITDA margin normalized to 60% (TTM OPM ~73% on screener appears elevated vs 57-60% FY24-25 reported; 60% is conservative-mid). 3Y revenue CAGR ~36% capped to 30% in yr1 per instruction. Blackstone (PE) sponsor -> potential block/secondary supply overhang. Net cash ~130cr (small vs mcap). Beta assumed 1.1 (recently listed Dec-2024, limited history)."
+    },
+    {
+      "company": "MSTC Limited",
+      "current_price": 512.0,
+      "shares_out_cr": 7.04,
+      "net_debt_cr": -233.0,
+      "wacc": 0.141,
+      "assumptions": {
+        "rev_growth": [
+          0.12,
+          0.1,
+          0.09,
+          0.07,
+          0.05
+        ],
+        "ebitda_margin": 0.55,
+        "capex_pct": 0.03,
+        "nwc_pct": 0.05,
+        "terminal_growth": 0.05,
+        "beta": 1.0,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 1943.3,
+      "equity_value_cr": 2176.3,
+      "fair_value_base": 309.1,
+      "fair_value_bear": 218.2,
+      "fair_value_bull": 427.7,
+      "upside_pct_base": -39.6,
+      "terminal_pct_of_ev": 66.4,
+      "sensitivity_note": "Grid rows=WACC [12.6, 13.35, 14.1, 14.85, 15.6]% (base 14.1% center), cols=terminal [4.0, 4.5, 5.0, 5.5]%. FV/share grid: [[334.6, 348.4, 363.9, 381.6], [310.2, 321.5, 334.0, 348.2], [289.4, 298.8, 309.1, 320.7], [271.5, 279.4, 288.0, 297.6], [255.9, 262.6, 269.9, 277.9]]",
+      "sensitivity_grid": {
+        "wacc_rows_pct": [
+          12.6,
+          13.35,
+          14.1,
+          14.85,
+          15.6
+        ],
+        "terminal_growth_cols_pct": [
+          4.0,
+          4.5,
+          5.0,
+          5.5
+        ],
+        "fair_value_grid": [
+          [
+            334.6,
+            348.4,
+            363.9,
+            381.6
+          ],
+          [
+            310.2,
+            321.5,
+            334.0,
+            348.2
+          ],
+          [
+            289.4,
+            298.8,
+            309.1,
+            320.7
+          ],
+          [
+            271.5,
+            279.4,
+            288.0,
+            297.6
+          ],
+          [
+            255.9,
+            262.6,
+            269.9,
+            277.9
+          ]
+        ]
+      },
+      "data_sources": [
+        "screener.in/company/MSTCLTD/consolidated/ (rev FY22-26: 876/721/316/311/370; OPM 1/27/26/57/59%; PAT 199/242/165/407/218; investing CF FY24-26 -272/+165/+257; borrowings 145cr, investments 12cr)",
+        "tickertape.in/stocks/mstc-MSTC (FY26 rev 369.66cr, net income 218.43cr, EBITDA 302.8cr incl other income)",
+        "WebSearch: MSTC closing cash ~378cr FY26, zero LT debt, net cash position",
+        "enriched/batch_1.json (price 512, mcap 3607cr, shares ~7.04cr, D/E 0.15, div yield 7.9%)"
+      ],
+      "caveats": "Mini-Ratna PSU (Govt 64.75%). Revenue history NOT comparable: legacy bulk-trading business wound down (FY22 876cr -> FY24 316cr), so 3Y revenue CAGR is negative; forward growth modeled off the new asset-light e-auction/e-commerce base (FY24-26), not the collapsing top line -> the 30% cap is not binding. EBITDA margin normalized to 55% (screener OPM 59% is very elevated; a large share of MSTC profit is treasury/other income on float, so revenue-linked EBITDA is the conservative anchor). FY25 PAT (407cr) was inflated by exceptional/other income; FY26 PAT 218cr is the cleaner base. Net cash ~233cr (cash 378 - debt 145). Beta assumed 1.0 (PSU, stable). High dividend payer (7.9% yield) -> FCF largely distributed; DCF on operating FCF will likely sit below market if market prices the dividend/buyback + treasury book. Note: MSTC carries a large cash/EMD float not modeled as an operating asset beyond net-debt credit."
+    },
+    {
+      "company": "Shilchar Technologies Ltd",
+      "current_price": 4069.0,
+      "shares_out_cr": 1.144,
+      "net_debt_cr": -246.0,
+      "wacc": 0.1552,
+      "assumptions": {
+        "rev_growth": [
+          0.25,
+          0.22,
+          0.18,
+          0.12,
+          0.08
+        ],
+        "ebitda_margin": 0.29,
+        "capex_pct": 0.1,
+        "nwc_pct": 0.2,
+        "terminal_growth": 0.05,
+        "beta": 1.15,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 1236.3,
+      "equity_value_cr": 1482.3,
+      "fair_value_base": 1295.7,
+      "fair_value_bear": 988.1,
+      "fair_value_bull": 1647.3,
+      "upside_pct_base": -68.2,
+      "terminal_pct_of_ev": 71.1,
+      "sensitivity_note": "Grid rows=WACC [14.02, 14.77, 15.53, 16.28, 17.03]% (base 15.53% center), cols=terminal [4.0, 4.5, 5.0, 5.5]%. FV/share grid: [[1394.7, 1443.7, 1498.3, 1559.1], [1302.5, 1343.7, 1389.1, 1439.5], [1222.4, 1257.4, 1295.7, 1337.9], [1152.4, 1182.3, 1215.0, 1250.6], [1090.5, 1116.4, 1144.5, 1174.9]]",
+      "sensitivity_grid": {
+        "wacc_rows_pct": [
+          14.02,
+          14.77,
+          15.53,
+          16.28,
+          17.03
+        ],
+        "terminal_growth_cols_pct": [
+          4.0,
+          4.5,
+          5.0,
+          5.5
+        ],
+        "fair_value_grid": [
+          [
+            1394.7,
+            1443.7,
+            1498.3,
+            1559.1
+          ],
+          [
+            1302.5,
+            1343.7,
+            1389.1,
+            1439.5
+          ],
+          [
+            1222.4,
+            1257.4,
+            1295.7,
+            1337.9
+          ],
+          [
+            1152.4,
+            1182.3,
+            1215.0,
+            1250.6
+          ],
+          [
+            1090.5,
+            1116.4,
+            1144.5,
+            1174.9
+          ]
+        ]
+      },
+      "data_sources": [
+        "screener.in/company/SHILCTECH/ (rev FY22-26: 180/280/397/623/652; OPM 11/19/29/30/29%; PAT 14/43/92/147/158; investing CF FY23-26 -12/-23/-48/-169; borrowings 0)",
+        "stockanalysis.com/quote/nse/SHILCTECH (cash 44cr, ST investments 202cr, debt 0, net cash 245.9cr)",
+        "enriched/batch_4.json (price 4069, mcap 4655cr, shares ~1.144cr, debt-free, ROCE 50.7%, capacity exp to 14000 MVA by Apr-2027)"
+      ],
+      "caveats": "Debt-free transformer maker; net cash ~246cr (cash 44 + ST investments 202). FY26 revenue growth slowed sharply to 4.7% (export/logistics disruption) after 30%+ multi-year CAGR; forward taper starts at 25% assuming the 14,000 MVA capacity expansion (live to Apr-2027) re-accelerates volume -> this is the key swing assumption and is optimistic vs the soft FY26 print. 3Y CAGR ~32% (capped at 30% not binding here). Capex% normalized to 10% (FY26 was 26% of sales due to expansion; will fall once capex completes); NWC kept high at 20% (made-to-order). EBITDA margin 29% (in line FY24-26). Beta assumed 1.15 (small-cap, lower liquidity)."
+    }
+  ]
+}

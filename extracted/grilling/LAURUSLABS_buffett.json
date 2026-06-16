@@ -1,0 +1,98 @@
+{
+  "question": "pharma CDMO contract development manufacturing single customer concentration capital allocation high capex reinvestment compounding",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The retrieved notes emphasize several principles relevant to evaluating a pharma CDMO (Contract Development and Manufacturing Organization) with high customer concentration, capital allocation needs, high capex, and reinvestment for compounding:\n\n1. Superior capital allocation is crucial for long-term shareholder value creation. Retained earnings should be reinvested in the business or used for new acquisitions only when such uses offer prospects of increased per-share intrinsic value[[capital-allocation-matters]]. Effective capital allocation, rather than direct operational involvement, is the primary responsibility of top management in a conglomerate[[focus-on-capital-allocation-over-operations]].\n\n2. The retention and reinvestment of earnings within a business is a key driver of compounding and long-term value creation for shareholders. Well-managed industrial companies typically do not distribute all profits, allowing compound interest to operate in favor of sound investments[[retained-earnings-drive-compounding-and-value]]. Consistently reinvesting earnings and allowing compounding to work over long periods leads to extraordinary results[[long-term-compounding]]. Long-term compounding can generate extraordinary investment results if given a sufficiently long runway[[power-of-compounding-over-time]].\n\n3. Investment criteria should be consistent across all industries, focusing on understanding the business and its economics rather than sector allocation[[apply-same-criteria-to-all-businesses]].\n\n4. Building and maintaining long-term relationships with quality companies and management teams creates compounding value over decades[[long-term-relationships]].\n\n5. Allocate capital to high-quality businesses that can exceed expectations and enhance overall earning power[[capitalize-on-quality-acquisitions]].\n\nWhile the notes do not specifically address the risks of single customer concentration or the unique challenges of pharma CDMO businesses, they stress the importance of disciplined capital allocation, reinvestment for compounding, and maintaining a consistent investment philosophy. These principles should guide the evaluation of such businesses, especially given their high capex and reinvestment needs. The retrieved notes do not directly address customer concentration risk or specific pharma CDMO dynamics.",
+  "sources": [
+    {
+      "slug": "capital-allocation-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5283126831054688,
+      "citation": "[[capital-allocation-matters]]",
+      "source_note": "[[berkshire-letter-1977]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-drive-compounding-and-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5475698709487915,
+      "citation": "[[retained-earnings-drive-compounding-and-value]]",
+      "source_note": "[[berkshire-letter-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-relationships",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5594107508659363,
+      "citation": "[[long-term-relationships]]",
+      "source_note": "[[2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "adapt-to-market-changes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5731477737426758,
+      "citation": "[[adapt-to-market-changes]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "capitalize-on-quality-acquisitions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5738125443458557,
+      "citation": "[[capitalize-on-quality-acquisitions]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5745145082473755,
+      "citation": "[[long-term-compounding]]",
+      "source_note": "[[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]",
+      "resolves": true
+    },
+    {
+      "slug": "apply-same-criteria-to-all-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.579653263092041,
+      "citation": "[[apply-same-criteria-to-all-businesses]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-capital-allocation-over-operations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5873736143112183,
+      "citation": "[[focus-on-capital-allocation-over-operations]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc]]",
+      "resolves": true
+    },
+    {
+      "slug": "power-of-compounding-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5878443121910095,
+      "citation": "[[power-of-compounding-over-time]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "continuity-of-ethos",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.594472348690033,
+      "citation": "[[continuity-of-ethos]]",
+      "source_note": "[[charlie-munger-s-approach-to-investing-life-and-businesses-made-him-just-as-powe]]",
+      "resolves": true
+    }
+  ]
+}

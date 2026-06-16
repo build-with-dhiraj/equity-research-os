@@ -1,0 +1,362 @@
+{
+  "fund_detail": {
+    "SipMaxInstallmentAmount": 10000000,
+    "SipMinInstallmentAmount": 500,
+    "aum": 241,
+    "benchmark_name": "MSCI World NR LCL",
+    "bseMaximumPurchaseAmount": 999999999,
+    "bseMinimumPurchaseAmount": 1000,
+    "category": "global - other",
+    "expense_ratio": 0.72,
+    "fund_app_short_name": "Invesco India Invesco Global Equity Income Fund of Fund Dir",
+    "image_url": "https://indcdn.indmoney.com/public/images/amc_invesco.png",
+    "ind_ranking": {
+      "cost_rank": 0,
+      "cost_score": 0,
+      "percentile_rank": 0,
+      "perf_rank": 0,
+      "performance_score": 0,
+      "rank": "",
+      "ranking_category": "",
+      "ranking_sub_category": "",
+      "risk_rank": 0,
+      "risk_score": 0,
+      "total_score": 0
+    },
+    "name": "Invesco India Invesco Global Equity Income Fund of Fund Dir",
+    "nav": 40.9464,
+    "returns": {
+      "1D": -0.39384,
+      "1M": 1.04135,
+      "1Y": 27.07197,
+      "3M": 11.56875,
+      "3Y": 23.02486,
+      "5Y": 17.06289,
+      "6M": 15.73515,
+      "MAX": 12.3635,
+      "cumulative_five_year_return": 126.82151,
+      "cumulative_three_year_return": 94.90928
+    },
+    "strategy": "To provide capital appreciation and/or income by investing predominantly in units of Invesco Global Equity Income Fund, an overseas equity fund which invests primarily in equities of companies worldwide. There is no assurance that the investment objective of the Scheme will be achieved."
+  },
+  "fund_performance": {
+    "benchmark_returns": {
+      "1M": -4.019281454382682,
+      "1Y": -5.045365034421269,
+      "3M": -3.4986451628117172,
+      "3Y": 9.776969720119212,
+      "5Y": 9.487015174621028,
+      "6M": -8.008323015446072
+    },
+    "best_in_category": {
+      "1M": 13.76016,
+      "1Y": 93.40784,
+      "3M": 64.84342,
+      "3Y": 50.959,
+      "5Y": 33.6149,
+      "6M": 45.90714
+    },
+    "category_rank": {
+      "1M": "1/14",
+      "1Y": "--",
+      "3M": "--",
+      "3Y": "--",
+      "5Y": "--",
+      "6M": "--"
+    },
+    "category_returns": {
+      "1M": 0,
+      "1Y": 0,
+      "3M": 0,
+      "3Y": 0,
+      "5Y": 0,
+      "6M": 0
+    },
+    "returns": {
+      "1M": 1.04135,
+      "1Y": 27.07197,
+      "3M": 11.56875,
+      "3Y": 23.02486,
+      "5Y": 17.06289,
+      "6M": 15.73515
+    },
+    "worst_in_category": {
+      "1M": -12.71061,
+      "1Y": 11.13893,
+      "3M": -16.28173,
+      "3Y": 8.34989,
+      "5Y": 3.95262,
+      "6M": -3.62411
+    }
+  },
+  "asset_allocation": [
+    {
+      "name": "Equity",
+      "perc": "91.9%",
+      "PercentageVal": 91.9,
+      "market_cap_distribution": {
+        "display_name": "Size breakup"
+      }
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.1%",
+      "PercentageVal": 3.1,
+      "market_cap_distribution": {
+        "display_name": "Credit rating breakup"
+      }
+    }
+  ],
+  "sector_allocation": [
+    {
+      "name": "Equity",
+      "perc": "91.9%",
+      "PercentageVal": 91.9,
+      "sectors": [
+        {
+          "name": "Industrial",
+          "perc": "27.7%",
+          "percValue": 27.7
+        },
+        {
+          "name": "Tech",
+          "perc": "19.8%",
+          "percValue": 19.8
+        },
+        {
+          "name": "Financial Services",
+          "perc": "18.3%",
+          "percValue": 18.3
+        },
+        {
+          "name": "Consumer Cyclical",
+          "perc": "9.9%",
+          "percValue": 9.9
+        },
+        {
+          "name": "Health",
+          "perc": "7.3%",
+          "percValue": 7.3
+        },
+        {
+          "name": "Consumer Defensive",
+          "perc": "6%",
+          "percValue": 6
+        },
+        {
+          "name": "Real Estate",
+          "perc": "4%",
+          "percValue": 4
+        },
+        {
+          "name": "Communication",
+          "perc": "2.6%",
+          "percValue": 2.6
+        },
+        {
+          "name": "Energy",
+          "perc": "2.5%",
+          "percValue": 2.5
+        },
+        {
+          "name": "Basic Materials",
+          "perc": "1.9%",
+          "percValue": 1.9
+        }
+      ]
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.1%",
+      "PercentageVal": 3.1,
+      "sectors": [
+        {
+          "name": "Cash Equivalent",
+          "perc": "69.7%",
+          "percValue": 69.7
+        },
+        {
+          "name": "Derivatives",
+          "perc": "29.6%",
+          "percValue": 29.6
+        },
+        {
+          "name": "Corporate",
+          "perc": "0.7%",
+          "percValue": 1
+        }
+      ]
+    }
+  ],
+  "holdings": {
+    "display_name": "Top Holdings",
+    "holdings_count": [
+      {
+        "name": "Total Holdings",
+        "count": 1
+      },
+      {
+        "name": "Debt Holdings",
+        "count": 1
+      }
+    ],
+    "holdings": [
+      {
+        "name": "All",
+        "holds": [
+          {
+            "name": "Invesco Global Equity Income C USD Acc",
+            "perc": "96.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 132648,
+            "share_change_percentage": "0%"
+          }
+        ]
+      },
+      {
+        "name": "Debt & Cash",
+        "holds": [
+          {
+            "name": "Invesco Global Equity Income C USD Acc",
+            "perc": "96.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 132648,
+            "share_change_percentage": "0%"
+          }
+        ]
+      }
+    ]
+  },
+  "category_tables": {
+    "asset_class_distribution": {
+      "category": {
+        "avg_debt_cash_percentage": 2.7368961153483258,
+        "avg_large_cap_percentage": 0.6227172329111977,
+        "avg_mid_cap_percentage": 0.105718119263327,
+        "avg_small_cap_percentage": 0.0018445362931699652,
+        "max_debt_cash_percentage": 14.94624,
+        "max_large_cap_percentage": 33.959,
+        "max_mid_cap_percentage": 6.554,
+        "max_small_cap_percentage": 0.31,
+        "min_debt_cash_percentage": -0.7752,
+        "min_large_cap_percentage": 0,
+        "min_mid_cap_percentage": 0,
+        "min_small_cap_percentage": 0
+      },
+      "this_fund": {
+        "debt_cash_percentage": 3.10967,
+        "large_cap_percentage": 0,
+        "mid_cap_percentage": 0,
+        "small_cap_percentage": 0
+      }
+    },
+    "sector_distribution": {
+      "category": {
+        "basic": {
+          "avg": 4.9822899151105,
+          "max": 100,
+          "min": 0
+        },
+        "cash": {
+          "avg": 91.27519353391969,
+          "max": 100,
+          "min": 2.82352
+        },
+        "communication": {
+          "avg": 12.620022182384272,
+          "max": 30.41136,
+          "min": 0
+        },
+        "corporate": {
+          "avg": 2.9456036984583114,
+          "max": 38.0341,
+          "min": 0
+        },
+        "cyclical": {
+          "avg": 11.248044525082307,
+          "max": 49.14394,
+          "min": 0
+        },
+        "defensive": {
+          "avg": 4.930595769934325,
+          "max": 17.60082,
+          "min": 0
+        },
+        "derivatives": {
+          "avg": 5.422395840613955,
+          "max": 97.17648,
+          "min": 0
+        },
+        "energy": {
+          "avg": 1.27686310052219,
+          "max": 11.68053,
+          "min": 0
+        },
+        "financial": {
+          "avg": 6.877453759403161,
+          "max": 42.91898,
+          "min": 0
+        },
+        "government": {
+          "avg": 0.35680696906234893,
+          "max": 30.65675,
+          "min": 0
+        },
+        "health": {
+          "avg": 6.4735382060825035,
+          "max": 24.79287,
+          "min": 0
+        },
+        "industrial": {
+          "avg": 7.675835614983835,
+          "max": 100,
+          "min": 0
+        },
+        "municipal": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "real_estate": {
+          "avg": 0.7979916796794718,
+          "max": 100,
+          "min": 0
+        },
+        "securitized": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "technology": {
+          "avg": 41.77346902869307,
+          "max": 90.2005,
+          "min": 0
+        },
+        "utilities": {
+          "avg": 0.9316765280818298,
+          "max": 24.67629,
+          "min": 0
+        }
+      },
+      "this_fund": {
+        "basic": 5.49818,
+        "cash": 96.25759,
+        "communication": 2.01882,
+        "corporate": 0,
+        "cyclical": 10.24594,
+        "defensive": 6.27688,
+        "derivatives": 3.74241,
+        "energy": 2.70154,
+        "financial": 20.46592,
+        "government": 0,
+        "health": 7.48958,
+        "industrial": 22.16959,
+        "municipal": 0,
+        "real_estate": 1.96078,
+        "securitized": 0,
+        "technology": 21.17276,
+        "utilities": 0
+      }
+    }
+  }
+}

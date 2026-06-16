@@ -1,0 +1,26 @@
+{
+  "question": "IOC Indian Oil Corporation PSU refiner pricing power moat FCF capital allocation government commodity business",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes do not directly answer the question regarding IOC (Indian Oil Corporation), its pricing power, moat, FCF, capital allocation, government ownership, or the challenges of being a commodity business. There is a general note on the importance of a company's competitive advantage (moat) in driving long-term value, but it does not specifically address IOC or the nuances of government-owned commodity refiners[[moats-drive-long-term-business-value]].",
+  "sources": [
+    {
+      "slug": "charlie-munger-on-banks-and-derivatives",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-on-banks-and-derivatives#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7015014886856079,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

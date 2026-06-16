@@ -1,0 +1,98 @@
+{
+  "question": "Does a tobacco company with a licensee brand and ESG/regulatory risk deserve high conviction? How durable is a franchise built on an addictive product that governments are restricting?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A tobacco company with a licensee brand and significant ESG/regulatory risk does not clearly deserve high conviction, even if it benefits from the addictive nature of its product. While strong brands can create durable competitive advantages or \"moats\"[[invest-in-strong-brands-with-moats]], and addictive products may provide recurring revenue, Charlie Munger warns that even dominant businesses with strong moats can lose their advantage due to regulatory changes or shifts in industry dynamics[[moats-are-hard-to-maintain]][[be-alert-to-major-industry-changes]]. \n\nFurthermore, Munger and Buffett emphasize that businesses should decline opportunities that, while legal, do not meet higher ethical standards, as reputation is a critical asset[[decline-legal-but-unethical-business]]. ESG and regulatory risks directly threaten both reputation and long-term viability. \n\nIn summary, a franchise built on an addictive product facing increasing government restrictions is not necessarily durable, and high conviction is not warranted without careful consideration of regulatory, ethical, and reputational risks[[moats-are-hard-to-maintain]][[be-alert-to-major-industry-changes]][[decline-legal-but-unethical-business]].",
+  "sources": [
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6344224810600281,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.643783450126648,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6863507628440857,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-incentives-for-franchise-success",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6932392716407776,
+      "citation": "[[align-incentives-for-franchise-success]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7029546499252319,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-incentives-that-encourage-bad-behavior",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7081854343414307,
+      "citation": "[[avoid-incentives-that-encourage-bad-behavior]]",
+      "source_note": "[[timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]",
+      "resolves": true
+    },
+    {
+      "slug": "decline-legal-but-unethical-business",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7178904414176941,
+      "citation": "[[decline-legal-but-unethical-business]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2010-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.728681206703186,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-alert-to-major-industry-changes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7334375977516174,
+      "citation": "[[be-alert-to-major-industry-changes]]",
+      "source_note": "[[charlie-munger-how-to-identify-the-best-stocks-to-hold-forever]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7335344552993774,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "For a defence/nuclear/precision-engineering contractor with a lumpy order book and thin float, what does Munger's inversion tell us about the durability of moat \u2014 switching costs vs commodity supplier, circle of competence for cyclical government capex businesses?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Munger\u2019s inversion principle suggests considering what could go wrong with a business, not just what could go right. For a defence/nuclear/precision-engineering contractor with a lumpy order book and thin float, this means questioning the durability of its moat: technological change and competition can erode even strong moats, so relying solely on switching costs or government relationships may not guarantee long-term protection [[recognize-the-limits-of-moats]]. Even if the business appears to have a moat (e.g., specialized expertise or regulatory barriers), if it operates in a highly competitive or cyclical environment\u2014such as government capex-dependent sectors\u2014its moat may be less durable than it seems [[do-not-be-charmed-by-moats-alone]].\n\nMunger emphasizes that businesses should continuously defend and improve their moats to maintain long-term success [[defend-and-improve-your-moat]]. He also warns that not all moats are permanent, and that technological advances or shifts in government spending can quickly turn a specialized contractor into a commodity supplier [[recognize-the-limits-of-moats]]. Therefore, understanding your circle of competence is crucial: if you do not deeply understand the risks and dynamics of cyclical government capex businesses, you may overestimate the durability of their competitive advantages [[do-not-be-charmed-by-moats-alone]].\n\nIn summary, Munger\u2019s inversion tells you to scrutinize the risks to the moat\u2014such as technological disruption, competitive intensity, and government spending cycles\u2014and not be seduced by apparent switching costs or market position alone. Only invest in businesses with truly durable moats, and ensure you are operating within your circle of competence [[invest-in-businesses-with-durable-moats]][[seek-durable-moats]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4466257095336914,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4754559397697449,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49024567008018494,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5058501958847046,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5071910619735718,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5118176937103271,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "consider-both-risks-and-benefits",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5221055746078491,
+      "citation": "[[consider-both-risks-and-benefits]]",
+      "source_note": "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5257790684700012,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5278825759887695,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5284126996994019,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "For a thin-margin commodity recycler with spread-driven earnings, what does Munger say about circle of competence, moat durability, and the inversion test \u2014 when is it rational to own a cyclical with no pricing power?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger emphasizes that investors should only invest in opportunities they deeply understand\u2014those within their circle of competence\u2014and that offer a margin of safety. If an investment fails either test, he advises to \"walk away\" [[circle-of-competence-and-margin-of-safety]]. For a thin-margin commodity recycler with spread-driven earnings, this means that unless you have deep expertise in the business and can clearly assess its risks and economics, it is not rational to invest.\n\nRegarding moat durability, Munger and Buffett recommend selling when a business\u2019s long-term competitive advantage (moat) is less durable than initially believed [[sell-when-competitive-advantage-erodes]]. Commodity recyclers, by nature, typically lack durable moats and pricing power, making them vulnerable to competition and market cycles.\n\nOn the inversion test\u2014thinking about when it is rational to own a cyclical with no pricing power\u2014Munger\u2019s approach is defensive: prioritize avoiding disaster over seeking brilliance, especially as you age. He stresses that the real enemy is catastrophe, not underperformance, and that investors should focus on not being stupid rather than trying to be clever [[charlie-munger-s-1-investing-rule-for-building-wealth-after-50#^ts-63]]. This implies that owning a cyclical with no pricing power is only rational if you have a clear margin of safety and it is firmly within your circle of competence; otherwise, the risk of permanent capital loss outweighs potential gains [[circle-of-competence-and-margin-of-safety]].\n\nIn summary: Munger\u2019s wisdom suggests it is rarely rational to own a thin-margin, spread-driven cyclical with no pricing power unless you have deep understanding (circle of competence) and a clear margin of safety. Otherwise, the lack of moat durability and high risk of disaster make such investments unattractive [[circle-of-competence-and-margin-of-safety]] [[sell-when-competitive-advantage-erodes]] [[charlie-munger-s-1-investing-rule-for-building-wealth-after-50#^ts-63]].",
+  "sources": [
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4183413088321686,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-speculation-in-non-productive-assets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.42346903681755066,
+      "citation": "[[avoid-speculation-in-non-productive-assets]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-bitcoin-crypto-cryptocurre]]",
+      "resolves": true
+    },
+    {
+      "slug": "wait-for-opportunity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4448891282081604,
+      "citation": "[[wait-for-opportunity]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2018-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-control-and-flexibility-over-your-capital",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44727611541748047,
+      "citation": "[[maintain-control-and-flexibility-over-your-capital]]",
+      "source_note": "[[charlie-munger-if-you-re-over-55-move-your-money-out-of-these-4-places-now]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-s-1-investing-rule-for-building-wealth-after-50",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.45038077235221863,
+      "citation": "[[charlie-munger-s-1-investing-rule-for-building-wealth-after-50#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "recognize-and-avoid-negative-lollapalooza",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45084646344184875,
+      "citation": "[[recognize-and-avoid-negative-lollapalooza]]",
+      "source_note": "[[charlie-munger-s-misjudgment-25-lollapalooza-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.452668696641922,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-in-capital-allocation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4555214047431946,
+      "citation": "[[margin-of-safety-in-capital-allocation]]",
+      "source_note": "[[what-i-learned-growing-up-in-the-great-depression-charlie-munger-michigan-ross-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-of-greater-fool-theory",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.457202672958374,
+      "citation": "[[beware-of-greater-fool-theory]]",
+      "source_note": "[[everything-berkshire-s-warren-buffett-charlie-munger-ever-said-on-bitcoin-crypto]]",
+      "resolves": true
+    }
+  ]
+}

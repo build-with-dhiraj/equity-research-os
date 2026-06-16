@@ -1,0 +1,116 @@
+{
+  "question": "How do temperament, Mr. Market, and inversion together keep an investor rational during a crash?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Temperament, Mr. Market, and inversion together help keep an investor rational during a crash by providing both the psychological tools and mental models needed to resist panic and act rationally.\n\n**Temperament** is the emotional constitution that allows an investor to remain calm and rational when market prices and narratives are most unsettling. Both Buffett and Munger emphasize that temperament, not intelligence, is what enables investors to act rationally when others are panicking. Munger states that if you cannot react with equanimity to a 50% market decline, you are not fit to be a common shareholder and will get mediocre results compared to those who do have the right temperament [[temperament-to-withstand-volatility]], [[temperament-to-withstand-declines]]. Maintaining the proper attitude toward market movements is crucial for investment success [[proper-attitude-toward-market-movements]].\n\n**Mr. Market**, a parable from Graham that both mentors invoke, personifies the market as a manic-depressive partner who offers prices that may be far from intrinsic value. Understanding this model helps investors see market crashes as opportunities rather than threats. If you know the intrinsic value of your holdings, you can recognize when Mr. Market is being irrationally fearful and offering bargains, rather than following the crowd into panic selling [[know-intrinsic-value-and-act-on-it]], [[temperament-and-patience]].\n\n**Inversion** is the mental habit of considering the opposite of your instinct or the crowd\u2019s behavior. During a crash, most investors are driven by fear and sell in panic [[fear-and-greed-drive-markets]]. Inverting this impulse\u2014by asking, \"What if the right action is to do nothing, or even buy?\"\u2014helps you avoid permanent mistakes, such as selling quality assets at crisis prices [[hold-quality-assets-during-crisis]], [[do-not-panic-sell-in-downturns]]. Munger and Buffett stress that the big money is made by waiting, not by frequent action, and that inactivity is often the best response during turmoil [[patience-and-rationality-win]], [[avoid-activity-bias#^activity-bias]].\n\nTogether, these principles keep an investor rational during a crash by:\n- Providing the emotional discipline (temperament) to withstand volatility,\n- Using the Mr. Market model to see crashes as opportunities for rational action rather than threats,\n- Applying inversion to avoid the costly mistakes of panic selling and herd behavior.\n\nThis combination allows investors to act based on intrinsic value and long-term thinking, rather than emotion or crowd psychology [[temperament-and-patience]], [[maintain-rationality-and-discipline]], [[do-not-panic-sell-in-downturns]].",
+  "sources": [
+    {
+      "slug": "build-a-war-chest-for-opportunity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[build-a-war-chest-for-opportunity]]",
+      "source_note": "[[the-2020-recession-how-to-prepare-for-the-next-market-crash]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4022407829761505,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "fear-and-greed-drive-markets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4135797619819641,
+      "citation": "[[fear-and-greed-drive-markets]]",
+      "source_note": "[[warren-buffett-charlie-rose-october-22-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-panic-sell-in-downturns",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[do-not-panic-sell-in-downturns]]",
+      "source_note": "[[the-2020-recession-how-to-prepare-for-the-next-market-crash]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.42010852694511414,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "know-intrinsic-value-and-act-on-it",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[know-intrinsic-value-and-act-on-it]]",
+      "source_note": "[[10-stock-market-crash-and-market-bubbles]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-rationality-and-discipline",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4283088743686676,
+      "citation": "[[maintain-rationality-and-discipline]]",
+      "source_note": "[[warren-buffett-charlie-rose-november-26-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "adjust-criteria-to-market-conditions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[adjust-criteria-to-market-conditions]]",
+      "source_note": "[[32-how-to-use-a-stock-screener]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-withstand-volatility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4419989585876465,
+      "citation": "[[temperament-to-withstand-volatility]]",
+      "source_note": "[[charlie-munger-reveals-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-withstand-declines",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4861610233783722,
+      "citation": "[[temperament-to-withstand-declines]]",
+      "source_note": "[[charlie-munger-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "proper-attitude-toward-market-movements",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4423353374004364,
+      "citation": "[[proper-attitude-toward-market-movements]]",
+      "source_note": "[[charlie-munger-why-calculating-cash-flow-is-a-waste-of-time]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-quality-assets-during-crisis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[hold-quality-assets-during-crisis]]",
+      "source_note": "[[why-every-war-makes-smart-investors-rich-charlie-munger]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "owner earnings and working-capital intensity when a contractor scales revenue rapidly, and margin of safety",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When a contractor scales revenue rapidly, working-capital intensity becomes crucial in evaluating owner earnings and margin of safety. Owner earnings are defined as reported earnings plus non-cash charges minus the capital required to maintain the business's competitive position, including necessary capital expenditures and working capital needs[[owner-earnings-vs-accounting-earnings]][[owner-earnings-are-key-metric]][[owner-earnings-matter]][[subtract-capex-to-calculate-owners-earnings]]. If scaling revenue requires significant increases in working capital (such as inventory, receivables, or payables), this reduces the cash available to owners and thus lowers owner earnings.\n\nA margin of safety is enhanced when a business retains earnings and increases equity, which reduces risk[[retained-earnings-increase-equity-and-margin-of-safety]]. However, if rapid growth leads to high working-capital requirements, the margin of safety may be compromised unless the business can fund these needs without excessive debt or dilution.\n\nIn summary, for a contractor scaling rapidly, it is essential to focus on owner earnings (true cash flow after accounting for working-capital needs and capex) rather than just reported profits, as this provides a more accurate measure of economic performance and margin of safety[[owner-earnings-vs-accounting-earnings]][[owner-earnings-are-key-metric]][[owner-earnings-matter]][[subtract-capex-to-calculate-owners-earnings]][[retained-earnings-increase-equity-and-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.443403959274292,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47317203879356384,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5018876194953918,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5050800442695618,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5086698532104492,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "subtract-capex-to-calculate-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5117393732070923,
+      "citation": "[[subtract-capex-to-calculate-owners-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5144848823547363,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5236896872520447,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-per-share-results-not-just-total-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5385702252388,
+      "citation": "[[focus-on-per-share-results-not-just-total-earnings]]",
+      "source_note": "[[berkshire-letter-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "3-what-is-a-balance-sheet-and-margin-of-safety",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[3-what-is-a-balance-sheet-and-margin-of-safety#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

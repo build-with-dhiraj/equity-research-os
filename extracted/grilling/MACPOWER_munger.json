@@ -1,0 +1,98 @@
+{
+  "question": "Munger inversion test: What kills a capital goods manufacturing business with moderate competitive differentiation? How do I think about moat durability for an industrial equipment maker without a monopoly position - should I invert first and list ways it loses its competitive edge?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To apply Munger's inversion test to a capital goods manufacturing business with only moderate competitive differentiation, you should first list the ways it could lose its competitive edge. Munger and Buffett emphasize that even strong businesses can lose their advantage due to technological change, competition, or commoditization. Specifically, \"Even dominant businesses with strong moats can lose their advantage due to technological change or competition, making it very difficult to sustain high returns over time\" [[moats-are-hard-to-maintain]]. Businesses that lack a durable competitive advantage are especially vulnerable: \"that company did not have it had great workers it had perfectly sound equipment... but it did not have any durable competitive advantage and eventually it disappeared\" [[invest-in-durable-competitive-advantage]].\n\nMoats are constantly under threat, and \"a position that looks impregnable... just shows how tough capitalism is\" [[moats-are-constantly-under-threat]]. Technological change and competition can erode even strong competitive advantages [[recognize-the-limits-of-moats]]. In highly competitive or commoditized industries, even a strong market position does not guarantee investment success [[do-not-be-charmed-by-moats-alone]].\n\nTherefore, when thinking about moat durability for an industrial equipment maker without a monopoly position, you should invert and ask:\n- How could technological change or new entrants erode the company's advantage?\n- Could the business become commoditized, making it hard to sustain high returns?\n- Is the competitive differentiation enough to prevent rivals from taking market share?\n\nYou should prioritize businesses with truly durable competitive advantages and carefully assess the probability that these advantages will persist [[prioritize-durable-competitive-advantage]] [[seek-durable-moats]] [[invest-in-businesses-with-durable-moats]]. If the moat is only moderate, the risk of losing competitive edge is high, and the business is vulnerable to decline [[invest-in-durable-competitive-advantage]].",
+  "sources": [
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3989088833332062,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40178364515304565,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4038340151309967,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40387895703315735,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4061984717845917,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40815842151641846,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4151087701320648,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-constantly-under-threat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4273297190666199,
+      "citation": "[[moats-are-constantly-under-threat]]",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4311090409755707,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4410451650619507,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    }
+  ]
+}

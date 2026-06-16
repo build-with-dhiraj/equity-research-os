@@ -1,0 +1,82 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Union Pacific"
+members: ["[[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2014-berkshire-hathaway-annual-meeting-full-version]]", "[[2014-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]", "[[2019-berkshire-hathaway-annual-meeting-full-version]]", "[[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]", "[[2021-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie-m]]", "[[berkshire-cnbc-meeting-2019]]", "[[berkshire-letter-2014]]", "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]", "[[timesaver-2019-berkshire-hathaway-annual-meeting-with-charlie-munger-and-warren]]", "[[timesaver-2022-berkshire-hathaway-annual-meeting-with-charlie-munger-warren-buff]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]", "[[warren-buffett-celebrates-50-years-of-berkshire-hathaway-march-2-2015]]", "[[warren-buffett-charlie-munger-2022-berkshire-hathaway-meeting-2022-04-30]]", "[[warren-buffett-charlie-rose-november-13-2009]]", "[[warren-buffett-on-the-presidential-election-drug-prices-brexit-may-2-2016]]", "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]", "[[adapt-to-change-and-question-assumptions]]", "[[align-incentives-and-act-on-problems-quickly]]", "[[always-maintain-large-cash-reserves]]", "[[avoid-holding-excess-cash-long-term]]", "[[avoid-overstating-intrinsic-value]]", "[[avoid-permanent-loss-of-capital]]", "[[be-patient-and-wait-for-favorable-odds]]", "[[be-willing-to-walk-away-from-bad-deals]]", "[[beware-predicting-industry-winners]]", "[[biggest-risk-is-wrong-management]]", "[[continuous-learning-and-adaptation]]", "[[disciplined-capital-allocation-and-share-repurchase]]", "[[diversification-as-default]]", "[[do-not-follow-the-crowd]]", "[[do-your-own-analysis]]", "[[ensure-equal-information-in-share-repurchases]]", "[[focus-on-intrinsic-value-not-market-noise]]", "[[focus-on-high-batting-average-not-catching-every-opportunity]]", "[[focus-on-intrinsic-value-in-buybacks]]", "[[focus-on-long-term-business-value]]", "[[focus-on-long-term-intrinsic-value]]", "[[focus-on-moats-and-quality-management]]", "[[focus-on-operating-earnings-not-gaap-distortions]]", "[[focus-on-durable-competitive-advantage]]", "[[focus-on-quality-businesses-not-cigar-butts]]", "[[maintain-reputation-and-trust-with-business-owners]]", "[[humility-in-forecasting]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[ignore-macroeconomic-predictions-and-focus-on-businesses]]", "[[ignore-short-term-earnings-fluctuations]]", "[[invest-in-essential-and-durable-businesses]]", "[[invest-with-rationality-and-equanimity]]", "[[keep-investment-costs-low]]", "[[keep-promises-to-acquired-owners]]", "[[learn-from-mistakes-and-remove-ignorance]]", "[[long-term-investment-horizon]]", "[[maintain-large-cash-reserves]]", "[[margin-of-safety-essential-in-utility-and-investment-decisions]]", "[[only-buy-back-shares-below-intrinsic-value]]", "[[only-repurchase-shares-when-value-exceeds-price]]", "[[only-repurchase-shares-when-value-justifies]]", "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]", "[[reasonable-returns-are-acceptable-in-essential-industries]]", "[[repurchase-only-below-intrinsic-value]]", "[[repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders]]", "[[repurchase-shares-only-below-intrinsic-value]]", "[[seek-businesses-with-wide-moats]]", "[[temperament-over-complaint]]"]
+---
+
+# Union Pacific
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2014-berkshire-hathaway-annual-meeting-full-version]]
+- [[2014-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]
+- [[2019-berkshire-hathaway-annual-meeting-full-version]]
+- [[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]
+- [[2021-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie-m]]
+- [[berkshire-cnbc-meeting-2019]]
+- [[berkshire-letter-2014]]
+- [[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]
+- [[timesaver-2019-berkshire-hathaway-annual-meeting-with-charlie-munger-and-warren]]
+- [[timesaver-2022-berkshire-hathaway-annual-meeting-with-charlie-munger-warren-buff]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]
+- [[warren-buffett-celebrates-50-years-of-berkshire-hathaway-march-2-2015]]
+- [[warren-buffett-charlie-munger-2022-berkshire-hathaway-meeting-2022-04-30]]
+- [[warren-buffett-charlie-rose-november-13-2009]]
+- [[warren-buffett-on-the-presidential-election-drug-prices-brexit-may-2-2016]]
+- [[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]
+
+## Principles distilled from these case-studies
+
+- [[adapt-to-change-and-question-assumptions]]
+- [[align-incentives-and-act-on-problems-quickly]]
+- [[always-maintain-large-cash-reserves]]
+- [[avoid-holding-excess-cash-long-term]]
+- [[avoid-overstating-intrinsic-value]]
+- [[avoid-permanent-loss-of-capital]]
+- [[be-patient-and-wait-for-favorable-odds]]
+- [[be-willing-to-walk-away-from-bad-deals]]
+- [[beware-predicting-industry-winners]]
+- [[biggest-risk-is-wrong-management]]
+- [[continuous-learning-and-adaptation]]
+- [[disciplined-capital-allocation-and-share-repurchase]]
+- [[diversification-as-default]]
+- [[do-not-follow-the-crowd]]
+- [[do-your-own-analysis]]
+- [[ensure-equal-information-in-share-repurchases]]
+- [[focus-on-intrinsic-value-not-market-noise]]
+- [[focus-on-high-batting-average-not-catching-every-opportunity]]
+- [[focus-on-intrinsic-value-in-buybacks]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-long-term-intrinsic-value]]
+- [[focus-on-moats-and-quality-management]]
+- [[focus-on-operating-earnings-not-gaap-distortions]]
+- [[focus-on-durable-competitive-advantage]]
+- [[focus-on-quality-businesses-not-cigar-butts]]
+- [[maintain-reputation-and-trust-with-business-owners]]
+- [[humility-in-forecasting]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[ignore-macroeconomic-predictions-and-focus-on-businesses]]
+- [[ignore-short-term-earnings-fluctuations]]
+- [[invest-in-essential-and-durable-businesses]]
+- [[invest-with-rationality-and-equanimity]]
+- [[keep-investment-costs-low]]
+- [[keep-promises-to-acquired-owners]]
+- [[learn-from-mistakes-and-remove-ignorance]]
+- [[long-term-investment-horizon]]
+- [[maintain-large-cash-reserves]]
+- [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+- [[only-buy-back-shares-below-intrinsic-value]]
+- [[only-repurchase-shares-when-value-exceeds-price]]
+- [[only-repurchase-shares-when-value-justifies]]
+- [[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]
+- [[reasonable-returns-are-acceptable-in-essential-industries]]
+- [[repurchase-only-below-intrinsic-value]]
+- [[repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders]]
+- [[repurchase-shares-only-below-intrinsic-value]]
+- [[seek-businesses-with-wide-moats]]
+- [[temperament-over-complaint]]

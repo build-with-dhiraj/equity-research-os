@@ -1,0 +1,611 @@
+{
+  "dashboard_ticker_count": 68,
+  "per_writer": [
+    {
+      "writer": "Gaurav Agrawal",
+      "n_picks": 20,
+      "n_on_dashboard": 0,
+      "n_new": 20
+    },
+    {
+      "writer": "Ankit Kanodia",
+      "n_picks": 29,
+      "n_on_dashboard": 1,
+      "n_new": 28
+    },
+    {
+      "writer": "Mannsher Gill",
+      "n_picks": 11,
+      "n_on_dashboard": 1,
+      "n_new": 9
+    }
+  ],
+  "new_candidates": [
+    {
+      "company": "Jindal Drilling & Industries",
+      "ticker": "JINDRILL",
+      "writers": [
+        "Ankit Kanodia",
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Under-followed offshore drilling / oilfield-services play that bought high-value rigs for cents on the dollar in the downturn; set up for resilience and high ROE on a tight day-rate cycle. CROSS-WRITER (2 writers)."
+    },
+    {
+      "company": "Venus Remedies",
+      "ticker": "VENUSREM",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Pharma turnaround bought ~Rs450 (~600cr mcap) on reasonable numbers with free optionality; went net-cash, margins >20%, ~2.5x in under a year. Top conviction (3 posts)."
+    },
+    {
+      "company": "Narayana Health (Narayana Hrudayalaya)",
+      "ticker": "NH",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Top hospital franchise flagged by valuation screen at ~30x (lower quartile of peers) at an inflection; long bed-capacity gestation aligned with a 3-yr horizon. One of their top holdings."
+    },
+    {
+      "company": "Power Finance Corporation",
+      "ticker": "PFC",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Power-financier core holding since Dec-2022 (dividend yield + power-sector-revival optionality, then growth + profitability surprise). Highest-conviction recurring idea (multiple posts), preferred over IREDA IPO."
+    },
+    {
+      "company": "REC Ltd",
+      "ticker": "RECLTD",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Twin power-financier core holding alongside PFC; superior risk-reward vs the IREDA IPO; reiterated across multiple posts = highest conviction."
+    },
+    {
+      "company": "RBZ Jewellers (best-guess, name withheld by author)",
+      "ticker": "RBZJEWEL",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "unclear",
+      "paywalled": false,
+      "thesis_oneliner": "Two-segment jewellery retailer \u2014 stable high-cash-margin core funding a calibrated high-ROI store-expansion engine \u2014 at ~6x FY28 EPS; re-rate to 20x implies >3x. Author did NOT name it; commenters guess RBZ Jewellers (UNCONFIRMED)."
+    },
+    {
+      "company": "Swan Energy",
+      "ticker": "SWANENERGY",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Preliminary 'broad first look' at a fallen LNG/FSRU + defence (Reliance Naval) momentum story after a sharp correction; flagged valuation discomfort, execution-dependent \u2014 soft, not a firm buy."
+    },
+    {
+      "company": "RACL Geartech",
+      "ticker": "RACLGEAR",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Auto-ancillary proxy: precision gear supplier embedding into next-gen mobility drivetrains/systems with strong OEM alignment in fast-growing niches \u2014 enable-the-industry multibagger template."
+    },
+    {
+      "company": "Zota Healthcare (Davaindia)",
+      "ticker": "ZOTA",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Disrupting branded pharma via Davaindia generic-retail model \u2014 WHO-GMP private-label generics 50-60% cheaper than branded; retail roll-out optionality on the base pharma business."
+    },
+    {
+      "company": "Senores Pharmaceuticals",
+      "ticker": "SENORES",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Optically-high-PE complex-generics/CDMO player (US ANDAs, dual Atlanta+Ahmedabad hubs, new API plant) shielded from US tariffs by US manufacturing; cheap on quality/growth not trailing PE."
+    },
+    {
+      "company": "PVR INOX",
+      "ticker": "PVRINOX",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Contrarian value buy of India's largest multiplex operator: cyclical content weakness + OTT-disruption fears depress valuation; latent screen-addition and recovery optionality for patient investors."
+    },
+    {
+      "company": "Star Health & Allied Insurance",
+      "ticker": "STARHEALTH",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Of the two pure-play health insurers analysed (vs Niva Bupa), Star Health offers good risk-reward off a cyclical low with loss-ratio/claims cycle expected to improve."
+    },
+    {
+      "company": "GHCL Textiles",
+      "ticker": "GHCLTEXTIL",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Demerger special-situation: forced-selling of the spun-off GHCL spinning business creates technical mispricing; positive on textile cycle at depressed valuations after headwinds."
+    },
+    {
+      "company": "Creative Graphics Solutions (likely SME/microcap)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Small-cap transition story bought into microcap weakness: stable cash-generative core funding a higher-growth segment, high optionality at a bargain price (2 posts). Not obviously NSE-listed \u2014 ticker unclear."
+    },
+    {
+      "company": "BN Holdings (reverse-merger shell)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Special-situation: assumption-driven analysis of BN Holdings' June-2025 reverse merger of promoter agri entities into the listed shell; risk-reward on the post-merger entity. Listed shell ticker not stated."
+    },
+    {
+      "company": "Domestic CCTV/surveillance player (telecom co pivoting to surveillance; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "paywalled": true,
+      "thesis_oneliner": "Import-substitution play: MeitY/MHA ban on Chinese CCTV components disrupts 95% of a $4bn market; only 2-3 listed beneficiaries; sub-1000cr-mcap co pivoting telecom\u2192surveillance. Paid deep-dive; name withheld (Prizor/Cellecor guessed, unconfirmed)."
+    },
+    {
+      "company": "Domestic import-substitution player (~Rs8-9k cr China-dominated sector; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "unclear",
+      "paywalled": true,
+      "thesis_oneliner": "Import-substitution theme in a ~Rs8-9k cr China-dominated market growing 15-18%, only two listed domestic players. One actionable idea, name reserved for paying clients \u2014 sector/ticker not disclosed."
+    },
+    {
+      "company": "IoT design house (Mysore-based; sound boxes, GT-Mini, livestock/smart-meters; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "unclear",
+      "paywalled": true,
+      "thesis_oneliner": "Listed Mysore IoT design/manufacturing house with high optionality \u2014 fintech sound boxes, vaccine cold-chain monitoring (UNICEF), animal-health, smart meters, Godrej/Philips tie-ups. Author owns it but withheld the name (paid)."
+    },
+    {
+      "company": "EPR/recycling sustainability leader (~10x FY27 PE; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "flagged",
+      "paywalled": true,
+      "thesis_oneliner": "Market-leader in EPR/sustainability-regulation verticals (likely recycling/packaging-waste) at <10x FY27 PE, ~50% below peak, re-rating + scale-up expected. Name reserved for clients (Gem Enviro guessed, unconfirmed)."
+    },
+    {
+      "company": "Old-line engineering 'XYZ Ltd' (capital-goods + 2nd segment; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "unclear",
+      "paywalled": true,
+      "thesis_oneliner": "'Perception-investing' core position: one of the oldest engineering companies (capital goods + a second segment), cheap with value-unlocking triggers buried in result-notes/AR footnotes. Deliberately anonymized 'XYZ Ltd'."
+    },
+    {
+      "company": "Capacitor-grade / dielectric film maker (capacitors, EV, solar; name withheld, PAID)",
+      "ticker": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "unclear",
+      "paywalled": true,
+      "thesis_oneliner": "Client position: maker of high-end dielectric films for capacitors, also feeding EVs and solar panels. Margin of safety + upside claimed; name withheld citing SEBI (Xpro India guessed, unconfirmed)."
+    },
+    {
+      "company": "Max India",
+      "ticker": "MAXIND",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Senior-care / health-insurance holding-co building a 'lighthouse before the ships arrive' in India's elder-care wave."
+    },
+    {
+      "company": "Medi Assist Healthcare Services",
+      "ticker": "MEDIASSIST",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "India's largest health-insurance TPA \u2014 an asset-light, sticky claims-processing toll-booth misread as a 'claim form' business."
+    },
+    {
+      "company": "Paytm (One97 Communications)",
+      "ticker": "PAYTM",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Rags-to-riches fintech that keeps reinventing post-regulatory shocks; turnaround / re-rating optionality."
+    },
+    {
+      "company": "GrafTech International (US-listed, NYSE: EAF)",
+      "ticker": "EAF",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Deep-cyclical US-listed graphite-electrode play positioned for demand-supply recovery off the cycle bottom. NOT an Indian name \u2014 outside NSE buy/hold pipeline."
+    },
+    {
+      "company": "Raymond Realty",
+      "ticker": "RAYMONDREL",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Post-demerger pure-play real-estate arm of Raymond; value to be unlocked 'beyond the demerger'."
+    },
+    {
+      "company": "Southwest Pinnacle Exploration",
+      "ticker": "SOUTHWEST",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "NSE-Emerge-to-mainboard mineral-exploration/drilling contractor gaining relevance as commodity/critical-mineral demand rises. Ticker best-guess (unverified in body)."
+    },
+    {
+      "company": "Shriram Properties",
+      "ticker": "SHRIRAMPPS",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "South-India-focused affordable/mid residential developer; trust + execution track record in a cyclical real-estate upturn."
+    },
+    {
+      "company": "DAM Capital Advisors",
+      "ticker": "DAMCAPITAL",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "High-ROE investment bank whose franchise value 'was always there, now being seen' in the capital-markets boom."
+    },
+    {
+      "company": "Landmark Cars",
+      "ticker": "LANDMARK",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Premium auto-dealership chain reaching 'escape velocity' via after-sales annuity in an unforgiving low-margin industry."
+    },
+    {
+      "company": "Mahindra Logistics",
+      "ticker": "MAHLOG",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Asset-light 3PL betting that parent Mahindra's capital-discipline DNA flows into the child as it scales."
+    },
+    {
+      "company": "Brand Concepts",
+      "ticker": "BRANDCONC",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Licensed-bags/accessories player transitioning from pure licensing to owned-brand control for margin expansion."
+    },
+    {
+      "company": "Uniparts India",
+      "ticker": "UNIPARTS",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Niche global leader in 3-point-linkage/precision parts navigating a down-cycle, tariffs and weak sentiment \u2014 good business, bad phase."
+    },
+    {
+      "company": "Purple Finance",
+      "ticker": "PURPLEFIN",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Early-stage secured-MSME lender \u2014 long structural tailwind but short operating history (screener 544191)."
+    },
+    {
+      "company": "Apollo Micro Systems",
+      "ticker": "APOLLO",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Defence-electronics microcap leveraged to the war/defence capex super-cycle. NOTE: distinct from dossiered Astra Microwave (ASTRAMICRO) \u2014 verify exact NSE code (Apollo Micro Systems)."
+    },
+    {
+      "company": "Tega Industries",
+      "ticker": "TEGA",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Critical mining-consumables compounder with recurring revenue, riding the global critical-minerals race."
+    },
+    {
+      "company": "SBFC Finance",
+      "ticker": "SBFC",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Secured-MSME / 'missing middle-class' lender with a granular book and structural credit-penetration runway."
+    },
+    {
+      "company": "Wendt (India)",
+      "ticker": "WENDT",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "High-quality, illiquid super-abrasives niche leader \u2014 'rough edges, sharp business' compounder."
+    },
+    {
+      "company": "IRIS Business Services",
+      "ticker": "IRIS",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Only listed pure-play RegTech SaaS in India (BSE; ~Rs491 Cr mcap, 22% ROE) \u2014 covered twice (deep-dive + Business Story #3) = high conviction."
+    },
+    {
+      "company": "RateGain Travel Technologies",
+      "ticker": "RATEGAIN",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Out-of-favour global travel-SaaS / distribution-tech name where the author stays bullish despite market disinterest."
+    },
+    {
+      "company": "Emerald Finance",
+      "ticker": "unclear",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Tiny ~Rs350 Cr NBFC pivoting into Early-Wage-Access; a 40-bagger off 2020 lows \u2014 micro/SME-listed, exact NSE/BSE code not in body."
+    },
+    {
+      "company": "SAMHI Hotels",
+      "ticker": "SAMHI",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Contrarian/cautious take \u2014 author is explicitly NOT bullish while the street is; a 'why am I not' deep-dive, not a buy."
+    },
+    {
+      "company": "Delhivery",
+      "ticker": "DELHIVERY",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Fundamental deep-dive on India's largest 3PL/logistics-tech platform and its path to operating leverage."
+    },
+    {
+      "company": "Aditya Infotech (CP PLUS)",
+      "ticker": "unclear",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Critical IPO post-mortem after a 50% listing pop \u2014 flags red flags behind the CP PLUS surveillance story; cautionary, not a buy (listed Aug-2025, code unconfirmed). Same surveillance import-substitution theme as Gaurav's withheld CCTV play."
+    },
+    {
+      "company": "Indian Energy Exchange (IEX)",
+      "ticker": "IEX",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Single-name view on the market-coupling regulatory overhang depressing IEX from 2021 highs \u2014 analytical, not a clean buy call."
+    },
+    {
+      "company": "Ramco Systems",
+      "ticker": "RAMCOSYS",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Turnaround watch on an enterprise-software laggard \u2014 'turnarounds seldom turn, but when they turn\u2026'; cautious framing."
+    },
+    {
+      "company": "Jaiprakash Associates",
+      "ticker": "JPASSOCIAT",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Special-situation / insolvency-resolution drama on the heavily-indebted Jaypee group \u2014 analytical and skeptical, not a clean buy."
+    },
+    {
+      "company": "Prostarm Info Systems",
+      "ticker": "PROSTARM",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Soft 'quiet wave' mention riding the BESS / energy-storage theme \u2014 concept post, not a full pitch."
+    },
+    {
+      "company": "MTNL",
+      "ticker": "MTNL",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "'The company that forgot to die' \u2014 PSU-telecom special-situation on land monetisation / govt backing, not a quality pitch."
+    },
+    {
+      "company": "CSB Bank",
+      "ticker": "CSBBANK",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Deeply undervalued banking license: 105-yr-old Kerala gold-loan bank, Fairfax-backed, transforming from regional gold lender into a pan-India full-service franchise."
+    },
+    {
+      "company": "Kronox Lab Sciences",
+      "ticker": "KRONOX",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "High-purity specialty fine-chemicals maker with a hard-to-replicate purity/quality moat across pharma, nutra, research and agrochem end-markets."
+    },
+    {
+      "company": "Edelweiss Financial Services",
+      "ticker": "EDELWEISS",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "high",
+      "paywalled": false,
+      "thesis_oneliner": "Classic holdco special-situation: post-Nuvama demerger, six more verticals lined up for IPOs \u2014 one of India's cleanest sum-of-the-parts unlocks (3 posts incl. ARCIL deep-dive) = high conviction."
+    },
+    {
+      "company": "Life Insurance Corporation of India (LIC)",
+      "ticker": "LICI",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Story-driven look at LIC's evolution from mission-led monopoly to listed insurer; narrative/setup piece rather than a hard buy call."
+    },
+    {
+      "company": "Trigyn Technologies",
+      "ticker": "TRIGYN",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Deep-value IT name: market cap below net cash + receivables, seven straight profitable years, zero debt, yet ignored by institutions."
+    },
+    {
+      "company": "Transchem",
+      "ticker": "unclear",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Watchlist net-net / asset-play: company with no ongoing operations (ex-mushroom plant) trading well below intrinsic asset value (BSE: 500422; likely NOT NSE-listed)."
+    },
+    {
+      "company": "Sanrhea Technical Textiles",
+      "ticker": "unclear",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "flagged",
+      "paywalled": false,
+      "thesis_oneliner": "Watchlist value pick: certified maker of RFL dipped fabrics and heavy industrial nylon/polyester fabrics, overlooked with solid fundamentals (BSE: 514280; likely NOT NSE-listed)."
+    },
+    {
+      "company": "GPW \u2014 Warsaw Stock Exchange",
+      "ticker": "unclear",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Polish exchange operator (dominant CEE bourse, monopoly-like infrastructure). Non-Indian (WSE: GPW) \u2014 outside the NSE buy/hold pipeline."
+    },
+    {
+      "company": "AB SA (AB Group)",
+      "ticker": "unclear",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "paywalled": false,
+      "thesis_oneliner": "Polish IT/consumer-electronics distributor at ~23% discount to NCAV. Non-Indian (WSE: ABE) \u2014 outside the NSE buy/hold pipeline."
+    }
+  ],
+  "already_covered": [
+    "RADIANTCMS \u2014 Radiant Cash Management Services: Ankit Kanodia's HIGH-conviction pick (own deep-dive + Spring-Loading theme) is already dossiered on the Action Dashboard (RADIANTCMS.md).",
+    "UJJIVANSFB \u2014 Ujjivan: Mannsher Gill pitched 'Ujjivan Financial Services' (the holdco, BSE 539874) as a 2022 merger-arb; that holdco has since merged into Ujjivan Small Finance Bank and delisted. The underlying franchise IS dossiered as UJJIVANSFB (Ujjivan Small Finance Bank), so treated as already-covered and excluded from new candidates (the arb vehicle no longer trades)."
+  ],
+  "overlap_notes": "CROSS-WRITER convergence (highest signal within this batch): JINDRILL (Jindal Drilling & Industries) is independently pitched by BOTH Ankit Kanodia and Mannsher Gill \u2014 the only same-name overlap across the three writers, and a strong dual-conviction signal. THEMATIC (not same-name) overlap: the Chinese-CCTV import-substitution / surveillance theme appears twice \u2014 Gaurav's withheld PAID 'CCTV/surveillance' play and Ankit's Aditya Infotech / CP PLUS (cautionary) \u2014 different vehicles, same regulatory tailwind; worth treating the theme as a flagged cluster. Gaurav also has a SECOND withheld import-substitution paid idea (Rs8-9k cr China-dominated sector), reinforcing that import-substitution is his recurring paid angle. ALREADY-ON-DASHBOARD overlap is thin: only 2 of 60 distinct picks (RADIANTCMS already dossiered; Ujjivan covered via UJJIVANSFB) \u2014 meaning ~58 genuinely new names, so these three writers add very little duplication and a lot of fresh surface area. AMBIGUITY GUARDS resolved: Ankit's 'APOLLO' = Apollo Micro Systems is NOT the dossiered ASTRAMICRO (Astra Microwave) \u2014 distinct defence-electronics names, verify the exact NSE code before any action. NON-INDIAN names to exclude from the NSE pipeline: GrafTech (EAF, US), GPW and AB SA (both Polish/WSE). PAYWALLED ideas (5, all Gaurav, names withheld): CCTV/surveillance play, Rs8-9k cr import-substitution play, Mysore IoT design house, EPR/recycling leader, capacitor/dielectric-film maker \u2014 cannot be actioned without the paid report or independent name confirmation. UNCONFIRMED-TICKER names needing verification before any buy: RBZJEWEL (author didn't name it), Creative Graphics (likely SME), BN Holdings shell, Emerald Finance, Aditya Infotech/CP PLUS, Southwest Pinnacle (SOUTHWEST best-guess), Transchem & Sanrhea (BSE-only microcaps, likely not NSE). NOTE: I could not cross-reference against the Tambades' (Vaibhav & Gaurav Tambade) pick list \u2014 it was not provided in this task input \u2014 so the requested 'writers AND Tambades converge' highest-signal check could not be computed here; flag for a follow-up pass once the Tambade inventory is supplied."
+}

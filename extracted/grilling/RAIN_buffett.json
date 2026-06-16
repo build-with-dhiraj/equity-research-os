@@ -1,0 +1,98 @@
+{
+  "question": "Buffett owner-earnings for commodity cyclical businesses: how to think about normalized earnings, through-cycle quality, and whether leverage destroys the margin of safety in a turnaround",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating commodity cyclical businesses, Warren Buffett emphasizes focusing on normalized earning power and owner earnings rather than short-term accounting fluctuations or GAAP net income. Normalized earnings should reflect the sustainable, through-cycle earning power of the business, not just peak or trough results. Buffett and Munger specifically highlight the importance of increases in normalized per-share earning power as the key metric for intrinsic value, urging investors to look past quarterly or annual volatility and accounting noise [[focus-on-intrinsic-value-not-accounting-noise]] [[focus-on-operating-earnings-not-quarterly-fluctuations]].\n\nOwner earnings\u2014defined as reported earnings plus non-cash charges minus capital expenditures required to maintain the business's competitive position\u2014provide a better approximation of true economic earnings than GAAP figures alone. This approach is especially relevant when evaluating businesses with volatile earnings, such as commodity cyclicals, because it helps investors assess the real cash-generating ability of the business across the cycle [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-focus]].\n\nRegarding quality and margin of safety, Buffett stresses the importance of understanding the business thoroughly\u2014staying within your circle of competence\u2014before sizing a position. This is particularly crucial for cyclical and turnaround situations, where leverage can amplify risks. Excessive leverage in a turnaround or cyclical business can destroy the margin of safety, as it increases the risk of permanent capital loss during downturns [[circle-of-competence-stay-inside]].\n\nIn summary:\n- Focus on normalized, through-cycle owner earnings, not just reported profits or short-term results [[focus-on-intrinsic-value-not-accounting-noise]] [[owner-earnings-focus]].\n- Use owner earnings to approximate true economic value, adjusting for required maintenance capital expenditures [[owner-earnings-vs-accounting-earnings]].\n- Be cautious with leverage in cyclical turnarounds, as it can erode the margin of safety.\n- Only invest if you truly understand the business and its risks [[circle-of-competence-stay-inside]].\n\nThe retrieved notes do not provide a specific formula for normalization in commodity cyclicals, but they do establish the principles above.",
+  "sources": [
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.369376003742218,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3876540958881378,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.38832196593284607,
+      "citation": "[[focus-on-operating-earnings-not-accounting-noise]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.38957566022872925,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3915570080280304,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.39363324642181396,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3992181122303009,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-quarterly-fluctuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4013533592224121,
+      "citation": "[[focus-on-operating-earnings-not-quarterly-fluctuations]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4050493538379669,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-deceptive-accounting-changes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4057183861732483,
+      "citation": "[[beware-deceptive-accounting-changes]]",
+      "source_note": "[[warren-buffett-on-the-problems-with-american-healthcare-february-26-2018]]",
+      "resolves": true
+    }
+  ]
+}

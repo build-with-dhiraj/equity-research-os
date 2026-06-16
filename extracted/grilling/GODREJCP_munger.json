@@ -1,0 +1,98 @@
+{
+  "question": "Godrej Consumer Products has ~48% market share in household insecticides, a dominant soap brand, and hair colour leadership in India. Is paying a premium (PE 50-55x) for a strong consumer franchise with durable brand moats but moderate ROCE of 17% justified? How does Munger think about paying up for quality consumer brands?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger and Warren Buffett consistently emphasize the value of investing in companies with strong, enduring brands and durable competitive advantages\u2014what they call \"moats.\" They cite examples like Gillette and Coca-Cola as brands with such lasting consumer loyalty and dominance that their advantages can persist for decades, making them highly attractive investments[[durable-competitive-advantage]][[invest-in-strong-brands-with-moats]][[seek-businesses-with-sticky-products-and-wide-moats]][[seek-durable-moats]].\n\nHowever, Munger also cautions that a strong moat or market position alone does not guarantee investment success if the underlying business is highly competitive or vulnerable[[do-not-be-charmed-by-moats-alone]]. He points out that even with a dominant position, the economics of the business (such as returns on capital and the competitive landscape) must be sound.\n\nOn the question of \"paying up\" for quality, Munger and Buffett have historically been willing to pay higher multiples for exceptional businesses with durable moats and strong brands, recognizing that such companies can compound value over long periods. For example, Munger notes the enduring power of brands like Coca-Cola and Gillette, suggesting that the premium can be justified if the moat is truly durable and the business can withstand competition for decades[[durable-competitive-advantage]][[invest-in-strong-brands-with-moats]][[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121#^ts-15]].\n\nThat said, they also stress the importance of underlying business quality, including returns on capital. A moderate ROCE (like 17%) is not dismissed outright, but the justification for a high price/earnings multiple (PE 50-55x) would depend on the confidence that the brand's moat will persist, allowing for sustained growth and pricing power. If the moat is durable and the business can maintain or improve its economics, paying a premium may be warranted. If not, the premium may not be justified[[do-not-be-charmed-by-moats-alone]].\n\nIn summary: Munger believes paying a premium for a strong consumer franchise with a durable brand moat can be justified, but only if the moat is truly enduring and the business economics are robust enough to support long-term compounding. A strong brand alone is not enough if the business remains highly competitive or vulnerable[[durable-competitive-advantage]][[invest-in-strong-brands-with-moats]][[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.52567458152771,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5496554970741272,
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5506188273429871,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5586601495742798,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5648965239524841,
+      "citation": "[[durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-3]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.567539393901825,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5789160132408142,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5859304070472717,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5964767932891846,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.6007068157196045,
+      "citation": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

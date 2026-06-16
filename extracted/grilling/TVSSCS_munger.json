@@ -1,0 +1,98 @@
+{
+  "question": "For a low-margin 3PL logistics turnaround business with thin returns on capital, high lease-heavy debt, and first-year profitability after losses: what does Munger say about investing in commodity-like businesses with no pricing power, and how should inversion be applied to avoid value traps in capital-intensive low-moat companies?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger cautions against investing in commodity-like businesses with no pricing power, especially those that are capital-intensive and have thin returns on capital. He emphasizes the importance of investing in businesses with durable competitive advantages, or \"moats,\" that protect them from competition [[invest-in-businesses-with-durable-moats]]. Investing in mediocre businesses just because they are cheap\u2014so-called \"cigar butts\"\u2014is inferior to investing in high-quality businesses with enduring advantages [[focus-on-quality-businesses-not-cigar-butts]]. A low price-to-book ratio, often seen in capital-intensive, low-moat businesses, is more likely to indicate a poor business with low returns on equity rather than a bargain [[low-price-to-book-can-indicate-poor-business]].\n\nTo avoid value traps in such companies, Munger advocates for the use of inversion: focus on what to avoid\u2014namely, businesses without pricing power, with high capital requirements, and without the ability to sustain high returns on capital [[focus-on-sustained-high-return-on-capital]]. Always demand a margin of safety by buying well below intrinsic value, and only invest when you can clearly estimate that intrinsic value [[focus-on-intrinsic-value-and-margin-of-safety]] [[demand-margin-of-safety]]. Additionally, maintaining a robust cash buffer is crucial to survive setbacks and avoid being forced to sell at inopportune times [[prepare-for-disaster-with-cash-and-clarity]].\n\nIn summary, Munger's wisdom suggests being highly skeptical of low-margin, capital-intensive, low-moat businesses, and using inversion to actively avoid them as value traps, focusing instead on quality, durable moats, and a clear margin of safety [[invest-in-businesses-with-durable-moats]] [[focus-on-quality-businesses-not-cigar-butts]] [[low-price-to-book-can-indicate-poor-business]] [[focus-on-sustained-high-return-on-capital]] [[focus-on-intrinsic-value-and-margin-of-safety]] [[demand-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4004065692424774,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-efficient-business-operations",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44804009795188904,
+      "citation": "[[seek-efficient-business-operations]]",
+      "source_note": "[[timesaver-edit-2003-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]",
+      "resolves": true
+    },
+    {
+      "slug": "prepare-for-disaster-with-cash-and-clarity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4563654363155365,
+      "citation": "[[prepare-for-disaster-with-cash-and-clarity]]",
+      "source_note": "[[charlie-munger-if-you-re-over-40-you-need-to-do-these-3-things-right-now]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4642689824104309,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-sustained-high-return-on-capital",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46748313307762146,
+      "citation": "[[focus-on-sustained-high-return-on-capital]]",
+      "source_note": "[[if-you-invested-like-charlie-munger-in-2003-this-would-have-happened]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46935415267944336,
+      "citation": "[[focus-on-intrinsic-value-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-on-the-art-of-successful-investment-building-wealth]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-not-cigar-butts",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4722239673137665,
+      "citation": "[[focus-on-quality-businesses-not-cigar-butts]]",
+      "source_note": "[[charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-uncrowded-investment-spaces",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4825383126735687,
+      "citation": "[[seek-uncrowded-investment-spaces]]",
+      "source_note": "[[timesaver-edit-daily-journal-annual-meeting-2018-full-meeting-q-a-with-charlie-m]]",
+      "resolves": true
+    },
+    {
+      "slug": "low-price-to-book-can-indicate-poor-business",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[low-price-to-book-can-indicate-poor-business]]",
+      "source_note": "[[warren-buffett-charlie-munger-book-value-is-not-a-factor-to-consider]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48271530866622925,
+      "citation": "[[demand-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}

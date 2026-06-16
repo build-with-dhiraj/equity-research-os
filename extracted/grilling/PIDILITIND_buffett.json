@@ -1,0 +1,98 @@
+{
+  "question": "When should you NOT buy a wonderful business at a high price? What is the danger of overpaying for quality franchises with monopoly-like positions? How does price relate to intrinsic value for consumer businesses?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "You should NOT buy a wonderful business at a high price when the price significantly exceeds its intrinsic value. Overpaying\u2014even for quality franchises with monopoly-like positions\u2014reduces your expected investment return, as \"the price you pay for a business relative to its intrinsic value determines your investment return; overpaying reduces your expected yield\" [[price-paid-determines-return]]. The danger is that \"no matter how wonderful a business it is... there always is a risk that you will pay a price where it will take a few years for the business to catch up with the stock\u2014that the stock can get ahead of the business\" [[price-matters-even-for-wonderful-businesses]]. This means you may face poor outcomes or prolonged periods of underperformance if you pay too much, as \"you can always pay too much for anything\" [[quality-vs-price-overpaying-risk]], and \"the business does not earn more just because you pay more for it\" [[price-paid-does-not-increase-earnings]].\n\nFor consumer businesses, price must be considered relative to intrinsic value: \"Price is what you pay; value is what you get. Margin of safety exists when market price sits below conservatively estimated intrinsic value\" [[intrinsic-value-discount-to-value]]. Even with durable, high-quality businesses, it is better to buy at a fair price rather than overpay, as \"time is the friend of the wonderful business\" [[focus-on-quality-over-cheapness]], but only if you do not pay too much upfront. Overpaying for acquisitions or investments can have lasting negative consequences, as \"if we pay the wrong price we live with them forever\" [[do-not-overpay-for-acquisitions]].",
+  "sources": [
+    {
+      "slug": "hold-great-businesses-long-term",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.36804819107055664,
+      "citation": "[[hold-great-businesses-long-term]]",
+      "source_note": "[[warren-buffett-lecture-university-of-north-carolina-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5104721188545227,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "price-paid-determines-return",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46633046865463257,
+      "citation": "[[price-paid-determines-return]]",
+      "source_note": "[[2-value-a-small-business-like-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-overpay-for-acquisitions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4168955683708191,
+      "citation": "[[do-not-overpay-for-acquisitions]]",
+      "source_note": "[[warren-buffett-on-his-prostate-cancer-october-24-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-quality-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4258313477039337,
+      "citation": "[[prefer-quality-businesses-at-fair-prices]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-their-friendship-may-2-2016]]",
+      "resolves": true
+    },
+    {
+      "slug": "price-matters-even-for-wonderful-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4287979006767273,
+      "citation": "[[price-matters-even-for-wonderful-businesses]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price-overpaying-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43634891510009766,
+      "citation": "[[quality-vs-price-overpaying-risk]]",
+      "source_note": "[[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-over-cheapness",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43746066093444824,
+      "citation": "[[focus-on-quality-over-cheapness]]",
+      "source_note": "[[warren-buffett-lecture-university-of-georgia-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "price-paid-does-not-increase-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44626131653785706,
+      "citation": "[[price-paid-does-not-increase-earnings]]",
+      "source_note": "[[warren-buffett-we-paid-too-much-for-kraft-feb-25-2019]]",
+      "resolves": true
+    }
+  ]
+}

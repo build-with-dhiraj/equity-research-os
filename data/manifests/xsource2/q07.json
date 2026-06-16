@@ -1,0 +1,116 @@
+{
+  "question": "How do owner earnings and disciplined capital allocation together determine a business's intrinsic value?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Owner earnings and disciplined capital allocation are both essential in determining a business's intrinsic value according to Buffett and Munger.\n\nOwner earnings represent the true cash flow available to shareholders, calculated as reported earnings plus non-cash charges (like depreciation and amortization), minus the average annual capital expenditure required to maintain the business's competitive position. This measure is preferred over accounting profits because it reflects the actual cash that can be taken out of the business by its owners, not just what is reported on financial statements[[owner-earnings]][[owner-earnings-matter-more-than-reported-earnings]][[owner-earnings-are-key-metric]][[owner-earnings-matter]][[owner-earnings-versus-reported-accounting-earnings]].\n\nIntrinsic value is defined as the discounted present value of all future cash that can be taken out of a business over its remaining life. The calculation of intrinsic value relies directly on projections of owner earnings, not on accounting profits or book value[[intrinsic-value]][[intrinsic-value-as-discounted-cash-flows]][[focus-on-owners-earnings]].\n\nDisciplined capital allocation is the process by which management decides how to deploy the owner earnings\u2014whether to reinvest in the business, acquire other businesses, pay down debt, buy back shares, or pay dividends. Superior capital allocation ensures that each dollar of owner earnings is put to its most productive use, maximizing long-term shareholder value. Poor capital allocation can destroy value even in businesses with strong owner earnings[[capital-allocation]][[owner-earnings]].\n\nIn summary, owner earnings provide the cash flow base for estimating intrinsic value, while disciplined capital allocation determines how effectively those earnings are used to grow or preserve that value over time. The two are inseparable: intrinsic value is the present value of future owner earnings, and capital allocation decisions determine how large and durable those future owner earnings will be[[owner-earnings]][[capital-allocation]][[intrinsic-value]].",
+  "sources": [
+    {
+      "slug": "owner-earnings",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.45923861861228943,
+      "citation": "[[owner-earnings]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35369163751602173,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3692580461502075,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-over-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.452386736869812,
+      "citation": "[[intrinsic-value-over-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-versus-reported-accounting-earnings",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3807217478752136,
+      "citation": "[[owner-earnings-versus-reported-accounting-earnings]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41824105381965637,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-and-disciplined-capital-allocation-compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[insurance-float-and-disciplined-capital-allocation-compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42029210925102234,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[intrinsic-value]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-as-discounted-cash-flows",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4210781157016754,
+      "citation": "[[intrinsic-value-as-discounted-cash-flows]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.423282265663147,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    }
+  ]
+}

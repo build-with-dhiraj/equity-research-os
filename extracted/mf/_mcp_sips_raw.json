@@ -1,0 +1,184 @@
+{
+  "mf_sips": [
+    {
+      "name": "JioBlackRock Flexi Cap Fund Direct Growth",
+      "active_sips": [
+        {
+          "fund_id": "1053041",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "DSP Healthcare Fund Direct Growth",
+      "active_sips": [
+        {
+          "fund_id": "1002428",
+          "amount": 2500
+        }
+      ]
+    },
+    {
+      "name": "Edelweiss Greater China (folio 91045555654)",
+      "active_sips": [
+        {
+          "fund_id": "5470",
+          "amount": 2500
+        }
+      ]
+    },
+    {
+      "name": "Edelweiss US Technology",
+      "active_sips": [
+        {
+          "fund_id": "1005498",
+          "amount": 3000
+        }
+      ]
+    },
+    {
+      "name": "Franklin US Opportunities",
+      "active_sips": [
+        {
+          "fund_id": "5481",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "Kotak Global Innovation (folio 18847148)",
+      "active_sips": [
+        {
+          "fund_id": "1039583",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "JioBlackRock Smallcap 250 Index",
+      "active_sips": [
+        {
+          "fund_id": "1052440",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "Kotak Global Innovation (folio 17247108)",
+      "active_sips": [
+        {
+          "fund_id": "1039583",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "name": "ICICI Transport & Logistics",
+      "active_sips": [
+        {
+          "fund_id": "1042072",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "HSBC Value Fund",
+      "active_sips": [
+        {
+          "fund_id": "3647",
+          "amount": 2500
+        }
+      ]
+    },
+    {
+      "name": "Quant Small Cap",
+      "active_sips": [
+        {
+          "fund_id": "611",
+          "amount": 2500
+        }
+      ]
+    },
+    {
+      "name": "SBI Healthcare",
+      "active_sips": [
+        {
+          "fund_id": "3446",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "name": "Edelweiss Greater China (folio 91039881833)",
+      "active_sips": [
+        {
+          "fund_id": "5470",
+          "amount": 5000
+        }
+      ]
+    },
+    {
+      "name": "Invesco PSU",
+      "active_sips": [
+        {
+          "fund_id": "3361",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "SBI PSU",
+      "active_sips": [
+        {
+          "fund_id": "3465",
+          "amount": 2500
+        }
+      ]
+    },
+    {
+      "name": "PGIM Global Equity Opportunities",
+      "active_sips": [
+        {
+          "fund_id": "5439",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "PGIM Emerging Markets",
+      "active_sips": [
+        {
+          "fund_id": "5432",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "name": "HSBC Asia Pacific Ex-Japan",
+      "active_sips": [
+        {
+          "fund_id": "5485",
+          "amount": 4000
+        }
+      ]
+    },
+    {
+      "name": "ICICI Bharat 22 FOF",
+      "active_sips": [
+        {
+          "fund_id": "5380",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "name": "ICICI PHD Healthcare",
+      "active_sips": [
+        {
+          "fund_id": "21388",
+          "amount": 2000
+        }
+      ]
+    }
+  ]
+}

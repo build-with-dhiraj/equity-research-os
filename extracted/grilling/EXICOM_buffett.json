@@ -1,0 +1,98 @@
+{
+  "question": "Buffett: when evaluating a turnaround acquisition play with negative owner earnings and high debt, how do I determine whether the underlying business has sufficient quality-of-earnings and margin-of-safety to hold through the losses?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating a turnaround acquisition with negative owner earnings and high debt, Buffett would focus on several key principles:\n\n1. **Owner Earnings Over Reported Profits:** Assess the business's ability to generate owner earnings\u2014defined as reported earnings plus non-cash charges minus capital required to maintain its competitive position\u2014rather than relying solely on GAAP profits. This gives a truer picture of economic reality and quality-of-earnings [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-focus]].\n\n2. **Margin of Safety:** Insist on a significant margin of safety by purchasing at a price well below intrinsic value. The purchase price should be so attractive that even if the turnaround is only moderately successful, the outcome is still satisfactory [[margin-of-safety-through-purchase-price]] [[maintain-margin-of-safety]] [[demand-a-margin-of-safety]] [[margin-of-safety-through-undervaluation]].\n\n3. **Balance Sheet Strength:** Consider whether the business can increase equity and reduce risk by retaining earnings and paying down debt, which enhances the margin of safety [[retained-earnings-increase-equity-and-margin-of-safety]].\n\n4. **Return on Tangible Assets:** Evaluate the underlying business by its return on tangible assets, not just accounting figures like goodwill. This helps determine if the core business is fundamentally sound and capable of generating real returns [[evaluate-businesses-by-return-on-tangible-assets]].\n\n5. **Management Quality:** Judge management by their capital allocation skills and alignment with shareholders, as effective management is crucial in turnarounds with high debt and negative earnings [[judge-management-by-capital-allocation-and-owner-alignment]].\n\n6. **Continuous Review:** Regularly conduct post-mortems on investment decisions to learn from mistakes and refine your judgment, especially in complex turnaround situations [[conduct-post-mortems-on-investment-decisions]].\n\nIn summary, determine quality-of-earnings and margin-of-safety by focusing on owner earnings, buying at a deep discount to intrinsic value, ensuring the business can strengthen its balance sheet, prioritizing return on tangible assets, and assessing management\u2019s track record and alignment [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-focus]] [[margin-of-safety-through-purchase-price]] [[maintain-margin-of-safety]] [[retained-earnings-increase-equity-and-margin-of-safety]] [[evaluate-businesses-by-return-on-tangible-assets]] [[judge-management-by-capital-allocation-and-owner-alignment]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43587589263916016,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-purchase-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43786555528640747,
+      "citation": "[[margin-of-safety-through-purchase-price]]",
+      "source_note": "[[buffett-partnership-letter-1963]]",
+      "resolves": true
+    },
+    {
+      "slug": "conduct-post-mortems-on-investment-decisions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4441891014575958,
+      "citation": "[[conduct-post-mortems-on-investment-decisions]]",
+      "source_note": "[[1998-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4503971338272095,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45204296708106995,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-alignment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4559452533721924,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-alignment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4561423063278198,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4574264585971832,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45789483189582825,
+      "citation": "[[margin-of-safety-through-undervaluation]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-businesses-by-return-on-tangible-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4666130542755127,
+      "citation": "[[evaluate-businesses-by-return-on-tangible-assets]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    }
+  ]
+}

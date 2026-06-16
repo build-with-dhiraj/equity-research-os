@@ -1,0 +1,86 @@
+{
+  "reverse": [
+    {
+      "company": "Quality Power Electrical Equipments",
+      "current_price": 1072.0,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0.1294,
+      "implied_rev_growth_pct": 60.0,
+      "demonstrated_3y_rev_cagr_pct": 55.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_12pct_base": 153.5,
+      "upside_12pct_pct": -85.7,
+      "notes": "Reverse-DCF: Ke=13.0% (beta1.10), WACC=12.9%, terminal4.5%, 5y proj, FY26 EBITDA margin 18.6% held flat. Net debt Rs21cr (borrow40-inv19), shares7.74cr. Capex~5.5% sales, NWC~17% sales (ESTIMATED). Implied flat rev growth 60.0% vs reported 3Y CAGR 55%. BUT reported CAGR is acquisition-distorted (FY26 sales jumped 337->947 on Mehru consolidation); organic FY23-25 CAGR only ~15%. vs ~15% organic the implied 60.0% is ratio~4.0x = clearly Demanding-to-Heroic. P/E 68 corroborates rich expectations. ratio-vs-reported=1.09. upper bound +60% (model VPS still < price at cap)",
+      "sources": [
+        "https://www.screener.in/company/QPOWER/consolidated/"
+      ]
+    },
+    {
+      "company": "Himadri Speciality Chemical",
+      "current_price": 685.0,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0.1267,
+      "implied_rev_growth_pct": 60.0,
+      "demonstrated_3y_rev_cagr_pct": 4.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_12pct_base": 150.4,
+      "upside_12pct_pct": -78.0,
+      "notes": "Reverse-DCF: Ke=13.0% (beta1.10), WACC=12.7%, terminal4.5%, 5y proj, FY26 EBITDA margin 20.6% held flat. NET CASH Rs290cr (cash/inv 1060 > borrow 770), shares~50cr (FV Re1). Capex-intensive: FY26 capex Rs963cr (battery-materials/Mahistikry); steady-state capex modeled 6% sales, NWC 16% sales (ESTIMATED, normalized down from spike). Implied flat rev growth 60.0% vs demonstrated 3Y sales CAGR only 4% (5Y 23%). ratio-vs-3Y=15.0x. Margin expansion (10%->21% over 4y) + PAT CAGR 47% drove the re-rating, not revenue; revenue near-flat. Market pricing strong future volume growth from new capacity. P/E46. upper bound +60% (model VPS still < price at cap)",
+      "sources": [
+        "https://www.screener.in/company/HSCL/consolidated/"
+      ]
+    },
+    {
+      "company": "Atlanta Electricals",
+      "current_price": 2044.0,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0.1267,
+      "implied_rev_growth_pct": 60.0,
+      "demonstrated_3y_rev_cagr_pct": 29.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_12pct_base": 346.2,
+      "upside_12pct_pct": -83.1,
+      "notes": "Reverse-DCF: Ke=13.0% (beta1.10), WACC=12.7%, terminal4.5%, 5y proj, FY26 EBITDA margin 18.7% held flat. NET CASH Rs144cr (inv196>borrow52, debt-free post-IPO), shares7.69cr. Capex~6% sales, NWC~14% sales (ESTIMATED). Implied flat rev growth 60.0% vs demonstrated 3Y CAGR 29%. ratio=2.07x. OVERHANG: recently listed (Sep-2025), promoter ~87% => SEBI MPS forces dilution to 75% (supply overhang); P/E72, P/B16.6 very rich. upper bound +60% (model VPS still < price at cap)",
+      "sources": [
+        "https://www.screener.in/company/ATLANTAELE/"
+      ]
+    },
+    {
+      "company": "Northern Arc Capital",
+      "current_price": 297.0,
+      "discount_rate_ke": 0.1323,
+      "wacc": 0,
+      "implied_rev_growth_pct": 22.5,
+      "demonstrated_3y_rev_cagr_pct": 14.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.5,
+      "fair_value_12pct_base": 0,
+      "upside_12pct_pct": 0,
+      "notes": "JUSTIFIED-P/B (Gordon bank model, NOT DCF). Ke=13.2% (beta~1.15 for NBFC, NOTED assumption). ROE FY26=11.1%, P/B=1.23. implied_rev_growth_pct field = IMPLIED BOOK-VALUE GROWTH g=(P/B*Ke-ROE)/(P/B-1)=22.5%. demonstrated field = SUSTAINABLE g est 14.0% (ROE*retention~11% w/ 100% retention, blended toward AUM growth +22%, capped). ratio=1.6x. SANITY: ROE(11.1%) < Ke(13.2%) by 2.13pp => ROE does NOT cover Ke, so P/B>1 is only justified by FUTURE ROE expansion (mgmt targets 3%+ ROA / 15-17% ROE). At trailing ROE the stock is mildly expensive; implied book growth modest. AUM Rs16,594cr +22%, GNPA1.2/CAR22.6 healthy. 0% promoter (PE overhang).",
+      "sources": [
+        "https://www.screener.in/company/NORTHARC/consolidated/",
+        "https://alphastreet.com/india/northern-arc-capital-ltd-northarc-q4-2026-earnings-call-transcript/"
+      ]
+    },
+    {
+      "company": "Ujjivan Small Finance Bank",
+      "current_price": 53.6,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0,
+      "implied_rev_growth_pct": 16.5,
+      "demonstrated_3y_rev_cagr_pct": 15.0,
+      "verdict": "Reasonable",
+      "valuation_score_1to5": 3.5,
+      "fair_value_12pct_base": 0,
+      "upside_12pct_pct": 0,
+      "notes": "JUSTIFIED-P/B (Gordon bank model, NOT DCF). Ke=13.0% (beta~1.10 for SFB, NOTED assumption). ROE FY26=11.0% (full-yr 10.9%; Q4FY26 spiked to 17.2% on turnaround, FY25 12%), P/B=1.55, book Rs34.6. implied_rev_growth_pct field = IMPLIED BOOK-VALUE GROWTH g=(P/B*Ke-ROE)/(P/B-1)=16.5%. demonstrated field = SUSTAINABLE g est 15.0% (ROE~11%*retention~0.9, blended toward gross-loan growth +27%, capped). ratio=1.1x. SANITY: ROE(11%) < Ke(13.0%) by 1.95pp at trailing => P/B 1.55 prices a RECOVERY (Q4 ROE 17% > Ke). If sustained mid-teens ROE, P/B justified; on trailing ROE it is full. Gross loan Rs40,655cr +27%, GNPA2.26/NNPA0.43, deposits Rs45,668cr. FY26 PAT Rs693cr.",
+      "sources": [
+        "https://www.screener.in/company/UJJIVANSFB/",
+        "https://scanx.trade/stock-market-news/companies/ujjivan-small-finance-bank-reports-q4fy26-net-profit-of-rs-28-197-lakh-annual-net-profit-at-rs-69-263-lakh/39778564"
+      ]
+    }
+  ]
+}

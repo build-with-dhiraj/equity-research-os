@@ -1,0 +1,98 @@
+{
+  "question": "For an asset-light EPC company with recurring O&M revenues, a large order book, and government-client receivables, how does Buffett evaluate owner earnings quality versus reported earnings? What margin-of-safety discipline applies when working capital is heavy and cash conversion is slow?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett evaluates owner earnings quality as superior to reported (accounting) earnings, especially for businesses where working capital demands and cash conversion cycles can distort the true economic benefit to shareholders. Owner earnings are defined as reported earnings plus non-cash charges, minus the capital required to maintain the business\u2019s competitive position. This measure better approximates the real cash flow available to owners than GAAP earnings, which can be misleading\u2014particularly in asset-light businesses with heavy working capital and slow cash conversion, such as EPC companies with large government receivables [[owner-earnings-vs-accounting-earnings]].\n\nBuffett emphasizes that \"owner earnings are what really count\" and that \"all that EPS isn't going to necessarily materialize into actual earnings into your pocket\" [[owners-earnings-vs-accounting-earnings]] [[owner-earnings-focus]] [[owner-earnings-are-key-metric]]. He advises focusing on normalized earning power and intrinsic value, not short-term accounting fluctuations or reported profits [[focus-on-intrinsic-value-not-accounting-noise]] [[focus-on-intrinsic-value-not-accounting-numbers]].\n\nWhen working capital is heavy and cash conversion is slow, the margin-of-safety discipline becomes even more critical. Buffett\u2019s approach is to ensure that the market price sits well below a conservatively estimated intrinsic value, which should be based on owner earnings, not just reported profits. This discipline protects against the risks inherent in slow cash realization and potential receivable collection issues [[intrinsic-value-discount-to-value]].\n\nIn summary, for such companies, Buffett would:\n- Focus on owner earnings, not reported earnings, to assess true economic value.\n- Apply a strict margin of safety by requiring a significant discount to intrinsic value, especially when cash conversion is slow and working capital is heavy [[owner-earnings-vs-accounting-earnings]] [[intrinsic-value-discount-to-value]] [[owner-earnings-are-key-metric]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3932141661643982,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42185676097869873,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42408597469329834,
+      "citation": "[[focus-on-operating-earnings-not-accounting-noise]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4354018568992615,
+      "citation": "[[focus-on-long-term-intrinsic-value]]",
+      "source_note": "[[2014-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4378165602684021,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4396180510520935,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4605460464954376,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44831445813179016,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4509991705417633,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4518514573574066,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    }
+  ]
+}

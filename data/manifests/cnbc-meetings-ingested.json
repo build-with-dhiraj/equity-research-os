@@ -1,0 +1,172 @@
+{
+  "as_of": "2026-06-09T14:17:03.196073+00:00",
+  "meetings": {
+    "2023": {
+      "status": "ingested",
+      "chars": 139884,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2023.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2022": {
+      "status": "ingested",
+      "chars": 6540,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2022.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2021": {
+      "status": "ingested",
+      "chars": 6750,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2021.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2019": {
+      "status": "ingested",
+      "chars": 150313,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2019.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2017": {
+      "status": "ingested",
+      "chars": 180628,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2016": {
+      "status": "ingested",
+      "chars": 6711,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2016.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2014": {
+      "status": "ingested",
+      "chars": 6589,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2014.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2013": {
+      "status": "ingested",
+      "chars": 139116,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2012": {
+      "status": "ingested",
+      "chars": 157247,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2012.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2011": {
+      "status": "ingested",
+      "chars": 6029,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2011.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2010": {
+      "status": "ingested",
+      "chars": 6414,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2010.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2009": {
+      "status": "ingested",
+      "chars": 174675,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2008": {
+      "status": "ingested",
+      "chars": 150429,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2008.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2007": {
+      "status": "ingested",
+      "chars": 6272,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2007.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2006": {
+      "status": "ingested",
+      "chars": 6272,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2006.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2005": {
+      "status": "ingested",
+      "chars": 6137,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2005.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2004": {
+      "status": "ingested",
+      "chars": 136368,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2004.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2003": {
+      "status": "ingested",
+      "chars": 6408,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2003.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2002": {
+      "status": "ingested",
+      "chars": 6408,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2002.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2001": {
+      "status": "ingested",
+      "chars": 148245,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2001.md",
+      "ingestion_path": "apify-multi"
+    },
+    "2000": {
+      "status": "ingested",
+      "chars": 6680,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2000.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1999": {
+      "status": "ingested",
+      "chars": 6432,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1999.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1998": {
+      "status": "ingested",
+      "chars": 6467,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1998.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1997": {
+      "status": "ingested",
+      "chars": 6170,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1997.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1996": {
+      "status": "ingested",
+      "chars": 5932,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1996.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1995": {
+      "status": "ingested",
+      "chars": 149442,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1995.md",
+      "ingestion_path": "apify-multi"
+    },
+    "1994": {
+      "status": "ingested",
+      "chars": 6750,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1994.md",
+      "ingestion_path": "apify-multi"
+    }
+  },
+  "stats": {
+    "ingested": 27,
+    "skipped": 0,
+    "failed": 0
+  }
+}

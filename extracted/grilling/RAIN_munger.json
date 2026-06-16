@@ -1,0 +1,98 @@
+{
+  "question": "Munger inversion: what are the ways a commodity cyclical with high leverage fails to be a durable investment? Circle of competence boundaries for capital-intensive, commodity-price-exposed businesses",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A commodity cyclical business with high leverage often fails to be a durable investment for several reasons, according to Munger\u2019s inversion principle and circle of competence boundaries:\n\n1. **Lack of Durable Competitive Advantage:** Commodity businesses are typically exposed to price fluctuations and lack the ability to sustain a competitive advantage over long periods, making it difficult to predict their future profitability and durability [[focus-on-durable-competitive-advantage]].\n\n2. **High Leverage Risk:** Excessive leverage dramatically increases the risk of catastrophic loss, especially in volatile, capital-intensive industries. Even highly intelligent investors can go broke when using borrowed money, as leverage amplifies the impact of downturns common in cyclical businesses [[avoid-leverage-to-prevent-catastrophic-loss]], [[avoid-self-destructive-behavior]].\n\n3. **Capital Intensity and Low Returns:** Capital-intensive businesses often struggle to sustain high returns on capital, especially when reinvestment opportunities are limited or returns are eroded by commodity price swings [[focus-on-sustained-high-return-on-capital]].\n\n4. **Circle of Competence Boundaries:** Munger and Buffett emphasize investing only in businesses you fully understand. Commodity cyclical businesses are complex and unpredictable, often lying outside a prudent investor\u2019s circle of competence. If you cannot reasonably predict the business\u2019s future or understand its economics, you should avoid investing, regardless of how attractive it may appear [[circle-of-competence-and-simplicity]].\n\nIn summary, commodity cyclical businesses with high leverage fail as durable investments due to their lack of predictable competitive advantage, vulnerability to leverage-induced failure, capital intensity, and complexity that often places them outside a rational investor\u2019s circle of competence.",
+  "sources": [
+    {
+      "slug": "focus-on-rationality-and-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4074454605579376,
+      "citation": "[[focus-on-rationality-and-discipline]]",
+      "source_note": "[[charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "discipline-and-structure-beat-motivation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4220009744167328,
+      "citation": "[[discipline-and-structure-beat-motivation]]",
+      "source_note": "[[charlie-munger-his-0-morning-routine]]",
+      "resolves": true
+    },
+    {
+      "slug": "discipline-and-patience-outperform-brilliance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4296582043170929,
+      "citation": "[[discipline-and-patience-outperform-brilliance]]",
+      "source_note": "[[charlie-munger-this-signal-appears-6-months-before-every-market-crash]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43196073174476624,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-compounds-over-decades",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43264439702033997,
+      "citation": "[[patience-compounds-over-decades]]",
+      "source_note": "[[think-like-the-rich-charlie-munger-s-psychology]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4328581988811493,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-leverage-to-prevent-catastrophic-loss",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43604975938796997,
+      "citation": "[[avoid-leverage-to-prevent-catastrophic-loss]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43608978390693665,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-self-destructive-behavior",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4366162121295929,
+      "citation": "[[avoid-self-destructive-behavior]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-sustained-high-return-on-capital",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43903762102127075,
+      "citation": "[[focus-on-sustained-high-return-on-capital]]",
+      "source_note": "[[if-you-invested-like-charlie-munger-in-2003-this-would-have-happened]]",
+      "resolves": true
+    }
+  ]
+}

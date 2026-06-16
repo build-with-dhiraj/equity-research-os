@@ -1,0 +1,83 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Bill Ackman"
+members: ["[[1994-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-bill-ackman]]", "[[1998-berkshire-hathaway-annual-meeting-full-version]]", "[[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2005-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2013-berkshire-hathaway-annual-meeting-full-version]]", "[[2013-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]", "[[supplemental-youtube-o3n-gc0y7oc-o3N-gC0Y7oc]]", "[[timesaver-edit-1994-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2013-berkshire-hathaway-an]]", "[[warren-buffett-bnsf-acquisition-january-20-2010]]", "[[warren-buffett-coca-cola-compensation-plan-was-excessive-april-24-2014]]", "[[warren-buffett-coca-cola-is-bulletproof-may-5-2014]]", "[[warren-buffett-heinz-deal-march-4-2013]]", "[[warren-buffett-on-his-prostate-cancer-october-24-2012]]", "[[warren-buffett-on-the-presidential-election-drug-prices-brexit-may-2-2016]]", "[[warren-buffett-the-coronavirus-shouldn-t-change-your-investment-strategy-feb-24]]", "[[adapt-to-change-and-question-assumptions]]", "[[avoid-excessive-compensation-plans]]", "[[avoid-macro-predictions]]", "[[avoid-reaching-for-yield]]", "[[be-willing-to-walk-away-from-bad-deals]]", "[[buy-at-the-right-price]]", "[[buy-when-prices-are-low]]", "[[choose-battles-carefully-in-corporate-governance]]", "[[know-your-circle-of-competence]]", "[[combine-ignorance-and-leverage-recipe-for-trouble]]", "[[complexity-increases-risk-of-error-and-fraud]]", "[[constructive-engagement-over-confrontation]]", "[[culture-and-management-drive-long-term-success]]", "[[delegate-to-great-managers]]", "[[discount-rate-reflects-certainty-of-cash-flows]]", "[[do-not-overpay-for-acquisitions]]", "[[focus-on-business-performance-not-market-noise]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[focus-on-economic-reality-not-accounting-conventions]]", "[[focus-on-high-return-businesses]]", "[[focus-on-intrinsic-value-in-buybacks]]", "[[focus-on-intrinsic-value-over-accounting-metrics]]", "[[greater-due-diligence-required-for-financials]]", "[[ignore-macroeconomic-predictions-and-focus-on-businesses]]", "[[ignore-market-opinion-value-business-yourself]]", "[[imperfect-information-is-inherent-in-financials]]", "[[inflation-hurts-capital-intensive-businesses]]", "[[judge-management-by-capital-allocation-and-owner-treatment]]", "[[learn-from-mistakes-and-remove-ignorance]]", "[[leverage-increases-risk-and-expected-returns]]", "[[leverage-requires-exceptional-management]]", "[[long-term-orientation-trumps-short-term-results]]", "[[management-quality-is-crucial-in-risky-businesses]]", "[[owner-earnings-capital-allocation-test]]", "[[patience-opportunity-preparedness]]", "[[pay-up-for-extraordinary-businesses]]", "[[pay-up-for-quality-businesses]]", "[[prefer-quality-businesses-at-fair-prices]]", "[[preserve-and-strengthen-corporate-culture]]", "[[preserve-culture-and-management-quality]]", "[[quality-of-acquisitions-matters-more-than-size]]", "[[seek-simple-opportunities]]", "[[shareholder-value-dilution-must-be-weighed-carefully]]", "[[simplicity-over-complexity]]", "[[simplicity-over-complexity-in-investing]]", "[[stocks-are-part-ownership-in-businesses]]", "[[tax-efficiency-in-transactions-is-crucial]]"]
+---
+
+# Bill Ackman
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[1994-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-bill-ackman]]
+- [[1998-berkshire-hathaway-annual-meeting-full-version]]
+- [[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2005-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2013-berkshire-hathaway-annual-meeting-full-version]]
+- [[2013-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]
+- [[supplemental-youtube-o3n-gc0y7oc-o3N-gC0Y7oc]]
+- [[timesaver-edit-1994-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2013-berkshire-hathaway-an]]
+- [[warren-buffett-bnsf-acquisition-january-20-2010]]
+- [[warren-buffett-coca-cola-compensation-plan-was-excessive-april-24-2014]]
+- [[warren-buffett-coca-cola-is-bulletproof-may-5-2014]]
+- [[warren-buffett-heinz-deal-march-4-2013]]
+- [[warren-buffett-on-his-prostate-cancer-october-24-2012]]
+- [[warren-buffett-on-the-presidential-election-drug-prices-brexit-may-2-2016]]
+- [[warren-buffett-the-coronavirus-shouldn-t-change-your-investment-strategy-feb-24]]
+
+## Principles distilled from these case-studies
+
+- [[adapt-to-change-and-question-assumptions]]
+- [[avoid-excessive-compensation-plans]]
+- [[avoid-macro-predictions]]
+- [[avoid-reaching-for-yield]]
+- [[be-willing-to-walk-away-from-bad-deals]]
+- [[buy-at-the-right-price]]
+- [[buy-when-prices-are-low]]
+- [[choose-battles-carefully-in-corporate-governance]]
+- [[know-your-circle-of-competence]]
+- [[combine-ignorance-and-leverage-recipe-for-trouble]]
+- [[complexity-increases-risk-of-error-and-fraud]]
+- [[constructive-engagement-over-confrontation]]
+- [[culture-and-management-drive-long-term-success]]
+- [[delegate-to-great-managers]]
+- [[discount-rate-reflects-certainty-of-cash-flows]]
+- [[do-not-overpay-for-acquisitions]]
+- [[focus-on-business-performance-not-market-noise]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[focus-on-economic-reality-not-accounting-conventions]]
+- [[focus-on-high-return-businesses]]
+- [[focus-on-intrinsic-value-in-buybacks]]
+- [[focus-on-intrinsic-value-over-accounting-metrics]]
+- [[greater-due-diligence-required-for-financials]]
+- [[ignore-macroeconomic-predictions-and-focus-on-businesses]]
+- [[ignore-market-opinion-value-business-yourself]]
+- [[imperfect-information-is-inherent-in-financials]]
+- [[inflation-hurts-capital-intensive-businesses]]
+- [[judge-management-by-capital-allocation-and-owner-treatment]]
+- [[learn-from-mistakes-and-remove-ignorance]]
+- [[leverage-increases-risk-and-expected-returns]]
+- [[leverage-requires-exceptional-management]]
+- [[long-term-orientation-trumps-short-term-results]]
+- [[management-quality-is-crucial-in-risky-businesses]]
+- [[owner-earnings-capital-allocation-test]]
+- [[patience-opportunity-preparedness]]
+- [[pay-up-for-extraordinary-businesses]]
+- [[pay-up-for-quality-businesses]]
+- [[prefer-quality-businesses-at-fair-prices]]
+- [[preserve-and-strengthen-corporate-culture]]
+- [[preserve-culture-and-management-quality]]
+- [[quality-of-acquisitions-matters-more-than-size]]
+- [[seek-simple-opportunities]]
+- [[shareholder-value-dilution-must-be-weighed-carefully]]
+- [[simplicity-over-complexity]]
+- [[simplicity-over-complexity-in-investing]]
+- [[stocks-are-part-ownership-in-businesses]]
+- [[tax-efficiency-in-transactions-is-crucial]]

@@ -1,0 +1,224 @@
+{
+  "question": "How do circle of competence, inversion, psychology of misjudgment, temperament, margin of safety, Mr. Market, and opportunity cost form a complete decision discipline?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Circle of competence, inversion, psychology of misjudgment, temperament, margin of safety, Mr. Market, and opportunity cost together form a complete decision discipline by creating a system that structurally prevents major errors and maximizes rational, long-term outcomes:\n\n- **Circle of Competence**: This is the foundation\u2014only invest in businesses and situations you truly understand. Knowing the boundaries of your competence protects you from errors caused by ignorance, overconfidence, and psychological biases. It forces humility and the discipline to walk away from opportunities outside your expertise, where misjudgment is most likely [[circle-of-competence]], [[circle-of-competence-as-a-shield-against-misjudgment-biases]], [[circle-of-competence-and-margin-of-safety]], [[circle-of-competence-and-humility]].\n\n- **Inversion**: Inversion is the practice of systematically asking, \"What would guarantee failure?\" and then organizing your process to avoid those outcomes. This approach, championed by Munger, is about eliminating downside risk rather than chasing upside, and is directly linked to demanding a margin of safety and staying within your circle of competence [[inversion]], [[inversion-and-circle-of-competence-as-paired-risk-reducers]], [[focus-on-downside-and-margin-of-safety]], [[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions#^ts-1]].\n\n- **Psychology of Misjudgment**: Recognizing and actively countering psychological biases is essential. Staying inside your circle of competence and using inversion are practical defenses against biases like overoptimism, social proof, and herd behavior. Munger\u2019s two-track analysis\u2014rational analysis plus bias detection\u2014helps avoid costly mistakes [[circle-of-competence-as-a-shield-against-misjudgment-biases]], [[two-track-analysis]], [[psychology-of-human-misjudgment-in-real-investing-mistakes]].\n\n- **Temperament**: The right temperament\u2014patience, emotional discipline, and the willingness to do nothing when appropriate\u2014is what allows you to stick to your process, ignore Mr. Market\u2019s emotional swings, and avoid activity bias. Most investors lose to themselves through impatience and emotional reactions, not to others [[temperament-and-patience]], [[avoid-activity-bias]], [[avoid-emotional-investing]].\n\n- **Margin of Safety**: This is the buffer between your purchase price and a conservative estimate of intrinsic value. It protects against errors in judgment and unforeseen events, and is the practical result of applying inversion and humility about your own knowledge [[margin-of-safety]], [[circle-of-competence-and-margin-of-safety]], [[focus-on-downside-and-margin-of-safety]].\n\n- **Mr. Market**: The parable of Mr. Market teaches that volatility is not risk but opportunity. The disciplined investor uses market swings to buy with a margin of safety and does not react impulsively to price movements. Temperament is what allows you to take advantage of Mr. Market rather than being victimized by him [[margin-of-safety-volatility-and-the-sell-decision]], [[temperament-and-patience]].\n\n- **Opportunity Cost**: Every decision is measured against the best alternative use of your capital and attention. This discipline enforces patience, selectivity, and the willingness to hold cash or stick with existing positions unless a new opportunity is clearly superior. Opportunity cost is the master filter for capital allocation, ensuring you only act when the odds are decisively in your favor [[opportunity-cost]], [[opportunity-cost-as-the-master-capital-allocation-filter-djco]], [[opportunity-cost-new-investment-versus-cash-or-holding]].\n\nTogether, these principles form a latticework of mental models that reinforce each other: you avoid stupidity and bias by staying within your competence and inverting; you protect against the unknown with a margin of safety; you maintain discipline through temperament; you use Mr. Market\u2019s volatility as opportunity, not risk; and you allocate capital only when the opportunity cost justifies it. This system is not about brilliance, but about consistent, rational behavior that structurally prevents catastrophic mistakes and allows compounding to work [[discipline-beats-brilliance]], [[process-over-prediction]], [[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions#^ts-1]].",
+  "sources": [
+    {
+      "slug": "margin-of-safety-volatility-and-the-sell-decision",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.641798734664917,
+      "citation": "[[margin-of-safety-volatility-and-the-sell-decision]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "use-multidisciplinary-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5670416951179504,
+      "citation": "[[use-multidisciplinary-mental-models]]",
+      "source_note": "[[supplemental-youtube-oixj9-7w6ii-OIXJ9-7W6II]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion-and-circle-of-competence-as-paired-risk-reducers",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6543716788291931,
+      "citation": "[[inversion-and-circle-of-competence-as-paired-risk-reducers]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-as-a-shield-against-misjudgment-biases",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5983378887176514,
+      "citation": "[[circle-of-competence-as-a-shield-against-misjudgment-biases]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-process-not-outcome",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.610325038433075,
+      "citation": "[[evaluate-process-not-outcome]]",
+      "source_note": "[[the-charlie-munger-mental-model-that-keeps-emotions-out-of-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "multidisciplinary-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6137759685516357,
+      "citation": "[[multidisciplinary-mental-models]]",
+      "source_note": "[[charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6503784656524658,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "two-track-analysis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6160155534744263,
+      "citation": "[[two-track-analysis]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-7]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[inversion]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "return-to-fundamentals",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6163538098335266,
+      "citation": "[[return-to-fundamentals]]",
+      "source_note": "[[charlie-munger-tricks-to-achieve-financial-success-redlands-forum-2020-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "process-over-prediction",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6181375980377197,
+      "citation": "[[process-over-prediction]]",
+      "source_note": "[[charlie-munger-explained-the-mental-model-behind-every-big-fortune]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-multiple-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6235088109970093,
+      "citation": "[[use-multiple-mental-models]]",
+      "source_note": "[[charlie-munger-on-how-he-became-a-modern-day-guru-final-interview-with-cnbc-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.6300831437110901,
+      "citation": "[[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[margin-of-safety]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "institutional-dysfunction-from-combined-biases",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6301858425140381,
+      "citation": "[[institutional-dysfunction-from-combined-biases]]",
+      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "NMDC",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[NMDC]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "master-multiple-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.63153076171875,
+      "citation": "[[master-multiple-mental-models]]",
+      "source_note": "[[charlie-munger-interview-you-ve-got-to-learn-how-to-recognize-rare-opportunities]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "discipline-beats-brilliance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6331912279129028,
+      "citation": "[[discipline-beats-brilliance]]",
+      "source_note": "[[charlie-munger-500-000-is-all-you-need]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-downside-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-downside-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-s-misjudgment-13-overoptimism-tendency]]",
+      "resolves": true
+    }
+  ]
+}

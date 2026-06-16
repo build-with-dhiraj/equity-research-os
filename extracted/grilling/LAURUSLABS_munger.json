@@ -1,0 +1,98 @@
+{
+  "question": "Laurus Labs pharma API CDMO ARV antiretroviral moat durable competitive advantage capital allocation ROCE",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address Laurus Labs, its pharma API or CDMO businesses, ARV (antiretroviral) products, or provide specific analysis of its moat, durable competitive advantage, capital allocation, or ROCE. However, the notes do outline the general investing wisdom of Charlie Munger and Warren Buffett regarding what to look for in businesses:\n\n- They emphasize investing in businesses with intrinsic characteristics that provide a durable competitive advantage or \"moat\" to protect against competition and ensure long-term prosperity and superior returns [[seek-durable-competitive-advantage]], [[seek-durable-moats]], [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[invest-in-businesses-with-enduring-competitive-advantages]], [[invest-in-durable-competitive-advantage]], [[advantages-of-scale-and-moats]].\n- They recommend only buying businesses you understand, run by able and honest people, and at a sensible price [[buy-what-you-understand-at-a-sensible-price]].\n- They note that extraordinary execution in difficult or competitive industries can signal unique capabilities and durable advantages [[recognize-extraordinary-execution-in-difficult-industries]].\n\nTo apply these principles to Laurus Labs or any pharma API/CDMO/ARV business, one would need to assess whether the company possesses a durable competitive advantage (such as scale, brand, or distribution), strong management, and prudent capital allocation. The notes do not provide specific information on Laurus Labs' moat, capital allocation, or ROCE.",
+  "sources": [
+    {
+      "slug": "seek-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6655382513999939,
+      "citation": "[[seek-durable-competitive-advantage]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6696909666061401,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7210964560508728,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.681975245475769,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-enduring-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.683651328086853,
+      "citation": "[[invest-in-businesses-with-enduring-competitive-advantages]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7005443572998047,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "keep-promises-to-acquired-owners",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7040948867797852,
+      "citation": "[[keep-promises-to-acquired-owners]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-what-you-understand-at-a-sensible-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7052847743034363,
+      "citation": "[[buy-what-you-understand-at-a-sensible-price]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-extraordinary-execution-in-difficult-industries",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[recognize-extraordinary-execution-in-difficult-industries]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7071735262870789,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    }
+  ]
+}

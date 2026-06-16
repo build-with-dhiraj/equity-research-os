@@ -1,0 +1,116 @@
+{
+  "question": "What is the connection between margin of safety, Mr. Market's volatility, and the decision of when to sell?",
+  "mentor": null,
+  "k": 12,
+  "answer": "The connection between margin of safety, Mr. Market's volatility, and the decision of when to sell is rooted in the disciplined approach advocated by Buffett and Munger:\n\n- **Margin of safety** is the practice of buying only when the market price is well below a conservatively estimated intrinsic value, providing protection against errors in judgment and unforeseen events [[intrinsic-value-discount-to-value]] [[margin-of-safety-is-essential]] [[margin-of-safety-against-uncertainty]] [[demand-margin-of-safety]] [[buy-below-intrinsic-value]]. The greater the uncertainty or volatility in a business, the larger the margin of safety required [[circle-of-competence-and-margin-of-safety]].\n\n- **Mr. Market's volatility** is not seen as risk, but as opportunity. Volatility creates mispricings, allowing patient investors to buy at prices that offer a margin of safety [[mr-market-volatility-as-opportunity-not-risk]] [[volatility-creates-opportunity-not-risk]]. Investors should insulate themselves from market emotions and use volatility to their advantage, rather than reacting impulsively [[temperament-and-patience]].\n\n- **Decision of when to sell** is influenced by these principles: you do not sell simply because of price swings. Instead, you hold as long as the margin of safety remains and the business fundamentals are intact. Selling is considered when the price no longer offers a margin of safety or when the original investment thesis is invalidated [[mr-market-volatility-as-opportunity-not-risk]] [[temperament-and-patience]].\n\nIn summary, margin of safety protects against downside, volatility provides the opportunity to buy with that safety, and disciplined temperament ensures you only sell when the margin of safety is gone\u2014not in response to Mr. Market\u2019s mood swings [[mr-market-volatility-as-opportunity-not-risk]] [[circle-of-competence-and-margin-of-safety]] [[temperament-and-patience]].",
+  "sources": [
+    {
+      "slug": "mr-market-volatility-as-opportunity-not-risk",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4390043616294861,
+      "citation": "[[mr-market-volatility-as-opportunity-not-risk]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40863746404647827,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-is-the-difference-between-market-price-and-equity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43657171726226807,
+      "citation": "[[margin-of-safety-is-the-difference-between-market-price-and-equity]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-is-essential",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4266583323478699,
+      "citation": "[[margin-of-safety-is-essential]]",
+      "source_note": "[[berkshire-cnbc-meeting-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-margin-of-safety-by-comparing-book-value-and-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.440037339925766,
+      "citation": "[[use-margin-of-safety-by-comparing-book-value-and-market-price]]",
+      "source_note": "[[4-pe-finding-basic-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49238887429237366,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-requires-deliberation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4555824100971222,
+      "citation": "[[margin-of-safety-requires-deliberation]]",
+      "source_note": "[[why-charlie-munger-said-most-people-fail-because-they-rush]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-against-uncertainty",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.446424663066864,
+      "citation": "[[margin-of-safety-against-uncertainty]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4510411024093628,
+      "citation": "[[demand-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-below-intrinsic-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5112913846969604,
+      "citation": "[[buy-below-intrinsic-value]]",
+      "source_note": "[[charlie-munger-interview-china-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-creates-opportunity-not-risk",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45132139325141907,
+      "citation": "[[volatility-creates-opportunity-not-risk]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what makes a healthcare revenue-cycle-management outsourcer a risky 10-year hold, and how should an acquisition with an adverse audit opinion change my view?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A healthcare revenue-cycle-management outsourcer is a risky 10-year hold for several reasons when viewed through the lenses of inversion, circle-of-competence, and limits-of-moats:\n\n**Inversion:** Using inversion means asking, \"How could this investment go wrong?\" One should focus on avoiding adverse outcomes rather than just seeking upside. In a highly competitive and regulated industry like healthcare outsourcing, risks include regulatory changes, margin compression, and technological disruption. Reverse engineering the investment decision helps highlight these potential pitfalls and guides you to avoid situations where you might be unhappy years later [[use-inversion-to-avoid-adverse-outcomes]].\n\n**Circle-of-Competence:** If the business model, regulatory environment, or accounting practices of the outsourcer are outside your circle of competence, the risk increases. Buffett and Munger emphasize the importance of only investing in businesses you truly understand, rather than relying on external opinions or ratings [[do-not-outsource-your-investment-judgment]].\n\n**Limits-of-Moats:** Even if the company appears to have a strong market position or \"moat,\" that alone does not guarantee long-term success. Munger warns that a moat can be illusory if the underlying business remains highly competitive or vulnerable to change. For example, a healthcare outsourcer may seem entrenched, but if the industry is subject to intense competition or regulatory shifts, the moat may not be durable [[do-not-be-charmed-by-moats-alone]].\n\n**Adverse Audit Opinion:** An acquisition with an adverse audit opinion is a major red flag. It suggests potential issues with financial controls, reporting, or even integrity. This should significantly change your view, as it raises questions about management quality and the reliability of reported results. Munger and Buffett stress that the quality of management and culture is critical for long-term success [[culture-and-management-matter-most]]. Furthermore, relying on complex projections or management assurances in the face of such red flags can lead to overconfidence and poor decisions [[beware-of-believing-your-own-projections]].\n\n**Summary:** A healthcare revenue-cycle-management outsourcer is risky for a long-term hold if you do not fully understand the business, if its competitive advantage is not durable, or if there are signs of weak management or poor financial controls. An adverse audit opinion should make you much more cautious, as it undermines trust in the business and its leadership\u2014key factors for a successful long-term investment [[use-inversion-to-avoid-adverse-outcomes]] [[do-not-outsource-your-investment-judgment]] [[do-not-be-charmed-by-moats-alone]] [[culture-and-management-matter-most]] [[beware-of-believing-your-own-projections]].",
+  "sources": [
+    {
+      "slug": "do-not-outsource-your-investment-judgment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4698793590068817,
+      "citation": "[[do-not-outsource-your-investment-judgment]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "keep-promises-to-acquired-owners",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4827509820461273,
+      "citation": "[[keep-promises-to-acquired-owners]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.482796847820282,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "short-term-gain-long-term-cost",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4837338924407959,
+      "citation": "[[short-term-gain-long-term-cost]]",
+      "source_note": "[[charlie-munger-interview-2017-negotiation-tactics-ethics-with-suppliers-general]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-of-believing-your-own-projections",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4846733808517456,
+      "citation": "[[beware-of-believing-your-own-projections]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-excessive-stock-compensation-dilution",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5003905296325684,
+      "citation": "[[beware-excessive-stock-compensation-dilution]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5063039064407349,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5120099782943726,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "discipline-over-growth",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5123580098152161,
+      "citation": "[[discipline-over-growth]]",
+      "source_note": "[[timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]",
+      "resolves": true
+    },
+    {
+      "slug": "culture-and-management-matter-most",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5133164525032043,
+      "citation": "[[culture-and-management-matter-most]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2006-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

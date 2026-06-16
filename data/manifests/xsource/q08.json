@@ -1,0 +1,116 @@
+{
+  "question": "How do insurance float and disciplined capital allocation compound returns over decades?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Insurance float provides a unique and low-cost (or even free) source of capital that can be allocated to investments, significantly enhancing earning power and compounding returns over decades. By skillfully using float\u2014idle capital generated from insurance operations\u2014investors like Buffett and Munger have been able to acquire other companies and grow their portfolios, applying disciplined investment strategies that amplify compounding effects [[capital-allocation-from-insurance-float]] [[use-float-for-compounding]] [[use-insurance-float-for-capital-allocation]].\n\nThe effectiveness of this approach depends on disciplined underwriting, conservative reserving, and careful risk management within the insurance operations. If insurance breaks even, the free use of float provides enormous long-term value to shareholders, as it allows for continuous investment without the drag of high capital costs [[value-of-insurance-float]] [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]].\n\nDisciplined capital allocation ensures that this float is invested in businesses with high returns on capital, which, over time, outperform fixed income investments and further accelerate compounding [[prefer-businesses-with-high-returns-on-capital]]. The combination of low-cost float and prudent reinvestment creates a compounding engine: even small annual advantages in return rates, when compounded over long periods, lead to enormous differences in outcomes [[compounding-small-edges-matters]] [[compounding]].\n\nIn summary, insurance float and disciplined capital allocation work together to provide a structural advantage, enabling uninterrupted compounding of returns over decades\u2014a core principle behind Berkshire Hathaway\u2019s long-term success [[insurance-float-as-an-investment-advantage]] [[patience-and-compounding]].",
+  "sources": [
+    {
+      "slug": "capital-allocation-from-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4256405830383301,
+      "citation": "[[capital-allocation-from-insurance-float]]",
+      "source_note": "[[warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4563913643360138,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4257516860961914,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-insurance-float-for-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5017510056495667,
+      "citation": "[[use-insurance-float-for-capital-allocation]]",
+      "source_note": "[[warren-buffett-s-most-important-lessons-on-investing-and-portfolio-growth-accord]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-as-an-investment-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43420159816741943,
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "HDFCLIFE",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[HDFCLIFE]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5060259103775024,
+      "citation": "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]",
+      "source_note": "[[berkshire-letter-2002]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-with-high-returns-on-capital",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4585078954696655,
+      "citation": "[[prefer-businesses-with-high-returns-on-capital]]",
+      "source_note": "[[warren-buffett-i-don-t-know-when-to-buy-stocks-august-30-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "minimize-catastrophic-losses-to-enable-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47604501247406006,
+      "citation": "[[minimize-catastrophic-losses-to-enable-compounding]]",
+      "source_note": "[[why-charlie-munger-said-consistency-beats-brilliance-in-investing]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding-small-edges-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4769774079322815,
+      "citation": "[[compounding-small-edges-matters]]",
+      "source_note": "[[buffett-partnership-letter-1964]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4829927384853363,
+      "citation": "[[patience-and-compounding]]",
+      "source_note": "[[warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "For an IT services company showing margin improvement and cash generation, how should I think about owner earnings quality - specifically whether accounting earnings overstate or understate real cash returns to shareholders, and what reinvestment rate and return on capital distinguish a genuine compounder from a value trap?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To assess owner earnings quality for an IT services company showing margin improvement and cash generation, you should focus on owner earnings rather than accounting earnings. Owner earnings represent the true cash flow available to shareholders and are calculated as reported earnings plus non-cash charges (like depreciation and amortization) minus the capital required to maintain the business\u2019s competitive position. This measure better approximates economic reality than GAAP accounting profits, which can overstate or understate real cash returns depending on non-cash items and required reinvestment[[owner-earnings-vs-accounting-earnings]][[owner-earnings-matter]][[focus-on-owner-earnings-not-accounting-profits]].\n\nAccounting earnings can overstate real cash returns if they include non-cash profits or understate them if they ignore cash generated but not reported as profit. Therefore, always assess the cash that can actually be taken out by owners, not just what is reported as profit[[owners-earnings-vs-accounting-earnings]][[owner-earnings-are-key-metric]][[focus-on-owners-earnings]].\n\nTo distinguish a genuine compounder from a value trap, examine:\n- The reinvestment rate: How much of the owner earnings are retained and reinvested in the business.\n- The return on capital: Whether the business can earn returns on these reinvested earnings far above market rates.\n\nA genuine compounder retains and reinvests earnings at high rates of return, driving long-term value creation through compounding. In contrast, a value trap retains earnings but fails to earn attractive returns on them[[retained-earnings-drive-compounding-and-value]][[distinguish-accounting-vs-economic-goodwill]].\n\nIn summary, focus on owner earnings to judge cash returns, and look for high reinvestment rates and returns on capital to identify true compounders[[owner-earnings-focus]][[owner-earnings-matter-more-than-reported-earnings]].",
+  "sources": [
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35188424587249756,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.37349778413772583,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3961595296859741,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4027869701385498,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4053577482700348,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42409974336624146,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42673221230506897,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "distinguish-accounting-vs-economic-goodwill",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4690699577331543,
+      "citation": "[[distinguish-accounting-vs-economic-goodwill]]",
+      "source_note": "[[33-what-is-goodwill-on-a-balance-sheet]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43038618564605713,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-drive-compounding-and-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43072056770324707,
+      "citation": "[[retained-earnings-drive-compounding-and-value]]",
+      "source_note": "[[berkshire-letter-2019]]",
+      "resolves": true
+    }
+  ]
+}

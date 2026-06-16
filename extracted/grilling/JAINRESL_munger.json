@@ -1,0 +1,98 @@
+{
+  "question": "For a thin-margin commodity scrap-to-metal recycler with no moat and governance red flags, what does Munger say about circle of competence, inversion, and avoiding businesses where competitive advantage is absent?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger is clear: avoid businesses outside your circle of competence, especially those with no competitive advantage and governance issues. He emphasizes only investing in businesses you can understand and confidently predict their future\u2014this is the essence of the circle of competence. If you can't do that, you should not invest [[stick-to-circle-of-competence]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-6]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-7]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-10]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-22]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-23]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-24]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-25]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-26]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-28]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-29]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-30]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-31]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-32]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-33]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-34]], [[stick-to-circle-of-competence]].\n\nHe also applies inversion: instead of asking how to succeed, ask what guarantees failure and avoid it. Investing in a thin-margin commodity business with no moat and governance red flags fits the profile of what to avoid. Munger would likely put such a business in the \"too hard pile\" and move on [[warren-buffett-charlie-munger-circle-of-competence#^ts-22]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-23]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-24]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-25]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-26]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-28]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-29]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-30]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-31]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-32]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-33]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-34]].\n\nMunger and Buffett strongly prefer businesses with durable competitive advantages (moats) and management with integrity and talent. They avoid businesses where competitive advantage is absent, especially those vulnerable to change or competition [[seek-durable-moats-and-integrity-in-management]], [[prefer-businesses-resistant-to-change-and-competition]], [[defend-and-improve-your-moat]].\n\nIn summary: Munger would avoid a thin-margin, no-moat, governance-problem business because it fails the circle of competence test, lacks a durable moat, and falls into the category of things to invert and avoid [[stick-to-circle-of-competence]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-22]], [[seek-durable-moats-and-integrity-in-management]], [[prefer-businesses-resistant-to-change-and-competition]].",
+  "sources": [
+    {
+      "slug": "filter-ruthlessly-for-alignment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4911653995513916,
+      "citation": "[[filter-ruthlessly-for-alignment]]",
+      "source_note": "[[charlie-munger-said-no-to-50m-smiled-later]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett-charlie-munger-circle-of-competence",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.5074214339256287,
+      "citation": "[[warren-buffett-charlie-munger-circle-of-competence#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "integrity-and-discipline-create-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5151897072792053,
+      "citation": "[[integrity-and-discipline-create-moats]]",
+      "source_note": "[[charlie-munger-on-lee-kuan-yew-singapore]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5240684151649475,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats-and-integrity-in-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.524509608745575,
+      "citation": "[[seek-durable-moats-and-integrity-in-management]]",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5248715281486511,
+      "citation": "[[charlie-munger]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "stick-to-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.531523585319519,
+      "citation": "[[stick-to-circle-of-competence]]",
+      "source_note": "[[charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5329755544662476,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-resistant-to-change-and-competition",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5336266160011292,
+      "citation": "[[prefer-businesses-resistant-to-change-and-competition]]",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5357895493507385,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    }
+  ]
+}

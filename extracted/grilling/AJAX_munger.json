@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what makes a category-creating capital-goods maker (self-loading concrete mixers) a risky 10-year hold; is category leadership a durable moat or a temporary lead?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A category-creating capital-goods maker, such as one producing self-loading concrete mixers, may appear to have a strong competitive advantage due to its leadership and innovation. However, using inversion and circle-of-competence thinking, several risks emerge for a 10-year hold:\n\n1. **Moats Are Hard to Maintain:** Even dominant businesses with strong moats can lose their advantage due to technological change or competition. Munger warns, \"It's very, very hard to avoid being commoditized in high-powered competition in the modern world... It shows how hard and dangerous it is to make money in a commoditized business and how many businesses that you formerly thought were usually advantage can be commoditized\" [[moats-are-hard-to-maintain]]. This means category leadership may only be a temporary lead unless the company can continuously innovate and defend its position.\n\n2. **Durable Competitive Advantage Is Key:** Munger emphasizes investing in businesses with \"durable competitive advantage,\" not just temporary leadership. You want an advantage that \"will keep working for you for a long long time\" [[focus-on-quality-businesses-with-durable-competitive-advantages]]. If the category-creating maker cannot sustain its moat\u2014through scale, brand, distribution, or vertical integration\u2014its leadership may erode.\n\n3. **Scale and Self-Reinforcing Moats:** Scale advantages can create self-reinforcing moats, making it hard for competitors to dislodge a dominant firm [[scale-creates-self-reinforcing-moats]]. However, if the category is new and the scale advantage is not yet entrenched, the moat may be shallow and vulnerable.\n\n4. **Continuous Defense and Improvement Required:** A business must \"continuously defend and improve its competitive moat\" to maintain long-term success [[defend-and-improve-your-moat]]. If a category leader becomes complacent, rivals can catch up, and technological shifts can undermine its advantage.\n\n5. **Limits of Moats:** The circle-of-competence principle suggests investors should only invest in businesses they truly understand. If the investor cannot assess whether the category-creating maker's moat is durable or temporary, the risk increases.\n\nIn summary, category leadership in capital goods is not necessarily a durable moat\u2014it can be a temporary lead unless supported by sustainable advantages (scale, culture, vertical integration, etc.) and constant defense against commoditization and competition. The risk for a 10-year hold is that what appears to be a moat may prove shallow, and leadership may not last without ongoing innovation and reinforcement [[moats-are-hard-to-maintain]], [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[scale-creates-self-reinforcing-moats]], [[defend-and-improve-your-moat]].",
+  "sources": [
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4175737500190735,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4303210377693176,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4326752722263336,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4397604167461395,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44418415427207947,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "atomic",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[atomic]]",
+      "source_note": "[[REPLACE-WITH-RAW-NOTE-SLUG#^p-N]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.454935759305954,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-management-quality",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4588734805583954,
+      "citation": "[[preserve-culture-and-management-quality]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2013-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46174171566963196,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46210333704948425,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    }
+  ]
+}

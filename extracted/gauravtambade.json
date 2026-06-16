@@ -1,0 +1,91 @@
+{
+  "publication": "gauravtambade",
+  "author": "Gaurav Tambade",
+  "stocks": [
+    {
+      "company": "MSTC Limited",
+      "ticker": "",
+      "source_title": "Electronic exchange valued like a scrap trader - easy 5x opportunity",
+      "source_date": "2026-06-06",
+      "source_url": "https://gauravtambade.substack.com/p/electronic-exchange-valued-like-a",
+      "sector": "E-auction / electronic exchange platform (PSU); historically metal scrap trading & government procurement",
+      "market_cap": "",
+      "valuation": "Was at 13 P/E when author started writing, ~16 P/E before publishing; cash on balance sheet worth 33% of market cap; dividend yield ~8%",
+      "profitability": "58% operating margins (approaching 60%); interest income on customer float = 28% of profit before tax in FY26",
+      "growth": "Revenue from operations Rs 369 cr in FY26 (excl. float income); projected total revenue FY28 Rs 1,340 cr (3.6x) and FY30 Rs 1,722 cr (4.6x) on EPR-ETP ramp, assuming zero growth in legacy e-auction; PAT growth expected to outpace revenue via operating leverage",
+      "balance_sheet": "Balance sheet swimming in cash (cash = 33% of market cap); substantial cash reserves; no debt issue flagged",
+      "other_metric": "Transacted Rs 79,737 cr of assets on platform in FY26 at ~0.4% commission; new EPR certificate trading exchange (ETP) charges 4% transaction fee (2.8% net after CPCB remittance) = 7x the legacy take rate; estimated EPR certificate value ~Rs 34,695 cr/yr -> ~Rs 971 cr MSTC revenue (FY28), ~Rs 1,353 cr (FY30 on e-waste growth to 14 MMT); DIPAM mandates min dividend 30% of PAT or 4% of net worth",
+      "upside_target": "Easy 5x (revenue 3.6x-4.6x by FY28-FY30; PAT >5x by author's estimates)",
+      "thesis_crux": "The market still values MSTC as a declining, capital-intensive scrap-trading/procurement PSU, but it has transformed into an asset-light, monopolistic e-auction platform (court-mandated for govt resource sales) with ~58% margins, network effects, customer float and no incremental capital needs. A new CPCB-mandated EPR certificate trading exchange at 7x the legacy take rate is a large, mispriced optionality the market is ignoring.",
+      "key_risk": "EPR mandate / compliance ramp may take time to reflect in P&L; ongoing Standard Chartered Bank litigation (large headline number, recent rulings favourable); not dominant in vehicle-scrappage auctions"
+    },
+    {
+      "company": "Tinna Rubber and Infrastructure Ltd",
+      "ticker": "",
+      "source_title": "India's Tire Recycling Market Is About to 4x (Part 1) / Tinna Rubber - The Lollapalooza Effect (Part 2) / Tinna Rubber | 45x in 5 years (video teaser)",
+      "source_date": "2026-03-01",
+      "source_url": "https://gauravtambade.substack.com/p/indias-tire-recycling-market-is-about",
+      "sector": "End-of-life tire recycling (CRMB / crumb rubber, Micronised Rubber Powder, recovered Carbon Black)",
+      "market_cap": "~Rs 1,280 crore (as stated in Part 1)",
+      "valuation": "",
+      "profitability": "ROE 31.2% (also cited as 31.6%); net working capital cycle just 6 days",
+      "growth": "Delivered ~45x-50x return over last 5 years (despite ~50% drawdown over last 1.5 yrs); management guides revenue from ~Rs 520 cr (FY26E) to Rs 1,000 cr by FY28 (~25%+ CAGR, near-doubling); capacity 185,000 MT -> 250,000 MT by FY27; 6 plants -> 10 by FY28",
+      "balance_sheet": "Strong cash flows; terms of trade: customers pay in 30 days, Tinna pays suppliers in 68 days (net working capital 6 days). Specific debt figure not stated.",
+      "other_metric": "Market share ~60% in crumb rubber (CRM)/CRMB and ~80% in MRP; 99% material recovery vs 85-90% industry; CRMB market expected to grow 4x (MoEFCC mandate 3% FY27 -> 5% FY29; mgmt sees 1 million MT potential); MRP India adoption <10% vs 49% US / 44% Europe; IOCL-Tinna CRM supply contract signed; R&D spend ~Rs 5 cr",
+      "upside_target": "Industry 4x; revenue ~2x by FY28 (Rs 1,000 cr); video framed as past 45x in 5 years with brighter future",
+      "thesis_crux": "Tinna is the dominant (60-80% share), highest-recovery, port-proximate integrated tire recycler positioned for a structural 4x expansion in CRMB (driven by an impending MoEFCC blending mandate and HAM-contract demand consolidation) plus a deeply underpenetrated MRP market. High regulatory/qualification barriers (4.5-7 years to enter) and dual bargaining power give it a long competitive-advantage and growth-advantage period.",
+      "key_risk": "Mandate is recommended but not yet formally announced; growth thesis depends on policy implementation and management hitting guidance (execution/qualification risk)"
+    },
+    {
+      "company": "Ajax Engineering",
+      "ticker": "",
+      "source_title": "Ajax Engineering: The 77% Giant Set to Surge",
+      "source_date": "2026-03-31",
+      "source_url": "https://gauravtambade.substack.com/p/ajax-engineering-cementing-monopoly",
+      "sector": "Mechanised concrete equipment (Self-Loading Concrete Mixers, boom/concrete pumps)",
+      "market_cap": "~Rs 4,500 crore (also cited ~Rs 4,800 cr / Rs 4,600 cr; ~USD 474 million)",
+      "valuation": "",
+      "profitability": "ROCE 33% (up from 15% three years ago), ROE 25.1%; fixed asset turnover ~8x; strong free cash flows",
+      "growth": "Revenue Rs 2,074 cr in FY25; Indian mechanised concrete equipment market expected to grow from Rs 6,100 cr (FY24) to Rs 17,800 cr by FY29 (~3x); mechanised mixing share to rise from ~25% (FY24) to ~41% (FY29)",
+      "balance_sheet": "Zero debt; robust cash position ~Rs 810 crore (as of Feb 2026); <30 debtor days",
+      "other_metric": "75-77% market share in SLCMs (category creator since 1992); 29,800 units installed; 65 exclusive dealers / 114-130 service touchpoints, 26 states; '6-8-24' service standard; SLCM = 85.13% of FY24 revenue; 19,000-customer base for boom-pump cross-sell; new UDAAN SLCM (0.8 cu.m) targeting untapped Tier 2/3 small contractors; ~70% of revenue tied to govt-funded projects (sold via private contractors); India per-capita cement ~290 kg vs 540 kg global avg",
+      "upside_target": "Title: '77% Giant Set to Surge'; market ~3x by FY29; (no explicit multiple/price target stated)",
+      "thesis_crux": "Ajax created India's SLCM category in 1992 and holds a ~77% share behind an asset-light assembly model, load-cell tech moat, dealer/service network and installed-base flywheel, producing 33% ROCE with zero debt. Strong tailwinds (mechanisation shift, labour codes, CEV5 consolidation, urban vertical construction via boom pumps, and a new UDAAN machine for the untapped rural market) set up a repeat of its category-creation playbook into a market larger than the one it already owns.",
+      "key_risk": "Revenue concentration in SLCMs (85% of FY24); supply-chain dependence on third-party engines/hydraulics; all manufacturing in Karnataka (regional concentration); demand tied to cyclical government capex"
+    },
+    {
+      "company": "Macpower CNC",
+      "ticker": "",
+      "source_title": "Macpower CNC: The \"Picks and Shovels\" of India's Manufacturing Decade",
+      "source_date": "2025-12-31",
+      "source_url": "https://gauravtambade.substack.com/p/macpower-cnc-the-picks-and-shovels",
+      "sector": "CNC machine tools (capital goods / manufacturing equipment)",
+      "market_cap": "",
+      "valuation": "",
+      "profitability": "",
+      "growth": "",
+      "balance_sheet": "",
+      "other_metric": "",
+      "upside_target": "",
+      "thesis_crux": "Per the post subtitle, Macpower CNC is framed as a 'picks-and-shovels' structural compounding play on India's policy-backed manufacturing decade, moving beyond sector cyclicality. NOTE: full article body could not be retrieved (post is a podcast/video type with empty body_html), so no financials were extractable.",
+      "key_risk": ""
+    }
+  ],
+  "no_pick_posts": [
+    {
+      "title": "An Investor's Guide to navigating around Macros",
+      "date": "2026-04-14",
+      "reason": "Thematic macro framework (Neelkanth Mishra themes: real estate/infrastructure and credit). Names hunting grounds and re-references prior picks (Ajax, Tinna) but introduces no new specific stock recommendation."
+    },
+    {
+      "title": "Guns, Germs, and Compounding",
+      "date": "2026-03-14",
+      "reason": "Philosophy/mental-models essay mapping 'Guns, Germs and Steel' onto investing frameworks (cash flow, high-ROCE assets, replicability). Uses Asian Paints only as illustration; no stock pick."
+    },
+    {
+      "title": "Beyond Capital Returns: Understanding Qualification-Gated Industries",
+      "date": "2025-12-20",
+      "reason": "Educational framework piece on Edward Chancellor's capital-cycle theory and 'qualification gates' (aerospace, pharma, semis). Conceptual only; no specific stock recommendation."
+    }
+  ]
+}

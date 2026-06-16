@@ -1,0 +1,98 @@
+{
+  "question": "the difference between return of capital and return on capital, distribution coverage, and margin of safety for a bond-like yield instrument",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address the difference between \"return of capital\" and \"return on capital,\" nor do they explain \"distribution coverage\" for a bond-like yield instrument. However, they do provide insight into margin of safety for such instruments:\n\n- Margin of safety is defined as the difference between the market price and the actual equity of the business, or, in another context, the difference between a company's book value per share and its market price. This concept reduces risk if the price approaches book value while earnings remain positive[[margin-of-safety-is-the-difference-between-market-price-and-equity]][[use-margin-of-safety-by-comparing-book-value-and-market-price]]. For bond-like instruments, margin of safety can also be understood as buying below intrinsic value, ensuring a buffer against adverse outcomes[[intrinsic-value-discount-to-value]].\n\nRegarding bond returns:\n- The price paid for a bond relative to its face value significantly impacts actual return, often more than the stated coupon yield[[purchase-price-drives-bond-return]].\n- Inflation erodes bond returns, so the real return is the bond yield minus the inflation rate[[inflation-erodes-bond-returns]].\n\nBut the notes do not explain \"return of capital,\" \"return on capital,\" or \"distribution coverage\" for bond-like instruments.",
+  "sources": [
+    {
+      "slug": "margin-of-safety-is-the-difference-between-market-price-and-equity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5226356387138367,
+      "citation": "[[margin-of-safety-is-the-difference-between-market-price-and-equity]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "compare-expected-returns-across-asset-classes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4413790702819824,
+      "citation": "[[compare-expected-returns-across-asset-classes]]",
+      "source_note": "[[6-what-is-a-bond]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-margin-of-safety-by-comparing-book-value-and-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[use-margin-of-safety-by-comparing-book-value-and-market-price]]",
+      "source_note": "[[4-pe-finding-basic-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "inflation-erodes-bond-returns",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.528668999671936,
+      "citation": "[[inflation-erodes-bond-returns]]",
+      "source_note": "[[13-what-is-inflation]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47274112701416016,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "purchase-price-drives-bond-return",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49619925022125244,
+      "citation": "[[purchase-price-drives-bond-return]]",
+      "source_note": "[[8-value-a-bond-and-calculate-yield-to-maturity-ytm]]",
+      "resolves": true
+    },
+    {
+      "slug": "compare-expected-returns-relatively",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47836607694625854,
+      "citation": "[[compare-expected-returns-relatively]]",
+      "source_note": "[[11-what-is-the-fed]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-bonds-when-yield-curve-signals-high-rates",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[buy-bonds-when-yield-curve-signals-high-rates]]",
+      "source_note": "[[16-how-to-use-a-bond-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-as-an-investment-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48295801877975464,
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "8-value-a-bond-and-calculate-yield-to-maturity-ytm",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[8-value-a-bond-and-calculate-yield-to-maturity-ytm#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

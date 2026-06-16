@@ -1,0 +1,98 @@
+{
+  "question": "Genus Power smart electricity meters: a company with government-driven demand, large order book, ROCE 20%, ROE 27%, but chronically negative FCF due to working capital intensity. How do we value owner earnings for WC-heavy businesses? Does government as the only customer create a durable moat or a dependency risk?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To value owner earnings in working capital\u2013intensive businesses like Genus Power, Warren Buffett emphasizes focusing on \"owner earnings,\" which means evaluating the true cash generation of the business, not just reported profits. Owner earnings are what really count, so if a business has chronically negative free cash flow due to high working capital needs, this must be factored into the valuation\u2014reported ROCE and ROE may overstate the economic reality if cash is not actually being generated for owners [[owner-earnings-focus]].\n\nRegarding the government as the only customer, this creates both potential for a moat and a dependency risk. Buffett and Munger judge a company's moat by the intensity of customer loyalty and the competitive strength it provides [[customer-love-as-moat]] [[customer-love-as-indicator-of-moat]]. However, a single customer\u2014especially a government\u2014can also introduce significant risk, as the business becomes highly dependent on policy, budget cycles, and the stability of that relationship. Buffett and Munger have a strong preference for stable businesses and are wary of risks introduced by change or dependency [[averse-to-change-in-businesses]].\n\nIn summary:\n- Value owner earnings by focusing on actual cash generation after accounting for working capital needs, not just accounting profits [[owner-earnings-focus]].\n- A government customer can provide a moat if the relationship is stable and the product is indispensable, but it also creates a dependency risk that must be carefully considered [[averse-to-change-in-businesses]].",
+  "sources": [
+    {
+      "slug": "customer-love-as-moat",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49359580874443054,
+      "citation": "[[customer-love-as-moat]]",
+      "source_note": "[[charlie-munger-talks-investing-becoming-a-billionaire-the-fed-tech-crypto-and-mo]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-quality-businesses-at-a-discount",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5442989468574524,
+      "citation": "[[invest-in-quality-businesses-at-a-discount]]",
+      "source_note": "[[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-invest-based-on-personality-cults",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5453039407730103,
+      "citation": "[[do-not-invest-based-on-personality-cults]]",
+      "source_note": "[[warren-buffett-s-warning-about-ai-deepfake-videos-of-him-and-why-gold-prices-may]]",
+      "resolves": true
+    },
+    {
+      "slug": "averse-to-change-in-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5497549772262573,
+      "citation": "[[averse-to-change-in-businesses]]",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "customer-love-as-indicator-of-moat",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5545587539672852,
+      "citation": "[[customer-love-as-indicator-of-moat]]",
+      "source_note": "[[charlie-munger-talks-activision-investing-russia-and-why-he-s-not-a-fan-of-bitco]]",
+      "resolves": true
+    },
+    {
+      "slug": "vigilant-leadership-on-debt",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5578187704086304,
+      "citation": "[[vigilant-leadership-on-debt]]",
+      "source_note": "[[18-warren-buffett-s-1st-rule-what-is-the-current-ratio-and-the-debt-to-equity-ra]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5585038065910339,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-incentives-to-what-management-controls",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5598208904266357,
+      "citation": "[[align-incentives-to-what-management-controls]]",
+      "source_note": "[[2006-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "culture-of-continuous-improvement-as-moan",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.561292827129364,
+      "citation": "[[culture-of-continuous-improvement-as-moan]]",
+      "source_note": "[[warren-buffett-on-electric-vehicles-byd-investment-may-6-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-fundamentals-not-hype",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5633111596107483,
+      "citation": "[[focus-on-fundamentals-not-hype]]",
+      "source_note": "[[warren-buffett-s-warning-about-ai-deepfake-videos-of-him-and-why-gold-prices-may]]",
+      "resolves": true
+    }
+  ]
+}

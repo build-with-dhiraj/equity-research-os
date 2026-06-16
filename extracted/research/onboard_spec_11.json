@@ -1,0 +1,133 @@
+{
+  "stocks": [
+    {
+      "ticker": "NH",
+      "company": "Narayana Health",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "thesis": "Top hospital franchise flagged by valuation screen at ~30x (lower quartile of peers) at an inflection; long bed-capacity gestation aligned w"
+    },
+    {
+      "ticker": "IRIS",
+      "company": "IRIS Business Services",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "high",
+      "thesis": "Only listed pure-play RegTech SaaS in India (BSE; ~Rs491 Cr mcap, 22% ROE) \u2014 covered twice (deep-dive + Business Story #3) = high conviction"
+    },
+    {
+      "ticker": "WENDT",
+      "company": "Wendt",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "thesis": "High-quality, illiquid super-abrasives niche leader \u2014 'rough edges, sharp business' compounder."
+    },
+    {
+      "ticker": "KRONOX",
+      "company": "Kronox Lab Sciences",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "thesis": "High-purity specialty fine-chemicals maker with a hard-to-replicate purity/quality moat across pharma, nutra, research and agrochem end-mark"
+    },
+    {
+      "ticker": "MEDIASSIST",
+      "company": "Medi Assist Healthcare Services",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "thesis": "India's largest health-insurance TPA \u2014 an asset-light, sticky claims-processing toll-booth misread as a 'claim form' business."
+    },
+    {
+      "ticker": "TEGA",
+      "company": "Tega Industries",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "conviction": "medium",
+      "thesis": "Critical mining-consumables compounder with recurring revenue, riding the global critical-minerals race."
+    },
+    {
+      "ticker": "VENUSREM",
+      "company": "Venus Remedies",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "thesis": "Pharma turnaround bought ~Rs450 (~600cr mcap) on reasonable numbers with free optionality; went net-cash, margins >20%, ~2.5x in under a yea"
+    },
+    {
+      "ticker": "PFC",
+      "company": "Power Finance Corporation",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "thesis": "Power-financier core holding since Dec-2022 (dividend yield + power-sector-revival optionality, then growth + profitability surprise). Highe"
+    },
+    {
+      "ticker": "RECLTD",
+      "company": "REC Ltd",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "conviction": "high",
+      "thesis": "Twin power-financier core holding alongside PFC; superior risk-reward vs the IREDA IPO; reiterated across multiple posts = highest convictio"
+    },
+    {
+      "ticker": "EDELWEISS",
+      "company": "Edelweiss Financial Services",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "conviction": "high",
+      "thesis": "Classic holdco special-situation: post-Nuvama demerger, six more verticals lined up for IPOs \u2014 one of India's cleanest sum-of-the-parts unlo"
+    },
+    {
+      "ticker": "JINDRILL",
+      "company": "Jindal Drilling & Industries",
+      "writers": [
+        "Ankit Kanodia",
+        "Mannsher Gill"
+      ],
+      "conviction": "medium",
+      "thesis": "Under-followed offshore drilling / oilfield-services play that bought high-value rigs for cents on the dollar in the downturn; set up for re"
+    }
+  ],
+  "author_colors": {
+    "Gaurav Agrawal": {
+      "handle": "91capital",
+      "label": "G. Agrawal (91capital)",
+      "rgb": [
+        0.78,
+        0.09,
+        0.52
+      ]
+    },
+    "Ankit Kanodia": {
+      "handle": "zennivesh",
+      "label": "A. Kanodia (zennivesh)",
+      "rgb": [
+        0.2,
+        0.2,
+        0.62
+      ]
+    },
+    "Mannsher Gill": {
+      "handle": "margin0fsafety",
+      "label": "M. Gill (margin0fsafety)",
+      "rgb": [
+        0.45,
+        0.3,
+        0.13
+      ]
+    }
+  }
+}

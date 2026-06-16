@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-06-09T13:53:14.520259+00:00",
+  "letters": {
+    "1957": {
+      "status": "ingested",
+      "chars": 8316,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1957.md"
+    },
+    "1958": {
+      "status": "ingested",
+      "chars": 9615,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1958.md"
+    },
+    "1959": {
+      "status": "ingested",
+      "chars": 23449,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1959.md"
+    },
+    "1960": {
+      "status": "ingested",
+      "chars": 17378,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1960.md"
+    },
+    "1961": {
+      "status": "failed",
+      "url": "https://csinvesting.org/1961/01/01/buffett-partnership-letter-1961/"
+    },
+    "1962": {
+      "status": "ingested",
+      "chars": 53387,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1962.md"
+    },
+    "1963": {
+      "status": "ingested",
+      "chars": 64406,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md"
+    },
+    "1964": {
+      "status": "ingested",
+      "chars": 52380,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1964.md"
+    },
+    "1965": {
+      "status": "ingested",
+      "chars": 65912,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md"
+    },
+    "1966": {
+      "status": "ingested",
+      "chars": 54935,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md"
+    },
+    "1967": {
+      "status": "ingested",
+      "chars": 51027,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md"
+    },
+    "1968": {
+      "status": "ingested",
+      "chars": 28932,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1968.md"
+    },
+    "1969": {
+      "status": "ingested",
+      "chars": 75474,
+      "path": "/Users/pw/invest/vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md"
+    }
+  },
+  "stats": {
+    "ingested": 12,
+    "skipped": 0,
+    "failed": 1
+  }
+}

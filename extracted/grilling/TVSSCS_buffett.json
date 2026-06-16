@@ -1,0 +1,98 @@
+{
+  "question": "For a capital-intensive logistics company just turning profitable after losses with lease-heavy debt and thin owner earnings: what does Buffett say about the quality of earnings in asset-heavy businesses, when turnarounds are worth backing versus value traps, and how to think about owner earnings vs EBITDA in businesses with large non-cash charges?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett emphasizes that in asset-heavy businesses, owner earnings\u2014not accounting earnings or EBITDA\u2014are the best measure of true economic value. Owner earnings are calculated as reported earnings plus non-cash charges (like depreciation) minus the capital expenditures required to maintain the business\u2019s competitive position. This approach is especially important in capital-intensive businesses, where large non-cash charges and ongoing capital needs can make EBITDA and accounting profits misleading. Buffett states that owner earnings \"better approximates economic earnings than GAAP alone\" and that you must \"fully understand the difference though between owner's earnings and accounting's earnings from a general standpoint ... all that EPS isn't going to necessarily materialize into actual earnings into your pocket\" [[owner-earnings-vs-accounting-earnings]] [[owners-earnings-vs-accounting-earnings]].\n\nWhen evaluating turnarounds versus value traps, Buffett advises patience and discipline in capital allocation. He suggests only investing when the price/value equation is favorable and the business meets strict criteria for long-term holding. If these criteria are not met, it is better to hold cash and wait for a true opportunity, rather than risk capital on a potential value trap [[capital-allocation-requires-patience-and-value-discipline]].\n\nIn summary, for a capital-intensive logistics company with thin owner earnings and lease-heavy debt, Buffett would focus on owner earnings (not EBITDA), carefully assess the capital required to sustain the business, and only back a turnaround if the business demonstrates the potential for strong, durable cash flows and meets strict value criteria. Otherwise, he would recommend patience and maintaining cash for better opportunities [[owner-earnings-vs-accounting-earnings]] [[owners-earnings-vs-accounting-earnings]] [[capital-allocation-requires-patience-and-value-discipline]] [[invest-in-quality-assets-with-durable-cash-flows]].",
+  "sources": [
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.425834983587265,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4351471960544586,
+      "citation": "[[focus-on-long-term-intrinsic-value]]",
+      "source_note": "[[2014-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4360778331756592,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.437660276889801,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-requires-patience-and-value-discipline",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43810388445854187,
+      "citation": "[[capital-allocation-requires-patience-and-value-discipline]]",
+      "source_note": "[[berkshire-letter-2021]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4395339787006378,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-quality-assets-with-durable-cash-flows",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4454304873943329,
+      "citation": "[[invest-in-quality-assets-with-durable-cash-flows]]",
+      "source_note": "[[warren-buffett-s-cash-pile-reaches-record-325-billion]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4457113742828369,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-cash-for-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4476248025894165,
+      "citation": "[[maintain-cash-for-opportunity]]",
+      "source_note": "[[warren-buffett-s-2-key-tenets-are-diversification-and-time-cfra-vice-president-s]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "For an asset-light EPC/engineering company with project-order cyclicality and no pricing power on inputs, what does Munger say about circle of competence, moat durability, and the inversion test: what would have to be true for this business to destroy value permanently?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Munger emphasizes several core principles relevant to evaluating an asset-light EPC/engineering company with project-order cyclicality and no pricing power on inputs:\n\n**Circle of Competence:** He insists you should only invest in businesses you can understand and confidently predict their future. If the business is highly unpredictable due to cyclicality and lack of pricing power, it likely falls outside your circle of competence. \"Both Munger and Buffett believe the circle of competence; they stick to things that they could understand but what it really means is predictability\" [[stick-to-circle-of-competence]].\n\n**Moat Durability:** Munger stresses the importance of focusing on businesses with durable competitive advantages, and carefully assessing the probability of that durability before investing. If the company lacks pricing power and faces project-order cyclicality, its moat may be weak or easily eroded. \"We are looking for things where we do get into the durability of the competitive advantage...\" [[prioritize-durable-competitive-advantage]]. He also warns that a strong market position or 'moat' does not guarantee investment success if the underlying business remains highly competitive or vulnerable: \"I didn\u2019t stop to realize they\u2019s still a goddamn retailer... it\u2019s going to be a competitive business\" [[do-not-be-charmed-by-moats-alone]].\n\n**Inversion Test:** Munger\u2019s inversion principle asks what would have to be true for the business to destroy value permanently. For this type of company, value destruction would likely occur if:\n- The business remains highly competitive and vulnerable, with no pricing power and no durable moat.\n- Management fails to defend and improve its competitive position (\"you certainly should be working at improving your own moat and defending your own moat all of the time\" [[defend-and-improve-your-moat]]).\n- The company operates outside your circle of competence, making its future unpredictable.\n- You ignore the need for a margin of safety, paying too much for a business with uncertain prospects (\"you always leave a margin of safety you don\u2019t you don\u2019t try to cut things that close\" [[demand-a-margin-of-safety]]).\n\nIn summary, Munger would say that permanent value destruction is likely if you invest outside your circle of competence, in a business with no durable moat, no pricing power, and high cyclicality\u2014especially if you fail to demand a margin of safety and do not continuously defend and improve the competitive position [[stick-to-circle-of-competence]], [[prioritize-durable-competitive-advantage]], [[do-not-be-charmed-by-moats-alone]], [[defend-and-improve-your-moat]], [[demand-a-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4704899787902832,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4786897301673889,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48167651891708374,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48372113704681396,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "consider-both-risks-and-benefits",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4868367910385132,
+      "citation": "[[consider-both-risks-and-benefits]]",
+      "source_note": "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.488506555557251,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4889698624610901,
+      "citation": "[[charlie-munger]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49766695499420166,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "stick-to-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49774348735809326,
+      "citation": "[[stick-to-circle-of-competence]]",
+      "source_note": "[[charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-control-and-flexibility-over-your-capital",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5007867217063904,
+      "citation": "[[maintain-control-and-flexibility-over-your-capital]]",
+      "source_note": "[[charlie-munger-if-you-re-over-55-move-your-money-out-of-these-4-places-now]]",
+      "resolves": true
+    }
+  ]
+}

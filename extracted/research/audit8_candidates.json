@@ -1,0 +1,1728 @@
+{
+  "dashboard_ticker_count": 78,
+  "per_writer": [
+    {
+      "writer": "Sajal Kapoor (antifragilethinking)",
+      "n_picks": 99,
+      "n_on_dashboard": 12,
+      "n_already_reviewed": 0,
+      "n_new": 87
+    },
+    {
+      "writer": "Uday Chandak (udaychandak)",
+      "n_picks": 11,
+      "n_on_dashboard": 3,
+      "n_already_reviewed": 0,
+      "n_new": 8
+    },
+    {
+      "writer": "The Investor Lens (Sajal Kapoor / theloggicalinvestor)",
+      "n_picks": 13,
+      "n_on_dashboard": 0,
+      "n_already_reviewed": 10,
+      "n_new": 3
+    },
+    {
+      "writer": "Rohit Tomar (rtomar)",
+      "n_picks": 21,
+      "n_on_dashboard": 2,
+      "n_already_reviewed": 0,
+      "n_new": 19
+    },
+    {
+      "writer": "Neel Chhabra (neelchhabra)",
+      "n_picks": 15,
+      "n_on_dashboard": 2,
+      "n_already_reviewed": 0,
+      "n_new": 13
+    },
+    {
+      "writer": "value2wealth",
+      "n_picks": 2,
+      "n_on_dashboard": 0,
+      "n_already_reviewed": 0,
+      "n_new": 2
+    },
+    {
+      "writer": "Manthan Rastogi (manthanrastogi)",
+      "n_picks": 10,
+      "n_on_dashboard": 1,
+      "n_already_reviewed": 0,
+      "n_new": 9
+    },
+    {
+      "writer": "First Principles Investing (Rahul Rao / firstprinciplesinvesting)",
+      "n_picks": 34,
+      "n_on_dashboard": 3,
+      "n_already_reviewed": 0,
+      "n_new": 31
+    }
+  ],
+  "new_candidates": [
+    {
+      "company": "Blue Jet Healthcare",
+      "ticker": "BLUEJET",
+      "writers": [
+        "Rohit Tomar",
+        "Manthan Rastogi",
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-06-03",
+      "paywalled": false,
+      "thesis_oneliner": "Contrast-media/specialty-intermediate CDMO supplying all four global imaging giants at ~65% margins; one ship-stuck quarter crashed it ~70% (deferred-not-lost) \u2014 convergence of 3 writers."
+    },
+    {
+      "company": "Shilpa Medicare",
+      "ticker": "SHILPAMED",
+      "writers": [
+        "Rohit Tomar",
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-28",
+      "paywalled": false,
+      "thesis_oneliner": "Oncology-API + biologics + novel-formulation turnaround; CEO 'heavy lifting complete', FY27 framed as inflection across three-engine model (Rohit multi-post + Sajal Divi's-contrast)."
+    },
+    {
+      "company": "Unicommerce eSolutions",
+      "ticker": "UNICOMMERCE",
+      "writers": [
+        "Uday Chandak",
+        "Neel Chhabra"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-24",
+      "paywalled": false,
+      "thesis_oneliner": "Picks-and-shovels omnichannel order-management SaaS 'digital toll-booth' for fragmenting Indian e-commerce; logistics acquisition defends the stack (2 writers, Uday 2 posts)."
+    },
+    {
+      "company": "Sammaan Capital",
+      "ticker": "SAMMAANCAP",
+      "writers": [
+        "Uday Chandak",
+        "First Principles Investing"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-06-10",
+      "paywalled": false,
+      "thesis_oneliner": "Post-IHC cleaned-up NBFC (ex-Indiabulls Housing): legacy book written down, NPAs reset; thesis hinges on profitably growing the ~Rs53,160 Cr AUM with cheaper funding (Uday 3 posts)."
+    },
+    {
+      "company": "Aarti Drugs",
+      "ticker": "AARTIDRUGS",
+      "writers": [
+        "Rohit Tomar",
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-22",
+      "paywalled": false,
+      "thesis_oneliner": "API maker (<Rs3,500 Cr) embedded in global pharma supply chains at ~16x PE, 117% cash flow, expansion done, re-rating not yet started (2 writers)."
+    },
+    {
+      "company": "Tarsons Products",
+      "ticker": "TARSONS",
+      "writers": [
+        "Rohit Tomar",
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-17",
+      "paywalled": false,
+      "thesis_oneliner": "Lab-plasticware franchise (>50% EBITDA margins) down ~75-82% from post-IPO peak for non-business reasons; nerbe-plus adds EU distribution \u2014 but Sajal flags 'growth deferred' caution (2 writers)."
+    },
+    {
+      "company": "Indian Energy Exchange",
+      "ticker": "IEX",
+      "writers": [
+        "Sajal Kapoor",
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-14",
+      "paywalled": false,
+      "thesis_oneliner": "Power-trading near-monopoly, asset-light compounding machine; key debate is market-coupling regulatory risk to the moat (2 writers)."
+    },
+    {
+      "company": "Natco Pharma",
+      "ticker": "NATCOPHARM",
+      "writers": [
+        "Sajal Kapoor",
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-30",
+      "paywalled": false,
+      "thesis_oneliner": "Post-gRevlimid base-rebuild; ~Rs2,000 Cr net cash funding complex-generics + agrochem + new-API reinvention (2 writers)."
+    },
+    {
+      "company": "Carborundum Universal (CUMI)",
+      "ticker": "CARBORUNIV",
+      "writers": [
+        "Sajal Kapoor",
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-10",
+      "paywalled": false,
+      "thesis_oneliner": "Abrasives/ceramics/electrominerals Murugappa franchise moving from commodities to solutions; surrogate on India manufacturing renaissance (2 writers)."
+    },
+    {
+      "company": "Syngene International",
+      "ticker": "SYNGENE",
+      "writers": [
+        "Sajal Kapoor",
+        "Neel Chhabra"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-04-04",
+      "paywalled": false,
+      "thesis_oneliner": "'Big daddy of CRDMO', Biocon-parent skin-in-the-game; waiting for the second (manufacturing) engine to fire (2 writers)."
+    },
+    {
+      "company": "Intellect Design Arena",
+      "ticker": "INTELLECT",
+      "writers": [
+        "Sajal Kapoor",
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-10-31",
+      "paywalled": false,
+      "thesis_oneliner": "Banking/financial-services product-IP platform built on first-principles 'design DNA' with surface-area optionality (2 writers; Neel post is older 2021)."
+    },
+    {
+      "company": "Neuland Laboratories",
+      "ticker": "NEULANDLAB",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-13",
+      "paywalled": true,
+      "thesis_oneliner": "Lumpy-but-predictable CMS/CDMO with deep IP and 40-year fractal patterns; ride quarterly volatility for terminal value (~14 posts, anchor name)."
+    },
+    {
+      "company": "Divi's Laboratories",
+      "ticker": "DIVISLAB",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-14",
+      "paywalled": true,
+      "thesis_oneliner": "'TSMC of pharma' \u2014 backward-integrated, debt-free, capability-dense API/CDMO foundry innovators outsource to (~7 posts, his most detailed teardown)."
+    },
+    {
+      "company": "Sai Life Sciences",
+      "ticker": "SAILIFE",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-08",
+      "paywalled": true,
+      "thesis_oneliner": "CRDMO compounder; long-term integrated discovery-to-manufacturing signal amid post-IPO noise (~10 posts)."
+    },
+    {
+      "company": "Aether Industries",
+      "ticker": "AETHER",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-04-15",
+      "paywalled": true,
+      "thesis_oneliner": "R&D-led specialty/CDMO chemistry with long growth runway; capex-to-revenue optionality, infinite-game framing (~6 posts)."
+    },
+    {
+      "company": "Piramal Pharma",
+      "ticker": "PPLPHARMA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-04-16",
+      "paywalled": true,
+      "thesis_oneliner": "Complex multi-segment global CDMO + consumer + hospital generics; near-term volatility unlocking long-term value (~6 posts)."
+    },
+    {
+      "company": "Shivalik Rasayan",
+      "ticker": "SHIVALIK",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-16",
+      "paywalled": false,
+      "thesis_oneliner": "Microcap agrochem/API 'Santaap mein Sukh' turnaround emerging from a long dark phase; stoicism-lens contrarian (~6 posts)."
+    },
+    {
+      "company": "Hikal",
+      "ticker": "HIKAL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2025-11-14",
+      "paywalled": false,
+      "thesis_oneliner": "Crop-protection + pharma chemistry patience bet on eventual lifetime high \u2014 but writer himself repeatedly flags it a frustrating 'never-performer'."
+    },
+    {
+      "company": "SeQuent Scientific",
+      "ticker": "SEQUENT",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2025-11-18",
+      "paywalled": true,
+      "thesis_oneliner": "Animal-health API leader; SeQuent-Viyash merger (Dr. Hari Babu) prune-pivot-profit transformation into a broader CDMO (~6 posts)."
+    },
+    {
+      "company": "Anthem Biosciences",
+      "ticker": "ANTHEM",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-05",
+      "paywalled": true,
+      "thesis_oneliner": "High-margin CRDMO + specialty fermentation; second-level-thinking quality compounder post-IPO (~5 posts)."
+    },
+    {
+      "company": "Navin Fluorine International",
+      "ticker": "NAVINFLUOR",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-09",
+      "paywalled": true,
+      "thesis_oneliner": "Fluorine-specialty CDMO, antifragile-by-design, disciplined high-quality growth, preferred over commodity Vinati (~4 posts)."
+    },
+    {
+      "company": "Jagsonpal Pharma",
+      "ticker": "JAGSNPHARM",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-03-12",
+      "paywalled": true,
+      "thesis_oneliner": "Asset-light, cash-rich niche branded 'quasi-consumption' pharma SIP play with new-promoter cleanup (~5 posts)."
+    },
+    {
+      "company": "Aarti Pharmalabs",
+      "ticker": "AARTIPHARM",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-30",
+      "paywalled": false,
+      "thesis_oneliner": "Xanthine + CDMO de-merged play; question is whether heavy capex builds a durable moat or just commoditised capacity (~4 posts, appears in 2 of his feeds)."
+    },
+    {
+      "company": "Interarch Building Solutions",
+      "ticker": "INTERARCH",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2025-11-09",
+      "paywalled": false,
+      "thesis_oneliner": "Pre-engineered steel buildings 'zero-to-one' moat + value assessment \u2014 though he flagged a (hopefully temporary) exit Feb-2026 (~4 posts)."
+    },
+    {
+      "company": "Azad Engineering",
+      "ticker": "AZAD",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-27",
+      "paywalled": true,
+      "thesis_oneliner": "Precision aero/energy/turbine components with multi-decade LTAs; founder-led skin-in-the-game compounder (~3 posts)."
+    },
+    {
+      "company": "Sansera Engineering",
+      "ticker": "SANSERA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-05-29",
+      "paywalled": true,
+      "thesis_oneliner": "Precision auto/aero/defense components; not diversification but capability-compounding into higher-value tech-agnostic parts (~3 posts, appears in 2 feeds)."
+    },
+    {
+      "company": "Solara Active Pharma Sciences",
+      "ticker": "SOLARA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-07",
+      "paywalled": false,
+      "thesis_oneliner": "Turnaround 'Santaap mein Sukh'; Shasun-to-Solara 3.0 CDMO pivot with new management, deep-value contrarian (~17 posts, family-portfolio name)."
+    },
+    {
+      "company": "FDC",
+      "ticker": "FDC",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-06",
+      "paywalled": false,
+      "thesis_oneliner": "Cash-rich branded-formulation OTC play; debate on whether stagnation is terminal vs fixable 'turkey' problem (~4 posts)."
+    },
+    {
+      "company": "Kajaria Ceramics",
+      "ticker": "KAJARIACER",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-05-08",
+      "paywalled": true,
+      "thesis_oneliner": "Tiles market-leader cyclical bet on demand recovery; quality franchise waiting for growth (~6 posts, mostly early-2025 \u2014 may be stale)."
+    },
+    {
+      "company": "Eureka Forbes",
+      "ticker": "EUREKAFORBE",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-15",
+      "paywalled": true,
+      "thesis_oneliner": "Post-Advent turnaround consumer-durables (water/vacuum) franchise; record profits but later 'anti-halo' caution flagged."
+    },
+    {
+      "company": "Jubilant Ingrevia",
+      "ticker": "JUBLINGREA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-05",
+      "paywalled": true,
+      "thesis_oneliner": "Specialty-chem + nutrition + life-sciences-chem; ambidextrous growth with smart price-war strategy (~5 posts)."
+    },
+    {
+      "company": "Deepak Nitrite",
+      "ticker": "DEEPAKNTR",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-21",
+      "paywalled": false,
+      "thesis_oneliner": "Phenol/intermediates chemistry leader; cyclical 'Santaap mein Sukh' run-rate / expectations-investing watch (~4 posts)."
+    },
+    {
+      "company": "Orchid Pharma",
+      "ticker": "ORCHPHARM",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-06",
+      "paywalled": true,
+      "thesis_oneliner": "Cefiderocol/novel-antibiotic optionality; short-term fragility, asymmetric long-term payoff (~4 posts)."
+    },
+    {
+      "company": "Supriya Lifesciences",
+      "ticker": "SUPRIYA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-29",
+      "paywalled": true,
+      "thesis_oneliner": "Niche API leader (antihistamine/analgesic) with backward integration and export franchise (~3 posts)."
+    },
+    {
+      "company": "Windlas Biotech",
+      "ticker": "WINDLAS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-12-18",
+      "paywalled": true,
+      "thesis_oneliner": "CDMO/CMO formulations + trade-generics + complex products; clear-thinking quality small-cap (~3 posts)."
+    },
+    {
+      "company": "Kopran",
+      "ticker": "KOPRAN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-14",
+      "paywalled": true,
+      "thesis_oneliner": "API + sterile formulations small-cap; contrarian 'pain-to-gain' turnaround \u2014 also flagged among 'never-performers' (~4 posts)."
+    },
+    {
+      "company": "Advanced Enzyme Technologies",
+      "ticker": "ADVENZYMES",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-12",
+      "paywalled": true,
+      "thesis_oneliner": "Enzyme-platform niche leader; probiotics/nutraceutical optionality on a high-ROCE base (~3 posts)."
+    },
+    {
+      "company": "Privi Speciality Chemicals",
+      "ticker": "PRIVISCL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-09",
+      "paywalled": true,
+      "thesis_oneliner": "Aroma-chemicals specialty leader; steady growth with smart pivots and sustainable advantages (~3 posts)."
+    },
+    {
+      "company": "Narayana Hrudayalaya (sector framing)",
+      "ticker": "NH-DUP",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-12-17",
+      "paywalled": true,
+      "thesis_oneliner": "NOTE: NH already dossiered (AVOID). Listed only for completeness; do not re-onboard."
+    },
+    {
+      "company": "Newgen Software Technologies",
+      "ticker": "NEWGEN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-02",
+      "paywalled": true,
+      "thesis_oneliner": "Low-code BPM/ECM product IP with R&D-driven asymmetry; don't be fooled by quarterly randomness (~3 posts)."
+    },
+    {
+      "company": "Sona BLW Precision Forgings (Sona Comstar)",
+      "ticker": "SONACOMS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-26",
+      "paywalled": true,
+      "thesis_oneliner": "EV-driveline content-per-vehicle flywheel; challenges-to-cashflow compounding (~2 posts)."
+    },
+    {
+      "company": "RateGain Travel Technologies",
+      "ticker": "RATEGAIN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-22",
+      "paywalled": true,
+      "thesis_oneliner": "Travel/hospitality SaaS distribution-tech; AI-led acceleration and scale (~2 posts)."
+    },
+    {
+      "company": "Gland Pharma",
+      "ticker": "GLAND",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-19",
+      "paywalled": true,
+      "thesis_oneliner": "Injectable B2B generics + Cenexi biologics; patient 'waiting by the tree' optionality (Cake-Icing with OneSource) (~3 posts)."
+    },
+    {
+      "company": "Cohance Lifesciences",
+      "ticker": "COHANCE",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-04",
+      "paywalled": true,
+      "thesis_oneliner": "Merged Suven-led ADC/specialty-API CDMO; skin-in-the-game quality compounder (~2 posts)."
+    },
+    {
+      "company": "Alivus Life Sciences",
+      "ticker": "ALIVUS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-22",
+      "paywalled": true,
+      "thesis_oneliner": "Ex-Glenmark Life API leader; clean balance sheet, enduring cash, economies-of-scope into CDMO (~2 posts)."
+    },
+    {
+      "company": "Dishman Carbogen Amcis (DCAL)",
+      "ticker": "DISHMAN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-06",
+      "paywalled": true,
+      "thesis_oneliner": "CDMO with strong development pipeline but elusive commercial payoff; optionality-vs-execution debate."
+    },
+    {
+      "company": "Chambal Fertilisers & Chemicals",
+      "ticker": "CHAMBLFERT",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-11",
+      "paywalled": true,
+      "thesis_oneliner": "Cash-generative urea + crop-nutrition; cheap-optionality valuation via Talebian heuristics (a trade that 'played out')."
+    },
+    {
+      "company": "Praj Industries (sector framing)",
+      "ticker": "PRAJIND-DUP",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-09-30",
+      "paywalled": true,
+      "thesis_oneliner": "NOTE: PRAJIND already dossiered. Ethanol/bioenergy + industrial-biotech engineering leader; listed only for completeness."
+    },
+    {
+      "company": "Sagility India",
+      "ticker": "SAGILITY",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-10-29",
+      "paywalled": true,
+      "thesis_oneliner": "US healthcare-payer BPM outsourcing; AI-augmented scale opportunity (~2 posts, paired with IKS)."
+    },
+    {
+      "company": "Tata Elxsi",
+      "ticker": "TATAELXSI",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-10-25",
+      "paywalled": true,
+      "thesis_oneliner": "Design/ER&D services comparative thought-experiment vs Persistent \u2014 not a hard buy."
+    },
+    {
+      "company": "Persistent Systems",
+      "ticker": "PERSISTENT",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-10-25",
+      "paywalled": true,
+      "thesis_oneliner": "Mid-cap IT-services growth comparative vs Tata Elxsi; thought-experiment on durable compounding."
+    },
+    {
+      "company": "Ather Energy",
+      "ticker": "ATHERENERG",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-10-17",
+      "paywalled": true,
+      "thesis_oneliner": "EV two-wheeler 'zero-to-one' optionality-to-dominance pioneer bet (multibagger framing)."
+    },
+    {
+      "company": "Chemplast Sanmar",
+      "ticker": "CHEMPLASTS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-02-10",
+      "paywalled": true,
+      "thesis_oneliner": "Specialty-PVC/custom-manufacturing chemistry; cyclical 'Santaap mein Sukh' contrarian (~2 posts, may be stale)."
+    },
+    {
+      "company": "Max India",
+      "ticker": "MAXIND",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-06-12",
+      "paywalled": false,
+      "thesis_oneliner": "Senior-care + health-allied holding 'building a lighthouse before the ships arrive'; long-runway optionality (freshest, 2026-06-12)."
+    },
+    {
+      "company": "Tejas Networks",
+      "ticker": "TEJASNET",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-12-10",
+      "paywalled": true,
+      "thesis_oneliner": "Telecom-equipment (Tata-backed) via-negativa framing of order-book vs execution risk."
+    },
+    {
+      "company": "INOX India",
+      "ticker": "INOXINDIA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-11",
+      "paywalled": true,
+      "thesis_oneliner": "Cryogenic-tank leader pivoting into clean-energy/LNG/hydrogen 'zero-to-one' optionality."
+    },
+    {
+      "company": "Concord Biotech",
+      "ticker": "CONCORDBIO",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-08-06",
+      "paywalled": true,
+      "thesis_oneliner": "Fermentation-based API (immunosuppressants/oncology) leader expanding into CDMO."
+    },
+    {
+      "company": "Senores Pharmaceuticals",
+      "ticker": "SENORES",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-02-07",
+      "paywalled": true,
+      "thesis_oneliner": "US-regulated-market niche generics + CDMO recent IPO; early Q&A-stage interest."
+    },
+    {
+      "company": "Lupin",
+      "ticker": "LUPIN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-01-02",
+      "paywalled": true,
+      "thesis_oneliner": "Large-cap generics turnaround; complex-generics/inhalation pipeline past-present-future framing (stale)."
+    },
+    {
+      "company": "Panacea Biotec",
+      "ticker": "PANACEABIO",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-07-17",
+      "paywalled": true,
+      "thesis_oneliner": "Vaccines + complex pharma turnaround; trust-in-biosciences contrarian small-cap."
+    },
+    {
+      "company": "Mahindra Logistics",
+      "ticker": "MAHLOG",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-15",
+      "paywalled": false,
+      "thesis_oneliner": "3PL/logistics turnaround under parent-capital discipline; operating-leverage recovery play."
+    },
+    {
+      "company": "Brand Concepts",
+      "ticker": "BRANDCONC",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-23",
+      "paywalled": false,
+      "thesis_oneliner": "Licensed-then-owned accessories/bags brand house moving from licensing to control."
+    },
+    {
+      "company": "Landmark Cars",
+      "ticker": "LANDMARK",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-27",
+      "paywalled": false,
+      "thesis_oneliner": "Premium auto-dealership chasing 'escape velocity' (after-sales annuity) in an unforgiving industry."
+    },
+    {
+      "company": "CSB Bank",
+      "ticker": "CSBBANK",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-28",
+      "paywalled": false,
+      "thesis_oneliner": "Century-old Kerala bank quietly modernizing; gold-loan + retail-franchise inflection."
+    },
+    {
+      "company": "DAM Capital Advisors",
+      "ticker": "DAMCAPITAL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-10",
+      "paywalled": false,
+      "thesis_oneliner": "Capital-light merchant-bank/ECM franchise 'what was always there is now being seen'."
+    },
+    {
+      "company": "AGI Greenpac",
+      "ticker": "AGI",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-09",
+      "paywalled": false,
+      "thesis_oneliner": "Container-glass leader; competitive-exit-driven margin expansion and pricing power."
+    },
+    {
+      "company": "Shriram Properties",
+      "ticker": "SHRIRAMPPS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-17",
+      "paywalled": false,
+      "thesis_oneliner": "South-India mid-income real-estate developer; 'Say-Do-Trust-Time' execution-trust thesis."
+    },
+    {
+      "company": "Southwest Pinnacle Exploration",
+      "ticker": "SWPEL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-24",
+      "paywalled": false,
+      "thesis_oneliner": "Oilfield drilling/exploration-services microcap building relevance in an uncertain world."
+    },
+    {
+      "company": "Raymond Realty",
+      "ticker": "RAYMONDREL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-01",
+      "paywalled": false,
+      "thesis_oneliner": "Newly-demerged Mumbai-focused real-estate developer; value 'beyond the demerger'."
+    },
+    {
+      "company": "Kronox Lab Sciences (dup)",
+      "ticker": "KRONOX-DUP",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-10-28",
+      "paywalled": false,
+      "thesis_oneliner": "NOTE: KRONOX already dossiered (WATCH). Specialty fine-chemicals microcap; listed for completeness, do not re-onboard."
+    },
+    {
+      "company": "Rossari Biotech",
+      "ticker": "ROSSARI",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-26",
+      "paywalled": true,
+      "thesis_oneliner": "Specialty-chemicals (textile/home-care/animal-nutrition) with customer exit-barriers and pricing power."
+    },
+    {
+      "company": "Unimech Aerospace & Manufacturing",
+      "ticker": "UNIMECH",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-18",
+      "paywalled": true,
+      "thesis_oneliner": "Aero-tooling/precision-components recent-IPO microcap; Taleb Black-Swan-lens quality bet."
+    },
+    {
+      "company": "Kirloskar Oil Engines (KOEL)",
+      "ticker": "KIRLOSENG",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-13",
+      "paywalled": true,
+      "thesis_oneliner": "Diesel-engine + power-gen + financial-services (Arka) strategic evolution; antifragile re-rating."
+    },
+    {
+      "company": "Shaily Engineering Plastics",
+      "ticker": "SHAILY",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-19",
+      "paywalled": true,
+      "thesis_oneliner": "Engineering-plastics + GLP-1 drug-delivery-device optionality; competitive-fitness quality test."
+    },
+    {
+      "company": "Sundaram Finance",
+      "ticker": "SUNDARMFIN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-08-25",
+      "paywalled": true,
+      "thesis_oneliner": "High-quality conservative vehicle-finance NBFC; fractal-pattern through-cycle compounding."
+    },
+    {
+      "company": "OneSource Specialty Pharma",
+      "ticker": "ONESOURCE",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-28",
+      "paywalled": true,
+      "thesis_oneliner": "Demerged injectables/drug-delivery (GLP-1 devices) CDMO; 'icing' optionality on a Gland-linked cake."
+    },
+    {
+      "company": "NOCIL",
+      "ticker": "NOCIL",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-16",
+      "paywalled": true,
+      "thesis_oneliner": "Net-cash rubber-chemicals leader with ready capacity; 'x is not f(x)' cyclical-upturn optionality."
+    },
+    {
+      "company": "PI Industries",
+      "ticker": "PIIND",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2026-01-14",
+      "paywalled": true,
+      "thesis_oneliner": "Agrochem CSM leader studied as a fragility/mastery case \u2014 cautionary more than a clean buy."
+    },
+    {
+      "company": "Apollo Hospitals Enterprise",
+      "ticker": "APOLLOHOSP",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-23",
+      "paywalled": true,
+      "thesis_oneliner": "Hospital + pharmacy + digital-health (24/7) platform; value beyond physical beds (also in Investor Lens feed)."
+    },
+    {
+      "company": "Biocon",
+      "ticker": "BIOCON",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2026-06-02",
+      "paywalled": true,
+      "thesis_oneliner": "Biosimilars + Syngene-parent 'capability-accumulation paradox' \u2014 admired capability but balance-sheet/execution worry."
+    },
+    {
+      "company": "Wockhardt",
+      "ticker": "WOCKPHARMA",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-06-06",
+      "paywalled": true,
+      "thesis_oneliner": "Novel-antibiotic (Zaynich/Miqnaf) approval optionality; turnaround 'approval of possibility' (also in Investor Lens feed)."
+    },
+    {
+      "company": "Aarti Industries",
+      "ticker": "AARTIIND",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-11-10",
+      "paywalled": true,
+      "thesis_oneliner": "Benzene-chain specialty-chem leader navigating cyclical headwinds toward downstream value-add."
+    },
+    {
+      "company": "Akums Drugs & Pharmaceuticals",
+      "ticker": "AKUMS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-10-14",
+      "paywalled": true,
+      "thesis_oneliner": "Largest India CDMO formulations player flagged in a paired pharma note (with Aarti Drugs)."
+    },
+    {
+      "company": "KRN Heat Exchanger and Refrigeration",
+      "ticker": "KRN",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-09",
+      "paywalled": true,
+      "thesis_oneliner": "HVAC/heat-exchanger maker riding data-centre cooling demand; management-quality bet."
+    },
+    {
+      "company": "Paytm (One97 Communications)",
+      "ticker": "PAYTM",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2026-05-15",
+      "paywalled": false,
+      "thesis_oneliner": "Payments + lending-distribution turnaround study \u2014 analytical, cautious framing."
+    },
+    {
+      "company": "Uniparts India",
+      "ticker": "UNIPARTS",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-30",
+      "paywalled": false,
+      "thesis_oneliner": "Off-highway 3-point-linkage/precision-parts exporter; good business riding out a cyclical bad phase."
+    },
+    {
+      "company": "RPG Life Sciences",
+      "ticker": "RPGLIFE",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-30",
+      "paywalled": false,
+      "thesis_oneliner": "Niche branded-formulations + API RPG-group pharma; slow-thinking, fast-compounding quality small-cap."
+    },
+    {
+      "company": "Astec LifeSciences",
+      "ticker": "ASTEC",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2025-12-30",
+      "paywalled": false,
+      "thesis_oneliner": "Godrej-owned agrochem-active-ingredient + CDMO; cyclical-recovery watch note."
+    },
+    {
+      "company": "Anupam Rasayan India",
+      "ticker": "ANURAS",
+      "writers": [
+        "The Investor Lens (Sajal Kapoor)"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-25",
+      "paywalled": true,
+      "thesis_oneliner": "Controlling-stake acquisition of Bliss GVS Pharma framed as forward integration from specialty chemicals into finished formulations \u2014 value creation vs buying time (unique to Investor Lens feed)."
+    },
+    {
+      "company": "Pine Labs",
+      "ticker": "PINELABS",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-18",
+      "paywalled": false,
+      "thesis_oneliner": "Payments terminal at every retailer is the 'door' to a higher-margin merchant platform; device counters mislead analysts (post-2026-IPO listing)."
+    },
+    {
+      "company": "Pennar Industries",
+      "ticker": "PENIND",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-27",
+      "paywalled": false,
+      "thesis_oneliner": "Diversified engineering conglomerate where multi-segment complexity is the moat, not the discount; mispriced by conglomerate-discount lens."
+    },
+    {
+      "company": "Parag Milk Foods",
+      "ticker": "PARAGMILK",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-03",
+      "paywalled": false,
+      "thesis_oneliner": "Asia's largest private cheese plant turns waste whey into high-margin whey protein; disliked dairy stock as value-added play."
+    },
+    {
+      "company": "Meesho",
+      "ticker": "unclear",
+      "paywalled": false,
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-16",
+      "thesis_oneliner": "Zero-commission social-commerce discovery engine for India's value-conscious 'missing middle' (private/unlisted at post date; 2026 IPO \u2014 verify ticker)."
+    },
+    {
+      "company": "Saregama India",
+      "ticker": "SAREGAMA",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-12-09",
+      "paywalled": false,
+      "thesis_oneliner": "Music-IP library is a compounding annuity asset misread as cyclical media; content spend is capital allocation. Uday also favorably framed it in his Nostalgia Arbitrage piece."
+    },
+    {
+      "company": "PDS Limited",
+      "ticker": "PDSL",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-04-24",
+      "paywalled": false,
+      "thesis_oneliner": "Asset-light, entrepreneur-led global apparel sourcing platform; invisible power broker between brands and factories."
+    },
+    {
+      "company": "Kotak Mahindra Bank",
+      "ticker": "KOTAKBANK",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2022-07-21",
+      "paywalled": false,
+      "thesis_oneliner": "Conservatively-run private bank positioned anti-fragile through credit cycles (old 2022 post \u2014 likely stale)."
+    },
+    {
+      "company": "L&T Infotech / LTIMindtree",
+      "ticker": "LTIM",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2022-04-03",
+      "paywalled": false,
+      "thesis_oneliner": "Mid-cap IT services 'disruption enabler' (LTI since merged into LTIMindtree/LTIM; 2022 post, stale)."
+    },
+    {
+      "company": "Veefin Solutions",
+      "ticker": "VEEFIN",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-27",
+      "paywalled": false,
+      "thesis_oneliner": "Supply-chain-finance SaaS 'jockey' building physical on-ground distribution plus a financial clean-up to prime for scale."
+    },
+    {
+      "company": "Lemon Tree Hotels",
+      "ticker": "LEMONTREE",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-01-16",
+      "paywalled": false,
+      "thesis_oneliner": "Contrarian counter-positioning bet (heavy assets, Fleur demerger) creating a moat incumbents are structurally paralyzed to copy."
+    },
+    {
+      "company": "Relaxo Footwears",
+      "ticker": "RELAXO",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2025-12-11",
+      "paywalled": false,
+      "thesis_oneliner": "Boring footwear compounder 'growing downwards' (building roots in a soft patch); author explicitly buying the silence."
+    },
+    {
+      "company": "V2 Retail",
+      "ticker": "V2RETAIL",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-21",
+      "paywalled": false,
+      "thesis_oneliner": "Value-fashion retailer whose real story is each new store becoming part of local routine and repeat demand."
+    },
+    {
+      "company": "Deepak Fertilisers and Petrochemicals (DFPCL)",
+      "ticker": "DEEPAKFERT",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-06-07",
+      "paywalled": false,
+      "thesis_oneliner": "Largest ammonium-nitrate maker moving from product supplier to total-cost-of-ownership mining partner; new factories + 15-yr gas contract just activated."
+    },
+    {
+      "company": "Rajratan Global Wire",
+      "ticker": "RAJRATAN",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-30",
+      "paywalled": false,
+      "thesis_oneliner": "Tyre bead-wire small-cap (~Rs2,000 Cr); margins fell but promoter keeps buying as Chennai capacity doubles to 60,000t by Q2 FY27."
+    },
+    {
+      "company": "HLE Glascoat",
+      "ticker": "HLEGLAS",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-14",
+      "paywalled": false,
+      "thesis_oneliner": "41-yr pharma/process engineering (glass-lined + filtration/heat-transfer, Kinam acquisition) underpinning Indian pharma after a brutal valuation reset."
+    },
+    {
+      "company": "Indo Count Industries",
+      "ticker": "ICIL",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-03",
+      "paywalled": false,
+      "thesis_oneliner": "Home-textiles small-cap Mukul Agrawal has accumulated since 2020 (~Rs83 Cr/30 lakh shares); four-step framework on an ignored textile name."
+    },
+    {
+      "company": "RHI Magnesita India",
+      "ticker": "RHIM",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-28",
+      "paywalled": false,
+      "thesis_oneliner": "Refractories (heat-proof bricks/flow-control) supplier whose product is <1% of customer budget but failure shuts the factory; flipped to net cash, 30% CAGR for six years."
+    },
+    {
+      "company": "Dodla Dairy",
+      "ticker": "DODLA",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-13",
+      "paywalled": false,
+      "thesis_oneliner": "Overlooked South-Indian dairy small-cap quietly outcompeting peers; best hidden compounder deep-dive."
+    },
+    {
+      "company": "Galaxy Surfactants",
+      "ticker": "GALAXYSURF",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-03",
+      "paywalled": false,
+      "thesis_oneliner": "~Rs5,000 Cr specialty-chem maker of 200+ surfactants embedded in global FMCG (shampoo/face wash) supply chains; the invisible backend."
+    },
+    {
+      "company": "Mayur Uniquoters",
+      "ticker": "MAYURUNIQ",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-25",
+      "paywalled": false,
+      "thesis_oneliner": "Synthetic-leather supplier to premium autos (Mercedes/BMW), cheap, cash-rich, ignored for a decade while promoters keep buying."
+    },
+    {
+      "company": "Vimta Labs",
+      "ticker": "VIMTALABS",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-23",
+      "paywalled": false,
+      "thesis_oneliner": "Testing/CRO lab whose certification gates what pharma/food can sell; ~80-90% repeat business, scaling toward Rs1,000 Cr."
+    },
+    {
+      "company": "KPI Green Energy",
+      "ticker": "KPIGREEN",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "flagged",
+      "latest_post_date": "2026-02-27",
+      "paywalled": false,
+      "thesis_oneliner": "BEARISH/forensic teardown \u2014 cash-flow gaps, heavy capital dependence, governance signals under a 300x return. A cautionary short-thesis, NOT a buy."
+    },
+    {
+      "company": "Hari Om Pipes Industries",
+      "ticker": "HARIOMPIPE",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-24",
+      "paywalled": false,
+      "thesis_oneliner": "Small-cap steel-pipe play where Malabar Investments raised stake 5.62%->9.17%; smart-money accumulation ahead of capacity/capital raises."
+    },
+    {
+      "company": "Balaji Amines",
+      "ticker": "BALAMINES",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-20",
+      "paywalled": false,
+      "thesis_oneliner": "Debt-free amines maker positioned as a chemical proxy on pharma, EVs and India's import-substitution theme."
+    },
+    {
+      "company": "Heritage Foods",
+      "ticker": "HERITGFOOD",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-09",
+      "paywalled": false,
+      "thesis_oneliner": "Sunil Singhania (Abakkus) pick: 30-yr South-Indian dairy (400+ products, 3 lakh farmers) trading at a cyclical bottom."
+    },
+    {
+      "company": "Arvind Fashions",
+      "ticker": "ARVINDFASN",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-09",
+      "paywalled": false,
+      "thesis_oneliner": "Sunil Singhania pick: asset-light play on India's premiumization via Tommy Hilfiger/Calvin Klein/Arrow/US Polo, despite GST-hike headwind."
+    },
+    {
+      "company": "West Coast Paper Mills",
+      "ticker": "WSTCSTPAPR",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-01",
+      "paywalled": false,
+      "thesis_oneliner": "Mukul Agrawal add: integrated paper+cables maker (Optilinks optical-fiber subsidiary, BharatNet Phase 3) bought even as profits fell ~70%."
+    },
+    {
+      "company": "Capacite Infraprojects",
+      "ticker": "CAPACITE",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-01",
+      "paywalled": false,
+      "thesis_oneliner": "Mukul Agrawal add: specialist high-rise EPC contractor (not developer) compounding 18-20% with a public-sector-backed order book."
+    },
+    {
+      "company": "Sigma Advanced Systems",
+      "ticker": "unclear",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-31",
+      "paywalled": false,
+      "thesis_oneliner": "Contrarian 'make the weakness the story' pitch (VW Beetle 'Think Small' analogy); ticker not confirmable from teaser, likely micro/recently-listed \u2014 verify before onboarding."
+    },
+    {
+      "company": "Associated Alcohols & Breweries",
+      "ticker": "ASALCOHOL",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-03-31",
+      "paywalled": false,
+      "thesis_oneliner": "IMFL/liquor maker positioned as a premiumisation play riding the up-trading of Indian alcohol consumption (stale, Mar-2025)."
+    },
+    {
+      "company": "Nitin Spinners",
+      "ticker": "NITINSPIN",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-02-12",
+      "paywalled": false,
+      "thesis_oneliner": "Cotton-yarn manufacturer moving up the value chain into fabric for better margins/realisations (stale, Feb-2025)."
+    },
+    {
+      "company": "ITC Hotels",
+      "ticker": "ITCHOTELS",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-01-04",
+      "paywalled": false,
+      "thesis_oneliner": "Special-situation/demerger play on the carved-out ITC Hotels (index/passive exit pressure). Stale (Jan-2025), likely played out."
+    },
+    {
+      "company": "Dharmaj Crop Guard",
+      "ticker": "DHARMAJ",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2024-10-11",
+      "paywalled": false,
+      "thesis_oneliner": "Fast-growing agrochemical (crop-protection) scaling exports and branded B2C; high-growth small-cap (stale, 2024)."
+    },
+    {
+      "company": "Bansal Roofing Products",
+      "ticker": "unclear",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2024-09-21",
+      "paywalled": false,
+      "thesis_oneliner": "Roofing/PEB micro-cap (likely BSE-SME) examined as a commodity business; two posts. NSE ticker not confirmable \u2014 verify (stale, 2024)."
+    },
+    {
+      "company": "TechNVision Venture Ltd",
+      "ticker": "TECHNVI (BSE 501421, no NSE)",
+      "writers": [
+        "value2wealth"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-02-01",
+      "paywalled": false,
+      "thesis_oneliner": "BSE-only AI/SaaS microcap (Solix Technologies subsidiary); forensic thesis that SaaS R&D-expensing hides intrinsic value. Already run hard (~Rs6,000 per author) \u2014 entry caution; BSE-only listing."
+    },
+    {
+      "company": "Pace Digitek",
+      "ticker": "PACEDIGITEK (verify)",
+      "writers": [
+        "value2wealth"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-16",
+      "paywalled": false,
+      "thesis_oneliner": "Forensic 'triple-layer profit engine' thesis \u2014 accounting optical illusion hiding value; same hidden-value pattern as TechNVision. Verify exact NSE/BSE symbol."
+    },
+    {
+      "company": "Restaurant Brands Asia (Burger King India)",
+      "ticker": "RBA",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-19",
+      "paywalled": false,
+      "thesis_oneliner": "Burger King India turnaround framed alongside successful new-promoter/control-change re-ratings (event-driven, finite half-life)."
+    },
+    {
+      "company": "Inox Green Energy Services",
+      "ticker": "INOXGREEN",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-24",
+      "paywalled": false,
+      "thesis_oneliner": "India's only listed pure-play wind O&M provider; reverse demerger keeps the recurring-revenue gem and spins out heavy machinery (special situation)."
+    },
+    {
+      "company": "Religare Enterprises",
+      "ticker": "RELIGARE",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-31",
+      "paywalled": false,
+      "thesis_oneliner": "Post-fraud, post-Burman-takeover turnaround/value-unlock in the Religare holding-co structure (special situation)."
+    },
+    {
+      "company": "VIP Industries",
+      "ticker": "VIPIND",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-17",
+      "paywalled": false,
+      "thesis_oneliner": "Multiples PE (Renuka Ramnath) took control from Piramals at Rs388; stock ~21% below \u2014 new-promoter luggage turnaround."
+    },
+    {
+      "company": "Hindware / Somany Home Innovation (HSIL group)",
+      "ticker": "flagged",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-10",
+      "paywalled": false,
+      "thesis_oneliner": "Second HSIL/Hindware-group demerger (building products + consumer products) value-unlock; exact entity flagged (HSIL/SHIL/HHIL) \u2014 verify."
+    },
+    {
+      "company": "EPL Ltd (formerly Essel Propack)",
+      "ticker": "EPL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-05-03",
+      "paywalled": false,
+      "thesis_oneliner": "Indorama raising stake in EPL via no-cash rigid-packaging merger after buying Blackstone's stake at Rs240; open-offer/arbitrage angle."
+    },
+    {
+      "company": "Triveni Engineering & Industries",
+      "ticker": "TRIVENI",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-26",
+      "paywalled": false,
+      "thesis_oneliner": "NCLT-sanctioned demerger spinning the ~36%-margin power-transmission/gears business out from sugar \u2014 value-unlock special situation."
+    },
+    {
+      "company": "Kirloskar Brothers",
+      "ticker": "KIRLOSBROS",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-04-12",
+      "paywalled": false,
+      "thesis_oneliner": "Pump maker positioned as a challenger to KSB in India's nuclear power capex cycle."
+    },
+    {
+      "company": "KSB Ltd",
+      "ticker": "KSB",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-03-22",
+      "paywalled": false,
+      "thesis_oneliner": "Specialist pump maker as a picks-and-shovels play on India's nuclear power buildout."
+    },
+    {
+      "company": "Styrenix Performance Materials",
+      "ticker": "STYRENIX",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2026-03-15",
+      "paywalled": false,
+      "thesis_oneliner": "ABS-plastics market leader doubling capacity, levered to India's AC/cooling demand boom; author discloses holding (2 posts)."
+    },
+    {
+      "company": "Alufluoride Ltd",
+      "ticker": "unclear (BSE 506265, no NSE)",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2026-02-10",
+      "paywalled": false,
+      "thesis_oneliner": "Niche aluminium-fluoride maker as a hidden small-cap on domestic aluminium smelting demand; BSE-only \u2014 verify before onboarding."
+    },
+    {
+      "company": "KRBL Ltd",
+      "ticker": "KRBL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-08-10",
+      "paywalled": false,
+      "thesis_oneliner": "Basmati-rice market leader (India Gate) re-rating thesis after a weak patch."
+    },
+    {
+      "company": "Kaveri Seed Company",
+      "ticker": "KSCL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-03-27",
+      "paywalled": false,
+      "thesis_oneliner": "Coat-tailing Kenneth Andrade: cheap, cash-rich seed company doing large buybacks (stale, Mar-2025)."
+    },
+    {
+      "company": "Coal India",
+      "ticker": "COALINDIA",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-02-21",
+      "paywalled": false,
+      "thesis_oneliner": "Coat-tailing PPFAS: high-dividend, cheap-cashflow value thesis (most-reacted post; stale, Feb-2025)."
+    },
+    {
+      "company": "Vedanta Ltd",
+      "ticker": "VEDL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2025-01-28",
+      "paywalled": false,
+      "thesis_oneliner": "Six-way demerger into pure-play verticals as a sum-of-the-parts value-unlock (stale, Jan-2025; likely played out)."
+    },
+    {
+      "company": "Raymond Lifestyle",
+      "ticker": "RAYMONDLSL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2024-10-22",
+      "paywalled": false,
+      "thesis_oneliner": "Newly demerged apparel/lifestyle arm of Raymond as a post-spinoff value bet (stale, 2024)."
+    },
+    {
+      "company": "HDFC Bank",
+      "ticker": "HDFCBANK",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2024-09-05",
+      "paywalled": false,
+      "thesis_oneliner": "Post-merger derating thesis: large-cap compounder trading cheap on normalized metrics (stale, 2024)."
+    },
+    {
+      "company": "Inox Wind",
+      "ticker": "INOXWIND",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2024-05-07",
+      "paywalled": false,
+      "thesis_oneliner": "Recurring multi-post coverage (valuation updates + merger arbitrage) on the wind-turbine maker's turnaround/order-book ramp (older updates \u2014 re-check vs current price)."
+    },
+    {
+      "company": "Dynamic Cables",
+      "ticker": "DYCL",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2024-05-02",
+      "paywalled": false,
+      "thesis_oneliner": "Wire-and-cable small-cap deep dive riding the power-capex/copper theme (stale, 2024)."
+    },
+    {
+      "company": "Suzlon Energy",
+      "ticker": "SUZLON",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2024-03-21",
+      "paywalled": false,
+      "thesis_oneliner": "Recurring valuation-update coverage of the deleveraged wind-energy turnaround (older, likely substantially played out)."
+    },
+    {
+      "company": "South Indian Bank",
+      "ticker": "SOUTHBANK",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "high",
+      "latest_post_date": "2024-03-13",
+      "paywalled": false,
+      "thesis_oneliner": "Cheap-on-book special situation in a turning-around old private bank; pitch + quarterly follow-up (stale, 2024)."
+    },
+    {
+      "company": "Sanghvi Movers",
+      "ticker": "SANGHVMOV",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2024-02-22",
+      "paywalled": false,
+      "thesis_oneliner": "Crane-rental leader levered to wind/infra capex; valuation-perspective pitch (stale, 2024)."
+    },
+    {
+      "company": "Aster DM Healthcare",
+      "ticker": "ASTERDM",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "conviction": "medium",
+      "latest_post_date": "2023-12-05",
+      "paywalled": false,
+      "thesis_oneliner": "Special situation around GCC-business sale/dividend and India hospital re-rating (stale, 2023)."
+    }
+  ],
+  "already_covered": [
+    "LAURUSLABS (Sajal) \u2014 dossiered",
+    "ENTERO (Sajal) \u2014 dossiered",
+    "IKS (Sajal) \u2014 dossiered",
+    "NH (Sajal) \u2014 dossiered, AVOID",
+    "VENUSREM (Sajal) \u2014 dossiered, AVOID",
+    "JINDRILL (Sajal) \u2014 dossiered, AVOID",
+    "KRONOX (Sajal) \u2014 dossiered, WATCH",
+    "EDELWEISS (Sajal) \u2014 dossiered",
+    "MEDIASSIST (Sajal) \u2014 dossiered, WATCH",
+    "PRAJIND (Sajal) \u2014 dossiered",
+    "MTARTECH (Sajal) \u2014 dossiered",
+    "TARIL (Sajal) \u2014 dossiered",
+    "NORTHARC (Uday + Manthan, 2 writers) \u2014 dossiered",
+    "GENUSPOWER (Uday) \u2014 dossiered",
+    "GRAVITA (Uday) \u2014 dossiered",
+    "AJAX (Rohit) \u2014 dossiered",
+    "GANECOS (Rohit) \u2014 dossiered",
+    "RAIN (First Principles) \u2014 dossiered",
+    "ASTRAMICRO (First Principles, Astra Microwave) \u2014 dossiered",
+    "UJJIVANSFB (First Principles, Ujjivan merger-arb) \u2014 dossiered",
+    "SAMMAANCAP (Uday + First Principles, 2 writers) \u2014 NOT dossiered; treat as NEW convergence candidate",
+    "Sajal's Narayana Hrudayalaya, Praj, Kronox rows are dossier-duplicates and marked DUP in candidates"
+  ],
+  "convergence_notes": "HIGHEST-SIGNAL CONVERGENCE (2+ of the 8 writers, NOT yet dossiered):\n- BLUE JET HEALTHCARE (BLUEJET) \u2014 strongest, 3 writers (Rohit Tomar, Manthan Rastogi, Sajal Kapoor), latest 2026-06-03, free. Contrast-media CDMO ~65% margins, ~70% drawdown on a deferred-not-lost quarter. Top NEW candidate.\n- SHILPA MEDICARE (SHILPAMED) \u2014 2 writers (Rohit + Sajal), latest 2026-05-28, free, both high-ish conviction; Rohit has 2 posts. Oncology-API/biologics turnaround at FY27 inflection.\n- UNICOMMERCE (UNICOMMERCE/UNIECOM) \u2014 2 writers (Uday 2 posts + Neel), e-commerce-enablement SaaS toll-booth. Strong but freshest post is 2026-02-24.\n- SAMMAAN CAPITAL (SAMMAANCAP) \u2014 2 writers (Uday 3 posts + First Principles), latest 2026-06-10, free. Cleaned-up post-IHC NBFC. NOTE name collision: formerly Indiabulls Housing Finance \u2014 verify it is NOT already dossiered (it is not in the 78).\n- AARTI DRUGS (AARTIDRUGS) \u2014 2 writers (Rohit + Sajal). API maker at ~16x PE.\n- TARSONS (TARSONS) \u2014 2 writers (Rohit + Sajal), but Sajal flags 'growth deferred' caution; treat with care.\n- IEX, NATCO PHARMA, CUMI (CARBORUNIV), SYNGENE, INTELLECT \u2014 each 2 writers (Sajal + one of Manthan/Neel). SYNGENE is the highest-quality of these (CRDMO, Biocon-parent skin-in-the-game, both high conviction).\n\nOVERLAP WITH TAMBADES / CREDENTIALED-3 (per memory: 91capital, zennivesh; note 'zennivesh'/Zen Nivesh is itself an alias of Sajal Kapoor, so his ~99-name pharma-CDMO universe IS the credentialed-adjacent feed): the pharma/CDMO cluster (Laurus[dossiered], Divi's, Neuland, Syngene, Sai Life, Anthem, Gland) is the densest conviction zone across these writers and aligns with the India-growth quality lens \u2014 highest thesis-overlap signal sits here.\n\nCADENCE/STYLE CAVEAT: First Principles (Rahul Rao) and parts of Sajal's tail are special-situations / deep-value / cyclical trades, NOT Buffett-Munger forever holds \u2014 do not feed event-driven arbitrage names (EPL, Triveni, Inox Green, Religare, Vedanta, Orient Cement, Raymond Lifestyle) into a forever-hold pipeline without re-underwriting. EXCLUDE outright (bearish/short or AVOID theses): KPI Green Energy (KPIGREEN, Rohit forensic short), Ola Electric/PNB Housing/IDFC First/IIFL (First Principles negative), and the dossiered AVOIDs NH/VENUSREM/JINDRILL.\n\nFRESHNESS FLAGS: Many First Principles and Manthan picks are 2024-early-2025 and likely played out (Vedanta, Coal India, Suzlon, South Indian Bank, Inox Wind, ITC Hotels, Kaveri Seeds, HDFC Bank). Neel's 2021-2023 names (Kotak, LTIM) are stale. value2wealth's TechNVision already ran ~400x per the author \u2014 entry caution. Freshest live convergence to action first: Blue Jet (Jun-3), Sammaan (Jun-10), Max India (Jun-12, Sajal solo), Deepak Fertilisers (Jun-7, Rohit solo).\n\nTICKER VERIFY-BEFORE-ONBOARD: Sigma Advanced Systems & Bansal Roofing (Manthan, unclear), Meesho (Neel, 2026-IPO), Alufluoride & TechNVision (BSE-only, no NSE), Pace Digitek, HSIL/Hindware entity, and the recently-listed microcaps (PINELABS, SWPEL, RAYMONDREL, BLUEJET, SHIVALIK, ALIVUS, COHANCE, ONESOURCE, KRN, AGI). GrafTech (EAF) excluded as NYSE; Palantir/Microsoft/Alphabet excluded as US-listed."
+}

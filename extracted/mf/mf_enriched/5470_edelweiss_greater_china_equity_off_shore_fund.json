@@ -1,0 +1,367 @@
+{
+  "fund_detail": {
+    "SipMaxInstallmentAmount": 5000,
+    "SipMinInstallmentAmount": 100,
+    "aum": 3143,
+    "benchmark_name": "MSCI Golden Dragon NR USD",
+    "bseMaximumPurchaseAmount": 100000,
+    "bseMinimumPurchaseAmount": 100,
+    "category": "global - other",
+    "expense_ratio": 1.49,
+    "fund_app_short_name": "Edelweiss Greater China Equity Off shore Fund",
+    "image_url": "https://indcdn.indmoney.com/public/images/amc_edelweiss.png",
+    "ind_ranking": {
+      "cost_rank": 3,
+      "cost_score": 0.13432834935699933,
+      "percentile_rank": 5,
+      "perf_rank": 4,
+      "performance_score": 0.5280405878666313,
+      "rank": "10/10",
+      "ranking_category": "Equity",
+      "ranking_sub_category": "global - other",
+      "risk_rank": 5,
+      "risk_score": 0.21444885649390485,
+      "total_score": 0.3632326714665775
+    },
+    "name": "Edelweiss Greater China Equity Off shore Fund",
+    "nav": 73.143,
+    "returns": {
+      "1D": -1.13139,
+      "1M": -2.29623,
+      "1Y": 59.84746,
+      "3M": 18.15744,
+      "3Y": 22.42736,
+      "5Y": 4.48102,
+      "6M": 23.04108,
+      "MAX": 12.96867,
+      "cumulative_five_year_return": 27.0017,
+      "cumulative_three_year_return": 97.34418
+    },
+    "strategy": "The primary investment objective of the Scheme is to provide long term capital appreciation by investing in JPMorgan Funds - Greater China Fund, an equity fund which invests primarily in a diversified portfolio of companies that are domiciled in, or carrying out the main part of their economic activity in, a country of Greater China region. However, there can be no assurance that the investment objective of the Scheme will be realised."
+  },
+  "fund_performance": {
+    "benchmark_returns": {
+      "1M": -4.019281454382682,
+      "1Y": -5.045365034421269,
+      "3M": -3.4986451628117172,
+      "3Y": 9.776969720119212,
+      "5Y": 9.487015174621028,
+      "6M": -8.008323015446072
+    },
+    "best_in_category": {
+      "1M": 13.76016,
+      "1Y": 93.40784,
+      "3M": 64.84342,
+      "3Y": 50.959,
+      "5Y": 33.6149,
+      "6M": 45.90714
+    },
+    "category_rank": {
+      "1M": "14/14",
+      "1Y": "13/13",
+      "3M": "17/17",
+      "3Y": "10/19",
+      "5Y": "--",
+      "6M": "15/15"
+    },
+    "category_returns": {
+      "1M": 0,
+      "1Y": 0,
+      "3M": 0,
+      "3Y": 0,
+      "5Y": 0,
+      "6M": 0
+    },
+    "returns": {
+      "1M": -2.29623,
+      "1Y": 59.84746,
+      "3M": 18.15744,
+      "3Y": 22.42736,
+      "5Y": 4.48102,
+      "6M": 23.04108
+    },
+    "worst_in_category": {
+      "1M": -12.71061,
+      "1Y": 11.13893,
+      "3M": -16.28173,
+      "3Y": 8.34989,
+      "5Y": 3.95262,
+      "6M": -3.62411
+    }
+  },
+  "asset_allocation": [
+    {
+      "name": "Equity",
+      "perc": "96.7%",
+      "PercentageVal": 96.7,
+      "market_cap_distribution": {
+        "display_name": "Size breakup"
+      }
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.3%",
+      "PercentageVal": 3.3,
+      "market_cap_distribution": {
+        "display_name": "Credit rating breakup"
+      }
+    }
+  ],
+  "sector_allocation": [
+    {
+      "name": "Equity",
+      "perc": "96.7%",
+      "PercentageVal": 96.7,
+      "sectors": [
+        {
+          "name": "Tech",
+          "perc": "34.3%",
+          "percValue": 34.3
+        },
+        {
+          "name": "Consumer Cyclical",
+          "perc": "22.3%",
+          "percValue": 22.3
+        },
+        {
+          "name": "Communication",
+          "perc": "18.4%",
+          "percValue": 18.4
+        },
+        {
+          "name": "Financial Services",
+          "perc": "10.9%",
+          "percValue": 10.9
+        },
+        {
+          "name": "Industrial",
+          "perc": "7.7%",
+          "percValue": 7.7
+        },
+        {
+          "name": "Consumer Defensive",
+          "perc": "2.6%",
+          "percValue": 2.6
+        },
+        {
+          "name": "Basic Materials",
+          "perc": "2.5%",
+          "percValue": 2.5
+        },
+        {
+          "name": "Health",
+          "perc": "1.3%",
+          "percValue": 1.3
+        }
+      ]
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.3%",
+      "PercentageVal": 3.3,
+      "sectors": [
+        {
+          "name": "Cash Equivalent",
+          "perc": "100%",
+          "percValue": 100
+        },
+        {
+          "name": "Corporate",
+          "perc": "0%",
+          "percValue": 1
+        },
+        {
+          "name": "Government",
+          "perc": "0%",
+          "percValue": 1
+        }
+      ]
+    }
+  ],
+  "holdings": {
+    "display_name": "Top Holdings",
+    "holdings_count": [
+      {
+        "name": "Total Holdings",
+        "count": 2
+      },
+      {
+        "name": "Debt Holdings",
+        "count": 2,
+        "perc": 0.70155
+      }
+    ],
+    "holdings": [
+      {
+        "name": "All",
+        "holds": [
+          {
+            "name": "JPM Greater China I2 acc USD",
+            "perc": "54%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 759411,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "JPM Greater China I acc USD",
+            "perc": "43.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 413169,
+            "share_change_percentage": "0%"
+          }
+        ]
+      },
+      {
+        "name": "Debt & Cash",
+        "holds": [
+          {
+            "name": "JPM Greater China I2 acc USD",
+            "perc": "54%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 759411,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "JPM Greater China I acc USD",
+            "perc": "43.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=100/https://indcdn.indmoney.com/public/images/Stocks.png",
+            "current_number_of_shares": 413169,
+            "share_change_percentage": "0%"
+          }
+        ]
+      }
+    ]
+  },
+  "category_tables": {
+    "asset_class_distribution": {
+      "category": {
+        "avg_debt_cash_percentage": 2.7368961153483258,
+        "avg_large_cap_percentage": 0.6227172329111977,
+        "avg_mid_cap_percentage": 0.105718119263327,
+        "avg_small_cap_percentage": 0.0018445362931699652,
+        "max_debt_cash_percentage": 14.94624,
+        "max_large_cap_percentage": 33.959,
+        "max_mid_cap_percentage": 6.554,
+        "max_small_cap_percentage": 0.31,
+        "min_debt_cash_percentage": -0.7752,
+        "min_large_cap_percentage": 0,
+        "min_mid_cap_percentage": 0,
+        "min_small_cap_percentage": 0
+      },
+      "this_fund": {
+        "debt_cash_percentage": 3.28569,
+        "large_cap_percentage": 0,
+        "mid_cap_percentage": 0,
+        "small_cap_percentage": 0
+      }
+    },
+    "sector_distribution": {
+      "category": {
+        "basic": {
+          "avg": 4.9822899151105,
+          "max": 100,
+          "min": 0
+        },
+        "cash": {
+          "avg": 91.27519353391969,
+          "max": 100,
+          "min": 2.82352
+        },
+        "communication": {
+          "avg": 12.620022182384272,
+          "max": 30.41136,
+          "min": 0
+        },
+        "corporate": {
+          "avg": 2.9456036984583114,
+          "max": 38.0341,
+          "min": 0
+        },
+        "cyclical": {
+          "avg": 11.248044525082307,
+          "max": 49.14394,
+          "min": 0
+        },
+        "defensive": {
+          "avg": 4.930595769934325,
+          "max": 17.60082,
+          "min": 0
+        },
+        "derivatives": {
+          "avg": 5.422395840613955,
+          "max": 97.17648,
+          "min": 0
+        },
+        "energy": {
+          "avg": 1.27686310052219,
+          "max": 11.68053,
+          "min": 0
+        },
+        "financial": {
+          "avg": 6.877453759403161,
+          "max": 42.91898,
+          "min": 0
+        },
+        "government": {
+          "avg": 0.35680696906234893,
+          "max": 30.65675,
+          "min": 0
+        },
+        "health": {
+          "avg": 6.4735382060825035,
+          "max": 24.79287,
+          "min": 0
+        },
+        "industrial": {
+          "avg": 7.675835614983835,
+          "max": 100,
+          "min": 0
+        },
+        "municipal": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "real_estate": {
+          "avg": 0.7979916796794718,
+          "max": 100,
+          "min": 0
+        },
+        "securitized": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "technology": {
+          "avg": 41.77346902869307,
+          "max": 90.2005,
+          "min": 0
+        },
+        "utilities": {
+          "avg": 0.9316765280818298,
+          "max": 24.67629,
+          "min": 0
+        }
+      },
+      "this_fund": {
+        "basic": 2.42249,
+        "cash": 97.13626,
+        "communication": 14.58834,
+        "corporate": 2.83062,
+        "cyclical": 18.65843,
+        "defensive": 1.72695,
+        "derivatives": 0,
+        "energy": 0,
+        "financial": 12.56317,
+        "government": 0.03313,
+        "health": 1.01127,
+        "industrial": 9.44232,
+        "municipal": 0,
+        "real_estate": 0.58436,
+        "securitized": 0,
+        "technology": 39.00267,
+        "utilities": 0
+      }
+    }
+  }
+}

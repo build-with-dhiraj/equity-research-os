@@ -1,0 +1,83 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Burlington Northern Santa Fe"
+members: ["[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2011-berkshire-hathaway-annual-meeting-full-version]]", "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2014-berkshire-hathaway-annual-meeting-full-version]]", "[[berkshire-cnbc-meeting-2012]]", "[[berkshire-letter-2007]]", "[[berkshire-letter-2008]]", "[[berkshire-letter-2009]]", "[[berkshire-letter-2010]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]", "[[warren-buffett-america-has-never-been-greater-february-26-2016]]", "[[warren-buffett-celebrates-50-years-of-berkshire-hathaway-march-2-2015]]", "[[warren-buffett-charlie-rose-november-13-2009]]", "[[warren-buffett-charlie-rose-november-26-2012]]", "[[warren-buffett-coca-cola-is-bulletproof-may-5-2014]]", "[[warren-buffett-heinz-deal-march-4-2013]]", "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]", "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]", "[[accounting-headlines-can-be-misleading]]", "[[avoid-businesses-requiring-constant-reinvestment]]", "[[avoid-declining-businesses]]", "[[avoid-holding-excess-cash-long-term]]", "[[avoid-ipos-and-high-commission-offerings]]", "[[avoid-macro-predictions]]", "[[avoid-overstating-intrinsic-value]]", "[[buy-at-the-right-price]]", "[[buybacks-only-below-intrinsic-value]]", "[[capital-allocation-flexibility]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[choose-battles-carefully-in-corporate-governance]]", "[[competitive-advantages-increase-value-over-time]]", "[[constructive-engagement-over-confrontation]]", "[[do-your-own-analysis]]", "[[embrace-market-volatility-as-opportunity]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[focus-on-intrinsic-value-not-market-noise]]", "[[focus-on-intrinsic-value-growth]]", "[[focus-on-long-term-business-value]]", "[[focus-on-long-term-intrinsic-value]]", "[[focus-on-operating-earnings-not-short-term-market-fluctuations]]", "[[focus-on-productive-assets-over-speculation]]", "[[focus-on-underwriting-profit-not-growth]]", "[[intangible-assets-can-be-as-real-as-tangible-assets]]", "[[invest-in-essential-and-durable-businesses]]", "[[invest-within-your-competence-and-avoid-piggybacking]]", "[[keep-investment-costs-low]]", "[[keep-promises-to-acquired-owners]]", "[[long-term-investment-horizon]]", "[[long-term-orientation-over-short-term-results]]", "[[maintain-financial-strength-and-liquidity]]", "[[maintain-rationality-and-discipline]]", "[[maintain-reputation-and-trust-with-business-owners]]", "[[margin-of-safety-over-mathematical-risk]]", "[[measure-performance-rationally]]", "[[moats-drive-long-term-business-value]]", "[[moats-drive-long-term-value]]", "[[only-buy-back-shares-below-intrinsic-value]]", "[[prefer-quality-businesses-at-fair-prices]]", "[[reasonable-returns-are-acceptable-in-essential-industries]]", "[[repurchase-shares-only-below-intrinsic-value]]", "[[seek-enduring-competitive-advantages]]", "[[seek-enduring-moats]]", "[[skin-in-the-game-in-lending]]", "[[stick-to-circle-of-competence]]", "[[widen-moats-for-durable-advantage]]"]
+---
+
+# Burlington Northern Santa Fe
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2011-berkshire-hathaway-annual-meeting-full-version]]
+- [[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2014-berkshire-hathaway-annual-meeting-full-version]]
+- [[berkshire-cnbc-meeting-2012]]
+- [[berkshire-letter-2007]]
+- [[berkshire-letter-2008]]
+- [[berkshire-letter-2009]]
+- [[berkshire-letter-2010]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]
+- [[warren-buffett-america-has-never-been-greater-february-26-2016]]
+- [[warren-buffett-celebrates-50-years-of-berkshire-hathaway-march-2-2015]]
+- [[warren-buffett-charlie-rose-november-13-2009]]
+- [[warren-buffett-charlie-rose-november-26-2012]]
+- [[warren-buffett-coca-cola-is-bulletproof-may-5-2014]]
+- [[warren-buffett-heinz-deal-march-4-2013]]
+- [[warren-buffett-on-energy-climate-change-education-may-4-2015]]
+- [[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]
+
+## Principles distilled from these case-studies
+
+- [[accounting-headlines-can-be-misleading]]
+- [[avoid-businesses-requiring-constant-reinvestment]]
+- [[avoid-declining-businesses]]
+- [[avoid-holding-excess-cash-long-term]]
+- [[avoid-ipos-and-high-commission-offerings]]
+- [[avoid-macro-predictions]]
+- [[avoid-overstating-intrinsic-value]]
+- [[buy-at-the-right-price]]
+- [[buybacks-only-below-intrinsic-value]]
+- [[capital-allocation-flexibility]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[choose-battles-carefully-in-corporate-governance]]
+- [[competitive-advantages-increase-value-over-time]]
+- [[constructive-engagement-over-confrontation]]
+- [[do-your-own-analysis]]
+- [[embrace-market-volatility-as-opportunity]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[focus-on-intrinsic-value-not-market-noise]]
+- [[focus-on-intrinsic-value-growth]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-long-term-intrinsic-value]]
+- [[focus-on-operating-earnings-not-short-term-market-fluctuations]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[focus-on-underwriting-profit-not-growth]]
+- [[intangible-assets-can-be-as-real-as-tangible-assets]]
+- [[invest-in-essential-and-durable-businesses]]
+- [[invest-within-your-competence-and-avoid-piggybacking]]
+- [[keep-investment-costs-low]]
+- [[keep-promises-to-acquired-owners]]
+- [[long-term-investment-horizon]]
+- [[long-term-orientation-over-short-term-results]]
+- [[maintain-financial-strength-and-liquidity]]
+- [[maintain-rationality-and-discipline]]
+- [[maintain-reputation-and-trust-with-business-owners]]
+- [[margin-of-safety-over-mathematical-risk]]
+- [[measure-performance-rationally]]
+- [[moats-drive-long-term-business-value]]
+- [[moats-drive-long-term-value]]
+- [[only-buy-back-shares-below-intrinsic-value]]
+- [[prefer-quality-businesses-at-fair-prices]]
+- [[reasonable-returns-are-acceptable-in-essential-industries]]
+- [[repurchase-shares-only-below-intrinsic-value]]
+- [[seek-enduring-competitive-advantages]]
+- [[seek-enduring-moats]]
+- [[skin-in-the-game-in-lending]]
+- [[stick-to-circle-of-competence]]
+- [[widen-moats-for-durable-advantage]]

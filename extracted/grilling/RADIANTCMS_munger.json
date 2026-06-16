@@ -1,0 +1,98 @@
+{
+  "question": "is route density and regulatory licensing a durable moat, and how do I invert the risk that a feared secular decline like digital payments is real",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Route density and regulatory licensing can provide a moat, but the durability of such moats is not guaranteed. Both Charlie Munger and Warren Buffett emphasize that technological change and competition can erode even strong competitive advantages, making it very difficult to sustain high returns over time. Moats are susceptible to invasion, and businesses that once seemed secure can become commoditized or obsolete due to external changes [[recognize-the-limits-of-moats]], [[moats-are-hard-to-maintain]], [[do-not-be-charmed-by-moats-alone]], [[invest-in-durable-competitive-advantage]].\n\nTo invert the risk of a feared secular decline, such as digital payments threatening a traditional moat, Munger recommends starting your analysis by asking how the investment could fail, not how it could succeed. Actively seek to disconfirm your thesis and look for reasons to walk away; only proceed if you cannot find a compelling reason for failure [[invert-and-seek-failure-first]]. Additionally, reverse engineering\u2014thinking about how to avoid negative outcomes\u2014should guide your decisions [[use-inversion-to-avoid-adverse-outcomes]].\n\nIn summary, while route density and regulatory licensing may offer a moat, you must rigorously test its durability against technological and competitive threats, especially from secular trends like digital payments, by inverting your analysis and seeking out potential failure points first [[recognize-the-limits-of-moats]], [[moats-are-hard-to-maintain]], [[invert-and-seek-failure-first]], [[use-inversion-to-avoid-adverse-outcomes]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45764070749282837,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-wary-of-excessive-financial-innovation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4816648066043854,
+      "citation": "[[be-wary-of-excessive-financial-innovation]]",
+      "source_note": "[[warren-buffett-charlie-munger-bill-gates-liz-2016-berkshire-hathaway-annual-meet]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-diversification-and-assets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4933052957057953,
+      "citation": "[[margin-of-safety-through-diversification-and-assets]]",
+      "source_note": "[[djco-meeting-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5121608376502991,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.517175018787384,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5348602533340454,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "act-before-fear-and-inertia-steal-your-time",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[act-before-fear-and-inertia-steal-your-time]]",
+      "source_note": "[[charlie-munger-the-one-financial-decision-i-wish-i-made-at-age-45]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-seek-failure-first",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-and-seek-failure-first]]",
+      "source_note": "[[charlie-munger-the-400-000-000-mistake-he-bragged-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5476832389831543,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    }
+  ]
+}

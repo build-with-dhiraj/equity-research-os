@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings and margin-of-safety to a niche equipment maker with 80% promoter holding: which moat, does profit convert to owner earnings, is a recent PAT decline cyclical, how to judge management?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To analyze a niche equipment maker with 80% promoter holding using Buffett and Munger\u2019s principles:\n\n**1. Moat Sources:**  \nYou should assess which of the four classic moat sources (not explicitly listed in the retrieved notes, but generally understood as cost advantage, network effects, intangible assets, and switching costs) apply. The key is to invest in businesses with wide, durable, and ideally widening moats, as these are likely to generate substantial long-term value and protect high returns on capital [[focus-on-durable-moats]], [[widen-moats-for-durable-advantage]], [[moats-are-key-to-long-term-success]], [[seek-businesses-with-wide-moats]], [[seek-enduring-moats]]. Continuously reevaluate the moat\u2019s strength, as industry dynamics can change over time [[reevaluate-moats-over-time]].\n\n**2. Owner Earnings vs. Reported Profit:**  \nDo not rely solely on reported profits (PAT). Instead, calculate owner earnings: reported earnings plus non-cash charges, minus the capital required to maintain the business\u2019s competitive position. This better reflects true economic earnings and the cash available to owners [[owner-earnings-focus]], [[owner-earnings-vs-accounting-earnings]].\n\n**3. Cyclical vs. Structural PAT Decline:**  \nTo judge if a recent PAT decline is cyclical or structural, focus on the business\u2019s long-term health and moat durability. Management\u2019s priority should be to widen the moat and ensure long-term business health, not just maximize short-term earnings [[focus-on-long-term-business-health]]. If the moat remains strong and the decline is due to industry cycles, it may be less concerning. If the moat is eroding, the decline could be structural [[reevaluate-moats-over-time]].\n\n**4. Judging Management:**  \nGood management prioritizes widening the moat and long-term business health over short-term profits [[focus-on-long-term-business-health]]. High promoter holding (80%) can align interests, but you must still assess whether management is reinvesting to strengthen the moat and acting for long-term value creation [[widen-moats-for-durable-advantage]], [[focus-on-long-term-business-health]].\n\n**5. Margin of Safety:**  \nOnly invest if the market price is below a conservatively estimated intrinsic value, providing a margin of safety [[intrinsic-value-discount-to-value]].\n\n**Summary:**  \n- Identify which moat(s) the business possesses and if they are durable/widening.\n- Use owner earnings, not just PAT, to judge true profitability.\n- Analyze whether PAT decline is cyclical (moat intact) or structural (moat weakening).\n- Judge management by their focus on widening the moat and long-term health.\n- Require a margin of safety between price and intrinsic value.\n\nAll these steps are grounded in Buffett and Munger\u2019s investing wisdom as cited above.",
+  "sources": [
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4736037254333496,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-health",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47989553213119507,
+      "citation": "[[focus-on-long-term-business-health]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48062869906425476,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.522165060043335,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "widen-moats-for-durable-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48982900381088257,
+      "citation": "[[widen-moats-for-durable-advantage]]",
+      "source_note": "[[berkshire-letter-2008]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4921726882457733,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "reevaluate-moats-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4943539798259735,
+      "citation": "[[reevaluate-moats-over-time]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49503859877586365,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49810266494750977,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    }
+  ]
+}

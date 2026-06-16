@@ -1,0 +1,98 @@
+{
+  "question": "For a capital-intensive precision manufacturer earning lumpy owner-earnings tied to government defence/nuclear programmes, how does Buffett's quality-of-earnings test distinguish a genuine long-runway compounder from a high-P/E working-capital trap?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett\u2019s quality-of-earnings test distinguishes a genuine long-runway compounder from a high-P/E working-capital trap by focusing on several key principles:\n\n1. **Owner Earnings, Not Reported Profits:** Buffett emphasizes evaluating investments based on their ability to generate owner earnings\u2014true cash available to shareholders\u2014rather than relying on reported accounting profits, which can be distorted by capital intensity or working capital demands. This is crucial for capital-intensive businesses with lumpy earnings, as reported profits may not reflect the actual economic value being created [[owner-earnings-focus]], [[focus-on-intrinsic-value-not-accounting-numbers]].\n\n2. **Stability and Predictability:** Accurate intrinsic value estimation requires stable and predictable earnings. If a business\u2019s earnings are highly volatile or dependent on unpredictable government contracts, it becomes difficult to reliably forecast future owner earnings and intrinsic value. Instability in earnings or book value undermines the ability to distinguish a genuine compounder from a trap [[stability-required-for-intrinsic-value-estimation]].\n\n3. **Retention and Reinvestment:** Genuine compounders consistently reinvest retained earnings to drive long-term value creation. For a capital-intensive manufacturer, the ability to reinvest earnings at high returns is a key differentiator. If most earnings are consumed by working capital or capex just to maintain operations, rather than compounding for shareholders, the business may be a trap despite a high P/E [[retained-earnings-drive-compounding-and-value]], [[long-term-compounding]], [[power-of-compounding-over-time]].\n\n4. **Intrinsic Value Over Market Price:** Buffett stresses measuring progress by intrinsic value and owner earnings, not by short-term market prices or accounting numbers. A compounder will show per-share progress in intrinsic value over time, even if earnings are lumpy, while a trap will not [[focus-on-intrinsic-value-not-accounting-numbers]], [[buy-patiently-at-prices-below-intrinsic-value]].\n\n5. **Circle of Competence:** Buffett advises only investing in businesses you truly understand. For complex, lumpy, capital-intensive manufacturers, if you cannot confidently assess the stability and quality of owner earnings, it\u2019s safer to avoid the investment [[circle-of-competence-stay-inside]].\n\nIn summary, Buffett\u2019s test focuses on stable, predictable owner earnings, the ability to reinvest for compounding, and intrinsic value growth\u2014not just high reported profits or market valuations. This approach helps avoid working-capital traps and identify genuine long-runway compounders [[owner-earnings-focus]], [[stability-required-for-intrinsic-value-estimation]], [[retained-earnings-drive-compounding-and-value]], [[focus-on-intrinsic-value-not-accounting-numbers]], [[circle-of-competence-stay-inside]].",
+  "sources": [
+    {
+      "slug": "long-term-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4210679829120636,
+      "citation": "[[long-term-compounding]]",
+      "source_note": "[[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]",
+      "resolves": true
+    },
+    {
+      "slug": "power-of-compounding-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4253627061843872,
+      "citation": "[[power-of-compounding-over-time]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4874325096607208,
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-drive-compounding-and-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5048545002937317,
+      "citation": "[[retained-earnings-drive-compounding-and-value]]",
+      "source_note": "[[berkshire-letter-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5087865591049194,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5099910497665405,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5152097940444946,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "objective-performance-measurement-via-appropriate-benchmark",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5168855786323547,
+      "citation": "[[objective-performance-measurement-via-appropriate-benchmark]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-patiently-at-prices-below-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5170484185218811,
+      "citation": "[[buy-patiently-at-prices-below-intrinsic-value]]",
+      "source_note": "[[buffett-partnership-letter-1964]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-cash-for-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5186812281608582,
+      "citation": "[[maintain-cash-for-opportunity]]",
+      "source_note": "[[warren-buffett-s-2-key-tenets-are-diversification-and-time-cfra-vice-president-s]]",
+      "resolves": true
+    }
+  ]
+}

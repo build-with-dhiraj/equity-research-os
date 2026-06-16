@@ -1,0 +1,20 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Tom Steyer"
+members: ["[[warren-buffett-america-has-never-been-greater-february-26-2016]]", "[[embrace-market-volatility-as-opportunity]]", "[[focus-on-long-term-business-value]]", "[[invest-within-your-competence-and-avoid-piggybacking]]"]
+---
+
+# Tom Steyer
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[warren-buffett-america-has-never-been-greater-february-26-2016]]
+
+## Principles distilled from these case-studies
+
+- [[embrace-market-volatility-as-opportunity]]
+- [[focus-on-long-term-business-value]]
+- [[invest-within-your-competence-and-avoid-piggybacking]]

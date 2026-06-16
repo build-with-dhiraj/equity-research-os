@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion and circle-of-competence: what makes a leveraged NBFC/lender a dangerous long-term hold; how do Buffett and Munger think about leverage, credit cycles and the risk of permanent loss in lenders?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A leveraged NBFC (Non-Banking Financial Company) or lender is a dangerous long-term hold because leverage amplifies risks and can lead to catastrophic, permanent losses\u2014even for highly intelligent and experienced investors. Buffett and Munger emphasize that most cases of financial ruin among bright, wealthy individuals involve leverage: \"it's be almost impossible to go broke without borrowed money being in the equation\"[[avoid-leverage-to-prevent-catastrophic-loss]]. Excessive leverage is one of the main factors that can destroy investors, and should generally be avoided except in rare, well-understood situations[[margin-of-safety-avoid-excessive-leverage]].\n\nApplying inversion, Munger advises first asking what to avoid and identifying sources of loss before seeking gain. This approach reveals hidden risks that forward reasoning might overlook[[invert-to-identify-risks]]. In the context of lenders, the primary risks are permanent capital impairment due to defaults and the amplification of losses during credit cycles when leverage is high.\n\nBuffett and Munger also warn that combining leverage with ignorance\u2014such as not fully understanding credit risk or the business model\u2014creates a particularly dangerous situation[[beware-of-combining-leverage-with-ignorance]]. They stress the importance of staying within one's circle of competence: \"Admit what you don\u2019t know and don\u2019t play games outside your circle of competence\"[[circle-of-competence-and-humility]]. Investing in leveraged lenders without deep understanding of their risk management, underwriting standards, and exposure to credit cycles is outside most investors' circle of competence and thus highly risky.\n\nFinally, Munger highlights the importance of careful capital allocation and a margin of safety, especially in lending. Investing in prudent, well-secured loans (such as good first mortgages) provides resilience during downturns, while excessive leverage and poor underwriting do not[[margin-of-safety-in-capital-allocation]].\n\nIn summary, Buffett and Munger view leveraged lenders as dangerous long-term holds due to the risk of permanent loss from leverage, the cyclical nature of credit, and the necessity of deep competence in assessing such risks. Avoiding leverage, staying within one's circle of competence, and focusing on margin of safety are their core principles[[avoid-leverage-to-prevent-catastrophic-loss]][[margin-of-safety-avoid-excessive-leverage]][[invert-to-identify-risks]][[circle-of-competence-and-humility]][[margin-of-safety-in-capital-allocation]].",
+  "sources": [
+    {
+      "slug": "avoid-leverage-to-prevent-catastrophic-loss",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.32209280133247375,
+      "citation": "[[avoid-leverage-to-prevent-catastrophic-loss]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-self-destructive-behavior",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3659093677997589,
+      "citation": "[[avoid-self-destructive-behavior]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-leverage-and-complexity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37070149183273315,
+      "citation": "[[avoid-leverage-and-complexity]]",
+      "source_note": "[[charlie-munger-why-20-000-changes-everything-the-number-wall-street-laughs-at]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3860946297645569,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-quality-assets-during-crisis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[hold-quality-assets-during-crisis]]",
+      "source_note": "[[why-every-war-makes-smart-investors-rich-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-in-capital-allocation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38635897636413574,
+      "citation": "[[margin-of-safety-in-capital-allocation]]",
+      "source_note": "[[what-i-learned-growing-up-in-the-great-depression-charlie-munger-michigan-ross-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-to-identify-risks",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-to-identify-risks]]",
+      "source_note": "[[charlie-munger-s-rational-lens-for-making-better-financial-decisions]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-of-combining-leverage-with-ignorance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.39885231852531433,
+      "citation": "[[beware-of-combining-leverage-with-ignorance]]",
+      "source_note": "[[warren-buffett-charlie-munger-derivatives]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-avoid-excessive-leverage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4009711742401123,
+      "citation": "[[margin-of-safety-avoid-excessive-leverage]]",
+      "source_note": "[[timesaver-2023-daily-journal-annual-meeting-with-charlie-munger-of-berkshire-hat]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-humility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-humility]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    }
+  ]
+}

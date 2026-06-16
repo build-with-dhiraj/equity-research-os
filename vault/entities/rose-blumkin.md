@@ -1,0 +1,83 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Rose Blumkin"
+members: ["[[berkshire-cnbc-meeting-1995]]", "[[berkshire-letter-1983]]", "[[berkshire-letter-1984]]", "[[berkshire-letter-1985]]", "[[berkshire-letter-1992]]", "[[berkshire-letter-1993]]", "[[berkshire-letter-1995]]", "[[berkshire-letter-1996]]", "[[berkshire-letter-2003]]", "[[berkshire-letter-2011]]", "[[berkshire-letter-2013]]", "[[berkshire-letter-2020]]", "[[djco-meeting-2021]]", "[[timesaver-edit-2021-daily-journal-annual-meeting-full-q-a-with-charlie-munger]]", "[[warren-buffett-lecture-university-of-georgia-2001]]", "[[warren-buffett-lecture-university-of-north-carolina-1996]]", "[[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]", "[[warren-buffett-the-billionaire-next-door-goes-global]]", "[[warren-buffett-we-paid-too-much-for-kraft-feb-25-2019]]", "[[all-good-investing-is-value-investing]]", "[[avoid-companies-with-confusing-accounting]]", "[[avoid-excessive-activity-and-short-termism-in-investing]]", "[[avoid-reliance-on-seller-projections]]", "[[avoid-speculation-and-frenzy]]", "[[avoid-speculative-frenzies]]", "[[avoid-stupid-actions-when-underutilized]]", "[[bad-news-good-business]]", "[[business-quality-trumps-managerial-brilliance]]", "[[businesslike-investment-approach]]", "[[buy-good-businesses-at-fair-prices]]", "[[buy-what-you-understand-at-a-sensible-price]]", "[[capital-allocation-driven-by-relative-value]]", "[[circle-of-competence-and-selection]]", "[[circle-of-competence-discipline]]", "[[circle-of-competence-focus]]", "[[compare-acquisitions-to-stock-market-opportunities]]", "[[define-your-circle-of-competence]]", "[[demand-a-margin-of-safety-in-valuations]]", "[[focus-on-intrinsic-value-not-accounting-numbers]]", "[[focus-on-owner-earnings-not-accounting-profits]]", "[[focus-on-quality-businesses-and-managers]]", "[[focus-on-quality-over-cheapness]]", "[[hold-great-businesses-long-term]]", "[[hold-quality-businesses-tenaciously]]", "[[insist-on-margin-of-safety]]", "[[invest-in-businesses-you-understand-and-trust]]", "[[focus-on-durable-competitive-advantage]]", "[[invest-in-quality-businesses-at-a-discount]]", "[[issue-shares-only-for-equal-value]]", "[[use-the-market-to-serve-you-not-instruct-you]]", "[[moats-and-predictability]]", "[[owner-earnings-focus]]", "[[owner-earnings-matter-more-than-reported-earnings]]", "[[portfolio-concentration-reduces-risk]]", "[[prefer-businesses-with-enduring-goodwill-and-high-returns-on-capital]]", "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]", "[[price-paid-does-not-increase-earnings]]", "[[quality-over-price]]", "[[repurchase-when-price-below-intrinsic-value]]", "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]", "[[return-on-incremental-capital-is-key]]", "[[seize-big-opportunities-and-avoid-omission]]", "[[stay-within-circle-of-competence]]", "[[stick-with-great-businesses-through-tough-times]]", "[[temperament-and-patience-outperform-activity]]", "[[temperament-over-emotion-in-market-fluctuations]]", "[[wait-for-the-right-pitch]]"]
+---
+
+# Rose Blumkin
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[berkshire-cnbc-meeting-1995]]
+- [[berkshire-letter-1983]]
+- [[berkshire-letter-1984]]
+- [[berkshire-letter-1985]]
+- [[berkshire-letter-1992]]
+- [[berkshire-letter-1993]]
+- [[berkshire-letter-1995]]
+- [[berkshire-letter-1996]]
+- [[berkshire-letter-2003]]
+- [[berkshire-letter-2011]]
+- [[berkshire-letter-2013]]
+- [[berkshire-letter-2020]]
+- [[djco-meeting-2021]]
+- [[timesaver-edit-2021-daily-journal-annual-meeting-full-q-a-with-charlie-munger]]
+- [[warren-buffett-lecture-university-of-georgia-2001]]
+- [[warren-buffett-lecture-university-of-north-carolina-1996]]
+- [[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]
+- [[warren-buffett-the-billionaire-next-door-goes-global]]
+- [[warren-buffett-we-paid-too-much-for-kraft-feb-25-2019]]
+
+## Principles distilled from these case-studies
+
+- [[all-good-investing-is-value-investing]]
+- [[avoid-companies-with-confusing-accounting]]
+- [[avoid-excessive-activity-and-short-termism-in-investing]]
+- [[avoid-reliance-on-seller-projections]]
+- [[avoid-speculation-and-frenzy]]
+- [[avoid-speculative-frenzies]]
+- [[avoid-stupid-actions-when-underutilized]]
+- [[bad-news-good-business]]
+- [[business-quality-trumps-managerial-brilliance]]
+- [[businesslike-investment-approach]]
+- [[buy-good-businesses-at-fair-prices]]
+- [[buy-what-you-understand-at-a-sensible-price]]
+- [[capital-allocation-driven-by-relative-value]]
+- [[circle-of-competence-and-selection]]
+- [[circle-of-competence-discipline]]
+- [[circle-of-competence-focus]]
+- [[compare-acquisitions-to-stock-market-opportunities]]
+- [[define-your-circle-of-competence]]
+- [[demand-a-margin-of-safety-in-valuations]]
+- [[focus-on-intrinsic-value-not-accounting-numbers]]
+- [[focus-on-owner-earnings-not-accounting-profits]]
+- [[focus-on-quality-businesses-and-managers]]
+- [[focus-on-quality-over-cheapness]]
+- [[hold-great-businesses-long-term]]
+- [[hold-quality-businesses-tenaciously]]
+- [[insist-on-margin-of-safety]]
+- [[invest-in-businesses-you-understand-and-trust]]
+- [[focus-on-durable-competitive-advantage]]
+- [[invest-in-quality-businesses-at-a-discount]]
+- [[issue-shares-only-for-equal-value]]
+- [[use-the-market-to-serve-you-not-instruct-you]]
+- [[moats-and-predictability]]
+- [[owner-earnings-focus]]
+- [[owner-earnings-matter-more-than-reported-earnings]]
+- [[portfolio-concentration-reduces-risk]]
+- [[prefer-businesses-with-enduring-goodwill-and-high-returns-on-capital]]
+- [[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]
+- [[price-paid-does-not-increase-earnings]]
+- [[quality-over-price]]
+- [[repurchase-when-price-below-intrinsic-value]]
+- [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]
+- [[return-on-incremental-capital-is-key]]
+- [[seize-big-opportunities-and-avoid-omission]]
+- [[stay-within-circle-of-competence]]
+- [[stick-with-great-businesses-through-tough-times]]
+- [[temperament-and-patience-outperform-activity]]
+- [[temperament-over-emotion-in-market-fluctuations]]
+- [[wait-for-the-right-pitch]]

@@ -1,0 +1,98 @@
+{
+  "question": "Does Tanishq/Titan's brand moat in jewellery and watches qualify as durable? Can a consumer franchise with gold-price dependence and working capital intensity ever earn wide-moat status? What are the risks of paying up for a wonderful consumer brand business?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes emphasize that a durable competitive advantage, or \"moat,\" is essential for long-term investment success, but they also caution that not all moats are permanent and that underlying business vulnerabilities can undermine even strong brands.\n\nA consumer franchise like Tanishq/Titan, which relies on brand strength in jewellery and watches, may possess a moat if it has sustainable advantages such as economies of scale, brand, and distribution, making it hard for competitors to dislodge it [[advantages-of-scale-and-moats]]. However, the notes warn that a strong market position alone does not guarantee success if the business remains highly competitive or vulnerable\u2014for example, due to gold-price dependence or working capital intensity. These factors can make the business susceptible to decline despite its brand moat [[do-not-be-charmed-by-moats-alone]], [[warren-buffett-the-billionaire-next-door-goes-global]].\n\nFurthermore, technological change and competition can erode even strong moats, so the durability of the competitive advantage must be carefully assessed before investing [[recognize-the-limits-of-moats]], [[prioritize-durable-competitive-advantage]]. The risk of \"paying up\" for a wonderful consumer brand business is that if the moat is not truly durable, or if the business is exposed to structural vulnerabilities (such as commodity price dependence or high capital requirements), the investment may not deliver superior returns over time [[do-not-be-charmed-by-moats-alone]], [[warren-buffett-the-billionaire-next-door-goes-global]].\n\nIn summary, a consumer franchise with gold-price dependence and working capital intensity can earn wide-moat status only if its competitive advantages are genuinely durable and not easily eroded by competition or structural weaknesses. Investors must rigorously assess the durability of the moat and not be charmed by brand strength alone [[prioritize-durable-competitive-advantage]], [[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4437873959541321,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4627757668495178,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47062742710113525,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4724307358264923,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4738735556602478,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48887479305267334,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5105056166648865,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-enduring-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5108827948570251,
+      "citation": "[[invest-in-businesses-with-enduring-competitive-advantages]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5125182867050171,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5133130550384521,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    }
+  ]
+}

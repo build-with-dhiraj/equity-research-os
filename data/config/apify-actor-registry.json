@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-09",
+  "policy": {
+    "custom_actor_only_after_store_miss": true,
+    "quality_first_youtube_stt": true,
+    "skip_destination_for_video_llm": true
+  },
+  "chains": {
+    "youtube_caption": {
+      "description": "YouTube caption / transcript extraction",
+      "failure_reasons": ["no_caption", "empty_transcript", "missing_from_dataset"],
+      "actors": [
+        {
+          "actor_id": "supreme_coder/youtube-transcript-scraper",
+          "validated": true,
+          "cost_tier": "low",
+          "input_template": {
+            "urls": [{"url": "{{source_url}}"}],
+            "outputFormat": "json",
+            "languages": ["en"]
+          },
+          "output_fields": ["transcript", "text", "segments", "captions"]
+        },
+        {
+          "actor_id": "starvibe/youtube-video-transcript",
+          "validated": false,
+          "cost_tier": "low",
+          "input_template": {
+            "videoUrls": ["{{source_url}}"]
+          },
+          "output_fields": ["transcript", "text", "segments"]
+        },
+        {
+          "actor_id": "karamelo/youtube-transcripts",
+          "validated": false,
+          "cost_tier": "low",
+          "input_template": {
+            "urls": ["{{source_url}}"],
+            "outputFormat": "textWithTimestamps"
+          },
+          "output_fields": ["transcript", "text", "segments"]
+        }
+      ]
+    },
+    "youtube_stt": {
+      "description": "Speech-to-text fallback when captions unavailable",
+      "failure_reasons": ["caption_chain_exhausted"],
+      "actors": [
+        {
+          "actor_id": "grizzlygriff/video-llm-analyzer",
+          "validated": false,
+          "cost_tier": "high",
+          "input_template": {
+            "video": "{{source_url}}",
+            "skipDestination": true,
+            "prompt": "Transcribe this video verbatim. Output only the full transcript text with paragraph breaks. No summary."
+          },
+          "output_fields": ["transcript", "analysis", "text", "markdown"]
+        }
+      ]
+    },
+    "youtube_alt_url": {
+      "description": "Resolve deleted/private via YouTube search then caption chain",
+      "failure_reasons": ["deleted", "private", "unavailable"],
+      "local_handler": "youtube_alt_search",
+      "then_chain": "youtube_caption"
+    },
+    "web_page": {
+      "description": "Generic web page to markdown/text",
+      "failure_reasons": ["http_error", "empty_body", "parse_fail"],
+      "actors": [
+        {
+          "actor_id": "apify/rag-web-browser",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "query": "{{source_url}}",
+            "maxResults": 1,
+            "outputFormats": ["markdown"]
+          },
+          "output_fields": ["markdown", "text"]
+        },
+        {
+          "actor_id": "apify/website-content-crawler",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "startUrls": [{"url": "{{source_url}}"}],
+            "maxCrawlPages": 3,
+            "crawlerType": "cheerio"
+          },
+          "output_fields": ["markdown", "text", "html"]
+        },
+        {
+          "actor_id": "6sigmag/deep-website-content-crawler",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "startUrls": [{"url": "{{source_url}}"}],
+            "maxCrawlPages": 5
+          },
+          "output_fields": ["markdown", "text", "content"]
+        }
+      ]
+    },
+    "pdf_text": {
+      "description": "PDF text extraction fallback",
+      "failure_reasons": ["pdftotext_fail", "no_text_extractor"],
+      "actors": [
+        {
+          "actor_id": "parseforge/pdf-to-json-parser",
+          "validated": false,
+          "cost_tier": "high",
+          "input_template": {
+            "pdfUrls": ["{{source_url}}"]
+          },
+          "output_fields": ["text", "content", "markdown"]
+        }
+      ]
+    },
+    "cnbc_meeting": {
+      "description": "Berkshire annual meeting CNBC transcripts",
+      "failure_reasons": ["fetch_fail", "parse_fail"],
+      "actors": [
+        {
+          "actor_id": "apify/rag-web-browser",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "query": "{{search_query}}",
+            "maxResults": 3,
+            "outputFormats": ["markdown"]
+          },
+          "output_fields": ["markdown", "text"]
+        },
+        {
+          "actor_id": "apify/website-content-crawler",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "startUrls": [{"url": "{{source_url}}"}],
+            "maxCrawlPages": 2,
+            "crawlerType": "playwright"
+          },
+          "output_fields": ["markdown", "text"]
+        }
+      ]
+    },
+    "partnership_letters": {
+      "description": "Buffett partnership letters on csinvesting.org",
+      "failure_reasons": ["fetch_fail", "parse_fail"],
+      "actors": [
+        {
+          "actor_id": "apify/website-content-crawler",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "startUrls": [{"url": "{{source_url}}"}],
+            "maxCrawlPages": 10,
+            "crawlerType": "cheerio"
+          },
+          "output_fields": ["markdown", "text"]
+        },
+        {
+          "actor_id": "6sigmag/deep-website-content-crawler",
+          "validated": false,
+          "cost_tier": "medium",
+          "input_template": {
+            "startUrls": [{"url": "{{source_url}}"}],
+            "maxCrawlPages": 15
+          },
+          "output_fields": ["markdown", "text", "content"]
+        }
+      ]
+    },
+    "fs_blog_speech": {
+      "description": "Farnam Street Munger speech pages",
+      "failure_reasons": ["fetch_fail", "parse_fail"],
+      "then_chain": "web_page"
+    }
+  }
+}

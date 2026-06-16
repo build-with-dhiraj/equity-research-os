@@ -1,0 +1,98 @@
+{
+  "question": "how should I think about owning a cyclical commodity producer and a government-controlled monopoly, and where could it kill me",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "When considering owning a cyclical commodity producer, you should be aware that technological improvements in such businesses often benefit customers rather than owners, meaning that investing in these businesses rarely produces lasting value for shareholders. You may end up spending more money just to stay in a business that remains unattractive for owners, despite apparent operational improvements [[technology-can-destroy-commodity-businesses]]. This is a key way such investments can \"kill you\"\u2014by tying up capital in businesses where the economics are structurally poor for owners.\n\nFor government-controlled monopolies, you should beware that when monopolistic institutions gain control, service quality and efficiency tend to decline, making them poor investments. The lack of competition can lead to complacency and deteriorating economics for shareholders [[beware-institutional-monopolies]].\n\nIn both cases, it is crucial to remain vigilant for major changes in industry dynamics that could undermine the business\u2019s long-term prospects. Failing to recognize such shifts can be fatal to your investment [[be-alert-to-major-industry-changes]].\n\nFinally, you should only invest in these types of businesses if they are within your circle of competence\u2014where you have a clear advantage and deep understanding. Over-diversifying into areas you do not understand well increases your risk of making costly mistakes [[circle-of-competence-focus]] [[concentrate-on-circle-of-competence]].\n\nIn summary: Cyclical commodity producers and government-controlled monopolies are dangerous if you underestimate the structural challenges, fail to monitor industry changes, or invest outside your circle of competence. These are the main ways such investments could \"kill you\" as an owner.",
+  "sources": [
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5722155570983887,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "supplemental-youtube-4icaakuaudq-4ICaAKuAudQ",
+      "anchor": "p-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[supplemental-youtube-4icaakuaudq-4ICaAKuAudQ#^p-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "be-alert-to-major-industry-changes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6034291982650757,
+      "citation": "[[be-alert-to-major-industry-changes]]",
+      "source_note": "[[charlie-munger-how-to-identify-the-best-stocks-to-hold-forever]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-institutional-monopolies",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6411646604537964,
+      "citation": "[[beware-institutional-monopolies]]",
+      "source_note": "[[billionaire-millionaire-dropouts-on-education-in-their-own-words-featuring-elon]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-quality-attractive-prices",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6101341843605042,
+      "citation": "[[buy-quality-attractive-prices]]",
+      "source_note": "[[charlie-munger-how-to-build-a-stock-portfolio-that-always-wins]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-on-banks-and-derivatives",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-on-banks-and-derivatives#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "supplemental-youtube-amsftr6jnn0-amSfTR6jNn0",
+      "anchor": "p-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[supplemental-youtube-amsftr6jnn0-amSfTR6jNn0#^p-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "technology-can-destroy-commodity-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.617482602596283,
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-focus",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-focus]]",
+      "source_note": "[[timesaver-edit-2021-daily-journal-annual-meeting-full-q-a-with-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "concentrate-on-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[concentrate-on-circle-of-competence]]",
+      "source_note": "[[djco-meeting-2021]]",
+      "resolves": true
+    }
+  ]
+}

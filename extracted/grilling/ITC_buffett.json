@@ -1,0 +1,98 @@
+{
+  "question": "ITC capital allocation: paying fair price for a wonderful business, tobacco diversification into FMCG hotels agri, dividend vs reinvestment trade-offs, is paying up for franchise quality justified?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett\u2019s investing wisdom emphasizes that it is far better to buy a wonderful business at a fair price than a fair business at a wonderful price. This principle is repeatedly stressed as a superior long-term strategy, as quality businesses with durable competitive advantages (\u201cfranchises\u201d) compound value over time and justify paying up for their franchise quality [[quality-over-price]], [[focus-on-quality-over-cheapness]], [[prioritize-quality-over-price]], [[buy-wonderful-businesses-at-fair-prices]], [[wonderful-businesses-at-fair-prices]].\n\nWhen considering capital allocation\u2014such as ITC\u2019s decisions between paying dividends or reinvesting in diversification (e.g., from tobacco into FMCG, hotels, or agri)\u2014Buffett\u2019s approach is to reinvest retained earnings only when such uses offer prospects of increased per-share intrinsic value. Superior capital allocation means deploying capital into high-return opportunities, not just expanding for the sake of diversification [[capital-allocation-matters]].\n\nBuffett also stresses that investment criteria should be consistent across all industries: the focus should be on understanding the business and its economics, not on sector allocation [[apply-same-criteria-to-all-businesses]]. Investors should think like owners, prioritizing long-term earnings and prudent capital allocation [[owner-oriented-thinking-in-investment]].\n\nIn summary:\n- Paying a fair price for a wonderful business is justified and preferable to buying mediocre businesses cheaply, especially when the business has a strong economic franchise and durable competitive advantages [[quality-over-price]], [[focus-on-quality-over-cheapness]], [[prioritize-quality-over-price]], [[buy-wonderful-businesses-at-fair-prices]], [[wonderful-businesses-at-fair-prices]], [[seek-economic-franchises-with-moats]].\n- Capital should be reinvested only if it increases intrinsic value; otherwise, returning cash to shareholders (e.g., via dividends) is preferable [[capital-allocation-matters]].\n- Diversification into new segments (like FMCG, hotels, agri) should be evaluated with the same rigorous criteria as the core business, focusing on long-term value creation [[apply-same-criteria-to-all-businesses]], [[owner-oriented-thinking-in-investment]].\n\nThus, paying up for franchise quality is justified if the business exhibits strong, durable economics and the capital allocation decisions are disciplined and owner-oriented.",
+  "sources": [
+    {
+      "slug": "capital-allocation-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4825699031352997,
+      "citation": "[[capital-allocation-matters]]",
+      "source_note": "[[berkshire-letter-1977]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4920083284378052,
+      "citation": "[[quality-over-price]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "apply-same-criteria-to-all-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5191663503646851,
+      "citation": "[[apply-same-criteria-to-all-businesses]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5193271040916443,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-over-cheapness",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5449647307395935,
+      "citation": "[[focus-on-quality-over-cheapness]]",
+      "source_note": "[[warren-buffett-lecture-university-of-georgia-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-economic-franchises-with-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5205591320991516,
+      "citation": "[[seek-economic-franchises-with-moats]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5216326117515564,
+      "citation": "[[prioritize-quality-over-price]]",
+      "source_note": "[[berkshire-letter-1981]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[buy-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5394930839538574,
+      "citation": "[[wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-cnbc-meeting-2024]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-assets-not-total-control",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5276013612747192,
+      "citation": "[[focus-on-quality-assets-not-total-control]]",
+      "source_note": "[[berkshire-hathaway-to-buy-occidental-s-petrochemical-business-in-all-cash-deal-w]]",
+      "resolves": true
+    }
+  ]
+}

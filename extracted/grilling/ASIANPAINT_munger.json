@@ -1,0 +1,98 @@
+{
+  "question": "Asian Paints decorative paints: moat durability when a well-capitalised entrant like Birla Opus aggressively attacks distribution and dealer margins \u2014 does brand and distribution scale still constitute an impregnable moat, or does paying up for quality here mean overpaying for a moat that is eroding?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Brand and distribution scale can create strong, self-reinforcing moats that make it very hard for competitors to dislodge a dominant firm [[advantages-of-scale-and-moats]], [[scale-creates-self-reinforcing-moats]]. However, Charlie Munger repeatedly emphasizes that not all moats are permanent\u2014technological change and aggressive competition can erode even strong competitive advantages [[recognize-the-limits-of-moats]], [[moats-are-hard-to-maintain]]. He warns that it is \"very, very hard to avoid being commoditized in high-powered competition in the modern world,\" and that many businesses once thought to have unassailable advantages can become vulnerable [[moats-are-hard-to-maintain]].\n\nTherefore, when a well-capitalized entrant like Birla Opus aggressively attacks distribution and dealer margins, the durability of Asian Paints' moat should not be assumed impregnable. Munger advises investors to focus on the probability and durability of a company's competitive advantage before investing, rather than being \"charmed by moats alone\" [[do-not-be-charmed-by-moats-alone]], [[prioritize-durable-competitive-advantage]]. Paying up for quality is only justified if the moat is truly durable and not eroding under competitive pressure [[seek-durable-moats]], [[invest-in-businesses-with-durable-moats]].\n\nIn summary, while brand and distribution scale are powerful moats, their durability must be critically assessed in the face of aggressive new entrants. Overpaying for a business whose moat is eroding is a real risk, and investors should not assume any moat is impregnable without careful analysis [[recognize-the-limits-of-moats]], [[moats-are-hard-to-maintain]], [[prioritize-durable-competitive-advantage]].",
+  "sources": [
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4680429697036743,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4797362685203552,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5059942007064819,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5065926313400269,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5132591724395752,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.516049861907959,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5367001891136169,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5454551577568054,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5470820069313049,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5546836853027344,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}

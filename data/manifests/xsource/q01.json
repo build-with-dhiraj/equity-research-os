@@ -1,0 +1,116 @@
+{
+  "question": "How do Munger and Buffett distinguish temperament from raw IQ as the real driver of investing success?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Munger and Buffett consistently emphasize that temperament, not raw IQ, is the key driver of investing success. They distinguish temperament as qualities like rationality, emotional stability, patience, independence of thought, and the ability to remain calm under pressure. Buffett states, \"It's not IQ... the big thing is rationality... everybody in this room has more IQ than they need to do my job\" [[rationality-outweighs-iq-in-investing]]. He further explains, \"To be a great investor you don't have to have a terrific IQ... what you do need is the right temperament\" [[temperament-over-iq]]. Munger echoes this, saying, \"it requires qualities of temperament way more than it requires qualities of intellect... if you\u2019ve got more than 125 IQ you can throw away the rest\" [[temperament-trumps-intellect-in-investing]].\n\nThey argue that while intelligence is helpful, it is the ability to stay rational, patient, and emotionally controlled\u2014especially when others are panicking\u2014that truly sets successful investors apart. Munger puts it succinctly: \"People always think investing is about IQ. It's not. It's about temperament. The ability to stay calm while everyone else is losing their mind\" [[temperament-over-iq]]. Buffett adds, \"It's a temperamental quality not an intellectual quality... you need a stable personality\" [[temperament-trumps-intellect-in-investing]].\n\nIn summary, both Munger and Buffett believe that the right temperament\u2014marked by emotional control, patience, and rationality\u2014matters far more than high intelligence for long-term investment success [[temperament-over-intelligence]] [[emotional-control-and-patience]] [[right-temperament-matters-more-than-intellect]] [[focus-on-temperament-over-intellect]] [[temperament-trumps-intellect]].",
+  "sources": [
+    {
+      "slug": "rationality-outweighs-iq-in-investing",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43047377467155457,
+      "citation": "[[rationality-outweighs-iq-in-investing]]",
+      "source_note": "[[warren-buffett-bill-gates-lecture-university-of-washington-1998]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-iq",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.36714407801628113,
+      "citation": "[[temperament-over-iq]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-trumps-intellect-in-investing",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37961769104003906,
+      "citation": "[[temperament-trumps-intellect-in-investing]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2005-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "right-temperament-matters-more-than-intellect",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42964088916778564,
+      "citation": "[[right-temperament-matters-more-than-intellect]]",
+      "source_note": "[[warren-buffett-morning-joe-november-27-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-iq",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3920748233795166,
+      "citation": "[[temperament-over-iq]]",
+      "source_note": "[[charlie-munger-s-first-1-000-000-the-story-you-ve-never-heard]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-trumps-intellect-in-investing",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40541622042655945,
+      "citation": "[[temperament-trumps-intellect-in-investing]]",
+      "source_note": "[[warren-buffett-you-don-t-need-tons-of-iq-in-this-business-1985]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intelligence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.39952459931373596,
+      "citation": "[[temperament-over-intelligence]]",
+      "source_note": "[[charlie-munger-explains-the-psychology-of-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-trumps-intellect",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41318243741989136,
+      "citation": "[[temperament-trumps-intellect]]",
+      "source_note": "[[2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-productivity-growth",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[focus-on-productivity-growth]]",
+      "source_note": "[[how-the-economic-machine-works-by-ray-dalio]]",
+      "resolves": true
+    },
+    {
+      "slug": "emotional-control-and-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4498694837093353,
+      "citation": "[[emotional-control-and-patience]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-temperament-over-intellect",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43857404589653015,
+      "citation": "[[focus-on-temperament-over-intellect]]",
+      "source_note": "[[2005-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "CLAUDE",
+      "anchor": "p-3",
+      "mentor": null,
+      "score": null,
+      "citation": "[[CLAUDE#^p-3]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

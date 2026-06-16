@@ -1,0 +1,116 @@
+{
+  "question": "Why do concentration and patience reinforce each other for the knowledgeable investor?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Concentration and patience reinforce each other for the knowledgeable investor because concentrating on a few deeply understood, high-quality businesses enables the investor to confidently wait for compounding to work, rather than feeling pressured to act frequently. Buffett and Munger argue that concentration allows for superior analysis and comfort with holdings, making it rational to be patient and let the investment process unfold over time. This patience is a mechanical advantage, as most market participants are structurally incapable of waiting, leading to their self-elimination [[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]] [[patience-as-mechanical-advantage]].\n\nFurthermore, patience is essential for capturing the geometric growth of compounding, which rewards those who hold quality assets for decades and punishes unnecessary activity. Munger emphasizes that \"the big money isn\u2019t in the buying or the selling. It\u2019s in the waiting,\" and that most of the money he and Buffett made came from doing absolutely nothing [[patience-and-rationality-win]]. Concentration in businesses you deeply understand gives you the conviction to wait, while patience ensures you do not interrupt compounding unnecessarily [[concentrate-in-your-circle-of-competence]] [[compounding]].\n\nIn summary, concentration provides the knowledge and conviction needed to be patient, and patience allows compounding to work its magic, creating a powerful reinforcing effect for the knowledgeable investor [[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]] [[patience-and-rationality-win]] [[compounding]].",
+  "sources": [
+    {
+      "slug": "concentration-beats-diversification-for-the-knowledgeable-investor",
+      "anchor": "ts-1",
+      "mentor": null,
+      "score": null,
+      "citation": "[[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-as-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.37009090185165405,
+      "citation": "[[patience-as-advantage]]",
+      "source_note": "[[charlie-munger-a-legacy-of-success]]",
+      "resolves": true
+    },
+    {
+      "slug": "concentrate-in-your-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[concentrate-in-your-circle-of-competence]]",
+      "source_note": "[[charlie-munger-why-diversification-is-for-idiots-who-don-t-know-what-they-re-doi]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-as-mechanical-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37031155824661255,
+      "citation": "[[patience-as-mechanical-advantage]]",
+      "source_note": "[[charlie-munger-explained-the-mental-model-behind-every-big-fortune]]",
+      "resolves": true
+    },
+    {
+      "slug": "learn-from-peers-and-experts",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[learn-from-peers-and-experts]]",
+      "source_note": "[[warren-buffett-charlie-rose-july-17-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-as-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37427911162376404,
+      "citation": "[[patience-as-advantage]]",
+      "source_note": "[[charlie-munger-explained-the-mental-model-behind-every-big-fortune]]",
+      "resolves": true
+    },
+    {
+      "slug": "lollapalooza-effects-multidisciplinary",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[lollapalooza-effects-multidisciplinary]]",
+      "source_note": "[[poor-charlie-s-almanack-by-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "emotional-control-and-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38562190532684326,
+      "citation": "[[emotional-control-and-patience]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-is-an-edge",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38579633831977844,
+      "citation": "[[patience-is-an-edge]]",
+      "source_note": "[[charlie-munger-why-he-ignored-99-of-financial-news]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-patient-and-avoid-market-gambling",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[be-patient-and-avoid-market-gambling]]",
+      "source_note": "[[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38760775327682495,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

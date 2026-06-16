@@ -1,0 +1,224 @@
+{
+  "question": "How does opportunity cost shape capital allocation?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Opportunity cost is the central principle shaping how Buffett and Munger allocate capital. They treat opportunity cost as the \"master filter\" for every capital-allocation decision: a prospective investment is only worth making if it clearly surpasses the best alternative already available, including holding cash or retaining an existing position. This discipline means that every dollar is compared against the next-best use, not just evaluated in isolation [[opportunity-cost-as-the-master-capital-allocation-filter-djco]].\n\nMunger emphasizes that most people underestimate the importance of opportunity cost, but it is \"crucial\" and should govern all investment decisions [[opportunity-cost-central]] [[opportunity-cost-in-investing]]. He calls it a \"superpower\" for getting the right answer in capital allocation [[opportunity-cost-as-investment-filter]]. Buffett operationalizes this by charging a cost of capital against every deployment, ensuring that retained earnings and new investments must clear the hurdle set by alternatives, not just be \"positive\" investments [[charge-cost-of-capital]].\n\nThis approach leads to patience and selectivity: they often hold large cash positions when no superior opportunities are available, viewing cash as an asset that provides flexibility and a competitive advantage, rather than feeling compelled to always be fully invested [[opportunity-cost-new-investment-versus-cash-or-holding]] [[opportunity-cost]]. When a truly outstanding opportunity arises, they act aggressively and allocate significant capital, recognizing that such opportunities are rare [[opportunity-cost-and-concentration]].\n\nIn summary, opportunity cost shapes capital allocation by forcing every decision to be judged against the best available alternative, ensuring that capital is only deployed where it will generate the highest expected return relative to risk. This discipline is what allows for superior long-term results and prevents the destruction of value through mediocre investments [[opportunity-cost-as-the-master-capital-allocation-filter-djco]] [[opportunity-cost-new-investment-versus-cash-or-holding]] [[opportunity-cost-central]] [[charge-cost-of-capital]] [[opportunity-cost-and-concentration]].",
+  "sources": [
+    {
+      "slug": "opportunity-cost-and-concentration",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[opportunity-cost-and-concentration]]",
+      "source_note": "[[how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.401719331741333,
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4209176003932953,
+      "citation": "[[opportunity-cost-compounding]]",
+      "source_note": "[[charlie-munger-7-mind-tricks-billionaires-won-t-tell-you]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.42144349217414856,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-investment-filter",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4843015968799591,
+      "citation": "[[opportunity-cost-as-investment-filter]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-central",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44035711884498596,
+      "citation": "[[opportunity-cost-central]]",
+      "source_note": "[[timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-activity-vs-achievement",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[capital-allocation-activity-vs-achievement]]",
+      "source_note": "[[berkshire-letter-1998]]",
+      "resolves": true
+    },
+    {
+      "slug": "portfolio-allocation-based-on-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4628099501132965,
+      "citation": "[[portfolio-allocation-based-on-opportunity]]",
+      "source_note": "[[buffett-partnership-letter-1957]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4816502332687378,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "capital-cost-awareness-in-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46427810192108154,
+      "citation": "[[capital-cost-awareness-in-management]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.46914008259773254,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-and-disciplined-capital-allocation-compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[insurance-float-and-disciplined-capital-allocation-compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-from-others-mistakes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47084951400756836,
+      "citation": "[[opportunity-from-others-mistakes]]",
+      "source_note": "[[timesaver-2023-berkshire-hathaway-annual-meeting-with-charlie-munger-warren-buff]]",
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "size-and-environment-limit-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47711849212646484,
+      "citation": "[[size-and-environment-limit-opportunity]]",
+      "source_note": "[[buffett-partnership-letter-1969]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-businesses-not-macroeconomic-forecasts",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[invest-in-understandable-businesses-not-macroeconomic-forecasts]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-awareness",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47746288776397705,
+      "citation": "[[opportunity-cost-awareness]]",
+      "source_note": "[[charlie-munger-7-mind-tricks-billionaires-won-t-tell-you]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-flexibility",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4963042438030243,
+      "citation": "[[capital-allocation-flexibility]]",
+      "source_note": "[[berkshire-letter-2010]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-sure-you-are-right-before-acting-boldly",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[be-sure-you-are-right-before-acting-boldly]]",
+      "source_note": "[[how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-in-investing",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4854993224143982,
+      "citation": "[[opportunity-cost-in-investing]]",
+      "source_note": "[[djco-meeting-2016]]",
+      "resolves": true
+    },
+    {
+      "slug": "responsible-risk-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[responsible-risk-management]]",
+      "source_note": "[[how-charlie-munger-s-family-history-shaped-his-billionaire-mindset-final-intervi]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4894316792488098,
+      "citation": "[[capital-allocation-matters]]",
+      "source_note": "[[berkshire-letter-1977]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "charge-cost-of-capital",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charge-cost-of-capital]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    }
+  ]
+}

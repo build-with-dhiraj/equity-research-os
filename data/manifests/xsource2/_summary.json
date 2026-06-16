@@ -1,0 +1,966 @@
+[
+ {
+  "question": "What do Buffett's shareholder letters say about the temperament needed to hold through market panics?",
+  "answer": "Buffett\u2019s shareholder letters emphasize that the temperament needed to hold through market panics is far more important than intelligence or analytical skill. He repeatedly stresses that investors should avoid panic selling during downturns and instead maintain patience and emotional stability. The right temperament allows investors to view stocks as ownership in real businesses, focus on long-term fundamentals, and ignore short-term market fluctuations. Buffett warns that reacting emotionally to market declines\u2014rather than holding quality businesses unless their fundamentals deteriorate\u2014can turn a temporary setback into a permanent loss. He encourages investors to embrace volatility as an opportunity, not a threat, and to avoid trying to time the market or follow the crowd during panics [[when-to-sell-versus-hold-through-a-steep-decline]].\n\nBuffett has stated that \u201cthe stock market is a mechanism that transfers money from the active to the patient,\u201d and that what matters most is temperament, not IQ. He invokes Graham\u2019s \u201cMr. Market\u201d parable to illustrate the importance of acting rationally when market prices are volatile and narratives are unsettling [[temperament-and-patience]]. He also notes that \u201cemotions do not help you make good decisions in investing,\u201d and that successful investing \u201crequires qualities of temperament way more than it requires qualities of intellect\u201d [[temperament-over-emotion]], [[temperament-trumps-intellect]], [[temperament-over-iq]].\n\nIn summary, Buffett\u2019s letters teach that the essential temperament for holding through market panics is one of patience, rationality, and emotional stability\u2014resisting the urge to act on fear and instead focusing on the long-term value of the businesses you own [[when-to-sell-versus-hold-through-a-steep-decline]], [[temperament-and-patience]], [[temperament-over-emotion]], [[temperament-trumps-intellect]], [[temperament-over-iq]].",
+  "src_types": {
+   "youtube": 7,
+   "meeting_transcript": 1
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "charlie-munger-reveals-secrets-to-getting-rich": [
+    "youtube",
+    "2012"
+   ],
+   "warren-buffett-provides-stability-and-common-sense-leadership-in-markets-rep-flo": [
+    "youtube",
+    "2023"
+   ],
+   "charlie-munger-explains-the-psychology-of-money": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-cnbc-meeting-1994": [
+    "meeting_transcript",
+    "1994"
+   ],
+   "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling": [
+    "youtube",
+    "2026"
+   ],
+   "warren-buffett-recalls-his-early-days-as-an-investor-february-26-2018": [
+    "youtube",
+    "2020"
+   ],
+   "2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu": [
+    "youtube",
+    "2018"
+   ],
+   "warren-buffett-india-interview-april-15-2011": [
+    "youtube",
+    "2020"
+   ]
+  },
+  "atomics": [
+   [
+    "temperament-to-withstand-volatility",
+    "charlie-munger-reveals-secrets-to-getting-rich",
+    "youtube"
+   ],
+   [
+    "confidence-in-the-face-of-volatility",
+    "warren-buffett-provides-stability-and-common-sense-leadership-in-markets-rep-flo",
+    "youtube"
+   ],
+   [
+    "temperament-over-intelligence",
+    "charlie-munger-explains-the-psychology-of-money",
+    "youtube"
+   ],
+   [
+    "temperament-over-enthusiasm-in-investing",
+    "berkshire-cnbc-meeting-1994",
+    "meeting_transcript"
+   ],
+   [
+    "best-opportunities-arise-in-panic",
+    "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling",
+    "youtube"
+   ],
+   [
+    "temperament-over-emotion",
+    "warren-buffett-recalls-his-early-days-as-an-investor-february-26-2018",
+    "youtube"
+   ],
+   [
+    "temperament-trumps-intellect",
+    "2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu",
+    "youtube"
+   ],
+   [
+    "temperament-over-iq",
+    "warren-buffett-india-interview-april-15-2011",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "when-to-sell-versus-hold-through-a-steep-decline"
+  ],
+  "file": "q01.json"
+ },
+ {
+  "question": "How do Buffett and Munger weigh opportunity cost when choosing between a new investment and holding cash or an existing position?",
+  "answer": "Buffett and Munger weigh opportunity cost as a central discipline when choosing between a new investment and holding cash or an existing position. Munger emphasizes that every decision should be judged against the best alternative available, not just in isolation. He argues that intelligent investors should always compare a new opportunity to their next-best existing idea, and only act if the new investment clearly surpasses what they already own. This approach is what allows Berkshire to be patient and reject most opportunities, waiting for those rare cases that truly exceed their current best options [[opportunity-cost]].\n\nBuffett applies this by holding large cash positions when he cannot find investments that meet his high standards, viewing cash not as a liability but as an asset that provides flexibility and a competitive advantage. He insists that the relevant comparison is always \"this deal versus the single best thing we could otherwise own,\" not just \"this deal versus cash.\" This discipline leads him to hold cash rather than invest in merely adequate opportunities, deploying capital only when a new investment offers a higher expected return relative to risk than existing holdings [[opportunity-cost]], [[opportunity-cost-and-capital-allocation]], [[capital-allocation-requires-patience-and-value-discipline]], [[exercise-patience-and-wait-for-opportunity]], [[hold-cash-for-opportunity-and-safety]], [[maintain-cash-for-opportunity]], [[hold-cash-for-opportunity-and-resilience]].\n\nIn summary, both Buffett and Munger rigorously apply opportunity cost by comparing every new investment to their best current alternative (including holding cash), and only act when the new opportunity is clearly superior [[opportunity-cost]], [[opportunity-cost-and-capital-allocation]], [[opportunity-cost-central]].",
+  "src_types": {
+   "youtube": 8,
+   "letter": 1
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "charlie-munger-always-hold-cash-to-prepare-for-crashes": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-s-2-key-tenets-are-diversification-and-time-cfra-vice-president-s": [
+    "youtube",
+    "2024"
+   ],
+   "berkshire-letter-2021": [
+    "letter",
+    "2021"
+   ],
+   "warren-buffett-s-investment-strategy-value-investing-explained": [
+    "youtube",
+    "2025"
+   ],
+   "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no": [
+    "youtube",
+    "2022"
+   ],
+   "warren-buffett-on-his-first-tech-investment-may-7-2012": [
+    "youtube",
+    "2020"
+   ],
+   "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling": [
+    "youtube",
+    "2026"
+   ]
+  },
+  "atomics": [
+   [
+    "hold-cash-for-opportunity-and-safety",
+    "charlie-munger-always-hold-cash-to-prepare-for-crashes",
+    "youtube"
+   ],
+   [
+    "maintain-cash-for-opportunity",
+    "warren-buffett-s-2-key-tenets-are-diversification-and-time-cfra-vice-president-s",
+    "youtube"
+   ],
+   [
+    "capital-allocation-requires-patience-and-value-discipline",
+    "berkshire-letter-2021",
+    "letter"
+   ],
+   [
+    "exercise-patience-and-wait-for-opportunity",
+    "warren-buffett-s-investment-strategy-value-investing-explained",
+    "youtube"
+   ],
+   [
+    "hold-cash-for-opportunity-and-resilience",
+    "charlie-munger-always-hold-cash-to-prepare-for-crashes",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-and-capital-allocation",
+    "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "opportunity-cost-central",
+    "timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no",
+    "youtube"
+   ],
+   [
+    "consider-position-size-and-liquidity-in-portfolio-management",
+    "warren-buffett-on-his-first-tech-investment-may-7-2012",
+    "youtube"
+   ],
+   [
+    "be-patient-and-avoid-market-gambling",
+    "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [],
+  "file": "q02.json"
+ },
+ {
+  "question": "What do the Berkshire shareholder letters argue about why long holding periods and patience drive compounding?",
+  "answer": "The Berkshire shareholder letters argue that long holding periods and patience are essential drivers of compounding because compounding works best when returns are allowed to accumulate uninterrupted over decades. Buffett emphasizes that the most important variables are the rate of return and, above all, the length of the runway\u2014meaning the duration over which investments are held. The investor's job is to find businesses able to redeploy their own earnings at high rates for decades, so that the owner does little and the machine does the work. Selling a great compounder or paying unnecessary taxes and fees interrupts this process and destroys compounding [[compounding]].\n\nBuffett\u2019s own track record at Berkshire Hathaway\u2014compounding returns over 60 years\u2014demonstrates that patience and letting time do the work leads to outsized results: \u201cBuy great brands, be patient, admit your mistakes, and let time do the rest\u201d [[patience-and-compounding]]. He also notes that consistently reinvesting earnings and allowing compounding to work over long periods leads to extraordinary results, as \u201cthe math of compounding and a long long Runway uh have done wonders\u201d [[long-term-compounding]].\n\nThe letters further argue that retained earnings and reinvestment within a business are key drivers of compounding and long-term value creation, with \u201can element of compound interest...operating in favour of a sound industrial investment\u201d [[retained-earnings-drive-compounding-and-value]]. Patience with wonderful businesses can offset many mediocre decisions, as \u201cpatience pays, and one wonderful business can offset the many mediocre decisions that are inevitable\u201d [[patience-with-wonderful-businesses-pays]].\n\nIn summary, the Berkshire letters make clear that compounding rewards patience and long holding periods, and that the greatest investment outcomes come from finding quality businesses, holding them for decades, and letting compounding work without unnecessary interruption [[compounding]] [[patience-and-compounding]] [[long-term-compounding]] [[retained-earnings-drive-compounding-and-value]] [[patience-with-wonderful-businesses-pays]].",
+  "src_types": {
+   "youtube": 6,
+   "meeting_transcript": 1,
+   "letter": 2
+  },
+  "n_types": 3,
+  "n_notes": 8,
+  "source_notes": {
+   "warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-cnbc-meeting-2002": [
+    "meeting_transcript",
+    "2002"
+   ],
+   "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co": [
+    "youtube",
+    "2024"
+   ],
+   "1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a": [
+    "youtube",
+    "1996"
+   ],
+   "warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012": [
+    "youtube",
+    "2020"
+   ],
+   "berkshire-letter-2019": [
+    "letter",
+    "2019"
+   ],
+   "2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett": [
+    "youtube",
+    "2025"
+   ],
+   "berkshire-letter-2023": [
+    "letter",
+    "2023"
+   ]
+  },
+  "atomics": [
+   [
+    "patience-and-compounding",
+    "warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway",
+    "youtube"
+   ],
+   [
+    "wait-for-the-fat-pitch",
+    "berkshire-cnbc-meeting-2002",
+    "meeting_transcript"
+   ],
+   [
+    "long-term-compounding",
+    "2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co",
+    "youtube"
+   ],
+   [
+    "align-offerings-with-long-term-owners",
+    "1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a",
+    "youtube"
+   ],
+   [
+    "focus-on-intrinsic-value-not-short-term-stock-movements",
+    "warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012",
+    "youtube"
+   ],
+   [
+    "retained-earnings-drive-compounding-and-value",
+    "berkshire-letter-2019",
+    "letter"
+   ],
+   [
+    "long-term-relationships",
+    "2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett",
+    "youtube"
+   ],
+   [
+    "patience-with-wonderful-businesses-pays",
+    "berkshire-letter-2023",
+    "letter"
+   ],
+   [
+    "think-like-an-owner-not-a-speculator",
+    "1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding"
+  ],
+  "file": "q03.json"
+ },
+ {
+  "question": "How do a durable moat, insurance float, and patience reinforce each other into a compounding machine?",
+  "answer": "A durable moat, insurance float, and patience reinforce each other into a compounding machine as follows:\n\n- A **durable moat** provides a business with a lasting structural advantage, allowing it to earn high returns on capital over long periods without those returns being eroded by competition. This stability is essential for compounding, as it ensures that the business can redeploy earnings at attractive rates for decades [[moats]].\n- **Insurance float** offers a unique, low-cost (or even free) source of capital. When insurance operations are disciplined and well-managed, this float can be invested in high-return opportunities, amplifying the compounding effect. The float-driven model is a classic Buffett approach, where the float acts as fuel for long-term investment and growth [[value-of-insurance-float]] [[insurance-float-and-disciplined-capital-allocation-compounding]] [[capital-allocation-from-insurance-float]] [[use-float-for-compounding]] [[use-insurance-float-for-capital-allocation]].\n- **Patience** is the behavioral foundation that allows compounding to work. By holding quality businesses with durable moats and reinvesting float over long periods, investors capture the geometric growth that comes from uninterrupted compounding. Munger emphasizes that \"the big money is not in the buying or selling, but in the waiting\" [[compounding-requires-patience-and-consistency]] [[compounding-requires-patience]].\n\nTogether, these elements create a compounding machine: the moat protects high returns, the float provides investable capital, and patience allows the process to run for decades, producing extraordinary long-term results [[HDFCLIFE]] [[compounding]] [[insurance-float-and-disciplined-capital-allocation-compounding]].",
+  "src_types": {
+   "letter": 2,
+   "youtube": 6
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "berkshire-letter-2002": [
+    "letter",
+    "2002"
+   ],
+   "from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography": [
+    "youtube",
+    "2023"
+   ],
+   "charlie-munger-the-100k-trap-no-one-talks-about": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018": [
+    "youtube",
+    "2020"
+   ],
+   "elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga": [
+    "youtube",
+    "2019"
+   ],
+   "warren-buffett-s-most-important-lessons-on-investing-and-portfolio-growth-accord": [
+    "youtube",
+    "2023"
+   ],
+   "buffett-partnership-letter-1957": [
+    "letter",
+    "1957"
+   ],
+   "charlie-munger-99-years-of-investing-wisdom-in-60-minutes": [
+    "youtube",
+    "2025"
+   ]
+  },
+  "atomics": [
+   [
+    "underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk",
+    "berkshire-letter-2002",
+    "letter"
+   ],
+   [
+    "use-float-for-compounding",
+    "from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography",
+    "youtube"
+   ],
+   [
+    "compounding-requires-patience-and-consistency",
+    "charlie-munger-the-100k-trap-no-one-talks-about",
+    "youtube"
+   ],
+   [
+    "capital-allocation-from-insurance-float",
+    "warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018",
+    "youtube"
+   ],
+   [
+    "recognize-the-limits-of-moats",
+    "elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga",
+    "youtube"
+   ],
+   [
+    "use-insurance-float-for-capital-allocation",
+    "warren-buffett-s-most-important-lessons-on-investing-and-portfolio-growth-accord",
+    "youtube"
+   ],
+   [
+    "patience-in-acquiring-value",
+    "buffett-partnership-letter-1957",
+    "letter"
+   ],
+   [
+    "compounding-requires-patience",
+    "charlie-munger-99-years-of-investing-wisdom-in-60-minutes",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding"
+  ],
+  "file": "q04.json"
+ },
+ {
+  "question": "How does staying inside your circle of competence help you avoid the psychology-of-misjudgment biases?",
+  "answer": "Staying inside your circle of competence helps you avoid psychology-of-misjudgment biases by keeping you focused only on businesses and situations you truly understand, which minimizes the risk of errors caused by ignorance, overconfidence, or emotional attachment. Both Buffett and Munger emphasize that knowing the boundaries of your competence is more important than having a large circle; this discipline protects you from severe losses that often result from venturing into areas where psychological biases\u2014such as social proof, overoptimism, and inconsistency avoidance\u2014are more likely to mislead you [[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-stay-inside]], [[circle-of-competence-discipline]], [[know-your-limits-circle-of-competence]], [[circle-of-competence-and-humility]].\n\nBy staying within your circle, you are less exposed to environments where compounded biases (the \"lollapalooza effect\") can drive irrational decisions, such as speculative manias or herd behavior. This approach encourages humility\u2014admitting what you don\u2019t know and declining opportunities outside your expertise\u2014which is a direct defense against the tendency to be manipulated or to make decisions based on emotion or crowd influence [[circle-of-competence-and-humility]], [[distance-from-crowd-madness]], [[actively-counter-biases]], [[psychology-of-human-misjudgment-in-real-investing-mistakes]].\n\nIn summary, staying inside your circle of competence is a practical way to recognize and counter psychological biases, as it forces you to act only when you have genuine understanding and conviction, and to avoid situations where those biases are most likely to lead to costly mistakes [[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-discipline]], [[circle-of-competence-and-humility]], [[psychology-of-human-misjudgment-in-real-investing-mistakes]].",
+  "src_types": {
+   "youtube": 7,
+   "video_transcript": 1
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "warren-buffett-lecture-university-of-florida-1998": [
+    "youtube",
+    "2020"
+   ],
+   "warren-buffett-charlie-rose-january-27-2017": [
+    "youtube",
+    "2020"
+   ],
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ],
+   "supplemental-youtube-4icaakuaudq-4ICaAKuAudQ": [
+    "video_transcript",
+    ""
+   ],
+   "charlie-munger-on-psychological-thought-system-examples-harvard-university-1995": [
+    "youtube",
+    "2022"
+   ],
+   "charlie-munger-s-misjudgment-2-liking-loving-tendency": [
+    "youtube",
+    "2023"
+   ],
+   "charlie-munger-how-to-never-lose-money": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-how-to-stay-sane-in-a-crazy-world-university-of-michigan-2010-c-c": [
+    "youtube",
+    "2022"
+   ]
+  },
+  "atomics": [
+   [
+    "circle-of-competence-stay-inside",
+    "warren-buffett-lecture-university-of-florida-1998",
+    "youtube"
+   ],
+   [
+    "know-your-limits-circle-of-competence",
+    "warren-buffett-charlie-rose-january-27-2017",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-discipline",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ],
+   [
+    "actively-counter-biases",
+    "supplemental-youtube-4icaakuaudq-4ICaAKuAudQ",
+    "video_transcript"
+   ],
+   [
+    "actively-seek-disconfirming-evidence",
+    "charlie-munger-on-psychological-thought-system-examples-harvard-university-1995",
+    "youtube"
+   ],
+   [
+    "seek-disconfirming-evidence",
+    "charlie-munger-s-misjudgment-2-liking-loving-tendency",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-humility",
+    "charlie-munger-how-to-never-lose-money",
+    "youtube"
+   ],
+   [
+    "distance-from-crowd-madness",
+    "charlie-munger-how-to-stay-sane-in-a-crazy-world-university-of-michigan-2010-c-c",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "circle-of-competence-cuts-risk-and-the-need-for-leverage",
+   "psychology-of-human-misjudgment-in-real-investing-mistakes"
+  ],
+  "file": "q05.json"
+ },
+ {
+  "question": "What is the connection between margin of safety, Mr. Market's volatility, and the decision of when to sell?",
+  "answer": "The connection between margin of safety, Mr. Market's volatility, and the decision of when to sell is rooted in the disciplined approach advocated by Buffett and Munger:\n\n- **Margin of safety** is the practice of buying only when the market price is well below a conservatively estimated intrinsic value, providing protection against errors in judgment and unforeseen events [[intrinsic-value-discount-to-value]] [[margin-of-safety-is-essential]] [[margin-of-safety-against-uncertainty]] [[demand-margin-of-safety]] [[buy-below-intrinsic-value]]. The greater the uncertainty or volatility in a business, the larger the margin of safety required [[circle-of-competence-and-margin-of-safety]].\n\n- **Mr. Market's volatility** is not seen as risk, but as opportunity. Volatility creates mispricings, allowing patient investors to buy at prices that offer a margin of safety [[mr-market-volatility-as-opportunity-not-risk]] [[volatility-creates-opportunity-not-risk]]. Investors should insulate themselves from market emotions and use volatility to their advantage, rather than reacting impulsively [[temperament-and-patience]].\n\n- **Decision of when to sell** is influenced by these principles: you do not sell simply because of price swings. Instead, you hold as long as the margin of safety remains and the business fundamentals are intact. Selling is considered when the price no longer offers a margin of safety or when the original investment thesis is invalidated [[mr-market-volatility-as-opportunity-not-risk]] [[temperament-and-patience]].\n\nIn summary, margin of safety protects against downside, volatility provides the opportunity to buy with that safety, and disciplined temperament ensures you only sell when the margin of safety is gone\u2014not in response to Mr. Market\u2019s mood swings [[mr-market-volatility-as-opportunity-not-risk]] [[circle-of-competence-and-margin-of-safety]] [[temperament-and-patience]].",
+  "src_types": {
+   "youtube": 9,
+   "meeting_transcript": 1
+  },
+  "n_types": 2,
+  "n_notes": 10,
+  "source_notes": {
+   "warren-buffett-lecture-university-of-florida-1998": [
+    "youtube",
+    "2020"
+   ],
+   "3-what-is-a-balance-sheet-and-margin-of-safety": [
+    "youtube",
+    "2012"
+   ],
+   "berkshire-cnbc-meeting-2007": [
+    "meeting_transcript",
+    "2007"
+   ],
+   "4-pe-finding-basic-stock-terms": [
+    "youtube",
+    "2012"
+   ],
+   "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "why-charlie-munger-said-most-people-fail-because-they-rush": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-mental-models-for-the-rest-of-your-life-part-2": [
+    "youtube",
+    "2021"
+   ],
+   "buffett-munger-value-investing-and-four-filters-innovation": [
+    "youtube",
+    "2011"
+   ],
+   "charlie-munger-interview-china-2018": [
+    "youtube",
+    "2018"
+   ],
+   "1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger": [
+    "youtube",
+    "1997"
+   ]
+  },
+  "atomics": [
+   [
+    "intrinsic-value-discount-to-value",
+    "warren-buffett-lecture-university-of-florida-1998",
+    "youtube"
+   ],
+   [
+    "margin-of-safety-is-the-difference-between-market-price-and-equity",
+    "3-what-is-a-balance-sheet-and-margin-of-safety",
+    "youtube"
+   ],
+   [
+    "margin-of-safety-is-essential",
+    "berkshire-cnbc-meeting-2007",
+    "meeting_transcript"
+   ],
+   [
+    "use-margin-of-safety-by-comparing-book-value-and-market-price",
+    "4-pe-finding-basic-stock-terms",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-margin-of-safety",
+    "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "margin-of-safety-requires-deliberation",
+    "why-charlie-munger-said-most-people-fail-because-they-rush",
+    "youtube"
+   ],
+   [
+    "margin-of-safety-against-uncertainty",
+    "charlie-munger-mental-models-for-the-rest-of-your-life-part-2",
+    "youtube"
+   ],
+   [
+    "demand-margin-of-safety",
+    "buffett-munger-value-investing-and-four-filters-innovation",
+    "youtube"
+   ],
+   [
+    "buy-below-intrinsic-value",
+    "charlie-munger-interview-china-2018",
+    "youtube"
+   ],
+   [
+    "volatility-creates-opportunity-not-risk",
+    "1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "mr-market-volatility-as-opportunity-not-risk"
+  ],
+  "file": "q06.json"
+ },
+ {
+  "question": "How do owner earnings and disciplined capital allocation together determine a business's intrinsic value?",
+  "answer": "Owner earnings and disciplined capital allocation are both essential in determining a business's intrinsic value according to Buffett and Munger.\n\nOwner earnings represent the true cash flow available to shareholders, calculated as reported earnings plus non-cash charges (like depreciation and amortization), minus the average annual capital expenditure required to maintain the business's competitive position. This measure is preferred over accounting profits because it reflects the actual cash that can be taken out of the business by its owners, not just what is reported on financial statements[[owner-earnings]][[owner-earnings-matter-more-than-reported-earnings]][[owner-earnings-are-key-metric]][[owner-earnings-matter]][[owner-earnings-versus-reported-accounting-earnings]].\n\nIntrinsic value is defined as the discounted present value of all future cash that can be taken out of a business over its remaining life. The calculation of intrinsic value relies directly on projections of owner earnings, not on accounting profits or book value[[intrinsic-value]][[intrinsic-value-as-discounted-cash-flows]][[focus-on-owners-earnings]].\n\nDisciplined capital allocation is the process by which management decides how to deploy the owner earnings\u2014whether to reinvest in the business, acquire other businesses, pay down debt, buy back shares, or pay dividends. Superior capital allocation ensures that each dollar of owner earnings is put to its most productive use, maximizing long-term shareholder value. Poor capital allocation can destroy value even in businesses with strong owner earnings[[capital-allocation]][[owner-earnings]].\n\nIn summary, owner earnings provide the cash flow base for estimating intrinsic value, while disciplined capital allocation determines how effectively those earnings are used to grow or preserve that value over time. The two are inseparable: intrinsic value is the present value of future owner earnings, and capital allocation decisions determine how large and durable those future owner earnings will be[[owner-earnings]][[capital-allocation]][[intrinsic-value]].",
+  "src_types": {
+   "youtube": 3,
+   "letter": 4
+  },
+  "n_types": 2,
+  "n_notes": 7,
+  "source_notes": {
+   "35-warren-buffett-dcf-intrinsic-value-calculator": [
+    "youtube",
+    "2014"
+   ],
+   "berkshire-letter-2011": [
+    "letter",
+    "2011"
+   ],
+   "berkshire-letter-1980": [
+    "letter",
+    "1980"
+   ],
+   "34-warren-bufett-s-owner-s-earnings-calculation": [
+    "youtube",
+    "2012"
+   ],
+   "berkshire-letter-1979": [
+    "letter",
+    "1979"
+   ],
+   "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie": [
+    "youtube",
+    "2018"
+   ],
+   "berkshire-letter-1988": [
+    "letter",
+    "1988"
+   ]
+  },
+  "atomics": [
+   [
+    "focus-on-owners-earnings",
+    "35-warren-buffett-dcf-intrinsic-value-calculator",
+    "youtube"
+   ],
+   [
+    "owner-earnings-matter-more-than-reported-earnings",
+    "berkshire-letter-2011",
+    "letter"
+   ],
+   [
+    "intrinsic-value-over-accounting-earnings",
+    "berkshire-letter-1980",
+    "letter"
+   ],
+   [
+    "owners-earnings-vs-accounting-earnings",
+    "34-warren-bufett-s-owner-s-earnings-calculation",
+    "youtube"
+   ],
+   [
+    "owner-earnings-are-key-metric",
+    "berkshire-letter-1979",
+    "letter"
+   ],
+   [
+    "intrinsic-value-as-discounted-cash-flows",
+    "1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+    "youtube"
+   ],
+   [
+    "owner-earnings-matter",
+    "berkshire-letter-1988",
+    "letter"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "insurance-float-and-disciplined-capital-allocation-compounding",
+   "owner-earnings-versus-reported-accounting-earnings"
+  ],
+  "file": "q07.json"
+ },
+ {
+  "question": "How does inversion (avoiding stupidity) combine with circle of competence to reduce risk?",
+  "answer": "Inversion (avoiding stupidity) and the circle of competence work together to reduce risk by systematically keeping investors away from situations where errors are most likely and most costly.\n\nInversion is the practice of asking, \"What would guarantee failure?\" and then organizing your decisions to avoid those pitfalls. This approach, championed by Munger, focuses on preventing mistakes rather than seeking brilliance, which is often more effective for long-term success. By inverting, investors identify and sidestep obvious errors and catastrophic losses, increasing their margin of safety[[inversion-thinking-backward-to-avoid-stupidity]], [[invert-and-prevent-bad-decisions]], [[use-inversion-to-avoid-mistakes]], [[use-inversion-and-fact-based-thinking]], [[invert-to-avoid-folly]].\n\nThe circle of competence is about knowing exactly what you understand and refusing to act outside those boundaries. Both Buffett and Munger stress that the most important way to avoid stupid errors is to know where you are competent and where you are not[[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-stay-inside]], [[circle-of-competence-and-simplicity]], [[know-your-circle-of-competence]], [[circle-of-competence-and-humility]]. By staying inside your circle, you avoid unpredictable risks and severe losses that come from ignorance or misunderstanding.\n\nThese two principles reinforce each other: inversion helps you systematically avoid stupidity, and the circle of competence defines the domain where you are least likely to be stupid. Defining your circle by what you do NOT know is itself an act of inversion[[inversion]], [[circle-of-competence]]. Together, they reduce risk by keeping you in familiar territory and focused on avoiding preventable mistakes, rather than chasing uncertain opportunities or trying to be clever outside your expertise. This disciplined avoidance is central to the investment philosophy of both Munger and Buffett[[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[inversion-thinking-backward-to-avoid-stupidity]].",
+  "src_types": {
+   "youtube": 7,
+   "speech": 1
+  },
+  "n_types": 2,
+  "n_notes": 8,
+  "source_notes": {
+   "the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-thinking-backward-forward": [
+    "speech",
+    "1996"
+   ],
+   "charlie-munger-the-shocking-reason-he-got-rich-after-50": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-how-to-invest-for-2021": [
+    "youtube",
+    "2021"
+   ],
+   "charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium": [
+    "youtube",
+    "2014"
+   ],
+   "warren-buffett-lecture-university-of-florida-1998": [
+    "youtube",
+    "2020"
+   ],
+   "why-calm-thinkers-always-win-when-everyone-else-loses-their-minds": [
+    "youtube",
+    "2025"
+   ],
+   "charlie-munger-how-to-never-lose-money": [
+    "youtube",
+    "2025"
+   ]
+  },
+  "atomics": [
+   [
+    "invert-and-prevent-bad-decisions",
+    "the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions",
+    "youtube"
+   ],
+   [
+    "use-inversion-to-avoid-mistakes",
+    "charlie-munger-thinking-backward-forward",
+    "speech"
+   ],
+   [
+    "circle-of-competence-and-simplicity",
+    "charlie-munger-the-shocking-reason-he-got-rich-after-50",
+    "youtube"
+   ],
+   [
+    "know-your-circle-of-competence",
+    "charlie-munger-how-to-invest-for-2021",
+    "youtube"
+   ],
+   [
+    "invert-to-avoid-folly",
+    "charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-stay-inside",
+    "warren-buffett-lecture-university-of-florida-1998",
+    "youtube"
+   ],
+   [
+    "use-inversion-and-fact-based-thinking",
+    "why-calm-thinkers-always-win-when-everyone-else-loses-their-minds",
+    "youtube"
+   ],
+   [
+    "circle-of-competence-and-humility",
+    "charlie-munger-how-to-never-lose-money",
+    "youtube"
+   ]
+  ],
+  "pass": true,
+  "synthesis_hits": [
+   "circle-of-competence-cuts-risk-and-the-need-for-leverage",
+   "inversion-thinking-backward-to-avoid-stupidity"
+  ],
+  "file": "q08.json"
+ },
+ {
+  "question": "Why do concentration and patience reinforce each other for the knowledgeable investor?",
+  "answer": "Concentration and patience reinforce each other for the knowledgeable investor because concentrating on a few deeply understood, high-quality businesses enables the investor to confidently wait for compounding to work, rather than feeling pressured to act frequently. Buffett and Munger argue that concentration allows for superior analysis and comfort with holdings, making it rational to be patient and let the investment process unfold over time. This patience is a mechanical advantage, as most market participants are structurally incapable of waiting, leading to their self-elimination [[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]] [[patience-as-mechanical-advantage]].\n\nFurthermore, patience is essential for capturing the geometric growth of compounding, which rewards those who hold quality assets for decades and punishes unnecessary activity. Munger emphasizes that \"the big money isn\u2019t in the buying or the selling. It\u2019s in the waiting,\" and that most of the money he and Buffett made came from doing absolutely nothing [[patience-and-rationality-win]]. Concentration in businesses you deeply understand gives you the conviction to wait, while patience ensures you do not interrupt compounding unnecessarily [[concentrate-in-your-circle-of-competence]] [[compounding]].\n\nIn summary, concentration provides the knowledge and conviction needed to be patient, and patience allows compounding to work its magic, creating a powerful reinforcing effect for the knowledgeable investor [[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]] [[patience-and-rationality-win]] [[compounding]].",
+  "src_types": {
+   "youtube": 10
+  },
+  "n_types": 1,
+  "n_notes": 9,
+  "source_notes": {
+   "charlie-munger-a-legacy-of-success": [
+    "youtube",
+    "2023"
+   ],
+   "charlie-munger-why-diversification-is-for-idiots-who-don-t-know-what-they-re-doi": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-explained-the-mental-model-behind-every-big-fortune": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-charlie-rose-july-17-2015": [
+    "youtube",
+    "2020"
+   ],
+   "poor-charlie-s-almanack-by-charlie-munger": [
+    "youtube",
+    "2019"
+   ],
+   "warren-buffett-charlie-munger-on-what-makes-them-successful-investors": [
+    "youtube",
+    "2017"
+   ],
+   "charlie-munger-why-he-ignored-99-of-financial-news": [
+    "youtube",
+    "2025"
+   ],
+   "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling": [
+    "youtube",
+    "2026"
+   ],
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ]
+  },
+  "atomics": [
+   [
+    "patience-as-advantage",
+    "charlie-munger-a-legacy-of-success",
+    "youtube"
+   ],
+   [
+    "concentrate-in-your-circle-of-competence",
+    "charlie-munger-why-diversification-is-for-idiots-who-don-t-know-what-they-re-doi",
+    "youtube"
+   ],
+   [
+    "patience-as-mechanical-advantage",
+    "charlie-munger-explained-the-mental-model-behind-every-big-fortune",
+    "youtube"
+   ],
+   [
+    "learn-from-peers-and-experts",
+    "warren-buffett-charlie-rose-july-17-2015",
+    "youtube"
+   ],
+   [
+    "patience-as-advantage",
+    "charlie-munger-explained-the-mental-model-behind-every-big-fortune",
+    "youtube"
+   ],
+   [
+    "lollapalooza-effects-multidisciplinary",
+    "poor-charlie-s-almanack-by-charlie-munger",
+    "youtube"
+   ],
+   [
+    "emotional-control-and-patience",
+    "warren-buffett-charlie-munger-on-what-makes-them-successful-investors",
+    "youtube"
+   ],
+   [
+    "patience-is-an-edge",
+    "charlie-munger-why-he-ignored-99-of-financial-news",
+    "youtube"
+   ],
+   [
+    "be-patient-and-avoid-market-gambling",
+    "warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling",
+    "youtube"
+   ],
+   [
+    "patience-and-rationality-win",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ]
+  ],
+  "pass": false,
+  "synthesis_hits": [
+   "concentration-beats-diversification-for-the-knowledgeable-investor"
+  ],
+  "file": "q09.json"
+ },
+ {
+  "question": "How do temperament, Mr. Market, and inversion together keep an investor rational during a crash?",
+  "answer": "Temperament, Mr. Market, and inversion together help keep an investor rational during a crash by providing both the psychological tools and mental models needed to resist panic and act rationally.\n\n**Temperament** is the emotional constitution that allows an investor to remain calm and rational when market prices and narratives are most unsettling. Both Buffett and Munger emphasize that temperament, not intelligence, is what enables investors to act rationally when others are panicking. Munger states that if you cannot react with equanimity to a 50% market decline, you are not fit to be a common shareholder and will get mediocre results compared to those who do have the right temperament [[temperament-to-withstand-volatility]], [[temperament-to-withstand-declines]]. Maintaining the proper attitude toward market movements is crucial for investment success [[proper-attitude-toward-market-movements]].\n\n**Mr. Market**, a parable from Graham that both mentors invoke, personifies the market as a manic-depressive partner who offers prices that may be far from intrinsic value. Understanding this model helps investors see market crashes as opportunities rather than threats. If you know the intrinsic value of your holdings, you can recognize when Mr. Market is being irrationally fearful and offering bargains, rather than following the crowd into panic selling [[know-intrinsic-value-and-act-on-it]], [[temperament-and-patience]].\n\n**Inversion** is the mental habit of considering the opposite of your instinct or the crowd\u2019s behavior. During a crash, most investors are driven by fear and sell in panic [[fear-and-greed-drive-markets]]. Inverting this impulse\u2014by asking, \"What if the right action is to do nothing, or even buy?\"\u2014helps you avoid permanent mistakes, such as selling quality assets at crisis prices [[hold-quality-assets-during-crisis]], [[do-not-panic-sell-in-downturns]]. Munger and Buffett stress that the big money is made by waiting, not by frequent action, and that inactivity is often the best response during turmoil [[patience-and-rationality-win]], [[avoid-activity-bias#^activity-bias]].\n\nTogether, these principles keep an investor rational during a crash by:\n- Providing the emotional discipline (temperament) to withstand volatility,\n- Using the Mr. Market model to see crashes as opportunities for rational action rather than threats,\n- Applying inversion to avoid the costly mistakes of panic selling and herd behavior.\n\nThis combination allows investors to act based on intrinsic value and long-term thinking, rather than emotion or crowd psychology [[temperament-and-patience]], [[maintain-rationality-and-discipline]], [[do-not-panic-sell-in-downturns]].",
+  "src_types": {
+   "youtube": 11
+  },
+  "n_types": 1,
+  "n_notes": 10,
+  "source_notes": {
+   "the-2020-recession-how-to-prepare-for-the-next-market-crash": [
+    "youtube",
+    "2019"
+   ],
+   "warren-buffett-charlie-rose-october-22-2013": [
+    "youtube",
+    "2020"
+   ],
+   "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech": [
+    "youtube",
+    "2025"
+   ],
+   "10-stock-market-crash-and-market-bubbles": [
+    "youtube",
+    "2012"
+   ],
+   "warren-buffett-charlie-rose-november-26-2012": [
+    "youtube",
+    "2020"
+   ],
+   "32-how-to-use-a-stock-screener": [
+    "youtube",
+    "2012"
+   ],
+   "charlie-munger-reveals-secrets-to-getting-rich": [
+    "youtube",
+    "2012"
+   ],
+   "charlie-munger-secrets-to-getting-rich": [
+    "youtube",
+    "2015"
+   ],
+   "charlie-munger-why-calculating-cash-flow-is-a-waste-of-time": [
+    "youtube",
+    "2025"
+   ],
+   "why-every-war-makes-smart-investors-rich-charlie-munger": [
+    "youtube",
+    "2026"
+   ]
+  },
+  "atomics": [
+   [
+    "build-a-war-chest-for-opportunity",
+    "the-2020-recession-how-to-prepare-for-the-next-market-crash",
+    "youtube"
+   ],
+   [
+    "fear-and-greed-drive-markets",
+    "warren-buffett-charlie-rose-october-22-2013",
+    "youtube"
+   ],
+   [
+    "do-not-panic-sell-in-downturns",
+    "the-2020-recession-how-to-prepare-for-the-next-market-crash",
+    "youtube"
+   ],
+   [
+    "patience-and-rationality-win",
+    "charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech",
+    "youtube"
+   ],
+   [
+    "know-intrinsic-value-and-act-on-it",
+    "10-stock-market-crash-and-market-bubbles",
+    "youtube"
+   ],
+   [
+    "maintain-rationality-and-discipline",
+    "warren-buffett-charlie-rose-november-26-2012",
+    "youtube"
+   ],
+   [
+    "adjust-criteria-to-market-conditions",
+    "32-how-to-use-a-stock-screener",
+    "youtube"
+   ],
+   [
+    "temperament-to-withstand-volatility",
+    "charlie-munger-reveals-secrets-to-getting-rich",
+    "youtube"
+   ],
+   [
+    "temperament-to-withstand-declines",
+    "charlie-munger-secrets-to-getting-rich",
+    "youtube"
+   ],
+   [
+    "proper-attitude-toward-market-movements",
+    "charlie-munger-why-calculating-cash-flow-is-a-waste-of-time",
+    "youtube"
+   ],
+   [
+    "hold-quality-assets-during-crisis",
+    "why-every-war-makes-smart-investors-rich-charlie-munger",
+    "youtube"
+   ]
+  ],
+  "pass": false,
+  "synthesis_hits": [],
+  "file": "q10.json"
+ }
+]

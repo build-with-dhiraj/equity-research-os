@@ -1,0 +1,82 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Jack Byrne"
+members: ["[[1998-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[1998-berkshire-hathaway-annual-meeting-full-version]]", "[[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[berkshire-letter-1980]]", "[[berkshire-letter-1982]]", "[[berkshire-letter-1983]]", "[[berkshire-letter-1984]]", "[[berkshire-letter-1985]]", "[[berkshire-letter-1995]]", "[[berkshire-letter-2004]]", "[[berkshire-letter-2006]]", "[[berkshire-letter-2018]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]", "[[warren-buffett-i-filed-my-first-tax-return-at-14-june-5-2012]]", "[[warren-buffett-i-missed-the-boat-on-google-may-8-2017]]", "[[warren-buffett-if-a-100-billion-deal-came-along-we-d-get-it-done-may-7-2018]]", "[[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]", "[[accounting-earnings-are-not-economic-earnings]]", "[[avoid-anchoring-to-past-prices]]", "[[avoid-excessive-activity-and-short-termism-in-investing]]", "[[avoid-excitement-and-expenses]]", "[[avoid-market-timing-and-focus-on-long-term]]", "[[avoid-reliance-on-seller-projections]]", "[[be-fearful-when-others-are-greedy]]", "[[build-cumulative-knowledge]]", "[[business-quality-trumps-managerial-brilliance]]", "[[businesslike-investment-approach]]", "[[buy-quality-businesses-at-sensible-prices]]", "[[capital-allocation-drives-owner-value]]", "[[circle-of-competence-awareness]]", "[[circle-of-competence-discipline]]", "[[compare-acquisitions-to-stock-market-opportunities]]", "[[conduct-post-mortems-on-investment-decisions]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[focus-on-high-return-businesses]]", "[[intrinsic-value-over-market-price]]", "[[focus-on-intrinsic-value-not-accounting-metrics]]", "[[focus-on-intrinsic-value-not-accounting-numbers]]", "[[focus-on-operating-earnings-not-market-fluctuations]]", "[[focus-on-quality-businesses-and-managers]]", "[[index-funds-for-most-investors]]", "[[inflation-erodes-real-returns]]", "[[intrinsic-value-must-account-for-future-competitive-pressures]]", "[[owner-earnings-matter-more-than-reported-earnings]]", "[[invest-in-businesses-with-enduring-competitive-advantages]]", "[[invest-in-productive-assets]]", "[[invest-in-quality-businesses-at-a-discount]]", "[[know-your-circle-of-competence]]", "[[long-term-orientation]]", "[[measure-investments-against-alternatives]]", "[[moats-matter-in-commodity-industries]]", "[[issue-shares-only-for-equal-value]]", "[[never-risk-financial-strength-for-extra-returns]]", "[[owner-earnings-capital-allocation-test]]", "[[owner-oriented-analysis]]", "[[prefer-businesses-with-enduring-goodwill-and-high-returns-on-capital]]", "[[quality-of-management-matters]]", "[[repurchase-when-price-below-intrinsic-value]]", "[[return-on-incremental-capital-is-key]]", "[[seek-simple-opportunities]]", "[[simplicity-over-complexity]]", "[[simplicity-over-complexity-in-investing]]", "[[stay-with-simple-propositions]]", "[[stick-with-great-businesses-through-tough-times]]", "[[stocks-are-businesses]]"]
+---
+
+# Jack Byrne
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[1998-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[1998-berkshire-hathaway-annual-meeting-full-version]]
+- [[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[berkshire-letter-1980]]
+- [[berkshire-letter-1982]]
+- [[berkshire-letter-1983]]
+- [[berkshire-letter-1984]]
+- [[berkshire-letter-1985]]
+- [[berkshire-letter-1995]]
+- [[berkshire-letter-2004]]
+- [[berkshire-letter-2006]]
+- [[berkshire-letter-2018]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]
+- [[warren-buffett-i-filed-my-first-tax-return-at-14-june-5-2012]]
+- [[warren-buffett-i-missed-the-boat-on-google-may-8-2017]]
+- [[warren-buffett-if-a-100-billion-deal-came-along-we-d-get-it-done-may-7-2018]]
+- [[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]
+
+## Principles distilled from these case-studies
+
+- [[accounting-earnings-are-not-economic-earnings]]
+- [[avoid-anchoring-to-past-prices]]
+- [[avoid-excessive-activity-and-short-termism-in-investing]]
+- [[avoid-excitement-and-expenses]]
+- [[avoid-market-timing-and-focus-on-long-term]]
+- [[avoid-reliance-on-seller-projections]]
+- [[be-fearful-when-others-are-greedy]]
+- [[build-cumulative-knowledge]]
+- [[business-quality-trumps-managerial-brilliance]]
+- [[businesslike-investment-approach]]
+- [[buy-quality-businesses-at-sensible-prices]]
+- [[capital-allocation-drives-owner-value]]
+- [[circle-of-competence-awareness]]
+- [[circle-of-competence-discipline]]
+- [[compare-acquisitions-to-stock-market-opportunities]]
+- [[conduct-post-mortems-on-investment-decisions]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[focus-on-high-return-businesses]]
+- [[intrinsic-value-over-market-price]]
+- [[focus-on-intrinsic-value-not-accounting-metrics]]
+- [[focus-on-intrinsic-value-not-accounting-numbers]]
+- [[focus-on-operating-earnings-not-market-fluctuations]]
+- [[focus-on-quality-businesses-and-managers]]
+- [[index-funds-for-most-investors]]
+- [[inflation-erodes-real-returns]]
+- [[intrinsic-value-must-account-for-future-competitive-pressures]]
+- [[owner-earnings-matter-more-than-reported-earnings]]
+- [[invest-in-businesses-with-enduring-competitive-advantages]]
+- [[invest-in-productive-assets]]
+- [[invest-in-quality-businesses-at-a-discount]]
+- [[know-your-circle-of-competence]]
+- [[long-term-orientation]]
+- [[measure-investments-against-alternatives]]
+- [[moats-matter-in-commodity-industries]]
+- [[issue-shares-only-for-equal-value]]
+- [[never-risk-financial-strength-for-extra-returns]]
+- [[owner-earnings-capital-allocation-test]]
+- [[owner-oriented-analysis]]
+- [[prefer-businesses-with-enduring-goodwill-and-high-returns-on-capital]]
+- [[quality-of-management-matters]]
+- [[repurchase-when-price-below-intrinsic-value]]
+- [[return-on-incremental-capital-is-key]]
+- [[seek-simple-opportunities]]
+- [[simplicity-over-complexity]]
+- [[simplicity-over-complexity-in-investing]]
+- [[stay-with-simple-propositions]]
+- [[stick-with-great-businesses-through-tough-times]]
+- [[stocks-are-businesses]]

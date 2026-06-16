@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Distill atomic principles from raw vault notes using Azure GPT-4.1.
+
+Usage:
+  set -a && source /Users/pw/invest/.env && set +a
+  python3 data/scripts/15_distill_atomics_azure.py --limit 50
+  python3 data/scripts/15_distill_atomics_azure.py --all
+  python3 data/scripts/15_distill_atomics_azure.py --raw berkshire-letter-2024
+  python3 data/scripts/15_distill_atomics_azure.py --force --raw berkshire-letter-1986
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path("/Users/pw/invest")
+sys.path.insert(0, str(ROOT / "data/scripts"))
+
+from azure_llm import distill_atomic_from_raw  # noqa: E402
+
+RAW_ROOT = ROOT / "vault/mentors"
+ATOMIC_ROOT = ROOT / "vault/mentors"
+MANIFEST = ROOT / "data/manifests/atomic-distillation-azure.json"
+MIN_BODY = 1500
+
+
+def parse_frontmatter(text: str) -> dict:
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    if end < 0:
+        return {}
+    block = text[3:end]
+    meta = {}
+    for line in block.splitlines():
+        if ":" in line:
+            k, _, v = line.partition(":")
+            meta[k.strip()] = v.strip().strip('"')
+    return meta
+
+
+def body_text(md: str) -> str:
+    if md.startswith("---"):
+        end = md.find("\n---", 3)
+        if end >= 0:
+            md = md[end + 4 :]
+    return md.strip()
+
+
+def load_distilled_stems() -> set[str]:
+    stems: set[str] = set()
+    if MANIFEST.exists():
+        try:
+            data = json.loads(MANIFEST.read_text())
+            for entry in data.get("distilled", []):
+                stems.add(Path(entry["raw"]).stem)
+        except Exception:
+            pass
+    for atomic in ATOMIC_ROOT.rglob("atomic/*.md"):
+        head = atomic.read_text(errors="replace")[:800]
+        m = re.search(r'source_note: "\[\[([^\]]+)\]\]"', head)
+        if m:
+            stems.add(m.group(1))
+    return stems
+
+
+def load_manifest_entries() -> list[dict]:
+    if not MANIFEST.exists():
+        return []
+    try:
+        return list(json.loads(MANIFEST.read_text()).get("distilled", []))
+    except Exception:
+        return []
+
+
+def write_atomic(mentor: str, spec: dict, source_path: Path) -> Path:
+    atomic_dir = ATOMIC_ROOT / mentor / "atomic"
+    atomic_dir.mkdir(parents=True, exist_ok=True)
+    out = atomic_dir / f"{spec['slug']}.md"
+    if out.exists():
+        return out
+    themes_yaml = json.dumps(spec.get("themes") or [])
+    quote = spec.get("quote") or ""
+    fm = f"""---
+note_type: atomic
+kind: {spec.get('kind', 'principle')}
+mentor: {mentor}
+themes: {themes_yaml}
+source_note: "[[{source_path.stem}]]"
+status: draft
+created: {datetime.now(timezone.utc).date().isoformat()}
+distillation_path: azure-gpt-4.1
+---
+
+# {spec['claim']}
+
+"""
+    if quote:
+        fm += f"> {quote}\n\n"
+    fm += f"Source: [[{source_path.stem}]]\n"
+    out.write_text(fm)
+    return out
+
+
+def priority_key(raw_path: Path) -> tuple[int, str]:
+    stem = raw_path.stem.lower()
+    if stem.startswith("berkshire-cnbc-meeting-"):
+        return (0, stem)
+    if stem.startswith("buffett-partnership-letter-"):
+        return (1, stem)
+    if stem.startswith("berkshire-letter-"):
+        return (2, stem)
+    if "psychology-of-human-misjudgment" in stem or "elementary-worldly-wisdom" in stem:
+        return (3, stem)
+    return (9, stem)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--limit", type=int, default=10, help="Max new raw notes to distill (ignored with --all)")
+    parser.add_argument("--all", action="store_true", help="Distill all eligible undistilled raw notes")
+    parser.add_argument("--raw", default="", help="Only distill raw notes whose stem contains this substring")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Re-distill even if already tracked (requires --raw)",
+    )
+    args = parser.parse_args()
+    if args.force and not args.raw:
+        parser.error("--force requires --raw STEM")
+
+    done_stems = load_distilled_stems()
+    manifest_entries = load_manifest_entries()
+    by_raw = {e["raw"]: e for e in manifest_entries}
+
+    candidates: list[Path] = []
+    for raw_path in RAW_ROOT.rglob("raw/*.md"):
+        if args.raw and args.raw not in raw_path.stem:
+            continue
+        if raw_path.stem in done_stems and not args.force:
+            continue
+        text = body_text(raw_path.read_text())
+        if len(text) < MIN_BODY:
+            continue
+        candidates.append(raw_path)
+
+    candidates.sort(key=priority_key)
+    max_count = len(candidates) if args.all else args.limit
+
+    mode = "force" if args.force else "normal"
+    print(
+        f"Eligible ({mode}): {len(candidates)} | processing: {max_count} | already done: {len(done_stems)}",
+        flush=True,
+    )
+
+    count = 0
+    skipped = 0
+    for raw_path in candidates:
+        if count >= max_count:
+            break
+        meta = parse_frontmatter(raw_path.read_text())
+        mentor = meta.get("mentor") or raw_path.parts[-3]
+        if mentor == "joint":
+            mentor = "warren-buffett"
+        title = meta.get("title") or raw_path.stem
+        text = body_text(raw_path.read_text())
+        print(f"Distilling {raw_path.name}...", flush=True)
+        try:
+            atomics = distill_atomic_from_raw(text, mentor=mentor, source_title=title, max_principles=3)
+        except Exception as e:
+            print(f"  skip: {e}", flush=True)
+            skipped += 1
+            continue
+        written = []
+        for spec in atomics:
+            if not spec.get("slug") or not spec.get("claim"):
+                continue
+            spec["slug"] = re.sub(r"[^a-z0-9-]+", "-", spec["slug"].lower()).strip("-")[:80]
+            p = write_atomic(mentor, spec, raw_path)
+            written.append(str(p))
+        entry = {"raw": str(raw_path), "atomics": written, "at": datetime.now(timezone.utc).isoformat()}
+        by_raw[str(raw_path)] = entry
+        done_stems.add(raw_path.stem)
+        count += 1
+        print(f"  -> {len(written)} atomics", flush=True)
+        if not written:
+            print("  warn: no atomics written (will remain eligible without --force)", flush=True)
+
+    manifest = {
+        "as_of": datetime.now(timezone.utc).isoformat(),
+        "distilled": list(by_raw.values()),
+        "stats": {"processed": count, "skipped_errors": skipped, "total_tracked": len(by_raw)},
+    }
+    MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+    MANIFEST.write_text(json.dumps(manifest, indent=2))
+    print(f"Done. Distilled {count} new raw notes ({skipped} errors).")
+
+
+if __name__ == "__main__":
+    main()

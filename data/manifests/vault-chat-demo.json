@@ -1,0 +1,376 @@
+{
+  "questions": [
+    {
+      "question": "What does Charlie Munger mean by the psychology of human misjudgment?",
+      "mentor": null,
+      "k": 10,
+      "answer": "Charlie Munger's \"psychology of human misjudgment\" refers to the systematic ways in which human thinking goes wrong, leading to errors in judgment and decision-making. Munger developed a checklist of standard causes of human misjudgment, drawing from both personal experience and casual reading, to understand the patterned irrationality he observed in himself and others. He emphasizes that these misjudgments are not random but follow recognizable patterns, which can be studied and anticipated [[charlie-munger-psychology-of-human-misjudgment#^p-7]].\n\nA key insight from Munger is that multiple cognitive biases often act together, producing what he calls \"lollapalooza effects\"\u2014extreme outcomes that cannot be explained by rational models alone. This means that when several psychological tendencies combine, their effect is much stronger and can drive people and markets to behave in highly irrational ways [[psychology-of-human-misjudgment-lollapalooza]] [[lollapalooza-effects-of-multiple-biases]] [[lollapalooza-effect]].\n\nMunger's approach is practical: he created his own system of psychology to help navigate life and investing, recognizing that understanding both psychological and economic realities is essential for sound judgment [[the-psychology-of-human-misjudgement-charlie-munger-full-speech#^ts-17]] [[the-psychology-of-human-misjudgement-charlie-munger-full-speech#^ts-54]]. He also warns against relying too heavily on a single mental model (the \"man with a hammer\" tendency), advocating instead for a broad, multidisciplinary perspective to guard against misjudgment [[man-with-a-hammer-tendency]].\n\nIn summary, Munger's \"psychology of human misjudgment\" is his framework for understanding and avoiding the common cognitive errors that lead people astray, especially when multiple biases interact to produce powerful, often destructive, effects.",
+      "sources": [
+        {
+          "slug": "charlie-munger-psychology-of-human-misjudgment",
+          "anchor": "p-1",
+          "mentor": "charlie-munger",
+          "score": 0.29074087738990784,
+          "citation": "[[charlie-munger-psychology-of-human-misjudgment#^p-1]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "inversion-avoid-stupidity",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": null,
+          "citation": "[[inversion-avoid-stupidity]]",
+          "source_note": "[[charlie-munger-psychology-of-human-misjudgment#^p-27]]",
+          "resolves": true
+        },
+        {
+          "slug": "the-psychology-of-human-misjudgement-charlie-munger-full-speech",
+          "anchor": "ts-1",
+          "mentor": "charlie-munger",
+          "score": 0.3613363206386566,
+          "citation": "[[the-psychology-of-human-misjudgement-charlie-munger-full-speech#^ts-1]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "psychology-of-human-misjudgment-lollapalooza",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": null,
+          "citation": "[[psychology-of-human-misjudgment-lollapalooza]]",
+          "source_note": "[[charlie-munger-psychology-of-human-misjudgment#^p-7]]",
+          "resolves": true
+        },
+        {
+          "slug": "charlie-munger-s-misjudgment-5-inconsistency-avoidance-tendency",
+          "anchor": "ts-1",
+          "mentor": "charlie-munger",
+          "score": 0.4344494044780731,
+          "citation": "[[charlie-munger-s-misjudgment-5-inconsistency-avoidance-tendency#^ts-1]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "man-with-a-hammer-tendency",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.5444956421852112,
+          "citation": "[[man-with-a-hammer-tendency]]",
+          "source_note": "[[charlie-munger-psychology-of-human-misjudgment]]",
+          "resolves": true
+        },
+        {
+          "slug": "charlie-munger-s-misjudgment-11-pain-avoiding-psychological-denial",
+          "anchor": "ts-1",
+          "mentor": "charlie-munger",
+          "score": 0.471640408039093,
+          "citation": "[[charlie-munger-s-misjudgment-11-pain-avoiding-psychological-denial#^ts-1]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "lollapalooza-effects-of-multiple-biases",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": null,
+          "citation": "[[lollapalooza-effects-of-multiple-biases]]",
+          "source_note": "[[charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud]]",
+          "resolves": true
+        },
+        {
+          "slug": "charlie-munger-s-misjudgment-24-reason-respecting-tendency",
+          "anchor": "ts-1",
+          "mentor": "charlie-munger",
+          "score": 0.49617183208465576,
+          "citation": "[[charlie-munger-s-misjudgment-24-reason-respecting-tendency#^ts-1]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "lollapalooza-effect",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": null,
+          "citation": "[[lollapalooza-effect]]",
+          "source_note": "[[the-psychology-of-human-misjudgment]]",
+          "resolves": true
+        }
+      ],
+      "_check": {
+        "cited_slugs_in_answer": [
+          "charlie-munger-psychology-of-human-misjudgment",
+          "lollapalooza-effect",
+          "lollapalooza-effects-of-multiple-biases",
+          "man-with-a-hammer-tendency",
+          "psychology-of-human-misjudgment-lollapalooza",
+          "the-psychology-of-human-misjudgement-charlie-munger-full-speech"
+        ],
+        "unresolved_in_answer": [],
+        "source_slugs": [
+          "charlie-munger-psychology-of-human-misjudgment",
+          "inversion-avoid-stupidity",
+          "the-psychology-of-human-misjudgement-charlie-munger-full-speech",
+          "psychology-of-human-misjudgment-lollapalooza",
+          "charlie-munger-s-misjudgment-5-inconsistency-avoidance-tendency",
+          "man-with-a-hammer-tendency",
+          "charlie-munger-s-misjudgment-11-pain-avoiding-psychological-denial",
+          "lollapalooza-effects-of-multiple-biases",
+          "charlie-munger-s-misjudgment-24-reason-respecting-tendency",
+          "lollapalooza-effect"
+        ],
+        "unresolved_sources": [],
+        "all_resolve": true
+      }
+    },
+    {
+      "question": "How does Warren Buffett decide whether a business has a durable moat?",
+      "mentor": null,
+      "k": 10,
+      "answer": "Warren Buffett decides whether a business has a durable moat by evaluating its structural advantages that allow it to earn returns on capital above its cost for long periods without those returns being competed away. He looks for businesses with wide, sustainable moats, emphasizing that the best businesses are those whose moats get harder to attack each year. The four canonical sources of moats he considers are intangible assets (such as brands, regulatory licenses, patents), switching costs, network effects, and cost advantages (like scale or unique geography). Buffett's process involves identifying which type of moat a business has, evidence that returns on capital have stayed elevated through at least one full cycle, and forming a hypothesis about what could breach the moat in the future[[moats]].\n\nBuffett has stated that any business with a widening moat is likely to generate substantial long-term value[[focus-on-durable-moats]], and he prioritizes investing in businesses with durable competitive advantages, or \"wide moats,\" even as the nature of moats evolves over time[[seek-businesses-with-wide-moats]]. He also stresses that management should focus on widening the moat and thinking about the business's health over a hundred years, rather than maximizing short-term earnings[[focus-on-long-term-business-health]]. Ultimately, Buffett's approach is to buy wonderful businesses with durable moats at fair prices, focusing on quality and longevity rather than just initial bargains[[wonderful-business-at-fair-price]].",
+      "sources": [
+        {
+          "slug": "moats",
+          "anchor": null,
+          "mentor": null,
+          "score": 0.4722643792629242,
+          "citation": "[[moats]]",
+          "source_note": null,
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-durable-moats",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.4313212037086487,
+          "citation": "[[focus-on-durable-moats]]",
+          "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.45305633544921875,
+          "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+          "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+          "resolves": true
+        },
+        {
+          "slug": "wonderful-business-at-fair-price",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": null,
+          "citation": "[[wonderful-business-at-fair-price]]",
+          "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+          "resolves": true
+        },
+        {
+          "slug": "seek-businesses-with-wide-moats",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.48209381103515625,
+          "citation": "[[seek-businesses-with-wide-moats]]",
+          "source_note": "[[berkshire-cnbc-meeting-2019]]",
+          "resolves": true
+        },
+        {
+          "slug": "widen-moats-for-durable-advantage",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.5030624866485596,
+          "citation": "[[widen-moats-for-durable-advantage]]",
+          "source_note": "[[berkshire-letter-2008]]",
+          "resolves": true
+        },
+        {
+          "slug": "moats-are-key-to-long-term-success",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.4828454852104187,
+          "citation": "[[moats-are-key-to-long-term-success]]",
+          "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-long-term-business-health",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.4903324246406555,
+          "citation": "[[focus-on-long-term-business-health]]",
+          "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+          "resolves": true
+        },
+        {
+          "slug": "systematic-process-over-impulse",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": null,
+          "citation": "[[systematic-process-over-impulse]]",
+          "source_note": "[[the-charlie-munger-mental-model-that-keeps-emotions-out-of-money]]",
+          "resolves": true
+        },
+        {
+          "slug": "seek-durable-moats",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.4916435182094574,
+          "citation": "[[seek-durable-moats]]",
+          "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+          "resolves": true
+        }
+      ],
+      "_check": {
+        "cited_slugs_in_answer": [
+          "focus-on-durable-moats",
+          "focus-on-long-term-business-health",
+          "moats",
+          "seek-businesses-with-wide-moats",
+          "wonderful-business-at-fair-price"
+        ],
+        "unresolved_in_answer": [],
+        "source_slugs": [
+          "moats",
+          "focus-on-durable-moats",
+          "focus-on-quality-businesses-with-durable-competitive-advantages",
+          "wonderful-business-at-fair-price",
+          "seek-businesses-with-wide-moats",
+          "widen-moats-for-durable-advantage",
+          "moats-are-key-to-long-term-success",
+          "focus-on-long-term-business-health",
+          "systematic-process-over-impulse",
+          "seek-durable-moats"
+        ],
+        "unresolved_sources": [],
+        "all_resolve": true
+      }
+    },
+    {
+      "question": "When should a long-term investor actually sell a stock?",
+      "mentor": null,
+      "k": 10,
+      "answer": "A long-term investor should sell a stock only when there is a compelling reason, such as a deterioration in the company's fundamentals or when the business no longer meets the original investment criteria [[hold-with-forever-mindset-unless-reason-to-sell]], [[sell-if-fundamentals-deteriorate]]. Another valid reason to sell is if the company's long-term competitive advantage has eroded or is less durable than initially assessed [[sell-when-competitive-advantage-erodes]]. Investors should not sell based on short-term market fluctuations, news, or temporary downturns; instead, they should focus on the underlying quality and earning power of the business [[focus-on-business-quality-not-market-noise]], [[do-not-panic-sell-in-downturns]], [[focus-on-long-term-business-earnings]], [[focus-on-long-term-business-value]]. The default mindset should be to hold investments indefinitely, viewing stocks as ownership in real businesses and expecting to hold them for the long term [[invest-with-long-term-business-owner-mindset]], [[invest-with-long-term-horizon]], [[view-stocks-as-businesses]].",
+      "sources": [
+        {
+          "slug": "view-stocks-as-businesses",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.39368751645088196,
+          "citation": "[[view-stocks-as-businesses]]",
+          "source_note": "[[seth-klarman-how-to-achieve-a-20-return-per-year-10-investing-rules]]",
+          "resolves": true
+        },
+        {
+          "slug": "hold-with-forever-mindset-unless-reason-to-sell",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.3592510223388672,
+          "citation": "[[hold-with-forever-mindset-unless-reason-to-sell]]",
+          "source_note": "[[28-when-to-sell-stock-like-warren-buffett]]",
+          "resolves": true
+        },
+        {
+          "slug": "do-not-panic-sell-in-downturns",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.4017897844314575,
+          "citation": "[[do-not-panic-sell-in-downturns]]",
+          "source_note": "[[the-2020-recession-how-to-prepare-for-the-next-market-crash]]",
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-long-term-business-earnings",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.3669702410697937,
+          "citation": "[[focus-on-long-term-business-earnings]]",
+          "source_note": "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]",
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-long-term-business-value",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.4125910699367523,
+          "citation": "[[focus-on-long-term-business-value]]",
+          "source_note": "[[warren-buffett-america-has-never-been-greater-february-26-2016]]",
+          "resolves": true
+        },
+        {
+          "slug": "sell-if-fundamentals-deteriorate",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.3707323670387268,
+          "citation": "[[sell-if-fundamentals-deteriorate]]",
+          "source_note": "[[28-when-to-sell-stock-like-warren-buffett]]",
+          "resolves": true
+        },
+        {
+          "slug": "invest-with-long-term-business-owner-mindset",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.3905368447303772,
+          "citation": "[[invest-with-long-term-business-owner-mindset]]",
+          "source_note": "[[1996-berkshire-hathaway-annual-meeting-full-version]]",
+          "resolves": true
+        },
+        {
+          "slug": "sell-when-competitive-advantage-erodes",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.382473349571228,
+          "citation": "[[sell-when-competitive-advantage-erodes]]",
+          "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+          "resolves": true
+        },
+        {
+          "slug": "focus-on-business-quality-not-market-noise",
+          "anchor": null,
+          "mentor": "charlie-munger",
+          "score": 0.4222710430622101,
+          "citation": "[[focus-on-business-quality-not-market-noise]]",
+          "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+          "resolves": true
+        },
+        {
+          "slug": "invest-with-long-term-horizon",
+          "anchor": null,
+          "mentor": "warren-buffett",
+          "score": 0.3843185007572174,
+          "citation": "[[invest-with-long-term-horizon]]",
+          "source_note": "[[warren-buffett-we-don-t-want-any-day-traders-may-6-2011]]",
+          "resolves": true
+        }
+      ],
+      "_check": {
+        "cited_slugs_in_answer": [
+          "do-not-panic-sell-in-downturns",
+          "focus-on-business-quality-not-market-noise",
+          "focus-on-long-term-business-earnings",
+          "focus-on-long-term-business-value",
+          "hold-with-forever-mindset-unless-reason-to-sell",
+          "invest-with-long-term-business-owner-mindset",
+          "invest-with-long-term-horizon",
+          "sell-if-fundamentals-deteriorate",
+          "sell-when-competitive-advantage-erodes",
+          "view-stocks-as-businesses"
+        ],
+        "unresolved_in_answer": [],
+        "source_slugs": [
+          "view-stocks-as-businesses",
+          "hold-with-forever-mindset-unless-reason-to-sell",
+          "do-not-panic-sell-in-downturns",
+          "focus-on-long-term-business-earnings",
+          "focus-on-long-term-business-value",
+          "sell-if-fundamentals-deteriorate",
+          "invest-with-long-term-business-owner-mindset",
+          "sell-when-competitive-advantage-erodes",
+          "focus-on-business-quality-not-market-noise",
+          "invest-with-long-term-horizon"
+        ],
+        "unresolved_sources": [],
+        "all_resolve": true
+      }
+    }
+  ]
+}

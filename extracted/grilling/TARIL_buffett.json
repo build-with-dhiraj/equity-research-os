@@ -1,0 +1,98 @@
+{
+  "question": "For a working-capital-intensive capital-goods business (long order cycle, 90-100 day WC, lumpy revenue) \u2014 what does Buffett say about owner earnings vs reported earnings, and how do you judge whether high reported PAT growth actually converts to real cash for the owner? How should we think about margin of safety when a business is clearly growing but the valuation prices in heroic future growth?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes that owner earnings\u2014not reported accounting earnings\u2014are the best measure of the true cash benefit to shareholders. Owner earnings are calculated as reported earnings plus non-cash charges minus the capital required to maintain the business\u2019s competitive position. This approach is especially important for working-capital-intensive businesses, where high reported PAT (profit after tax) growth may not translate into real cash for the owner due to significant capital requirements tied up in working capital. Buffett warns: \u201call that EPS isn\u2019t going to necessarily materialize into actual earnings into your pocket\u201d [[owners-earnings-vs-accounting-earnings]].\n\nTo judge whether high reported PAT growth converts to real cash, you must analyze owner earnings\u2014adjusting for the capital needed to sustain the business. This means scrutinizing whether the business\u2019s reported profits are actually available to the owner after accounting for necessary reinvestments in working capital and capital expenditures [[owner-earnings-vs-accounting-earnings]].\n\nBuffett also advises focusing on normalized earning power and intrinsic value, not short-term accounting fluctuations or GAAP net income. He and Munger virtually ignore consolidated reported earnings, instead measuring progress by per-share increases in intrinsic value and owner earnings [[focus-on-intrinsic-value-not-accounting-noise]], [[focus-on-intrinsic-value-not-accounting-numbers]], [[focus-on-intrinsic-value-and-owner-earnings]].\n\nRegarding margin of safety when a business is growing but the valuation prices in heroic future growth, Buffett\u2019s wisdom is to focus on whether the business is likely to earn more money over the long term, not just on short-term growth or market movements. You should ensure your conviction is based on sustainable, long-term owner earnings, and avoid paying up for speculative future growth that may not materialize in real cash flows [[focus-on-long-term-business-earnings]], [[focus-on-long-term-intrinsic-value]].\n\nIn summary:\n- Judge real cash conversion by analyzing owner earnings, not just reported PAT.\n- Focus on intrinsic value and normalized earning power, not short-term accounting results.\n- Maintain a margin of safety by not overpaying for speculative future growth; base your conviction on sustainable, long-term owner earnings [[owner-earnings-vs-accounting-earnings]], [[focus-on-intrinsic-value-not-accounting-noise]], [[focus-on-long-term-business-earnings]].",
+  "sources": [
+    {
+      "slug": "focus-on-long-term-business-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.34127044677734375,
+      "citation": "[[focus-on-long-term-business-earnings]]",
+      "source_note": "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3547469973564148,
+      "citation": "[[focus-on-long-term-intrinsic-value]]",
+      "source_note": "[[2014-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35518643260002136,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35842427611351013,
+      "citation": "[[focus-on-operating-earnings-not-accounting-noise]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3596886396408081,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3601289689540863,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3624814450740814,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3640784025192261,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-and-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3704339861869812,
+      "citation": "[[focus-on-intrinsic-value-and-owner-earnings]]",
+      "source_note": "[[berkshire-letter-2020]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3796525299549103,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    }
+  ]
+}

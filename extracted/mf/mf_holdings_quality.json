@@ -1,0 +1,311 @@
+[
+  {
+    "code": "1005544",
+    "scheme": "Bandhan Small Cap Fund Direct Growth",
+    "top10": [
+      "LT Foods Ltd",
+      "Saatvik Green Energy Ltd",
+      "PCBL Chemical Ltd",
+      "Cohance Lifesciences Ltd",
+      "Grasim Industries Ltd",
+      "Styrenix Performance Materials Ltd",
+      "Signatureglobal (India) Ltd",
+      "OneSource Specialty Pharma Ltd",
+      "Kewal Kiran Clothing Ltd",
+      "Birlasoft Ltd"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "3229",
+    "scheme": "Parag Parikh Flexi Cap Direct Growth",
+    "top10": [
+      "HDFC Bank Ltd",
+      "ITC Ltd",
+      "ICICI Bank Ltd",
+      "Mahindra & Mahindra Ltd",
+      "Axis Bank Ltd",
+      "Bharti Airtel Ltd",
+      "Tata Consultancy Services Ltd",
+      "Amazon.com Inc",
+      "Microsoft Corp",
+      "Dr Reddy's Laboratories Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "HDFC Bank Ltd"
+    ]
+  },
+  {
+    "code": "611",
+    "scheme": "Quant Small Cap Fund Growth Option Direct Plan",
+    "top10": [
+      "Adani Power Ltd",
+      "ICICI Bank Ltd",
+      "Viyash Scientific Ltd",
+      "Manappuram Finance Ltd",
+      "Aditya Birla Lifestyle Brands Ltd",
+      "Strides Pharma Science Ltd",
+      "Welspun Enterprises Ltd",
+      "NCC Ltd",
+      "E I D Parry India Ltd",
+      "Afcons Infrastructure Ltd"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "5485",
+    "scheme": "HSBC Asia Pacific(Ex Japan) Dividend Yield Fund Direct Growth",
+    "top10": [
+      "HSBC GIF Asia Pac ex Jpn Eq HiDiv S9S",
+      "HSBC GIF Asia Pac ex Jpn Eq HiDiv S9S"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "5470",
+    "scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth",
+    "top10": [
+      "JPM Greater China I2 acc USD",
+      "JPM Greater China I acc USD",
+      "JPM Greater China I2 acc USD",
+      "JPM Greater China I acc USD"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "1002070",
+    "scheme": "Invesco India Smallcap Fund Direct Growth",
+    "top10": [
+      "Max Healthcare Institute Ltd Ordinary Shares",
+      "Krishna Institute of Medical Sciences Ltd",
+      "Eternal Ltd",
+      "RBL Bank Ltd",
+      "The Federal Bank Ltd",
+      "Ather Energy Ltd",
+      "IndusInd Bank Ltd",
+      "Craftsman Automation Ltd",
+      "Brigade Enterprises Ltd",
+      "Ceat Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "Eternal Ltd"
+    ]
+  },
+  {
+    "code": "3113",
+    "scheme": "Motilal Oswal Midcap Direct Growth",
+    "top10": [
+      "One97 Communications Ltd",
+      "Kalyan Jewellers India Ltd",
+      "Eternal Ltd",
+      "Coforge Ltd",
+      "Persistent Systems Ltd",
+      "Aditya Birla Capital Ltd",
+      "Billionbrains Garage Ventures Ltd",
+      "Bharti Airtel Ltd",
+      "Tube Investments of India Ltd Ordinary Shares",
+      "Bharti Hexacom Ltd"
+    ],
+    "overlap_pct": 20.0,
+    "overlap_hits": [
+      "Eternal Ltd",
+      "Billionbrains Garage Ventures Ltd"
+    ]
+  },
+  {
+    "code": "5501",
+    "scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth",
+    "top10": [
+      "Invesco Global Equity Income C USD Acc",
+      "Invesco Global Equity Income C USD Acc"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "21388",
+    "scheme": "ICICI Prudential Pharma Healthcare and Diagnostics (P.H.D) Fund Direct Growth",
+    "top10": [
+      "Sun Pharmaceuticals Industries Ltd",
+      "Mankind Pharma Ltd",
+      "Dr Reddy's Laboratories Ltd",
+      "Biocon Ltd",
+      "Cohance Lifesciences Ltd",
+      "Lupin Ltd",
+      "Aurobindo Pharma Ltd",
+      "Thyrocare Technologies Ltd",
+      "Alembic Pharmaceuticals Ltd",
+      "Alivus Life Sciences Ltd"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "3465",
+    "scheme": "SBI PSU Direct Growth",
+    "top10": [
+      "State Bank of India",
+      "Power Grid Corp Of India Ltd",
+      "GAIL (India) Ltd",
+      "NTPC Ltd",
+      "Bharat Electronics Ltd",
+      "Oil & Natural Gas Corp Ltd",
+      "Bank of Baroda",
+      "Bharat Petroleum Corp Ltd",
+      "NMDC Ltd",
+      "Bharat Heavy Electricals Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "NMDC Ltd"
+    ]
+  },
+  {
+    "code": "3631",
+    "scheme": "Bandhan Value Fund Direct Plan Growth",
+    "top10": [
+      "HDFC Bank Ltd",
+      "Tata Consultancy Services Ltd",
+      "ICICI Bank Ltd",
+      "Axis Bank Ltd",
+      "ICICI Lombard General Insurance Co Ltd",
+      "HDFC Life Insurance Co Ltd",
+      "Bosch Ltd",
+      "V-Mart Retail Ltd",
+      "Cipla Ltd",
+      "MAS Financial Services Ltd Ordinary Shares"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "HDFC Bank Ltd"
+    ]
+  },
+  {
+    "code": "3101",
+    "scheme": "Invesco India Mid Cap Fund Direct Plan Growth Option",
+    "top10": [
+      "The Federal Bank Ltd",
+      "Eternal Ltd",
+      "Max Healthcare Institute Ltd Ordinary Shares",
+      "IndusInd Bank Ltd",
+      "L&T Finance Ltd",
+      "Sai Life Sciences Ltd",
+      "SRF Ltd",
+      "FSN E-Commerce Ventures Ltd",
+      "Hexaware Technologies Ltd Ordinary Shares",
+      "ABB India Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "Eternal Ltd"
+    ]
+  },
+  {
+    "code": "1005498",
+    "scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth",
+    "top10": [
+      "JPM US Technology I (acc) USD",
+      "JPM US Technology I (acc) USD"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "1006301",
+    "scheme": "Axis Greater China Equity Fund of Fund Direct Growth",
+    "top10": [
+      "Schroder ISF Greater China X Acc USD",
+      "Schroder ISF Greater China X Acc USD"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "3333",
+    "scheme": "ICICI Prudential Infrastructure Fund Direct Plan Growth",
+    "top10": [
+      "Oberoi Realty Ltd",
+      "Brigade Enterprises Ltd",
+      "Container Corporation of India Ltd",
+      "NCC Ltd",
+      "Afcons Infrastructure Ltd",
+      "IndusInd Bank Ltd",
+      "CESC Ltd",
+      "HDFC Bank Ltd",
+      "Axis Bank Ltd",
+      "Oil India Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "HDFC Bank Ltd"
+    ]
+  },
+  {
+    "code": "5432",
+    "scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth",
+    "top10": [
+      "PGIM Jennison Emerging Mkts Eq USD W Acc",
+      "PGIM Jennison Emerging Mkts Eq USD W Acc"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "3446",
+    "scheme": "SBI Healthcare Opportunities Fund Direct Growth",
+    "top10": [
+      "Sun Pharmaceuticals Industries Ltd",
+      "Max Healthcare Institute Ltd Ordinary Shares",
+      "Lupin Ltd",
+      "Torrent Pharmaceuticals Ltd",
+      "Aether Industries Ltd",
+      "Mankind Pharma Ltd",
+      "Aurobindo Pharma Ltd",
+      "Fortis Healthcare Ltd",
+      "Biocon Ltd",
+      "Lonza Group Ltd ADR"
+    ],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "3647",
+    "scheme": "HSBC Value Fund Direct Plan Growth Option",
+    "top10": [],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  },
+  {
+    "code": "2607",
+    "scheme": "Invesco India Contra Fund Direct Plan Growth",
+    "top10": [
+      "ICICI Bank Ltd",
+      "Axis Bank Ltd",
+      "HDFC Bank Ltd",
+      "Mahindra & Mahindra Ltd",
+      "The Federal Bank Ltd",
+      "FSN E-Commerce Ventures Ltd",
+      "TVS Motor Co Ltd",
+      "IndusInd Bank Ltd",
+      "Hindustan Petroleum Corp Ltd",
+      "LTM Ltd"
+    ],
+    "overlap_pct": 10.0,
+    "overlap_hits": [
+      "HDFC Bank Ltd"
+    ]
+  },
+  {
+    "code": "1039583",
+    "scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth",
+    "top10": [],
+    "overlap_pct": 0.0,
+    "overlap_hits": []
+  }
+]

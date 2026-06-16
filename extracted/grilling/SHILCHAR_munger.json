@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what makes a transformer manufacturer riding a capex up-cycle a risky 10-year hold, and is its advantage durable or cyclical?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Using inversion, circle-of-competence, and limits-of-moats, a transformer manufacturer riding a capex up-cycle is a risky 10-year hold because its advantage is likely cyclical rather than durable. The capex up-cycle may temporarily boost demand, but unless the manufacturer possesses a sustainable competitive advantage\u2014such as economies of scale, brand, or distribution\u2014its moat is not likely to persist once the cycle turns [[advantages-of-scale-and-moats]]. Munger and Buffett emphasize the importance of investing in businesses with durable competitive advantages that can withstand competition for decades, not just those benefiting from temporary industry trends [[invest-in-durable-competitive-advantage]][[focus-on-durable-competitive-advantage]][[durable-competitive-advantage]].\n\nApplying circle-of-competence, you must be able to understand and reasonably predict whether the competitive advantage will last over a long period, not just during a cyclical upswing [[focus-on-durable-competitive-advantage]]. Inversion suggests considering what could go wrong: if the up-cycle ends or competitors catch up, the manufacturer's profits and market position may erode. Munger warns that a strong market position or moat does not guarantee investment success if the underlying business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]]. If the competitive advantage is not durable, you should sell when you believe it has eroded or is less durable than initially assessed [[sell-when-competitive-advantage-erodes]].\n\nIn summary, unless the transformer manufacturer has a durable, self-reinforcing moat (such as scale or customer dependence), its advantage is likely cyclical and vulnerable to decline, making it a risky 10-year hold [[scale-creates-self-reinforcing-moats]][[seek-businesses-with-durable-competitive-advantages]].",
+  "sources": [
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46329137682914734,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47739049792289734,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4852724075317383,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4891316592693329,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4919637441635132,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4927743375301361,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4930416941642761,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4960951805114746,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5037266612052917,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5042684078216553,
+      "citation": "[[durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-3]]",
+      "resolves": true
+    }
+  ]
+}

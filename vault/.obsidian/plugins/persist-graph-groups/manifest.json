@@ -1,0 +1,9 @@
+{
+  "id": "persist-graph-groups",
+  "name": "Persist Graph Groups",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Re-asserts a fixed set of graph color groups into graph.json and any open graph view, so they survive restarts, re-saves, and sync.",
+  "author": "invest-vault",
+  "isDesktopOnly": false
+}

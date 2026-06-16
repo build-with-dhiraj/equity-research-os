@@ -1,0 +1,98 @@
+{
+  "question": "For a commodity recycler with thin margins and cyclical owner earnings, how does Buffett think about quality of earnings, mid-cycle normalisation, and the margin of safety discipline before buying a cyclical business?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett is cautious about investing in businesses with thin margins and cyclical owner earnings, such as commodity recyclers. He insists on only investing in businesses that are stable and understandable, as this allows for a reliable assessment of future value [[invest-in-understandable-and-stable-businesses]]. For cyclical businesses, this means he would be wary unless he can clearly understand the mid-cycle economics and the drivers of normalized earnings.\n\nWhen evaluating quality of earnings, Buffett focuses on \"owner earnings\"\u2014the cash that can be taken out of the business without harming its competitive position. For cyclical businesses, this requires careful estimation of what constitutes \"normal\" earnings across the cycle, not just peak or trough results [[warren-buffett]]. He prioritizes fundamentals over macroeconomic forecasts, emphasizing that investment decisions should be based on the underlying business, not attempts to predict cycles or recessions [[focus-on-fundamentals-not-macroeconomic-forecasts]].\n\nBuffett also insists on a margin of safety: \"We don\u2019t have huge returns in mind but we do have in mind never losing anything...if you risk something that is important to you for something that is unimportant to you, it just does not make any sense\" [[prioritize-margin-of-safety-over-high-returns]]. This discipline is especially important for cyclical businesses with thin margins, where the risk of permanent capital loss is higher if earnings are overestimated or the cycle turns unexpectedly.\n\nIn summary, before buying a cyclical business with thin margins, Buffett would:\n- Require a deep understanding of the business and its cycle (circle of competence) [[circle-of-competence-stay-inside]], [[invest-in-understandable-and-stable-businesses]].\n- Focus on normalized, mid-cycle owner earnings, not just current or peak profits [[warren-buffett]].\n- Insist on a substantial margin of safety to protect against downside risk [[prioritize-margin-of-safety-over-high-returns]].\n- Base his decision on the business\u2019s fundamentals, not on predictions about the economic cycle [[focus-on-fundamentals-not-macroeconomic-forecasts]].\n\nIf these conditions are not met, Buffett would likely pass on the opportunity.",
+  "sources": [
+    {
+      "slug": "invest-in-understandable-and-stable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4344515800476074,
+      "citation": "[[invest-in-understandable-and-stable-businesses]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4413053095340729,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-productive-assets-over-speculation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4559122323989868,
+      "citation": "[[focus-on-productive-assets-over-speculation]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-compounding-and-business-quality",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45609545707702637,
+      "citation": "[[focus-on-compounding-and-business-quality]]",
+      "source_note": "[[berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price-evolves-with-scale",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4582960605621338,
+      "citation": "[[quality-vs-price-evolves-with-scale]]",
+      "source_note": "[[warren-buffett-s-berkshire-hathaway-is-a-different-company-than-in-the-past-cole]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-businesses-by-return-on-tangible-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.462717741727829,
+      "citation": "[[evaluate-businesses-by-return-on-tangible-assets]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-fundamentals-not-macroeconomic-forecasts",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46426716446876526,
+      "citation": "[[focus-on-fundamentals-not-macroeconomic-forecasts]]",
+      "source_note": "[[warren-buffett-praises-fed-chair-jerome-powell]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-margin-of-safety-over-high-returns",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4654349982738495,
+      "citation": "[[prioritize-margin-of-safety-over-high-returns]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46727514266967773,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-growth-and-forward-looking-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4709910452365875,
+      "citation": "[[focus-on-growth-and-forward-looking-analysis]]",
+      "source_note": "[[charlie-munger-and-warren-buffett-experts-detail-a-legendary-partnership]]",
+      "resolves": true
+    }
+  ]
+}

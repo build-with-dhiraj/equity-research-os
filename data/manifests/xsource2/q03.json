@@ -1,0 +1,116 @@
+{
+  "question": "What do the Berkshire shareholder letters argue about why long holding periods and patience drive compounding?",
+  "mentor": null,
+  "k": 12,
+  "answer": "The Berkshire shareholder letters argue that long holding periods and patience are essential drivers of compounding because compounding works best when returns are allowed to accumulate uninterrupted over decades. Buffett emphasizes that the most important variables are the rate of return and, above all, the length of the runway\u2014meaning the duration over which investments are held. The investor's job is to find businesses able to redeploy their own earnings at high rates for decades, so that the owner does little and the machine does the work. Selling a great compounder or paying unnecessary taxes and fees interrupts this process and destroys compounding [[compounding]].\n\nBuffett\u2019s own track record at Berkshire Hathaway\u2014compounding returns over 60 years\u2014demonstrates that patience and letting time do the work leads to outsized results: \u201cBuy great brands, be patient, admit your mistakes, and let time do the rest\u201d [[patience-and-compounding]]. He also notes that consistently reinvesting earnings and allowing compounding to work over long periods leads to extraordinary results, as \u201cthe math of compounding and a long long Runway uh have done wonders\u201d [[long-term-compounding]].\n\nThe letters further argue that retained earnings and reinvestment within a business are key drivers of compounding and long-term value creation, with \u201can element of compound interest...operating in favour of a sound industrial investment\u201d [[retained-earnings-drive-compounding-and-value]]. Patience with wonderful businesses can offset many mediocre decisions, as \u201cpatience pays, and one wonderful business can offset the many mediocre decisions that are inevitable\u201d [[patience-with-wonderful-businesses-pays]].\n\nIn summary, the Berkshire letters make clear that compounding rewards patience and long holding periods, and that the greatest investment outcomes come from finding quality businesses, holding them for decades, and letting compounding work without unnecessary interruption [[compounding]] [[patience-and-compounding]] [[long-term-compounding]] [[retained-earnings-drive-compounding-and-value]] [[patience-with-wonderful-businesses-pays]].",
+  "sources": [
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.38364771008491516,
+      "citation": "[[patience-and-compounding]]",
+      "source_note": "[[warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "wait-for-the-fat-pitch",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40893545746803284,
+      "citation": "[[wait-for-the-fat-pitch]]",
+      "source_note": "[[berkshire-cnbc-meeting-2002]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4542066156864166,
+      "citation": "[[long-term-compounding]]",
+      "source_note": "[[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-offerings-with-long-term-owners",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.415663480758667,
+      "citation": "[[align-offerings-with-long-term-owners]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-and-disciplined-capital-allocation-compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[insurance-float-and-disciplined-capital-allocation-compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-short-term-stock-movements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42730847001075745,
+      "citation": "[[focus-on-intrinsic-value-not-short-term-stock-movements]]",
+      "source_note": "[[warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-drive-compounding-and-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[retained-earnings-drive-compounding-and-value]]",
+      "source_note": "[[berkshire-letter-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-relationships",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4367040693759918,
+      "citation": "[[long-term-relationships]]",
+      "source_note": "[[2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-with-wonderful-businesses-pays",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[patience-with-wonderful-businesses-pays]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "think-like-an-owner-not-a-speculator",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43863290548324585,
+      "citation": "[[think-like-an-owner-not-a-speculator]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    }
+  ]
+}

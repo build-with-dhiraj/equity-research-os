@@ -1,0 +1,141 @@
+{
+  "v2": [
+    {
+      "company": "Pearl Global Industries",
+      "method": "reverseDCF",
+      "current_price": 1665.6,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 38.9,
+      "demonstrated_growth_pct": 16.7,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.5,
+      "fair_value_base": 676.6,
+      "upside_pct": -59.4,
+      "confidence": "Medium",
+      "notes": "[Medium confidence] Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=11.85% (D/E 0.20); terminal 4.5%; 5-yr. depreciation%=1.8 (decoupled ~D&A), capex%=3.0, nwc%=16, ebitda-margin=9.2. Implied flat g 38.9% vs demonstrated 3Y rev CAGR 16.7% => ratio 2.33x => Heroic. Forward base FV Rs677 (-59% vs price). MODEL-BIAS CAVEAT: NWC ~16% on a fast-growing revenue base makes dNWC a large FCF drag, so this model under-converts FCF and the reverse-implied ~40% is biased HIGH. A plain market read (PE 27.7x on ~17%/26% rev/PAT growth, PEG ~1.1-1.6) is closer to DEMANDING than literally Heroic; score floored at 1.5 (Heroic/Demanding boundary). Forward base FV uses net debt=0 (cash 634cr > debt, effectively net cash). Apparel exporter (garment mfg, US/EU brands). Demonstrated 3Y rev CAGR ~16.7% (FY23 3158->FY26 5025cr); PAT 3Y CAGR ~26%. Margin steady ~9% reported OPM (Q4 adj-EBITDA hit 10.3% record). D&A ~1.8% of rev (asset-light cut-make-trim + some owned capacity); capex modelled ~3% (FY26 investing -158cr ~3.1% of rev). NWC ~16% (CCC 55d: debtor 30d, inventory 122d, partly creditor-funded). Net debt taken ~309cr (borrowings 943 - cash&bank 634cr; company is effectively NEAR net-cash, so this modestly understates FV). beta 1.1 ASSUMED (5Y-monthly betas range -0.6 to 2.45 across sources = unreliable; Trendlyne 1Y beta 1.2). Promoter 61.16%, no pledge. Risk: US tariff / apparel-demand cyclicality, customer concentration, FX. Illustrative only.",
+      "sources": [
+        "screener.in/company/PGIL/consolidated/ (FY21-26 sales 1491/2714/3158/3436/4506/5025, OP 67/159/275/325/417/464, OPM ~9%, D&A FY23-26 51/64/75/87, borrowings 943cr, investments 36cr, net block 821cr, equity 23cr @FV5 => 4.6cr sh, debtor 30d/inv 122d/CCC 55d, FY26 investing CF -158cr)",
+        "extracted/enriched/batch_7_topup.json (price 1665.6, mcap 7692cr, PE 27.7, PB ~6.7, cash&bank 634cr ex-LC > debt 259cr Finology basis => effectively net cash, rev CAGR 3Y 21.23% Tickertape, PAT +11.8-17%, promoter 61.16% 0 pledge)",
+        "WebSearch (beta dispersion -0.6..2.45; Trendlyne 1Y beta 1.2 -> 1.1 assumed)"
+      ]
+    },
+    {
+      "company": "Anant Raj Limited",
+      "method": "reverseDCF",
+      "current_price": 570.0,
+      "discount_rate_ke": 0.1405,
+      "implied_growth_pct": 72.3,
+      "demonstrated_growth_pct": 38.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 91.4,
+      "upside_pct": -84.0,
+      "confidence": "Low",
+      "notes": "[Low confidence] Ke=14.05% (rf 6.9% + beta 1.3 x ERP 5.5%); WACC=12.94% (D/E 0.18); terminal 4.5%; 5-yr. depreciation%=2.0 (decoupled ~D&A), capex%=10.0, nwc%=30, ebitda-margin=26.0. Implied flat g 72.3% vs demonstrated 3Y rev CAGR 38.0% => ratio 1.90x => Heroic. Forward base FV Rs91 (-84% vs price). LOW CONFIDENCE - real-estate developer PIVOTING to data centres / IT parks; lumpy project-recognition revenue, short consistent operating history in the new model. Demonstrated 3Y rev CAGR ~38% (FY23 957->FY26 2512cr) is real but partly a low-base / real-estate-cycle effect and may not annuitise. OPM expanded 21%->26%; D&A only ~2% of rev today but the DC pivot is CAPEX-HEAVY (net block 1367->1793cr in FY26, FCF ~-796cr) - capex modelled 10% (will likely run higher during buildout, depressing real FCF). NWC 30% (WC days still elevated ~346, legacy real-estate inventory/advances). Net debt ~500cr (borrowings 681 - investments 183). beta 1.3 ASSUMED (sources 0.01..1.83). Promoter 57.41% (down 5.81% 3Y). Trades 37x PE / 3.5x PB on modest ~10% 3Y-avg ROE. Treat verdict as INDICATIVE - real-estate/DC execution & cycle dependent. Illustrative only.",
+      "sources": [
+        "screener.in/company/ANANTRAJ/consolidated/ (FY21-26 sales 250/462/957/1483/2060/2512, OP 35/76/197/334/492/656, OPM 14->26%, D&A FY26 49cr, borrowings 681cr, investments 183cr, net block 1367->1793cr FY25->26, equity 72cr @FV2 => 36cr sh, FCF FY26 ~-796cr, WC days 346)",
+        "extracted/enriched/batch_4.json (price 570, mcap 20515cr, PE 37, PB 3.54, ROCE 12.1%, ROE 11.2%, rev CAGR 3Y 38%, PAT CAGR 3Y 54%, D/E 0.10, promoter 57.41% down 5.81%)",
+        "WebSearch (beta dispersion 0.01..1.83 -> 1.3 assumed; real-estate->DC pivot)"
+      ]
+    },
+    {
+      "company": "Bhagyanagar India Limited",
+      "method": "reverseDCF",
+      "current_price": 307.0,
+      "discount_rate_ke": 0.135,
+      "implied_growth_pct": 25.2,
+      "demonstrated_growth_pct": 8.8,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.5,
+      "fair_value_base": 146.6,
+      "upside_pct": -52.2,
+      "confidence": "Low",
+      "notes": "[Low confidence] Ke=13.50% (rf 6.9% + beta 1.2 x ERP 5.5%); WACC=11.65% (D/E 0.41); terminal 4.5%; 5-yr. depreciation%=0.4 (decoupled ~D&A), capex%=0.6, nwc%=7, ebitda-margin=3.5. Implied flat g 25.2% vs demonstrated 3Y rev CAGR 8.8% => ratio 2.86x => Heroic. Forward base FV Rs147 (-52% vs price). MODEL-BIAS CAVEAT: reverse-DCF on a ~2-4% margin copper PASS-THROUGH converter is intrinsically noisy - REVENUE is largely tolling/metal-price flow-through, not a clean value driver, and a tiny EBIT base makes implied-g hypersensitive. The 25% implied vs 8.8% demonstrated (ratio ~2.9x) reads Heroic, but the real question is MARGIN/MIX (value-added 62% of rev) and the Tieramet demerger, not growth; score floored at 1.5. Treat as INDICATIVE only. LOW CONFIDENCE - thin-margin commodity copper-conversion (secondary copper, Surana family); OPM ~2% historically, FY26 spike to ~4% on value-added mix (62% of rev vs 43% FY24). Demonstrated 3Y rev CAGR ~8.8% (FY23 1847->FY26 2378cr) - revenue is volatile (FY24 dropped to 1429cr) and largely a copper-price/tolling pass-through, so REVENUE growth is a WEAK value driver; margin/mix is what matters and is hard to forecast. PAT 50cr FY26 (+257% off tiny base). Asset-light (net block 84cr, capex/D&A <1% of rev, NWC ~7%, WC 34d). RED FLAG: copper business being DEMERGED into separately-listed Tieramet Ltd - value-allocation / restructuring risk for minority holders; analysts flag cash-flow concerns. Net debt 259cr. Shares ~3.2cr (mcap 981 / px 307; equity 6cr @FV2). beta 1.2 ASSUMED. Promoter 64.84% (down 9.82% 3Y). Verdict INDICATIVE - reverse-DCF on a pass-through commodity converter is intrinsically noisy. Illustrative only.",
+      "sources": [
+        "screener.in/company/BHAGYANGR/consolidated/ (FY21-26 sales 787/1574/1847/1429/1626/2378, OP 19/30/35/30/37/106, OPM 2->4%, D&A 7cr, borrowings 259cr, net block 84cr, equity 6cr @FV2, WC 34d, investing CF FY26 -5cr)",
+        "extracted/enriched/batch_4.json (price 307, mcap 981cr, PE 19.6, PB 3.81, ROCE 20.7%, rev +46.2% FY26, rev CAGR 3Y 9%, PAT 50cr +257%, D/E 0.41, promoter 64.84% down 9.82%, Tieramet copper demerger RED FLAG)",
+        "tradebrains.in / scanx.trade (copper demerger into Tieramet Ltd; value-added mix 62%)"
+      ]
+    },
+    {
+      "company": "Wakefit Innovations Limited",
+      "method": "reverseDCF",
+      "current_price": 116.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 80.0,
+      "demonstrated_growth_pct": 22.3,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 0.5,
+      "upside_pct": -99.6,
+      "confidence": "Low",
+      "notes": "[Low confidence] Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=11.86% (D/E 0.25); terminal 4.5%; 5-yr. depreciation%=6.5 (decoupled ~D&A), capex%=7.0, nwc%=5, ebitda-margin=8.5. Implied flat g 80.0% vs demonstrated 3Y rev CAGR 22.3% => ratio 3.59x => Heroic. Forward base FV Rs0 (-100% vs price). REVERSE SOLVE: At g=80% model FV/sh Rs34.2 still <= price Rs116; implied growth >= 80% (clamped at upper bound). LOW CONFIDENCE - D2C mattress/furniture brand, listed 15-Dec-2025 (~Rs1,289cr IPO); SHORT public history. EARNINGS-QUALITY: reported FY26 PAT Rs189cr is INFLATED by a one-time ~Rs98cr deferred-tax-asset gain (DTA Rs980.7mn); NORMALISED PAT ~Rs91cr and normalised PBT-based profitability is far lower. This model is therefore run on a NORMALISED OPERATING-EBITDA margin ~8% (FY26 'Operating EBITDA' Rs112.3cr = 7.5% per company; reported EBITDA incl other income was Rs182cr/12.2% - NOT used) so the reverse read is NOT propped up by the tax credit. Headline PE 19.9 / ROE 23.6% are flattered by that credit. Demonstrated 3Y rev CAGR ~22.3% (FY23 813->FY26 1489cr). D&A heavy ~6.5% of rev (leases/fitouts); capex ~7% (FY26 investing -499cr incl investments). Low NWC ~5% (asset-light inventory-led; OCF Rs244cr, 3.2x). Net debt ~192cr (borrowings 272 - investments 80). beta 1.1 ASSUMED (no reliable listed beta yet). Promoter 37.03% post-IPO (FII 15.4%, DII 26.6%). Watch normalised earnings trajectory. Illustrative only.",
+      "sources": [
+        "screener.in/company/WAKEFIT/ (FY22-26 sales 633/813/986/1274/1489, OP -79/-85/36/60/182 reported, OPM FY26 12% reported, D&A FY24-26 64/96/104, borrowings 272cr, investments 80cr, net block 389cr, equity 33cr @FV1 => 33cr sh, PAT FY26 189cr w/ -108% tax (DTA), OCF 245cr, investing -499cr, WC 57d)",
+        "extracted/enriched/batch_6.json (price 116, mcap 3846cr, PE 19.9, PB 3.38, ROE 23.6%, EARNINGS-QUALITY flag ~Rs98cr one-time deferred-tax gain; underlying Q4 profit ~Rs24cr vs reported Rs121.75cr; rev +16.8% FY26; promoter 37.03%)",
+        "WebSearch / smestreet / company release (FY26 Operating EBITDA Rs1,122.6mn=7.5% margin used as NORMALISED; reported EBITDA Rs1,819.6mn=12.2% incl other income; PAT after DTA Rs980.7mn)"
+      ]
+    },
+    {
+      "company": "Exicom Tele-Systems",
+      "method": "EV/Sales",
+      "current_price": 134.0,
+      "discount_rate_ke": 0.0,
+      "implied_growth_pct": 0.0,
+      "demonstrated_growth_pct": 32.7,
+      "verdict": "Reasonable-to-cheap on sales, but loss-making",
+      "valuation_score_1to5": 2.5,
+      "fair_value_base": 0.0,
+      "upside_pct": 0.0,
+      "confidence": "Low",
+      "ev_sales_x": 2.23,
+      "notes": "[Low confidence] METHOD = EV/Sales (loss-making, NO DCF). EV/Sales = 2.2x (EV = mcap 1862 + net debt 712 = 2574cr / FY26 sales 1152cr). FY26 rev growth +32.7%. EV chargers / power systems (incl. Tritium, Australia EV-charger acquisition). DEEPLY loss-making: FY26 consolidated PAT -274cr (loss WIDENED from -110cr FY25); ROCE -14.7%, ROE -40.8%, OPM -9%. High leverage D/E ~1.1 on eroding equity. NO DCF. EV/Sales ~2.2x (EV = mcap 1,862 + net debt ~712 = ~2,574cr / FY26 sales 1,152cr) is MODERATE/LOW in absolute terms - this is a real-revenue hardware business (rev +32.7% FY26, Q4 +45.9% YoY), unlike a pure story stock. The cheapness vs sales is offset by (a) a WIDENING loss and negative margins, (b) high leverage on a shrinking equity base, and (c) the Tritium integration drag (12m in FY26 vs 7m FY25). GREEN SHOOTS: Q4 consolidated EBITDA turned ~breakeven (+Rs0.3cr, first time post-Tritium) and Q4 net loss narrowed to -54cr from -62cr, so there is a plausible path to profitability that a low EV/Sales would reward if margins inflect. Net debt may be modestly OVERSTATED (cash not itemised; investments ~1cr). Promoter ~66.47% with ~1.85% pledge. Middle score (2.5): cheap-ish multiple but unproven profitability + leverage risk. CONFIDENCE LOW. Illustrative only.",
+      "sources": [
+        "screener.in/company/EXICOM/consolidated/ (FY26 sales 1152cr, FY25 868cr rev +32.7%, PAT FY26 -274cr vs -110cr FY25, ROCE -14.7%, ROE -40.8%, OPM -9%, borrowings 713cr, investments 1cr, D/E 1.10, mcap 1862cr, PB 2.86, promoter 66.47%, pledge 1.85%)",
+        "extracted/enriched/batch_1.json (price 134, Q4 rev +45.9% YoY, Q4 EBITDA ~breakeven +0.3cr, Q4 net loss -54cr narrowed from -62cr, Tritium 12m vs 7m driver)",
+        "prnewswire / scanx.trade (Q4 FY26 strongest quarter, Nextwave pledge 1.85%)"
+      ]
+    },
+    {
+      "company": "E2E Networks Limited",
+      "method": "EV/Sales",
+      "current_price": 453.0,
+      "discount_rate_ke": 0.0,
+      "implied_growth_pct": 0.0,
+      "demonstrated_growth_pct": 49.8,
+      "verdict": "Heroic / Expensive",
+      "valuation_score_1to5": 1.5,
+      "fair_value_base": 0.0,
+      "upside_pct": 0.0,
+      "confidence": "Low",
+      "ev_sales_x": 38.49,
+      "notes": "[Low confidence] METHOD = EV/Sales (loss-making, NO DCF). EV/Sales = 38.5x (EV = mcap 9310 + net debt 159 = 9469cr / FY26 sales 246cr). FY26 rev growth +49.8%. AI cloud / GPU-infrastructure (NVIDIA H100/H200 clusters), heavy capex/investment phase. FY26 standalone NET LOSS ~Rs16cr (vs Rs47cr profit FY25) as depreciation+finance costs from the GPU buildout outpace revenue scaling; ROCE -0.51%, ROE -0.95%. No meaningful PAT => NO DCF. EV/Sales ~38x (EV = mcap 9,310 + net debt ~159 = ~9,469cr / FY26 sales 246cr) is EXTREMELY HIGH and rests entirely on a steep, sustained AI-cloud growth + future-margin story rather than current economics. Revenue did surge +49.8% FY26 (Q4 +185.75% YoY) and Q4 EBITDA margin hit 60.7% (EBITDA +335.6% YoY), so there IS a credible scaling/operating-leverage path - but at ~38x sales the price already discounts years of flawless execution while the company is GAAP loss-making and burning capex (CWIP 533cr, borrowings up to 159cr). Promoter holding fell to 39.45% (from 43.60%) - dilution/sell-down to watch. Net debt may be modestly OVERSTATED (cash not separately itemised on screener; investments ~0). Score low (1.5) on valuation; the growth optionality keeps it off the floor. CONFIDENCE LOW (loss-maker, valuation method only). Illustrative only.",
+      "sources": [
+        "screener.in/company/E2E/ (FY26 sales 246cr, FY25 164cr rev +49.78%, PAT FY26 -16cr vs +47cr FY25, ROCE -0.51%, OPM 60.75%, borrowings 159cr, investments 0, CWIP 533cr, mcap 9310cr, PB 5.53, promoter 39.45%)",
+        "extracted/enriched/batch_6.json (price 453, Q4 rev +185.75% YoY, Q4 EBITDA 58.1cr +335.6%, Q4 PAT 8.56cr -51.3% YoY, promoter down from 43.60%)",
+        "univest.in / scanx.trade (Q4 FY26 results, AI-cloud GPU buildout)"
+      ]
+    },
+    {
+      "company": "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)",
+      "method": "yield",
+      "current_price": 170.0,
+      "discount_rate_ke": 0.0,
+      "implied_growth_pct": 0.0,
+      "demonstrated_growth_pct": 25.2,
+      "verdict": "Fairly valued (yield ~= required)",
+      "valuation_score_1to5": 3.5,
+      "fair_value_base": 170.77,
+      "upside_pct": 0.5,
+      "confidence": "Medium",
+      "distribution_yield_pct": 9.26,
+      "required_yield_pct": 9.5,
+      "notes": "[High data confidence on metrics; Medium on valuation judgement] METHOD = distribution-yield. Current distribution yield ~9.26% (screener basis; FY26 DPU Rs15.64 = Rs10.28 return-ON + Rs5.36 return-OF capital; some sources cite up to ~12.8% on a different/trailing-quarterly basis). Required yield for a AAA infra InvIT taken ~9.5% (9-10% band). Yield gap -0.24ppt vs required => Fairly valued (yield ~= required). Telecom-tower InvIT, Brookfield-sponsored (~89.79% units), Jio anchor tenant, WALE ~16 yrs, domestic rating AAA/Stable (CARE). Net Debt/AUM 45.2% (elevated leverage - typical for towers but caps distribution upside and adds rate sensitivity). Distributed ~98% of NDCF in FY26; FY26 adjusted revenue Rs12,262cr (+25.2%), Cash EBITDA Rs8,301cr (+18.9%). Price Rs170 ~= fair-value NAV Rs170.77/unit (trading AT NAV). Read: a ~9.3% yield on a AAA, ~16yr-WALE, Jio-backed tower platform is roughly AT-to-slightly-cheap vs the ~9.5% required - the ~return-OF-capital component (Rs5.36 of the Rs15.64 DPU) means part of the headline yield is capital return, so the sustainable cash yield is lower (~6% return-ON-capital), which argues against scoring it as outright cheap. Score 3.5 (fairly valued). Risks: 45% net-debt/AUM + rate sensitivity, single-tenant (Jio) concentration, return-OF-capital optics. implied_growth_pct left 0 (yield method). Illustrative only.",
+      "sources": [
+        "screener.in/company/543225/consolidated/ (distribution yield 9.26%, FY26 rev 24,165cr / adj 12,262cr +25.2%, PAT 1107cr, borrowings 52,667cr, Net Debt/AUM 45.23%, mcap 51,806cr, promoter/unitholder Brookfield 89.79%)",
+        "extracted/enriched/batch_6.json (DPU Rs15.6447 = Rs10.2834 ON + Rs5.3613 OF capital; Q-distribution Rs4.0116 declared 28-May-2026; ~98% NDCF distributed; AAA/Stable CARE; WALE ~16y; NAV Rs170.77; Jio anchor)",
+        "scanx.trade / altiusinfra.com (FY26 cumulative distributions Rs214.7bn; Cash EBITDA Rs8,301cr +18.9%)"
+      ]
+    }
+  ]
+}

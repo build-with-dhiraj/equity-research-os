@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "mcp__google-drive__get_file_metadata"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "indmoney"
+  ]
+}

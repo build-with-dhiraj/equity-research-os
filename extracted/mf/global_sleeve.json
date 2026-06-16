@@ -1,0 +1,55 @@
+{
+  "mf_global_count": 9,
+  "mf_global_value": 267681.11,
+  "mf_global_pct_of_mf_book": 28.9,
+  "etf_global_estimate": 105010.68000000001,
+  "combined_global": 372691.79,
+  "funds": [
+    {
+      "code": "5485",
+      "scheme": "HSBC Asia Pacific(Ex Japan) Dividend Yield Fund Direct Growth",
+      "value": 49495.88
+    },
+    {
+      "code": "5470",
+      "scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth",
+      "value": 47804.07
+    },
+    {
+      "code": "5501",
+      "scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth",
+      "value": 40782.2
+    },
+    {
+      "code": "1005498",
+      "scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth",
+      "value": 35339.62
+    },
+    {
+      "code": "1006301",
+      "scheme": "Axis Greater China Equity Fund of Fund Direct Growth",
+      "value": 33732.41
+    },
+    {
+      "code": "5432",
+      "scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth",
+      "value": 26387.64
+    },
+    {
+      "code": "1039583",
+      "scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth",
+      "value": 16503.78
+    },
+    {
+      "code": "5439",
+      "scheme": "PGIM India Global Equity Opportunities Fund of Funds Direct Plan Growth",
+      "value": 12164.32
+    },
+    {
+      "code": "5481",
+      "scheme": "Franklin U.S. Opportunities Equity Active Fund of Funds - Direct - Growth",
+      "value": 5471.19
+    }
+  ],
+  "recommendation": "Consolidate 10+ intl FOFs to 2-3 sleeves; prefer Mirae ETFs for US exposure"
+}

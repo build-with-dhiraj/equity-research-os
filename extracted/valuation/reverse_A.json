@@ -1,0 +1,93 @@
+{
+  "reverse": [
+    {
+      "company": "International Gemmological Institute (IGI)",
+      "current_price": 368.0,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0.1289,
+      "implied_rev_growth_pct": 31.8,
+      "demonstrated_3y_rev_cagr_pct": 36.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.5,
+      "fair_value_12pct_base": 260.9,
+      "upside_12pct_pct": -29.1,
+      "notes": "JUDGMENT/BORDERLINE: implied 31.8% is BELOW demonstrated 36% (ratio 0.88x = 'Reasonable' band 0.8-1.1x), but trips the absolute 'implied >30% sustained -> Heroic' gate, so classified Heroic at the TOP of the band (score 1.5) as the mildest of the five. A 31.8% flat ask is actually cheaper than what IGI has delivered. Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=12.89% (debt wt 0.009); terminal 4.5%. implied/demonstrated ratio=0.88x. Demonstrated 3Y rev CAGR ~36% (FY22 491->FY25 1229cr). Dec FY-end. Net cash 130cr. Beta 1.1 assumed (listed Dec-2024). EBITDA 60% normalized vs ~73% TTM OPM. Illustrative.",
+      "sources": [
+        "screener.in/company/IGIL/consolidated/ (rev Dec22-25 491/639/1053/1229, OPM 57-73%, borrowings 143cr)",
+        "stockanalysis.com/quote/nse/IGIL (cash 272.8cr, debt 142.8cr, net cash 130cr)",
+        "enriched/batch_4.json (price 368, mcap 15921cr, shares 43.24cr); reused dcf_A.json base inputs"
+      ]
+    },
+    {
+      "company": "MSTC Limited",
+      "current_price": 512.0,
+      "discount_rate_ke": 0.124,
+      "wacc": 0.1218,
+      "implied_rev_growth_pct": 18.4,
+      "demonstrated_3y_rev_cagr_pct": 8.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_12pct_base": 365.8,
+      "upside_12pct_pct": -28.5,
+      "notes": "Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%); WACC=12.18% (debt wt 0.040); terminal 4.5%. implied/demonstrated ratio=2.30x. Trailing 3Y revenue CAGR is NEGATIVE (legacy bulk-trading wound down FY22 876->FY24 316cr). Per instruction, demonstrated figure uses the FORWARD/segment growth of the new asset-light e-auction base (FY24 316->FY26 370cr ~8%/yr). High 7.9% div yield -> FCF largely distributed; treasury/EMD float not modeled beyond net-debt credit. PSU (Govt 64.75%).",
+      "sources": [
+        "screener.in/company/MSTCLTD/consolidated/ (rev FY22-26 876/721/316/311/370; OPM up to 59%; borrowings 145cr)",
+        "tickertape.in/stocks/mstc-MSTC (FY26 rev 369.66cr); WebSearch closing cash ~378cr, net cash 233cr",
+        "enriched/batch_1.json (price 512, mcap 3607cr, div yield 7.9%); reused dcf_A.json base inputs"
+      ]
+    },
+    {
+      "company": "Shilchar Technologies Ltd",
+      "current_price": 4069.0,
+      "discount_rate_ke": 0.1323,
+      "wacc": 0.1323,
+      "implied_rev_growth_pct": 60.0,
+      "demonstrated_3y_rev_cagr_pct": 32.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_12pct_base": 1569.7,
+      "upside_12pct_pct": -61.4,
+      "notes": "Ke=13.23% (rf 6.9% + beta 1.15 x ERP 5.5%); WACC=13.23% (debt wt 0.000); terminal 4.5%. implied/demonstrated ratio=1.88x. REVERSE SOLVE HIT UPPER BOUND (+60%). At g=60% model FV/sh Rs3371.0 still < price Rs4069; implied growth >= 60% (solve hit upper bound). | Demonstrated 3Y rev CAGR ~32% (FY23 280->FY26 652cr); FY26 growth slowed to 4.7% (export/logistics). 14,000 MVA capacity expansion live to Apr-2027 is the swing. Debt-free, net cash 246cr. Beta 1.15 assumed (small-cap).",
+      "sources": [
+        "screener.in/company/SHILCTECH/ (rev FY22-26 180/280/397/623/652; OPM 29-30%; borrowings 0)",
+        "stockanalysis.com/quote/nse/SHILCTECH (cash 44cr, ST invest 202cr, net cash 245.9cr)",
+        "enriched/batch_4.json (price 4069, mcap 4655cr, ROCE 50.7%); reused dcf_A.json base inputs"
+      ]
+    },
+    {
+      "company": "Computer Age Management Services (CAMS)",
+      "current_price": 761.0,
+      "discount_rate_ke": 0.1158,
+      "wacc": 0.1128,
+      "implied_rev_growth_pct": 35.9,
+      "demonstrated_3y_rev_cagr_pct": 16.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_12pct_base": 297.6,
+      "upside_12pct_pct": -60.9,
+      "notes": "Ke=11.58% (rf 6.9% + beta 0.85 x ERP 5.5%); WACC=11.28% (debt wt 0.060); terminal 4.5%. implied/demonstrated ratio=2.25x. Demonstrated 3Y rev CAGR 16% (FY23 972->FY26 1516cr); recent momentum ~7%. Asset-light MF RTA. Net cash shown conservatively -382cr (incl ~871cr other liquid -> ~1250cr). beta 0.85 assumed. FY26 capex elevated; normalized 10%.",
+      "sources": [
+        "screener.in/company/CAMS/consolidated/ (price 761, mcap 18872cr, FY23-26 sales/EBITDA, borrowings 64cr, investments 446cr)",
+        "enriched/batch_4.json (rev_cagr_3y 16%, PAT, net cash, Q4 FY26); reused dcf_B.json base inputs"
+      ]
+    },
+    {
+      "company": "Ajax Engineering",
+      "current_price": 602.0,
+      "discount_rate_ke": 0.1295,
+      "wacc": 0.1295,
+      "implied_rev_growth_pct": 38.7,
+      "demonstrated_3y_rev_cagr_pct": 22.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_12pct_base": 301.1,
+      "upside_12pct_pct": -50.0,
+      "notes": "Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=12.95% (debt wt 0.000); terminal 4.5%. implied/demonstrated ratio=1.76x. Demonstrated 3Y rev CAGR 22% (FY23 1151->FY26 2103cr) BUT revenue flat FY25->FY26 (emission-norm transition) so momentum << 22%. EBITDA normalized 13.5%. capex%/nwc% are estimates. Net cash 1120.8cr (~16% of mcap). beta 1.1 assumed.",
+      "sources": [
+        "screener.in/company/AJAXENGG/ (price/mcap; financials gated)",
+        "FY26 coverage: rev 2103cr, EBITDA 266cr, net cash 1120.8cr, NWC ~21 days (realtynmore, constructionworld)",
+        "enriched/batch_1.json (rev_cagr_3y 22%, debt-free, promoter 80%); reused dcf_B.json base inputs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "question": "What do Buffett's shareholder letters say about the temperament needed to hold through market panics?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Buffett\u2019s shareholder letters emphasize that the temperament needed to hold through market panics is far more important than intelligence or analytical skill. He repeatedly stresses that investors should avoid panic selling during downturns and instead maintain patience and emotional stability. The right temperament allows investors to view stocks as ownership in real businesses, focus on long-term fundamentals, and ignore short-term market fluctuations. Buffett warns that reacting emotionally to market declines\u2014rather than holding quality businesses unless their fundamentals deteriorate\u2014can turn a temporary setback into a permanent loss. He encourages investors to embrace volatility as an opportunity, not a threat, and to avoid trying to time the market or follow the crowd during panics [[when-to-sell-versus-hold-through-a-steep-decline]].\n\nBuffett has stated that \u201cthe stock market is a mechanism that transfers money from the active to the patient,\u201d and that what matters most is temperament, not IQ. He invokes Graham\u2019s \u201cMr. Market\u201d parable to illustrate the importance of acting rationally when market prices are volatile and narratives are unsettling [[temperament-and-patience]]. He also notes that \u201cemotions do not help you make good decisions in investing,\u201d and that successful investing \u201crequires qualities of temperament way more than it requires qualities of intellect\u201d [[temperament-over-emotion]], [[temperament-trumps-intellect]], [[temperament-over-iq]].\n\nIn summary, Buffett\u2019s letters teach that the essential temperament for holding through market panics is one of patience, rationality, and emotional stability\u2014resisting the urge to act on fear and instead focusing on the long-term value of the businesses you own [[when-to-sell-versus-hold-through-a-steep-decline]], [[temperament-and-patience]], [[temperament-over-emotion]], [[temperament-trumps-intellect]], [[temperament-over-iq]].",
+  "sources": [
+    {
+      "slug": "when-to-sell-versus-hold-through-a-steep-decline",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[when-to-sell-versus-hold-through-a-steep-decline]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.38167455792427063,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-withstand-volatility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.411626398563385,
+      "citation": "[[temperament-to-withstand-volatility]]",
+      "source_note": "[[charlie-munger-reveals-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "confidence-in-the-face-of-volatility",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42595812678337097,
+      "citation": "[[confidence-in-the-face-of-volatility]]",
+      "source_note": "[[warren-buffett-provides-stability-and-common-sense-leadership-in-markets-rep-flo]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intelligence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[temperament-over-intelligence]]",
+      "source_note": "[[charlie-munger-explains-the-psychology-of-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-enthusiasm-in-investing",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4267163872718811,
+      "citation": "[[temperament-over-enthusiasm-in-investing]]",
+      "source_note": "[[berkshire-cnbc-meeting-1994]]",
+      "resolves": true
+    },
+    {
+      "slug": "best-opportunities-arise-in-panic",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47547224164009094,
+      "citation": "[[best-opportunities-arise-in-panic]]",
+      "source_note": "[[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-emotion",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43868288397789,
+      "citation": "[[temperament-over-emotion]]",
+      "source_note": "[[warren-buffett-recalls-his-early-days-as-an-investor-february-26-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "berkshire-letter-1985",
+      "anchor": "p-1",
+      "mentor": "warren-buffett",
+      "score": 0.48482754826545715,
+      "citation": "[[berkshire-letter-1985#^p-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-trumps-intellect",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4390711784362793,
+      "citation": "[[temperament-trumps-intellect]]",
+      "source_note": "[[2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-iq",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[temperament-over-iq]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44264641404151917,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

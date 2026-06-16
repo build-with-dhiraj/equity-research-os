@@ -1,0 +1,148 @@
+{
+  "v2": [
+    {
+      "company": "International Gemmological Institute (IGI)",
+      "method": "reverseDCF",
+      "current_price": 368.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 28.1,
+      "demonstrated_growth_pct": 36.0,
+      "verdict": "Undemanding",
+      "valuation_score_1to5": 4.75,
+      "fair_value_base": 482.9,
+      "upside_pct": 31.2,
+      "confidence": "Med",
+      "notes": "Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=12.89%; terminal 4.5%; 5y; dep%=2.0 vs capex%=3.0. implied/demonstrated ratio=0.78x. FWD DCF at demonstrated 36% -> FV/sh Rs483 (upside +31.2%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "MSTC Limited",
+      "method": "reverseDCF",
+      "current_price": 512.0,
+      "discount_rate_ke": 0.124,
+      "implied_growth_pct": 17.1,
+      "demonstrated_growth_pct": 8.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_base": 366.77,
+      "upside_pct": -28.4,
+      "confidence": "Med",
+      "notes": "Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%); WACC=12.18%; terminal 4.5%; 5y; dep%=1.0 vs capex%=1.0. implied/demonstrated ratio=2.14x. FWD DCF at demonstrated 8% -> FV/sh Rs367 (upside -28.4%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Shilchar Technologies Ltd",
+      "method": "reverseDCF",
+      "current_price": 4069.0,
+      "discount_rate_ke": 0.1323,
+      "implied_growth_pct": 37.0,
+      "demonstrated_growth_pct": 32.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_base": 3478.4,
+      "upside_pct": -14.5,
+      "confidence": "Med",
+      "notes": "Ke=13.23% (rf 6.9% + beta 1.15 x ERP 5.5%); WACC=13.23%; terminal 4.5%; 5y; dep%=2.0 vs capex%=4.0. implied/demonstrated ratio=1.15x. FWD DCF at demonstrated 32% -> FV/sh Rs3478 (upside -14.5%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Computer Age Management Services (CAMS)",
+      "method": "reverseDCF",
+      "current_price": 761.0,
+      "discount_rate_ke": 0.1158,
+      "implied_growth_pct": 36.8,
+      "demonstrated_growth_pct": 16.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 363.36,
+      "upside_pct": -52.3,
+      "confidence": "Med",
+      "notes": "Ke=11.58% (rf 6.9% + beta 0.85 x ERP 5.5%); WACC=11.30%; terminal 4.5%; 5y; dep%=5.0 vs capex%=10.0. implied/demonstrated ratio=2.30x. FWD DCF at demonstrated 16% -> FV/sh Rs363 (upside -52.3%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Ajax Engineering",
+      "method": "reverseDCF",
+      "current_price": 602.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 34.6,
+      "demonstrated_growth_pct": 22.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 428.0,
+      "upside_pct": -28.9,
+      "confidence": "Med",
+      "notes": "Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=12.95%; terminal 4.5%; 5y; dep%=1.5 vs capex%=2.0. implied/demonstrated ratio=1.57x. FWD DCF at demonstrated 22% -> FV/sh Rs428 (upside -28.9%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Sharda Cropchem",
+      "method": "reverseDCF",
+      "current_price": 893.0,
+      "discount_rate_ke": 0.124,
+      "implied_growth_pct": 21.0,
+      "demonstrated_growth_pct": 9.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_base": 646.28,
+      "upside_pct": -27.6,
+      "confidence": "Med",
+      "notes": "Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%); WACC=12.40%; terminal 4.5%; 5y; dep%=7.0 vs capex%=9.0. implied/demonstrated ratio=2.34x. FWD DCF at demonstrated 9% -> FV/sh Rs646 (upside -27.6%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "method": "reverseDCF",
+      "current_price": 1659.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 27.3,
+      "demonstrated_growth_pct": 20.0,
+      "verdict": "Demanding",
+      "valuation_score_1to5": 2.25,
+      "fair_value_base": 1251.99,
+      "upside_pct": -24.5,
+      "confidence": "Med",
+      "notes": "Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC=10.94%; terminal 4.5%; 5y; dep%=3.0 vs capex%=3.0. implied/demonstrated ratio=1.37x. FWD DCF at demonstrated 20% -> FV/sh Rs1252 (upside -24.5%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    },
+    {
+      "company": "Tinna Rubber and Infrastructure Ltd",
+      "method": "reverseDCF",
+      "current_price": 870.0,
+      "discount_rate_ke": 0.124,
+      "implied_growth_pct": 36.0,
+      "demonstrated_growth_pct": 23.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 540.24,
+      "upside_pct": -37.9,
+      "confidence": "Med",
+      "notes": "Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%); WACC=10.73%; terminal 4.5%; 5y; dep%=4.0 vs capex%=7.0. implied/demonstrated ratio=1.57x. FWD DCF at demonstrated 23% -> FV/sh Rs540 (upside -37.9%).",
+      "sources": [
+        "screener.in/company (FY P&L, balance sheet, shares); extracted/enriched batch hint",
+        "extracted/valuation reverse_A.json / dcf_IKS.json / dcf_TINNARUBR.json (prior inputs, pre-fix model)"
+      ]
+    }
+  ]
+}

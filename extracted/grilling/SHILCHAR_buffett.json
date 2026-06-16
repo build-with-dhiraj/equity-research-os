@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings and margin-of-safety to a specialty transformer maker: real moat or commodity capital-goods cyclical? Does profit convert to owner earnings; how to judge a cyclical at peak?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To determine if a specialty transformer maker has a real moat or is a commodity capital-goods cyclical, apply Buffett and Munger\u2019s principles:\n\n**1. Moat Analysis:**  \nBuffett emphasizes investing in businesses with wide, durable, and enduring moats\u2014competitive advantages that protect high returns on capital from competitors [[focus-on-durable-moats]], [[seek-businesses-with-wide-moats]], [[moats-are-key-to-long-term-success]], [[seek-enduring-moats]]. The four classic moat sources (not detailed in the retrieved notes) should be assessed: Does the transformer maker have cost advantages, network effects, customer loyalty, or regulatory barriers? If the business is easily replicable and subject to price competition, it is likely a commodity cyclical. If it has unique technology, strong customer relationships, or other barriers, it may have a real moat.\n\n**2. Owner Earnings vs. Reported Profits:**  \nBuffett advises focusing on owner earnings\u2014reported earnings plus non-cash charges minus the capital required to maintain the business\u2019s competitive position\u2014rather than just accounting profits [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]]. For a capital-goods cyclical, large capital expenditures may mean reported profits do not translate into true owner earnings. Analyze whether the transformer maker\u2019s profits convert to owner earnings after accounting for maintenance capital needs.\n\n**3. Margin of Safety and Cyclicals at Peak:**  \nBuffett stresses buying with a margin of safety: only invest when the market price is below a conservative estimate of intrinsic value [[intrinsic-value-discount-to-value]]. For cyclicals, peak earnings can overstate sustainable value. Judge the business on normalized, mid-cycle owner earnings, not peak profits, to avoid overpaying.\n\n**Summary:**  \n- If the specialty transformer maker has a durable moat (e.g., technology, customer loyalty), it may be a real moat business; if not, it is likely a commodity cyclical [[focus-on-durable-moats]], [[seek-enduring-moats]].\n- Assess whether profits convert to owner earnings by subtracting necessary maintenance capital from reported profits [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]].\n- For cyclicals, do not value the business on peak earnings; use normalized owner earnings and require a margin of safety [[intrinsic-value-discount-to-value]].\n\nIf these criteria are not met, the business is likely a commodity cyclical with no real moat.",
+  "sources": [
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4741423726081848,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4777863025665283,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.478290319442749,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4789283275604248,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48981377482414246,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "customer-love-as-moat",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4903589189052582,
+      "citation": "[[customer-love-as-moat]]",
+      "source_note": "[[charlie-munger-talks-investing-becoming-a-billionaire-the-fed-tech-crypto-and-mo]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4910953640937805,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-as-an-investment-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5015236735343933,
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "resolves": true
+    }
+  ]
+}

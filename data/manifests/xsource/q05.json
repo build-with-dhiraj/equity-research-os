@@ -1,0 +1,116 @@
+{
+  "question": "What is \"owner earnings\" and why does it differ from reported accounting earnings?",
+  "mentor": null,
+  "k": 12,
+  "answer": "\"Owner earnings\" is Warren Buffett's preferred measure of the cash a business actually produces for its owners. It is calculated as reported earnings plus depreciation, amortization, and other non-cash charges, minus the average annual capital expenditure required to maintain the business's long-term competitive position and unit volume. The crucial adjustment is subtracting only \"maintenance\" capex, not total capex, because growth capex relates to expansion rather than sustaining current operations[[owner-earnings]].\n\nOwner earnings differ from reported accounting earnings because accounting profits (such as EPS) do not necessarily reflect the actual cash that ends up in the owner's pocket. GAAP earnings can mislead in two ways: they may understate cash for businesses with depreciation that exceeds true wear-and-tear, or overstate cash for businesses where stated earnings ignore the recurring reinvestment required to maintain a durable moat[[owners-earnings-vs-accounting-earnings]]. Buffett emphasizes that \"all that EPS isn't going to necessarily materialize into actual earnings into your pocket\"[[owners-earnings-vs-accounting-earnings]].\n\nBuffett has stated, \"We believe the best measure to be owner earnings, calculated as reported earnings plus depreciation, depletion, amortization, and certain other non-cash charges...\"[[owner-earnings-matter]]. He also notes that \"owner's earnings equal net income plus depreciation plus amortization ... minus the capital expenditures\"[[subtract-capex-to-calculate-owners-earnings]].\n\nIn summary, owner earnings provide a more accurate measure of a business's economic performance and the true cash benefit to shareholders than reported accounting earnings, which can be distorted by non-cash charges and the omission of necessary capital expenditures[[owner-earnings-matter-more-than-reported-earnings]][[owner-earnings-are-key-metric]][[focus-on-intrinsic-value-not-accounting-numbers]].",
+  "sources": [
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.28014612197875977,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.20924293994903564,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4036771357059479,
+      "citation": "[[owner-earnings]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4085826277732849,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.29198187589645386,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46744441986083984,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3198017477989197,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4138968884944916,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.32656553387641907,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "book-value-growth-and-dividends-matter-most",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44678232073783875,
+      "citation": "[[book-value-growth-and-dividends-matter-most]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "subtract-capex-to-calculate-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40791982412338257,
+      "citation": "[[subtract-capex-to-calculate-owners-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "corporate-governance",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[corporate-governance]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

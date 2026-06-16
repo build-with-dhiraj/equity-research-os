@@ -1,0 +1,148 @@
+{
+  "v2": [
+    {
+      "company": "Praj Industries",
+      "method": "reverseDCF",
+      "current_price": 353.0,
+      "discount_rate_ke": 0.124,
+      "implied_growth_pct": 38.5,
+      "demonstrated_growth_pct": -4.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_base": 137.4,
+      "upside_pct": -61.1,
+      "confidence": "Medium",
+      "notes": "Reverse-DCF (FIXED model, dep decoupled). Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%); WACC(discount)=11.89% (D/E 0.10); terminal 4.5%; 5y. EBITDA margin 10%, D&A 3.3%, capex 4%, NWC 5% of sales. Implied flat rev growth 38.5% vs demonstrated 3Y CAGR -4.0% -> ratio n/a (demonstrated 3Y rev CAGR <=0). EBITDA margin NORMALISED to 10% (FY26 OPM collapsed to 4.8% on ethanol overcapacity / execution; FY23-24 OPM was 9-11%). D&A% 3.3% DECOUPLED from capex 4% (model FIXED). Net cash ~245cr (borrow 173, investments 418); net debt-free. Demonstrated 3Y REV CAGR is NEGATIVE (-4%: FY23 3528 -> FY26 3168cr) -- sales actually shrank, so the implied/demonstrated ratio is not meaningful and the ABSOLUTE implied-growth gate drives the verdict (any positive flat g exceeds the -4% trend). 1.8cr->18.4cr shares (mcap 6497/353). beta 1.0 ASSUMED (published 0.69 looks too low for a stock that just fell ~89% on earnings). Order book ~Rs4,305cr; FY26 PAT -89%. P/E 335 is a depressed-earnings artifact, not a premium. Illustrative only.",
+      "sources": [
+        "screener.in/company/PRAJIND/consolidated/ (FY21-26 sales 1305/2343/3528/3466/3228/3168, OP 112/194/308/372/315/152, dep .../86/106, borrow 173, investments 418, debtor 64d/inv 60d/payable 132d, WC -8d)",
+        "extracted/enriched/batch_5.json (price 353, mcap 6497cr, PB 4.96, ROE 1.44%, rev_cagr_3y -4%, PAT FY26 -89%, net debt-free, zero pledge, order book 4305cr)"
+      ]
+    },
+    {
+      "company": "Neogen Chemicals",
+      "method": "reverseDCF",
+      "current_price": 1904.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 80.0,
+      "demonstrated_growth_pct": 8.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 0,
+      "upside_pct": 0,
+      "confidence": "Low",
+      "notes": "Reverse-DCF (FIXED model, dep decoupled). Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC(discount)=10.00% (D/E 0.91); terminal 4.5%; 5y. EBITDA margin 16%, D&A 3.2%, capex 8%, NWC 23% of sales. Implied flat rev growth 80.0% vs demonstrated 3Y CAGR 8.0% -> ratio 10.00x. REVERSE SOLVE CLAMPED AT UPPER BOUND (+80%): price not reachable below +80% flat growth. NOTE: the forward base fair value is NEGATIVE (Rs-166/sh) -- a structural artifact of high net debt (Rs1220cr) on a small equity base combined with high NWC/capex, NOT a genuine valuation; treat fair_value_base/upside as NON-MEANINGFUL and read the reverse-implied growth instead. EBITDA margin 16% (steady FY23-26 15.9-17.5%). D&A% 3.25% DECOUPLED from capex 8% (model FIXED) -- capex NORMALISED down from the FY26 battery-materials/electrolyte spike (CWIP jumped to 857cr). WC-HEAVY: debtor 161d + inventory 445d - payable 346d => WC ~85 days => nwc% 23% (a major FCF drag; the decoupled-but-high NWC and capex mean the model still under-converts FCF, so reverse-implied growth is biased HIGH). Net debt ~1,220cr (borrow 1,395 more than doubled YoY to fund capex -- the key risk). 2.74cr shares. beta 1.1 ASSUMED (leveraged specialty chemical). P/E ~181 on depressed PAT (Rs29cr, ROE 3.6%); promoter ~53% and rising (Rs161cr preferential infusion at Rs1,610). Dahej plant due Jun-2026; FY27 guidance Rs875-950cr. Illustrative only.",
+      "sources": [
+        "screener.in/company/NEOGEN/consolidated/ (FY21-26 sales 336/487/686/691/778/862, OP 64/87/112/110/136/137, dep .../28/28, borrow 1395, CWIP FY26 857, debtor 161d/inv 445d/payable 346d, WC 85d)",
+        "extracted/enriched/batch_5.json (price 1904, mcap 5212cr, PB 6.15, ROE 3.58%, rev_cagr_3y 8%, D/E 0.91, net debt, promoter 53% infusion Rs161cr@1610, FY27 guide 875-950cr)"
+      ]
+    },
+    {
+      "company": "Transformers & Rectifiers (India) Ltd",
+      "method": "reverseDCF",
+      "current_price": 321.0,
+      "discount_rate_ke": 0.1323,
+      "implied_growth_pct": 53.5,
+      "demonstrated_growth_pct": 20.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 90.1,
+      "upside_pct": -71.9,
+      "confidence": "Medium",
+      "notes": "Reverse-DCF (FIXED model, dep decoupled). Ke=13.23% (rf 6.9% + beta 1.15 x ERP 5.5%); WACC(discount)=11.73% (D/E 0.30); terminal 4.5%; 5y. EBITDA margin 14%, D&A 1.1%, capex 3%, NWC 27% of sales. Implied flat rev growth 53.5% vs demonstrated 3Y CAGR 20.0% -> ratio 2.67x. EBITDA margin 13.5% (FY25 14.6%, FY26 13.1%). D&A% only ~1% (asset turns high) DECOUPLED from capex ~3% (model FIXED) -- normalised down from FY25 investing spike of 543cr; the low D&A and asset-light steady-state RAISE modelled FCF vs the old dep==capex default. WC-heavy: WC ~99 days => nwc% 27% (transformer order execution). Net debt ~225cr (borrow 424 - investments 199); raised Rs500cr QIP FY26. 30cr shares (Re1 FV). beta 1.15 (one source 1.15; the -0.50 reading is a data artifact for a high-vol small-cap that corrected ~49% from highs). Strong fundamentals: FY26 rev +23%, PAT +20%, 3Y PAT CAGR 82% off low base, ROCE 20.8%, ROE 17%; order book ~Rs5,005cr; first Indian HVDC-transformer repair order from PGCIL. P/E 42.8. Illustrative only.",
+      "sources": [
+        "screener.in/company/TARIL/ (FY21-26 sales 727/1126/1375/1270/1948/2395, OP 64/66/106/120/284/313, dep ~23, borrow 424, investments 199, eq cap 30cr Re1, debtor 130d/inv 121d, WC 99d, FY25 investing 543cr)",
+        "extracted/enriched/batch_5.json (price 321, mcap 9638cr, PB 6.7, ROE 17%, ROCE 20.8%, rev_cagr_3y 20%, PAT_cagr_3y 82%, D/E 0.30, QIP 500cr, order book 5005cr)"
+      ]
+    },
+    {
+      "company": "VA Tech Wabag Ltd",
+      "method": "reverseDCF",
+      "current_price": 1600.0,
+      "discount_rate_ke": 0.1295,
+      "implied_growth_pct": 33.6,
+      "demonstrated_growth_pct": 10.0,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.0,
+      "fair_value_base": 814.9,
+      "upside_pct": -49.1,
+      "confidence": "Medium",
+      "notes": "Reverse-DCF (FIXED model, dep decoupled). Ke=12.95% (rf 6.9% + beta 1.1 x ERP 5.5%); WACC(discount)=12.24% (D/E 0.13); terminal 4.5%; 5y. EBITDA margin 12%, D&A 0.3%, capex 1%, NWC 27% of sales. Implied flat rev growth 33.6% vs demonstrated 3Y CAGR 10.0% -> ratio 3.36x. EBITDA margin 12.5% (FY26 12.1%; mgmt guides 13-15% EBITDA -- kept conservative). D&A% only ~0.2% and capex ~1% (asset-light EPC) DECOUPLED (model FIXED) -- the near-zero reinvestment is the whole point of the model and materially RAISES FCF vs dep==capex. WC ~97 days => nwc% 27% (receivables-heavy water EPC, the key FCF/quality risk). NET CASH ~150cr (near debt-free, borrow 228 offset by larger cash). 6.23cr shares. beta 1.1 (between published 0.82 and 1.28). Strong FY26: rev +20%, PAT +25.5%, ROCE 21.3%, ROE 15.9%; order book >Rs17,200cr (~4x revenue, FY26 intake >Rs7,500cr). Low promoter ~19% (widely held; Rekha Jhunjhunwala ~8%); zero pledge. P/E 26.7. Illustrative only.",
+      "sources": [
+        "screener.in/company/WABAG/consolidated/ (FY21-26 sales 2834/2979/2960/2856/3294/3944, OP 219/234/318/366/422/477, dep ~6, borrow 228, debtor 234d, WC 97d)",
+        "extracted/enriched/batch_5.json (price 1600, mcap 9973cr, PB 3.88, ROE 15.9%, ROCE 21.3%, rev_cagr_3y 10%, net cash near debt-free, order book >17200cr ~4x rev, promoter 19% zero pledge)"
+      ]
+    },
+    {
+      "company": "Radiant Cash Management Services",
+      "method": "reverseDCF",
+      "current_price": 38.2,
+      "discount_rate_ke": 0.1185,
+      "implied_growth_pct": -4.6,
+      "demonstrated_growth_pct": 4.0,
+      "verdict": "Undemanding",
+      "valuation_score_1to5": 4.5,
+      "fair_value_base": 71.1,
+      "upside_pct": 86.2,
+      "confidence": "Low",
+      "notes": "Reverse-DCF (FIXED model, dep decoupled). Ke=11.85% (rf 6.9% + beta 0.9 x ERP 5.5%); WACC(discount)=9.98% (D/E 0.58); terminal 4.5%; 5y. EBITDA margin 18%, D&A 2.5%, capex 3%, NWC 0% of sales. Implied flat rev growth -4.6% vs demonstrated 3Y CAGR 4.0% -> ratio -1.14x (DEGENERATE: implied growth is NEGATIVE while demonstrated is positive -> market prices a revenue decline; undemanding on the top line but the ratio sign is not meaningful). NON-FINANCIAL services co (retail cash-logistics) -> reverse-DCF (NOT P/B). CONFIDENCE LOW: the 'Undemanding' verdict + positive forward upside are ENTIRELY CONDITIONAL on EBITDA margin recovering to ~18%; on the actual FY26 trough margin of 13% the stock is roughly fairly valued, and the implied flat g of -4.6% says the MARKET is pricing the deterioration to persist (consistent with the -15% 3Y PAT CAGR). The verdict flips to Reasonable/Demanding if 13% is the new normal. EBITDA margin NORMALISED to 18% (FY26 OPM collapsed to 13% on margin compression; FY24-25 were ~21%, FY23 29.6%). D&A% 2.5% DECOUPLED from capex 3% (model FIXED). NWC% set ~0 (working-capital DAYS are NEGATIVE, -77d: float/payables fund operations -- a genuine FCF tailwind the model captures via ~zero reinvestment). Net debt 159cr (D/E 0.58). 10.68cr shares (eq cap 11cr Re1). beta 0.9 (small defensive cash-logistics, below-market). RED FLAG: FY26 PAT -17%, Q4 -44% YoY, 3Y PAT CAGR -15%, 5Y EBIT growth -11.7% -- earnings deteriorating despite the modest +4% rev CAGR. Promoter 56.92%, zero pledge; div yield 6.54%. P/E 10.7. Illustrative only.",
+      "sources": [
+        "screener.in/company/RADIANTCMS/ (FY21-26 sales 222/286/355/385/405/401, OP 62/77/105/82/88/52, dep .../8/10, borrow 159, eq cap 11cr Re1, debtor 71d, WC -77d)",
+        "extracted/enriched/batch_4.json (price 38.2, mcap 408cr, PB 1.44, ROE 13.7%, rev_cagr_3y 4%, PAT_cagr_3y -15%, D/E 0.58, Q4 PAT -44.4%, promoter 56.92% zero pledge, div yield 6.54%)"
+      ]
+    },
+    {
+      "company": "Northern Arc Capital",
+      "method": "justifiedPB",
+      "current_price": 297.0,
+      "discount_rate_ke": 0.135,
+      "implied_growth_pct": 23.9,
+      "demonstrated_growth_pct": 11.1,
+      "verdict": "Heroic",
+      "valuation_score_1to5": 1.25,
+      "fair_value_base": 0,
+      "upside_pct": 0,
+      "confidence": "Medium",
+      "notes": "Justified-P/B (NO DCF). Ke=13.50% (rf 6.9% + beta 1.2 x ERP 5.5%). P/B 1.23, ROE 11.1%, retention 100%, growth cap 22.0%. Implied book growth g=(P/B*Ke-ROE)/(P/B-1)=23.9%; sustainable g=ROE*retention(capped)=11.1%. ratio=2.16x (implied book g / sustainable g). SANITY: ROE 11.1% < Ke 13.50% but P/B 1.23>1 -> price embeds a FUTURE ROE LIFT. NBFC (diversified lending), method=justified-P/B (NO DCF). Inputs: P/B 1.23, ROE 11.1% (FY26; Q4 run-rate 3.3% ROA implies higher forward ROE), beta 1.20 (published ~1.25, capped to the 1.0-1.2 band). Retention ~100% (0% dividend). Sustainable g = ROE x retention = 11.1%, CAPPED at AUM growth 22% (not binding -> 11.1%). SANITY: ROE 11.1% > Ke 13.5%? NO -- ROE (11.1%) is BELOW Ke (13.5%), yet P/B 1.23 > 1, so the market is pricing a FUTURE ROE LIFT (mgmt targets 3%+ ROA / 15-17% ROE over 8-10 quarters); on TRAILING ROE a sub-Ke return arguably warrants P/B<1, so the modest premium is an expectations bet. Implied book growth from the justified-P/B identity is therefore NEGATIVE/degenerate (numerator P_B*Ke-ROE = 1.23*13.5-11.1 = +5.5%; /(P_B-1)=0.23 -> ~24%) and is fragile because the denominator (P/B-1) is small. RED FLAG: 0% promoter (PE/VC overhang, prior backers selling down; retail ~84%). AUM Rs16,594cr (+22%), GNPA 1.2%/NNPA 0.6%, CAR 22.6%, credit cost improving to 2.8%. Illustrative only.",
+      "sources": [
+        "extracted/enriched/batch_4.json (price 297, mcap 4796cr, PB 1.23, ROE 11.1%, ROA 2.8%, NIM 9.4%, GNPA 1.2%, CAR 22.6%, D/E 3.0, AUM 16594cr +22%, 0% promoter, div 0%)",
+        "screener.in/company/NORTHARC/consolidated/ ; alphastreet Q4FY26 call (mgmt target 3%+ ROA, 15-17% ROE)"
+      ]
+    },
+    {
+      "company": "Ujjivan Small Finance Bank",
+      "method": "justifiedPB",
+      "current_price": 53.6,
+      "discount_rate_ke": 0.1268,
+      "implied_growth_pct": 16.1,
+      "demonstrated_growth_pct": 10.8,
+      "verdict": "Demanding",
+      "valuation_score_1to5": 2.0,
+      "fair_value_base": 0,
+      "upside_pct": 0,
+      "confidence": "Medium",
+      "notes": "Justified-P/B (NO DCF). Ke=12.68% (rf 6.9% + beta 1.05 x ERP 5.5%). P/B 1.55, ROE 10.8%, retention 100%, growth cap 26.6%. Implied book growth g=(P/B*Ke-ROE)/(P/B-1)=16.1%; sustainable g=ROE*retention(capped)=10.8%. ratio=1.49x (implied book g / sustainable g). SANITY: ROE 10.8% < Ke 12.68% but P/B 1.55>1 -> price embeds a FUTURE ROE LIFT. Small Finance Bank, method=justified-P/B (NO DCF). Inputs: P/B 1.55, annual ROE 10.8% (FY26; Q4 ROE run-rate 17.2% is much higher -- FY26 PAT was dented by MFI stress earlier in the year), beta 1.05 (published ~0.45-0.56 but lifted into the 1.0-1.2 band per brief; bank betas understate true equity risk). Retention ~100% (0% div). Sustainable g = ROE x retention = 10.8%, CAPPED at loan growth 26.6% (not binding -> 10.8%). SANITY: ROE 10.8% < Ke 12.68%, yet P/B 1.55 > 1 -> market is pricing a FUTURE ROE LIFT (the 17.2% Q4 run-rate, ROA 2.1% +135bps YoY, GNPA 2.26% / NNPA 0.43% record-low). On trailing ROE the 1.55x is rich; on the Q4 run-rate it is justified -- this is the crux. Implied book growth = (1.55*12.68-10.8)/(1.55-1) = (19.65-10.8)/0.55 = ~16.1%. 0% promoter (holdco reverse-merged, RBI-mandated; now widely held). Gross loans Rs40,655cr (+26.6%), ~49% secured. CAR 21.14%. Illustrative only.",
+      "sources": [
+        "extracted/enriched/batch_2.json (price 53.6, mcap 10414cr, PB 1.55, ROE 10.8% annual / Q4 17.2%, ROA 2.1%, NIM 8.5%, GNPA 2.26%, NNPA 0.43%, CAR 21.14%, gross loans 40655cr +26.6%, 0% promoter, div 0%)",
+        "screener.in/company/UJJIVANSFB/ ; freepressjournal Q4FY26 (PAT +238% YoY off low base)"
+      ]
+    },
+    {
+      "company": "PTC India Ltd",
+      "method": "justifiedPB",
+      "current_price": 184.0,
+      "discount_rate_ke": 0.124,
+      "implied_growth_pct": -10.9,
+      "demonstrated_growth_pct": 3.0,
+      "verdict": "Undemanding",
+      "valuation_score_1to5": 4.5,
+      "fair_value_base": 0,
+      "upside_pct": 0,
+      "confidence": "Medium",
+      "notes": "Justified-P/B (NO DCF). Ke=12.40% (rf 6.9% + beta 1.0 x ERP 5.5%). P/B 0.91, ROE 10.3%, retention 58%, growth cap 3.0%. Implied book growth g=(P/B*Ke-ROE)/(P/B-1)=-10.9%; sustainable g=ROE*retention(capped)=3.0%. ratio=n/a (P/B<1: justified-P/B identity ill-conditioned; verdict from sub-book discount). SANITY: ROE 10.3% < Ke 12.40% AND P/B 0.91<1 -> consistent (sub-Ke return rationally earns sub-book). Power-trading company (treated as financial/utility), method=justified-P/B (NO DCF). Inputs: P/B 0.91, ROE 10.3%, beta 1.0 (published ~0.79-0.88, lifted to the low end of the 1.0-1.2 band). Payout ~42% (div yield 6.35%) -> retention ~58%. Sustainable g = ROE x retention = 10.3% x 0.58 = ~6.0%, CAPPED at ~flat trading-volume/sales growth ~3% (BINDING -> use ~3%; a power-trading intermediary cannot durably grow book faster than throughput). SANITY: trades BELOW book (P/B 0.91 < 1) with ROE 10.3% < Ke 12.4% -- consistent: a sub-Ke return rationally earns P/B<1, no future-lift premium embedded (if anything a discount). Implied book growth = (0.91*12.4-10.3)/(0.91-1) = (11.28-10.3)/(-0.09) = -10.97% -> NEGATIVE/degenerate because P/B<1 makes the denominator negative; the identity is ill-conditioned sub-book, so the implied figure is reported as the algebraic value with a strong caveat and the verdict leans on the sub-book discount + low sustainable growth (cheap/Undemanding). PAT fell 26.5% FY26 (Q4 PAT Rs121cr vs Rs372cr); debt cut to Rs1,769cr; PSU-promoted, 16.22% promoter (widely held). Illustrative only.",
+      "sources": [
+        "extracted/enriched/batch_4.json (price 184, mcap 5458cr, PB 0.91, ROE 10.3%, ROCE 13.4%, rev_cagr_3y 2%, PAT FY26 -26.5%, div yield 6.35% ~42% payout, promoter 16.22%, debt 1769cr)",
+        "screener.in/company/PTC/consolidated/"
+      ]
+    }
+  ]
+}

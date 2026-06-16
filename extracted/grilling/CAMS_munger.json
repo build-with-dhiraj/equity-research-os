@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what could erode the moat of a duopoly mutual-fund registrar/transfer-agent, and what would make it a bad 10-year hold?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To analyze what could erode the moat of a duopoly mutual-fund registrar/transfer-agent and make it a bad 10-year hold, we apply inversion, circle-of-competence, and limits-of-moats:\n\n1. **Limits of Moats and Competitive Erosion:** A strong market position or 'moat' does not guarantee lasting investment success if the underlying business remains highly competitive or vulnerable. Even with a duopoly, if the business is fundamentally competitive or subject to disruption, the moat can erode. For example, technological changes, regulatory shifts, or new entrants could undermine the duopoly's advantage. If the competitive advantage is less durable than initially assessed, it is a signal to sell [[do-not-be-charmed-by-moats-alone]], [[sell-when-competitive-advantage-erodes]].\n\n2. **Scale and Self-Reinforcing Moats:** While scale can create self-reinforcing moats, these advantages are only sustainable if the business continues to leverage economies of scale, brand, and distribution effectively. If these advantages weaken\u2014such as through loss of scale, regulatory intervention, or commoditization\u2014the moat can be breached [[scale-creates-self-reinforcing-moats]], [[advantages-of-scale-and-moats]].\n\n3. **Circle of Competence:** Investing outside your circle of competence increases risk. If you do not fully understand the mutual-fund registrar/transfer-agent business, you should not invest, regardless of its apparent moat. Complexity or lack of transparency in the business model can make it a bad 10-year hold [[circle-of-competence-and-simplicity]], [[respect-the-boundaries-of-your-competence]].\n\n4. **Inversion\u2014What Makes It a Bad Hold:** Inverting the question, a bad 10-year hold would be a business where:\n   - The competitive advantage is eroding or vulnerable to disruption.\n   - The moat is illusory or temporary, and the business is fundamentally competitive.\n   - You do not understand the business well enough to assess its risks and durability.\n   - You rely on external opinions or projections rather than your own judgment [[do-not-outsource-your-investment-judgment]], [[beware-of-believing-your-own-projections]].\n\n**Summary:** The moat of a duopoly mutual-fund registrar/transfer-agent could be eroded by increased competition, regulatory changes, technological disruption, or loss of scale advantages. It would be a bad 10-year hold if its competitive advantage is not durable, if you do not understand the business, or if you rely on external judgments and projections rather than your own careful assessment [[do-not-be-charmed-by-moats-alone]], [[sell-when-competitive-advantage-erodes]], [[circle-of-competence-and-simplicity]], [[respect-the-boundaries-of-your-competence]], [[do-not-outsource-your-investment-judgment]], [[beware-of-believing-your-own-projections]].",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38520365953445435,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4059726297855377,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4181636869907379,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-outsource-your-investment-judgment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.42713385820388794,
+      "citation": "[[do-not-outsource-your-investment-judgment]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43174877762794495,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4333941340446472,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "respect-the-boundaries-of-your-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[respect-the-boundaries-of-your-competence]]",
+      "source_note": "[[charlie-munger-the-airline-captain-s-1-2m-lesson-in-overconfidence]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-of-believing-your-own-projections",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4435276985168457,
+      "citation": "[[beware-of-believing-your-own-projections]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45035696029663086,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-on-banks-and-derivatives",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-on-banks-and-derivatives#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

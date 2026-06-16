@@ -1,0 +1,98 @@
+{
+  "question": "Munger: how do I assess whether a loss-making capital-intensive hardware company with a turnaround thesis deserves to be in my circle of competence, and what are the inversion tests I should run before buying it?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To assess whether a loss-making, capital-intensive hardware company with a turnaround thesis deserves to be in your circle of competence, Charlie Munger would advise you to:\n\n1. **Determine if it is truly within your circle of competence.** This means honestly admitting what you do and do not understand. If you cannot deeply understand the business, its industry, and its turnaround prospects, you should walk away. Munger emphasizes: \"Admit what you don\u2019t know and don\u2019t play games outside your circle of competence\"[[circle-of-competence-and-humility]]. Only invest in opportunities you deeply understand and that offer a margin of safety; otherwise, walk away[[circle-of-competence-and-margin-of-safety]].\n\n2. **Apply inversion as your primary test.** Begin your analysis by asking how the investment could fail, not how it could succeed. Actively seek to disconfirm your thesis and look for reasons to walk away. Munger\u2019s philosophy is: \"Invert. Always invert. Instead of asking how can I win? He asked how can I lose and how do I avoid that?... He started with disconformation\"[[invert-and-seek-failure-first]]. Inversion reveals hidden risks that forward reasoning overlooks[[invert-to-identify-risks]].\n\n3. **Run inversion tests before buying:**  \n   - Ask: What are the most likely ways this turnaround could fail?  \n   - What are the hidden risks, especially given the company\u2019s capital intensity and history of losses?  \n   - What would make you regret this investment a few years later?[[use-inversion-to-avoid-adverse-outcomes]]  \n   - If you cannot find a compelling reason to walk away after this process, only then consider moving forward[[invert-and-seek-failure-first]].\n\n4. **Evaluate both qualitative and quantitative factors.** Assess the company\u2019s competitive position, management quality, financial strength, and business model\u2014not just its numbers[[evaluate-multiple-business-factors]][[evaluate-business-quality-and-moat]][[evaluate-business-qualitatively-and-quantitatively]][[consider-qualitative-factors]].\n\nIn summary: Only consider the investment if you can honestly say it is within your circle of competence, and you have actively tried (and failed) to disprove the turnaround thesis using inversion. If you cannot do both, Munger would advise you to walk away[[circle-of-competence-and-margin-of-safety]][[invert-and-seek-failure-first]].",
+  "sources": [
+    {
+      "slug": "invert-and-seek-failure-first",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48451635241508484,
+      "citation": "[[invert-and-seek-failure-first]]",
+      "source_note": "[[charlie-munger-the-400-000-000-mistake-he-bragged-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-to-identify-risks",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-to-identify-risks]]",
+      "source_note": "[[charlie-munger-s-rational-lens-for-making-better-financial-decisions]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5103089213371277,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5214610695838928,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-humility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5698995590209961,
+      "citation": "[[circle-of-competence-and-humility]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-multiple-business-factors",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5225794911384583,
+      "citation": "[[evaluate-multiple-business-factors]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-business-quality-and-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5232517123222351,
+      "citation": "[[evaluate-business-quality-and-moat]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-business-qualitatively-and-quantitatively",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5259597897529602,
+      "citation": "[[evaluate-business-qualitatively-and-quantitatively]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "consider-qualitative-factors",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5261651277542114,
+      "citation": "[[consider-qualitative-factors]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "test-small-keep-income-when-entrepreneuring",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5295582413673401,
+      "citation": "[[test-small-keep-income-when-entrepreneuring]]",
+      "source_note": "[[charlie-munger-if-i-were-starting-from-zero-this-would-be-my-plan-to-get-rich]]",
+      "resolves": true
+    }
+  ]
+}

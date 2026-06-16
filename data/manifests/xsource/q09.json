@@ -1,0 +1,116 @@
+{
+  "question": "Should an investor treat market volatility (Mr. Market) as risk or as opportunity, and why?",
+  "mentor": null,
+  "k": 12,
+  "answer": "An investor should treat market volatility (Mr. Market) as an opportunity, not as risk. Both Warren Buffett and Charlie Munger emphasize that volatility in market prices does not equate to investment risk; instead, true risk is the possibility of permanent capital loss or not understanding what you are doing [[volatility-is-not-risk]] [[volatility-is-not-risk]] [[risk-is-not-knowing-what-you-are-doing]].\n\nBuffett advises that investors should view Mr. Market as a servant offering opportunities, not as a guide to follow emotionally [[mr-market-is-your-servant-not-your-guide]] [[insulate-from-market-emotions-and-use-volatility]]. Munger further explains that \"volatility is a huge Plus to the real investor... you should as an investor you love volatility... because it means more things you're going to get mispriced\" [[volatility-creates-opportunity-not-risk]].\n\nBoth stress that investment decisions should be based on the underlying business risk, not on the volatility of its stock price [[business-risk-over-market-risk]] [[focus-on-business-risk-not-market-volatility]]. Therefore, disciplined investors should insulate themselves from market emotions and use volatility as an opportunity to buy when prices are favorable relative to intrinsic value [[insulate-from-market-emotions-and-use-volatility]].",
+  "sources": [
+    {
+      "slug": "mr-market-is-your-servant-not-your-guide",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4432094097137451,
+      "citation": "[[mr-market-is-your-servant-not-your-guide]]",
+      "source_note": "[[9-what-is-the-stock-market]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-is-opportunity-not-risk",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.27867141366004944,
+      "citation": "[[volatility-is-opportunity-not-risk]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-creates-opportunity-not-risk",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3400218188762665,
+      "citation": "[[volatility-creates-opportunity-not-risk]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-is-not-risk",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3946407735347748,
+      "citation": "[[volatility-is-not-risk]]",
+      "source_note": "[[charlie-munger-how-he-turned-1-000-into-billions]]",
+      "resolves": true
+    },
+    {
+      "slug": "insulate-from-market-emotions-and-use-volatility",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4303268492221832,
+      "citation": "[[insulate-from-market-emotions-and-use-volatility]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-not-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4080759286880493,
+      "citation": "[[volatility-not-risk]]",
+      "source_note": "[[2007-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "business-risk-over-market-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43343469500541687,
+      "citation": "[[business-risk-over-market-risk]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-business-risk-not-market-volatility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.41633784770965576,
+      "citation": "[[focus-on-business-risk-not-market-volatility]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "business-risk-over-market-risk",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.42067039012908936,
+      "citation": "[[business-risk-over-market-risk]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "volatility-is-not-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4241454303264618,
+      "citation": "[[volatility-is-not-risk]]",
+      "source_note": "[[berkshire-cnbc-meeting-2006]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-market-swings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5012918710708618,
+      "citation": "[[focus-on-operating-earnings-not-market-swings]]",
+      "source_note": "[[berkshire-letter-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "risk-is-not-knowing-what-you-are-doing",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[risk-is-not-knowing-what-you-are-doing]]",
+      "source_note": "[[warren-buffett-s-cash-pile-reaches-record-325-billion]]",
+      "resolves": true
+    }
+  ]
+}

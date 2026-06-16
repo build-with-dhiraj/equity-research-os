@@ -1,0 +1,116 @@
+{
+  "question": "How do patience and very long holding periods drive the compounding machine?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Patience and very long holding periods are essential to driving the compounding machine because compounding works best when returns are allowed to accumulate over decades without interruption. Both Charlie Munger and Warren Buffett emphasize that the greatest investment returns come from patiently holding quality assets for very long periods, allowing the geometric growth of compounding to take effect [[patience-compounds-over-decades]].\n\nMunger states, \"The big money isn\u2019t in the buying or the selling. It\u2019s in the waiting,\" highlighting that wealth is built not through frequent trading but through the discipline to hold and let compounding do its work [[compounding-requires-patience-and-consistency]] [[patience-compounds-over-decades]] [[patience-and-rationality-win]]. He further notes that compounding punishes unnecessary activity and rewards patience, and that the first principle is never to interrupt compounding unnecessarily [[compounding]] [[compounding-requires-patience]].\n\nBuffett echoes this by advising investors to buy and hold for decades, even suggesting holding investments for their grandchildren for 20 or 30 years to do well [[prefer-low-cost-index-funds-for-most-investors]]. He also stresses that only those prepared to hold through significant declines, both financially and psychologically, should buy stocks, reinforcing the need for endurance over long periods [[invest-with-psychological-and-financial-endurance]].\n\nThe mathematics of compounding mean that small advantages in rate or duration produce enormous differences in outcome, and the \"long runway\" is critical\u2014\"if you get a long enough Runway you know it just keeps compounding\" [[power-of-compounding-over-time]] [[compounding]]. Thus, patience and long holding periods allow the compounding engine to work uninterrupted, turning time into an investor\u2019s greatest ally. Impulsive action, frequent trading, or selling too soon interrupts this process and destroys potential wealth [[compounding]] [[patience-as-edge]].",
+  "sources": [
+    {
+      "slug": "prefer-low-cost-index-funds-for-most-investors",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[prefer-low-cost-index-funds-for-most-investors]]",
+      "source_note": "[[warren-buffett-on-the-future-of-ai-self-driving-cars-mankind-may-5-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience-and-consistency",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46428734064102173,
+      "citation": "[[compounding-requires-patience-and-consistency]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-with-psychological-and-financial-endurance",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[invest-with-psychological-and-financial-endurance]]",
+      "source_note": "[[2020-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-greg-ab]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5208460688591003,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6451477408409119,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5398674607276917,
+      "citation": "[[compounding-requires-patience]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "few-big-decisions-matter-most",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[few-big-decisions-matter-most]]",
+      "source_note": "[[charlie-munger-on-mistakes-to-avoid-in-life-daily-journal-2019-c-c-m-ep-34]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-compounds-over-decades",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5639005899429321,
+      "citation": "[[patience-compounds-over-decades]]",
+      "source_note": "[[think-like-the-rich-charlie-munger-s-psychology]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-incentives-to-avoid-perverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[align-incentives-to-avoid-perverse-outcomes]]",
+      "source_note": "[[charlie-munger-s-misjudgment-1-incentive-caused-bias]]",
+      "resolves": true
+    },
+    {
+      "slug": "power-of-compounding-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5730015635490417,
+      "citation": "[[power-of-compounding-over-time]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-productivity-growth",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[focus-on-productivity-growth]]",
+      "source_note": "[[how-the-economic-machine-works-by-ray-dalio]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-as-edge",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.611793041229248,
+      "citation": "[[patience-as-edge]]",
+      "source_note": "[[charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid]]",
+      "resolves": true
+    }
+  ]
+}

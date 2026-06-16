@@ -1,0 +1,81 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Wachovia"
+members: ["[[1995-berkshire-hathaway-annual-meeting-full-version]]", "[[1995-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]", "[[2009-berkshire-hathaway-annual-meeting-full-version]]", "[[2009-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2013-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2016-berkshire-hathaway-annual-meeting-full-version]]", "[[2016-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[23-calculate-yield-to-call-and-how-to-buy-preferred-stock]]", "[[berkshire-cnbc-meeting-2013]]", "[[berkshire-hathaway-annual-meeting-2019-interview-with-warren-buffett]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]", "[[warren-buffet-u-s-business-regulation-march-13-2007]]", "[[warren-buffett-america-has-never-been-greater-february-26-2016]]", "[[warren-buffett-henry-paulson-on-the-brink-february-9-2010]]", "[[warren-buffett-i-didn-t-pull-the-trigger-on-amazon-may-2-2019]]", "[[warren-buffett-lecture-georgetown-university-september-19-2013]]", "[[acknowledge-mistakes-and-learn]]", "[[adapt-to-changing-circumstances-and-competitive-dynamics]]", "[[adapt-to-changing-circumstances]]", "[[align-directors-with-shareholders]]", "[[analyze-yield-to-call-not-just-coupon]]", "[[assess-company-financial-health-before-buying]]", "[[avoid-dilution-by-valuing-what-you-give-vs-get]]", "[[avoid-false-precision]]", "[[avoid-false-precision-in-analysis]]", "[[ignore-macro-forecasts]]", "[[avoid-short-term-earnings-focus]]", "[[beware-dilution-from-bad-deals]]", "[[beware-managers-who-view-shares-as-free-money]]", "[[beware-of-believing-your-own-projections]]", "[[beware-of-dilution-from-overpaying]]", "[[board-should-focus-on-long-term-success]]", "[[business-savvy-and-shareholder-orientation]]", "[[capital-cost-awareness-in-management]]", "[[charge-cost-of-capital]]", "[[value-received-equals-value-given]]", "[[do-not-outsource-your-investment-judgment]]", "[[embrace-market-volatility-as-opportunity]]", "[[focus-on-deal-terms-not-macroeconomic-predictions]]", "[[focus-on-economic-reality-not-accounting-treatment]]", "[[focus-on-intrinsic-value-not-metrics]]", "[[focus-on-long-term-business-value]]", "[[focus-on-long-term-value-not-market-forecasts]]", "[[focus-on-obvious-value]]", "[[focus-on-operating-earnings-not-accounting-noise]]", "[[form-of-consideration-is-secondary-to-economic-value]]", "[[form-of-currency-does-not-matter]]", "[[form-of-currency-should-match-seller-needs-but-value-must-be-equal]]", "[[invest-in-businesses-not-stocks]]", "[[invest-in-high-quality-companies-for-the-long-term]]", "[[invest-with-sound-framework]]", "[[invest-within-your-competence-and-avoid-piggybacking]]", "[[market-cycles-are-driven-by-human-nature]]", "[[opportunities-arise-with-right-philosophy]]", "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]", "[[prefer-cumulative-preferred-stock]]", "[[recognize-limits-of-economic-forecasting]]", "[[recognize-your-limits-and-seek-expertise]]", "[[seek-businesses-with-durable-competitive-advantages]]", "[[seek-opportunities-that-shout-value]]", "[[stay-within-your-circle-of-competence]]", "[[superior-management-matters-more-in-complex-businesses]]", "[[value-received-over-form-of-payment]]"]
+---
+
+# Wachovia
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[1995-berkshire-hathaway-annual-meeting-full-version]]
+- [[1995-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]
+- [[2009-berkshire-hathaway-annual-meeting-full-version]]
+- [[2009-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2013-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2016-berkshire-hathaway-annual-meeting-full-version]]
+- [[2016-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[23-calculate-yield-to-call-and-how-to-buy-preferred-stock]]
+- [[berkshire-cnbc-meeting-2013]]
+- [[berkshire-hathaway-annual-meeting-2019-interview-with-warren-buffett]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]
+- [[warren-buffet-u-s-business-regulation-march-13-2007]]
+- [[warren-buffett-america-has-never-been-greater-february-26-2016]]
+- [[warren-buffett-henry-paulson-on-the-brink-february-9-2010]]
+- [[warren-buffett-i-didn-t-pull-the-trigger-on-amazon-may-2-2019]]
+- [[warren-buffett-lecture-georgetown-university-september-19-2013]]
+
+## Principles distilled from these case-studies
+
+- [[acknowledge-mistakes-and-learn]]
+- [[adapt-to-changing-circumstances-and-competitive-dynamics]]
+- [[adapt-to-changing-circumstances]]
+- [[align-directors-with-shareholders]]
+- [[analyze-yield-to-call-not-just-coupon]]
+- [[assess-company-financial-health-before-buying]]
+- [[avoid-dilution-by-valuing-what-you-give-vs-get]]
+- [[avoid-false-precision]]
+- [[avoid-false-precision-in-analysis]]
+- [[ignore-macro-forecasts]]
+- [[avoid-short-term-earnings-focus]]
+- [[beware-dilution-from-bad-deals]]
+- [[beware-managers-who-view-shares-as-free-money]]
+- [[beware-of-believing-your-own-projections]]
+- [[beware-of-dilution-from-overpaying]]
+- [[board-should-focus-on-long-term-success]]
+- [[business-savvy-and-shareholder-orientation]]
+- [[capital-cost-awareness-in-management]]
+- [[charge-cost-of-capital]]
+- [[value-received-equals-value-given]]
+- [[do-not-outsource-your-investment-judgment]]
+- [[embrace-market-volatility-as-opportunity]]
+- [[focus-on-deal-terms-not-macroeconomic-predictions]]
+- [[focus-on-economic-reality-not-accounting-treatment]]
+- [[focus-on-intrinsic-value-not-metrics]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-long-term-value-not-market-forecasts]]
+- [[focus-on-obvious-value]]
+- [[focus-on-operating-earnings-not-accounting-noise]]
+- [[form-of-consideration-is-secondary-to-economic-value]]
+- [[form-of-currency-does-not-matter]]
+- [[form-of-currency-should-match-seller-needs-but-value-must-be-equal]]
+- [[invest-in-businesses-not-stocks]]
+- [[invest-in-high-quality-companies-for-the-long-term]]
+- [[invest-with-sound-framework]]
+- [[invest-within-your-competence-and-avoid-piggybacking]]
+- [[market-cycles-are-driven-by-human-nature]]
+- [[opportunities-arise-with-right-philosophy]]
+- [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+- [[prefer-cumulative-preferred-stock]]
+- [[recognize-limits-of-economic-forecasting]]
+- [[recognize-your-limits-and-seek-expertise]]
+- [[seek-businesses-with-durable-competitive-advantages]]
+- [[seek-opportunities-that-shout-value]]
+- [[stay-within-your-circle-of-competence]]
+- [[superior-management-matters-more-in-complex-businesses]]
+- [[value-received-over-form-of-payment]]

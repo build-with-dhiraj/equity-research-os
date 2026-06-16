@@ -1,0 +1,116 @@
+{
+  "question": "How do Munger and Buffett weigh opportunity cost in capital allocation?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Munger and Buffett treat opportunity cost as the *master filter* for all capital allocation decisions. They believe a prospective investment is only worth making if it clearly beats the best alternative already available. Munger has repeatedly emphasized that investors should \"always compare potential investments to your best available alternative,\" letting opportunity cost\u2014not enthusiasm\u2014govern decisions. This discipline means acting aggressively only when a truly outstanding opportunity appears, rather than spreading capital thinly across many ideas [[opportunity-cost-as-the-master-capital-allocation-filter-djco]].\n\nBuffett operationalizes this by charging a cost of capital against every deployment, ensuring that retained earnings and new purchases must clear the hurdle set by alternatives, not just be \"positive\" investments [[opportunity-cost-as-the-master-capital-allocation-filter-djco]]. He also holds large cash positions when he cannot find investments that meet his high standards, viewing cash as an asset that provides flexibility and a competitive advantage. The relevant comparison is always \"this deal versus the single best thing we could otherwise own,\" not just \"this deal versus cash\" [[opportunity-cost-new-investment-versus-cash-or-holding]].\n\nMunger calls opportunity cost the central mental model for decision-making, stating, \"Most people don't pay enough attention to opportunity costs... opportunity cost of course is crucial\" [[opportunity-cost-central]]. He also describes it as a \"superpower\" for getting the right answer in investing [[opportunity-cost-as-investment-filter]].\n\nIn summary, both rigorously apply opportunity cost by comparing every new investment to their best current alternative\u2014including holding cash\u2014and only act when the new opportunity is clearly superior. This approach is what allows them to be patient, reject most opportunities, and concentrate capital in their highest-conviction ideas [[opportunity-cost-as-the-master-capital-allocation-filter-djco]] [[opportunity-cost-new-investment-versus-cash-or-holding]] [[opportunity-cost-central]] [[opportunity-cost-as-investment-filter]] [[opportunity-cost]].",
+  "sources": [
+    {
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.20615743100643158,
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.1888434737920761,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-central",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47970327734947205,
+      "citation": "[[opportunity-cost-central]]",
+      "source_note": "[[timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.34963101148605347,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-investment-filter",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[opportunity-cost-as-investment-filter]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "concentration-beats-diversification-for-the-knowledgeable-investor",
+      "anchor": "ts-1",
+      "mentor": null,
+      "score": 0.4095313549041748,
+      "citation": "[[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.41321098804473877,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4257022440433502,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-and-disciplined-capital-allocation-compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[insurance-float-and-disciplined-capital-allocation-compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "2000-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": 0.43357452750205994,
+      "citation": "[[2000-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-capital-allocation-over-operations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43457165360450745,
+      "citation": "[[focus-on-capital-allocation-over-operations]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc]]",
+      "resolves": true
+    }
+  ]
+}

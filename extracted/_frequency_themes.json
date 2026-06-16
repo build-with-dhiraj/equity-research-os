@@ -1,0 +1,441 @@
+{
+  "themes": [
+    {
+      "theme": "Financial Infrastructure & Lenders (RTAs, cash logistics, NBFCs, banks, power-trading)",
+      "num_picks": 7,
+      "num_authors": 3,
+      "stocks": [
+        "MSTC Limited",
+        "Ujjivan Small Finance Bank",
+        "PTC India Ltd",
+        "International Gemmological Institute (IGI)",
+        "Radiant Cash Management Services",
+        "Northern Arc Capital",
+        "Computer Age Management Services (CAMS)"
+      ],
+      "authors": [
+        "Gaurav Tambade",
+        "Karan Shah",
+        "Vaibhav Tambade"
+      ]
+    },
+    {
+      "theme": "Power, Grid & Transformers",
+      "num_picks": 6,
+      "num_authors": 3,
+      "stocks": [
+        "Quality Power Electrical Equipments",
+        "DEE Development Engineers",
+        "Schneider Electric Infrastructure",
+        "Shilchar Technologies Ltd",
+        "Transformers & Rectifiers (India) Ltd",
+        "Atlanta Electricals Ltd"
+      ],
+      "authors": [
+        "Karan Shah",
+        "The Megatrend Investor",
+        "Vaibhav Tambade"
+      ]
+    },
+    {
+      "theme": "Recycling & Circular Economy",
+      "num_picks": 6,
+      "num_authors": 3,
+      "stocks": [
+        "Tinna Rubber and Infrastructure Ltd",
+        "Ganesha Ecosphere",
+        "Jain Resource Recycling",
+        "Rain Industries",
+        "Gravita India Ltd",
+        "Pondy Oxides & Chemicals Ltd"
+      ],
+      "authors": [
+        "Gaurav Tambade",
+        "Karan Shah",
+        "The Megatrend Investor"
+      ]
+    },
+    {
+      "theme": "Energy-Transition Materials / EV & BESS / Battery Chemicals",
+      "num_picks": 5,
+      "num_authors": 2,
+      "stocks": [
+        "Exicom Tele-Systems",
+        "Hindustan Copper",
+        "Bhagyanagar India Limited",
+        "Himadri Speciality Chemical Ltd",
+        "Neogen Chemicals Ltd"
+      ],
+      "authors": [
+        "Karan Shah",
+        "The Megatrend Investor"
+      ]
+    },
+    {
+      "theme": "Specialty Manufacturing & Capital Goods",
+      "num_picks": 4,
+      "num_authors": 2,
+      "stocks": [
+        "Ajax Engineering",
+        "Macpower CNC",
+        "Garware Hi-Tech Films",
+        "JTL Industries"
+      ],
+      "authors": [
+        "Gaurav Tambade",
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "AI Data Centers & Compute",
+      "num_picks": 3,
+      "num_authors": 2,
+      "stocks": [
+        "Anant Raj Limited",
+        "E2E Networks Limited",
+        "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)"
+      ],
+      "authors": [
+        "Dhruva",
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "Healthcare (distribution & health-IT)",
+      "num_picks": 2,
+      "num_authors": 3,
+      "stocks": [
+        "Entero Healthcare Solutions",
+        "Inventurus Knowledge Solutions (IKS Health)"
+      ],
+      "authors": [
+        "Dhruva",
+        "Karan Shah",
+        "Vaibhav Tambade"
+      ]
+    },
+    {
+      "theme": "Consumer / D2C / Brands",
+      "num_picks": 2,
+      "num_authors": 2,
+      "stocks": [
+        "Pearl Global Industries",
+        "Wakefit Innovations Limited"
+      ],
+      "authors": [
+        "Dhruva",
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "Logistics & Mobility",
+      "num_picks": 2,
+      "num_authors": 2,
+      "stocks": [
+        "TVS Supply Chain Solutions",
+        "ECOS (India) Mobility & Hospitality"
+      ],
+      "authors": [
+        "Karan Shah",
+        "Vaibhav Tambade"
+      ]
+    },
+    {
+      "theme": "Renewable Energy (solar/EPC)",
+      "num_picks": 2,
+      "num_authors": 2,
+      "stocks": [
+        "Waaree Renewable Technologies",
+        "Praj Industries"
+      ],
+      "authors": [
+        "Karan Shah",
+        "Vaibhav Tambade"
+      ]
+    },
+    {
+      "theme": "Defence & Precision Engineering",
+      "num_picks": 2,
+      "num_authors": 1,
+      "stocks": [
+        "Paras Defence and Space Technologies",
+        "MTAR Technologies"
+      ],
+      "authors": [
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "Agrochemicals",
+      "num_picks": 1,
+      "num_authors": 1,
+      "stocks": [
+        "Sharda Cropchem"
+      ],
+      "authors": [
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "Auto / Industrial Components",
+      "num_picks": 1,
+      "num_authors": 1,
+      "stocks": [
+        "Rolex Rings"
+      ],
+      "authors": [
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "IT Services",
+      "num_picks": 1,
+      "num_authors": 1,
+      "stocks": [
+        "Birlasoft"
+      ],
+      "authors": [
+        "Karan Shah"
+      ]
+    },
+    {
+      "theme": "Water Infrastructure",
+      "num_picks": 1,
+      "num_authors": 1,
+      "stocks": [
+        "VA Tech Wabag Ltd"
+      ],
+      "authors": [
+        "The Megatrend Investor"
+      ]
+    }
+  ],
+  "per_stock": [
+    {
+      "company": "MSTC Limited",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Tinna Rubber and Infrastructure Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 5
+    },
+    {
+      "company": "Ajax Engineering",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Macpower CNC",
+      "authors_recommending": 1,
+      "corpus_mentions": 0
+    },
+    {
+      "company": "Exicom Tele-Systems",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Quality Power Electrical Equipments",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Waaree Renewable Technologies",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Ganesha Ecosphere",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Jain Resource Recycling",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Paras Defence and Space Technologies",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "DEE Development Engineers",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Schneider Electric Infrastructure",
+      "authors_recommending": 1,
+      "corpus_mentions": 3
+    },
+    {
+      "company": "TVS Supply Chain Solutions",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Garware Hi-Tech Films",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Sharda Cropchem",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Ujjivan Small Finance Bank",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "JTL Industries",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "MTAR Technologies",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Entero Healthcare Solutions",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Hindustan Copper",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Rain Industries",
+      "authors_recommending": 1,
+      "corpus_mentions": 3
+    },
+    {
+      "company": "Rolex Rings",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Birlasoft",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Pearl Global Industries",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Anant Raj Limited",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Bhagyanagar India Limited",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "PTC India Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "International Gemmological Institute (IGI)",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Shilchar Technologies Ltd",
+      "authors_recommending": 2,
+      "corpus_mentions": 3
+    },
+    {
+      "company": "Radiant Cash Management Services",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Northern Arc Capital",
+      "authors_recommending": 1,
+      "corpus_mentions": 3
+    },
+    {
+      "company": "Computer Age Management Services (CAMS)",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "authors_recommending": 2,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Praj Industries",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Himadri Speciality Chemical Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Neogen Chemicals Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 2
+    },
+    {
+      "company": "Transformers & Rectifiers (India) Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Atlanta Electricals Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Gravita India Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 4
+    },
+    {
+      "company": "Pondy Oxides & Chemicals Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "VA Tech Wabag Ltd",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "E2E Networks Limited",
+      "authors_recommending": 1,
+      "corpus_mentions": 3
+    },
+    {
+      "company": "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "Wakefit Innovations Limited",
+      "authors_recommending": 1,
+      "corpus_mentions": 1
+    },
+    {
+      "company": "ECOS (India) Mobility & Hospitality",
+      "authors_recommending": 1,
+      "corpus_mentions": 0
+    }
+  ],
+  "corpus_size": 76
+}

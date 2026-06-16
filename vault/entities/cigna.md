@@ -1,0 +1,24 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Cigna"
+members: ["[[2012-berkshire-hathaway-annual-meeting-full-version]]", "[[2012-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2012-berkshire-hathaway-an]]", "[[avoid-false-precision-in-risk-models]]", "[[buybacks-only-when-significantly-undervalued]]", "[[ceo-must-be-chief-risk-officer]]", "[[conservative-reserving-in-insurance]]", "[[reserve-conservatively-for-worst-case]]"]
+---
+
+# Cigna
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2012-berkshire-hathaway-annual-meeting-full-version]]
+- [[2012-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2012-berkshire-hathaway-an]]
+
+## Principles distilled from these case-studies
+
+- [[avoid-false-precision-in-risk-models]]
+- [[buybacks-only-when-significantly-undervalued]]
+- [[ceo-must-be-chief-risk-officer]]
+- [[conservative-reserving-in-insurance]]
+- [[reserve-conservatively-for-worst-case]]

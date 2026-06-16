@@ -1,0 +1,98 @@
+{
+  "question": "Is a defence RF/microwave subsystem supplier with lumpy government orders and no pricing power a good long-term holding? What mental models apply to government-dependent defence suppliers?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A defence RF/microwave subsystem supplier with lumpy government orders and no pricing power is unlikely to be a good long-term holding according to Munger and Buffett\u2019s investing principles. They emphasize seeking businesses with durable competitive advantages, where quality, reliability, and customer dependence make it irrational for customers to switch suppliers [[seek-businesses-with-durable-competitive-advantages]]. A company with no pricing power and lumpy (unpredictable) government orders likely lacks such an advantage and is vulnerable to competitive and political risks.\n\nFurthermore, Munger warns that a strong market position or \u201cmoat\u201d is not enough if the underlying business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]]. If a company\u2019s competitive advantage is weak or eroding, it is a signal to sell rather than hold [[sell-when-competitive-advantage-erodes]].\n\nFor government-dependent defence suppliers, the following mental models apply:\n- Always account for political risk, as government actions can significantly impact business outcomes [[account-for-political-risk-in-foreign-investments]].\n- Extraordinary profitability or favorable conditions in such sectors are unlikely to persist indefinitely [[recognize-unsustainable-conditions]].\n- Use filters to exclude investments that do not meet high standards for quality and durability [[use-filters-to-narrow-opportunities]].\n\nIn summary, a business with lumpy government orders and no pricing power does not fit the criteria for a quality long-term holding, and investors should be cautious and apply strict filters to such opportunities [[seek-businesses-with-durable-competitive-advantages]] [[do-not-be-charmed-by-moats-alone]] [[sell-when-competitive-advantage-erodes]] [[use-filters-to-narrow-opportunities]].",
+  "sources": [
+    {
+      "slug": "hold-quality-assets-during-crisis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6195681691169739,
+      "citation": "[[hold-quality-assets-during-crisis]]",
+      "source_note": "[[why-every-war-makes-smart-investors-rich-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "keep-promises-to-acquired-owners",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6273669600486755,
+      "citation": "[[keep-promises-to-acquired-owners]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "reserve-conservatively-for-worst-case",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.638561487197876,
+      "citation": "[[reserve-conservatively-for-worst-case]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2012-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6444103717803955,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6533846855163574,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.660761833190918,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "account-for-political-risk-in-foreign-investments",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6626297831535339,
+      "citation": "[[account-for-political-risk-in-foreign-investments]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-victimhood",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[temperament-over-victimhood]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-unsustainable-conditions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6632100343704224,
+      "citation": "[[recognize-unsustainable-conditions]]",
+      "source_note": "[[charlie-munger-i-don-t-think-this-is-a-time-to-swing-for-the-fences-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-filters-to-narrow-opportunities",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[use-filters-to-narrow-opportunities]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-4]]",
+      "resolves": true
+    }
+  ]
+}

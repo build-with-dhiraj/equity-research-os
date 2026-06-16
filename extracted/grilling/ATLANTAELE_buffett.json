@@ -1,0 +1,98 @@
+{
+  "question": "quality of earnings and margin of safety for a recently listed manufacturer with limited track record",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "For a recently listed manufacturer with a limited track record, assessing the quality of earnings and establishing a margin of safety is particularly challenging due to higher uncertainty. Warren Buffett emphasizes that you should only invest in businesses you understand well enough to estimate future cash flows with confidence. When uncertainty is higher\u2014as with a new manufacturer\u2014a larger margin of safety is required[[circle-of-competence-and-margin-of-safety]]. The margin of safety exists when the market price is significantly below a conservatively estimated intrinsic value[[intrinsic-value-discount-to-value]].\n\nBuffett also stresses the importance of insisting on a margin of safety by purchasing securities at prices well below their calculated value, especially when earnings are difficult to predict[[maintain-margin-of-safety]]. In such cases, comparing the company's book value per share to its market price can provide a basic margin of safety, as long as earnings remain positive[[use-margin-of-safety-by-comparing-book-value-and-market-price]].\n\nGiven the limited track record, it is crucial to be conservative in estimating intrinsic value and to demand a substantial discount to compensate for the uncertainty in earnings quality. If you cannot reasonably predict earnings or understand the business, it may be prudent to avoid investing until more information is available[[circle-of-competence-and-margin-of-safety]][[maintain-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5263399481773376,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "insist-on-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5270806550979614,
+      "citation": "[[insist-on-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.535073459148407,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-essential-in-utility-and-investment-decisions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5472291707992554,
+      "citation": "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+      "source_note": "[[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5474293828010559,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-is-essential",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5515581965446472,
+      "citation": "[[margin-of-safety-is-essential]]",
+      "source_note": "[[berkshire-cnbc-meeting-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-margin-of-safety-against-liabilities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5545297265052795,
+      "citation": "[[build-margin-of-safety-against-liabilities]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-margin-of-safety-by-comparing-book-value-and-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5607215762138367,
+      "citation": "[[use-margin-of-safety-by-comparing-book-value-and-market-price]]",
+      "source_note": "[[4-pe-finding-basic-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5545513033866882,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.555374801158905,
+      "citation": "[[margin-of-safety-through-undervaluation]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    }
+  ]
+}

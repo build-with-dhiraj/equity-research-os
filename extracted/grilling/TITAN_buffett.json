@@ -1,0 +1,98 @@
+{
+  "question": "Is Titan/Tanishq a wonderful business at a fair price? How should we think about jewellery retail as a franchise - the brand vs the gold price commodity exposure? What is the danger of overpaying for a great consumer brand? When does a premium-priced wonderful business become a WATCH or AVOID?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address Titan/Tanishq or jewellery retail specifically. However, they provide clear guidance from Buffett and Munger on how to think about investing in consumer brands and the dangers of overpaying for even wonderful businesses.\n\n1. **Wonderful Business at a Fair Price**: Buffett repeatedly emphasizes that it is \"far better to buy a wonderful company at a fair price than a fair company at a wonderful price\" [[prioritize-quality-over-price]], [[quality-over-price]], [[buy-wonderful-businesses-at-fair-prices]], [[wonderful-businesses-at-fair-prices]]. Time is the friend of the wonderful business, as quality and durability compound value [[focus-on-quality-over-cheapness]], [[wonderful-business-at-fair-price]].\n\n2. **Brand vs. Commodity Exposure**: Buffett notes that investment decisions should be based on understanding the underlying economics of a business, not on macroeconomic variables like gold prices. Specifically, he says, \"The price of gold does not enter into my thinking in any way, shape or form in terms of how I value a business today... we don\u2019t look at it as a yardstick for valuing other [businesses]\" [[invest-in-understandable-businesses-not-macroeconomic-forecasts]]. This suggests that for a jewellery retailer, the strength of the brand and the business model are more important than fluctuations in gold prices.\n\n3. **Danger of Overpaying**: While owning a wonderful business is highly desirable, Buffett warns that selling just because the price looks a little high is \"almost always a mistake\" [[hold-great-businesses-long-term]]. However, the emphasis remains on buying at a fair price; overpaying for even a great business can reduce long-term returns [[wonderful-business-at-fair-price]], [[focus-on-quality-over-cheapness]].\n\n4. **When to Watch or Avoid**: If the price of a wonderful business becomes excessive, it may no longer offer a fair return, and thus should be watched or avoided until the price is reasonable [[wonderful-business-at-fair-price]], [[focus-on-quality-over-cheapness]], [[wonderful-businesses-at-fair-prices]].\n\n**Summary**: For a jewellery retailer like Titan/Tanishq, focus on the quality and durability of the business and brand, not on gold price exposure. Buy only at a fair price, as overpaying\u2014even for a great consumer brand\u2014can undermine long-term compounding. If the price is not fair, it is prudent to wait and watch rather than invest immediately [[focus-on-quality-over-cheapness]], [[wonderful-business-at-fair-price]], [[invest-in-understandable-businesses-not-macroeconomic-forecasts]].",
+  "sources": [
+    {
+      "slug": "focus-on-quality-over-cheapness",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48132798075675964,
+      "citation": "[[focus-on-quality-over-cheapness]]",
+      "source_note": "[[warren-buffett-lecture-university-of-georgia-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48212963342666626,
+      "citation": "[[prioritize-quality-over-price]]",
+      "source_note": "[[berkshire-letter-1981]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48266372084617615,
+      "citation": "[[buy-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48322561383247375,
+      "citation": "[[wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-cnbc-meeting-2024]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-partial-ownership-of-wonderful-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4896359443664551,
+      "citation": "[[prefer-partial-ownership-of-wonderful-businesses]]",
+      "source_note": "[[berkshire-letter-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-fair-businesses-at-wonderful-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4939812123775482,
+      "citation": "[[buy-fair-businesses-at-wonderful-prices]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4981253743171692,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-businesses-not-macroeconomic-forecasts",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5463719964027405,
+      "citation": "[[invest-in-understandable-businesses-not-macroeconomic-forecasts]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5007187724113464,
+      "citation": "[[quality-over-price]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-great-businesses-long-term",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5031018257141113,
+      "citation": "[[hold-great-businesses-long-term]]",
+      "source_note": "[[warren-buffett-lecture-university-of-north-carolina-1996]]",
+      "resolves": true
+    }
+  ]
+}

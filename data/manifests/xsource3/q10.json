@@ -1,0 +1,224 @@
+{
+  "question": "Synthesize the whole worldview: how do circle of competence, mental models, inversion, psychology of misjudgment, moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, margin of safety, temperament, patience, opportunity cost, and compounding all interconnect into one philosophy of rational lifelong wealth-building?",
+  "mentor": null,
+  "k": 24,
+  "answer": "The rational lifelong wealth-building philosophy of Munger and Buffett is an integrated system where each concept reinforces the others to maximize long-term compounding while minimizing the risk of permanent loss.\n\n**1. Circle of Competence:** The foundation is to invest only in businesses you truly understand. Knowing the boundaries of your competence is more important than its size; most opportunities should be declined if you cannot confidently judge their long-term economics. This discipline protects against costly errors outside your expertise[[circle-of-competence]].\n\n**2. Mental Models:** Superior decisions come from building a broad, cross-disciplinary latticework of mental models\u2014tools from biology, engineering, psychology, and economics. This allows you to see patterns and avoid the \u201cman with a hammer\u201d syndrome, where every problem is forced into a single framework[[mental-models]][[build-a-latticework-of-mental-models]][[build-latticework-of-mental-models]][[read-across-disciplines-build-mental-models]].\n\n**3. Inversion:** Munger\u2019s key tool is inversion\u2014solving problems by asking what would guarantee failure and systematically avoiding those paths. This mindset leads to focusing on avoiding stupidity and catastrophic loss, rather than chasing brilliance[[inversion]].\n\n**4. Psychology of Misjudgment:** Understanding human biases and emotional pitfalls is essential. Most investors lose to themselves through impatience, envy, overconfidence, and herd behavior. Recognizing and countering these tendencies is critical for rational decision-making[[mental-models]][[temperament-and-patience]].\n\n**5. Moats:** The best businesses have durable competitive advantages\u2014moats\u2014that allow them to earn high returns on capital for long periods. Identifying real moats requires standing inside your circle of competence and understanding the structural sources of advantage (brand, scale, network effects, etc.)[[moats]][[circle-of-competence]].\n\n**6. Quality vs. Price:** Buffett, influenced by Munger, evolved from buying statistically cheap \u201ccigar butts\u201d to preferring wonderful businesses at fair prices. A high-quality business with a wide moat and strong capital allocation can compound value for decades, often justifying a higher price than a mediocre business at a bargain price[[quality-vs-price]].\n\n**7. Intrinsic Value & Owner Earnings:** The anchor for all investment is intrinsic value\u2014the present value of all future cash that can be taken out of a business. This is best estimated using owner earnings (true cash flow available to shareholders), not accounting profits. Disciplined capital allocation by management determines how effectively these owner earnings are used to grow value[[intrinsic-value]][[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]].\n\n**8. Capital Allocation:** The CEO\u2019s most important job is deciding how to deploy each dollar of owner earnings\u2014reinvest, acquire, pay down debt, buy back shares, or pay dividends. Superior capital allocation maximizes long-term value; poor allocation destroys it, even in good businesses[[capital-allocation]].\n\n**9. Margin of Safety:** Always require a margin of safety\u2014the gap between price and a conservative estimate of intrinsic value. This protects against errors in judgment and unforeseen events. The more uncertain the future, the larger the margin required[[margin-of-safety]][[quality-vs-price]].\n\n**10. Temperament & Patience:** Rationality, discipline, and patience are more important than intelligence or luck. The market rewards those who can act rationally when others are emotional, and who are willing to wait for the right opportunities and let compounding work over decades[[temperament-and-patience]][[discipline-beats-brilliance]][[discipline-and-patience-compound-wealth]][[focus-on-rationality-and-discipline]][[patience-and-compounding]][[simplicity-outperforms-complexity]][[long-term-focus-in-short-term-market]].\n\n**11. Opportunity Cost:** Every investment decision should be judged against the next-best alternative. Capital allocation is about putting each dollar to its most productive use, not just finding \u201cgood\u201d investments[[capital-allocation]].\n\n**12. Compounding:** The ultimate engine of wealth is compounding\u2014allowing high returns on capital to accumulate over long periods. Moats, patience, and disciplined reinvestment reinforce each other into a self-reinforcing compounding machine[[moat-float-patience-as-a-self-reinforcing-compounding-machine]][[patience-and-compounding]].\n\n**Synthesis:**  \nThis worldview is a system: Stay within your circle of competence, use a broad latticework of mental models (including inversion and psychology), focus on businesses with durable moats, value them using owner earnings and intrinsic value, demand a margin of safety, and only invest when you have the temperament and patience to let compounding work. Capital allocation and opportunity cost are central to both business management and investing. The philosophy is not about brilliance or complexity, but about rationality, discipline, and the avoidance of permanent loss. Over a lifetime, this approach produces extraordinary wealth by harnessing the power of compounding while minimizing the risk of ruin[[quality-vs-price]][[mental-models]][[inversion]][[moats]][[intrinsic-value]][[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]][[capital-allocation]][[margin-of-safety]][[temperament-and-patience]][[discipline-beats-brilliance]][[discipline-and-patience-compound-wealth]][[focus-on-rationality-and-discipline]][[patience-and-compounding]][[moat-float-patience-as-a-self-reinforcing-compounding-machine]][[simplicity-outperforms-complexity]][[long-term-focus-in-short-term-market]].",
+  "sources": [
+    {
+      "slug": "quality-vs-price",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[quality-vs-price]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "discipline-beats-brilliance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.31261080503463745,
+      "citation": "[[discipline-beats-brilliance]]",
+      "source_note": "[[charlie-munger-500-000-is-all-you-need]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-volatility-and-the-sell-decision",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[margin-of-safety-volatility-and-the-sell-decision]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-rationality-and-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.36387962102890015,
+      "citation": "[[focus-on-rationality-and-discipline]]",
+      "source_note": "[[charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[intrinsic-value]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "discipline-and-patience-compound-wealth",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37091994285583496,
+      "citation": "[[discipline-and-patience-compound-wealth]]",
+      "source_note": "[[charlie-munger-500-000-is-all-you-need]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "build-a-latticework-of-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3744731545448303,
+      "citation": "[[build-a-latticework-of-mental-models]]",
+      "source_note": "[[charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to]]",
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "mental-models",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.37814685702323914,
+      "citation": "[[mental-models]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moats]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "build-latticework-of-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3802183270454407,
+      "citation": "[[build-latticework-of-mental-models]]",
+      "source_note": "[[charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[inversion]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "rationality-and-objectivity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3810659646987915,
+      "citation": "[[rationality-and-objectivity]]",
+      "source_note": "[[djco-meeting-2020]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[margin-of-safety]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "simplicity-outperforms-complexity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38197216391563416,
+      "citation": "[[simplicity-outperforms-complexity]]",
+      "source_note": "[[charlie-munger-500-000-is-all-you-need]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "read-across-disciplines-build-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38212886452674866,
+      "citation": "[[read-across-disciplines-build-mental-models]]",
+      "source_note": "[[charlie-munger-how-he-turned-1-000-into-billions]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3837779760360718,
+      "citation": "[[patience-and-compounding]]",
+      "source_note": "[[charlie-munger-7-secrets-that-billionaires-will-never-tell-you]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "long-term-focus-in-short-term-market",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3861871659755707,
+      "citation": "[[long-term-focus-in-short-term-market]]",
+      "source_note": "[[berkshire-hathaway-2023-warren-buffett-s-insights-on-the-future-of-investing-202]]",
+      "resolves": true
+    },
+    {
+      "slug": "CLAUDE",
+      "anchor": "p-3",
+      "mentor": null,
+      "score": null,
+      "citation": "[[CLAUDE#^p-3]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "build-lattice-of-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38715970516204834,
+      "citation": "[[build-lattice-of-mental-models]]",
+      "source_note": "[[charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to]]",
+      "resolves": true
+    }
+  ]
+}

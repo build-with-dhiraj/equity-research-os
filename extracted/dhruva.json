@@ -1,0 +1,120 @@
+{
+  "publication": "dhruva",
+  "author": "Dhruva",
+  "stocks": [
+    {
+      "company": "E2E Networks Limited",
+      "ticker": "NSE: E2E",
+      "source_title": "E2E Networks Q4 FY26: The AI “Haves” vs “Have-Nots” & The Blackwell Supercycle",
+      "source_date": "2026-04-22",
+      "source_url": "https://dhruva.substack.com/p/e2e-networks-q4-fy26-the-ai-haves",
+      "sector": "AI cloud / GPU infrastructure (neocloud)",
+      "market_cap": "~₹5,800 Cr (NSE, at time of writing)",
+      "valuation": "Intrinsic/ROIC floor ~₹4,687 Cr; base case ₹5,880–6,720 Cr (7–8x forward revenue on ~₹840 Cr 2026 exit ARR); bull case ₹8,400–10,080 Cr (10–12x)",
+      "profitability": "Q4 FY26 EBITDA ₹58.10 Cr (60.7% margin, +400bps QoQ); FY26 net loss ₹15.56 Cr (driven by GPU depreciation, Q4 depreciation >₹51 Cr ~54% of revenue); Q4 PAT returned positive at ₹6.44 Cr",
+      "growth": "Q4 FY26 operational revenue ₹95.64 Cr, +186% YoY and +36.6% QoQ; FY26 revenue ₹245.58 Cr, ~+50% YoY; current ARR ~₹383 Cr",
+      "balance_sheet": "Capital-intensive buildout funded via debt/lease + equity; pursuing asset-light L&T (Vyoma) partnership to scale without straining balance sheet; received 21% stake acquisition from L&T",
+      "other_metric": "~80% GPU utilization across ~3,900 deployed GPUs entering Mar 2026; commissioned >₹1,185 Cr of GPU infra in last FY; first 1,024 Blackwell B200 cluster targeted live mid-May 2026, second 1,024 to follow; FY27 guided minimum 6,000 GPUs; 1:10 stock split announced; structural thesis: prefill/inference disaggregation extends GPU useful life from 2–3 yrs to 10–15 yrs, turning depreciation drag into long-life FCF",
+      "upside_target": "Bull case EV ₹8,400–10,080 Cr over next 12–18 months if B200 clusters deploy and enterprise 'high-value token' contracts lock in; author notes ~40–50% already made since Dec post and frames it as a decadal hold",
+      "thesis_crux": "Pure-play listed beneficiary of India's sovereign-AI compute shortage with 60%+ EBITDA margins and immense operating leverage; the prefill-disaggregation shift reclassifies its A100/H100 fleet from fast-obsoleting hardware into decade-long FCF-generating digital-utility assets.",
+      "key_risk": "Heavy GPU depreciation masks reported earnings (full-year net loss); brutally capital-intensive expansion; valuation already at fair-value base case so upside depends on flawless Blackwell deployment and locking enterprise contracts; author discloses he holds a position (biased)."
+    },
+    {
+      "company": "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)",
+      "ticker": "",
+      "source_title": "The Digital Toll Bridge: Why Altius Telecom Invit is India's Ultimate Infrastructure Play",
+      "source_date": "2026-03-28",
+      "source_url": "https://dhruva.substack.com/p/the-digital-toll-bridge-why-altius",
+      "sector": "Telecom tower infrastructure (InvIT)",
+      "market_cap": "",
+      "valuation": "DCF intrinsic value ₹132.59/unit at a strict 12% required return (vs market ~₹157, i.e. a premium); author argues at a more reasonable 10–11% hurdle for a AAA-rated pseudo-monopoly the intrinsic value catches up to and surpasses the current price",
+      "profitability": "Operating margins ~40–41%; must pay out 90% of NDCF by law, routinely pays 94%+",
+      "growth": "Revenue ₹19,456 Cr in FY25 (up from ₹12,877 Cr in FY24), driven by the ATC India acquisition",
+      "balance_sheet": "Consolidated debt-to-AUM ~49.5% (vs SEBI limit 70%); paper rated AAA by CRISIL; upcoming IPO slated to raise up to ₹9,000 Cr earmarked for debt reduction",
+      "other_metric": "257,000+ macro towers/IBS/small cells; 30-year non-cancelable MSA with Reliance Jio (with RIL call option / Altius put option guaranteeing terminal value); Brookfield sponsor ~90% stake; ~70% of SDIL (Jio) towers fiberized; SDIL tenancy ratio just 1.06x (operating leverage upside); blended WALE ~17 years; headline yield ~12.8%",
+      "upside_target": "Headline distribution ~₹19/unit annualized currently (inflated by one-time ATC integration bump); author normalizes near-term DPU to ₹10–12, scaling up over the decade; intrinsic value ₹132.59/unit at 12% (rises above ₹157 at 10–11% required return)",
+      "thesis_crux": "A 'toll bridge' on India's digital highway: an inflation-protected 30-year Jio annuity backed by Brookfield's capital-allocation discipline, with a near-impossible-to-replicate 257k-site moat and densification/tenant-addition upside as 5G matures.",
+      "key_risk": "High leverage (~49.5% debt-to-AUM) makes the ~12.8% yield interest-rate sensitive; rising risk-free rates ('gravity on valuations') would compress unit price; current ~₹157 market price already trades at a premium to the 12%-required-return DCF, demanding flawless tenant additions."
+    },
+    {
+      "company": "Inventurus Knowledge Solutions Ltd (IKS)",
+      "ticker": "",
+      "source_title": "TruBridge Acquisition: Should IKS Investors Worry?",
+      "source_date": "2026-06-03",
+      "source_url": "https://dhruva.substack.com/p/trubridge-acquisition-should-iks",
+      "sector": "Healthcare revenue-cycle management (RCM) / healthcare BPO",
+      "market_cap": "",
+      "valuation": "",
+      "profitability": "",
+      "growth": "",
+      "balance_sheet": "",
+      "other_metric": "Post is an event/forensic analysis of IKS's acquisition of US-listed TruBridge (target financials, not IKS's): TruBridge revenue $336.9m (2023) / $342.2m (2024) / $346.8m (2025); 2025 operating income $20.8m and net income $4.4m; 2025 Adjusted EBITDA $68.7m vs pre-tax income only $3.9m; recurring 'non-recurring' severance charges $22.2m/$15.4m/$12.9m (2023–25); $42.3m capitalized software; goodwill $172.6m + intangibles $64.5m vs equity $178.0m; $166.6m debt (facility raised to $250m); KPMG adverse opinion on internal controls (material weaknesses in revenue recognition, software capitalization); Viewgol earnout litigation up to $31.5m (only $5.0m accrued)",
+      "upside_target": "",
+      "thesis_crux": "The TruBridge deal is strategically logical for IKS — it adds US RCM scale, software capability and hospital relationships — but should be treated as 'watch carefully,' not panic; the strategic fit warrants a discount, not blind optimism.",
+      "key_risk": "TruBridge's accounting quality is not clean (adverse internal-control opinion; headline Adjusted EBITDA likely overstates maintainable cash earnings); integration, post-acquisition leverage, software-capitalization and Viewgol litigation risks mean IKS investors should monitor debt, cash conversion vs Adjusted EBITDA, and control remediation."
+    },
+    {
+      "company": "Wakefit Innovations Limited",
+      "ticker": "",
+      "source_title": "Wakefit Innovations Limited",
+      "source_date": "2026-05-23",
+      "source_url": "https://dhruva.substack.com/p/wakefit-innovations-limited",
+      "sector": "Consumer / D2C home furnishings & mattresses (omnichannel)",
+      "market_cap": "₹4,422 Cr",
+      "valuation": "",
+      "profitability": "FY26 operating EBITDA ₹112 Cr; PBT after exceptional items ₹91 Cr; reported PAT ₹189 Cr — but PAT includes a ₹98 Cr deferred-tax-asset benefit so headline PAT overstates clean profitability; author underwrites it as a mid-single-digit sustainable-margin business",
+      "growth": "FY26 revenue from operations ₹1,489 Cr (₹14,889 million, ~$155m); author sees plausible 15–20% CAGR over next 10 years in a market growing ~10–11% CAGR",
+      "balance_sheet": "Improving — operating cash flow has turned sharply positive; growth no longer pure cash-burn",
+      "other_metric": "Largest D2C home-furnishings player in India by FY24 revenue and largest organized online mattress player; only D2C player scaled across mattresses/furniture/furnishings with each >₹1bn in FY24; still only ~0.33–0.35% of India's home-furnishings market and ~3.5–3.9% of the mattress market; DSO ~10–22 days (low, owned-channel/online-led)",
+      "upside_target": "",
+      "thesis_crux": "Strongest Indian example of a scaled, profitable, omnichannel mattress-led D2C brand with improving unit economics and genuine free-cash-flow potential, in a large market it has barely penetrated.",
+      "key_risk": "Author ultimately loses interest and effectively passes: the home-furnishings/mattress market is fragmented, highly competitive and not winner-take-all (no network effect), so the moat is 'real but moderate' and structurally high margins look implausible; headline PAT is flattered by a one-time ₹98 Cr deferred tax asset."
+    }
+  ],
+  "no_pick_posts": [
+    {
+      "title": "The El Niño Trade: What If The Weather Becomes The Market?",
+      "date": "2026-05-16",
+      "reason": "Macro/thematic framework on El Niño, monsoon and food/fertilizer inflation; names sectors and commodity buckets (edible oils/MCX crude palm oil, fertilizer, sugar, rural demand) but deliberately names no specific stock to buy ('Do not YOLO into some random agri stock')."
+    },
+    {
+      "title": "The Math Isn’t Mathing: Inside JPM’s Leaked “Simple Math” Oil Memo",
+      "date": "2026-04-24",
+      "reason": "Macro oil-supply thesis (Strait of Hormuz closure, oil >$100); argues to hold a long-oil trade but recommends no specific equity."
+    },
+    {
+      "title": "The Ceasefire Mirage: Why Markets Are Mispricing the US-Iran Conflict (And How to Trade It)",
+      "date": "2026-04-21",
+      "reason": "Macro/options trade idea (long Brent crude futures, buy Nifty 22000 PE puts); references 'deep-value upstream energy equities' generically but names no specific stock."
+    },
+    {
+      "title": "Portfolio Update: The Geopolitical Stalemate: Protecting Your Portfolio in a \"No Man's Land\" Market",
+      "date": "2026-03-28",
+      "reason": "Portfolio-positioning update touching many existing holdings (Entero Healthcare, Nephrocare India, E2E Networks, TVS InvIT, L&T, Knowledge Realty Trust, Westlife Foodworld/QSR, gold) with no single thesis-driven pick or stock-specific financials; single-name theses are covered in their own dedicated posts."
+    },
+    {
+      "title": "Middle East Wars and Market Impacts.",
+      "date": "2026-03-01",
+      "reason": "Historical/macro framework on how markets behave during Middle East wars; gives only generic US sector examples (ConocoPhillips, Devon Energy, gold/silver, defense) as a framework, not a single recommended stock."
+    },
+    {
+      "title": "Join my new subscriber chat",
+      "date": "2026-03-10",
+      "reason": "Administrative announcement about a subscriber chat; contains no investment content."
+    }
+  ],
+  "paywalled_not_extracted": [
+    { "title": "The Toll Collector's Beat: Re-pricing Altius after Q4 FY26", "date": "2026-05-25" },
+    { "title": "Monthly Portfolio Update Time!", "date": "2026-05-09" },
+    { "title": "How IKS is planning to triple their EBITDA to ₹3,000 Crores by FY30", "date": "2026-04-30" },
+    { "title": "Portfolio Update: Riding the VIX, Shifting to Yield, and the AI/Healthcare Playbook", "date": "2026-04-14" },
+    { "title": "The Hidden Gem of the NBFC Sector ?", "date": "2026-04-01" },
+    { "title": "Decoding the Raajmarg InvIT (RIIT)", "date": "2026-03-28" },
+    { "title": "Hidden Gems: The \"Dud\" NBFC That Got Hijacked by a Hospital Tycoon", "date": "2026-03-14" },
+    { "title": "Portfolio update - Why I’m Not Selling: The Math of War and Intrinsic Value.", "date": "2026-03-07" },
+    { "title": "Inventurus Knowledge Solutions Ltd", "date": "2026-02-26" },
+    { "title": "Buying Knowledge Realty Trust at ₹122 — What CAGR Can You Expect?", "date": "2026-02-17" },
+    { "title": "From 5.4% Yield to 13% Compounding: The Math Behind TVS InvIT", "date": "2026-02-16" },
+    { "title": "How my portfolio companies performed in Q3 FY26", "date": "2026-02-14" }
+  ]
+}

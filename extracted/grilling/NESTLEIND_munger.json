@@ -1,0 +1,98 @@
+{
+  "question": "Can a consumer staples franchise with near-100% ROCE and negative working capital \u2014 like a dominant packaged foods brand \u2014 justify paying a high price? How does quality interact with margin of safety for toll-booth consumer franchises?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A consumer staples franchise with near-100% ROCE and negative working capital\u2014such as a dominant packaged foods brand\u2014demonstrates exceptional quality and capital efficiency. Munger and Buffett emphasize that businesses with durable competitive advantages, where customers are highly dependent and unlikely to switch, are highly attractive investments [[seek-businesses-with-durable-competitive-advantages]]. However, they are clear that no matter how wonderful or high-quality the business, it is essential to only buy at a price that provides a margin of safety relative to intrinsic value [[insist-on-margin-of-safety-in-price]] [[margin-of-safety-in-valuation]] [[demand-a-margin-of-safety]] [[demand-margin-of-safety-in-valuations]]. \n\nQuality can justify paying a higher price compared to mediocre businesses, but it does not eliminate the need for a margin of safety. Even for the best toll-booth consumer franchises, Munger insists: \"no matter how wonderful it is it's not worth an infinite price so we have to have a price that makes sense and gives a margin of safety\" [[margin-of-safety-in-valuation]]. Investors should use conservative assumptions, discount future cash flows appropriately, and only buy at a significant discount to intrinsic value\u2014even for the highest quality businesses [[demand-margin-of-safety-in-valuations]].\n\nIn summary, exceptional quality (such as high ROCE and negative working capital) increases the attractiveness and may warrant a higher valuation, but it never removes the requirement for a margin of safety in the purchase price [[insist-on-margin-of-safety-in-price]] [[margin-of-safety-in-valuation]] [[demand-a-margin-of-safety]] [[demand-margin-of-safety-in-valuations]].",
+  "sources": [
+    {
+      "slug": "align-incentives-for-franchise-success",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.521181583404541,
+      "citation": "[[align-incentives-for-franchise-success]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5342657566070557,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "insist-on-margin-of-safety-in-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.534902036190033,
+      "citation": "[[insist-on-margin-of-safety-in-price]]",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5358290672302246,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-in-valuation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5382513403892517,
+      "citation": "[[margin-of-safety-in-valuation]]",
+      "source_note": "[[charlie-munger-reveals-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5402060151100159,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "business-model-matters-in-capital-returns",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5517194271087646,
+      "citation": "[[business-model-matters-in-capital-returns]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety-in-valuations",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5578027963638306,
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5606865882873535,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-bill-ackman]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.563241720199585,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

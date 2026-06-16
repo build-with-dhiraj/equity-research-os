@@ -1,0 +1,116 @@
+{
+  "question": "When should a long-term investor actually sell, versus hold through a steep decline?",
+  "mentor": null,
+  "k": 12,
+  "answer": "A long-term investor should generally hold through a steep decline rather than sell, unless there is a fundamental change in the business. According to Charlie Munger and Warren Buffett, the key reasons to sell are:\n\n- If the business\u2019s long-term competitive advantage (its \"moat\") has eroded or is less durable than initially believed, even if the business still has a fine future [[sell-when-competitive-advantage-erodes]], [[sell-when-moat-erodes]], [[reevaluate-moats-when-selling]], [[hold-unless-better-opportunity-or-moat-declines]].\n- If you need capital for a clearly superior investment opportunity [[hold-unless-better-opportunity-or-moat-declines]].\n\nOtherwise, investors should avoid panic selling during market downturns, as temporary declines are not a genuine danger for long-term holders of quality businesses. Selling in response to market fear can turn a temporary setback into a permanent loss [[hold-quality-assets-during-crisis]], [[do-not-panic-sell-in-downturns]]. Instead, investors should view stocks as ownership in real businesses, focus on long-term fundamentals, and embrace market volatility as an opportunity to buy more at attractive prices [[view-stocks-as-businesses]], [[embrace-market-volatility-as-opportunity]], [[invest-with-long-term-business-owner-mindset]].\n\nTrying to time the market or reacting to short-term price movements is discouraged; the long-term odds favor staying invested [[stay-invested-ignore-market-timing]]. The focus should be on the long-term growth of the business\u2019s earnings, not short-term market fluctuations [[focus-on-look-through-earnings]].\n\nIn summary: Sell only if the business\u2019s competitive position deteriorates or you have a better opportunity for your capital. Otherwise, hold through steep declines and avoid panic selling [[hold-quality-assets-during-crisis]], [[sell-when-moat-erodes]], [[hold-unless-better-opportunity-or-moat-declines]], [[do-not-panic-sell-in-downturns]].",
+  "sources": [
+    {
+      "slug": "hold-quality-assets-during-crisis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3863397538661957,
+      "citation": "[[hold-quality-assets-during-crisis]]",
+      "source_note": "[[why-every-war-makes-smart-investors-rich-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3202514052391052,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "measure-performance-over-long-term-relative-to-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[measure-performance-over-long-term-relative-to-risk]]",
+      "source_note": "[[buffett-partnership-letter-1959]]",
+      "resolves": true
+    },
+    {
+      "slug": "reevaluate-moats-when-selling",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.33749768137931824,
+      "citation": "[[reevaluate-moats-when-selling]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-with-long-term-business-owner-mindset",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4139094054698944,
+      "citation": "[[invest-with-long-term-business-owner-mindset]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "sell-when-moat-erodes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3399243950843811,
+      "citation": "[[sell-when-moat-erodes]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-look-through-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[focus-on-look-through-earnings]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-unless-better-opportunity-or-moat-declines",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35881268978118896,
+      "citation": "[[hold-unless-better-opportunity-or-moat-declines]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "view-stocks-as-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[view-stocks-as-businesses]]",
+      "source_note": "[[seth-klarman-how-to-achieve-a-20-return-per-year-10-investing-rules]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-panic-sell-in-downturns",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3603570759296417,
+      "citation": "[[do-not-panic-sell-in-downturns]]",
+      "source_note": "[[the-2020-recession-how-to-prepare-for-the-next-market-crash]]",
+      "resolves": true
+    },
+    {
+      "slug": "embrace-market-volatility-as-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4163980782032013,
+      "citation": "[[embrace-market-volatility-as-opportunity]]",
+      "source_note": "[[warren-buffett-america-has-never-been-greater-february-26-2016]]",
+      "resolves": true
+    },
+    {
+      "slug": "stay-invested-ignore-market-timing",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3633838891983032,
+      "citation": "[[stay-invested-ignore-market-timing]]",
+      "source_note": "[[berkshire-letter-2012]]",
+      "resolves": true
+    }
+  ]
+}

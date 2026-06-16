@@ -1,0 +1,98 @@
+{
+  "question": "HUL Hindustan Unilever FMCG brand moat pricing power consumer franchise paying up for quality wonderful business at fair price",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger and Warren Buffett emphasize the importance of investing in companies with strong brands, durable competitive advantages (moats), and pricing power\u2014qualities often found in leading FMCG brands like Hindustan Unilever. They advocate for paying a fair price for a wonderful business rather than seeking bargains among mediocre companies, because quality compounds over time while inferior businesses tend to fail [[quality-over-cheapness]], [[quality-over-price]]. Strong consumer franchises and sticky products create lasting moats and pricing power, making such businesses attractive investments [[invest-in-strong-brands-with-moats]], [[seek-businesses-with-sticky-products-and-wide-moats]]. However, they caution that even wonderful businesses can become poor investments if bought at too high a price, as overpaying introduces risk and can lead to subpar returns [[price-matters-even-for-wonderful-businesses]]. Ultimately, they recommend buying businesses you understand, run by able and honest people, and at a sensible price [[buy-what-you-understand-at-a-sensible-price]].",
+  "sources": [
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5813383460044861,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.62668377161026,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6411181092262268,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-cheapness",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[quality-over-cheapness]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6533780694007874,
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[quality-over-price]]",
+      "source_note": "[[looking-back-at-the-life-and-legacy-of-investing-legend-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-what-you-understand-at-a-sensible-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6550673246383667,
+      "citation": "[[buy-what-you-understand-at-a-sensible-price]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "price-matters-even-for-wonderful-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[price-matters-even-for-wonderful-businesses]]",
+      "source_note": "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6660060286521912,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6665018200874329,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    }
+  ]
+}

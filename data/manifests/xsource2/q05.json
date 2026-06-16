@@ -1,0 +1,116 @@
+{
+  "question": "How does staying inside your circle of competence help you avoid the psychology-of-misjudgment biases?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Staying inside your circle of competence helps you avoid psychology-of-misjudgment biases by keeping you focused only on businesses and situations you truly understand, which minimizes the risk of errors caused by ignorance, overconfidence, or emotional attachment. Both Buffett and Munger emphasize that knowing the boundaries of your competence is more important than having a large circle; this discipline protects you from severe losses that often result from venturing into areas where psychological biases\u2014such as social proof, overoptimism, and inconsistency avoidance\u2014are more likely to mislead you [[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-stay-inside]], [[circle-of-competence-discipline]], [[know-your-limits-circle-of-competence]], [[circle-of-competence-and-humility]].\n\nBy staying within your circle, you are less exposed to environments where compounded biases (the \"lollapalooza effect\") can drive irrational decisions, such as speculative manias or herd behavior. This approach encourages humility\u2014admitting what you don\u2019t know and declining opportunities outside your expertise\u2014which is a direct defense against the tendency to be manipulated or to make decisions based on emotion or crowd influence [[circle-of-competence-and-humility]], [[distance-from-crowd-madness]], [[actively-counter-biases]], [[psychology-of-human-misjudgment-in-real-investing-mistakes]].\n\nIn summary, staying inside your circle of competence is a practical way to recognize and counter psychological biases, as it forces you to act only when you have genuine understanding and conviction, and to avoid situations where those biases are most likely to lead to costly mistakes [[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-discipline]], [[circle-of-competence-and-humility]], [[psychology-of-human-misjudgment-in-real-investing-mistakes]].",
+  "sources": [
+    {
+      "slug": "circle-of-competence-cuts-risk-and-the-need-for-leverage",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.45862045884132385,
+      "citation": "[[circle-of-competence-cuts-risk-and-the-need-for-leverage]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5007624626159668,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "know-your-limits-circle-of-competence",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46138817071914673,
+      "citation": "[[know-your-limits-circle-of-competence]]",
+      "source_note": "[[warren-buffett-charlie-rose-january-27-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-discipline]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "actively-counter-biases",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48166540265083313,
+      "citation": "[[actively-counter-biases]]",
+      "source_note": "[[supplemental-youtube-4icaakuaudq-4ICaAKuAudQ]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5699787139892578,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "psychology-of-human-misjudgment-in-real-investing-mistakes",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5812777876853943,
+      "citation": "[[psychology-of-human-misjudgment-in-real-investing-mistakes]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "actively-seek-disconfirming-evidence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5082972645759583,
+      "citation": "[[actively-seek-disconfirming-evidence]]",
+      "source_note": "[[charlie-munger-on-psychological-thought-system-examples-harvard-university-1995]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "seek-disconfirming-evidence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5155547261238098,
+      "citation": "[[seek-disconfirming-evidence]]",
+      "source_note": "[[charlie-munger-s-misjudgment-2-liking-loving-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-humility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-humility]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "distance-from-crowd-madness",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.516493558883667,
+      "citation": "[[distance-from-crowd-madness]]",
+      "source_note": "[[charlie-munger-how-to-stay-sane-in-a-crazy-world-university-of-michigan-2010-c-c]]",
+      "resolves": true
+    }
+  ]
+}

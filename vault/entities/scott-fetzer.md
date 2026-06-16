@@ -1,0 +1,82 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Scott Fetzer"
+members: ["[[1994-berkshire-hathaway-annual-meeting-full-version]]", "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2002-berkshire-hathaway-annual-meeting-full-version]]", "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[34-warren-bufett-s-owner-s-earnings-calculation]]", "[[berkshire-cnbc-meeting-2001]]", "[[berkshire-letter-1985]]", "[[berkshire-letter-1986]]", "[[berkshire-letter-1991]]", "[[berkshire-letter-1992]]", "[[berkshire-letter-1994]]", "[[berkshire-letter-1997]]", "[[berkshire-letter-1998]]", "[[berkshire-letter-1999]]", "[[berkshire-letter-2000]]", "[[berkshire-letter-2002]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]", "[[allocate-capital-productively]]", "[[avoid-ignorance-with-leverage]]", "[[avoid-speculation-and-stick-to-understandable-businesses]]", "[[book-value-growth-and-dividends-matter-most]]", "[[business-quality-trumps-managerial-brilliance]]", "[[buy-businesses-with-good-economics-great-managers-and-fair-prices]]", "[[buy-good-businesses-at-fair-prices]]", "[[capital-allocation-activity-vs-achievement]]", "[[capital-allocation-is-key]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[certainty-drives-required-return]]", "[[demand-a-margin-of-safety]]", "[[demand-a-margin-of-safety-in-valuations]]", "[[never-hold-cash-without-purpose]]", "[[errors-of-omission-are-most-costly]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[focus-on-intrinsic-value-and-future-earning-power]]", "[[focus-on-intrinsic-value-not-market-fluctuations]]", "[[focus-on-intrinsic-value-not-market-mood]]", "[[focus-on-look-through-earnings]]", "[[focus-on-owner-earnings-not-accounting-profits]]", "[[focus-on-productive-assets-over-speculation]]", "[[focus-on-relative-performance]]", "[[hold-great-businesses-patiently]]", "[[hold-quality-businesses-long-term]]", "[[hold-unless-better-opportunity-or-moat-declines]]", "[[ignore-macroeconomic-and-political-forecasts]]", "[[insist-on-margin-of-safety]]", "[[intrinsic-value-exceeds-book-value]]", "[[intrinsic-value-over-book-value]]", "[[intrinsic-value-vs-market-price]]", "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]", "[[issue-shares-only-for-equal-value]]", "[[judge-management-by-capital-allocation-and-owner-treatment]]", "[[long-term-value-over-short-term-earnings]]", "[[margin-of-safety-is-eroded-by-high-prices]]", "[[growth-and-value-are-inseparable]]", "[[owners-earnings-vs-accounting-earnings]]", "[[prefer-cash-acquisitions-over-stock]]", "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]", "[[reevaluate-holdings-as-facts-change]]", "[[reevaluate-moats-over-time]]", "[[return-on-incremental-capital-is-key]]", "[[seek-economic-franchises-with-moats]]", "[[sell-when-competitive-advantage-erodes]]", "[[sell-when-moat-erodes]]", "[[small-annual-advantages-compound-to-large-long-term-results]]", "[[subtract-capex-to-calculate-owners-earnings]]", "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]"]
+---
+
+# Scott Fetzer
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[1994-berkshire-hathaway-annual-meeting-full-version]]
+- [[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2002-berkshire-hathaway-annual-meeting-full-version]]
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[34-warren-bufett-s-owner-s-earnings-calculation]]
+- [[berkshire-cnbc-meeting-2001]]
+- [[berkshire-letter-1985]]
+- [[berkshire-letter-1986]]
+- [[berkshire-letter-1991]]
+- [[berkshire-letter-1992]]
+- [[berkshire-letter-1994]]
+- [[berkshire-letter-1997]]
+- [[berkshire-letter-1998]]
+- [[berkshire-letter-1999]]
+- [[berkshire-letter-2000]]
+- [[berkshire-letter-2002]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]
+
+## Principles distilled from these case-studies
+
+- [[allocate-capital-productively]]
+- [[avoid-ignorance-with-leverage]]
+- [[avoid-speculation-and-stick-to-understandable-businesses]]
+- [[book-value-growth-and-dividends-matter-most]]
+- [[business-quality-trumps-managerial-brilliance]]
+- [[buy-businesses-with-good-economics-great-managers-and-fair-prices]]
+- [[buy-good-businesses-at-fair-prices]]
+- [[capital-allocation-activity-vs-achievement]]
+- [[capital-allocation-is-key]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[certainty-drives-required-return]]
+- [[demand-a-margin-of-safety]]
+- [[demand-a-margin-of-safety-in-valuations]]
+- [[never-hold-cash-without-purpose]]
+- [[errors-of-omission-are-most-costly]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[focus-on-intrinsic-value-and-future-earning-power]]
+- [[focus-on-intrinsic-value-not-market-fluctuations]]
+- [[focus-on-intrinsic-value-not-market-mood]]
+- [[focus-on-look-through-earnings]]
+- [[focus-on-owner-earnings-not-accounting-profits]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[focus-on-relative-performance]]
+- [[hold-great-businesses-patiently]]
+- [[hold-quality-businesses-long-term]]
+- [[hold-unless-better-opportunity-or-moat-declines]]
+- [[ignore-macroeconomic-and-political-forecasts]]
+- [[insist-on-margin-of-safety]]
+- [[intrinsic-value-exceeds-book-value]]
+- [[intrinsic-value-over-book-value]]
+- [[intrinsic-value-vs-market-price]]
+- [[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]
+- [[issue-shares-only-for-equal-value]]
+- [[judge-management-by-capital-allocation-and-owner-treatment]]
+- [[long-term-value-over-short-term-earnings]]
+- [[margin-of-safety-is-eroded-by-high-prices]]
+- [[growth-and-value-are-inseparable]]
+- [[owners-earnings-vs-accounting-earnings]]
+- [[prefer-cash-acquisitions-over-stock]]
+- [[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]
+- [[reevaluate-holdings-as-facts-change]]
+- [[reevaluate-moats-over-time]]
+- [[return-on-incremental-capital-is-key]]
+- [[seek-economic-franchises-with-moats]]
+- [[sell-when-competitive-advantage-erodes]]
+- [[sell-when-moat-erodes]]
+- [[small-annual-advantages-compound-to-large-long-term-results]]
+- [[subtract-capex-to-calculate-owners-earnings]]
+- [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]
