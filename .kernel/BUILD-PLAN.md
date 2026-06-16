@@ -32,7 +32,7 @@ Items: **F1, F2**
 - Gate: in BOTH repos `git ls-files | grep -iE 'cred|gcp-oauth|token|\.env|\.key|\.lancedb|node_modules'` is EMPTY; `git log --oneline -1` exists.
 - Commit: `build(phase 0): initialize git + gitignore secrets`
 
-## [ ] Phase 1 — Config-zone quick wins · **INLINE (orchestrator, $0 agents)**
+## [x] Phase 1 — Config-zone quick wins · **INLINE (orchestrator, $0 agents)**
 Items: **A4, B3, F3, F4, F5, F6** (all under `~/.claude` → EM-mode exception; done-ness tracked HERE since they're outside the repo)
 - A4: fix the stale "AVOIDs are off-dashboard" memory note → AVOID-tail on the sheet is correct/canonical.
 - B3: in `reference-credentialed-substack-analysts.md`, tag global operators (kroker/schwar/heavymoat/undiscovered) as **watch-only / ETF-proxy**.
