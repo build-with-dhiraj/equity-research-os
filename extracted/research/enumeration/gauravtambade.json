@@ -1,0 +1,38 @@
+{
+  "handle": "gauravtambade",
+  "pub_url": "https://gauravtambade.substack.com",
+  "offset_range": "0-50 (full archive, 9 posts)",
+  "scanned": 9,
+  "picks": [
+    {
+      "ticker": "MSTCLTD",
+      "company": "MSTC Limited",
+      "thesis": "PSU e-auction monopoly mispriced as scrap trader; 58% margins, 8% yield, hidden 5x toll-booth.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "TINNARUBR",
+      "company": "Tinna Rubber and Infrastructure",
+      "thesis": "45x/5yr tire-recycler; CRMB blending mandate + HAM + MRP underpenetration to 4x the market.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "AJAXENGG",
+      "company": "Ajax Engineering",
+      "thesis": "Self-loading concrete-mixer category creator, 77% share, 33% ROCE, debt-free; new-category optionality.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "MACPOWER",
+      "company": "Macpower CNC Machines",
+      "thesis": "Picks-and-shovels of India manufacturing decade; structural compounder in policy-backed CNC ecosystem.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    }
+  ],
+  "dropped": [],
+  "unresolvable": []
+}

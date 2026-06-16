@@ -1,0 +1,124 @@
+{
+  "handle": "neelchhabra",
+  "pub_url": "https://neelchhabra.substack.com",
+  "offset_range": "0-50 (full archive, 23 posts) — OLD feed 'Neel's Newsletter', user id 1882163",
+  "scanned": 23,
+  "picks": [
+    {
+      "ticker": "ETERNAL",
+      "company": "Eternal (formerly Zomato)",
+      "thesis": "Probe-portfolio 'proven learning machine'; Blinkit/District/Zomato network compounding off a long backloaded track.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "PINELABS",
+      "company": "Pine Labs",
+      "thesis": "Toll-road merchant device as the door to lending/issuing; under-noticed payments-platform compounding.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "PENIND",
+      "company": "Pennar Industries",
+      "thesis": "Banyan-tree conglomerate where complexity is the moat; single-trunk capital discipline underappreciated.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "PARAGMILK",
+      "company": "Parag Milk Foods",
+      "thesis": "Asia's largest private cheese plant turning whey byproduct into India's most interesting dairy compounder.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "MEESHO",
+      "company": "Meesho",
+      "thesis": "Discovery engine for India's missing middle; fragmentation reframed as structure, asymmetric upside.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SAREGAMA",
+      "company": "Saregama India",
+      "thesis": "Music-catalogue 'atomic unit of compounding' hiding in plain sight; misunderstood capital allocation.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "UNIECOM",
+      "company": "Unicommerce eSolutions",
+      "thesis": "The Schwerpunkt of Indian e-commerce; structural property makes its SaaS model inevitable.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    }
+  ],
+  "dropped": [],
+  "unresolvable": [
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Infinite Game of the Leisure Economy"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Supply Chain of Intelligence: And the Coherence Problem at Its Heart"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Landlord's Decade"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Long Game: On Building Conviction in Things That Take Decades to Be Obviously True"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Gravity of Winners"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Three-Body Problem of Investing"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Illegibility Arbitrage: A First Principles Analysis of Capital Flow and Information Asymmetry"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay on wealth-management platforms)",
+      "title": "Building Empires on Other People's Balance Sheets"
+    },
+    {
+      "name": "(no single recommended stock — historical/framework essay)",
+      "title": "The Sassoon Business Model: How Information Asymmetry, Credit Networks, and Currency Arbitrage Built a 19th Century Platform"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Geometry of Value Creation: Why Every Business is Really Just Loops All The Way Down"
+    },
+    {
+      "name": "(no single recommended stock — macro/framework essay on India's digital protocol)",
+      "title": "Negentropy at Scale: India's Protocol Upgrade and the Physics of Friction Removal"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Faucet Economy: Why Control of the Tap Beats Ownership of the Reservoir"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "The Arbitrage of Epistemology: A Field Guide to Profitable Disconnects"
+    },
+    {
+      "name": "(no single recommended stock — geopolitics/framework essay)",
+      "title": "From Clockwork to Organisms: The Evolution of Empire in the Age of Supply Chain Warfare"
+    },
+    {
+      "name": "(no single recommended stock — abstract framework essay)",
+      "title": "Structural Thinking in an Earnings-Obsessed World"
+    },
+    {
+      "name": "(no single recommended stock — epistemology/framework essay)",
+      "title": "The Deutschian Investor"
+    }
+  ]
+}

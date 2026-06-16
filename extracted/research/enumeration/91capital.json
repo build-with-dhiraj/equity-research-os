@@ -1,0 +1,51 @@
+{
+  "handle": "91capital",
+  "pub_url": "https://91capital.substack.com",
+  "offset_range": "0-50 (full archive, 23 posts)",
+  "scanned": 23,
+  "picks": [
+    {
+      "ticker": "VENUSREM",
+      "company": "Venus Remedies",
+      "thesis": "Debt-free injectables/AMR play; earnings doubled, pipeline free option, still held.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "CGRAPHICS",
+      "company": "Creative Graphics Solutions India",
+      "thesis": "Cash-generative flexography core funds high-barrier Alu-Alu/PVDC pharma packaging scale-up; ~15x trailing.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "KSCL",
+      "company": "Kaveri Seed Company",
+      "thesis": "Presented at investor event as a value pick versus crowded AI/defence narratives.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    }
+  ],
+  "dropped": [
+    {"title": "Looking at the Logistics Sector (sector framework; CONCOR/Gateway/Allcargo named only to map industry, explicitly 'not recommendations', no own pick named)"},
+    {"title": "The Other Side of the Book: Two Results That Disappointed Us (two held names 'deliberately not naming'; consumables+packaging co and in-venue telecom-equipment co described but unnamed)"},
+    {"title": "Buying a Helium Player in the Unlisted Space (unlisted pre-IPO helium co, deliberately kept anonymous; not a listed NSE recommendation)"},
+    {"title": "Good Results. Falling Stocks. (four held names referenced, none named)"},
+    {"title": "Small/ Microcaps Make Multi-Baggers. Then They Take Them Back (data study; no pick)"},
+    {"title": "Hot Sectors, Unlisted Euphoria, and Looking Behind the Headline Numbers (deep-dive company 'deliberately not named'; biological-IP/seeds-like platform unnamed)"},
+    {"title": "Working With the Chart in Front of You (behavioral; no pick)"},
+    {"title": "Navigating the bear market (behavioral protocols; no pick)"},
+    {"title": "AGI Greenpac: When your biggest competitor goes away... (explicitly 'we do not own AGI Greenpac and this is not a stock recommendation'; wait-for-price analytical piece)"},
+    {"title": "Tale of Two Bear Markets: Why The Current One Resembles 2018-2020 (macro/index study; no pick)"},
+    {"title": "Why Hotel Stocks Are Simple to Understand but Hard to Get Right (sector framework; attractive hotel co deliberately unnamed)"},
+    {"title": "How We Think About Valuations: A Look Into Our P&L-Based Frameworks (methodology; Balaji Amines/Emami/E2E/Tarsons/CWD cited only as illustrations, not recommendations)"},
+    {"title": "3 Lessons which got reinforced from the Current SME and Microcap Correction (reflection; only re-mentions Venus, already captured)"},
+    {"title": "The Zone of Maximum Pain is Where Maximum Money Will be Made (quarterly-call recap; portfolio discussed in aggregate, no name)"},
+    {"title": "Fundamentals Don't Re-rate Small/ Micro Caps. Sentiment and Liquidity Do (framework; no pick)"},
+    {"title": "Buying Cyclicals the Right Way (framework; South-India cement co described in detail but deliberately unnamed)"},
+    {"title": "[FORENSICS] Too Good To Be True SME Company (anonymized AVOID case study 'Galaxy Infra-Tech', name changed; not a buy)"},
+    {"title": "Why We Do Not Believe in Market Timing (short behavioral note; no pick)"},
+    {"title": "Markets Are Falling. We're Finding Opportunities. (three new recs described 'without getting into names': a deep-cyclical, a South-India cement co, and the cheapest Indian bank ~0.7x FY26 PB - all unnamed)"}
+  ],
+  "unresolvable": []
+}

@@ -1,0 +1,115 @@
+{
+  "handle": "theloggicalinvestor",
+  "pub_url": "https://theloggicalinvestor.substack.com",
+  "offset_range": "0-50 (full archive, 23 posts)",
+  "scanned": 23,
+  "picks": [
+    {
+      "ticker": "KIRLOSENG",
+      "company": "Kirloskar Oil Engines (KOEL)",
+      "thesis": "Picks-and-shovels power play; gensets + Sentinel/Optiprime, capex-cycle conditional compounder.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "HCG",
+      "company": "Healthcare Global Enterprises (HCG)",
+      "thesis": "KKR-backed cancer-hospital turnaround; high patient lifetime value across diagnosis-to-followup.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "INDGN",
+      "company": "Indegene",
+      "thesis": "Platform/AI/data-led pharma commercialisation outsourcer; acquisition-led scaling, mislabelled as fragile IT services.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "CMSINFO",
+      "company": "CMS Info Systems",
+      "thesis": "Cash-logistics consolidator PPFAS keeps buying; industry shakeout beneficiary despite UPI-kills-cash bear narrative.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "PARAGMILK",
+      "company": "Parag Milk Foods",
+      "thesis": "Pride of Cows, Avvatar, Gowardhan brands; a 'Tanishq moment' premiumisation bet in dairy.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ARMANFIN",
+      "company": "Arman Financial Services",
+      "thesis": "MFI cycle turning; low price, high quality, margin of safety as repayments normalise.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "AEROFLEX",
+      "company": "Aeroflex Industries",
+      "thesis": "Flow-systems maker pivoting to high-margin AI data-center infrastructure; question is upside left.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "JUBLINGREA",
+      "company": "Jubilant Ingrevia",
+      "thesis": "Post-capex mix shift to CDMO/fine chemicals/B3 plus management reset lifting structural margins.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AETHER",
+      "company": "Aether Industries",
+      "thesis": "Capability-compounding specialty chemicals; capex monetising into higher-value chemistry platforms.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "DYNAMATECH",
+      "company": "Dynamatic Technologies",
+      "thesis": "Six-decade aerospace/automotive engineering franchise undergoing quiet reinvention toward higher-value work.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "NORTHARC",
+      "company": "Northern Arc Capital",
+      "thesis": "Debt-platform lender shifting model; understanding the transition is the thesis crux.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "OLAELEC",
+      "company": "Ola Electric Mobility",
+      "thesis": "75% fall, broken narrative; speculative search for an operational/profitability inflection point.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "UNIMECH",
+      "company": "Unimech Aerospace & Manufacturing",
+      "thesis": "High-precision aerospace tooling forcing probabilistic thinking; small, optionality-rich manufacturing bet.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ATHERENERG",
+      "company": "Ather Energy",
+      "thesis": "Engineering depth, disciplined scaling, clearer path to profits in premium EV two-wheelers.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "BLACKBUCK",
+      "company": "Blackbuck (Zinka Logistics Solutions)",
+      "thesis": "Trucking platform where scale meets cash flow; operating-leverage inflection story.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    }
+  ],
+  "dropped": [],
+  "unresolvable": []
+}

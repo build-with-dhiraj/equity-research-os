@@ -1,0 +1,276 @@
+{
+  "handle": "antifragilethinking",
+  "pub_url": "https://antifragilethinking.substack.com",
+  "offset_range": "150-300",
+  "scanned": 150,
+  "picks": [
+    {
+      "ticker": "HCG",
+      "company": "HealthCare Global Enterprises",
+      "thesis": "Long-running SIP hold since 2020; hospitals resilient, software-driven oncology care compounding.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "NH",
+      "company": "Narayana Hrudayalaya (Narayana Health)",
+      "thesis": "High tech-adoption, high cost-efficiency hospital; Athma/Medha platforms and UK Practice Plus acquisition; significant skin in game.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SOLARA",
+      "company": "Solara Active Pharma Sciences",
+      "thesis": "Family-portfolio addition; net-debt deleveraging, value-over-volume API focus, Arun Kumar turnaround conviction.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "company": "Neuland Laboratories",
+      "thesis": "Complex-chemistry CDMO; 40-year quality/ethics fractal, antifragile through cycles, multi-bagger compounder.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AXISCADES",
+      "company": "AXISCADES Technologies",
+      "thesis": "Embedded-software/engineering pick favoured for aerospace-defence precision; clockspeed/fitness-landscape software thesis.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "TATATECH",
+      "company": "Tata Technologies",
+      "thesis": "Software/ER&D pick analysed favourably via clockspeed and three-fitness-landscapes lens.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "SANSERA",
+      "company": "Sansera Engineering",
+      "thesis": "Precision-engineering antifragile bet; conviction reaffirmed despite succession-risk chatter.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "FDC: Terminal Problem or Turkey Problem? (free podcast, empty body, no comments — stance undeterminable)"
+    },
+    {
+      "title": "The Never-Performers: Hikal and Kopran (free podcast, empty body — framing negative, no recommend determinable)"
+    },
+    {
+      "title": "Laurus labs: Screaming (“चीख”) Valuation Heuristic (free podcast, empty body — stance undeterminable)"
+    },
+    {
+      "title": "Cognitive Heuristic: Surface Area (Palantir vs. Intellect Design Area) (free podcast, empty body — comparison, no clear pick)"
+    },
+    {
+      "title": "NephroPlus/NephroCare IPO vs CKD Universe (Narayana Health) (free podcast, empty body — IPO discussion, no determinable pick)"
+    },
+    {
+      "title": "Deepak Nitrite, Aether Industries, Ingrevia, Acutaas Chemicals and Hurricane! (free podcast, empty body — multi-name, no single recommend determinable)"
+    },
+    {
+      "title": "Blue Jet Healthcare: CDMO Flight? (free podcast, empty body, no comments — stance undeterminable)"
+    },
+    {
+      "title": "Shivalik Rasayan: Emerging from the Tunnel of Darkness? (free podcast, empty body — stance undeterminable)"
+    },
+    {
+      "title": "Jeena Sikho Ayurveda vs. Allopathy (free podcast, empty body — comparison, no clear pick)"
+    },
+    {
+      "title": "Syngene and AT20 (Important Update) (free podcast, empty body — update, AT20 = internal pick-counter, no determinable recommend)"
+    },
+    {
+      "title": "AT20: Don’t panic, pivot! (free podcast, empty body — portfolio commentary, no single pick)"
+    },
+    {
+      "title": "Donald Trump You're Fired: Pharma Edition! (free podcast, empty body — macro/pharma, no single pick)"
+    },
+    {
+      "title": "Interarch: Assessing Moats, Value, and Future Potential (free podcast, ~62-char body — stance undeterminable)"
+    },
+    {
+      "title": "Windlas Bio: Clear Thinking – Shane Parrish (paid podcast — preview header-only, paid-gated comments, stance undeterminable)"
+    },
+    {
+      "title": "Tejas Networks Through the Via Negativa Framework (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "IKS vs. Sagility: Evaluating Fitness, Growth, and Value (paid — preview header-only, comparison, undeterminable)"
+    },
+    {
+      "title": "RQT: How to think about Google without getting fooled by randomness (paid — preview header-only, US-listed, undeterminable)"
+    },
+    {
+      "title": "Piramal Pharma’s Path Forward (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Navigating the Curve-Balls: Solara's Management Assessment (paid — preview header-only; Solara already captured via free post)"
+    },
+    {
+      "title": "Optionality in Motion: R&D as the Ultimate Antifragile Strategy (paid — thematic, no single pick determinable)"
+    },
+    {
+      "title": "Rossari Biotech: Understanding Exit Barriers and Pricing Power (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "The drum of competition: Entero’s adaptive ascent (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Strategic Velocity: How RateGain Competes, Accelerates, and Scales (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Shaily Engineering: Competitive Fitness Test (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "From Stress to Strength: Adapting to China’s Challenge (paid — multi-name chemicals, no single pick determinable)"
+    },
+    {
+      "title": "Eureka Forbes: Driving Growth with Innovation and Record Profits (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Aether Industries: Challenging the Rules of Framing (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Antifragility in Action: KOEL’s Strategic Evolution (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Digesting Advanced Enzymes’ H1 FY26 Performance (paid podcast — results review, stance undeterminable)"
+    },
+    {
+      "title": "Aarti Pharma Labs: Don’t miss the climax! (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "CRDMO Showdown: Anthem Bio vs Sai Life vs Syngene (paid podcast — comparison, no single pick determinable)"
+    },
+    {
+      "title": "The Minority Rule and Neuland Labs Q2FY26 (paid — results review; Neuland already captured via free post)"
+    },
+    {
+      "title": "Navigating Headwinds: Aarti Industries’ H1 FY26 (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Privi’s strategic evolution (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Piramal Pharma (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "DCAL: Strong Development Base, Elusive Commercial Payoff (paid — title implies caution, stance undeterminable)"
+    },
+    {
+      "title": "Jagsonpal Pharma SIP or Trading/Punting? (paid podcast — question framing, stance undeterminable)"
+    },
+    {
+      "title": "Inside Intellect’s Design DNA: First Principles Thinking (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Jubilant Pharmova: 3x in 3 years from re-rating alone! (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "IKS Health: Antifragility and Skin in the Game (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Navin Fluorine: How are they Antifragile by design? (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Syngene | Neuland | Laurus: The quiet strength of consistency (paid — multi-name, no single pick determinable)"
+    },
+    {
+      "title": "The Sagility Opportunity Story (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Newgen Software: IP/R&D and stressors/chaos => Asymmetry (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Sona Comstar, SRF and Ingrevia: Q2/H1 FY26 Analysis (paid podcast — multi-name results, no single pick determinable)"
+    },
+    {
+      "title": "From Zero to One? Inside Interarch’s Pre-Engineered Revolution (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Entero Healthcare: Random Question (October 2025) (paid — Q&A, stance undeterminable)"
+    },
+    {
+      "title": "Persistent Systems vs. Tata Elxsi: a thought experiment (paid podcast — comparison, no single pick determinable)"
+    },
+    {
+      "title": "Laurus Labs H1 FY 2026 (paid podcast — results review, stance undeterminable)"
+    },
+    {
+      "title": "IEX: Monopoly and Compounding Machine? (paid podcast — question framing, stance undeterminable)"
+    },
+    {
+      "title": "Azad Engg. vs Sai Life: CDMO Lens (paid podcast — comparison, no single pick determinable)"
+    },
+    {
+      "title": "Laurus Labs: Thriving on Randomness and Setbacks (paid podcast — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "From Optionality to Dominance: Ather Energy vs Ola Electric (paid podcast — comparison, no single pick determinable)"
+    },
+    {
+      "title": "Dassault Systèmes: Evolving in Chaos (paid podcast — foreign-listed, stance undeterminable)"
+    },
+    {
+      "title": "ॐ भवति भिक्षां देहि (2 Pharma Companies) (paid podcast — unnamed companies, undeterminable)"
+    },
+    {
+      "title": "UiPath ($PATH): Navigating the Future of Automation and AI (paid — US-listed NYSE, stance undeterminable)"
+    },
+    {
+      "title": "Esperion Therapeutics: Capturing the Unseen Value in Randomness (paid — US-listed NASDAQ, stance undeterminable)"
+    },
+    {
+      "title": "How Strategically Fit Is Nucleus Software? (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Economies of Scope: The CDMO Edge (SeQuent | Alivus | Solara) (paid podcast — multi-name, no single pick determinable)"
+    },
+    {
+      "title": "Praj Industries: Leading the Global Bioenergy Transition (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Pivoting Through Crisis: From Sanctions to Strategic Growth (paid — unnamed company, undeterminable)"
+    },
+    {
+      "title": "Evaluating an Antifragile Small Cap Insulated from Tariff Tantrums (paid — company not named in preview, undeterminable)"
+    },
+    {
+      "title": "Revolutionising Supply Chains: Technology-Enabled Logistics (paid podcast — company not named in preview, undeterminable)"
+    },
+    {
+      "title": "Betting on Promise: a Small-cap, Two Nano-caps, and a Micro-Cap (paid podcast — companies not named in preview, undeterminable)"
+    },
+    {
+      "title": "Laurus Labs: 20 Years of Passion, Precision, and Progress (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Navigating Volatility: Positioned for the Next Wave? (paid — company not named in preview, undeterminable)"
+    },
+    {
+      "title": "Sundaram Finance Through the Lens of Fractals (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "GMP Synthesis: Sharp Margin Focus and Relentless Cost Control (paid — company not named in preview, undeterminable)"
+    },
+    {
+      "title": "Asking Run Rate? Deepak Nitrite, Neuland, Divis, Laurus, Praj, Aarti (paid podcast — multi-name, no single pick determinable)"
+    },
+    {
+      "title": "Advanced Enzymes: A very short note! (paid — preview header-only, stance undeterminable)"
+    },
+    {
+      "title": "Sai Life Q1 F26 and my take (paid — results review, stance undeterminable)"
+    },
+    {
+      "title": "Quick update: DMCC, FDC, Neuland, Laurus, Hikal and Solara (paid podcast — multi-name, explicitly 'neither advice nor recommendation', undeterminable)"
+    }
+  ],
+  "unresolvable": []
+}
