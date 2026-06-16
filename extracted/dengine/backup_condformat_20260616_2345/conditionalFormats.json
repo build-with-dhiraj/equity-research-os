@@ -1,0 +1,424 @@
+[
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 8,
+        "endColumnIndex": 9
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_CONTAINS",
+        "values": [
+          {
+            "userEnteredValue": "AVOID"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.9372549,
+          "green": 0.9372549,
+          "blue": 0.9372549
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.49803922,
+            "green": 0.49803922,
+            "blue": 0.49803922
+          },
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.49803922,
+              "green": 0.49803922,
+              "blue": 0.49803922
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.9372549,
+            "green": 0.9372549,
+            "blue": 0.9372549
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 8,
+        "endColumnIndex": 9
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_CONTAINS",
+        "values": [
+          {
+            "userEnteredValue": "WAIT"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.88235295,
+          "green": 0.9098039,
+          "blue": 0.95686275
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.88235295,
+            "green": 0.9098039,
+            "blue": 0.95686275
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 8,
+        "endColumnIndex": 9
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_CONTAINS",
+        "values": [
+          {
+            "userEnteredValue": "HOLD"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.8117647,
+          "green": 0.88235295,
+          "blue": 0.9529412
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.8117647,
+            "green": 0.88235295,
+            "blue": 0.9529412
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 8,
+        "endColumnIndex": 9
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_CONTAINS",
+        "values": [
+          {
+            "userEnteredValue": "APPROACHING"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 1,
+          "green": 0.89411765,
+          "blue": 0.6
+        },
+        "textFormat": {
+          "bold": true
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 0.89411765,
+            "blue": 0.6
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 8,
+        "endColumnIndex": 9
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_CONTAINS",
+        "values": [
+          {
+            "userEnteredValue": "BUY ZONE"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.7137255,
+          "green": 0.8392157,
+          "blue": 0.65882355
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.09803922,
+            "green": 0.36862746,
+            "blue": 0.09803922
+          },
+          "bold": true,
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.09803922,
+              "green": 0.36862746,
+              "blue": 0.09803922
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.7137255,
+            "green": 0.8392157,
+            "blue": 0.65882355
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 178,
+        "startColumnIndex": 7,
+        "endColumnIndex": 8
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_EQ",
+        "values": [
+          {
+            "userEnteredValue": "DON'T SELL"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.8509804,
+          "green": 0.91764706,
+          "blue": 0.8235294
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.21960784,
+            "green": 0.45882353,
+            "blue": 0.10980392
+          },
+          "bold": true,
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.21960784,
+              "green": 0.45882353,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.8509804,
+            "green": 0.91764706,
+            "blue": 0.8235294
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 102,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      },
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 106,
+        "endRowIndex": 178,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_EQ",
+        "values": [
+          {
+            "userEnteredValue": "AVOID"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.95686275,
+          "green": 0.8,
+          "blue": 0.8
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.6
+          },
+          "bold": true,
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.6
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.95686275,
+            "green": 0.8,
+            "blue": 0.8
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 102,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      },
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 106,
+        "endRowIndex": 178,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_EQ",
+        "values": [
+          {
+            "userEnteredValue": "WATCH"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 1,
+          "green": 0.94509804,
+          "blue": 0.8
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.6,
+            "green": 0.44705883
+          },
+          "bold": true,
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.6,
+              "green": 0.44705883
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 1,
+            "green": 0.94509804,
+            "blue": 0.8
+          }
+        }
+      }
+    }
+  },
+  {
+    "ranges": [
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 3,
+        "endRowIndex": 102,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      },
+      {
+        "sheetId": 1722681272,
+        "startRowIndex": 106,
+        "endRowIndex": 178,
+        "startColumnIndex": 3,
+        "endColumnIndex": 4
+      }
+    ],
+    "booleanRule": {
+      "condition": {
+        "type": "TEXT_EQ",
+        "values": [
+          {
+            "userEnteredValue": "FOREVER"
+          }
+        ]
+      },
+      "format": {
+        "backgroundColor": {
+          "red": 0.8509804,
+          "green": 0.91764706,
+          "blue": 0.8235294
+        },
+        "textFormat": {
+          "foregroundColor": {
+            "red": 0.21960784,
+            "green": 0.45882353,
+            "blue": 0.10980392
+          },
+          "bold": true,
+          "foregroundColorStyle": {
+            "rgbColor": {
+              "red": 0.21960784,
+              "green": 0.45882353,
+              "blue": 0.10980392
+            }
+          }
+        },
+        "backgroundColorStyle": {
+          "rgbColor": {
+            "red": 0.8509804,
+            "green": 0.91764706,
+            "blue": 0.8235294
+          }
+        }
+      }
+    }
+  }
+]
