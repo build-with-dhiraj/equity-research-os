@@ -10,7 +10,8 @@
     "conviction": "medium",
     "date": "2026-06-03",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SHILPAMED",
@@ -21,8 +22,9 @@
     ],
     "conviction": "high",
     "date": "2026-05-28",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "UNICOMMERCE",
@@ -34,7 +36,9 @@
     "conviction": "high",
     "date": "2026-02-24",
     "onboarded": true,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper",
+    "alias": "UNICOMMERCE -> UNIECOM"
   },
   {
     "ticker": "SAMMAANCAP",
@@ -46,7 +50,8 @@
     "conviction": "high",
     "date": "2026-06-10",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AARTIDRUGS",
@@ -58,7 +63,8 @@
     "conviction": "medium",
     "date": "2026-04-22",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "TARSONS",
@@ -70,7 +76,8 @@
     "conviction": "medium",
     "date": "2026-05-17",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "IEX",
@@ -82,7 +89,8 @@
     "conviction": "medium",
     "date": "2026-02-14",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NATCOPHARM",
@@ -93,8 +101,9 @@
     ],
     "conviction": "medium",
     "date": "2026-03-30",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "CARBORUNIV",
@@ -106,7 +115,8 @@
     "conviction": "medium",
     "date": "2026-04-10",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SYNGENE",
@@ -118,7 +128,8 @@
     "conviction": "high",
     "date": "2026-04-04",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "INTELLECT",
@@ -130,7 +141,8 @@
     "conviction": "medium",
     "date": "2025-10-31",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NEULANDLAB",
@@ -141,7 +153,8 @@
     "conviction": "high",
     "date": "2026-05-13",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DIVISLAB",
@@ -152,7 +165,8 @@
     "conviction": "high",
     "date": "2026-05-14",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SAILIFE",
@@ -163,7 +177,8 @@
     "conviction": "high",
     "date": "2026-02-08",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AETHER",
@@ -174,7 +189,8 @@
     "conviction": "high",
     "date": "2026-04-15",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PPLPHARMA",
@@ -184,8 +200,9 @@
     ],
     "conviction": "high",
     "date": "2026-04-16",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SHIVALIK",
@@ -195,8 +212,9 @@
     ],
     "conviction": "high",
     "date": "2026-02-16",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "HIKAL",
@@ -206,8 +224,9 @@
     ],
     "conviction": "high",
     "date": "2025-11-14",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SEQUENT",
@@ -217,8 +236,9 @@
     ],
     "conviction": "high",
     "date": "2025-11-18",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ANTHEM",
@@ -229,7 +249,8 @@
     "conviction": "high",
     "date": "2026-02-05",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NAVINFLUOR",
@@ -240,7 +261,8 @@
     "conviction": "high",
     "date": "2026-02-09",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "JAGSNPHARM",
@@ -250,8 +272,9 @@
     ],
     "conviction": "high",
     "date": "2026-03-12",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AARTIPHARM",
@@ -261,8 +284,9 @@
     ],
     "conviction": "high",
     "date": "2026-05-30",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "INTERARCH",
@@ -272,8 +296,9 @@
     ],
     "conviction": "high",
     "date": "2025-11-09",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AZAD",
@@ -284,7 +309,8 @@
     "conviction": "high",
     "date": "2026-05-27",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SANSERA",
@@ -295,7 +321,8 @@
     "conviction": "high",
     "date": "2026-05-29",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SOLARA",
@@ -305,8 +332,9 @@
     ],
     "conviction": "high",
     "date": "2026-02-07",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "keeper"
   },
   {
     "ticker": "FDC",
@@ -317,7 +345,8 @@
     "conviction": "medium",
     "date": "2025-11-06",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "KAJARIACER",
@@ -327,8 +356,9 @@
     ],
     "conviction": "medium",
     "date": "2025-05-08",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "EUREKAFORBE",
@@ -339,7 +369,8 @@
     "conviction": "medium",
     "date": "2025-11-15",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "JUBLINGREA",
@@ -349,8 +380,9 @@
     ],
     "conviction": "medium",
     "date": "2026-02-05",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DEEPAKNTR",
@@ -361,7 +393,8 @@
     "conviction": "medium",
     "date": "2025-11-21",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ORCHPHARM",
@@ -372,7 +405,8 @@
     "conviction": "medium",
     "date": "2026-01-06",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SUPRIYA",
@@ -383,7 +417,8 @@
     "conviction": "medium",
     "date": "2026-01-29",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "WINDLAS",
@@ -394,7 +429,8 @@
     "conviction": "medium",
     "date": "2025-12-18",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "KOPRAN",
@@ -405,7 +441,8 @@
     "conviction": "medium",
     "date": "2025-11-14",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ADVENZYMES",
@@ -415,8 +452,9 @@
     ],
     "conviction": "medium",
     "date": "2025-11-12",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PRIVISCL",
@@ -426,8 +464,9 @@
     ],
     "conviction": "medium",
     "date": "2025-11-09",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NH-DUP",
@@ -437,8 +476,9 @@
     ],
     "conviction": "medium",
     "date": "2025-12-17",
-    "onboarded": true,
-    "verdict": "\u2014"
+    "onboarded": false,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NEWGEN",
@@ -448,8 +488,9 @@
     ],
     "conviction": "medium",
     "date": "2026-02-02",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SONACOMS",
@@ -459,8 +500,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-26",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "RATEGAIN",
@@ -471,7 +513,8 @@
     "conviction": "medium",
     "date": "2025-11-22",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "GLAND",
@@ -481,8 +524,9 @@
     ],
     "conviction": "medium",
     "date": "2026-05-19",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "COHANCE",
@@ -492,8 +536,9 @@
     ],
     "conviction": "medium",
     "date": "2026-04-04",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ALIVUS",
@@ -503,8 +548,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-22",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DISHMAN",
@@ -515,7 +561,8 @@
     "conviction": "medium",
     "date": "2025-11-06",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "CHAMBLFERT",
@@ -526,7 +573,8 @@
     "conviction": "medium",
     "date": "2026-03-11",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PRAJIND-DUP",
@@ -537,7 +585,9 @@
     "conviction": "medium",
     "date": "2025-09-30",
     "onboarded": true,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper",
+    "alias": "PRAJIND-DUP -> PRAJIND"
   },
   {
     "ticker": "SAGILITY",
@@ -547,8 +597,9 @@
     ],
     "conviction": "medium",
     "date": "2025-10-29",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "TATAELXSI",
@@ -558,8 +609,9 @@
     ],
     "conviction": "flagged",
     "date": "2025-10-25",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PERSISTENT",
@@ -569,8 +621,9 @@
     ],
     "conviction": "flagged",
     "date": "2025-10-25",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ATHERENERG",
@@ -581,7 +634,8 @@
     "conviction": "medium",
     "date": "2025-10-17",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "CHEMPLASTS",
@@ -592,7 +646,8 @@
     "conviction": "medium",
     "date": "2025-02-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "MAXIND",
@@ -603,7 +658,8 @@
     "conviction": "medium",
     "date": "2026-06-12",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "TEJASNET",
@@ -614,7 +670,8 @@
     "conviction": "flagged",
     "date": "2025-12-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "INOXINDIA",
@@ -624,8 +681,9 @@
     ],
     "conviction": "medium",
     "date": "2026-04-11",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "CONCORDBIO",
@@ -635,8 +693,9 @@
     ],
     "conviction": "medium",
     "date": "2025-08-06",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SENORES",
@@ -646,8 +705,9 @@
     ],
     "conviction": "flagged",
     "date": "2025-02-07",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "LUPIN",
@@ -657,8 +717,9 @@
     ],
     "conviction": "flagged",
     "date": "2025-01-02",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PANACEABIO",
@@ -669,7 +730,8 @@
     "conviction": "medium",
     "date": "2025-07-17",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "MAHLOG",
@@ -679,8 +741,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-15",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "BRANDCONC",
@@ -691,7 +754,8 @@
     "conviction": "medium",
     "date": "2026-01-23",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "LANDMARK",
@@ -702,7 +766,8 @@
     "conviction": "medium",
     "date": "2026-02-27",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "CSBBANK",
@@ -713,7 +778,8 @@
     "conviction": "medium",
     "date": "2026-03-28",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DAMCAPITAL",
@@ -723,8 +789,9 @@
     ],
     "conviction": "medium",
     "date": "2026-04-10",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AGI",
@@ -735,7 +802,8 @@
     "conviction": "medium",
     "date": "2026-04-09",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SHRIRAMPPS",
@@ -746,7 +814,8 @@
     "conviction": "medium",
     "date": "2026-04-17",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SWPEL",
@@ -757,7 +826,8 @@
     "conviction": "medium",
     "date": "2026-04-24",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "RAYMONDREL",
@@ -768,7 +838,8 @@
     "conviction": "medium",
     "date": "2026-05-01",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "KRONOX-DUP",
@@ -779,7 +850,9 @@
     "conviction": "medium",
     "date": "2025-10-28",
     "onboarded": true,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper",
+    "alias": "KRONOX-DUP -> KRONOX"
   },
   {
     "ticker": "ROSSARI",
@@ -790,7 +863,8 @@
     "conviction": "medium",
     "date": "2025-11-26",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "UNIMECH",
@@ -800,8 +874,9 @@
     ],
     "conviction": "medium",
     "date": "2026-02-18",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "KIRLOSENG",
@@ -811,8 +886,9 @@
     ],
     "conviction": "medium",
     "date": "2025-11-13",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SHAILY",
@@ -822,8 +898,9 @@
     ],
     "conviction": "medium",
     "date": "2025-11-19",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "SUNDARMFIN",
@@ -833,8 +910,9 @@
     ],
     "conviction": "medium",
     "date": "2025-08-25",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ONESOURCE",
@@ -844,8 +922,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-28",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NOCIL",
@@ -855,8 +934,9 @@
     ],
     "conviction": "medium",
     "date": "2026-03-16",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PIIND",
@@ -867,7 +947,8 @@
     "conviction": "flagged",
     "date": "2026-01-14",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "APOLLOHOSP",
@@ -877,8 +958,9 @@
     ],
     "conviction": "medium",
     "date": "2026-05-23",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "BIOCON",
@@ -888,8 +970,9 @@
     ],
     "conviction": "flagged",
     "date": "2026-06-02",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "WOCKPHARMA",
@@ -900,7 +983,8 @@
     "conviction": "medium",
     "date": "2026-06-06",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AARTIIND",
@@ -911,7 +995,8 @@
     "conviction": "medium",
     "date": "2025-11-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "AKUMS",
@@ -921,8 +1006,9 @@
     ],
     "conviction": "flagged",
     "date": "2025-10-14",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "KRN",
@@ -932,8 +1018,9 @@
     ],
     "conviction": "medium",
     "date": "2026-04-09",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PAYTM",
@@ -944,7 +1031,8 @@
     "conviction": "flagged",
     "date": "2026-05-15",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "UNIPARTS",
@@ -954,8 +1042,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-30",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "RPGLIFE",
@@ -965,8 +1054,9 @@
     ],
     "conviction": "medium",
     "date": "2026-01-30",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ASTEC",
@@ -977,7 +1067,8 @@
     "conviction": "flagged",
     "date": "2025-12-30",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ANURAS",
@@ -988,7 +1079,8 @@
     "conviction": "medium",
     "date": "2026-05-25",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "PINELABS",
@@ -999,7 +1091,8 @@
     "conviction": "medium",
     "date": "2026-04-18",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "PENIND",
@@ -1010,7 +1103,8 @@
     "conviction": "medium",
     "date": "2026-03-27",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "PARAGMILK",
@@ -1021,7 +1115,8 @@
     "conviction": "medium",
     "date": "2026-03-03",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "unclear",
@@ -1032,7 +1127,8 @@
     "conviction": "medium",
     "date": "2026-02-16",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "SAREGAMA",
@@ -1043,7 +1139,8 @@
     "conviction": "medium",
     "date": "2025-12-09",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "PDSL",
@@ -1054,7 +1151,8 @@
     "conviction": "medium",
     "date": "2025-04-24",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "KOTAKBANK",
@@ -1065,7 +1163,8 @@
     "conviction": "medium",
     "date": "2022-07-21",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "LTIM",
@@ -1076,7 +1175,8 @@
     "conviction": "medium",
     "date": "2022-04-03",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "VEEFIN",
@@ -1087,7 +1187,8 @@
     "conviction": "medium",
     "date": "2026-01-27",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "LEMONTREE",
@@ -1098,7 +1199,8 @@
     "conviction": "medium",
     "date": "2026-01-16",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "RELAXO",
@@ -1109,7 +1211,8 @@
     "conviction": "high",
     "date": "2025-12-11",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "keeper"
   },
   {
     "ticker": "V2RETAIL",
@@ -1119,8 +1222,9 @@
     ],
     "conviction": "medium",
     "date": "2026-05-21",
-    "onboarded": false,
-    "verdict": "\u2014"
+    "onboarded": true,
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DEEPAKFERT",
@@ -1131,7 +1235,8 @@
     "conviction": "medium",
     "date": "2026-06-07",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "RAJRATAN",
@@ -1142,7 +1247,8 @@
     "conviction": "medium",
     "date": "2026-05-30",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "HLEGLAS",
@@ -1153,7 +1259,8 @@
     "conviction": "medium",
     "date": "2026-05-14",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "ICIL",
@@ -1164,7 +1271,8 @@
     "conviction": "medium",
     "date": "2026-05-03",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "RHIM",
@@ -1175,7 +1283,8 @@
     "conviction": "medium",
     "date": "2026-04-28",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "DODLA",
@@ -1186,7 +1295,8 @@
     "conviction": "medium",
     "date": "2026-04-13",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "GALAXYSURF",
@@ -1197,7 +1307,8 @@
     "conviction": "medium",
     "date": "2026-04-03",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "MAYURUNIQ",
@@ -1208,7 +1319,8 @@
     "conviction": "medium",
     "date": "2026-03-25",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "VIMTALABS",
@@ -1219,7 +1331,8 @@
     "conviction": "medium",
     "date": "2026-03-23",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "KPIGREEN",
@@ -1230,7 +1343,8 @@
     "conviction": "flagged",
     "date": "2026-02-27",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "HARIOMPIPE",
@@ -1241,7 +1355,8 @@
     "conviction": "medium",
     "date": "2026-02-24",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "BALAMINES",
@@ -1252,7 +1367,8 @@
     "conviction": "medium",
     "date": "2026-02-20",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "HERITGFOOD",
@@ -1263,7 +1379,8 @@
     "conviction": "medium",
     "date": "2026-05-09",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "ARVINDFASN",
@@ -1274,7 +1391,8 @@
     "conviction": "medium",
     "date": "2026-05-09",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "WSTCSTPAPR",
@@ -1285,7 +1403,8 @@
     "conviction": "medium",
     "date": "2026-05-01",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "CAPACITE",
@@ -1296,7 +1415,8 @@
     "conviction": "medium",
     "date": "2026-05-01",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "unclear",
@@ -1307,7 +1427,8 @@
     "conviction": "medium",
     "date": "2026-05-31",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ASALCOHOL",
@@ -1318,7 +1439,8 @@
     "conviction": "medium",
     "date": "2025-03-31",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "NITINSPIN",
@@ -1329,7 +1451,8 @@
     "conviction": "medium",
     "date": "2025-02-12",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "ITCHOTELS",
@@ -1340,7 +1463,8 @@
     "conviction": "medium",
     "date": "2025-01-04",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "DHARMAJ",
@@ -1351,7 +1475,8 @@
     "conviction": "medium",
     "date": "2024-10-11",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "unclear",
@@ -1362,7 +1487,8 @@
     "conviction": "high",
     "date": "2024-09-21",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "keeper"
   },
   {
     "ticker": "TECHNVI (BSE 501421, no NSE)",
@@ -1372,8 +1498,9 @@
     ],
     "conviction": "high",
     "date": "2026-02-01",
-    "onboarded": true,
-    "verdict": "AVOID"
+    "onboarded": false,
+    "verdict": "AVOID",
+    "writer_category": "near"
   },
   {
     "ticker": "PACEDIGITEK (verify)",
@@ -1384,7 +1511,8 @@
     "conviction": "medium",
     "date": "2026-03-16",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "near"
   },
   {
     "ticker": "RBA",
@@ -1395,7 +1523,8 @@
     "conviction": "medium",
     "date": "2026-04-19",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "INOXGREEN",
@@ -1406,7 +1535,8 @@
     "conviction": "medium",
     "date": "2026-05-24",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "RELIGARE",
@@ -1417,7 +1547,8 @@
     "conviction": "medium",
     "date": "2026-05-31",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "VIPIND",
@@ -1428,7 +1559,8 @@
     "conviction": "medium",
     "date": "2026-05-17",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "flagged",
@@ -1439,7 +1571,8 @@
     "conviction": "medium",
     "date": "2026-05-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "EPL",
@@ -1450,7 +1583,8 @@
     "conviction": "medium",
     "date": "2026-05-03",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "TRIVENI",
@@ -1461,7 +1595,8 @@
     "conviction": "medium",
     "date": "2026-04-26",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "KIRLOSBROS",
@@ -1472,7 +1607,8 @@
     "conviction": "medium",
     "date": "2026-04-12",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "KSB",
@@ -1483,7 +1619,8 @@
     "conviction": "medium",
     "date": "2026-03-22",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "STYRENIX",
@@ -1494,7 +1631,8 @@
     "conviction": "high",
     "date": "2026-03-15",
     "onboarded": true,
-    "verdict": "WATCH"
+    "verdict": "WATCH",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "unclear (BSE 506265, no NSE)",
@@ -1505,7 +1643,8 @@
     "conviction": "medium",
     "date": "2026-02-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "KRBL",
@@ -1516,7 +1655,8 @@
     "conviction": "medium",
     "date": "2025-08-10",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "KSCL",
@@ -1527,7 +1667,8 @@
     "conviction": "medium",
     "date": "2025-03-27",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "COALINDIA",
@@ -1538,7 +1679,8 @@
     "conviction": "medium",
     "date": "2025-02-21",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "VEDL",
@@ -1549,7 +1691,8 @@
     "conviction": "medium",
     "date": "2025-01-28",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "RAYMONDLSL",
@@ -1560,7 +1703,8 @@
     "conviction": "medium",
     "date": "2024-10-22",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "HDFCBANK",
@@ -1571,7 +1715,8 @@
     "conviction": "medium",
     "date": "2024-09-05",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "INOXWIND",
@@ -1582,7 +1727,8 @@
     "conviction": "high",
     "date": "2024-05-07",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "DYCL",
@@ -1593,7 +1739,8 @@
     "conviction": "medium",
     "date": "2024-05-02",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "SUZLON",
@@ -1604,7 +1751,8 @@
     "conviction": "high",
     "date": "2024-03-21",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "SOUTHBANK",
@@ -1615,7 +1763,8 @@
     "conviction": "high",
     "date": "2024-03-13",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "SANGHVMOV",
@@ -1626,7 +1775,8 @@
     "conviction": "medium",
     "date": "2024-02-22",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   },
   {
     "ticker": "ASTERDM",
@@ -1637,6 +1787,7 @@
     "conviction": "medium",
     "date": "2023-12-05",
     "onboarded": false,
-    "verdict": "\u2014"
+    "verdict": "—",
+    "writer_category": "cut-agenda"
   }
 ]
