@@ -1,0 +1,198 @@
+{
+  "company": "International Gemological Institute",
+  "model": "consumer-brand",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a consumer-brand business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting International Gemological Institute's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "applies_to_model": [
+        "general",
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings",
+        "management",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03333,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Intangible assets like goodwill, customer relationships, and brand value can be as real and valuable as tangible assets, even if not reflected on the balance sheet.",
+      "path": "vault/mentors/warren-buffett/atomic/intangible-assets-can-be-as-real-as-tangible-assets.md",
+      "slug": "intangible-assets-can-be-as-real-as-tangible-assets",
+      "citation": "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.03202,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Building long-term brand value in the minds of customers is the foundation for sustainable revenue, margin, and profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-long-term-brand-value.md",
+      "slug": "focus-on-long-term-brand-value",
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03102,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Focusing on delivering high quality and a strong customer experience, rather than simply being the lowest-cost provider, creates lasting value and protects margins.",
+      "path": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+      "slug": "quality-vs-price-value-proposition",
+      "citation": "[[quality-vs-price-value-proposition]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-and-berkshire-hathaway-why-dairy-queen-is-popular-around-the-worl]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03102,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Accurate intrinsic value estimation requires a stable and predictable business, as instability in earnings or book value undermines reliable forecasts.",
+      "path": "vault/mentors/warren-buffett/atomic/stability-required-for-intrinsic-value-estimation.md",
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02988,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Businesses where customers pay in advance or provide float are especially attractive because they can operate with negative capital.",
+      "path": "vault/mentors/warren-buffett/atomic/prefer-businesses-with-customer-funding.md",
+      "slug": "prefer-businesses-with-customer-funding",
+      "citation": "[[prefer-businesses-with-customer-funding]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
+      "applies_to_model": [
+        "insurance",
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02878,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Differences in business models, such as asset ownership versus franchising, significantly affect capital requirements and returns, and must be carefully considered in investment analysis.",
+      "path": "vault/mentors/charlie-munger/atomic/business-model-matters-in-capital-returns.md",
+      "slug": "business-model-matters-in-capital-returns",
+      "citation": "[[business-model-matters-in-capital-returns]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02858,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
+      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
+      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.02857,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

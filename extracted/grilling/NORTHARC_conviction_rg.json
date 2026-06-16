@@ -1,0 +1,205 @@
+{
+  "company": "Northern Arc Capital",
+  "model": "bank",
+  "step": "conviction",
+  "filters": [
+    "moat",
+    "management",
+    "owner-earnings"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "What makes the moat of a bank / lending business durable — deposit franchise, low-cost funding, underwriting culture, credit discipline?",
+    "How should I judge the management of a bank / lending business — risk appetite, incentive structures, lending discipline, the temptation to grow loans too fast?",
+    "What do returns on capital and owner earnings reveal about whether a bank / lending business is a truly high-quality business?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Retaining ownership of originated mortgages aligns the interests of lender and borrower, reducing incentives for irresponsible lending and increasing the likelihood of sound loans.",
+      "path": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+      "slug": "skin-in-the-game-mortgage-lending",
+      "citation": "[[skin-in-the-game-mortgage-lending]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "management",
+        "margin-of-safety",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.04945,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Superior corporate culture and morality are key differentiators that make certain banks better long-term investments than their peers.",
+      "path": "vault/mentors/charlie-munger/atomic/prioritize-corporate-culture-and-morality.md",
+      "slug": "prioritize-corporate-culture-and-morality",
+      "citation": "[[prioritize-corporate-culture-and-morality]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "management",
+        "moat"
+      ],
+      "rrf_score": 0.04919,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Maintaining discipline in lending and capital ratios enables banks to achieve extraordinary returns on capital.",
+      "path": "vault/mentors/charlie-munger/atomic/discipline-in-lending-creates-extraordinary-returns.md",
+      "slug": "discipline-in-lending-creates-extraordinary-returns",
+      "citation": "[[discipline-in-lending-creates-extraordinary-returns]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04841,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Retaining ownership of loans aligns incentives and encourages responsible lending, as losses are shared by both lender and borrower.",
+      "path": "vault/mentors/warren-buffett/atomic/skin-in-the-game-in-lending.md",
+      "slug": "skin-in-the-game-in-lending",
+      "citation": "[[skin-in-the-game-in-lending]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04714,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
+      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+      "slug": "underappreciated-moats-in-commodity-businesses",
+      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04671,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A strong partnership culture and effective internal controls are crucial for managing risk and maintaining integrity in financial institutions.",
+      "path": "vault/mentors/charlie-munger/atomic/culture-controls-risk.md",
+      "slug": "culture-controls-risk",
+      "citation": "[[culture-controls-risk]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[munger-goldman-is-the-best-bank]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04593,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Banks should operate with limited leverage and avoid complex, speculative activities like derivatives to maintain systemic safety.",
+      "path": "vault/mentors/charlie-munger/atomic/limit-leverage-and-complexity-in-banking.md",
+      "slug": "limit-leverage-and-complexity-in-banking",
+      "citation": "[[limit-leverage-and-complexity-in-banking]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04593,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investment managers and CEOs should face significant personal financial downside if their institutions require government intervention due to excessive risk-taking.",
+      "path": "vault/mentors/warren-buffett/atomic/align-incentives-with-downside-risk.md",
+      "slug": "align-incentives-with-downside-risk",
+      "citation": "[[align-incentives-with-downside-risk]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-too-big-to-fail-banks-may-6-2011]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04436,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

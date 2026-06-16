@@ -1,0 +1,186 @@
+{
+  "company": "Birlasoft",
+  "model": "general",
+  "step": "margin-of-safety",
+  "filters": [
+    "margin-of-safety",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "How large a margin of safety do I need before buying a business, and why must it widen with uncertainty?",
+    "How do I weigh buying Birlasoft against opportunity cost — the best alternative use of the same dollar?",
+    "When is a wonderful business at a fair price better than a fair business at a wonderful price?"
+  ],
+  "azure_calls": 3,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Prioritize investing in wonderful businesses at fair prices rather than fair businesses at wonderful prices.",
+      "path": "vault/mentors/warren-buffett/atomic/wonderful-businesses-at-fair-prices.md",
+      "slug": "wonderful-businesses-at-fair-prices",
+      "citation": "[[wonderful-businesses-at-fair-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2024]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02927,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Shift from buying fair businesses cheaply to buying wonderful businesses at fair prices",
+      "path": "vault/mentors/warren-buffett/atomic/wonderful-business-at-fair-price.md",
+      "slug": "wonderful-business-at-fair-price",
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02831,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Buy businesses at prices significantly below your estimate of their discounted future cash flows to ensure a margin of safety.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-margin-of-safety-in-price-vs-cashflow.md",
+      "slug": "seek-margin-of-safety-in-price-vs-cashflow",
+      "citation": "[[seek-margin-of-safety-in-price-vs-cashflow]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-why-buffett--Kb-6FH-q_as]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02798,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Only buy a business when its market price is significantly below your estimate of its intrinsic value.",
+      "path": "vault/mentors/warren-buffett/atomic/buy-at-a-significant-discount.md",
+      "slug": "buy-at-a-significant-discount",
+      "citation": "[[buy-at-a-significant-discount]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-why-you-must-own-bank-stocks-qmpVABboOKQ]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02623,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "It is preferable to buy a fractional interest in an excellent business at a fair price than to buy the entire business at an excessive price.",
+      "path": "vault/mentors/warren-buffett/atomic/buy-quality-businesses-at-reasonable-prices.md",
+      "slug": "buy-quality-businesses-at-reasonable-prices",
+      "citation": "[[buy-quality-businesses-at-reasonable-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1981]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02599,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "No matter how wonderful a business is, only buy at a price that provides a margin of safety.",
+      "path": "vault/mentors/charlie-munger/atomic/insist-on-margin-of-safety-in-price.md",
+      "slug": "insist-on-margin-of-safety-in-price",
+      "citation": "[[insist-on-margin-of-safety-in-price]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02585,
+      "retrieved_by": [
+        0,
+        2
+      ]
+    },
+    {
+      "claim": "The best investment results come from buying outstanding businesses with durable competitive advantages at sensible prices, rather than mediocre businesses at bargain prices.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-quality-businesses-at-sensible-prices.md",
+      "slug": "seek-quality-businesses-at-sensible-prices",
+      "citation": "[[seek-quality-businesses-at-sensible-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1987]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02548,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "How do Munger and Buffett weigh opportunity cost in capital allocation?",
+      "path": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}

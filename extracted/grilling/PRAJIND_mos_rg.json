@@ -1,0 +1,200 @@
+{
+  "company": "Praj Industries",
+  "model": "capital-goods",
+  "step": "margin-of-safety",
+  "filters": [
+    "margin-of-safety",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How large a margin of safety do I need before buying a capital-goods / industrial business, and why must it widen with uncertainty?",
+    "How do I weigh buying Praj Industries against opportunity cost — the best alternative use of the same dollar?",
+    "When is a wonderful business at a fair price better than a fair business at a wonderful price?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.05,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04815,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "capital-goods",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.04583,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Prioritize investing in wonderful businesses at fair prices rather than fair businesses at wonderful prices.",
+      "path": "vault/mentors/warren-buffett/atomic/wonderful-businesses-at-fair-prices.md",
+      "slug": "wonderful-businesses-at-fair-prices",
+      "citation": "[[wonderful-businesses-at-fair-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2024]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02921,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors must realistically assess their own tolerance for risk and invest accordingly.",
+      "path": "vault/mentors/warren-buffett/atomic/measure-your-own-risk-tolerance.md",
+      "slug": "measure-your-own-risk-tolerance",
+      "citation": "[[measure-your-own-risk-tolerance]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[14-what-is-the-s-p-rating]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02914,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "It is preferable to buy a fractional interest in an excellent business at a fair price than to buy the entire business at an excessive price.",
+      "path": "vault/mentors/warren-buffett/atomic/buy-quality-businesses-at-reasonable-prices.md",
+      "slug": "buy-quality-businesses-at-reasonable-prices",
+      "citation": "[[buy-quality-businesses-at-reasonable-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1981]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02516,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "When valuing investments, use a conservative discount rate and require a margin of safety between calculated intrinsic value and the price paid.",
+      "path": "vault/mentors/warren-buffett/atomic/demand-margin-of-safety-in-valuations.md",
+      "slug": "demand-margin-of-safety-in-valuations",
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "It is better to buy wonderful businesses at fair prices than so-so businesses at cheap prices.",
+      "path": "vault/mentors/warren-buffett/atomic/prefer-quality-businesses-at-fair-prices.md",
+      "slug": "prefer-quality-businesses-at-fair-prices",
+      "citation": "[[prefer-quality-businesses-at-fair-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-munger-on-their-friendship-may-2-2016]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        2
+      ]
+    }
+  ]
+}

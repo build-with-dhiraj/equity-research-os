@@ -1,0 +1,195 @@
+{
+  "company": "Pondy Oxides & Chemicals",
+  "model": "commodity-cyclical",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a commodity / cyclical business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting Pondy Oxides & Chemicals's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
+      "slug": "avoid-commoditized-businesses",
+      "citation": "[[avoid-commoditized-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03202,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03137,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03102,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
+      "slug": "moats-matter-in-commodity-industries",
+      "citation": "[[moats-matter-in-commodity-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1982]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03077,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
+      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
+      "slug": "low-cost-producer-as-strong-moat",
+      "citation": "[[low-cost-producer-as-strong-moat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02964,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Accurate intrinsic value estimation requires a stable and predictable business, as instability in earnings or book value undermines reliable forecasts.",
+      "path": "vault/mentors/warren-buffett/atomic/stability-required-for-intrinsic-value-estimation.md",
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02921,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should use conservative assumptions and require a margin of safety when valuing businesses, discounting future cash flows at an appropriate rate and only buying at a significant discount to intrinsic value.",
+      "path": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-valuations.md",
+      "slug": "demand-margin-of-safety-in-valuations",
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02783,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

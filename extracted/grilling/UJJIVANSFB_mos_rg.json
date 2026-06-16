@@ -1,0 +1,209 @@
+{
+  "company": "Ujjivan Small Finance Bank",
+  "model": "bank",
+  "step": "margin-of-safety",
+  "filters": [
+    "margin-of-safety",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How large a margin of safety do I need before buying a bank / lending business, and why must it widen with uncertainty?",
+    "How do I weigh buying Ujjivan Small Finance Bank against opportunity cost — the best alternative use of the same dollar?",
+    "When is a wonderful business at a fair price better than a fair business at a wonderful price?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Investment decisions should be based on understanding the actual statistics and probabilities behind credit ratings, not just the ratings themselves.",
+      "path": "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
+      "slug": "understand-statistics-behind-ratings",
+      "citation": "[[understand-statistics-behind-ratings]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[14-what-is-the-s-p-rating]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04919,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Leverage increases both the potential returns on equity and the exposure to systemic risk, requiring careful evaluation.",
+      "path": "vault/mentors/warren-buffett/atomic/leverage-increases-risk-and-expected-returns.md",
+      "slug": "leverage-increases-risk-and-expected-returns",
+      "citation": "[[leverage-increases-risk-and-expected-returns]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[supplemental-youtube-o3n-gc0y7oc-o3N-gC0Y7oc]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04865,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04792,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Utilize the world's cheapest source of funding to acquire hard assets with intrinsic value.",
+      "path": "vault/mentors/warren-buffett/atomic/capitalize-on-cheap-funding-for-hard-assets.md",
+      "slug": "capitalize-on-cheap-funding-for-hard-assets",
+      "citation": "[[capitalize-on-cheap-funding-for-hard-assets]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-is-ahead-of-the-game-with-japanese-investments-laductrading-found]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04722,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Dealing only with financially strong counterparties is essential, as 'cheap' risk transfer can lead to catastrophic losses if promises are not honored.",
+      "path": "vault/mentors/warren-buffett/atomic/prefer-strong-counterparties-and-avoid-cheap-risk-transfer.md",
+      "slug": "prefer-strong-counterparties-and-avoid-cheap-risk-transfer",
+      "citation": "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2002]]",
+      "applies_to_model": [
+        "insurance",
+        "bank",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04463,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In banking, consistently avoiding fads and bad loans is key to achieving strong long-term returns.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-fads-and-bad-loans-in-banking.md",
+      "slug": "avoid-fads-and-bad-loans-in-banking",
+      "citation": "[[avoid-fads-and-bad-loans-in-banking]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banking-was-a-way-better-business-t-mJbUmb_a4_w]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04435,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Banks should operate with limited leverage and avoid complex, speculative activities like derivatives to maintain systemic safety.",
+      "path": "vault/mentors/charlie-munger/atomic/limit-leverage-and-complexity-in-banking.md",
+      "slug": "limit-leverage-and-complexity-in-banking",
+      "citation": "[[limit-leverage-and-complexity-in-banking]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04364,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Avoid the thoughtless use of risky derivatives, as they can pose systemic dangers to investors and the financial system.",
+      "path": "vault/mentors/warren-buffett/atomic/beware-risky-derivatives.md",
+      "slug": "beware-risky-derivatives",
+      "citation": "[[beware-risky-derivatives]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2003]]",
+      "applies_to_model": [
+        "general",
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost",
+        "management"
+      ],
+      "rrf_score": 0.04332,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

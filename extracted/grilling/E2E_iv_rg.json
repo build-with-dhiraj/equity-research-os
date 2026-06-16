@@ -1,0 +1,190 @@
+{
+  "company": "E2E Networks",
+  "model": "platform",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a platform / network-effects business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting E2E Networks's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Accurate intrinsic value estimation requires a stable and predictable business, as instability in earnings or book value undermines reliable forecasts.",
+      "path": "vault/mentors/warren-buffett/atomic/stability-required-for-intrinsic-value-estimation.md",
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03229,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investment decisions should be based on estimating future cash flows and intrinsic value, not on simplistic formulas or relative valuation metrics.",
+      "path": "vault/mentors/warren-buffett/atomic/intrinsic-value-over-formulas.md",
+      "slug": "intrinsic-value-over-formulas",
+      "citation": "[[intrinsic-value-over-formulas]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-why-you-must-own-bank-stocks-qmpVABboOKQ]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02986,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Use long-term averages and conservative growth rates when forecasting future cash flows to avoid overestimating intrinsic value.",
+      "path": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+      "slug": "use-long-term-averages-and-conservative-estimates",
+      "citation": "[[use-long-term-averages-and-conservative-estimates]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02942,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Ignore quarterly or annual gains and losses in securities and derivatives; focus instead on operating earnings and estimate intrinsic value, including intangible assets like goodwill.",
+      "path": "vault/mentors/warren-buffett/atomic/intrinsic-value-over-accounting-figures.md",
+      "slug": "intrinsic-value-over-accounting-figures",
+      "citation": "[[intrinsic-value-over-accounting-figures]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02939,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should use conservative assumptions and require a margin of safety when valuing businesses, discounting future cash flows at an appropriate rate and only buying at a significant discount to intrinsic value.",
+      "path": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-valuations.md",
+      "slug": "demand-margin-of-safety-in-valuations",
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02921,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Proper valuation requires thoughtful, individualized analysis rather than relying solely on automated tools or formulas.",
+      "path": "vault/mentors/warren-buffett/atomic/thoughtful-analysis-trumps-automated-calculators.md",
+      "slug": "thoughtful-analysis-trumps-automated-calculators",
+      "citation": "[[thoughtful-analysis-trumps-automated-calculators]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[29pe-return-on-equity-practical-exercise]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02813,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Intrinsic business value is a more meaningful metric for valuation than book value, especially as operating businesses grow in importance.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-book-value.md",
+      "slug": "focus-on-intrinsic-value-not-book-value",
+      "citation": "[[focus-on-intrinsic-value-not-book-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02765,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Use rational and consistent metrics, such as growth in intrinsic value or book value, to measure long-term business performance rather than relying on volatile market prices.",
+      "path": "vault/mentors/warren-buffett/atomic/measure-performance-rationally.md",
+      "slug": "measure-performance-rationally",
+      "citation": "[[measure-performance-rationally]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2009]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02753,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

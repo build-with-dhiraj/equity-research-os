@@ -1,0 +1,196 @@
+{
+  "company": "Ujjivan Small Finance Bank",
+  "model": "bank",
+  "step": "intrinsic-value",
+  "filters": [
+    "owner-earnings",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How do I estimate the intrinsic value of a bank / lending business conservatively — owner earnings, discount rates, and a range instead of a point estimate?",
+    "Why is false precision dangerous in valuation, and how do I stay conservative when projecting Ujjivan Small Finance Bank's future?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Maintaining discipline in lending and capital ratios enables banks to achieve extraordinary returns on capital.",
+      "path": "vault/mentors/charlie-munger/atomic/discipline-in-lending-creates-extraordinary-returns.md",
+      "slug": "discipline-in-lending-creates-extraordinary-returns",
+      "citation": "[[discipline-in-lending-creates-extraordinary-returns]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03306,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Retaining ownership of originated mortgages aligns the interests of lender and borrower, reducing incentives for irresponsible lending and increasing the likelihood of sound loans.",
+      "path": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+      "slug": "skin-in-the-game-mortgage-lending",
+      "citation": "[[skin-in-the-game-mortgage-lending]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "management",
+        "margin-of-safety",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.03306,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investment decisions should be based on understanding the actual statistics and probabilities behind credit ratings, not just the ratings themselves.",
+      "path": "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
+      "slug": "understand-statistics-behind-ratings",
+      "citation": "[[understand-statistics-behind-ratings]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[14-what-is-the-s-p-rating]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03126,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Analyzing banks and financial companies demands extra caution and skepticism due to their opacity and susceptibility to large, sudden errors.",
+      "path": "vault/mentors/charlie-munger/atomic/greater-due-diligence-required-for-financials.md",
+      "slug": "greater-due-diligence-required-for-financials",
+      "citation": "[[greater-due-diligence-required-for-financials]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03041,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In banking, consistently avoiding fads and bad loans is key to achieving strong long-term returns.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-fads-and-bad-loans-in-banking.md",
+      "slug": "avoid-fads-and-bad-loans-in-banking",
+      "citation": "[[avoid-fads-and-bad-loans-in-banking]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banking-was-a-way-better-business-t-mJbUmb_a4_w]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02986,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors must accept that precise knowledge of a financial institution's condition is often impossible, even for insiders and auditors.",
+      "path": "vault/mentors/charlie-munger/atomic/imperfect-information-is-inherent-in-financials.md",
+      "slug": "imperfect-information-is-inherent-in-financials",
+      "citation": "[[imperfect-information-is-inherent-in-financials]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02921,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The inherent complexity of financial institutions makes them more prone to errors and undetected fraud than simpler businesses.",
+      "path": "vault/mentors/charlie-munger/atomic/complexity-increases-risk-of-error-and-fraud.md",
+      "slug": "complexity-increases-risk-of-error-and-fraud",
+      "citation": "[[complexity-increases-risk-of-error-and-fraud]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02914,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Leverage increases both the potential returns on equity and the exposure to systemic risk, requiring careful evaluation.",
+      "path": "vault/mentors/warren-buffett/atomic/leverage-increases-risk-and-expected-returns.md",
+      "slug": "leverage-increases-risk-and-expected-returns",
+      "citation": "[[leverage-increases-risk-and-expected-returns]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[supplemental-youtube-o3n-gc0y7oc-o3N-gC0Y7oc]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02862,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}
