@@ -1,0 +1,153 @@
+{
+  "company": "Linde India",
+  "model": "capital-goods",
+  "step": "verdict",
+  "filters": [
+    "moat",
+    "circle",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "What qualifies a business like a capital-goods / industrial business to be held forever, and what would justify selling it?",
+    "Why concentrate in a handful of wonderful businesses and act rarely instead of building a long buy-list?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03205,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "capital-goods",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.032,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "When you find a truly wonderful business, hold it for the long term, as patience with such holdings can offset many mediocre decisions.",
+      "path": "vault/mentors/warren-buffett/atomic/patience-with-wonderful-businesses-pays.md",
+      "slug": "patience-with-wonderful-businesses-pays",
+      "citation": "[[patience-with-wonderful-businesses-pays]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2023]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02878,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Do not dilute a wonderful business by acquiring or expanding into mediocre businesses where you lack a competitive advantage.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+      "slug": "avoid-diluting-superior-businesses-with-mediocre-acquisitions",
+      "citation": "[[avoid-diluting-superior-businesses-with-mediocre-acquisitions]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-are-coca-cola-and-gillette-inevitab-WDqGX6SorI0]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Owning a small number of wonderful, well-protected businesses is safer and more profitable than diversifying across many average companies.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-few-wonderful-businesses.md",
+      "slug": "focus-on-few-wonderful-businesses",
+      "citation": "[[focus-on-few-wonderful-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}

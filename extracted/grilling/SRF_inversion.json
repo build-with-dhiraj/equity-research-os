@@ -1,0 +1,206 @@
+{
+  "company": "SRF Ltd",
+  "model": "commodity-cyclical",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Invert: what could destroy a commodity / cyclical business — how do moats built on lowest-cost-producer position, balance-sheet strength through the cycle actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in SRF Ltd?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
+      "slug": "avoid-commoditized-businesses",
+      "citation": "[[avoid-commoditized-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.05,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04918,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
+      "slug": "moats-matter-in-commodity-industries",
+      "citation": "[[moats-matter-in-commodity-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1982]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04839,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
+      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
+      "slug": "low-cost-producer-as-strong-moat",
+      "citation": "[[low-cost-producer-as-strong-moat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04762,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04663,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
+      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+      "slug": "underappreciated-moats-in-commodity-businesses",
+      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04616,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04546,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors should avoid businesses that profit from exploiting customers or operate with gross immorality, as these models are unsustainable and risky.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-businesses-with-inherent-conflicts-and-immorality.md",
+      "slug": "avoid-businesses-with-inherent-conflicts-and-immorality",
+      "citation": "[[avoid-businesses-with-inherent-conflicts-and-immorality]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02878,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

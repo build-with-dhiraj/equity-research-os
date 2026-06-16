@@ -1,0 +1,188 @@
+{
+  "company": "Galaxy Surfactants",
+  "model": "general",
+  "step": "margin-of-safety",
+  "filters": [
+    "margin-of-safety",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "How large a margin of safety do I need before buying a business, and why must it widen with uncertainty?",
+    "How do I weigh buying Galaxy Surfactants against opportunity cost — the best alternative use of the same dollar?",
+    "When is a wonderful business at a fair price better than a fair business at a wonderful price?"
+  ],
+  "azure_calls": 3,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Prioritize investing in wonderful businesses at fair prices rather than fair businesses at wonderful prices.",
+      "path": "vault/mentors/warren-buffett/atomic/wonderful-businesses-at-fair-prices.md",
+      "slug": "wonderful-businesses-at-fair-prices",
+      "citation": "[[wonderful-businesses-at-fair-prices]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2024]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02872,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "It is better to pay a fair price for a great business than a cheap price for a poor one, because quality compounds while junk goes to zero.",
+      "path": "vault/mentors/charlie-munger/atomic/quality-over-cheapness.md",
+      "slug": "quality-over-cheapness",
+      "citation": "[[quality-over-cheapness]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.0284,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Buy businesses at prices significantly below your estimate of their discounted future cash flows to ensure a margin of safety.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-margin-of-safety-in-price-vs-cashflow.md",
+      "slug": "seek-margin-of-safety-in-price-vs-cashflow",
+      "citation": "[[seek-margin-of-safety-in-price-vs-cashflow]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-why-buffett--Kb-6FH-q_as]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02837,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Only invest at a price that makes sense and provides a margin of safety against life's uncertainties.",
+      "path": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-price.md",
+      "slug": "demand-margin-of-safety-in-price",
+      "citation": "[[demand-margin-of-safety-in-price]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02721,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "It is wiser to pay a fair price for a high-quality business than to buy a poor business simply because it is cheap.",
+      "path": "vault/mentors/charlie-munger/atomic/quality-over-price-in-investing.md",
+      "slug": "quality-over-price-in-investing",
+      "citation": "[[quality-over-price-in-investing]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-munger-describe-the-best-business-in-the-world-to-invest]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02667,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "No matter how wonderful a business is, only buy at a price that provides a margin of safety.",
+      "path": "vault/mentors/charlie-munger/atomic/insist-on-margin-of-safety-in-price.md",
+      "slug": "insist-on-margin-of-safety-in-price",
+      "citation": "[[insist-on-margin-of-safety-in-price]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.0251,
+      "retrieved_by": [
+        0,
+        2
+      ]
+    },
+    {
+      "claim": "How do Munger and Buffett weigh opportunity cost in capital allocation?",
+      "path": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "It is better to buy a great business at a fair price than a fair business at a great price, because quality businesses compound value over time.",
+      "path": "vault/mentors/charlie-munger/atomic/prefer-quality-businesses-at-fair-prices.md",
+      "slug": "prefer-quality-businesses-at-fair-prices",
+      "citation": "[[prefer-quality-businesses-at-fair-prices]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[poor-charlie-s-almanack-charles-t-munger-book-summary-part-two]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "owner-earnings",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        2
+      ]
+    }
+  ]
+}

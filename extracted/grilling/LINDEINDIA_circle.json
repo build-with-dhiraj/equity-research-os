@@ -1,0 +1,188 @@
+{
+  "company": "Linde India",
+  "model": "capital-goods",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Is a capital-goods / industrial business like Linde India within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "To intelligently evaluate a company, you must understand its competitors and the broader industry context.",
+      "path": "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
+      "slug": "industry-context-matters",
+      "citation": "[[industry-context-matters]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-explains-what-you-should-look-for-in-annual-reports]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.0308,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03012,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "capital-goods",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02924,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Only invest in businesses you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-your-circle-of-competence.md",
+      "slug": "invest-in-your-circle-of-competence",
+      "citation": "[[invest-in-your-circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02822,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses that you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-what-you-understand.md",
+      "slug": "invest-in-what-you-understand",
+      "citation": "[[invest-in-what-you-understand]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-secrets-to-getting-rich]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02639,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/stick-to-your-circle-of-competence.md",
+      "slug": "stick-to-your-circle-of-competence",
+      "citation": "[[stick-to-your-circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02632,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only within your circle of competence, where you have a clear understanding and edge, and avoid areas where you lack expertise.",
+      "path": "vault/mentors/charlie-munger/atomic/circle-of-competence.md",
+      "slug": "circle-of-competence",
+      "citation": "[[circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-elementary-worldly-wisdom]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    }
+  ]
+}
