@@ -1,0 +1,200 @@
+{
+  "company": "Star Health & Allied Insurance",
+  "model": "insurance",
+  "step": "conviction",
+  "filters": [
+    "moat",
+    "management",
+    "owner-earnings"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "What makes the moat of an insurance business durable — float economics, underwriting discipline, pricing rationality?",
+    "How should I judge the management of an insurance business — underwriting discipline, willingness to shrink when pricing is soft, reserve honesty?",
+    "What do returns on capital and owner earnings reveal about whether an insurance business is a truly high-quality business?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Businesses where customers pay in advance or provide float are especially attractive because they can operate with negative capital.",
+      "path": "vault/mentors/warren-buffett/atomic/prefer-businesses-with-customer-funding.md",
+      "slug": "prefer-businesses-with-customer-funding",
+      "citation": "[[prefer-businesses-with-customer-funding]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
+      "applies_to_model": [
+        "insurance",
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.04817,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "The cost of insurance float is more important than its size; low-cost float is a powerful advantage.",
+      "path": "vault/mentors/warren-buffett/atomic/cost-of-float-over-size.md",
+      "slug": "cost-of-float-over-size",
+      "citation": "[[cost-of-float-over-size]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2002]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "moat"
+      ],
+      "rrf_score": 0.04744,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "If insurance operations break even, the free use of float provides significant long-term value to shareholders.",
+      "path": "vault/mentors/warren-buffett/atomic/value-of-insurance-float.md",
+      "slug": "value-of-insurance-float",
+      "citation": "[[value-of-insurance-float]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04622,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In insurance, underwriting discipline and caution must take precedence over growth ambitions to ensure long-term profitability and safety.",
+      "path": "vault/mentors/warren-buffett/atomic/underwriting-discipline-trumps-growth-in-insurance.md",
+      "slug": "underwriting-discipline-trumps-growth-in-insurance",
+      "citation": "[[underwriting-discipline-trumps-growth-in-insurance]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2005]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.0461,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Skillfully using float—idle capital from operations like insurance or stamps—enables compounding returns and strategic acquisitions.",
+      "path": "vault/mentors/charlie-munger/atomic/use-float-for-compounding.md",
+      "slug": "use-float-for-compounding",
+      "citation": "[[use-float-for-compounding]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "applies_to_model": [
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04599,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Prioritize underwriting discipline and quality over chasing premium volume, even if it means higher expense ratios or slower growth.",
+      "path": "vault/mentors/warren-buffett/atomic/discipline-over-volume-in-insurance.md",
+      "slug": "discipline-over-volume-in-insurance",
+      "citation": "[[discipline-over-volume-in-insurance]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04539,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Effectively managing and investing insurance float can be a significant driver of long-term returns.",
+      "path": "vault/mentors/warren-buffett/atomic/insurance-float-as-an-investment-advantage.md",
+      "slug": "insurance-float-as-an-investment-advantage",
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04515,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Prioritize profitability and underwriting discipline over growth or premium volume in insurance and similar businesses.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-underwriting-profit-not-growth.md",
+      "slug": "focus-on-underwriting-profit-not-growth",
+      "citation": "[[focus-on-underwriting-profit-not-growth]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04511,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

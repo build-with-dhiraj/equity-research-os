@@ -1,0 +1,206 @@
+{
+  "company": "Star Health & Allied Insurance",
+  "model": "insurance",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Invert: what could destroy an insurance business — how do moats built on float economics, underwriting discipline, pricing rationality actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in Star Health & Allied Insurance?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Prioritize underwriting discipline and quality over chasing premium volume, even if it means higher expense ratios or slower growth.",
+      "path": "vault/mentors/warren-buffett/atomic/discipline-over-volume-in-insurance.md",
+      "slug": "discipline-over-volume-in-insurance",
+      "citation": "[[discipline-over-volume-in-insurance]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04945,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "It is better to accept higher short-term costs or lower growth than to compromise on underwriting or investment standards.",
+      "path": "vault/mentors/charlie-munger/atomic/discipline-over-growth.md",
+      "slug": "discipline-over-growth",
+      "citation": "[[discipline-over-growth]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]",
+      "applies_to_model": [
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04813,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investment managers and CEOs should face significant personal financial downside if their institutions require government intervention due to excessive risk-taking.",
+      "path": "vault/mentors/warren-buffett/atomic/align-incentives-with-downside-risk.md",
+      "slug": "align-incentives-with-downside-risk",
+      "citation": "[[align-incentives-with-downside-risk]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-too-big-to-fail-banks-may-6-2011]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04723,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A strong partnership culture and effective internal controls are crucial for managing risk and maintaining integrity in financial institutions.",
+      "path": "vault/mentors/charlie-munger/atomic/culture-controls-risk.md",
+      "slug": "culture-controls-risk",
+      "citation": "[[culture-controls-risk]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[munger-goldman-is-the-best-bank]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04688,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In insurance, underwriting discipline and caution must take precedence over growth ambitions to ensure long-term profitability and safety.",
+      "path": "vault/mentors/warren-buffett/atomic/underwriting-discipline-trumps-growth-in-insurance.md",
+      "slug": "underwriting-discipline-trumps-growth-in-insurance",
+      "citation": "[[underwriting-discipline-trumps-growth-in-insurance]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2005]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "management"
+      ],
+      "rrf_score": 0.04634,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Avoid the thoughtless use of risky derivatives, as they can pose systemic dangers to investors and the financial system.",
+      "path": "vault/mentors/warren-buffett/atomic/beware-risky-derivatives.md",
+      "slug": "beware-risky-derivatives",
+      "citation": "[[beware-risky-derivatives]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2003]]",
+      "applies_to_model": [
+        "general",
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost",
+        "management"
+      ],
+      "rrf_score": 0.04447,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Retaining ownership of loans aligns incentives and encourages responsible lending, as losses are shared by both lender and borrower.",
+      "path": "vault/mentors/warren-buffett/atomic/skin-in-the-game-in-lending.md",
+      "slug": "skin-in-the-game-in-lending",
+      "citation": "[[skin-in-the-game-in-lending]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04422,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Insurance operations must underwrite with unwavering discipline, reserve conservatively, and avoid aggregating exposures that could threaten solvency.",
+      "path": "vault/mentors/warren-buffett/atomic/underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk.md",
+      "slug": "underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk",
+      "citation": "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2002]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04415,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

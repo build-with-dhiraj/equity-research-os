@@ -1,0 +1,197 @@
+{
+  "company": "Star Health & Allied Insurance",
+  "model": "insurance",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Is an insurance business like Star Health & Allied Insurance within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Insurance operations must underwrite with unwavering discipline, reserve conservatively, and avoid aggregating exposures that could threaten solvency.",
+      "path": "vault/mentors/warren-buffett/atomic/underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk.md",
+      "slug": "underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk",
+      "citation": "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2002]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03226,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The inherent complexity of financial institutions makes them more prone to errors and undetected fraud than simpler businesses.",
+      "path": "vault/mentors/charlie-munger/atomic/complexity-increases-risk-of-error-and-fraud.md",
+      "slug": "complexity-increases-risk-of-error-and-fraud",
+      "citation": "[[complexity-increases-risk-of-error-and-fraud]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03182,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Analyzing banks and financial companies demands extra caution and skepticism due to their opacity and susceptibility to large, sudden errors.",
+      "path": "vault/mentors/charlie-munger/atomic/greater-due-diligence-required-for-financials.md",
+      "slug": "greater-due-diligence-required-for-financials",
+      "citation": "[[greater-due-diligence-required-for-financials]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03178,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Retaining ownership of loans aligns incentives and encourages responsible lending, as losses are shared by both lender and borrower.",
+      "path": "vault/mentors/warren-buffett/atomic/skin-in-the-game-in-lending.md",
+      "slug": "skin-in-the-game-in-lending",
+      "citation": "[[skin-in-the-game-in-lending]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02988,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "To intelligently evaluate a company, you must understand its competitors and the broader industry context.",
+      "path": "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
+      "slug": "industry-context-matters",
+      "citation": "[[industry-context-matters]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-explains-what-you-should-look-for-in-annual-reports]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02986,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors must accept that precise knowledge of a financial institution's condition is often impossible, even for insiders and auditors.",
+      "path": "vault/mentors/charlie-munger/atomic/imperfect-information-is-inherent-in-financials.md",
+      "slug": "imperfect-information-is-inherent-in-financials",
+      "citation": "[[imperfect-information-is-inherent-in-financials]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02971,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A flat or inverted yield curve often signals that the Federal Reserve is trying to slow the economy, which can precede a recession.",
+      "path": "vault/mentors/warren-buffett/atomic/yield-curve-shape-signals-economic-cycle.md",
+      "slug": "yield-curve-shape-signals-economic-cycle",
+      "citation": "[[yield-curve-shape-signals-economic-cycle]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[15-what-is-a-yield-curve]]",
+      "applies_to_model": [
+        "bank",
+        "insurance",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02808,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Businesses where customers pay in advance or provide float are especially attractive because they can operate with negative capital.",
+      "path": "vault/mentors/warren-buffett/atomic/prefer-businesses-with-customer-funding.md",
+      "slug": "prefer-businesses-with-customer-funding",
+      "citation": "[[prefer-businesses-with-customer-funding]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
+      "applies_to_model": [
+        "insurance",
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02671,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

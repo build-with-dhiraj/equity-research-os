@@ -1,0 +1,206 @@
+{
+  "company": "3M India",
+  "model": "consumer-brand",
+  "step": "margin-of-safety",
+  "filters": [
+    "margin-of-safety",
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "How large a margin of safety do I need before buying a consumer-brand business, and why must it widen with uncertainty?",
+    "How do I weigh buying 3M India against opportunity cost — the best alternative use of the same dollar?",
+    "When is a wonderful business at a fair price better than a fair business at a wonderful price?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Focusing on delivering high quality and a strong customer experience, rather than simply being the lowest-cost provider, creates lasting value and protects margins.",
+      "path": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+      "slug": "quality-vs-price-value-proposition",
+      "citation": "[[quality-vs-price-value-proposition]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-and-berkshire-hathaway-why-dairy-queen-is-popular-around-the-worl]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04839,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Favor investing in businesses whose long-term economics are predictable and unlikely to be disrupted by technological or other major change.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-predictable-businesses.md",
+      "slug": "seek-predictable-businesses",
+      "citation": "[[seek-predictable-businesses]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04747,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Building long-term brand value in the minds of customers is the foundation for sustainable revenue, margin, and profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-long-term-brand-value.md",
+      "slug": "focus-on-long-term-brand-value",
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04399,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
+      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
+      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.04236,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Prefer businesses where quality, reliability, and customer dependence create a lasting competitive advantage, making it irrational for customers to switch to competitors.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-businesses-with-durable-competitive-advantages.md",
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.03961,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Differences in business models, such as asset ownership versus franchising, significantly affect capital requirements and returns, and must be carefully considered in investment analysis.",
+      "path": "vault/mentors/charlie-munger/atomic/business-model-matters-in-capital-returns.md",
+      "slug": "business-model-matters-in-capital-returns",
+      "citation": "[[business-model-matters-in-capital-returns]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03949,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A company's competitive strength can be judged by the intensity of customer loyalty to its products.",
+      "path": "vault/mentors/warren-buffett/atomic/customer-love-as-indicator-of-moat.md",
+      "slug": "customer-love-as-indicator-of-moat",
+      "citation": "[[customer-love-as-indicator-of-moat]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-talks-activision-investing-russia-and-why-he-s-not-a-fan-of-bitco]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.03116,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "applies_to_model": [
+        "general",
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings",
+        "management",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03055,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

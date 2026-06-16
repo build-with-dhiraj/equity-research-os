@@ -1,0 +1,183 @@
+{
+  "company": "Info Edge (India)",
+  "model": "platform",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Is a platform / network-effects business like Info Edge (India) within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "To intelligently evaluate a company, you must understand its competitors and the broader industry context.",
+      "path": "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
+      "slug": "industry-context-matters",
+      "citation": "[[industry-context-matters]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-explains-what-you-should-look-for-in-annual-reports]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.032,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you can understand and evaluate confidently.",
+      "path": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+      "slug": "stay-within-circle-of-competence",
+      "citation": "[[stay-within-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1995]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02869,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only within your circle of competence, where you have a clear understanding and edge, and avoid areas where you lack expertise.",
+      "path": "vault/mentors/charlie-munger/atomic/circle-of-competence.md",
+      "slug": "circle-of-competence",
+      "citation": "[[circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-elementary-worldly-wisdom]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Consistently set aside investments that are too complex or difficult to understand, and act decisively on clear, simple opportunities.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-easy-decisions-avoid-the-too-hard-pile.md",
+      "slug": "focus-on-easy-decisions-avoid-the-too-hard-pile",
+      "citation": "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-munger-circle-of-competence]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "The inherent complexity of financial institutions makes them more prone to errors and undetected fraud than simpler businesses.",
+      "path": "vault/mentors/charlie-munger/atomic/complexity-increases-risk-of-error-and-fraud.md",
+      "slug": "complexity-increases-risk-of-error-and-fraud",
+      "citation": "[[complexity-increases-risk-of-error-and-fraud]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Successful investors must know the boundaries of their own competence and avoid venturing beyond them.",
+      "path": "vault/mentors/charlie-munger/atomic/know-the-edge-of-your-competency.md",
+      "slug": "know-the-edge-of-your-competency",
+      "citation": "[[know-the-edge-of-your-competency]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Invest only within your circle of competence, focusing on businesses and industries you truly understand, and avoid the temptation to venture beyond your knowledge.",
+      "path": "vault/mentors/charlie-munger/atomic/circle-of-competence-discipline.md",
+      "slug": "circle-of-competence-discipline",
+      "citation": "[[circle-of-competence-discipline]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Identifying great businesses before they are widely recognized is very difficult and only a small percentage of investors can do it successfully.",
+      "path": "vault/mentors/charlie-munger/atomic/recognizing-great-businesses-is-hard-and-competitive.md",
+      "slug": "recognizing-great-businesses-is-hard-and-competitive",
+      "citation": "[[recognizing-great-businesses-is-hard-and-competitive]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-brutal-truth-on-investing-daily-journal-2023-insights-restful-i]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01562,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}
