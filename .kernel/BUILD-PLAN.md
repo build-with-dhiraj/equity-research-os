@@ -77,7 +77,7 @@ Items: **E1, E3, E5, E2, E4**
 - Gate: **zero writes to the live fileId `1N87…`.** Verify on a DUPLICATE spreadsheet copy (or dry-run printing row objects) + static range asserts; confirm hyperlinks (E2) + BSE exchange (E3) on the copy; trash the copy after.
 - Commit: `build(phase 5): dashboard helper scripts E1-E5 (verified on copy, live sheet untouched)`
 
-## [ ] Phase 6 — C1 price-alert layer · design **Opus** (tiny) → build DevOps Automator · **Sonnet**
+## [x] Phase 6 — C1 price-alert layer · design **Opus** (tiny) → build DevOps Automator · **Sonnet**
 Items: **C1**
 - Daily check (cron + the warm daemon) of the 9 watch names vs their buy-below → notify on a crossing.
 - Gate: inject a fake sub-threshold price → alert fires; normal price → silent.
