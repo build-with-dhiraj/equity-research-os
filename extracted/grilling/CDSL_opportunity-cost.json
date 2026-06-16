@@ -1,0 +1,164 @@
+{
+  "company": "Central Depository Services (India)",
+  "model": "general",
+  "step": "opportunity-cost",
+  "filters": [
+    "opportunity-cost"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "How should opportunity cost — my best existing idea — set the hurdle for any new investment like Central Depository Services (India)?",
+    "Why is doing nothing, or buying more of the best idea I already own, often better than adding a new position?"
+  ],
+  "azure_calls": 2,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Always compare any new investment opportunity to your best existing opportunities, allocating capital only where it offers the highest expected return relative to risk.",
+      "path": "vault/mentors/warren-buffett/atomic/opportunity-cost-and-capital-allocation.md",
+      "slug": "opportunity-cost-and-capital-allocation",
+      "citation": "[[opportunity-cost-and-capital-allocation]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "How do Munger and Buffett weigh opportunity cost in capital allocation?",
+      "path": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.03227,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "How do Buffett and Munger weigh opportunity cost when choosing between a new investment and holding cash or an existing position?",
+      "path": "vault/_synthesis/opportunity-cost-new-investment-versus-cash-or-holding.md",
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.03205,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "How does opportunity cost shape capital allocation?",
+      "path": "vault/_synthesis/opportunity-cost-shapes-capital-allocation-r3.md",
+      "slug": "opportunity-cost-shapes-capital-allocation-r3",
+      "citation": "[[opportunity-cost-shapes-capital-allocation-r3]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.03101,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "The true cost of capital is the return available from the next best investment alternative, and capital should be allocated to ideas that exceed this hurdle.",
+      "path": "vault/mentors/warren-buffett/atomic/opportunity-cost-as-cost-of-capital.md",
+      "slug": "opportunity-cost-as-cost-of-capital",
+      "citation": "[[opportunity-cost-as-cost-of-capital]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2014]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Always compare potential investments to your best available alternative, as opportunity cost should govern investment decisions.",
+      "path": "vault/mentors/charlie-munger/atomic/opportunity-cost-in-investing.md",
+      "slug": "opportunity-cost-in-investing",
+      "citation": "[[opportunity-cost-in-investing]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[djco-meeting-2016]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Owning too many stocks dilutes your best ideas and ensures average returns, rather than exceptional ones.",
+      "path": "vault/mentors/charlie-munger/atomic/overdiversification-dilutes-returns.md",
+      "slug": "overdiversification-dilutes-returns",
+      "citation": "[[overdiversification-dilutes-returns]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-diversification-is-for-idiots-who-don-t-know-what-they-re-doi]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01587,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Superior results come from waiting patiently for clear opportunities rather than forcing investments.",
+      "path": "vault/mentors/charlie-munger/atomic/wait-for-opportunity.md",
+      "slug": "wait-for-opportunity",
+      "citation": "[[wait-for-opportunity]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2018-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01562,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}

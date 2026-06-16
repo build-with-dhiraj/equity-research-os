@@ -1,0 +1,184 @@
+{
+  "company": "Indegene",
+  "model": "platform",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Is a platform / network-effects business like Indegene within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "To intelligently evaluate a company, you must understand its competitors and the broader industry context.",
+      "path": "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
+      "slug": "industry-context-matters",
+      "citation": "[[industry-context-matters]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-explains-what-you-should-look-for-in-annual-reports]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Only invest in businesses you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-your-circle-of-competence.md",
+      "slug": "invest-in-your-circle-of-competence",
+      "citation": "[[invest-in-your-circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02879,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you can understand and evaluate confidently.",
+      "path": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+      "slug": "stay-within-circle-of-competence",
+      "citation": "[[stay-within-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1995]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02767,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only within your circle of competence, where you have a clear understanding and edge, and avoid areas where you lack expertise.",
+      "path": "vault/mentors/charlie-munger/atomic/circle-of-competence.md",
+      "slug": "circle-of-competence",
+      "citation": "[[circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-elementary-worldly-wisdom]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Consistently set aside investments that are too complex or difficult to understand, and act decisively on clear, simple opportunities.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-easy-decisions-avoid-the-too-hard-pile.md",
+      "slug": "focus-on-easy-decisions-avoid-the-too-hard-pile",
+      "citation": "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-munger-circle-of-competence]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "The inherent complexity of financial institutions makes them more prone to errors and undetected fraud than simpler businesses.",
+      "path": "vault/mentors/charlie-munger/atomic/complexity-increases-risk-of-error-and-fraud.md",
+      "slug": "complexity-increases-risk-of-error-and-fraud",
+      "citation": "[[complexity-increases-risk-of-error-and-fraud]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg]]",
+      "applies_to_model": [
+        "bank",
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you thoroughly understand, and stay within your circle of competence.",
+      "path": "vault/mentors/warren-buffett/atomic/know-your-circle-of-competence.md",
+      "slug": "know-your-circle-of-competence",
+      "citation": "[[know-your-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-i-filed-my-first-tax-return-at-14-june-5-2012]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Reject investments that are too complicated or cannot be simply explained and understood.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-investing-in-complex-or-unclear-assets.md",
+      "slug": "avoid-investing-in-complex-or-unclear-assets",
+      "citation": "[[avoid-investing-in-complex-or-unclear-assets]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[10-ways-to-win-in-investing]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost",
+        "management"
+      ],
+      "rrf_score": 0.01587,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}

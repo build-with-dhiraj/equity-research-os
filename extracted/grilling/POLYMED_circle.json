@@ -1,0 +1,178 @@
+{
+  "company": "Poly Medicure",
+  "model": "general",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "Is a business like Poly Medicure within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 2,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Only invest in businesses you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-your-circle-of-competence.md",
+      "slug": "invest-in-your-circle-of-competence",
+      "citation": "[[invest-in-your-circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02991,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/stick-to-your-circle-of-competence.md",
+      "slug": "stick-to-your-circle-of-competence",
+      "citation": "[[stick-to-your-circle-of-competence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-100-years-of-wisdom-summed-up-in-12-minutes]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.02983,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you can understand and evaluate confidently.",
+      "path": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+      "slug": "stay-within-circle-of-competence",
+      "citation": "[[stay-within-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1995]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02903,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you can understand and evaluate within your circle of competence, focusing on those whose earnings are highly predictable over long periods.",
+      "path": "vault/mentors/warren-buffett/atomic/circle-of-competence-and-selection.md",
+      "slug": "circle-of-competence-and-selection",
+      "citation": "[[circle-of-competence-and-selection]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1996]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Invest only in businesses whose long-term economics you can reasonably predict, and avoid those you cannot understand.",
+      "path": "vault/mentors/warren-buffett/atomic/stick-to-circle-of-competence.md",
+      "slug": "stick-to-circle-of-competence",
+      "citation": "[[stick-to-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-2009]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses that you are capable of understanding.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-what-you-understand.md",
+      "slug": "invest-in-what-you-understand",
+      "citation": "[[invest-in-what-you-understand]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-secrets-to-getting-rich]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Invest only in businesses you thoroughly understand, and stay within your circle of competence.",
+      "path": "vault/mentors/warren-buffett/atomic/know-your-circle-of-competence.md",
+      "slug": "know-your-circle-of-competence",
+      "citation": "[[know-your-circle-of-competence]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-i-filed-my-first-tax-return-at-14-june-5-2012]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Successful investors must know the boundaries of their own competence and avoid venturing beyond them.",
+      "path": "vault/mentors/charlie-munger/atomic/know-the-edge-of-your-competency.md",
+      "slug": "know-the-edge-of-your-competency",
+      "citation": "[[know-the-edge-of-your-competency]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
+      ]
+    }
+  ]
+}

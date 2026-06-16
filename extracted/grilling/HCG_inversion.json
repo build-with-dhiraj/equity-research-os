@@ -1,0 +1,172 @@
+{
+  "company": "HealthCare Global Enterprises",
+  "model": "general",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "Invert: what could destroy a business — how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in HealthCare Global Enterprises?"
+  ],
+  "azure_calls": 3,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making.",
+      "path": "vault/mentors/charlie-munger/atomic/actively-seek-disconfirming-evidence.md",
+      "slug": "actively-seek-disconfirming-evidence",
+      "citation": "[[actively-seek-disconfirming-evidence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-psychological-thought-system-examples-harvard-university-1995]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02905,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "When several psychological tendencies act together, their combined effect can drive extreme misjudgments and market irrationality, so investors must be especially wary when multiple biases are at play.",
+      "path": "vault/mentors/charlie-munger/atomic/lollapalooza-effects-of-multiple-biases.md",
+      "slug": "lollapalooza-effects-of-multiple-biases",
+      "citation": "[[lollapalooza-effects-of-multiple-biases]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Even dominant businesses with strong moats can lose their advantage due to technological change or competition, making it very difficult to sustain high returns over time.",
+      "path": "vault/mentors/charlie-munger/atomic/moats-are-hard-to-maintain.md",
+      "slug": "moats-are-hard-to-maintain",
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[djco-meeting-2015]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Actively seek out information and perspectives that challenge your investment thesis to counteract emotional attachment and confirmation bias.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-disconfirming-evidence.md",
+      "slug": "seek-disconfirming-evidence",
+      "citation": "[[seek-disconfirming-evidence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-2-liking-loving-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        2
+      ]
+    },
+    {
+      "claim": "How do Munger's psychology-of-human-misjudgment biases show up in real investing mistakes?",
+      "path": "vault/_synthesis/psychology-of-human-misjudgment-in-real-investing-mistakes.md",
+      "slug": "psychology-of-human-misjudgment-in-real-investing-mistakes",
+      "citation": "[[psychology-of-human-misjudgment-in-real-investing-mistakes]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Even businesses that appear to have strong competitive advantages can lose them due to technological change and competition.",
+      "path": "vault/mentors/charlie-munger/atomic/moats-are-constantly-under-threat.md",
+      "slug": "moats-are-constantly-under-threat",
+      "citation": "[[moats-are-constantly-under-threat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Humans tend to quickly reach conclusions and then resist changing them, so one should actively seek disconfirming evidence and re-examine beliefs to avoid persistent error.",
+      "path": "vault/mentors/charlie-munger/atomic/first-conclusion-bias-and-inconsistency-avoidance.md",
+      "slug": "first-conclusion-bias-and-inconsistency-avoidance",
+      "citation": "[[first-conclusion-bias-and-inconsistency-avoidance]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-psychology-of-human-misjudgment]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        2
+      ]
+    },
+    {
+      "claim": "Be vigilant of the compounding effect of multiple cognitive biases, as their combination can lead to severe misjudgments in investing.",
+      "path": "vault/mentors/charlie-munger/atomic/recognize-and-counter-lollapalooza-effects.md",
+      "slug": "recognize-and-counter-lollapalooza-effects",
+      "citation": "[[recognize-and-counter-lollapalooza-effects]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-13-overoptimism-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        1
+      ]
+    }
+  ]
+}
