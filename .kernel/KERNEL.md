@@ -30,6 +30,7 @@ A personal equity-investing operating system for Dhiraj: find — through strict
 - Memory files: `/Users/pw/.claude/projects/-Users-pw-invest/memory/` (consolidated 2026-06-16). Index = MEMORY.md.
 - Skill `stock-onboarding-pipeline` (~/.claude/skills/) — the v2 machinery, encoded.
 - Research captures: `extracted/research/` (grades, reconciliation_148 [52/96], global_mf_sleeve_spec.md, source_captures), dossiers in `vault/research/dossiers/`.
+- `/Users/pw/invest/SOURCE_AUDIT.md` — verified provenance of every stock source (who suggested what · in-sheet / reviewed-AVOID / not-reviewed) + the multi-writer convergence table (max 3: BLUEJET, IEX). As-of 2026-06-16; refresh after onboarding. Built by 2 gatherers + an independent verifier (caught 5 count errors).
 
 ## Threats & Landmines
 - **Git is LIVE (2026-06-16)** — `/Users/pw/invest` + the `~/.cursor/mcp-servers/google-drive` MCP are version-controlled; secrets gitignored. Commit per change; the build trail is in `.kernel/BUILD-PLAN.md`. (Memory edits under `~/.claude` are outside the repo — tracked by the BUILD-PLAN instead.)
