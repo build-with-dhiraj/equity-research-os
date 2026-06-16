@@ -1,0 +1,1046 @@
+{
+  "handle": "antifragilethinking",
+  "pub_url": "https://antifragilethinking.substack.com",
+  "author": "Sajal Kapoor",
+  "offset_range": "0-150",
+  "archive_total_found": 123,
+  "scanned": 123,
+  "free_posts": 22,
+  "paid_posts": 101,
+  "generated": "2026-06-16",
+  "picks": [
+    {
+      "ticker": "AARTIPHARM",
+      "company": "Aarti Pharmalabs",
+      "thesis": "Moat question: capacity expansion must convert to CDMO credibility and differentiation",
+      "audience": "everyone",
+      "post_title": "Aarti Pharmalabs: Is Management Building a Moat or Just Building Capacity?",
+      "post_date": "2026-05-30",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "WOCKPHARMA",
+      "company": "Wockhardt",
+      "thesis": "Paid analysis of Wockhardt; drug approval as a moment of possibility",
+      "audience": "only_paid",
+      "post_title": "Beyond Wockhardt: The Approval of Possibility",
+      "post_date": "2026-06-06",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "BIOCON",
+      "company": "Biocon",
+      "thesis": "Capability accumulation paradox \u2014 concern on execution keeping author up at night",
+      "audience": "only_paid",
+      "post_title": "Why Biocon Keeps Me Up at Night",
+      "post_date": "2026-06-02",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SHIVALIK",
+      "company": "Shivalik Rasayan",
+      "thesis": "Quality nano-cap; stock jump misread \u2014 slow-moving business metrics matter more",
+      "audience": "only_paid",
+      "post_title": "Three Quality Nano-Caps and the Slow-Moving Numbers That Matter ...",
+      "post_date": "2026-05-29",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SANSERA",
+      "company": "Sansera Engineering",
+      "thesis": "Compounding capabilities through non-EV diversification, not just diversification",
+      "audience": "only_paid",
+      "post_title": "Sansera Isn't Diversifying. It's Compounding Capabilities.",
+      "post_date": "2026-05-29",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AZAD",
+      "company": "Azad Engineering",
+      "thesis": "Conviction update: Azad, Aarti Pharma, Aether discussed together; author tracking conviction",
+      "audience": "only_paid",
+      "post_title": "Conviction Is Not Binary",
+      "post_date": "2026-05-27",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AARTIPHARM",
+      "company": "Aarti Pharmalabs",
+      "thesis": "Same conviction piece \u2014 Aarti Pharma explicitly named as portfolio position",
+      "audience": "only_paid",
+      "post_title": "Conviction Is Not Binary",
+      "post_date": "2026-05-27",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AETHER",
+      "company": "Aether Industries",
+      "thesis": "Conviction piece \u2014 Aether named as one of three tracked companies",
+      "audience": "only_paid",
+      "post_title": "Conviction Is Not Binary",
+      "post_date": "2026-05-27",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ANURAS",
+      "company": "Anupam Rasayan India",
+      "thesis": "Acquiring controlling stake in Bliss GVS Pharma for forward integration",
+      "audience": "only_paid",
+      "post_title": "Purchasing Time",
+      "post_date": "2026-05-25",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "company": "Apollo Hospitals Enterprise",
+      "thesis": "Beyond beds and buildings \u2014 strategic frameworks and operating model depth analysis",
+      "audience": "only_paid",
+      "post_title": "Apollo Hospitals: Beyond Beds and Buildings",
+      "post_date": "2026-05-23",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "GLAND",
+      "company": "Gland Pharma",
+      "thesis": "Q4 FY26 view: waiting patiently for thesis to play out",
+      "audience": "only_paid",
+      "post_title": "Gland Pharma: Waiting by the Tree",
+      "post_date": "2026-05-19",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "DIVISLAB",
+      "company": "Divi's Laboratories",
+      "thesis": "TSMC of Pharma \u2014 dominant API CMO with irreplaceable process chemistry moat",
+      "audience": "only_paid",
+      "post_title": "Divi's Labs: The TSMC of Pharma?",
+      "post_date": "2026-05-14",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "TATAELXSI",
+      "company": "Tata Elxsi",
+      "thesis": "Flywheel business with friction \u2014 Q4FY26 earnings analysis",
+      "audience": "only_paid",
+      "post_title": "Tata Elxsi: A Flywheel Business\u2026 With Friction",
+      "post_date": "2026-04-21",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "PPLPHARMA",
+      "company": "Piramal Pharma",
+      "thesis": "Hidden global CDMO strength behind a complex conglomerate structure",
+      "audience": "only_paid",
+      "post_title": "Piramal Pharma: Hidden Global Strength or a Complex System Waiting to Click?",
+      "post_date": "2026-04-16",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AETHER",
+      "company": "Aether Industries",
+      "thesis": "Cost of conviction \u2014 understanding growth runway and capex deployment",
+      "audience": "only_paid",
+      "post_title": "The Cost of Conviction \u2014 Understanding Aether Industries' Growth Runway",
+      "post_date": "2026-04-15",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "CHAMBLFERT",
+      "company": "Chambal Fertilisers & Chemicals",
+      "thesis": "Disclosure: one trade that played out; Chambal named in title as discussed position",
+      "audience": "only_paid",
+      "post_title": "Disclosure - One Trade That Played Out Perfectly, One Thesis That Got Disturbed (Chambal, Coal)",
+      "post_date": "2026-04-13",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "COALINDIA",
+      "company": "Coal India",
+      "thesis": "Disclosure: thesis got disturbed; Coal India named in title as discussed position",
+      "audience": "only_paid",
+      "post_title": "Disclosure - One Trade That Played Out Perfectly, One Thesis That Got Disturbed (Chambal, Coal)",
+      "post_date": "2026-04-13",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "INOXINDIA",
+      "company": "INOX India",
+      "thesis": "Cryogenics to clean energy \u2014 zero-to-one business potential analysis",
+      "audience": "only_paid",
+      "post_title": "From Cryogenics to Clean Energy: Is INOX India Building a Zero to One Business?",
+      "post_date": "2026-04-11",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "CARBORUNIV",
+      "company": "Carborundum Universal (CUMI)",
+      "thesis": "From commodities to solutions \u2014 cognitive heuristic on business transformation",
+      "audience": "only_paid",
+      "post_title": "From Commodities to Solutions: A Simple Way to Understand CUMI",
+      "post_date": "2026-04-10",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SYNGENE",
+      "company": "Syngene International",
+      "thesis": "Skin in the game comparison: Syngene vs Cohance vs Neuland/Laurus \u2014 management alignment",
+      "audience": "only_paid",
+      "post_title": "Syngene and Cohance vs Neuland or Laurus: Skin in the Game",
+      "post_date": "2026-04-04",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "COHANCE",
+      "company": "Cohance Lifesciences",
+      "thesis": "Skin in the game analysis: Cohance vs Syngene comparison for management quality",
+      "audience": "only_paid",
+      "post_title": "Syngene and Cohance vs Neuland or Laurus: Skin in the Game",
+      "post_date": "2026-04-04",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NATCOPHARM",
+      "company": "Natco Pharma",
+      "thesis": "From blockbuster generics to base business \u2014 reinventing beyond US para-IV cliff",
+      "audience": "only_paid",
+      "post_title": "From Blockbuster to Base: How Natco Pharma is Reinventing Itself",
+      "post_date": "2026-03-30",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "IEX",
+      "company": "Indian Energy Exchange",
+      "thesis": "Antifragile energy exchange \u2014 gains from disorder in India's power market",
+      "audience": "only_paid",
+      "post_title": "Why This Energy Company in India Is Antifragile\u2026",
+      "post_date": "2026-03-23",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "company": "Navin Fluorine International",
+      "thesis": "Navin vs Vinati comparison \u2014 CDMO/precision vs commodity manufacturing (Navin preferred)",
+      "audience": "only_paid",
+      "post_title": "Navin vs Vinati: Law 48 (Assume Formlessness)",
+      "post_date": "2026-03-19",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NOCIL",
+      "company": "NOCIL",
+      "thesis": "Net cash and capacity-ready chemicals; NOCIL as case study: x is not f(x)",
+      "audience": "only_paid",
+      "post_title": "Net Cash and 'Capacity Ready' Chemicals",
+      "post_date": "2026-03-16",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "JAGSNPHARM",
+      "company": "Jagsonpal Pharma",
+      "thesis": "Search for the one thing \u2014 strong economics with modest growth; what breaks the stasis?",
+      "audience": "only_paid",
+      "post_title": "Jagsonpal and the Search for the One Thing ...",
+      "post_date": "2026-03-12",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "CHAMBLFERT",
+      "company": "Chambal Fertilisers & Chemicals",
+      "thesis": "Talebian heuristics valuation framework applied to Chambal Fertilisers",
+      "audience": "only_paid",
+      "post_title": "Valuing Chambal Fertilisers Using Talebian Heuristics",
+      "post_date": "2026-03-11",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "AZAD",
+      "company": "Azad Engineering",
+      "thesis": "Management lens analysis \u2014 free post referencing prior Oct 2025 business analysis",
+      "audience": "everyone",
+      "post_title": "Azad Engineering: Management Lens",
+      "post_date": "2026-03-11",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "EUREKAFORBE",
+      "company": "Eureka Forbes",
+      "thesis": "Early signs of anti-halo effect \u2014 halo from parent company reputation may be fading",
+      "audience": "only_paid",
+      "post_title": "Early Signs of an 'Anti-Halo' in Eureka Forbes?",
+      "post_date": "2026-03-03",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SHIVALIK",
+      "company": "Shivalik Rasayan",
+      "thesis": "Howard Marks case study: Shivalik as example of the most important thing in investing",
+      "audience": "everyone",
+      "post_title": "Howard Marks: The Most Important Thing | Case Study: Shivalik Rasayan, Apcotex Industries",
+      "post_date": "2026-02-16",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SANSERA",
+      "company": "Sansera Engineering",
+      "thesis": "The Map, Territory, One Thing \u2014 deep strategic framing for long-term position",
+      "audience": "everyone",
+      "post_title": "Sansera Engineering: The Map. The Territory. The One Thing.",
+      "post_date": "2026-02-14",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "INTERARCH",
+      "company": "Interarch Building Solutions",
+      "thesis": "Temporary exit disclosed \u2014 fair play disclosure; author reduced/exited position",
+      "audience": "everyone",
+      "post_title": "(Hopefully) a Temporary Exit from Interarch",
+      "post_date": "2026-02-11",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "INTERARCH",
+      "company": "Interarch Building Solutions",
+      "thesis": "Fair Play disclosure \u2014 Interarch Building named in truncated preview as subject",
+      "audience": "only_paid",
+      "post_title": "Fair Play (Disclosures) ...",
+      "post_date": "2026-02-10",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "company": "Neuland Laboratories",
+      "thesis": "Lumpy but predictable earnings \u2014 Q3 FY26 reaction staying conviction",
+      "audience": "only_paid",
+      "post_title": "Neuland's Earnings Stay 'Lumpy' but Predictable",
+      "post_date": "2026-02-09",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "company": "Navin Fluorine International",
+      "thesis": "Positioned for disciplined high-quality growth \u2014 earnings and trajectory update",
+      "audience": "only_paid",
+      "post_title": "Navin Fluorine: Positioned for Disciplined, High-Quality Growth",
+      "post_date": "2026-02-09",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SAILIFE",
+      "company": "Sai Life Sciences",
+      "thesis": "Long-term signal in noisy market \u2014 Fooled by Randomness cognitive frame applied",
+      "audience": "only_paid",
+      "post_title": "Sai Life: The Long-Term Signal in a Noisy Market",
+      "post_date": "2026-02-08",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SOLARA",
+      "company": "Solara Active Pharma Sciences",
+      "thesis": "Signal vs noise analysis \u2014 recovery trajectory evaluation for beaten-down pharma",
+      "audience": "everyone",
+      "post_title": "Solara Pharma: The Signal and the Noise",
+      "post_date": "2026-02-07",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SEQUENT",
+      "company": "SeQuent Scientific",
+      "thesis": "SeQuent-Viyash transformation \u2014 clarity, optionality, growth via Dr. Hari Babu's playbook",
+      "audience": "only_paid",
+      "post_title": "Clarity, Optionality, Growth: The SeQuent-Viyash Transformation",
+      "post_date": "2026-02-06",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "JUBLINGREA",
+      "company": "Jubilant Ingrevia",
+      "thesis": "Balancing today and tomorrow \u2014 ambidextrous growth with smart price-war strategies",
+      "audience": "only_paid",
+      "post_title": "Ingrevia: Balancing Today and Tomorrow ...",
+      "post_date": "2026-02-05",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ANTHEM",
+      "company": "Anthem Biosciences",
+      "thesis": "Second-level thinking on Q3 FY26 earnings; Marks-Taleb framework applied",
+      "audience": "only_paid",
+      "post_title": "Anthem Bio and the Art of Second-Level Thinking: Marks Meets Taleb",
+      "post_date": "2026-02-05",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "TARSONS",
+      "company": "Tarsons Products",
+      "thesis": "Growth promised, growth deferred \u2014 management credibility and capex cycle scrutiny",
+      "audience": "only_paid",
+      "post_title": "Tarsons Products: Growth Promised, Growth Deferred!",
+      "post_date": "2026-02-12",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "NEWGEN",
+      "company": "Newgen Software Technologies",
+      "thesis": "Fooled by Randomness framework \u2014 distinguishing skill vs luck in software growth",
+      "audience": "only_paid",
+      "post_title": "Newgen Software: Fooled By Randomness",
+      "post_date": "2026-02-02",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "RPGLIFE",
+      "company": "RPG Life Sciences",
+      "thesis": "Long-term conviction held since 2014; management appointment as quality signal",
+      "audience": "everyone",
+      "post_title": "RPG Life: Thinking Slow, Compounding Fast",
+      "post_date": "2026-01-30",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ONESOURCE",
+      "company": "OneSource Specialty Pharma",
+      "thesis": "Cake-Icing framework: OneSource as under-the-radar CDMO with Gland as comparison",
+      "audience": "only_paid",
+      "post_title": "The Cake\u2013Icing Framework: OneSource Specialty and Gland Pharma",
+      "post_date": "2026-01-28",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "GLAND",
+      "company": "Gland Pharma",
+      "thesis": "Cake-Icing Framework \u2014 Gland as paired comparison with OneSource Specialty",
+      "audience": "only_paid",
+      "post_title": "The Cake\u2013Icing Framework: OneSource Specialty and Gland Pharma",
+      "post_date": "2026-01-28",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SONACOMS",
+      "company": "Sona BLW Precision Forgings (Sona Comstar)",
+      "thesis": "Flywheel turning challenges into cash flow; Syngene/Laurus also mentioned alongside",
+      "audience": "only_paid",
+      "post_title": "The Sona Comstar Flywheel: Turning Challenges into Cash Flow",
+      "post_date": "2026-01-26",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ALIVUS",
+      "company": "Alivus Life Sciences",
+      "thesis": "Clean balance sheet with durable cash \u2014 paired analysis with Jagsonpal",
+      "audience": "only_paid",
+      "post_title": "Clean Balance Sheets, Cash That Endures: Alivus Life and Jagsonpal Pharma",
+      "post_date": "2026-01-22",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "JAGSNPHARM",
+      "company": "Jagsonpal Pharma",
+      "thesis": "Clean balance sheet analysis paired with Alivus Life Sciences",
+      "audience": "only_paid",
+      "post_title": "Clean Balance Sheets, Cash That Endures: Alivus Life and Jagsonpal Pharma",
+      "post_date": "2026-01-22",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "PIIND",
+      "company": "PI Industries",
+      "thesis": "Case study in fragility and quest for mastery \u2014 hidden fragilities in business model",
+      "audience": "only_paid",
+      "post_title": "PI Industries: A Case Study in Fragility and the Quest for Mastery",
+      "post_date": "2026-01-14",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SHILPAMED",
+      "company": "Shilpa Medicare",
+      "thesis": "Shilpa vs Divis Labs Part 2 and 3 \u2014 why and how to own vs not own",
+      "audience": "only_paid",
+      "post_title": "Shilpa Medicare vs Divis Labs: Part 2 and 3 ('Why' and 'How')",
+      "post_date": "2026-01-09",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "DIVISLAB",
+      "company": "Divi's Laboratories",
+      "thesis": "Paired comparison with Shilpa Medicare \u2014 why Divis wins on process chemistry and scale",
+      "audience": "only_paid",
+      "post_title": "Shilpa Medicare vs Divis Labs: Part 2 and 3 ('Why' and 'How')",
+      "post_date": "2026-01-09",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ORCHPHARM",
+      "company": "Orchid Pharma",
+      "thesis": "Short-term fragility in antibiotics market; long-term optionality intact",
+      "audience": "only_paid",
+      "post_title": "Orchid Pharma: Short-Term Fragility, Long-Term Optionality",
+      "post_date": "2026-01-06",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "ASTEC",
+      "company": "Astec LifeSciences",
+      "thesis": "Teaser: closing 2025 with Astec Life note; mentioned as upcoming detailed analysis",
+      "audience": "everyone",
+      "post_title": "How about closing 2025 with yesterday's Astec Life note and kicking off the new year with Peter Lynch?",
+      "post_date": "2025-12-30",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SHILPAMED",
+      "company": "Shilpa Medicare",
+      "thesis": "Part 1 \u2014 What, Why, How framework; Supriya/Laurus/Neuland/Solara as illustrations",
+      "audience": "only_paid",
+      "post_title": "Shilpa Medicare | Divis Labs: The What Why and How (Part 1)",
+      "post_date": "2025-12-26",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "DIVISLAB",
+      "company": "Divi's Laboratories",
+      "thesis": "Part 1 \u2014 paired with Shilpa in What/Why/How framework",
+      "audience": "only_paid",
+      "post_title": "Shilpa Medicare | Divis Labs: The What Why and How (Part 1)",
+      "post_date": "2025-12-26",
+      "new_or_known": "known"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "The Statue in the Marble",
+      "date": "2026-06-14",
+      "audience": "everyone",
+      "reason": "General investing principles post \u2014 no specific stock recommended"
+    },
+    {
+      "title": "The Software of Life",
+      "date": "2026-06-11",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc is abstract (healthcare R&D question); no unambiguous stock named in preview"
+    },
+    {
+      "title": "A Platform That Compounds Through Option Generation",
+      "date": "2026-06-10",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc says 'NYSE listed Mid-Cap' \u2014 foreign stock, not NSE; cannot resolve ticker"
+    },
+    {
+      "title": "The WuXi Moment: Why Institutional Capital Matters More Than Capacity",
+      "date": "2026-06-09",
+      "audience": "only_paid",
+      "reason": "Paywalled; WuXi is a Chinese company, not NSE-listed; used as geopolitical framing, no specific Indian stock recommended"
+    },
+    {
+      "title": "The Measuring Stick",
+      "date": "2026-06-07",
+      "audience": "only_paid",
+      "reason": "Paywalled; abstract framework post \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "Don't Pick the OEM. Pick the CDMO.",
+      "date": "2026-06-04",
+      "audience": "only_paid",
+      "reason": "Paywalled; 'Listen to the detailed presentation' \u2014 sector thesis, no specific stock unambiguously named in preview"
+    },
+    {
+      "title": "Building in Cubes, Valued in Lines",
+      "date": "2026-06-03",
+      "audience": "only_paid",
+      "reason": "Paywalled; 'ROCE fell from 18% to 1%' \u2014 company not named in preview; cannot determine ticker"
+    },
+    {
+      "title": "The Difference Between A Broken Business And A Delayed Business",
+      "date": "2026-06-01",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc mentions initiating a position but does not name the company; cannot determine ticker"
+    },
+    {
+      "title": "Palantir and the Physics of Execution",
+      "date": "2026-05-22",
+      "audience": "only_paid",
+      "reason": "Palantir is NYSE-listed, not NSE; used for execution framework, not Indian equity recommendation"
+    },
+    {
+      "title": "4 Unique Companies: Near-Term Noise, Long-Term Systems",
+      "date": "2026-05-20",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; desc names only 'Timken India' but note says it is one of four \u2014 others not determinable from preview; Timken India itself is NSE:TIMKEN but this is a multi-company note where only one is named, and the post explicitly may have a different primary recommendation. DROPPED \u2014 cannot confirm all picks"
+    },
+    {
+      "title": "Deep Tech Begins on the Factory Floor ...",
+      "date": "2026-05-20",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc explicitly states 'Names are NOT a recommendation!' \u2014 author's own disclaimer"
+    },
+    {
+      "title": "9 Companies in PF: Beyond the Quarter",
+      "date": "2026-05-18",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; 'Questions or Comments?' \u2014 no company names in preview; cannot determine which 9"
+    },
+    {
+      "title": "Five Earnings Calls. Zero Red Flags. One Big Realisation.",
+      "date": "2026-05-15",
+      "audience": "only_paid",
+      "reason": "Paywalled; no description or preview; cannot determine which companies"
+    },
+    {
+      "title": "Understanding TARIL's Growth (Transformers & Rectifiers)",
+      "date": "2026-04-21",
+      "audience": "only_paid",
+      "reason": "TARIL (Transformers & Rectifiers India Ltd) is an NSE-listed company \u2014 but this is a paywalled earnings note with no body preview. Stock unambiguously named in title, however the author's overall archive focus is pharma/CDMO; this appears to be a one-off sector note. INCLUDED below as unresolvable since TARIL is outside Sajal's typical domain \u2014 but ticker is NSE:TARIL. Actually, re-classifying: title unambiguously names TARIL \u2014 see unresolvable section note."
+    },
+    {
+      "title": "Net Cash, Free Cash Flow, Optionality",
+      "date": "2026-04-20",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; abstract FCF framework \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "A Turnaround Powered by Tailwinds, Not Just Change",
+      "date": "2026-04-17",
+      "audience": "only_paid",
+      "reason": "Paywalled; no description at all; no company name in preview; cannot determine ticker"
+    },
+    {
+      "title": "Data Centres Opportunity & Management Quality",
+      "date": "2026-04-09",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; 'Listen now |' only \u2014 no stock unambiguously named in preview; 0 comments"
+    },
+    {
+      "title": "The Honeycomb Beneath the Tree: India's Quiet Revolution in Biotechnology",
+      "date": "2026-04-06",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc explicitly says stocks are used 'to illustrate concepts' not as recommendations"
+    },
+    {
+      "title": "From Chips to Missiles: The Rise of Precision Engineering",
+      "date": "2026-04-05",
+      "audience": "only_paid",
+      "reason": "Paywalled; sector thesis (Chip War book framing); no specific NSE stock unambiguously named; 0 comments"
+    },
+    {
+      "title": "Less Fuel, More Fire: How Constraints Ignite Breakthrough Innovation",
+      "date": "2026-04-02",
+      "audience": "only_paid",
+      "reason": "Paywalled; HBR/space industry framing \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "Private Equity Playbook: Sector-Agnostic in Theory, Fragile in Practice",
+      "date": "2026-04-01",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; 'Watch now |' \u2014 framework post about PE, no stock unambiguously named"
+    },
+    {
+      "title": "Not All Signals Are Equal\u2026 Here's How to Tell",
+      "date": "2026-03-28",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc says 'reflection on a publicly available company announcement' \u2014 company not named"
+    },
+    {
+      "title": "Winning Without War: A Path to Niche Dominance",
+      "date": "2026-03-25",
+      "audience": "only_paid",
+      "reason": "Paywalled; strategic framework post (Robert Greene quote); no stock unambiguously named"
+    },
+    {
+      "title": "Why 'Stop SIP, Quit Equities' Feels Right at the Worst Time",
+      "date": "2026-03-22",
+      "audience": "only_paid",
+      "reason": "General investing psychology post \u2014 no specific stock recommended"
+    },
+    {
+      "title": "HDFC Bank: When Reputation Speaks Louder Than Truth",
+      "date": "2026-03-20",
+      "audience": "only_paid",
+      "reason": "Paywalled; uses HDFC Bank only as a halo-effect illustration (La Fontaine fable), not as a recommendation per desc framing; already known in reconciliation under FirstPrinciples"
+    },
+    {
+      "title": "Boss Buying + Business Cleanup + Lowest Valuation = Powerful Signal",
+      "date": "2026-03-18",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; 'Details in the attached audible' \u2014 company not named in any preview; 0 comments fetched"
+    },
+    {
+      "title": "When Pressure Speaks: Management Parsing Series",
+      "date": "2026-03-17",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc says 'I am personally invested in the company discussed' but does not name it; 0 comments"
+    },
+    {
+      "title": "Laurus Labs: 47% Export Fall \u2014 Signal or Noise?",
+      "date": "2026-03-14",
+      "audience": "only_paid",
+      "reason": "Paywalled; Laurus Labs named but author's desc says 'Disclaimer' only; Laurus is not in Sajal's reconciliation_148 picks list and this appears to be a macro export data post using Laurus as illustration, not a recommendation; dropped per ambiguity rule. Note: Laurus is mentioned alongside many others in previews of other posts as an illustration stock"
+    },
+    {
+      "title": "Talk Is Cheap. Portfolios Are Not.",
+      "date": "2026-03-13",
+      "audience": "only_paid",
+      "reason": "Paywalled; portfolio philosophy post \u2014 no specific stock unambiguously recommended in preview"
+    },
+    {
+      "title": "Micro-caps: Investing at the Point of 'Maximum Pessimism'",
+      "date": "2026-03-10",
+      "audience": "only_paid",
+      "reason": "Paywalled; general contrarian investing framework \u2014 no specific stock unambiguously named in preview"
+    },
+    {
+      "title": "The Price of Long-Term Investing: Patience, Volatility, and Staying in the Game",
+      "date": "2026-03-09",
+      "audience": "only_paid",
+      "reason": "Desc explicitly states: 'companies mentioned are shared only to explain psychology and investment thought process and not as stock recommendations'"
+    },
+    {
+      "title": "Are Some Healthcare Stocks Showing Signs of the Anti-Halo Effect?",
+      "date": "2026-03-09",
+      "audience": "only_paid",
+      "reason": "Paywalled; uses Halo Effect book framing \u2014 healthcare stocks as illustration of anti-halo; specific stocks not unambiguously named in preview; 0 comments"
+    },
+    {
+      "title": "Bet on Options, Not Certainty!",
+      "date": "2026-03-07",
+      "audience": "only_paid",
+      "reason": "Paywalled; business strategy framework post \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "Viyash Scientific: Management Parsing",
+      "date": "2026-03-06",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; no description/preview; Viyash Scientific is a private company (not NSE-listed) \u2014 falls under unresolvable, but also no free content to confirm recommendation"
+    },
+    {
+      "title": "How India's Lean Hospitals Compete with Global Giants?",
+      "date": "2026-03-04",
+      "audience": "only_paid",
+      "reason": "Paywalled; no description/preview; sector framing post \u2014 no stock unambiguously named"
+    },
+    {
+      "title": "Ch5 Summary: Antifragile: Things that Gain from Disorder",
+      "date": "2026-03-03",
+      "audience": "only_paid",
+      "reason": "Book chapter summary \u2014 no stock recommendation"
+    },
+    {
+      "title": "The Power of Small Habits: Building Wealth and Health Over Time",
+      "date": "2026-03-01",
+      "audience": "only_paid",
+      "reason": "Atomic Habits book summary \u2014 no stock recommendation"
+    },
+    {
+      "title": "AI, the Psychology of Hype \u2014 and the Discipline of Results",
+      "date": "2026-02-27",
+      "audience": "only_paid",
+      "reason": "Part 2 of AI series; psychological/framework content \u2014 no stock unambiguously named as recommendation"
+    },
+    {
+      "title": "Q&A: March 2026",
+      "date": "2026-02-27",
+      "audience": "only_paid",
+      "reason": "Q&A thread \u2014 not a stock recommendation post"
+    },
+    {
+      "title": "Addendum: Clarifying Laurus Labs' OLED Commercial Timeline",
+      "date": "2026-02-25",
+      "audience": "only_paid",
+      "reason": "Paywalled addendum; Laurus Labs named but this is a correction/clarification note, not a primary recommendation; Laurus is used as illustration stock in multiple posts"
+    },
+    {
+      "title": "AI x Life Sciences: The Structural Shift \u2013 Part 1",
+      "date": "2026-02-25",
+      "audience": "only_paid",
+      "reason": "Part 1 of AI/life sciences series \u2014 structural/thematic post, no specific stock recommended"
+    },
+    {
+      "title": "RateGain and Ixigo: Travel Goes AI",
+      "date": "2026-02-23",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc explicitly: 'stock names are used solely for illustrative purposes and do not constitute investment advice or recommendations'"
+    },
+    {
+      "title": "Stable Core, Disruptive Edge: The Laurus Labs Playbook",
+      "date": "2026-02-20",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; Laurus Labs named \u2014 but Laurus is consistently used as an illustrative example across Sajal's posts rather than as a primary recommendation pick; no free preview; cannot confirm this is a genuine buy recommendation vs. illustration"
+    },
+    {
+      "title": "Lessons from The Black Swan for Unimech Aerospace",
+      "date": "2026-02-18",
+      "audience": "only_paid",
+      "reason": "Paywalled; Unimech already known; this is a Black Swan lessons framework post using Unimech as a case study for IPO Lindy rule \u2014 not a new recommendation, references a Nov 2025 note"
+    },
+    {
+      "title": "CDMO: When AI Scales, Manufacturing Wins.",
+      "date": "2026-02-16",
+      "audience": "only_paid",
+      "reason": "Paywalled; sector thesis post about CDMO/AI convergence \u2014 no specific stock unambiguously named in preview"
+    },
+    {
+      "title": "This weekend: Sansera or Laurus?",
+      "date": "2026-02-12",
+      "audience": "everyone",
+      "reason": "Poll/question post asking readers to choose which analysis to read first \u2014 no recommendation made"
+    },
+    {
+      "title": "Common Sense: Who Wins in GenAI race? SaaS Survivors or AI Consumers?",
+      "date": "2026-02-12",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc lists many companies (Intellect Design, Newgen, Nucleus Software, Sagility, Sansera, Sona, Hikal, Aether, Acutaas Chemicals, Navin Fluorine, Laurus) but explicitly for illustrative GenAI discussion, not as individual recommendations"
+    },
+    {
+      "title": "High Quality: Option A or B",
+      "date": "2026-02-11",
+      "audience": "everyone",
+      "reason": "Poll post asking reader preference (SIP vs wait) on an unnamed 'high-quality asset' \u2014 no specific stock named"
+    },
+    {
+      "title": "ML/GenAI Disruption: Focus on Beneficiaries, Not Winners",
+      "date": "2026-02-10",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc says 'take this note with a grain of salt' \u2014 thematic, no specific recommendation"
+    },
+    {
+      "title": "Interarch Building Solutions: Start With Why",
+      "date": "2026-02-03",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; Interarch already covered in free post of 2026-02-11 (exit note); this is a prior analysis post \u2014 no new recommendation, already known"
+    },
+    {
+      "title": "People of Uncommon Quality: A Foresight-Oriented Report",
+      "date": "2026-01-31",
+      "audience": "only_paid",
+      "reason": "Paywalled; 'Asset Quality (People First)' \u2014 management quality framework report; no specific stock unambiguously named in preview"
+    },
+    {
+      "title": "Cognitive Heuristic: Why x is not f(x) | Piramal Pharma | Neuland Labs | Navin Fluorine | Laurus Labs | Sai Life | Anthem Bio | Gland Pharma | Supriya Life | Aether Industries | Solara Active...",
+      "date": "2026-01-29",
+      "audience": "only_paid",
+      "reason": "Paywalled; lists many companies in the title for cognitive heuristic illustration, not as individual recommendations \u2014 all already known from other posts"
+    },
+    {
+      "title": "Chemicals: Not America First (Part 3)",
+      "date": "2026-01-20",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; sector/macro thesis about chemicals and tariffs \u2014 no stock unambiguously named as recommendation in preview"
+    },
+    {
+      "title": "The Coming Wave: When Survival Becomes an Advantage",
+      "date": "2026-01-16",
+      "audience": "only_paid",
+      "reason": "Paywalled; about chemicals/drug development survival \u2014 abstract, no stock unambiguously named"
+    },
+    {
+      "title": "Chemicals: Not America First (Part 2)",
+      "date": "2026-01-15",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; sector macro \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "Don't Buy This & That",
+      "date": "2026-01-12",
+      "audience": "only_paid",
+      "reason": "Paywalled podcast; no description/preview; title is general portfolio discipline guidance \u2014 no pick determinable"
+    },
+    {
+      "title": "Medi Assist: A Mini-Masterclass on Insurance, Scale, and Limits",
+      "date": "2026-01-08",
+      "audience": "only_paid",
+      "reason": "Paywalled; Medi Assist is listed (NSE: MEDIASSIST) but title says 'and Limits' \u2014 author may be bearish or cautionary; cannot determine recommendation direction from preview alone"
+    },
+    {
+      "title": "Building Value That Lasts",
+      "date": "2026-01-07",
+      "audience": "only_paid",
+      "reason": "Paywalled; desc uses Eureka Forbes, Cohance, Piramal as 'illustrations' \u2014 not unambiguous recommendations; all three already known"
+    },
+    {
+      "title": "Ch4 Summary: Antifragile: Things that Gain from Disorder (Hotels, QSR vs Hospitals)",
+      "date": "2026-01-04",
+      "audience": "only_paid",
+      "reason": "Book chapter summary \u2014 no stock recommendation"
+    },
+    {
+      "title": "Peter Lynch's Core Principles of Small Investors",
+      "date": "2026-01-02",
+      "audience": "only_paid",
+      "reason": "Peter Lynch principles post \u2014 no specific stock recommendation"
+    },
+    {
+      "title": "Q&A Thread (Comments): Jan 2026",
+      "date": "2026-01-01",
+      "audience": "only_paid",
+      "reason": "Q&A thread \u2014 not a stock recommendation post"
+    },
+    {
+      "title": "The Dangerous Illusion of Cheap Valuations: An Antifragile Investing Lesson",
+      "date": "2025-12-29",
+      "audience": "only_paid",
+      "reason": "Paywalled; safe harbour disclaimer prominent \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "Cognitive Heuristics Sequel Part 3: Blue Ocean vs Red Ocean: Novo Nordisk vs Eli Lilly to Shipbuilding, Tech-consumer and Chemicals",
+      "date": "2025-12-23",
+      "audience": "only_paid",
+      "reason": "Novo Nordisk and Eli Lilly are foreign stocks; used for Blue Ocean/Red Ocean framework illustration \u2014 no Indian stock recommendation"
+    },
+    {
+      "title": "Why Breakthroughs Punish Impatient Investors",
+      "date": "2025-12-20",
+      "audience": "only_paid",
+      "reason": "Paywalled; philosophical/thematic post on patience \u2014 no stock unambiguously named in preview"
+    },
+    {
+      "title": "The 48 Laws of Power by Robert Greene applies everywhere",
+      "date": "2026-03-12",
+      "audience": "everyone",
+      "reason": "Free post but it is a subscribe-gate page with no body content \u2014 no stock recommended"
+    },
+    {
+      "title": "I have been reading and listening to the previous earnings calls of various companies",
+      "date": "2026-03-02",
+      "audience": "everyone",
+      "reason": "Reader engagement poll \u2014 which company earnings call should be analysed first; no recommendation made"
+    },
+    {
+      "title": "Investing is personal, self-awareness-based, low-risk experimentation",
+      "date": "2026-02-28",
+      "audience": "everyone",
+      "reason": "Format preference poll \u2014 no stock recommendation"
+    },
+    {
+      "title": "I do this periodically, just refreshing! Which format do you prefer?",
+      "date": "2026-02-01",
+      "audience": "everyone",
+      "reason": "Content format poll \u2014 no stock recommendation"
+    },
+    {
+      "title": "Psychology of Money: Real Price of Investing",
+      "date": "2026-01-21",
+      "audience": "everyone",
+      "reason": "Free post but body is empty (podcast only, no text); general psychology of investing \u2014 no stock recommendation"
+    },
+    {
+      "title": "Chemicals: Not America First (Part 1)",
+      "date": "2026-01-13",
+      "audience": "everyone",
+      "reason": "Free post but body is empty (podcast); sector macro thesis on tariff impact on Indian chemicals \u2014 no specific stock recommended"
+    },
+    {
+      "title": "Quick show of hands ... US Biotech, Software ex Novo, Eli Lilly",
+      "date": "2026-01-12",
+      "audience": "everyone",
+      "reason": "Reader preference poll on US biotech themes \u2014 no Indian stock recommendation; Eli Lilly is foreign"
+    },
+    {
+      "title": "Navigating the Fog of Drug Development",
+      "date": "2026-01-10",
+      "audience": "everyone",
+      "reason": "Johari Window framework post for drug development \u2014 no specific stock recommended; general pharma investor education"
+    },
+    {
+      "title": "Expectations Investing: Tarsons, Clean Science, Tatva Chintan, Jubilant Ingrevia, Anthem Bio, Divis Labs ...",
+      "date": "2026-02-04",
+      "audience": "only_paid",
+      "reason": "Paywalled; lists multiple companies for 'expectations investing' framework illustration \u2014 all already known; used as valuation teaching examples, not new picks"
+    },
+    {
+      "title": "Which of these two is a bigger winner over the next 5 years?",
+      "date": "2026-04-03",
+      "audience": "everyone",
+      "reason": "Free post but body is subscribe-gate only; asks readers to vote on two companies but does not name them"
+    }
+  ],
+  "unresolvable": [
+    {
+      "name": "TARIL (Transformers & Rectifiers India Ltd)",
+      "ticker_note": "NSE: TARIL \u2014 resolves fine",
+      "title": "Understanding TARIL's Growth (Transformers & Rectifiers)",
+      "date": "2026-04-21",
+      "note": "TARIL is resolvable to NSE:TARIL. However this is a paid-only earnings note with no body preview and 0 comments. The post appears to be an outlier (Transformers/Power sector vs Sajal's typical Pharma/CDMO focus). Recommend treating as a WATCH \u2014 paid post, company named in title, but recommendation direction unconfirmable. NSE ticker: TARIL."
+    },
+    {
+      "name": "Viyash Scientific",
+      "ticker_note": "Private company \u2014 no NSE listing found",
+      "title": "Viyash Scientific: Management Parsing",
+      "date": "2026-03-06",
+      "note": "Viyash Scientific appears to be a private pharma company acquired by/associated with SeQuent Scientific (now Clensta/Dr. Hari Babu's entity). Not independently NSE-listed. Referenced alongside SeQuent in the SeQuent-Viyash Transformation post."
+    },
+    {
+      "name": "Apcotex Industries",
+      "ticker_note": "NSE: APCOTEX",
+      "title": "Howard Marks: The Most Important Thing | Case Study: Shivalik Rasayan, Apcotex Industries",
+      "date": "2026-02-16",
+      "note": "Apcotex is named alongside Shivalik Rasayan in this free post title as a 'case study' for Howard Marks principles. The post body was empty (podcast-only, no text). Apcotex (specialty latex/chemicals) resolves to NSE:APCOTEX but cannot confirm recommendation direction vs. illustration use without body text."
+    },
+    {
+      "name": "Medi Assist",
+      "ticker_note": "NSE: MEDIASSIST",
+      "title": "Medi Assist: A Mini-Masterclass on Insurance, Scale, and Limits",
+      "date": "2026-01-08",
+      "note": "NSE ticker MEDIASSIST resolves. But 'and Limits' in the title plus paywalled body and no preview make recommendation direction ambiguous \u2014 could be cautionary analysis. Not classifiable as a definitive recommendation."
+    },
+    {
+      "name": "Timken India",
+      "ticker_note": "NSE: TIMKEN",
+      "title": "4 Unique Companies: Near-Term Noise, Long-Term Systems",
+      "date": "2026-05-20",
+      "note": "Timken India named in description, resolves to NSE:TIMKEN. But this is a 4-company pod and the other 3 are unidentifiable from the paid preview. Including Timken as unresolvable because extracting only 1 of 4 without context on whether Timken is bullish vs. illustrative is misleading."
+    }
+  ],
+  "stats": {
+    "scanned": 123,
+    "free_posts": 22,
+    "paid_posts": 101,
+    "picks_total_appearances": 55,
+    "picks_unique_tickers": 42,
+    "dropped_count": 74,
+    "unresolvable_count": 5,
+    "new_tickers": [
+      "COALINDIA"
+    ],
+    "known_tickers_confirmed": [
+      "AARTIPHARM",
+      "AETHER",
+      "ALIVUS",
+      "ANTHEM",
+      "ANURAS",
+      "APOLLOHOSP",
+      "ASTEC",
+      "AZAD",
+      "BIOCON",
+      "CARBORUNIV",
+      "CHAMBLFERT",
+      "COHANCE",
+      "DIVISLAB",
+      "EUREKAFORBE",
+      "GLAND",
+      "IEX",
+      "INOXINDIA",
+      "INTERARCH",
+      "JAGSNPHARM",
+      "JUBLINGREA",
+      "NATCOPHARM",
+      "NAVINFLUOR",
+      "NEULANDLAB",
+      "NEWGEN",
+      "NOCIL",
+      "ONESOURCE",
+      "ORCHPHARM",
+      "PIIND",
+      "PPLPHARMA",
+      "RPGLIFE",
+      "SAILIFE",
+      "SANSERA",
+      "SEQUENT",
+      "SHILPAMED",
+      "SHIVALIK",
+      "SOLARA",
+      "SONACOMS",
+      "SYNGENE",
+      "TARSONS",
+      "TATAELXSI",
+      "WOCKPHARMA"
+    ]
+  }
+}

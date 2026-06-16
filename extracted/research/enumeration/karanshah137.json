@@ -1,0 +1,278 @@
+{
+  "handle": "karanshah137",
+  "pub_url": "https://karanshah137.substack.com",
+  "scanned": 23,
+  "scanned_breakdown": {
+    "karan_substack_deep_dives": 19,
+    "beyond_the_ticker_editorials": 4,
+    "beyond_the_ticker_with_picks": 2,
+    "beyond_the_ticker_no_picks": 2
+  },
+  "picks": [
+    {
+      "post_no": 60,
+      "date": "2026-05-31",
+      "series": "Karan's Substack",
+      "title": "Exicom Tele-Systems's ₹1,400 Crore Secret Nobody Is Talking About",
+      "ticker": "EXICOMTELE",
+      "company": "Exicom Tele-Systems Ltd",
+      "thesis": "EV charging + telecom power systems; Tritium acquisition unlocks global EV infra platform",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 59,
+      "date": "2026-05-09",
+      "series": "Karan's Substack",
+      "title": "This Tiny Indian Company is Quietly Building the Backbone of the Global Energy Transition",
+      "ticker": "QPOWER",
+      "company": "Quality Power Electrical Equipments Ltd",
+      "thesis": "HVDC reactor + FACTS/STATCOM equipment; non-Chinese alternative for decade-long global grid modernization cycle",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 58,
+      "date": "2026-04-24",
+      "series": "Karan's Substack",
+      "title": "Waaree Renewable Tech: From 'Just Another Solar EPC' to India's Hidden Energy Infra Monopoly?",
+      "ticker": "WAAREERTL",
+      "company": "Waaree Renewable Technologies Ltd",
+      "thesis": "Solar EPC transitioning to integrated energy platform with BESS + IPP (Waaree 2.0 thesis)",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 57,
+      "date": "2026-04-10",
+      "series": "Karan's Substack",
+      "title": "The Plastic Gold Rush Nobody Is Pricing In (Yet)",
+      "ticker": "GANECOS",
+      "company": "Ganesha Ecosphere Ltd",
+      "thesis": "India's largest PET recycler; EPR mandates force 30-60% recycled content creating structural captive B2B demand",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 56,
+      "date": "2026-03-13",
+      "series": "Karan's Substack",
+      "title": "Paras Defence: The Small Defence Company Quietly Building India's Eyes in the Sky",
+      "ticker": "PARASDEF",
+      "company": "Paras Defence and Space Technologies Ltd",
+      "thesis": "Optics/electro-optics/anti-drone moat; periscope + hyperspectral cameras + defence semiconductor initiative",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 55,
+      "date": "2026-03-06",
+      "series": "Karan's Substack",
+      "title": "DEE Development Engineers: The Hidden Industrial Giant Quietly Riding India's Power Boom",
+      "ticker": "DEEDEV",
+      "company": "DEE Development Engineers Ltd",
+      "thesis": "India's largest process piping solutions provider; power + oil-gas + hydrogen infrastructure capex beneficiary",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 54,
+      "date": "2026-02-27",
+      "series": "Karan's Substack",
+      "title": "Schneider Electric Infra: The Silent Infra Compounding Machine Riding India's Digital Energy Boom",
+      "ticker": "SCHNEIDER",
+      "company": "Schneider Electric Infrastructure Ltd",
+      "thesis": "MV/LV switchgear + transformers; data centre + renewable integration capex compounding machine",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 53,
+      "date": "2026-02-20",
+      "series": "Karan's Substack",
+      "title": "From Losses to Liftoff? How TVS Supply Chain Built a ₹6,300 Crore Runway for Takeoff",
+      "ticker": "TVSSCL",
+      "company": "TVS Supply Chain Solutions Ltd",
+      "thesis": "Global 3PL turnaround story; ₹6,300 Cr order pipeline + new aerospace/defence logistics contract wins",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 52,
+      "date": "2026-02-13",
+      "series": "Karan's Substack",
+      "title": "Garware Hi-Tech Films: When the Numbers Look Soft but the Story Quietly Levels Up",
+      "ticker": "GRWRHITECH",
+      "company": "Garware Hi-Tech Films Ltd",
+      "thesis": "Specialty TPU films (PPF + architectural); premium segment mix shift structurally drives margin re-rating",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 51,
+      "date": "2026-02-05",
+      "series": "Karan's Substack",
+      "title": "From Inventory Hangover to Earnings Euphoria: The Sharda Cropchem Reset Story",
+      "ticker": "SHARDACRP",
+      "company": "Sharda Cropchem Ltd",
+      "thesis": "Asset-light dossier agrochemical exporter; inventory destocking ended, Europe/LATAM volume recovery in play",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 50,
+      "date": "2026-01-28",
+      "series": "Karan's Substack",
+      "title": "The Bank That Refused to Stay Small",
+      "ticker": "UJJIVANSFB",
+      "company": "Ujjivan Small Finance Bank Ltd",
+      "thesis": "SFB reinvention from unsecured MFI to secured lending; 56% secured book growth, universal bank license target",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 49,
+      "date": "2026-01-21",
+      "series": "Karan's Substack",
+      "title": "JTL Industries: The Steel Pipe Company That Quietly Became an Infra & Defence Play",
+      "ticker": "JTLINDUS",
+      "company": "JTL Industries Ltd",
+      "thesis": "ERW/spiral steel pipes + brass foil for defence; Jal Jeevan Mission + defence diversification thesis",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 48,
+      "date": "2026-01-14",
+      "series": "Karan's Substack",
+      "title": "MTAR Technologies: The Order Book Is Exploding… But the P&L is not.",
+      "ticker": "MTAR",
+      "company": "MTAR Technologies Ltd",
+      "thesis": "Precision aerospace/nuclear/fuel-cell engineering; exploding order book with revenue recognition lag as risk",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 47,
+      "date": "2026-01-07",
+      "series": "Karan's Substack",
+      "title": "Entero Healthcare: India's Silent Pharma Consolidator Is Entering Its Second Act",
+      "ticker": "ENTERO",
+      "company": "Entero Healthcare Solutions Ltd",
+      "thesis": "B2B pharma distribution consolidator; buy-and-build via M&A + HealthEdge tech platform for second-act growth",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 46,
+      "date": "2025-12-31",
+      "series": "Karan's Substack",
+      "title": "Hindustan Copper: India's Quiet Monopoly Riding the Metal of the Future",
+      "ticker": "HINDCOPPER",
+      "company": "Hindustan Copper Ltd",
+      "thesis": "India's only integrated copper mining PSU; EV/renewable copper supercycle + mine expansion + NTPC MoU",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 45,
+      "date": "2025-12-24",
+      "series": "Karan's Substack",
+      "title": "Rain After the Drought: The Turnaround Nobody Was Watching in Rain Industries",
+      "ticker": "RAIN",
+      "company": "Rain Industries Ltd",
+      "thesis": "Carbon materials + cement turnaround; active deleveraging + aluminium cycle recovery enabling re-rating",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 44,
+      "date": "2025-12-14",
+      "series": "Karan's Substack",
+      "title": "Rolex Rings Ltd: When the Stock Runs Ahead of the Story (and Why the Story Still Matters)",
+      "ticker": "ROLEXRINGS",
+      "company": "Rolex Rings Ltd",
+      "thesis": "Forged bearing rings auto-ancillary; premium valuation justified by export diversification shielding US tariff risk",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 43,
+      "date": "2025-12-07",
+      "series": "Karan's Substack",
+      "title": "How Birlasoft pulled off a 369 bps margin jump, won Tier-1 displacement deals, and positioned itself at the front of the AI wave",
+      "ticker": "BSOFT",
+      "company": "Birlasoft Ltd",
+      "thesis": "Mid-tier IT; 369bps EBITDA margin expansion + Tier-1 client displacement wins in manufacturing/ERP verticals",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": 42,
+      "date": "2025-11-30",
+      "series": "Karan's Substack",
+      "title": "The Apparel Exporter That Turned a Crisis Into a Catalyst: Pearl Global's Reinvention Story",
+      "ticker": "PGIL",
+      "company": "Pearl Global Industries Ltd",
+      "thesis": "Apparel exporter (China+1/Bangladesh); turned US tariff crisis into multi-geography capacity diversification advantage",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": "BTT_10",
+      "date": "2026-03-15",
+      "series": "Beyond The Ticker",
+      "title": "The $1 Billion Recycler: How Jain Resource Recycling Is Turning Scrap Into a Global Metals Empire",
+      "ticker": "JAINRESOUR",
+      "company": "Jain Resource Recycling Ltd",
+      "thesis": "Non-ferrous metal recycler sourcing scrap from 120+ countries; copper-lead-aluminium at scale as ore mines decline",
+      "audience": "everyone",
+      "new_or_known": "new",
+      "ticker_note": "CAUTION: Recent SME/NSE Emerge IPO (FY25). Ticker 'JAINRESOUR' is approximate — verify on NSE Emerge before use. Governance flag: CRISIL noted promoter loan repayment from IPO proceeds."
+    },
+    {
+      "post_no": "BTT_09",
+      "date": "2026-02-01",
+      "series": "Beyond The Ticker",
+      "title": "India's Quiet AI Data Center Boom (pick 1 of 2)",
+      "ticker": "ANANTRAJ",
+      "company": "Anant Raj Ltd",
+      "thesis": "Real-estate-to-data-centre pivot; Budget 2047 incentives drive hyperscaler long-lease commitments at Manesar/Panchkula",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "post_no": "BTT_09",
+      "date": "2026-02-01",
+      "series": "Beyond The Ticker",
+      "title": "India's Quiet AI Data Center Boom (pick 2 of 2)",
+      "ticker": "BHAGYANAG",
+      "company": "Bhagyanagar India Ltd",
+      "thesis": "Legacy copper wire + silver-plated busbars pivot; OEM-certified DC busbar moat inside AI data centre power supply",
+      "audience": "everyone",
+      "new_or_known": "new"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "The Biggest Money in Markets Isn't in Growth: It's in What's Quietly Dying",
+      "date": "2026-04-20",
+      "series": "Beyond The Ticker — Issue 12",
+      "reason": "Thematic editorial on value migration framework (Motilal Oswal report summary). No specific Indian stock recommended; examples cited (NVIDIA, Amazon, PhonePe, D2C brands) are illustrative macro references, not picks."
+    },
+    {
+      "title": "Being Right Is Easy. Staying Right Is Where Money Is Made.",
+      "date": "2026-04-02",
+      "series": "Beyond The Ticker — Issue 11",
+      "reason": "Investment philosophy / behavioural finance editorial. No specific company or ticker mentioned."
+    }
+  ],
+  "unresolvable": [],
+  "notes": [
+    "reconciliation_148.json uses per-writer display names (Sajal, Uday, Rohit, etc.) — 'karanshah137' appears under no writer entry. All 22 picks are therefore NEW relative to that file.",
+    "JAINRESOUR ticker is approximate — Jain Resource Recycling is an SME/NSE Emerge listing; verify exact symbol before pipeline use.",
+    "Karan's archive starts at Issue 42 (2025-11-30); Issues 1-41 predate the scraped archive (offset 0 returned 23 posts = full archive as of 2026-06-16).",
+    "BTT_09 is a genuine dual-pick: Anant Raj (primary) + Bhagyanagar India (dark horse) — both explicitly named and analysed in the body.",
+    "Issues 11 and 12 (Beyond The Ticker) are editorial; no stock name is recommended — correctly dropped per the never-fabricate rule."
+  ]
+}
