@@ -60,8 +60,8 @@ Items (edit order): **D1, D8, D9, D3, D4, D2**
 - Gate (ONCE, after all edits): back up → reindex `26_…` → confirm daemon AUTO-reloaded (D1) → `obsidian-brain-eval` generic Recall ≥0.975 → scoped lift holds (D2) → `/health` ok → graph audit A.
 - Commit: `build(phase 3): brain tech-debt D1-D4,D8,D9 (gates hold)`
 
-## [ ] Phase 4 — Brain ingestion · AI Engineer · **Sonnet** → review: **Sonnet**
-Items: **D5, D7** (time-boxed; blocked sub-items — 2025 AGM unpublished, missing DJCO sources — skipped + logged)
+## [⏸ DEFERRED 2026-06-16] Phase 4 — Brain ingestion (D5,D7) → Parking Lot (user call: low-ROI / blocked / Azure-expensive; brain already Recall 1.0 / graph A). **Resume SKIPS this → next actionable is Phase 5.**
+Items: **D5, D7** (deferred; original plan kept for when we revisit)
 - D5: 2020/21 AGM URL hunt; 10 single-session upgrades via `43_ingest_cnbc_agm_tier0.py --force`; 4 missing interviews.
 - D7: ingest Munger Daily Journal meeting transcripts as `meeting_transcript`; resolve `seed_ingestion_failures.py` `pending_munger`.
 - Gate: re-distill → reindex → reload → Recall holds + graph A.
@@ -93,7 +93,8 @@ Items: **B1, B2** (heaviest; sister tab ONLY — never touch the Action Dashboar
 ---
 
 ## 🅿 Parking lot (deferred)
-- **D6** — embedding upgrade to `text-embedding-3-large` + query expansion + scoped+rerank retry. Run AFTER Phase 4. **Sonnet** exec → **Opus** keep-or-revert (revert instant via the body-hash sidecar). Gate: keep only if generic Recall ≥ current AND scoped improves.
+- **D5 + D7 (was Phase 4)** — brain wisdom-breadth ingestion: DJCO Munger meeting transcripts (`meeting_transcript`); 2020/21 AGM + 4 missing interviews (manual source-hunt); resolve `seed_ingestion_failures.py pending_munger`; optional 10 single-session AGM re-distills. Deferred 2026-06-16 (user call) — additive only, blocked/fuzzy, Azure-expensive; brain already passes its gate. Revisit in a dedicated vault-breadth session alongside D6.
+- **D6** — embedding upgrade to `text-embedding-3-large` + query expansion + scoped+rerank retry. **Sonnet** exec → **Opus** keep-or-revert (revert instant via the body-hash sidecar). Gate: keep only if generic Recall ≥ current AND scoped improves.
 
 ## Model / token discipline (recap)
 - **Inline:** Phase 1 only. **Sonnet:** phases 0,2,3,4,5, the 6/7 builds + all code reviews. **Opus:** C1 design (tiny), B1/B2 spec + final review, D6 verdict (parked). ~8–9 agents for 26 items; Opus on <15% of the work.
