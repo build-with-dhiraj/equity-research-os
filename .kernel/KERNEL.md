@@ -54,7 +54,11 @@ A personal equity-investing operating system for Dhiraj: find — through strict
 3. **Parked (dedicated session):** D5/D7 brain wisdom-breadth ingestion + D6 embedding upgrade.
 4. **User actions:** activate alerts `launchctl load -w ~/Library/LaunchAgents/com.invest.price-alerts.plist`; confirm where the now-empty US_STOCK sleeve (~₹1.05L) went; decide held-FoF cleanup (stop-add/exit PGIM EM/Global, Kotak, Edelweiss US-Tech + China).
 
-**✅ DONE (2026-06-16): the 26 WATCH are PUBLISHED — dashboard now 150 stocks** (GILLETTE #6, TRENT #7, BHARTIARTL #14, HDFCLIFE #15, KFINTECH #26, CDSL #29…; 4 AVOIDs dossier-only; existing 124 byte-intact; reindexed 2781, daemon healthy). All 26 currently ⏳ WAIT — none in BUY-ZONE. FOREVER set still IGI & CAMS (zero new cleared).
+**✅ DONE (2026-06-16): FOREVER-30 (26 WATCH) + P2 (19) PUBLISHED — dashboard now 169 stocks.**
+- FOREVER-30: 26 WATCH (GILLETTE #6, TRENT #7, KFINTECH #26, CDSL #29…), 4 AVOID dossier-only. 0 FOREVER.
+- **P2 surfaced the FIRST COMPOUND: INDIAMART (#3, conv 4)** — clears MoS (16.6%>15% req) + beats index (IRR ~14%) + live ₹2,090 < buy-below ₹2,125 → **the FIRST and ONLY name in 🟢 BUY-ZONE across the whole hunt.** NOT FOREVER (Opus inversion held it: contestable classifieds moat + FY26 EBIT/PAT −9%/−14%). It's a buy-*candidate*, not a blind buy — re-verify before acting (study-first).
+- 18 P2 WATCH (3MINDIA #4 the best, all ⏳ WAIT), ZOTA AVOID dossier-only. P2 ran as a loop-engineered gentle-waved Workflow after a maker-burst API throttle; maker≠checker caught 2 data errors (no verdict change).
+- Existing rows byte-intact each publish; reindexed (2801 notes). **FOREVER set still IGI & CAMS.**
 
 **🎯 FOREVER hunt (the core mission) — search space now FULLY ENUMERATED (2026-06-16):** all writer archives scraped (567 posts, paywall-honest, 268 honest drops). Clean unreviewed FOREVER pool = ~18 held moat-shaped P1 (**KFINTECH = CAMS-twin, run FIRST**, then TRENT, DABUR, GILLETTE, HAVELLS, ASTRAL, LALPATHLAB, METROPOLIS, VIJAYA, ZYDUSLIFE…) + **CDSL** + the new enumeration finds (**CMSINFO, HCG** [2-writer], INDGN, TATATECH, AXISCADES, GLENMARK, EMMBI, BAJAJCON…). KEY: **IGI & CAMS (your only FOREVERs) are both Vaibhav Tambade picks** — his reading-list is the best FOREVER-finder. Run P1 one-at-a-time via stock-onboarding-pipeline (vault = binding CIO). Full pool: `BACKLOG.md` + `SOURCE_AUDIT.md` §8.
 
