@@ -83,7 +83,7 @@ Items: **C1**
 - Gate: inject a fake sub-threshold price → alert fires; normal price → silent.
 - Commit: `build(phase 6): IRR-beater price-alert layer (C1)`
 
-## [ ] Phase 7 — B1/B2 global + MF sleeve (full build) · spec **Opus** → build **Sonnet** → review **Opus**
+## [x] Phase 7 — B1/B2 global + MF sleeve (full build) · spec **Opus** → build **Sonnet** → review **Opus**
 Items: **B1, B2** (heaviest; sister tab ONLY — never touch the Action Dashboard)
 - B1: map global-operator picks → investable India-domiciled vehicles (Motilal Nasdaq-100 / S&P-500 feeders, intl FoFs); apply the same IV/IRR + vault-consult discipline.
 - B2: mutual-fund scope (passive-index core vs active eval) on a sister tab.
