@@ -1,0 +1,146 @@
+{
+  "handle": "zennivesh",
+  "pub_url": "https://zennivesh.substack.com",
+  "author": "Ankit Kanodia (Zen Nivesh Advisors)",
+  "offset_range": "0-50 (full archive)",
+  "scanned": 23,
+  "picks": [
+    {
+      "ticker": "MAXIND",
+      "company": "Max India",
+      "thesis": "Senior-living (Antara) play; deep-dive on the Max India holding structure",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "MEDIASSIST",
+      "company": "Medi Assist Healthcare Services",
+      "thesis": "Asset-light TPA leader in health insurance claims administration",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "PAYTM",
+      "company": "One97 Communications (Paytm)",
+      "thesis": "Business-pivot turnaround; payments-plus-lending platform deep dive",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "RAYMONDREL",
+      "company": "Raymond Realty",
+      "thesis": "Post-demerger real-estate arm; cheap on earnings, price-discovery phase",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SWPEL",
+      "company": "South West Pinnacle Exploration",
+      "thesis": "Coal/mineral exploration; NSE-mainboard, benefits from supply-chain disruption",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "SHRIRAMPPS",
+      "company": "Shriram Properties",
+      "thesis": "Cheap South-India developer; tiny mcap vs land/pipeline value",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "DAMCAPITAL",
+      "company": "DAM Capital Advisors",
+      "thesis": "Mid-market investment bank; capital-light, scaling deal franchise",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "LANDMARK",
+      "company": "Landmark Cars",
+      "thesis": "Premium auto-dealership platform with after-sales annuity economics",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "UNIPARTS",
+      "company": "Uniparts India",
+      "thesis": "Good business in a bad phase; post-downcycle competitive position intact",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "BRANDCONC",
+      "company": "Brand Concepts",
+      "thesis": "Licensed-luggage/accessories brand operator riding premiumization",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "MAHLOG",
+      "company": "Mahindra Logistics",
+      "thesis": "3PL/logistics play studied across listed-logistics universe webinar",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "RADIANTCMS",
+      "company": "Radiant Cash Management Services",
+      "thesis": "Spring-loading thesis; cash-logistics margin recovery on utilization",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "CMSINFO",
+      "company": "CMS Info Systems",
+      "thesis": "Spring-loading thesis; ATM/cash-mgmt yield discipline, SBI mandate",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "FINOPB",
+      "company": "Fino Payments Bank",
+      "thesis": "Spring-loading thesis; rewiring to SFB, merchant network as deposit funnel",
+      "audience": "everyone",
+      "new_or_known": "new"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Unknown & Unknowable: UU Investing"
+    },
+    {
+      "title": "Drownproofing: How to Float In The Microcap Ocean?"
+    },
+    {
+      "title": "I Said So [Maine Bola Tha]"
+    },
+    {
+      "title": "I Was Wrong for a Decade"
+    },
+    {
+      "title": "The Great Banking Debate: Private Vs Public"
+    },
+    {
+      "title": "Watchlist: The Most Potent Weapon in the Investing Wargame"
+    },
+    {
+      "title": "Microcaps are Kachra | Value Investing is dead"
+    },
+    {
+      "title": "Zen Nivesh Portfolio Advisory [ZNPA] Launch"
+    },
+    {
+      "title": "Ignorance Is Risk. Not Bliss."
+    },
+    {
+      "title": "Consumption Hiding in Plain Sight"
+    }
+  ],
+  "unresolvable": [
+    {
+      "name": "GrafTech International (NYSE: EAF)",
+      "title": "Graftech: The Phoenix of the Graphite Electrode Cycle"
+    }
+  ],
+  "notes": "Full archive = 23 posts, ALL free (audience=everyone); zero paywalled, so zero paywall-drops. 12 single-stock deep-dives + 1 three-name thematic deep-dive (Spring-Loading Effect) yield 14 NSE picks. The Spring-Loading essay explicitly states all three (Radiant/CMS Info/Fino) 'have been recommended to our customers' (SEBI RIA disclosure), so all 3 counted. 10 posts are pure philosophy/strategy/promo essays with no single recommended stock -> listed under dropped (essay, not paywall). GrafTech is NYSE-only (ticker EAF), no NSE listing -> unresolvable. NEW vs reconciliation_148: 4 new (MEDIASSIST, RADIANTCMS, CMSINFO, FINOPB); 10 known. NSE symbols verified via INDmoney: Raymond Realty=RAYMONDREL (known), Shriram Properties=SHRIRAMPPS (known)."
+}

@@ -1,0 +1,30 @@
+{
+  "handle": "value2wealth",
+  "pub_url": "https://value2wealth.substack.com",
+  "offset_range": "0-50 (full archive, 4 posts)",
+  "scanned": 4,
+  "picks": [
+    {
+      "ticker": "PACEDIGITEK",
+      "company": "Pace Digitek",
+      "thesis": "Triple-layer profit engine; accounting optical illusion (expensed dev costs) hiding economic value.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    }
+  ],
+  "dropped": [],
+  "unresolvable": [
+    {
+      "name": "TechNVision Venture Ltd (BSE 501421; no NSE listing — already in reconciliation as TECHNVI/no-NSE; author explicitly says 'not for buy/sell, for awareness')",
+      "title": "TechNVision Indian AI Play, Talent Depth deep Analysis"
+    },
+    {
+      "name": "TechNVision Venture Ltd / Solix Technologies subsidiary (BSE-only, no NSE; management-pedigree piece, not a buy call)",
+      "title": "Indian Artificial Intelligence Play : TechNVision Management Pedigree"
+    },
+    {
+      "name": "(no single recommended stock — generic ChatGPT SaaS-accounting thought experiment, no named NSE company)",
+      "title": "A Valuation Puzzle of IT Product Company (SaaS): When Accounting Hides Reality"
+    }
+  ]
+}

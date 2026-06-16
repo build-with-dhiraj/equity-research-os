@@ -1,0 +1,90 @@
+{
+  "handle": "vaibhavtambade",
+  "pub_url": "https://vaibhavtambade.substack.com",
+  "offset_range": "0-50 (full archive, 23 posts)",
+  "scanned": 23,
+  "picks": [
+    {
+      "ticker": "ECOSMOBLTY",
+      "company": "ECOS (India) Mobility & Hospitality",
+      "thesis": "Asset-light chauffeur/employee-transport proxy on GCC theme; high ROCE, reasonable valuation.",
+      "audience": "only_paid",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "IKS",
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "thesis": "Jhunjhunwala-built US doctor admin-services IT; 24% growth, 35% margins, AI tailwind.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "CAMS",
+      "company": "Computer Age Management Services",
+      "thesis": "MF RTA duopoly, 68% share, 50% ROCE, 20yr zero new competition; financialisation toll-booth.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "NORTHARC",
+      "company": "Northern Arc Capital",
+      "thesis": "Three-engine NBFC (lending+placements+fund mgmt) riding credit-cycle turn; potential 2x.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "RADIANTCMS",
+      "company": "Radiant Cash Management Services",
+      "thesis": "26% ROCE cash-logistics at sub-10 PE; PMLA gold-courier formalisation tailwind (studied, not held).",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "SHILCTECH",
+      "company": "Shilchar Technologies",
+      "thesis": "Niche transformer maker, debt-free, 151% 5yr earnings growth; energy-transition/grid play sub-25x.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "IGIL",
+      "company": "IGI (International Gemmological Institute India)",
+      "thesis": "Certification monopoly riding lab-grown-diamond shift; ~25% CAGR, potential 10-bagger.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "PTC",
+      "company": "PTC India",
+      "thesis": "Govt-protected power-trading bridge at 0.8x book, 7 PE, 7-11% yield, 80% mcap cash.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "PRAJIND",
+      "company": "Praj Industries",
+      "thesis": "Only at-scale biorefinery engineer; the 'compounder' play on India ethanol-blending value chain.",
+      "audience": "everyone",
+      "new_or_known": "known"
+    },
+    {
+      "ticker": "BALRAMCHIN",
+      "company": "Balrampur Chini Mills",
+      "thesis": "Most consistent multi-feedstock distillery operator; quality anchor of ethanol value chain.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    },
+    {
+      "ticker": "TINNARUBR",
+      "company": "Tinna Rubber and Infrastructure",
+      "thesis": "Tire-recycling leader profiled in recycling-theme primer; CRMB/rCB mandate tailwinds, execution risk.",
+      "audience": "everyone",
+      "new_or_known": "new"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Full article - Why Traditional Investors Are Getting Internet Stocks Wrong (paid)"}
+  ],
+  "unresolvable": []
+}

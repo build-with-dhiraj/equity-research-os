@@ -1,0 +1,989 @@
+{
+ "handle": "antifragilethinking",
+ "pub_url": "https://antifragilethinking.substack.com",
+ "author": "Sajal Kapoor",
+ "offset_range": "300+",
+ "scanned": 143,
+ "picks": [
+  {
+   "ticker": "HIKAL",
+   "company": "Hikal",
+   "thesis": "Rethink: best CDMO adj-valuation but FDA OAI status a near-term negative; buy-on-dips 350-300",
+   "audience": "everyone",
+   "post_title": "Update on Hikal: role of randomness in investing",
+   "post_date": "2025-06-30",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "APOLLOHOSP",
+   "company": "Apollo Hospitals Enterprise",
+   "thesis": "Health of the Nation 2025 report frames chronic-illness megatrend; Apollo as proxy",
+   "audience": "everyone",
+   "post_title": "India's chronic illness challenge is still unseen: Study",
+   "post_date": "2025-04-15",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Management change post Arun Kumar; debate whether new team is TCE-grade",
+   "audience": "everyone",
+   "post_title": "Solara Active: Management Change",
+   "post_date": "2025-02-21",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "NATCOPHARM",
+   "company": "Natco Pharma",
+   "thesis": "IP-challenger model, lumpier cash flows, lean balance sheet; antifragile management quality",
+   "audience": "everyone",
+   "post_title": "Natco Pharma - another random opinion",
+   "post_date": "2025-02-13",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "LAURUSLABS",
+   "company": "Laurus Labs",
+   "thesis": "Antifragility unfolding; Richcore/bio CDMO optionality, long-horizon management-led thesis",
+   "audience": "everyone",
+   "post_title": "Laurus Labs: Antifragility Unfolding (Part 1)",
+   "post_date": "2025-01-26",
+   "new_or_known": "new"
+  },
+  {
+   "ticker": "SYNGENE",
+   "company": "Syngene International",
+   "thesis": "Big-daddy CRDMO national asset; cannot judge quarterly; Biosecure noise overdone",
+   "audience": "everyone",
+   "post_title": "Syngene (the big daddy of SaaS) versus Divis and TCS",
+   "post_date": "2025-01-23",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "JAGSNPHARM",
+   "company": "Jagsonpal Pharma",
+   "thesis": "Quasi-consumption megatrend; ROCE>20%, organic double-digit growth, MR-productivity upside",
+   "audience": "everyone",
+   "post_title": "Jagsonpal Pharma 3Q FY25: Quasi-consumption is a megatrend.",
+   "post_date": "2025-01-22",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Peter Thiel lens; polymer/CDMO optionality, santaap-to-recovery transformation thesis",
+   "audience": "everyone",
+   "post_title": "Solara Active: Applying Peter Thiel's Lens",
+   "post_date": "2024-12-25",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "ADVENZYMES",
+   "company": "Advanced Enzyme Technologies",
+   "thesis": "S-curve Point A candidate; patient 3-year investor can gain handsomely",
+   "audience": "everyone",
+   "post_title": "The S-Curve in these stocks...",
+   "post_date": "2025-01-20",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "CHEMPLASTS",
+   "company": "Chemplast Sanmar",
+   "thesis": "S-curve Point A; specialty-chemical recovery over 3 years",
+   "audience": "everyone",
+   "post_title": "The S-Curve in these stocks...",
+   "post_date": "2025-01-20",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "DEEPAKNTR",
+   "company": "Deepak Nitrite",
+   "thesis": "S-curve Point A; chemical-cycle recovery candidate",
+   "audience": "everyone",
+   "post_title": "The S-Curve in these stocks...",
+   "post_date": "2025-01-20",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KAJARIACER",
+   "company": "Kajaria Ceramics",
+   "thesis": "S-curve Point A; tiles down-cycle bottoming, multi-year recovery",
+   "audience": "everyone",
+   "post_title": "The S-Curve in these stocks...",
+   "post_date": "2025-01-20",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "CONCORDBIO",
+   "company": "Concord Biotech",
+   "thesis": "CDMO-arena growth unlock; margins, working capital, valuation case",
+   "audience": "only_paid",
+   "post_title": "Concord Biotech: Unlocking Growth in the CDMO Arena",
+   "post_date": "2025-08-06",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SHIVALIK",
+   "company": "Shivalik Rasayan",
+   "thesis": "Diagnostic note among names \"what is wrong\"; santaap-phase quality check",
+   "audience": "only_paid",
+   "post_title": "Bliss GVS, Shivalik Rasayan, Nitta Gelatine, and Resonance—what's wrong?",
+   "post_date": "2025-07-27",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "LAURUSLABS",
+   "company": "Laurus Labs",
+   "thesis": "June 2025 plant-visit management interaction; medium-term CDMO outlook",
+   "audience": "only_paid",
+   "post_title": "Laurus Labs India Visit: June 2025",
+   "post_date": "2025-07-23",
+   "new_or_known": "new"
+  },
+  {
+   "ticker": "PANACEABIO",
+   "company": "Panacea Biotec",
+   "thesis": "Biosciences trust thesis; long-horizon turnaround conviction",
+   "audience": "only_paid",
+   "post_title": "My Trust with Biosciences: Panacea Bio",
+   "post_date": "2025-07-17",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "DIVISLAB",
+   "company": "Divi's Laboratories",
+   "thesis": "Short note; large CDMO/API quality benchmark, cautious on valuation",
+   "audience": "only_paid",
+   "post_title": "Divis Labs: a short note",
+   "post_date": "2025-07-12",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "PPLPHARMA",
+   "company": "Piramal Pharma",
+   "thesis": "CDMO growth champion; intrinsic vs reported ROCE, US margin runway",
+   "audience": "only_paid",
+   "post_title": "Piramal Pharma: Why and When?",
+   "post_date": "2025-07-11",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "ANTHEM",
+   "company": "Anthem Biosciences",
+   "thesis": "IPO scenario analysis of high-quality CRDMO",
+   "audience": "only_paid",
+   "post_title": "Anthem Biosciences: IPO and Scenario Analysis",
+   "post_date": "2025-07-09",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "FDC",
+   "company": "FDC",
+   "thesis": "Fundamental view among pharma basket; quality-screen note",
+   "audience": "only_paid",
+   "post_title": "Fundamental View: JB Pharma, FDC, Hikal, Solara, Laurus and Neuland",
+   "post_date": "2025-06-29",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Fundamental view; API turnaround read",
+   "audience": "only_paid",
+   "post_title": "Fundamental View: JB Pharma, FDC, Hikal, Solara, Laurus and Neuland",
+   "post_date": "2025-06-29",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "NEULANDLAB",
+   "company": "Neuland Laboratories",
+   "thesis": "Fundamental view; NCE-CDMO quality, lumpiness understood",
+   "audience": "only_paid",
+   "post_title": "Fundamental View: JB Pharma, FDC, Hikal, Solara, Laurus and Neuland",
+   "post_date": "2025-06-29",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "ORCHPHARM",
+   "company": "Orchid Pharma",
+   "thesis": "Time to act? — turnaround/recovery timing call",
+   "audience": "only_paid",
+   "post_title": "Orchid Pharma: Time To Act?",
+   "post_date": "2025-06-22",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "PRIVISCL",
+   "company": "Privi Speciality Chemicals",
+   "thesis": "Update; aroma-chemical specialty positioning",
+   "audience": "only_paid",
+   "post_title": "Update On: Privi Speciality Chemicals",
+   "post_date": "2025-06-18",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SEQUENT",
+   "company": "SeQuent Scientific",
+   "thesis": "Update; animal-health API turnaround tracking",
+   "audience": "only_paid",
+   "post_title": "Update on SeQuent Scientific",
+   "post_date": "2025-05-21",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "LAURUSLABS",
+   "company": "Laurus Labs",
+   "thesis": "4Q F25 observations; CDMO cycle F24-F27 ~40% CAGR re-acceleration",
+   "audience": "only_paid",
+   "post_title": "Laurus Labs 4Q F25 observations",
+   "post_date": "2025-04-27",
+   "new_or_known": "new"
+  },
+  {
+   "ticker": "SYNGENE",
+   "company": "Syngene International",
+   "thesis": "Second engine to fire; disclosure quality improved post Jonathan Hunt",
+   "audience": "only_paid",
+   "post_title": "Syngene: Waiting for the second engine to fire...",
+   "post_date": "2025-03-20",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "NEULANDLAB",
+   "company": "Neuland Laboratories",
+   "thesis": "Peptides, bempedoic acid capex, NCE-CDMO pipeline growth outlook",
+   "audience": "only_paid",
+   "post_title": "Neuland Labs - 6th March 2025",
+   "post_date": "2025-03-15",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SAILIFE",
+   "company": "Sai Life Sciences",
+   "thesis": "Genome Valley R&D visit; CRDMO antifragility observations",
+   "audience": "only_paid",
+   "post_title": "Sai Life Sciences - Genome Valley R&D Visit",
+   "post_date": "2025-03-13",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KOPRAN",
+   "company": "Kopran",
+   "thesis": "3Q FY25 santaap-mein-sukh; recovery setup",
+   "audience": "only_paid",
+   "post_title": "Kopran - 3Q FY25 - Santaap Mein Sukh?",
+   "post_date": "2025-02-15",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "CHEMPLASTS",
+   "company": "Chemplast Sanmar",
+   "thesis": "CMC/CSM custom-manufacturing tracking position; management interaction",
+   "audience": "only_paid",
+   "post_title": "Management interaction: Chemplast Sanmar 3Q FY25",
+   "post_date": "2025-02-10",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SENORES",
+   "company": "Senores Pharmaceuticals",
+   "thesis": "Promoter history, business economics, R&D, valuation Q&A",
+   "audience": "only_paid",
+   "post_title": "Senores Pharma: Q&A from Antifragile Thinking",
+   "post_date": "2025-02-07",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "HIKAL",
+   "company": "Hikal",
+   "thesis": "3Q FY25 results/earnings-call tone read",
+   "audience": "only_paid",
+   "post_title": "Hikal 3Q FY25 Results and Earnings Call",
+   "post_date": "2025-02-04",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SUPRIYA",
+   "company": "Supriya Lifesciences",
+   "thesis": "Q&A deep-dive on API maker",
+   "audience": "only_paid",
+   "post_title": "Q&A on Antifragile Thinking: Supriya Life",
+   "post_date": "2025-02-03",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "JAGSNPHARM",
+   "company": "Jagsonpal Pharma",
+   "thesis": "Niche sub-chronic branded; asset-light, cash-rich, high ROCE, best ROIIC",
+   "audience": "only_paid",
+   "post_title": "Jagsonpal Pharma: Niche subcronic branded play; asset-light, cash rich, high ROCE, best ROIIC, decent growth!",
+   "post_date": "2025-01-12",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KOPRAN",
+   "company": "Kopran",
+   "thesis": "3Q FY25 read",
+   "audience": "only_paid",
+   "post_title": "3Q FY25: Kopran and Deepak Nitrite",
+   "post_date": "2025-01-07",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "DEEPAKNTR",
+   "company": "Deepak Nitrite",
+   "thesis": "3Q FY25 read; chemical-cycle position",
+   "audience": "only_paid",
+   "post_title": "3Q FY25: Kopran and Deepak Nitrite",
+   "post_date": "2025-01-07",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "LUPIN",
+   "company": "Lupin",
+   "thesis": "Past mistakes vs future; margin-of-safety in current valuation",
+   "audience": "only_paid",
+   "post_title": "Lupin: past, present and future",
+   "post_date": "2025-01-02",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "CHEMPLASTS",
+   "company": "Chemplast Sanmar",
+   "thesis": "Chemical santaap case; cyclical-recovery thesis",
+   "audience": "only_paid",
+   "post_title": "Chemplast Sanmar: another Chemical Santaap Case in Point!",
+   "post_date": "2025-01-02",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SEQUENT",
+   "company": "SeQuent Scientific",
+   "thesis": "Decrease in animal instincts? turnaround tracking",
+   "audience": "only_paid",
+   "post_title": "SeQuent: Is there a decrease in animal instincts now?",
+   "post_date": "2024-12-31",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "HIKAL",
+   "company": "Hikal",
+   "thesis": "Thomas Phelps 100-to-1 lens; ~4500cr mcap lifetime-high setup",
+   "audience": "only_paid",
+   "post_title": "Hikal: when is the lifetime high coming?",
+   "post_date": "2024-12-23",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KAJARIACER",
+   "company": "Kajaria Ceramics",
+   "thesis": "Is the tide turning? — tiles cycle bottoming",
+   "audience": "only_paid",
+   "post_title": "Kajaria Ceramics: Is the tide turning?",
+   "post_date": "2024-12-18",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "ORCHPHARM",
+   "company": "Orchid Pharma",
+   "thesis": "Bloom! — pharma/CDMO rapid-growth caution and recovery",
+   "audience": "only_paid",
+   "post_title": "Orchid Pharma – Bloom!",
+   "post_date": "2024-12-18",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "DEEPAKNTR",
+   "company": "Deepak Nitrite",
+   "thesis": "Disclosure; santaap-mein-sukh chemical position",
+   "audience": "only_paid",
+   "post_title": "Disclosure: Deepak Nitrite",
+   "post_date": "2024-12-16",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Go! Solara 3.0 — fragility-to-recovery transformation",
+   "audience": "only_paid",
+   "post_title": "Go! Solara 3.0",
+   "post_date": "2024-12-13",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Solara analysis; business cycle upswing + earnings-power-ahead",
+   "audience": "only_paid",
+   "post_title": "Solara analysis and outlook next...",
+   "post_date": "2024-12-12",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SOLARA",
+   "company": "Solara Active Pharma Sciences",
+   "thesis": "Shasun-to-Solara 3.0; santaap transformation, skin in the game",
+   "audience": "only_paid",
+   "post_title": "Shasun to Solara 3.0",
+   "post_date": "2024-12-16",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KAJARIACER",
+   "company": "Kajaria Ceramics",
+   "thesis": "Framing business uncertainty in tiles down-cycle",
+   "audience": "only_paid",
+   "post_title": "Kajaria—framing business uncertainty!",
+   "post_date": "2024-12-10",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "GLENMARK",
+   "company": "Glenmark Pharmaceuticals",
+   "thesis": "Proud moment for scientists; novel-asset out-licensing capability",
+   "audience": "only_paid",
+   "post_title": "Q1 F26 Results Roster and Q&A",
+   "post_date": "2025-07-12",
+   "new_or_known": "new"
+  },
+  {
+   "ticker": "WOCKPHARMA",
+   "company": "Wockhardt",
+   "thesis": "Referenced as novel-asset out-licensor; pipeline credibility",
+   "audience": "only_paid",
+   "post_title": "Q1 F26 Results Roster and Q&A",
+   "post_date": "2025-07-12",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "BIOCON",
+   "company": "Biocon",
+   "thesis": "Referenced as out-licensing recipient/benchmark",
+   "audience": "only_paid",
+   "post_title": "Q1 F26 Results Roster and Q&A",
+   "post_date": "2025-07-12",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "EMMBI",
+   "company": "Emmbi Industries",
+   "thesis": "How to screen SME/nano-caps without meeting promoter; case study",
+   "audience": "only_paid",
+   "post_title": "Emmbi Industries: How to screen SME/nano-caps without meeting the promoter!",
+   "post_date": "2025-01-07",
+   "new_or_known": "new"
+  },
+  {
+   "ticker": "EUREKAFORBE",
+   "company": "Eureka Forbes",
+   "thesis": "Fragile or antifragile? — consumer-durables turnaround quality check",
+   "audience": "only_paid",
+   "post_title": "Fragile or antifragile, Eureka Forbes?",
+   "post_date": "2025-01-16",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SAILIFE",
+   "company": "Sai Life Sciences",
+   "thesis": "Key-takeaways addendum; measuring antifragility on industry/management/valuation",
+   "audience": "only_paid",
+   "post_title": "Sai Life Sciences: measuring the anti-fragility: Key Takeaways (addendum)",
+   "post_date": "2024-12-09",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "SAILIFE",
+   "company": "Sai Life Sciences",
+   "thesis": "Measuring antifragility: industry, biosecure, management, business, valuations, risks",
+   "audience": "only_paid",
+   "post_title": "Sai Life Sciences: measuring the anti-fragility",
+   "post_date": "2024-12-08",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "MAXIND",
+   "company": "Max India",
+   "thesis": "4Q F25 opinion incl. rights issue",
+   "audience": "only_paid",
+   "post_title": "4Q F25 opinion: Max India (rights isssue), JPL, DMCC, Newgen, Kajaria and IT Services",
+   "post_date": "2025-05-08",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "NEWGEN",
+   "company": "Newgen Software Technologies",
+   "thesis": "4Q F25 opinion",
+   "audience": "only_paid",
+   "post_title": "4Q F25 opinion: Max India (rights isssue), JPL, DMCC, Newgen, Kajaria and IT Services",
+   "post_date": "2025-05-08",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KAJARIACER",
+   "company": "Kajaria Ceramics",
+   "thesis": "4Q F25 opinion; tiles cycle",
+   "audience": "only_paid",
+   "post_title": "4Q F25 opinion: Max India (rights isssue), JPL, DMCC, Newgen, Kajaria and IT Services",
+   "post_date": "2025-05-08",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "ADVENZYMES",
+   "company": "Advanced Enzyme Technologies",
+   "thesis": "3Q FY25 next steps; forward rate-of-change check",
+   "audience": "only_paid",
+   "post_title": "3Q FY25 analysis and next steps: Advanced Enzymes, Windlas, Kopran, Neuland, Eureka, SeQuent, Aarti Pharma, Shivalik",
+   "post_date": "2025-02-11",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "WINDLAS",
+   "company": "Windlas Biotech",
+   "thesis": "3Q FY25 next steps",
+   "audience": "only_paid",
+   "post_title": "3Q FY25 analysis and next steps: Advanced Enzymes, Windlas, Kopran, Neuland, Eureka, SeQuent, Aarti Pharma, Shivalik",
+   "post_date": "2025-02-11",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "EUREKAFORBE",
+   "company": "Eureka Forbes",
+   "thesis": "3Q FY25 next steps",
+   "audience": "only_paid",
+   "post_title": "3Q FY25 analysis and next steps: Advanced Enzymes, Windlas, Kopran, Neuland, Eureka, SeQuent, Aarti Pharma, Shivalik",
+   "post_date": "2025-02-11",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "AARTIPHARM",
+   "company": "Aarti Pharmalabs",
+   "thesis": "3Q FY25 next steps; CDMO capacity ramp",
+   "audience": "only_paid",
+   "post_title": "3Q FY25 analysis and next steps: Advanced Enzymes, Windlas, Kopran, Neuland, Eureka, SeQuent, Aarti Pharma, Shivalik",
+   "post_date": "2025-02-11",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "JUBLINGREA",
+   "company": "Jubilant Ingrevia",
+   "thesis": "3Q FY25 expectations; specialty/life-science ingredients",
+   "audience": "only_paid",
+   "post_title": "3Q FY 2025 expectations (part 2): Jubilant Ingrevia & Jubilant Pharmova",
+   "post_date": "2024-12-30",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "NH",
+   "company": "Narayana Hrudayalaya",
+   "thesis": "Hospital comparison vs Yatharth; capital-efficiency framing",
+   "audience": "only_paid",
+   "post_title": "Narayana Health vs Yatharth Hospital",
+   "post_date": "2025-06-29",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "KAJARIACER",
+   "company": "Kajaria Ceramics",
+   "thesis": "Bottom-of-cycle; how it emerges a winner over 3 years",
+   "audience": "only_paid",
+   "post_title": "Kajaria and Bajaj Consumer?",
+   "post_date": "2024-12-09",
+   "new_or_known": "known"
+  },
+  {
+   "ticker": "BAJAJCON",
+   "company": "Bajaj Consumer Care",
+   "thesis": "Bottom-of-cycle consumption recovery candidate",
+   "audience": "only_paid",
+   "post_title": "Kajaria and Bajaj Consumer?",
+   "post_date": "2024-12-09",
+   "new_or_known": "new"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Addendum: Sector Agnostic SIP Framework",
+   "reason": "process: SIP framework, no stock"
+  },
+  {
+   "title": "Sector Agnostic SIP Framework",
+   "reason": "process: SIP framework, no stock"
+  },
+  {
+   "title": "Valuation Masterclass Series: Role of Reframing and Rethinking! (Part - 2)",
+   "reason": "process: valuation masterclass"
+  },
+  {
+   "title": "Valuation Masterclass Series: The Art of Parsing the Management (Part 1)",
+   "reason": "process: management-parsing masterclass"
+  },
+  {
+   "title": "Valuation Masterclass Series: Role of Reframing and Rethinking! (Part - 1)",
+   "reason": "process: valuation masterclass"
+  },
+  {
+   "title": "CDMO outlook!",
+   "reason": "macro: CDMO outlook, no single name"
+  },
+  {
+   "title": "Cognitive Heuristic - Minority Rule (MR)",
+   "reason": "cognitive heuristic, no stock"
+  },
+  {
+   "title": "Fooled by the lumpiness of CDMOs?",
+   "reason": "psychology: lumpiness of CDMOs"
+  },
+  {
+   "title": "F25: post results analysis",
+   "reason": "multi-name results recap, no single recommendation"
+  },
+  {
+   "title": "Part 2: what’s Not 10-bagger in <10Y",
+   "reason": "framework: what is NOT a 10-bagger"
+  },
+  {
+   "title": "What’s Not a 10-bagger?",
+   "reason": "framework: what is NOT a 10-bagger"
+  },
+  {
+   "title": "Views and updates: Privi, RPG and Incredible India!",
+   "reason": "updates basket Privi/RPG/India — process recap, no single rec"
+  },
+  {
+   "title": "Laurus Labs: Medium Term Outlook F26 – F28",
+   "reason": "process: management-meeting heuristics (Laurus already captured at 5/32)"
+  },
+  {
+   "title": "Weekly Q&A (Paid Members Exclusive) - ending 30 April",
+   "reason": "Q&A admin thread"
+  },
+  {
+   "title": "Intelligent SIP ‘+’ Opportunistic Bets (17 Apr 2025)",
+   "reason": "SIP + opportunistic bets, no named stock"
+  },
+  {
+   "title": "Heads or Tails: Potential Out-performers (13 April 2025)",
+   "reason": "heads-or-tails outperformers, no named stock"
+  },
+  {
+   "title": "Weekly Q&A (Paid Members Exclusive) - 18 April",
+   "reason": "Q&A admin thread"
+  },
+  {
+   "title": "Live Zoom with 100 participants vs recorded presentation (same as I have been doing since inception)?",
+   "reason": "admin: zoom vs recorded"
+  },
+  {
+   "title": "CDMO Insights - Tariffs, US Manufacturing (11 April 2025)",
+   "reason": "macro: tariffs CDMO insights"
+  },
+  {
+   "title": "Live Zoom @ 2100 IST Today!",
+   "reason": "admin: zoom invite"
+  },
+  {
+   "title": "Payment link: NCR Antifragile-SOIC Investor Meet",
+   "reason": "admin: payment link"
+  },
+  {
+   "title": "Genome Valley R&D Site Visit - Laurus Labs",
+   "reason": "site visit (Laurus already captured)"
+  },
+  {
+   "title": "Wild Randomness – Real Time Analysis!",
+   "reason": "real-time analysis, no named stock"
+  },
+  {
+   "title": "Happy Valentine's Day!",
+   "reason": "greeting"
+  },
+  {
+   "title": "Syngene: My view of Jonathan Hunt's resignation",
+   "reason": "Syngene management view — already captured at 51/80; duplicate, but it is a Syngene note"
+  },
+  {
+   "title": "Valuation Masterclass Series: Probability, Magnitude, Optionality, Margin of Safety over Time",
+   "reason": "process: valuation masterclass"
+  },
+  {
+   "title": "Simple antidote to tackle volatility and disorder.",
+   "reason": "process: volatility antidote"
+  },
+  {
+   "title": "Q&A: Think noise. Think Terminal Value!",
+   "reason": "Q&A: terminal value, no stock"
+  },
+  {
+   "title": "Pulse Check: SIP and Common Sense",
+   "reason": "pulse-check SIP, no stock"
+  },
+  {
+   "title": "Thermodynamics of the Japan-US-India triangle: CDMO Case Study (focus on Hikal)",
+   "reason": "CDMO case study Japan-US-India (Hikal already captured)"
+  },
+  {
+   "title": "1 Minute ROTI: Sai Life, Aether, Tiles & Ceramics Industry",
+   "reason": "1-min ROTI basket recap, no single rec"
+  },
+  {
+   "title": "There is a lot to like in this one. There's a lot to dislike as well. 30-mins management meeting is all I need for the swing vote :)",
+   "reason": "teaser: stock hidden, not named"
+  },
+  {
+   "title": "Case study: Quasi-FMCG with growth and ROCE vs. traditional FMCG with no/low growth and only ROCE!",
+   "reason": "case study quasi-FMCG, no named stock"
+  },
+  {
+   "title": "Makers Labs: will it ever 'make' profits?",
+   "reason": "Makers Labs — unlisted/SME, framing only"
+  },
+  {
+   "title": "3Q FY 2025 expectations (part 1): Kajaria, Laurus, and Shivalik Rasayan",
+   "reason": "3Q expectations basket Kajaria/Laurus/Shivalik — recap, names already captured"
+  },
+  {
+   "title": "How can one evaluate a promoter or management team without speaking with them or having any access to company presentations or earnings calls?",
+   "reason": "screening heuristic; 30cr/50cr mcaps not named"
+  },
+  {
+   "title": "Coming Next...",
+   "reason": "teaser \"Kajaria Aariya Kya\" — no body"
+  },
+  {
+   "title": "Christmas is here. 2025 is here.",
+   "reason": "macro chemicals santaap, no single name"
+  },
+  {
+   "title": "Will this consumption return?",
+   "reason": "teaser consumption, not named"
+  },
+  {
+   "title": "Fooled by the IPO Narrative",
+   "reason": "process: fooled by IPO narrative"
+  },
+  {
+   "title": "Think Narrative. Think Numbers.",
+   "reason": "process: narrative vs numbers"
+  },
+  {
+   "title": "Let your actions do all the talking",
+   "reason": "process"
+  },
+  {
+   "title": "Clean Science",
+   "reason": "Clean Science — process framing, no recommendation (stock not analyzed)"
+  },
+  {
+   "title": "Communiqué",
+   "reason": "admin: communique"
+  },
+  {
+   "title": "3Q F25 expectations",
+   "reason": "macro: GMP-chemicals sector optimism, no single name"
+  },
+  {
+   "title": "US Biosecure: What's Next?",
+   "reason": "macro: US Biosecure update"
+  },
+  {
+   "title": "What should majority posts focus on now that I have explained many company-specific examples via detailed presentation? Something that will benefit the majority and not a few. Will pick the top 2",
+   "reason": "admin poll: what to post next"
+  },
+  {
+   "title": "Why can Y become a decadal growth story?",
+   "reason": "teaser X&Y; comments are reader guesses, never confirmed"
+  },
+  {
+   "title": "Why I like this \"Quasi Consumer\" at CMP?",
+   "reason": "teaser \"Quasi Consumer\" — stock not named"
+  },
+  {
+   "title": "This 'consumer' stock will test my patience!",
+   "reason": "teaser \"this consumer stock\" — not named"
+  },
+  {
+   "title": "Master class on Valuations",
+   "reason": "masterclass; example stocks not disclosed (>100% in 3y, unnamed)"
+  },
+  {
+   "title": "Volatility and lumpiness are inherent in micro- and small caps. Terminal value is the real value.",
+   "reason": "Neuland used only as volatility illustration, not a recommendation"
+  },
+  {
+   "title": "Volatility will test our Antifragility and make us Think!",
+   "reason": "drawdown illustrations only (Neuland/Laurus/Solara), not a fresh rec"
+  },
+  {
+   "title": "Indoco Needs Chronic Remedies",
+   "reason": "Indoco Remedies — negative view, \"will revisit\", not a recommendation"
+  },
+  {
+   "title": "Paxlovid: The Mummy Returns",
+   "reason": "Paxlovid/Pfizer macro; Indian names are past-example callbacks, not recs"
+  },
+  {
+   "title": "3Q FY25 analysis and next steps: FDC, Fairchem, Orchid Pharma, Vimta Labs, DMCC",
+   "reason": "podcast title-only multi-name; no body to confirm recommendation"
+  },
+  {
+   "title": "3Q FY25 - these 3 and more later.",
+   "reason": "teaser \"these 3\" — podcast, names not in text"
+  },
+  {
+   "title": "RQT: Backward Integration and Chemical vs Pharma Fixed Asset Turns",
+   "reason": "RQT framework Q&A, no recommended stock"
+  },
+  {
+   "title": "Rethink and Reframe Series: Preventive Health and Wellness (Brazil Nuts)",
+   "reason": "wellness: brazil nuts, no stock"
+  },
+  {
+   "title": "Cognitive Heuristic: The genius inside the \"idiot index\"",
+   "reason": "cognitive heuristic idiot-index, PDF only"
+  },
+  {
+   "title": "Kerala beats Kashmir and even Europe!",
+   "reason": "travel: Kerala, no stock"
+  },
+  {
+   "title": "Mental Model Illustration: Prisoners' Dilemma",
+   "reason": "mental model prisoners dilemma, empty"
+  },
+  {
+   "title": "Syngene 4Q F25, F26 Outlook and Hidden Fragility",
+   "reason": "Q&A pointer (Syngene already captured)"
+  },
+  {
+   "title": "ARV Should Not Look Like Bio-CDMO",
+   "reason": "process: ARV vs Bio-CDMO framing"
+  },
+  {
+   "title": "My 7 March 2025 presentation to Laurus",
+   "reason": "admin: presentation link"
+  },
+  {
+   "title": "CDMO Insights - Tariffs, US Manufacturing (11 April 2025)",
+   "reason": "Q&A pointer"
+  },
+  {
+   "title": "Tariffs—the corridor of extreme uncertainty and randomness",
+   "reason": "macro: tariffs essay, empty"
+  },
+  {
+   "title": "Free Q&A (30 March) Response - Part 1",
+   "reason": "free Q&A response, disclaimer only"
+  },
+  {
+   "title": "Free Q&A",
+   "reason": "free Q&A admin"
+  },
+  {
+   "title": "Full 3.5 hours recording: Antifragile – SOIC, ISKCON Auditorium – 22 March 2025",
+   "reason": "event recording, empty"
+  },
+  {
+   "title": "Is it time for my next book?",
+   "reason": "admin: next book poll"
+  },
+  {
+   "title": "New Q&A Thread",
+   "reason": "Q&A thread admin"
+  },
+  {
+   "title": "That's a promise!",
+   "reason": "greeting, empty"
+  },
+  {
+   "title": "Types of Black Swans—few illustrations and valuations",
+   "reason": "black swans illustration, empty"
+  },
+  {
+   "title": "Chaos and disorder are unfolding: where can the fragile hide?",
+   "reason": "macro: chaos/disorder, no single rec (Piramal mgmt chat, not a rec)"
+  },
+  {
+   "title": "Reimagining Laurus Labs 2030 (Part 2A)",
+   "reason": "Laurus reimagining part 2A — links only (Laurus already captured)"
+  },
+  {
+   "title": "No Nonsense SIP works across cycles",
+   "reason": "No-Nonsense SIP, empty"
+  },
+  {
+   "title": "Shivalik Rasayan: Santaap Mein Sukh—Stoicism Lens",
+   "reason": "Shivalik stoicism — empty body (Shivalik captured at 3)"
+  },
+  {
+   "title": "Economics and Psychology: 25 ideas for 2Y SIP",
+   "reason": "25 ideas for 2Y SIP, empty body"
+  },
+  {
+   "title": "Too much to read and write!",
+   "reason": "admin"
+  },
+  {
+   "title": "Indegene vs. CRDMO and Traditional IT",
+   "reason": "Indegene vs CRDMO — quote only, no rec"
+  },
+  {
+   "title": "2024 was exceptional. Looking forward to 2025.",
+   "reason": "new-year note"
+  },
+  {
+   "title": "Pick your preferred mode.",
+   "reason": "admin: pick your mode"
+  },
+  {
+   "title": "Which one do you prefer? Let's try something new in the new year!",
+   "reason": "admin poll"
+  },
+  {
+   "title": "Feedback I just got (following the Laurus poll) is that people copy/paste transcripts and text and then circulate it to make money.",
+   "reason": "admin: feedback note"
+  },
+  {
+   "title": "Coming soon: Laurus Labs 3Q FY25 most likely scenario plus next 5Y view",
+   "reason": "teaser: Laurus coming soon (Laurus captured)"
+  },
+  {
+   "title": "Framework Illustration: illustrate with an example.",
+   "reason": "framework illustration admin"
+  },
+  {
+   "title": "Scientists are our national assets. Jai Hind!",
+   "reason": "tribute, no stock"
+  },
+  {
+   "title": "2025: What else should be included?",
+   "reason": "admin: 2025 poll"
+  },
+  {
+   "title": "Coming soon",
+   "reason": "admin: coming soon"
+  }
+ ],
+ "unresolvable": [
+  {
+   "name": "Novo Nordisk (Copenhagen/NYSE: NVO — not NSE-listed)",
+   "title": "Assessing the fragility in Novo Nordisk"
+  },
+  {
+   "name": "Jubilant Pharmova (NSE: JUBLPHARMA — verify; not in reconciliation set)",
+   "title": "3Q FY 2025 expectations (part 2): Jubilant Ingrevia & Jubilant Pharmova"
+  },
+  {
+   "name": "Yatharth Hospital (NSE: YATHARTH — comparison foil, not the recommended name)",
+   "title": "Narayana Health vs Yatharth Hospital"
+  }
+ ],
+ "stats": {
+  "scanned": 143,
+  "free_posts": 53,
+  "paid_posts": 90,
+  "picks": 66,
+  "picks_new": 6,
+  "picks_known": 60,
+  "dropped": 90,
+  "unresolvable": 3
+ }
+}
