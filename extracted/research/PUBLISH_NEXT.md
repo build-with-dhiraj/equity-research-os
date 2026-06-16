@@ -1,4 +1,4 @@
-# IMMEDIATE NEXT (post-compact): publish the FOREVER-30 results
+# DONE (2026-06-16): FOREVER-30 results published
 
 **Trigger:** Dhiraj approved publishing the 26 WATCH to the dashboard (option 1, "compact then publish"), 2026-06-16.
 
