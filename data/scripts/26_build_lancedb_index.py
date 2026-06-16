@@ -316,6 +316,23 @@ def main() -> int:
     sidecar.write_text(json.dumps(new_hashes, indent=0))
     print(f"OK table={TABLE_NAME} rows={tbl.count_rows()} db={db_path}")
     print(f"sidecar={sidecar}")
+
+    # D1: best-effort daemon reload so the warm server never serves a stale index.
+    # Wrapped in try/except — a reindex must NOT fail if kickstart fails (e.g. agent
+    # not loaded, or running outside a user launchd session).
+    import os
+    import subprocess
+    try:
+        uid = os.getuid()
+        label = "com.invest.brain-server"
+        subprocess.run(
+            ["launchctl", "kickstart", "-k", f"gui/{uid}/{label}"],
+            check=True, capture_output=True, timeout=15,
+        )
+        print(f"daemon reloaded ({label})")
+    except Exception as exc:  # noqa: BLE001
+        print(f"warning: daemon kickstart skipped: {exc}")
+
     return 0
 
 

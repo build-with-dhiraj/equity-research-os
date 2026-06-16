@@ -48,7 +48,15 @@ def chat(
     temperature: float = 0.2,
     max_tokens: int = 8000,
     timeout: int = 300,
+    context: str = "",
 ) -> str:
+    """Call Azure OpenAI with 3-attempt exponential-backoff retry.
+
+    ``context`` is an optional free-form string (e.g. source file path) that is
+    appended to any error message so callers can tell which file caused the failure.
+    """
+    import time
+
     endpoint, api_key, api_version, deployment = azure_config()
     url = f"{endpoint}/openai/deployments/{deployment}/chat/completions?api-version={api_version}"
     body = {
@@ -56,22 +64,39 @@ def chat(
         "temperature": temperature,
         "max_tokens": max_tokens,
     }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(body).encode(),
-        headers={"api-key": api_key, "Content-Type": "application/json"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            data = json.loads(resp.read().decode())
-    except urllib.error.HTTPError as e:
-        err = e.read().decode()[:800]
-        raise RuntimeError(f"Azure OpenAI HTTP {e.code}: {err}") from e
-    choices = data.get("choices") or []
-    if not choices:
-        raise RuntimeError(f"Azure OpenAI empty response: {data}")
-    return (choices[0].get("message") or {}).get("content") or ""
+    req_data = json.dumps(body).encode()
+    ctx_suffix = f" [context: {context}]" if context else ""
+
+    last_exc: Exception | None = None
+    for attempt in range(1, 4):  # attempts 1, 2, 3
+        req = urllib.request.Request(
+            url,
+            data=req_data,
+            headers={"api-key": api_key, "Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = json.loads(resp.read().decode())
+            choices = data.get("choices") or []
+            if not choices:
+                raise RuntimeError(f"Azure OpenAI empty response: {data}{ctx_suffix}")
+            return (choices[0].get("message") or {}).get("content") or ""
+        except urllib.error.HTTPError as e:
+            err = e.read().decode()[:800]
+            last_exc = RuntimeError(f"Azure OpenAI HTTP {e.code}: {err}{ctx_suffix}")
+            # 4xx errors are client errors — retrying won't help, EXCEPT 429
+            # (rate-limit / Too Many Requests), which is transient and should
+            # back off and retry like a 5xx/timeout.
+            if e.code < 500 and e.code != 429:
+                raise last_exc from e
+        except Exception as e:  # noqa: BLE001
+            last_exc = RuntimeError(f"Azure OpenAI attempt {attempt} failed: {e}{ctx_suffix}")
+        if attempt < 3:
+            backoff = 2 ** attempt  # 2s, 4s
+            print(f"azure_llm: retry {attempt}/3 after {backoff}s ({last_exc})", flush=True)
+            time.sleep(backoff)
+    raise last_exc  # type: ignore[misc]
 
 
 def chat_stream(
@@ -184,7 +209,8 @@ Full text (truncated if needed):
     return {int(k): str(v).strip() for k, v in data.items() if str(v).strip()}
 
 
-def distill_atomic_from_raw(raw_text: str, *, mentor: str, source_title: str, max_principles: int = 3) -> list[dict]:
+def distill_atomic_from_raw(raw_text: str, *, mentor: str, source_title: str, max_principles: int = 3,
+                            context: str = "") -> list[dict]:
     """Extract atomic investment principles from a raw source excerpt."""
     prompt = f"""From this primary source excerpt by {mentor}, extract up to {max_principles} atomic investment principles.
 
@@ -202,7 +228,7 @@ Excerpt:
     raw = chat([
         {"role": "system", "content": "You distill Munger/Buffett teachings into citation-ready atomic principles. JSON only."},
         {"role": "user", "content": prompt},
-    ], max_tokens=4000)
+    ], max_tokens=4000, context=context)
     if raw.startswith("```"):
         raw = raw.split("\n", 1)[-1].rsplit("```", 1)[0]
     return json.loads(raw.strip())

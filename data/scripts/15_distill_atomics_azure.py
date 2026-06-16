@@ -170,9 +170,10 @@ def main() -> None:
         text = body_text(raw_path.read_text())
         print(f"Distilling {raw_path.name}...", flush=True)
         try:
-            atomics = distill_atomic_from_raw(text, mentor=mentor, source_title=title, max_principles=3)
+            atomics = distill_atomic_from_raw(text, mentor=mentor, source_title=title, max_principles=3,
+                                              context=str(raw_path))
         except Exception as e:
-            print(f"  skip: {e}", flush=True)
+            print(f"  skip: {raw_path} — {e}", flush=True)
             skipped += 1
             continue
         written = []
