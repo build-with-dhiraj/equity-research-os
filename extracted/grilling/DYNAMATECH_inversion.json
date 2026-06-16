@@ -1,0 +1,206 @@
+{
+  "company": "Dynamatic Technologies",
+  "model": "capital-goods",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Invert: what could destroy a capital-goods / industrial business — how do moats built on installed base, service economics, engineering reputation, switching costs actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in Dynamatic Technologies?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.05,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "capital-goods",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.04892,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04865,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "It is better to be approximately right about the key factors in investing than precisely wrong by focusing only on what is easily quantifiable.",
+      "path": "vault/mentors/charlie-munger/atomic/vaguely-right-beats-precisely-wrong.md",
+      "slug": "vaguely-right-beats-precisely-wrong",
+      "citation": "[[vaguely-right-beats-precisely-wrong]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "owner-earnings",
+        "management",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03009,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors should avoid businesses that profit from exploiting customers or operate with gross immorality, as these models are unsustainable and risky.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-businesses-with-inherent-conflicts-and-immorality.md",
+      "slug": "avoid-businesses-with-inherent-conflicts-and-immorality",
+      "citation": "[[avoid-businesses-with-inherent-conflicts-and-immorality]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03008,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Continuously challenge your assumptions and adapt to technological, regulatory, and competitive changes that can erode business models and moats.",
+      "path": "vault/mentors/warren-buffett/atomic/adapt-to-change-and-question-assumptions.md",
+      "slug": "adapt-to-change-and-question-assumptions",
+      "citation": "[[adapt-to-change-and-question-assumptions]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02715,
+      "retrieved_by": [
+        0,
+        2
+      ]
+    },
+    {
+      "claim": "Continuously reevaluate your investments as industry dynamics and competitive positions change, even if the process is gradual.",
+      "path": "vault/mentors/charlie-munger/atomic/reevaluate-holdings-as-facts-change.md",
+      "slug": "reevaluate-holdings-as-facts-change",
+      "citation": "[[reevaluate-holdings-as-facts-change]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02703,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Superior corporate culture and morality are key differentiators that make certain banks better long-term investments than their peers.",
+      "path": "vault/mentors/charlie-munger/atomic/prioritize-corporate-culture-and-morality.md",
+      "slug": "prioritize-corporate-culture-and-morality",
+      "citation": "[[prioritize-corporate-culture-and-morality]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "applies_to_model": [
+        "bank"
+      ],
+      "applies_to_filter": [
+        "management",
+        "moat"
+      ],
+      "rrf_score": 0.0262,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}

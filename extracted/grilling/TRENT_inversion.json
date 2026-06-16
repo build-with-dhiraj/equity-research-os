@@ -1,0 +1,205 @@
+{
+  "company": "Trent",
+  "model": "consumer-brand",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Invert: what could destroy a consumer-brand business — how do moats built on brand strength, pricing power, share of mind, repeat purchase actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in Trent?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "applies_to_model": [
+        "general",
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings",
+        "management",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04973,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A company's economic moat is preserved by maintaining a strong culture and a disciplined low-markup policy.",
+      "path": "vault/mentors/charlie-munger/atomic/preserve-culture-and-low-markup-for-moat.md",
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "management"
+      ],
+      "rrf_score": 0.04697,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Building long-term brand value in the minds of customers is the foundation for sustainable revenue, margin, and profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-long-term-brand-value.md",
+      "slug": "focus-on-long-term-brand-value",
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04661,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A company's competitive strength can be judged by the intensity of customer loyalty to its products.",
+      "path": "vault/mentors/warren-buffett/atomic/customer-love-as-indicator-of-moat.md",
+      "slug": "customer-love-as-indicator-of-moat",
+      "citation": "[[customer-love-as-indicator-of-moat]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-talks-activision-investing-russia-and-why-he-s-not-a-fan-of-bitco]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04572,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Favor investing in businesses whose long-term economics are predictable and unlikely to be disrupted by technological or other major change.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-predictable-businesses.md",
+      "slug": "seek-predictable-businesses",
+      "citation": "[[seek-predictable-businesses]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04559,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Invest in businesses with highly sticky products and strong consumer loyalty, as these create durable competitive advantages.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-businesses-with-sticky-products-and-wide-moats.md",
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04496,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Invest in businesses with products that are deeply integrated into customers' lives and exhibit strong loyalty, as these characteristics create durable competitive advantages.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-sticky-products-and-customer-loyalty.md",
+      "slug": "seek-businesses-with-sticky-products-and-customer-loyalty",
+      "citation": "[[seek-businesses-with-sticky-products-and-customer-loyalty]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-apple-airlines-trump-berkshire-s-cash-pile-february-27-2017]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04392,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "A brand's true moat is the emotional and habitual space it occupies in the consumer's mind, which cannot be bought or easily replicated.",
+      "path": "vault/mentors/warren-buffett/atomic/brand-moat-is-emotional-real-estate.md",
+      "slug": "brand-moat-is-emotional-real-estate",
+      "citation": "[[brand-moat-is-emotional-real-estate]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04321,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

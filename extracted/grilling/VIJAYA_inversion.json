@@ -1,0 +1,174 @@
+{
+  "company": "Vijaya Diagnostic Centre",
+  "model": "general",
+  "step": "inversion",
+  "filters": [
+    "moat",
+    "management",
+    "margin-of-safety"
+  ],
+  "entities": [],
+  "route": "generic-rerank",
+  "questions": [
+    "Invert: what could destroy a business — how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+    "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in Vijaya Diagnostic Centre?"
+  ],
+  "azure_calls": 3,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making.",
+      "path": "vault/mentors/charlie-munger/atomic/actively-seek-disconfirming-evidence.md",
+      "slug": "actively-seek-disconfirming-evidence",
+      "citation": "[[actively-seek-disconfirming-evidence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-psychological-thought-system-examples-harvard-university-1995]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02965,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Inconsistency avoidance tendency causes investors to stick with poor decisions and ignore disconfirming evidence, leading to cognitive errors.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-inconsistency-avoidance.md",
+      "slug": "beware-inconsistency-avoidance",
+      "citation": "[[beware-inconsistency-avoidance]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-5-inconsistency-avoidance-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [],
+      "rrf_score": 0.02831,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "How do Munger's psychology-of-human-misjudgment biases show up in real investing mistakes?",
+      "path": "vault/_synthesis/psychology-of-human-misjudgment-in-real-investing-mistakes.md",
+      "slug": "psychology-of-human-misjudgment-in-real-investing-mistakes",
+      "citation": "[[psychology-of-human-misjudgment-in-real-investing-mistakes]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.02743,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors must recognize and guard against the subconscious influence of Pavlovian association, which can lead to misjudging correlations as causation in decision making.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-pavlovian-association-bias.md",
+      "slug": "beware-pavlovian-association-bias",
+      "citation": "[[beware-pavlovian-association-bias]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-bias-from-pavlovian-association-harvard-university-1995-c-c-m]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Even dominant businesses with strong moats can lose their advantage due to technological change or competition, making it very difficult to sustain high returns over time.",
+      "path": "vault/mentors/charlie-munger/atomic/moats-are-hard-to-maintain.md",
+      "slug": "moats-are-hard-to-maintain",
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[djco-meeting-2015]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Accepting uncertainty and guarding against overconfidence are essential, as markets are governed by unpredictable human behavior rather than physical laws.",
+      "path": "vault/mentors/charlie-munger/atomic/accept-uncertainty-and-avoid-overconfidence.md",
+      "slug": "accept-uncertainty-and-avoid-overconfidence",
+      "citation": "[[accept-uncertainty-and-avoid-overconfidence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-the-airline-captain-s-1-2m-lesson-in-overconfidence]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Even businesses that appear to have strong competitive advantages can lose them due to technological change and competition.",
+      "path": "vault/mentors/charlie-munger/atomic/moats-are-constantly-under-threat.md",
+      "slug": "moats-are-constantly-under-threat",
+      "citation": "[[moats-are-constantly-under-threat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Actively seek out information and perspectives that challenge your investment thesis to counteract emotional attachment and confirmation bias.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-disconfirming-evidence.md",
+      "slug": "seek-disconfirming-evidence",
+      "citation": "[[seek-disconfirming-evidence]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-2-liking-loving-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "company": "Dabur India",
+  "model": "consumer-brand",
+  "step": "circle",
+  "filters": [
+    "circle"
+  ],
+  "entities": [],
+  "route": "scoped",
+  "questions": [
+    "Is a consumer-brand business like Dabur India within my circle of competence — how do I know whether I truly understand the business?",
+    "Why must a business I cannot understand go into the too-hard pile, no matter how attractive it looks?"
+  ],
+  "azure_calls": 0,
+  "degraded": false,
+  "principles": [
+    {
+      "claim": "Understand that some industries, like food, inherently lack the certainty and dominance found in others, such as soft drinks or shaving products.",
+      "path": "vault/mentors/warren-buffett/atomic/recognize-industry-differences-in-moats.md",
+      "slug": "recognize-industry-differences-in-moats",
+      "citation": "[[recognize-industry-differences-in-moats]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat"
+      ],
+      "rrf_score": 0.03333,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Deliver superior quality at a compelling price point to create lasting customer loyalty and competitive advantage.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
+      "slug": "focus-on-quality-and-value",
+      "citation": "[[focus-on-quality-and-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.03279,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A good location is essential for attracting customers and achieving business success.",
+      "path": "vault/mentors/warren-buffett/atomic/location-matters.md",
+      "slug": "location-matters",
+      "citation": "[[location-matters]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[webisode-1-lemons-to-lemonade-warren-buffett-s-secret-millionaires-club]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat"
+      ],
+      "rrf_score": 0.03175,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Adapting products to local preferences while maintaining core brand identity helps drive international growth and strengthens competitive position.",
+      "path": "vault/mentors/warren-buffett/atomic/adapt-to-local-tastes.md",
+      "slug": "adapt-to-local-tastes",
+      "citation": "[[adapt-to-local-tastes]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-and-berkshire-hathaway-why-dairy-queen-is-popular-around-the-worl]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.03041,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
+      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
+      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.03037,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "applies_to_model": [
+        "general",
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings",
+        "management",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03008,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest in companies with strong, enduring brands that create a durable competitive advantage.",
+      "path": "vault/mentors/charlie-munger/atomic/invest-in-strong-brands-with-moats.md",
+      "slug": "invest-in-strong-brands-with-moats",
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat"
+      ],
+      "rrf_score": 0.02996,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Invest in businesses whose core products possess a high degree of inevitability and enduring dominance.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-inevitability.md",
+      "slug": "seek-businesses-with-inevitability",
+      "citation": "[[seek-businesses-with-inevitability]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.02986,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    }
+  ]
+}
