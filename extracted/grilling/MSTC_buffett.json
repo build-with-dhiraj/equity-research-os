@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings and margin-of-safety frameworks to a PSU marketplace/auction business: which moat, does profit convert to owner earnings, how to judge PSU management/capital allocation and dividends?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Applying Buffett and Munger's frameworks to a PSU marketplace/auction business:\n\n**Moat Sources:**  \nBuffett emphasizes investing in businesses with wide, durable, and enduring moats\u2014competitive advantages that protect high returns on capital from competitors [[focus-on-durable-moats]], [[seek-enduring-moats]], [[widen-moats-for-durable-advantage]]. The four classic moat sources (not explicitly listed in the notes) should be considered in the context of a PSU marketplace/auction business:  \n- You should assess whether the business possesses durable advantages such as network effects, cost advantages, regulatory barriers, or strong customer relationships. The priority for management should be to widen the moat and focus on long-term business health, not just short-term earnings [[focus-on-long-term-business-health]].\n\n**Owner Earnings vs. Reported Profits:**  \nBuffett insists that owner earnings\u2014reported earnings plus non-cash charges minus capital required to maintain competitive position\u2014are a better measure of economic value than GAAP profits alone [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]], [[focus-on-owners-earnings]].  \n- For a PSU marketplace/auction business, analyze whether reported profits actually convert to owner earnings by subtracting the capital needed to maintain its competitive position. This helps determine the true cash flow available to owners [[focus-on-owners-earnings]].\n\n**Judging Management and Capital Allocation:**  \nBuffett advises judging management by two yardsticks: how well they run the business and how well they treat their owners [[judge-management-by-capital-allocation-and-owner-alignment]].  \n- Assess whether PSU management allocates capital prudently, prioritizes widening the moat, and aligns with shareholder interests [[owner-oriented-analysis]].  \n- Evaluate their dividend policy not just by the dividends paid, but by whether retained earnings are reinvested to widen the moat and generate higher owner earnings over time [[owner-earnings-matter-more-than-reported-earnings]].\n\n**Margin of Safety:**  \nWhile the margin-of-safety concept is not directly referenced in the retrieved notes, Buffett\u2019s approach is to purchase businesses with excellent economics and able, honest management at sensible prices, which implicitly incorporates margin-of-safety principles [[owner-oriented-analysis]].\n\n**Summary:**  \n- Identify which moat(s) the PSU marketplace/auction business possesses and whether management is actively widening them [[focus-on-durable-moats]], [[widen-moats-for-durable-advantage]], [[focus-on-long-term-business-health]], [[seek-enduring-moats]].\n- Analyze if profits convert to owner earnings by adjusting for maintenance capital requirements [[owner-earnings-vs-accounting-earnings]], [[focus-on-owners-earnings]], [[owner-earnings-focus]].\n- Judge management by their operational effectiveness, capital allocation, and owner alignment [[judge-management-by-capital-allocation-and-owner-alignment]], [[owner-oriented-analysis]].\n- Evaluate dividends in the context of overall owner earnings and whether retained earnings are used to strengthen the business\u2019s moat [[owner-earnings-matter-more-than-reported-earnings]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46469634771347046,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46588435769081116,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-alignment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-alignment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4695943593978882,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47994861006736755,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48766541481018066,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "widen-moats-for-durable-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4938107132911682,
+      "citation": "[[widen-moats-for-durable-advantage]]",
+      "source_note": "[[berkshire-letter-2008]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-health",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49388620257377625,
+      "citation": "[[focus-on-long-term-business-health]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4943321645259857,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4970909655094147,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "total_monthly_sip": 40500.0,
+  "sip_count": 20,
+  "funds": [
+    {
+      "code": "5470",
+      "scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth",
+      "expense_ratio": 1.49,
+      "cost_rank": 3,
+      "monthly_sip": 7500.0,
+      "value": 47804.07,
+      "plan": "Direct"
+    },
+    {
+      "code": "5485",
+      "scheme": "HSBC Asia Pacific(Ex Japan) Dividend Yield Fund Direct Growth",
+      "expense_ratio": 0.65,
+      "cost_rank": 0,
+      "monthly_sip": 4000.0,
+      "value": 49495.88,
+      "plan": "Direct"
+    },
+    {
+      "code": "1005498",
+      "scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth",
+      "expense_ratio": 2.26,
+      "cost_rank": 4,
+      "monthly_sip": 3000.0,
+      "value": 35339.62,
+      "plan": "Direct"
+    },
+    {
+      "code": "1039583",
+      "scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 3000.0,
+      "value": 16503.78,
+      "plan": "Direct"
+    },
+    {
+      "code": "611",
+      "scheme": "Quant Small Cap Fund Growth Option Direct Plan",
+      "expense_ratio": 0.69,
+      "cost_rank": 5,
+      "monthly_sip": 2500.0,
+      "value": 49957.65,
+      "plan": "Direct"
+    },
+    {
+      "code": "3465",
+      "scheme": "SBI PSU Direct Growth",
+      "expense_ratio": 0.85,
+      "cost_rank": 3,
+      "monthly_sip": 2500.0,
+      "value": 39123.37,
+      "plan": "Direct"
+    },
+    {
+      "code": "3647",
+      "scheme": "HSBC Value Fund Direct Plan Growth Option",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 2500.0,
+      "value": 22499.19,
+      "plan": "Direct"
+    },
+    {
+      "code": "1002428",
+      "scheme": "DSP Healthcare Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 2500.0,
+      "value": 13492.71,
+      "plan": "Direct"
+    },
+    {
+      "code": "21388",
+      "scheme": "ICICI Prudential Pharma Healthcare and Diagnostics (P.H.D) Fund Direct Growth",
+      "expense_ratio": 0.86,
+      "cost_rank": 3,
+      "monthly_sip": 2000.0,
+      "value": 40611.79,
+      "plan": "Direct"
+    },
+    {
+      "code": "5432",
+      "scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth",
+      "expense_ratio": 1.29,
+      "cost_rank": 2,
+      "monthly_sip": 2000.0,
+      "value": 26387.64,
+      "plan": "Direct"
+    },
+    {
+      "code": "3446",
+      "scheme": "SBI Healthcare Opportunities Fund Direct Growth",
+      "expense_ratio": 0.92,
+      "cost_rank": 4,
+      "monthly_sip": 2000.0,
+      "value": 25038.16,
+      "plan": "Direct"
+    },
+    {
+      "code": "5380",
+      "scheme": "ICICI Prudential BHARAT 22 FOF Direct Growth",
+      "expense_ratio": 0.17,
+      "cost_rank": 1,
+      "monthly_sip": 1000.0,
+      "value": 13162.52,
+      "plan": "Direct"
+    },
+    {
+      "code": "3361",
+      "scheme": "Invesco India PSU Equity Fund Direct Plan Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 13032.71,
+      "plan": "Direct"
+    },
+    {
+      "code": "5439",
+      "scheme": "PGIM India Global Equity Opportunities Fund of Funds Direct Plan Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 12164.32,
+      "plan": "Direct"
+    },
+    {
+      "code": "1052440",
+      "scheme": "JioBlackRock Nifty Smallcap 250 Index Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 9758.42,
+      "plan": "Direct"
+    },
+    {
+      "code": "1053041",
+      "scheme": "JioBlackRock Flexi Cap Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 7667.45,
+      "plan": "Direct"
+    },
+    {
+      "code": "5481",
+      "scheme": "Franklin U.S. Opportunities Equity Active Fund of Funds - Direct - Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 5471.19,
+      "plan": "Direct"
+    },
+    {
+      "code": "1042072",
+      "scheme": "ICICI Prudential Transportation and Logistics Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 1000.0,
+      "value": 4979.02,
+      "plan": "Direct"
+    },
+    {
+      "code": "1005544",
+      "scheme": "Bandhan Small Cap Fund Direct Growth",
+      "expense_ratio": 0.34,
+      "cost_rank": 1,
+      "monthly_sip": 0,
+      "value": 71397.4,
+      "plan": "Direct"
+    },
+    {
+      "code": "3229",
+      "scheme": "Parag Parikh Flexi Cap Direct Growth",
+      "expense_ratio": 0.53,
+      "cost_rank": 2,
+      "monthly_sip": 0,
+      "value": 52773.5,
+      "plan": "Direct"
+    },
+    {
+      "code": "1002070",
+      "scheme": "Invesco India Smallcap Fund Direct Growth",
+      "expense_ratio": 0.4,
+      "cost_rank": 1,
+      "monthly_sip": 0,
+      "value": 47104.67,
+      "plan": "Direct"
+    },
+    {
+      "code": "3113",
+      "scheme": "Motilal Oswal Midcap Direct Growth",
+      "expense_ratio": 0.82,
+      "cost_rank": 3,
+      "monthly_sip": 0,
+      "value": 40786.53,
+      "plan": "Direct"
+    },
+    {
+      "code": "5501",
+      "scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth",
+      "expense_ratio": 0.72,
+      "cost_rank": 0,
+      "monthly_sip": 0,
+      "value": 40782.2,
+      "plan": "Direct"
+    },
+    {
+      "code": "3631",
+      "scheme": "Bandhan Value Fund Direct Plan Growth",
+      "expense_ratio": 0.59,
+      "cost_rank": 1,
+      "monthly_sip": 0,
+      "value": 38528.1,
+      "plan": "Direct"
+    },
+    {
+      "code": "3101",
+      "scheme": "Invesco India Mid Cap Fund Direct Plan Growth Option",
+      "expense_ratio": 0.5,
+      "cost_rank": 2,
+      "monthly_sip": 0,
+      "value": 36712.92,
+      "plan": "Direct"
+    },
+    {
+      "code": "1006301",
+      "scheme": "Axis Greater China Equity Fund of Fund Direct Growth",
+      "expense_ratio": 0.4,
+      "cost_rank": 0,
+      "monthly_sip": 0,
+      "value": 33732.41,
+      "plan": "Direct"
+    },
+    {
+      "code": "3333",
+      "scheme": "ICICI Prudential Infrastructure Fund Direct Plan Growth",
+      "expense_ratio": 0.98,
+      "cost_rank": 3,
+      "monthly_sip": 0,
+      "value": 33114.37,
+      "plan": "Direct"
+    },
+    {
+      "code": "2607",
+      "scheme": "Invesco India Contra Fund Direct Plan Growth",
+      "expense_ratio": 0.49,
+      "cost_rank": 1,
+      "monthly_sip": 0,
+      "value": 19931.6,
+      "plan": "Direct"
+    },
+    {
+      "code": "3349",
+      "scheme": "Bandhan Infrastructure Fund - Direct Plan - Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 14515.3,
+      "plan": "Direct"
+    },
+    {
+      "code": "1005251",
+      "scheme": "Aditya Birla Sun Life PSU Equity Fund Direct Growth",
+      "expense_ratio": 0.56,
+      "cost_rank": 2,
+      "monthly_sip": 0,
+      "value": 10704.9,
+      "plan": "Direct"
+    },
+    {
+      "code": "1047096",
+      "scheme": "Aditya Birla Sun Life Nifty India Defence Index Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 10087.3,
+      "plan": "Direct"
+    },
+    {
+      "code": "2900",
+      "scheme": "Mirae Asset Large & Midcap Fund Direct Plan Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 9617.12,
+      "plan": "Direct"
+    },
+    {
+      "code": "1052438",
+      "scheme": "JioBlackRock Nifty Midcap 150 Index Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 9515.84,
+      "plan": "Direct"
+    },
+    {
+      "code": "1047419",
+      "scheme": "Invesco India Technology Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 7866.1,
+      "plan": "Direct"
+    },
+    {
+      "code": "1047391",
+      "scheme": "UTI Nifty Private Bank Index Fund Direct Growth",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 6619.25,
+      "plan": "Direct"
+    },
+    {
+      "code": "3184",
+      "scheme": "HDFC Flexi Cap Fund -Direct Plan - Growth Option",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 5741.54,
+      "plan": "Direct"
+    },
+    {
+      "code": "3570",
+      "scheme": "UTI Transportation & Logistics Fund-Growth Option- Direct",
+      "expense_ratio": null,
+      "cost_rank": null,
+      "monthly_sip": 0,
+      "value": 3686.58,
+      "plan": "Direct"
+    }
+  ]
+}

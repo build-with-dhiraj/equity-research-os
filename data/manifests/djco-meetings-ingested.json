@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-06-10T20:03:13.111143+00:00",
+  "years": {
+    "2022": {
+      "status": "ingested",
+      "path": "/Users/pw/invest/vault/mentors/charlie-munger/raw/djco-meeting-2022.md",
+      "raw_chars": 83600,
+      "clean_chars": 82717,
+      "method": "yt-dlp-subs+azure-gpt-4.1",
+      "video_id": "22faKkazye4"
+    },
+    "2023": {
+      "status": "ingested",
+      "path": "/Users/pw/invest/vault/mentors/charlie-munger/raw/djco-meeting-2023.md",
+      "raw_chars": 112382,
+      "clean_chars": 112657,
+      "method": "yt-dlp-subs+azure-gpt-4.1",
+      "video_id": "XmAQ47_9DcY"
+    },
+    "2014": {
+      "status": "unavailable",
+      "reason": "No public DJCO 2014 full-meeting recording exists on YouTube; only the 2014 Berkshire morning session surfaces. DJCO meetings were first regularly recorded/published starting 2015."
+    }
+  },
+  "stats": {
+    "ingested": 2,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 1
+  }
+}

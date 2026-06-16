@@ -1,0 +1,80 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Thomas Murphy"
+members: ["[[2006-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2007-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2008-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2012-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2013-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]", "[[2020-berkshire-hathaway-annual-meeting-full-version]]", "[[2020-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-greg-abel]]", "[[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]", "[[berkshire-cnbc-meeting-2009]]", "[[berkshire-cnbc-meeting-2012]]", "[[berkshire-cnbc-meeting-2019]]", "[[uncertainty-is-inherent-in-investing]]", "[[adapt-to-change-and-question-assumptions]]", "[[admit-what-you-dont-know]]", "[[american-economic-resilience]]", "[[avoid-auction-driven-acquisitions]]", "[[avoid-declining-businesses]]", "[[avoid-ipos-and-high-commission-offerings]]", "[[avoid-permanent-loss]]", "[[avoid-self-destructive-behavior]]", "[[be-patient-and-wait-for-favorable-odds]]", "[[biggest-risk-is-wrong-management]]", "[[buybacks-must-be-tied-to-intrinsic-value]]", "[[buybacks-only-when-undervalued]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[know-your-circle-of-competence]]", "[[demand-a-large-margin-of-safety]]", "[[do-not-follow-the-crowd]]", "[[endure-and-persevere-through-crises]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[focus-on-circle-of-competence]]", "[[focus-on-high-batting-average-not-catching-every-opportunity]]", "[[focus-on-intrinsic-value-not-book-value]]", "[[focus-on-intrinsic-value-not-metrics]]", "[[focus-on-moats-and-quality-management]]", "[[focus-on-productive-assets-over-speculation]]", "[[focus-on-underwriting-profit-not-growth]]", "[[ignore-macro-forecasts]]", "[[institutionalize-culture-for-enduring-success]]", "[[know-your-limitations]]", "[[learn-from-mistakes-and-remove-ignorance]]", "[[macro-factors-are-irrelevant-to-investment-decisions]]", "[[maintain-margin-of-safety-in-capital-allocation]]", "[[margin-of-safety-essential-in-utility-and-investment-decisions]]", "[[margin-of-safety-over-mathematical-risk]]", "[[microeconomics-over-macroeconomics]]", "[[moats-are-key-to-long-term-success]]", "[[more-competition-deteriorates-economics]]", "[[owner-earnings-capital-allocation-test]]", "[[patience-opportunity-preparedness]]", "[[prefer-capital-efficient-businesses-but-scale-matters]]", "[[prioritize-risk-control-over-maximizing-returns]]", "[[psychology-of-loss-impacts-markets]]", "[[real-risk-is-business-economics-not-checklists]]", "[[repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders]]", "[[seek-businesses-with-wide-moats]]", "[[volatility-not-risk]]"]
+---
+
+# Thomas Murphy
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2006-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2007-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2008-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2012-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2013-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]
+- [[2020-berkshire-hathaway-annual-meeting-full-version]]
+- [[2020-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-greg-abel]]
+- [[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]
+- [[berkshire-cnbc-meeting-2009]]
+- [[berkshire-cnbc-meeting-2012]]
+- [[berkshire-cnbc-meeting-2019]]
+
+## Principles distilled from these case-studies
+
+- [[uncertainty-is-inherent-in-investing]]
+- [[adapt-to-change-and-question-assumptions]]
+- [[admit-what-you-dont-know]]
+- [[american-economic-resilience]]
+- [[avoid-auction-driven-acquisitions]]
+- [[avoid-declining-businesses]]
+- [[avoid-ipos-and-high-commission-offerings]]
+- [[avoid-permanent-loss]]
+- [[avoid-self-destructive-behavior]]
+- [[be-patient-and-wait-for-favorable-odds]]
+- [[biggest-risk-is-wrong-management]]
+- [[buybacks-must-be-tied-to-intrinsic-value]]
+- [[buybacks-only-when-undervalued]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[know-your-circle-of-competence]]
+- [[demand-a-large-margin-of-safety]]
+- [[do-not-follow-the-crowd]]
+- [[endure-and-persevere-through-crises]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[focus-on-circle-of-competence]]
+- [[focus-on-high-batting-average-not-catching-every-opportunity]]
+- [[focus-on-intrinsic-value-not-book-value]]
+- [[focus-on-intrinsic-value-not-metrics]]
+- [[focus-on-moats-and-quality-management]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[focus-on-underwriting-profit-not-growth]]
+- [[ignore-macro-forecasts]]
+- [[institutionalize-culture-for-enduring-success]]
+- [[know-your-limitations]]
+- [[learn-from-mistakes-and-remove-ignorance]]
+- [[macro-factors-are-irrelevant-to-investment-decisions]]
+- [[maintain-margin-of-safety-in-capital-allocation]]
+- [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+- [[margin-of-safety-over-mathematical-risk]]
+- [[microeconomics-over-macroeconomics]]
+- [[moats-are-key-to-long-term-success]]
+- [[more-competition-deteriorates-economics]]
+- [[owner-earnings-capital-allocation-test]]
+- [[patience-opportunity-preparedness]]
+- [[prefer-capital-efficient-businesses-but-scale-matters]]
+- [[prioritize-risk-control-over-maximizing-returns]]
+- [[psychology-of-loss-impacts-markets]]
+- [[real-risk-is-business-economics-not-checklists]]
+- [[repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders]]
+- [[seek-businesses-with-wide-moats]]
+- [[volatility-not-risk]]

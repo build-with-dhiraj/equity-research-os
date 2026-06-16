@@ -1,0 +1,98 @@
+{
+  "question": "Does a hyper-competitive ed-tech business with key-person brand dependency, loss-making history, unproven moat, and FCF that may be float-driven rather than owner earnings qualify as a circle-of-competence investment? What do Munger and Buffett say about investing in rapidly changing industries, loss-making growth businesses, and businesses whose value is tied to a single founder's personal brand?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A hyper-competitive ed-tech business with key-person brand dependency, a loss-making history, an unproven moat, and FCF that may be float-driven rather than true owner earnings does not fit the circle-of-competence investment criteria advocated by Munger and Buffett.\n\nBoth Munger and Buffett emphasize investing only in businesses you can truly understand and confidently predict, favoring simplicity and clarity over complexity. They explicitly avoid businesses and industries they do not fully understand, often placing such opportunities in the \"too hard pile\" and focusing only on those within their circle of competence [[stick-to-circle-of-competence]], [[circle-of-competence-and-simplicity]], [[circle-of-competence-discipline]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]]. Buffett states, \"there's all kinds of things I can't do and there's plenty of companies I can't analyze but I don't have to worry about that,\" and Munger adds that their secret is not attempting to know a lot of things, but rather to avoid subjects they cannot confidently predict, such as rapidly changing Silicon Valley companies [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]].\n\nThey also stress the importance of investing in businesses with durable, proven competitive advantages (moats) and owner-minded management, not just strong brands or market positions. A business that is highly competitive, lacks a proven moat, or is dependent on a single founder's brand is seen as risky and not aligned with their investment philosophy [[invest-in-businesses-with-durable-moats]], [[seek-moats-and-owner-minded-management]], [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[do-not-be-charmed-by-moats-alone]]. Munger warns that a strong market position does not guarantee success if the business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]].\n\nFurthermore, they avoid loss-making growth businesses and those with financials that are difficult to interpret or may be artificially inflated (such as float-driven FCF that does not translate to true owner earnings), preferring businesses with high margins, recurring revenue, and clear, sustainable profitability [[seek-moats-and-owner-minded-management]].\n\nIn summary, Munger and Buffett would likely avoid investing in such an ed-tech business, as it falls outside their circle of competence due to its unpredictability, lack of a proven moat, dependence on a key person, and questionable financial quality [[stick-to-circle-of-competence]], [[circle-of-competence-and-simplicity]], [[circle-of-competence-discipline]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]], [[invest-in-businesses-with-durable-moats]], [[seek-moats-and-owner-minded-management]], [[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "stick-to-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37653279304504395,
+      "citation": "[[stick-to-circle-of-competence]]",
+      "source_note": "[[charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38907063007354736,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40582194924354553,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4170670211315155,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.42333856225013733,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4276347756385803,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4306528568267822,
+      "citation": "[[circle-of-competence-discipline]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett-charlie-munger-circle-of-competence",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.44192737340927124,
+      "citation": "[[warren-buffett-charlie-munger-circle-of-competence#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "concentrate-in-best-ideas",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.443119615316391,
+      "citation": "[[concentrate-in-best-ideas]]",
+      "source_note": "[[charlie-munger-lecture-investment-foundations-should-imitate-benjamin-franklin]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44412267208099365,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    }
+  ]
+}

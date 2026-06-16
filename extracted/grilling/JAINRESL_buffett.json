@@ -1,0 +1,98 @@
+{
+  "question": "What does Buffett say about owner earnings quality, margin of safety, and avoiding businesses with thin margins that depend on commodity price spreads rather than durable pricing power?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes the importance of owner earnings quality by seeking businesses whose earnings can be reasonably predicted and are operated by honest and competent people. He insists on purchasing at a sensible price, which means buying at a significant discount to intrinsic value to ensure a margin of safety[[maintain-margin-of-safety]]. He repeatedly stresses that investors should not invest unless the price offers a clear margin of safety relative to the business's intrinsic value, even for high-quality companies[[require-margin-of-safety]][[demand-a-margin-of-safety]][[intrinsic-value-discount-to-value]].\n\nBuffett prefers investing in high-quality companies at fair prices rather than low-quality companies at bargain prices[[buy-quality-at-fair-price]]. He avoids businesses with thin margins that depend on commodity price spreads or lack durable pricing power, instead favoring stable and understandable businesses that allow for reliable assessment of future value[[invest-in-understandable-and-stable-businesses]]. This approach is rooted in his belief that investing in undervalued, well-protected securities with strong fundamentals provides the surest means of long-term profits[[seek-margin-of-safety-in-undervalued-securities]].",
+  "sources": [
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4461548924446106,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "require-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4475470781326294,
+      "citation": "[[require-margin-of-safety]]",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4580781161785126,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-and-stable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45996445417404175,
+      "citation": "[[invest-in-understandable-and-stable-businesses]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47094428539276123,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-at-fair-value-and-accumulate-patiently",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4720214009284973,
+      "citation": "[[buy-at-fair-value-and-accumulate-patiently]]",
+      "source_note": "[[berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-quality-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.472633957862854,
+      "citation": "[[buy-quality-at-fair-price]]",
+      "source_note": "[[charlie-munger-and-warren-buffett-s-legacy-of-value-investing]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47891923785209656,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "seek-margin-of-safety-in-undervalued-securities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48311397433280945,
+      "citation": "[[seek-margin-of-safety-in-undervalued-securities]]",
+      "source_note": "[[buffett-partnership-letter-1958]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4847162961959839,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    }
+  ]
+}

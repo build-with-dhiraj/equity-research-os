@@ -1,0 +1,98 @@
+{
+  "question": "For a mid-cap IT services company with thin switching costs and commodity-like services, how do I invert to find what kills the moat - what structural features distinguish a durable IT services franchise from a commoditised body shop that will be disrupted by AI or low-cost competitors?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To invert and identify what kills the moat for a mid-cap IT services company with thin switching costs and commodity-like services, you should focus on the structural vulnerabilities that make such businesses easy targets for disruption by AI or low-cost competitors:\n\n1. **Commoditization Risk**: Businesses offering commodity-like services are highly vulnerable to competition and technological change. Even dominant firms can quickly lose their advantage as their offerings become indistinguishable and price becomes the main differentiator. This makes it \"very, very hard to avoid being commoditized in high-powered competition in the modern world\"[[moats-are-hard-to-maintain]]. \n\n2. **Lack of Durable Moats**: Without enduring competitive advantages\u2014such as strong brands, proprietary technology, or unique customer relationships\u2014companies are exposed to relentless competition. A business without a moat is easily disrupted[[seek-durable-moats]][[invest-in-businesses-with-durable-moats]].\n\n3. **Absence of Scale Advantages**: Scale can create self-reinforcing moats that make it difficult for smaller or less efficient competitors to catch up. If a company lacks scale, it is more likely to be outcompeted by larger players or new entrants with lower costs[[scale-creates-self-reinforcing-moats]][[advantages-of-scale-and-moats]].\n\n4. **Susceptibility to Technological Change**: Companies in sectors prone to rapid technological change, like IT services, are at constant risk of disruption. Even seemingly impregnable positions can be undermined by new technologies or business models[[moats-are-constantly-under-threat]][[recognize-the-limits-of-moats]].\n\n5. **Low Switching Costs**: Thin switching costs mean customers can easily move to competitors, especially if those competitors offer lower prices or better technology. This erodes pricing power and customer loyalty, making the business more vulnerable[[moats-are-hard-to-maintain]].\n\n6. **Failure to Be the Low-Cost Producer**: Being the low-cost producer is a robust moat. If a company cannot achieve this, it is more likely to be disrupted by competitors who can undercut on price or operate more efficiently[[recognize-limits-of-innovation-as-moat]].\n\nIn summary, a durable IT services franchise is structurally distinguished by enduring competitive advantages such as scale, brand, proprietary technology, or being the low-cost producer. In contrast, a \"body shop\" with commodity services, thin switching costs, and no scale or brand is highly vulnerable to disruption by AI and low-cost competitors[[moats-are-hard-to-maintain]][[scale-creates-self-reinforcing-moats]][[advantages-of-scale-and-moats]][[recognize-limits-of-innovation-as-moat]].",
+  "sources": [
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5054299831390381,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5127883553504944,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5228651762008667,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.591927170753479,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5366463661193848,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5445333123207092,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5445905327796936,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-resistant-to-change-and-competition",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5681076049804688,
+      "citation": "[[prefer-businesses-resistant-to-change-and-competition]]",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-constantly-under-threat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.568690836429596,
+      "citation": "[[moats-are-constantly-under-threat]]",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5698958039283752,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    }
+  ]
+}

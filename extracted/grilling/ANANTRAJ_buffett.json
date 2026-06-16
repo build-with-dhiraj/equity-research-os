@@ -1,0 +1,98 @@
+{
+  "question": "Buffett owner-earnings test: for an infrastructure-landlord business (data center REIT-like model) with heavy capex and debt-funded buildout, how do I distinguish true owner earnings from accounting earnings, and what quality-of-earnings signals matter most?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To distinguish true owner earnings from accounting earnings in an infrastructure-landlord business (such as a data center REIT with heavy capex and debt-funded buildout), Buffett\u2019s approach is to focus on the cash that can actually be taken out by owners, not just the reported profits. Owner earnings are calculated as reported earnings plus non-cash charges (like depreciation, depletion, and amortization), minus the capital expenditures required to maintain the business\u2019s competitive position [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-matter]] [[owner-earnings-are-key-metric]].\n\nThis distinction is crucial because accounting earnings (such as EPS) can be inflated by non-cash items or fail to account for the real cash outflows needed to sustain the business, especially in capital-intensive models like data centers. Buffett emphasizes that \u201call that EPS isn't going to necessarily materialize into actual earnings into your pocket\u201d [[owners-earnings-vs-accounting-earnings]]. Therefore, you must adjust for the true maintenance capex\u2014what is actually needed to keep the assets competitive and productive\u2014not just what is reported as depreciation or what is spent on growth [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-matter]].\n\nQuality-of-earnings signals that matter most include:\n- The accuracy and conservatism of maintenance capex estimates (not underestimating what\u2019s needed to sustain the business).\n- The degree to which reported earnings are supported by actual cash generation, not just accounting entries.\n- The ability of the business to generate owner earnings (free cash flow) consistently, rather than relying on accounting profits or dividends [[focus-on-owner-earnings-not-accounting-profits]] [[owner-earnings-focus]] [[focus-on-owners-earnings]].\n\nIn summary, for such a business, focus on owner earnings as the key metric, carefully adjust for true maintenance capex, and be wary of accounting profits that do not translate into real, distributable cash flow [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-matter]] [[owner-earnings-are-key-metric]] [[focus-on-owner-earnings-not-accounting-profits]] [[owner-earnings-focus]] [[focus-on-owners-earnings]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.36696481704711914,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.37281012535095215,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3795844614505768,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.38625556230545044,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.388085275888443,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.39042070508003235,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4158482551574707,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "distinguish-accounting-vs-economic-goodwill",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48571473360061646,
+      "citation": "[[distinguish-accounting-vs-economic-goodwill]]",
+      "source_note": "[[33-what-is-goodwill-on-a-balance-sheet]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42178934812545776,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4314621388912201,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    }
+  ]
+}

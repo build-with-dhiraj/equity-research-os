@@ -1,0 +1,82 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Bob Hamman"
+members: ["[[1998-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[berkshire-letter-1998]]", "[[berkshire-letter-1999]]", "[[berkshire-letter-2000]]", "[[berkshire-letter-2001]]", "[[berkshire-letter-2002]]", "[[berkshire-letter-2003]]", "[[berkshire-letter-2004]]", "[[berkshire-letter-2005]]", "[[berkshire-letter-2006]]", "[[berkshire-letter-2007]]", "[[berkshire-letter-2008]]", "[[berkshire-letter-2010]]", "[[berkshire-letter-2011]]", "[[berkshire-letter-2012]]", "[[berkshire-letter-2013]]", "[[berkshire-letter-2014]]", "[[berkshire-letter-2016]]", "[[berkshire-letter-2017]]", "[[avoid-aggregation-and-correlated-risks]]", "[[avoid-business-with-moral-risk]]", "[[avoid-businesses-requiring-constant-reinvestment]]", "[[avoid-excitement-and-expenses]]", "[[avoid-leverage-to-survive-market-downturns]]", "[[avoid-speculation-and-stick-to-understandable-businesses]]", "[[avoid-stupid-actions-when-underutilized]]", "[[be-fearful-when-others-are-greedy]]", "[[build-cumulative-knowledge]]", "[[buy-businesses-with-good-economics-great-managers-and-fair-prices]]", "[[capital-allocation-activity-vs-achievement]]", "[[capital-allocation-driven-by-relative-value]]", "[[capital-allocation-flexibility]]", "[[capital-allocation-is-key]]", "[[conduct-post-mortems-on-investment-decisions]]", "[[disciplined-capital-allocation-and-share-repurchase]]", "[[focus-on-intrinsic-value-growth]]", "[[focus-on-intrinsic-value-not-accounting-metrics]]", "[[focus-on-intrinsic-value-not-accounting-noise]]", "[[focus-on-intrinsic-value-not-market-mood]]", "[[focus-on-relative-performance]]", "[[intrinsic-value-estimation-is-imprecise]]", "[[intrinsic-value-exceeds-book-value]]", "[[intrinsic-value-must-account-for-future-competitive-pressures]]", "[[intrinsic-value-over-book-value]]", "[[invest-in-businesses-with-enduring-competitive-advantages]]", "[[long-term-orientation-over-short-term-results]]", "[[long-term-value-over-short-term-earnings]]", "[[maintain-financial-strength-and-liquidity]]", "[[owner-earnings-capital-allocation-test]]", "[[opportunity-in-market-fear]]", "[[owner-earnings-matter-more-than-reported-earnings]]", "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]", "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]", "[[price-matters-in-share-repurchases]]", "[[quality-of-management-matters]]", "[[seek-enduring-moats]]", "[[small-annual-advantages-compound-to-large-long-term-results]]", "[[stay-invested-ignore-market-timing]]", "[[stay-with-simple-propositions]]", "[[stick-with-simple-decisions-and-low-costs]]", "[[temperament-over-emotion-in-market-fluctuations]]", "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]", "[[underwriting-discipline-trumps-growth-in-insurance]]", "[[widen-moats-for-durable-advantage]]", "[[widen-the-moat-for-long-term-success]]"]
+---
+
+# Bob Hamman
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[1998-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[berkshire-letter-1998]]
+- [[berkshire-letter-1999]]
+- [[berkshire-letter-2000]]
+- [[berkshire-letter-2001]]
+- [[berkshire-letter-2002]]
+- [[berkshire-letter-2003]]
+- [[berkshire-letter-2004]]
+- [[berkshire-letter-2005]]
+- [[berkshire-letter-2006]]
+- [[berkshire-letter-2007]]
+- [[berkshire-letter-2008]]
+- [[berkshire-letter-2010]]
+- [[berkshire-letter-2011]]
+- [[berkshire-letter-2012]]
+- [[berkshire-letter-2013]]
+- [[berkshire-letter-2014]]
+- [[berkshire-letter-2016]]
+- [[berkshire-letter-2017]]
+
+## Principles distilled from these case-studies
+
+- [[avoid-aggregation-and-correlated-risks]]
+- [[avoid-business-with-moral-risk]]
+- [[avoid-businesses-requiring-constant-reinvestment]]
+- [[avoid-excitement-and-expenses]]
+- [[avoid-leverage-to-survive-market-downturns]]
+- [[avoid-speculation-and-stick-to-understandable-businesses]]
+- [[avoid-stupid-actions-when-underutilized]]
+- [[be-fearful-when-others-are-greedy]]
+- [[build-cumulative-knowledge]]
+- [[buy-businesses-with-good-economics-great-managers-and-fair-prices]]
+- [[capital-allocation-activity-vs-achievement]]
+- [[capital-allocation-driven-by-relative-value]]
+- [[capital-allocation-flexibility]]
+- [[capital-allocation-is-key]]
+- [[conduct-post-mortems-on-investment-decisions]]
+- [[disciplined-capital-allocation-and-share-repurchase]]
+- [[focus-on-intrinsic-value-growth]]
+- [[focus-on-intrinsic-value-not-accounting-metrics]]
+- [[focus-on-intrinsic-value-not-accounting-noise]]
+- [[focus-on-intrinsic-value-not-market-mood]]
+- [[focus-on-relative-performance]]
+- [[intrinsic-value-estimation-is-imprecise]]
+- [[intrinsic-value-exceeds-book-value]]
+- [[intrinsic-value-must-account-for-future-competitive-pressures]]
+- [[intrinsic-value-over-book-value]]
+- [[invest-in-businesses-with-enduring-competitive-advantages]]
+- [[long-term-orientation-over-short-term-results]]
+- [[long-term-value-over-short-term-earnings]]
+- [[maintain-financial-strength-and-liquidity]]
+- [[owner-earnings-capital-allocation-test]]
+- [[opportunity-in-market-fear]]
+- [[owner-earnings-matter-more-than-reported-earnings]]
+- [[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]
+- [[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]
+- [[price-matters-in-share-repurchases]]
+- [[quality-of-management-matters]]
+- [[seek-enduring-moats]]
+- [[small-annual-advantages-compound-to-large-long-term-results]]
+- [[stay-invested-ignore-market-timing]]
+- [[stay-with-simple-propositions]]
+- [[stick-with-simple-decisions-and-low-costs]]
+- [[temperament-over-emotion-in-market-fluctuations]]
+- [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]
+- [[underwriting-discipline-trumps-growth-in-insurance]]
+- [[widen-moats-for-durable-advantage]]
+- [[widen-the-moat-for-long-term-success]]

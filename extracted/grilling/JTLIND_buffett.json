@@ -1,0 +1,98 @@
+{
+  "question": "For an asset-heavy steel manufacturer with 7-9% EBITDA margins and cyclical earnings: how should I apply Buffett's owner-earnings and quality-of-earnings framework to judge whether reported PAT growth translates to real owner cash, and what earnings-power baseline should I use for a capital-cycle turnaround valuation?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To judge whether reported PAT (Profit After Tax) growth for an asset-heavy, cyclical steel manufacturer translates to real owner cash, you should apply Buffett's owner-earnings framework rather than relying on accounting profits. Owner earnings are calculated as reported earnings plus non-cash charges (like depreciation) minus the capital expenditures required to maintain the business's competitive position. This approach better approximates the true economic earnings available to owners, especially in capital-intensive and cyclical industries where accounting profits can be misleading due to large non-cash charges and fluctuating capital needs[[owner-earnings-vs-accounting-earnings]][[focus-on-owner-earnings-not-accounting-profits]][[owner-earnings-focus]].\n\nBuffett and Munger emphasize focusing on normalized earning power and intrinsic value, not short-term accounting fluctuations or GAAP net income[[focus-on-intrinsic-value-not-accounting-noise]][[focus-on-intrinsic-value-not-accounting-numbers]]. For a cyclical business, this means you should use long-term averages\u2014ideally 10 years or more\u2014of owner earnings to establish a conservative baseline for earnings power, smoothing out the effects of the cycle and avoiding overestimation of intrinsic value[[use-long-term-averages-and-conservative-estimates]].\n\nHowever, accurate intrinsic value estimation requires some degree of stability and predictability in the business. If earnings are highly unstable, forecasts become unreliable[[stability-required-for-intrinsic-value-estimation]]. For a capital-cycle turnaround, use a conservative, long-term average of owner earnings (not just recent PAT growth) as your baseline, and adjust for the capital intensity and cyclicality of the industry.\n\nIn summary:\n- Focus on owner earnings, not reported PAT or EBITDA alone[[owner-earnings-vs-accounting-earnings]][[focus-on-owner-earnings-not-accounting-profits]].\n- Use long-term (e.g., 10-year) averages to establish a normalized earnings-power baseline[[use-long-term-averages-and-conservative-estimates]].\n- Be cautious if the business lacks earnings stability, as this undermines reliable intrinsic value estimates[[stability-required-for-intrinsic-value-estimation]].\n- Always prioritize intrinsic value and sustainable owner earnings over short-term accounting results[[focus-on-intrinsic-value-and-owner-earnings]].",
+  "sources": [
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35461199283599854,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3755853772163391,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-long-term-averages-and-conservative-estimates",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.38520899415016174,
+      "citation": "[[use-long-term-averages-and-conservative-estimates]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.39338594675064087,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3959762752056122,
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.396902471780777,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.400191068649292,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40311577916145325,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4088943600654602,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-and-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4098453223705292,
+      "citation": "[[focus-on-intrinsic-value-and-owner-earnings]]",
+      "source_note": "[[berkshire-letter-2020]]",
+      "resolves": true
+    }
+  ]
+}

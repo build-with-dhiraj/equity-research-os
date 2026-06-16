@@ -1,0 +1,71 @@
+{
+  "question": "Solar Industries India: wonderful business or just good? Explosive manufacturing for industrial mining + defence ammunition. High ROCE ~31%, but FCF negative in FY26 due to heavy capex. Govt monopsony buyer in defence. Is this a forever hold or a cyclical bet?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The retrieved notes do not directly answer whether Solar Industries India is a \"wonderful\" or \"just good\" business, nor do they provide a specific framework for evaluating explosive manufacturing or government monopsony situations. However, Warren Buffett and Charlie Munger emphasize several relevant principles:\n\n1. Investment decisions should be based on underlying business fundamentals, not hype or speculation. You should focus on the actual economics of Solar Industries India\u2014such as its ROCE, cash flow profile, and the sustainability of its government contracts\u2014rather than market excitement or narratives[[focus-on-fundamentals-not-hype]].\n\n2. Apply the same investment criteria to all businesses, regardless of sector. This means you should seek to understand the business, its economics, and whether its earnings are predictable and sustainable[[apply-same-criteria-to-all-businesses]].\n\n3. Invest in companies with products that have widespread, enduring demand and that fit your investment pattern. If Solar Industries India's products (explosives and ammunition) have enduring demand and the company fits your investment style, it could be considered for a long-term hold[[invest-in-core-holdings-with-enduring-demand]].\n\n4. Always insist on a margin of safety\u2014buy only when the price is well below your conservative estimate of intrinsic value, especially if there are risks such as negative free cash flow due to heavy capex or customer concentration (government monopsony)[[demand-a-margin-of-safety-in-valuations]][[maintain-margin-of-safety]][[demand-a-margin-of-safety]].\n\n5. Assess your own risk tolerance, especially given the cyclical nature of capex and government dependence[[measure-your-own-risk-tolerance]].\n\nIn summary, whether Solar Industries India is a \"forever hold\" or a cyclical bet depends on your understanding of its business fundamentals, the durability of its demand, and whether you are buying with a margin of safety. The notes do not provide a direct answer but outline the principles you should apply in making this judgment.",
+  "sources": [
+    {
+      "slug": "demand-a-margin-of-safety-in-valuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.551877498626709,
+      "citation": "[[demand-a-margin-of-safety-in-valuations]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-fundamentals-not-hype",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5593322515487671,
+      "citation": "[[focus-on-fundamentals-not-hype]]",
+      "source_note": "[[warren-buffett-s-warning-about-ai-deepfake-videos-of-him-and-why-gold-prices-may]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5622352361679077,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5709027051925659,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-core-holdings-with-enduring-demand",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5710160136222839,
+      "citation": "[[invest-in-core-holdings-with-enduring-demand]]",
+      "source_note": "[[charlie-munger-warns-of-inflation-bolsters-apple-and-chevron]]",
+      "resolves": true
+    },
+    {
+      "slug": "measure-your-own-risk-tolerance",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5734320878982544,
+      "citation": "[[measure-your-own-risk-tolerance]]",
+      "source_note": "[[14-what-is-the-s-p-rating]]",
+      "resolves": true
+    },
+    {
+      "slug": "apply-same-criteria-to-all-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.575850784778595,
+      "citation": "[[apply-same-criteria-to-all-businesses]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    }
+  ]
+}

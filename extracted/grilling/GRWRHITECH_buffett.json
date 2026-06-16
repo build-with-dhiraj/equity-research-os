@@ -1,0 +1,98 @@
+{
+  "question": "For a capital-light specialty manufacturer with 15-20% operating margins that sells branded value-added products, how do I calculate owner earnings and assess quality of earnings when reported profits diverge from free cash flow due to working capital changes and capex cycles?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To calculate owner earnings for a capital-light specialty manufacturer, Warren Buffett\u2019s approach is to start with reported earnings (net income), add back non-cash charges like depreciation and amortization, and then subtract the capital expenditures required to maintain the business\u2019s competitive position. This is summarized as:\n\nowner's earnings = net income + depreciation + amortization \u2013 necessary capital expenditures [[subtract-capex-to-calculate-owners-earnings]] [[owner-earnings-matter]] [[owner-earnings-are-key-metric]].\n\nWhen reported profits diverge from free cash flow due to working capital changes and capex cycles, focus on owner earnings rather than accounting profits. Owner earnings better reflect the true cash benefit to shareholders and the economic performance of the business, especially when working capital swings or capex timing distort GAAP earnings or free cash flow in any single period [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-focus]] [[focus-on-owner-earnings-not-accounting-profits]].\n\nTo assess the quality of earnings:\n- Examine whether the divergence is due to temporary working capital changes or recurring structural issues.\n- Ensure that capital expenditures subtracted are only those necessary to maintain the competitive position, not for expansion.\n- Sustainable owner earnings (not just reported profits) are the key metric for evaluating business quality and intrinsic value [[focus-on-owners-earnings]] [[35-warren-buffett-dcf-intrinsic-value-calculator#^ts-1]].\n\nIn summary, calculate owner earnings as described above and use this figure, not just reported profits or free cash flow, to assess the true economic quality of the business\u2019s earnings [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-matter]] [[subtract-capex-to-calculate-owners-earnings]].",
+  "sources": [
+    {
+      "slug": "subtract-capex-to-calculate-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.39779773354530334,
+      "citation": "[[subtract-capex-to-calculate-owners-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40584760904312134,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4195217490196228,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42146244645118713,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4284473657608032,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42958417534828186,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43409475684165955,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47269439697265625,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "35-warren-buffett-dcf-intrinsic-value-calculator",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[35-warren-buffett-dcf-intrinsic-value-calculator#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5003329515457153,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    }
+  ]
+}

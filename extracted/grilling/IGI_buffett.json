@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings, and margin-of-safety frameworks to IGI: which moat does it have and how durable, does reported profit convert to owner earnings, and how do I judge its management/capital allocation?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To apply the Buffett/Munger frameworks to IGI, you would proceed as follows:\n\n**1. Moat Analysis (Four Sources & Durability):**  \nBuffett and Munger emphasize investing in businesses with wide and durable moats, as these are likely to generate substantial long-term value [[focus-on-durable-moats]], [[moats-are-key-to-long-term-success]], [[moats-drive-long-term-value]], [[seek-enduring-moats]]. The four canonical moat sources are:  \n- Intangibles (brand, patents, regulatory licenses)  \n- Switching costs  \n- Network effects  \n- Cost advantages from scale or process [[warren-buffett]]\n\nTo judge IGI\u2019s moat, you would need to identify which of these sources, if any, apply to its business. The durability depends on how well these advantages protect IGI from competitors over time. The notes stress that a truly great business must have an *enduring* moat that protects high returns on capital [[seek-enduring-moats]]. If IGI\u2019s competitive advantage is widening, that\u2019s a strong positive [[focus-on-durable-moats]].\n\n**2. Owner Earnings vs. Reported Profit:**  \nBuffett prefers owner earnings\u2014calculated as reported earnings plus non-cash charges, minus the capital required to maintain the business\u2019s competitive position\u2014over GAAP net income [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]]. The key is whether IGI\u2019s reported profits convert to owner earnings:  \n- Does IGI require significant ongoing capital expenditures just to maintain its position?  \n- Are there large non-cash charges (like depreciation) that overstate or understate true cash generation?  \nYou should adjust reported profit to reflect the true cash that could be taken out without harming IGI\u2019s competitive position [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]].\n\n**3. Judging Management and Capital Allocation:**  \nBuffett judges management by two yardsticks:  \n- How well they run the business (operational excellence, moat maintenance/widening)  \n- How well they treat shareholders (capital allocation, owner alignment) [[judge-management-by-capital-allocation-and-owner-alignment]]\n\nYou should look for evidence that IGI\u2019s management prioritizes widening the moat and long-term business health over short-term earnings [[focus-on-long-term-business-health]]. Good capital allocation means reinvesting in high-return opportunities, returning excess cash to shareholders, and avoiding value-destructive moves.\n\n**Summary:**  \n- Identify which (if any) of the four moat sources IGI possesses and assess their durability [[focus-on-durable-moats]], [[seek-enduring-moats]], [[moats-are-key-to-long-term-success]], [[moats-drive-long-term-value]].\n- Adjust reported profit to estimate owner earnings, focusing on true cash generation after maintenance needs [[owner-earnings-vs-accounting-earnings]], [[owner-earnings-focus]].\n- Judge management by their operational skill, capital allocation, and alignment with shareholders\u2019 interests [[judge-management-by-capital-allocation-and-owner-alignment]], [[focus-on-long-term-business-health]].\n\nThe retrieved notes do not provide specific information about IGI itself, so you would need to apply these frameworks to IGI\u2019s actual financials and disclosures.",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4497862160205841,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4595814645290375,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46935972571372986,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-alignment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5250495672225952,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-alignment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4886910021305084,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4934232532978058,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.494273841381073,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-health",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49506619572639465,
+      "citation": "[[focus-on-long-term-business-health]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49581247568130493,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    }
+  ]
+}

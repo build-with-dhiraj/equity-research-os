@@ -1,0 +1,98 @@
+{
+  "question": "Page Industries licensee not owner: does paying a royalty to a foreign brand owner create a durable moat or is it a structural ceiling on earnings and a dependency risk? How should we think about businesses that rent their competitive advantage rather than own it?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address the specific risks of businesses that pay royalties to foreign brand owners or \"rent\" their competitive advantage rather than own it. However, they provide relevant principles from Munger and Buffett on moats and competitive advantage.\n\nMunger and Buffett emphasize the importance of investing in businesses with durable, self-owned competitive advantages (\"moats\") that are difficult for others to copy and can be sustained over the long term [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[seek-durable-moats]], [[invest-in-businesses-with-durable-moats]], [[moats-drive-long-term-business-value]], [[seek-moats-and-owner-minded-management]]. They caution that even strong moats can be eroded by competition or technological change, and that a business's market position alone does not guarantee safety if the underlying economics are vulnerable [[do-not-be-charmed-by-moats-alone]], [[moats-are-hard-to-maintain]].\n\nWhile the notes do not specifically discuss the scenario of licensing versus owning a brand, the emphasis on \"enduring competitive advantage\" and \"owner-minded management\" suggests that businesses dependent on external parties for their moat (such as through a royalty arrangement) may face structural limitations and risks. These could include a ceiling on earnings (due to ongoing royalty payments) and dependency on the brand owner, which could threaten the durability of the moat.\n\nIn summary, Munger and Buffett would likely view businesses that \"rent\" their competitive advantage as less attractive than those that own it outright, due to the risks of dependency and limits on long-term profitability. However, the retrieved notes do not address the specific case of Page Industries or royalty arrangements directly.",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3932267129421234,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4111875891685486,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4227525591850281,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4296426475048065,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43742406368255615,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44261524081230164,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4427746832370758,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4496195912361145,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4561045169830322,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5038967132568359,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    }
+  ]
+}

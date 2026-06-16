@@ -1,0 +1,116 @@
+{
+  "question": "How does inversion (avoiding stupidity) combine with circle of competence to reduce risk?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Inversion (avoiding stupidity) and the circle of competence work together to reduce risk by systematically keeping investors away from situations where errors are most likely and most costly.\n\nInversion is the practice of asking, \"What would guarantee failure?\" and then organizing your decisions to avoid those pitfalls. This approach, championed by Munger, focuses on preventing mistakes rather than seeking brilliance, which is often more effective for long-term success. By inverting, investors identify and sidestep obvious errors and catastrophic losses, increasing their margin of safety[[inversion-thinking-backward-to-avoid-stupidity]], [[invert-and-prevent-bad-decisions]], [[use-inversion-to-avoid-mistakes]], [[use-inversion-and-fact-based-thinking]], [[invert-to-avoid-folly]].\n\nThe circle of competence is about knowing exactly what you understand and refusing to act outside those boundaries. Both Buffett and Munger stress that the most important way to avoid stupid errors is to know where you are competent and where you are not[[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[circle-of-competence-stay-inside]], [[circle-of-competence-and-simplicity]], [[know-your-circle-of-competence]], [[circle-of-competence-and-humility]]. By staying inside your circle, you avoid unpredictable risks and severe losses that come from ignorance or misunderstanding.\n\nThese two principles reinforce each other: inversion helps you systematically avoid stupidity, and the circle of competence defines the domain where you are least likely to be stupid. Defining your circle by what you do NOT know is itself an act of inversion[[inversion]], [[circle-of-competence]]. Together, they reduce risk by keeping you in familiar territory and focused on avoiding preventable mistakes, rather than chasing uncertain opportunities or trying to be clever outside your expertise. This disciplined avoidance is central to the investment philosophy of both Munger and Buffett[[circle-of-competence-cuts-risk-and-the-need-for-leverage]], [[inversion-thinking-backward-to-avoid-stupidity]].",
+  "sources": [
+    {
+      "slug": "circle-of-competence-cuts-risk-and-the-need-for-leverage",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5077608823776245,
+      "citation": "[[circle-of-competence-cuts-risk-and-the-need-for-leverage]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "inversion-thinking-backward-to-avoid-stupidity",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.42258286476135254,
+      "citation": "[[inversion-thinking-backward-to-avoid-stupidity]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "inversion",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5077186822891235,
+      "citation": "[[inversion]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-prevent-bad-decisions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45938587188720703,
+      "citation": "[[invert-and-prevent-bad-decisions]]",
+      "source_note": "[[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-mistakes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48144131898880005,
+      "citation": "[[use-inversion-to-avoid-mistakes]]",
+      "source_note": "[[charlie-munger-thinking-backward-forward]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5944106578826904,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "know-your-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[know-your-circle-of-competence]]",
+      "source_note": "[[charlie-munger-how-to-invest-for-2021]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-to-avoid-folly",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5080640912055969,
+      "citation": "[[invert-to-avoid-folly]]",
+      "source_note": "[[charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6012598276138306,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-and-fact-based-thinking",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5080783367156982,
+      "citation": "[[use-inversion-and-fact-based-thinking]]",
+      "source_note": "[[why-calm-thinkers-always-win-when-everyone-else-loses-their-minds]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-humility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5947210788726807,
+      "citation": "[[circle-of-competence-and-humility]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what would make a government-owned e-auction/marketplace platform a bad 10-year investment, and what could erode its moat?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Using inversion, circle-of-competence, and limits-of-moats, several factors could make a government-owned e-auction/marketplace platform a bad 10-year investment, and could erode its moat:\n\n1. **Inversion: What Would Make It Fail?**\n   - If the platform operates in a highly competitive or commoditized environment, even a strong initial market position (\"moat\") may not guarantee sustained success. As Munger warns, \"It's very, very hard to avoid being commoditized in high-powered competition in the modern world... how many businesses that you formerly thought were usually advantage can be commoditized\"[[moats-are-hard-to-maintain]]. Thus, technological change or new entrants could erode any advantage.\n   - If the business model encourages or is vulnerable to irrational, speculative, or manipulative behavior (as can happen in auction environments), this can lead to poor outcomes for users and investors. Munger cautions that \"open outcry auction is just made to turn the brain into mush ... designed to manipulate people into idiotic behavior\"[[recognize-psychological-manipulation-in-markets]][[beware-psychological-manipulation-in-markets]]. This suggests that platforms relying on auction dynamics may be inherently risky or unstable.\n\n2. **Circle of Competence: Know What You Don\u2019t Know**\n   - Investing outside your circle of competence\u2014where you do not fully understand the business model, regulatory risks, or technological landscape\u2014raises the risk of misjudging the platform's prospects[[do-not-outsource-your-investment-judgment]]. If the government platform operates in a domain with complex or opaque incentives, or where you cannot independently assess its durability, it is prudent to avoid investing.\n\n3. **Limits of Moats: How Could the Moat Be Eroded?**\n   - Moats can be eroded by technological change, regulatory shifts, or new competition. Even dominant businesses can lose their advantage: \"Even dominant businesses with strong moats can lose their advantage due to technological change or competition\"[[moats-are-hard-to-maintain]].\n   - A government-owned platform may initially benefit from scale or regulatory protection, but if the underlying business remains \"highly competitive or vulnerable,\" the moat is not durable[[do-not-be-charmed-by-moats-alone]].\n   - If the platform's advantage is not based on sustainable factors like economies of scale, brand, or distribution, but rather on temporary regulatory favor or lack of competition, it is at risk: \"Once you get enough advantages of that type it can be very hard for anybody to dislodge you\"\u2014but lacking these, the moat is weak[[advantages-of-scale-and-moats]].\n\n4. **Auction Dynamics and Negative Lollapalooza Effects**\n   - Auction-based platforms are particularly susceptible to environments where \"multiple biases converge to drive irrational behavior,\" which Munger advises to avoid[[recognize-and-avoid-negative-lollapalooza]]. This can lead to instability, user dissatisfaction, or regulatory backlash.\n\n**Summary:**  \nA government-owned e-auction/marketplace platform could be a bad 10-year investment if it is vulnerable to commoditization, technological disruption, or irrational auction dynamics; if its moat is not based on sustainable competitive advantages; or if you lack the competence to independently assess its risks. Its moat could be eroded by competition, regulatory change, or failure to maintain genuine advantages of scale or user trust[[moats-are-hard-to-maintain]][[do-not-be-charmed-by-moats-alone]][[recognize-psychological-manipulation-in-markets]][[advantages-of-scale-and-moats]][[do-not-outsource-your-investment-judgment]].",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4299376606941223,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-and-avoid-negative-lollapalooza",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46386823058128357,
+      "citation": "[[recognize-and-avoid-negative-lollapalooza]]",
+      "source_note": "[[charlie-munger-s-misjudgment-25-lollapalooza-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-businesses-with-inherent-conflicts-and-immorality",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46884632110595703,
+      "citation": "[[avoid-businesses-with-inherent-conflicts-and-immorality]]",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-psychological-manipulation-in-markets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47505438327789307,
+      "citation": "[[recognize-psychological-manipulation-in-markets]]",
+      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48980712890625,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4949442744255066,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-psychological-manipulation-in-markets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5003060698509216,
+      "citation": "[[beware-psychological-manipulation-in-markets]]",
+      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-outsource-your-investment-judgment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5085930228233337,
+      "citation": "[[do-not-outsource-your-investment-judgment]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-worthless-and-speculative-assets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5103428363800049,
+      "citation": "[[avoid-worthless-and-speculative-assets]]",
+      "source_note": "[[charlie-munger-destroys-cryptocurrency-it-s-totally-worthless-dailly-journal-202]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5106227397918701,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    }
+  ]
+}

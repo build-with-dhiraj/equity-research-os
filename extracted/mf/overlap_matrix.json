@@ -1,0 +1,157 @@
+{
+  "direct_stocks": 100,
+  "pairs": [
+    {
+      "code": "3229",
+      "scheme": "Parag Parikh Flexi Cap Direct Growth",
+      "value": 52773.5,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "HDFC Bank Ltd"
+      ]
+    },
+    {
+      "code": "1002070",
+      "scheme": "Invesco India Smallcap Fund Direct Growth",
+      "value": 47104.67,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "Eternal Ltd"
+      ]
+    },
+    {
+      "code": "3113",
+      "scheme": "Motilal Oswal Midcap Direct Growth",
+      "value": 40786.53,
+      "overlap_pct": 20.0,
+      "stocks": [
+        "Eternal Ltd",
+        "Billionbrains Garage Ventures Ltd"
+      ]
+    },
+    {
+      "code": "3465",
+      "scheme": "SBI PSU Direct Growth",
+      "value": 39123.37,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "NMDC Ltd"
+      ]
+    },
+    {
+      "code": "3631",
+      "scheme": "Bandhan Value Fund Direct Plan Growth",
+      "value": 38528.1,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "HDFC Bank Ltd"
+      ]
+    },
+    {
+      "code": "3101",
+      "scheme": "Invesco India Mid Cap Fund Direct Plan Growth Option",
+      "value": 36712.92,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "Eternal Ltd"
+      ]
+    },
+    {
+      "code": "3333",
+      "scheme": "ICICI Prudential Infrastructure Fund Direct Plan Growth",
+      "value": 33114.37,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "HDFC Bank Ltd"
+      ]
+    },
+    {
+      "code": "2607",
+      "scheme": "Invesco India Contra Fund Direct Plan Growth",
+      "value": 19931.6,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "HDFC Bank Ltd"
+      ]
+    },
+    {
+      "code": "1005251",
+      "scheme": "Aditya Birla Sun Life PSU Equity Fund Direct Growth",
+      "value": 10704.9,
+      "overlap_pct": 10.0,
+      "stocks": [
+        "NMDC Ltd"
+      ]
+    }
+  ],
+  "mf_duplication": [
+    {
+      "group": "small_cap",
+      "codes": [
+        "1005544",
+        "611",
+        "1002070",
+        "1052440"
+      ]
+    },
+    {
+      "group": "flexi",
+      "codes": [
+        "3229",
+        "1053041",
+        "3184"
+      ]
+    },
+    {
+      "group": "global_fof",
+      "codes": [
+        "5485",
+        "5501",
+        "1005498",
+        "5432",
+        "1039583",
+        "5439"
+      ]
+    },
+    {
+      "group": "china",
+      "codes": [
+        "5470",
+        "1006301"
+      ]
+    },
+    {
+      "group": "healthcare",
+      "codes": [
+        "21388",
+        "3446",
+        "1002428"
+      ]
+    },
+    {
+      "group": "psu",
+      "codes": [
+        "3465",
+        "5380",
+        "3361",
+        "1005251"
+      ]
+    },
+    {
+      "group": "value",
+      "codes": [
+        "3631",
+        "3647"
+      ]
+    },
+    {
+      "group": "infra_logistics",
+      "codes": [
+        "3333",
+        "3349",
+        "1042072",
+        "3570"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,684 @@
+[
+  {
+    "ticker": "FDC",
+    "company": "FDC",
+    "conviction": "medium",
+    "date": "2025-11-06",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "FDC"
+  },
+  {
+    "ticker": "KAJARIACER",
+    "company": "Kajaria Ceramics",
+    "conviction": "medium",
+    "date": "2025-05-08",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "KAJARIACER"
+  },
+  {
+    "ticker": "EUREKAFORBE",
+    "company": "Eureka Forbes",
+    "conviction": "medium",
+    "date": "2025-11-15",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "EUREKAFORBE"
+  },
+  {
+    "ticker": "JUBLINGREA",
+    "company": "Jubilant Ingrevia",
+    "conviction": "medium",
+    "date": "2026-02-05",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "JUBLINGREA"
+  },
+  {
+    "ticker": "DEEPAKNTR",
+    "company": "Deepak Nitrite",
+    "conviction": "medium",
+    "date": "2025-11-21",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "DEEPAKNTR"
+  },
+  {
+    "ticker": "ORCHPHARM",
+    "company": "Orchid Pharma",
+    "conviction": "medium",
+    "date": "2026-01-06",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ORCHPHARM"
+  },
+  {
+    "ticker": "SUPRIYA",
+    "company": "Supriya Lifesciences",
+    "conviction": "medium",
+    "date": "2026-01-29",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SUPRIYA"
+  },
+  {
+    "ticker": "WINDLAS",
+    "company": "Windlas Biotech",
+    "conviction": "medium",
+    "date": "2025-12-18",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "WINDLAS"
+  },
+  {
+    "ticker": "KOPRAN",
+    "company": "Kopran",
+    "conviction": "medium",
+    "date": "2025-11-14",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "KOPRAN"
+  },
+  {
+    "ticker": "ADVENZYMES",
+    "company": "Advanced Enzyme Technologies",
+    "conviction": "medium",
+    "date": "2025-11-12",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ADVENZYMES"
+  },
+  {
+    "ticker": "PRIVISCL",
+    "company": "Privi Speciality Chemicals",
+    "conviction": "medium",
+    "date": "2025-11-09",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "PRIVISCL"
+  },
+  {
+    "ticker": "NEWGEN",
+    "company": "Newgen Software Technologies",
+    "conviction": "medium",
+    "date": "2026-02-02",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "NEWGEN"
+  },
+  {
+    "ticker": "SONACOMS",
+    "company": "Sona BLW Precision Forgings (Sona Comstar)",
+    "conviction": "medium",
+    "date": "2026-01-26",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SONACOMS"
+  },
+  {
+    "ticker": "RATEGAIN",
+    "company": "RateGain Travel Technologies",
+    "conviction": "medium",
+    "date": "2025-11-22",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "RATEGAIN"
+  },
+  {
+    "ticker": "GLAND",
+    "company": "Gland Pharma",
+    "conviction": "medium",
+    "date": "2026-05-19",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "GLAND"
+  },
+  {
+    "ticker": "COHANCE",
+    "company": "Cohance Lifesciences",
+    "conviction": "medium",
+    "date": "2026-04-04",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "COHANCE"
+  },
+  {
+    "ticker": "ALIVUS",
+    "company": "Alivus Life Sciences",
+    "conviction": "medium",
+    "date": "2026-01-22",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ALIVUS"
+  },
+  {
+    "ticker": "DISHMAN",
+    "company": "Dishman Carbogen Amcis (DCAL)",
+    "conviction": "medium",
+    "date": "2025-11-06",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "DISHMAN"
+  },
+  {
+    "ticker": "CHAMBLFERT",
+    "company": "Chambal Fertilisers & Chemicals",
+    "conviction": "medium",
+    "date": "2026-03-11",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "CHAMBLFERT"
+  },
+  {
+    "ticker": "SAGILITY",
+    "company": "Sagility India",
+    "conviction": "medium",
+    "date": "2025-10-29",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SAGILITY"
+  },
+  {
+    "ticker": "TATAELXSI",
+    "company": "Tata Elxsi",
+    "conviction": "flagged",
+    "date": "2025-10-25",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "TATAELXSI"
+  },
+  {
+    "ticker": "PERSISTENT",
+    "company": "Persistent Systems",
+    "conviction": "flagged",
+    "date": "2025-10-25",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "PERSISTENT"
+  },
+  {
+    "ticker": "ATHERENERG",
+    "company": "Ather Energy",
+    "conviction": "medium",
+    "date": "2025-10-17",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ATHERENERG"
+  },
+  {
+    "ticker": "CHEMPLASTS",
+    "company": "Chemplast Sanmar",
+    "conviction": "medium",
+    "date": "2025-02-10",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "CHEMPLASTS"
+  },
+  {
+    "ticker": "MAXIND",
+    "company": "Max India",
+    "conviction": "medium",
+    "date": "2026-06-12",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "MAXIND"
+  },
+  {
+    "ticker": "TEJASNET",
+    "company": "Tejas Networks",
+    "conviction": "flagged",
+    "date": "2025-12-10",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "TEJASNET"
+  },
+  {
+    "ticker": "INOXINDIA",
+    "company": "INOX India",
+    "conviction": "medium",
+    "date": "2026-04-11",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "INOXINDIA"
+  },
+  {
+    "ticker": "CONCORDBIO",
+    "company": "Concord Biotech",
+    "conviction": "medium",
+    "date": "2025-08-06",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "CONCORDBIO"
+  },
+  {
+    "ticker": "SENORES",
+    "company": "Senores Pharmaceuticals",
+    "conviction": "flagged",
+    "date": "2025-02-07",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SENORES"
+  },
+  {
+    "ticker": "LUPIN",
+    "company": "Lupin",
+    "conviction": "flagged",
+    "date": "2025-01-02",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "LUPIN"
+  },
+  {
+    "ticker": "PANACEABIO",
+    "company": "Panacea Biotec",
+    "conviction": "medium",
+    "date": "2025-07-17",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "PANACEABIO"
+  },
+  {
+    "ticker": "MAHLOG",
+    "company": "Mahindra Logistics",
+    "conviction": "medium",
+    "date": "2026-01-15",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "MAHLOG"
+  },
+  {
+    "ticker": "BRANDCONC",
+    "company": "Brand Concepts",
+    "conviction": "medium",
+    "date": "2026-01-23",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "BRANDCONC"
+  },
+  {
+    "ticker": "LANDMARK",
+    "company": "Landmark Cars",
+    "conviction": "medium",
+    "date": "2026-02-27",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "LANDMARK"
+  },
+  {
+    "ticker": "CSBBANK",
+    "company": "CSB Bank",
+    "conviction": "medium",
+    "date": "2026-03-28",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "CSBBANK"
+  },
+  {
+    "ticker": "DAMCAPITAL",
+    "company": "DAM Capital Advisors",
+    "conviction": "medium",
+    "date": "2026-04-10",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "DAMCAPITAL"
+  },
+  {
+    "ticker": "AGI",
+    "company": "AGI Greenpac",
+    "conviction": "medium",
+    "date": "2026-04-09",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "AGI"
+  },
+  {
+    "ticker": "SHRIRAMPPS",
+    "company": "Shriram Properties",
+    "conviction": "medium",
+    "date": "2026-04-17",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "SHRIRAMPPS"
+  },
+  {
+    "ticker": "SWPEL",
+    "company": "Southwest Pinnacle Exploration",
+    "conviction": "medium",
+    "date": "2026-04-24",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "SWPEL"
+  },
+  {
+    "ticker": "RAYMONDREL",
+    "company": "Raymond Realty",
+    "conviction": "medium",
+    "date": "2026-05-01",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "RAYMONDREL"
+  },
+  {
+    "ticker": "ROSSARI",
+    "company": "Rossari Biotech",
+    "conviction": "medium",
+    "date": "2025-11-26",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ROSSARI"
+  },
+  {
+    "ticker": "UNIMECH",
+    "company": "Unimech Aerospace & Manufacturing",
+    "conviction": "medium",
+    "date": "2026-02-18",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "UNIMECH"
+  },
+  {
+    "ticker": "KIRLOSENG",
+    "company": "Kirloskar Oil Engines (KOEL)",
+    "conviction": "medium",
+    "date": "2025-11-13",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "KIRLOSENG"
+  },
+  {
+    "ticker": "SHAILY",
+    "company": "Shaily Engineering Plastics",
+    "conviction": "medium",
+    "date": "2025-11-19",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SHAILY"
+  },
+  {
+    "ticker": "SUNDARMFIN",
+    "company": "Sundaram Finance",
+    "conviction": "medium",
+    "date": "2025-08-25",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "SUNDARMFIN"
+  },
+  {
+    "ticker": "ONESOURCE",
+    "company": "OneSource Specialty Pharma",
+    "conviction": "medium",
+    "date": "2026-01-28",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "ONESOURCE"
+  },
+  {
+    "ticker": "NOCIL",
+    "company": "NOCIL",
+    "conviction": "medium",
+    "date": "2026-03-16",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "NOCIL"
+  },
+  {
+    "ticker": "PIIND",
+    "company": "PI Industries",
+    "conviction": "flagged",
+    "date": "2026-01-14",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "PIIND"
+  },
+  {
+    "ticker": "APOLLOHOSP",
+    "company": "Apollo Hospitals Enterprise",
+    "conviction": "medium",
+    "date": "2026-05-23",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "APOLLOHOSP"
+  },
+  {
+    "ticker": "BIOCON",
+    "company": "Biocon",
+    "conviction": "flagged",
+    "date": "2026-06-02",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "BIOCON"
+  },
+  {
+    "ticker": "WOCKPHARMA",
+    "company": "Wockhardt",
+    "conviction": "medium",
+    "date": "2026-06-06",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "WOCKPHARMA"
+  },
+  {
+    "ticker": "AARTIIND",
+    "company": "Aarti Industries",
+    "conviction": "medium",
+    "date": "2025-11-10",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "AARTIIND"
+  },
+  {
+    "ticker": "AKUMS",
+    "company": "Akums Drugs & Pharmaceuticals",
+    "conviction": "flagged",
+    "date": "2025-10-14",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "AKUMS"
+  },
+  {
+    "ticker": "KRN",
+    "company": "KRN Heat Exchanger and Refrigeration",
+    "conviction": "medium",
+    "date": "2026-04-09",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": true,
+    "nse": "KRN"
+  },
+  {
+    "ticker": "PAYTM",
+    "company": "Paytm (One97 Communications)",
+    "conviction": "flagged",
+    "date": "2026-05-15",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "PAYTM"
+  },
+  {
+    "ticker": "UNIPARTS",
+    "company": "Uniparts India",
+    "conviction": "medium",
+    "date": "2026-01-30",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "UNIPARTS"
+  },
+  {
+    "ticker": "RPGLIFE",
+    "company": "RPG Life Sciences",
+    "conviction": "medium",
+    "date": "2026-01-30",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "RPGLIFE"
+  },
+  {
+    "ticker": "ASTEC",
+    "company": "Astec LifeSciences",
+    "conviction": "flagged",
+    "date": "2025-12-30",
+    "writers": [
+      "Sajal Kapoor"
+    ],
+    "paywalled": false,
+    "nse": "ASTEC"
+  },
+  {
+    "ticker": "ANURAS",
+    "company": "Anupam Rasayan India",
+    "conviction": "medium",
+    "date": "2026-05-25",
+    "writers": [
+      "The Investor Lens (Sajal Kapoor)"
+    ],
+    "paywalled": true,
+    "nse": "ANURAS"
+  },
+  {
+    "ticker": "VEEFIN",
+    "company": "Veefin Solutions",
+    "conviction": "medium",
+    "date": "2026-01-27",
+    "writers": [
+      "Uday Chandak"
+    ],
+    "paywalled": false,
+    "nse": "VEEFIN"
+  },
+  {
+    "ticker": "LEMONTREE",
+    "company": "Lemon Tree Hotels",
+    "conviction": "medium",
+    "date": "2026-01-16",
+    "writers": [
+      "Uday Chandak"
+    ],
+    "paywalled": false,
+    "nse": "LEMONTREE"
+  },
+  {
+    "ticker": "V2RETAIL",
+    "company": "V2 Retail",
+    "conviction": "medium",
+    "date": "2026-05-21",
+    "writers": [
+      "Uday Chandak"
+    ],
+    "paywalled": false,
+    "nse": "V2RETAIL"
+  }
+]

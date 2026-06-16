@@ -1,0 +1,82 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Tim Cook"
+members: ["[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2021-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie-m]]", "[[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]", "[[2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett]]", "[[berkshire-letter-2021]]", "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]", "[[charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy]]", "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]", "[[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]", "[[warren-buffett-america-has-never-been-greater-february-26-2016]]", "[[warren-buffett-heinz-deal-march-4-2013]]", "[[warren-buffett-i-was-wrong-on-ibm-august-30-2017]]", "[[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]", "[[warren-buffett-on-apple-airlines-trump-berkshire-s-cash-pile-february-27-2017]]", "[[warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018]]", "[[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]", "[[warren-buffett-on-interest-rates-capitalism-the-oil-industry-may-6-2019]]", "[[warren-buffett-on-the-problems-with-american-healthcare-february-26-2018]]", "[[warren-buffett-the-coronavirus-shouldn-t-change-your-investment-strategy-feb-24]]", "[[admit-mistakes-and-redeploy-capital]]", "[[admit-mistakes-and-update-analysis]]", "[[avoid-fatal-mistakes]]", "[[avoid-market-timing]]", "[[avoid-reaching-for-yield]]", "[[be-patient-and-avoid-market-gambling]]", "[[best-opportunities-arise-in-panic]]", "[[beware-deceptive-accounting-changes]]", "[[beware-predicting-industry-winners]]", "[[buy-at-the-right-price]]", "[[buybacks-only-when-stock-is-below-intrinsic-value]]", "[[buybacks-only-when-undervalued]]", "[[capital-allocation-from-insurance-float]]", "[[capital-allocation-requires-patience-and-value-discipline]]", "[[certainty-in-future-prospects-matters]]", "[[circle-of-competence-avoid-untested]]", "[[deploy-capital-when-prices-are-attractive]]", "[[diversification-as-default]]", "[[embrace-market-volatility-as-opportunity]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[focus-on-intrinsic-value-relative-to-interest-rates]]", "[[focus-on-long-term-business-value]]", "[[focus-on-quality-businesses-not-cigar-butts]]", "[[humility-in-forecasting]]", "[[intrinsic-value-depends-on-interest-rates]]", "[[invest-in-businesses-with-durable-advantages-and-quality-management]]", "[[invest-in-quality-businesses-at-a-discount]]", "[[invest-in-strong-brands-with-moats]]", "[[invest-within-your-competence-and-avoid-piggybacking]]", "[[keep-it-simple-and-avoid-bureaucracy]]", "[[long-term-compounding]]", "[[long-term-relationships]]", "[[macro-predictions-are-not-investment-edge]]", "[[moats-are-key-to-long-term-success]]", "[[moats-brand-power-differentiation]]", "[[owner-alignment-and-long-term-orientation-drive-better-results]]", "[[prefer-capital-efficient-businesses-but-scale-matters]]", "[[prefer-quality-businesses-at-fair-prices]]", "[[price-matters-in-buybacks-and-investments]]", "[[prioritize-share-repurchase-over-dividends-when-stock-undervalued]]", "[[quality-vs-price-overpaying-risk]]", "[[seek-businesses-with-sticky-products-and-customer-loyalty]]", "[[seek-businesses-with-sticky-products-and-wide-moats]]", "[[stick-with-great-businesses-through-tough-times]]", "[[stocks-are-part-ownership-in-businesses]]", "[[turn-every-page]]", "[[wait-for-understandable-opportunities]]"]
+---
+
+# Tim Cook
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2021-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie-m]]
+- [[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]
+- [[2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett]]
+- [[berkshire-letter-2021]]
+- [[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]
+- [[charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy]]
+- [[everything-warren-buffett-charlie-munger-ever-said-on-apple]]
+- [[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]
+- [[warren-buffett-america-has-never-been-greater-february-26-2016]]
+- [[warren-buffett-heinz-deal-march-4-2013]]
+- [[warren-buffett-i-was-wrong-on-ibm-august-30-2017]]
+- [[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]
+- [[warren-buffett-on-apple-airlines-trump-berkshire-s-cash-pile-february-27-2017]]
+- [[warren-buffett-on-his-successor-cryptocurrencies-china-january-10-2018]]
+- [[warren-buffett-on-how-driverless-cars-impacts-geico-february-KtWnUSsui_Y]]
+- [[warren-buffett-on-interest-rates-capitalism-the-oil-industry-may-6-2019]]
+- [[warren-buffett-on-the-problems-with-american-healthcare-february-26-2018]]
+- [[warren-buffett-the-coronavirus-shouldn-t-change-your-investment-strategy-feb-24]]
+
+## Principles distilled from these case-studies
+
+- [[admit-mistakes-and-redeploy-capital]]
+- [[admit-mistakes-and-update-analysis]]
+- [[avoid-fatal-mistakes]]
+- [[avoid-market-timing]]
+- [[avoid-reaching-for-yield]]
+- [[be-patient-and-avoid-market-gambling]]
+- [[best-opportunities-arise-in-panic]]
+- [[beware-deceptive-accounting-changes]]
+- [[beware-predicting-industry-winners]]
+- [[buy-at-the-right-price]]
+- [[buybacks-only-when-stock-is-below-intrinsic-value]]
+- [[buybacks-only-when-undervalued]]
+- [[capital-allocation-from-insurance-float]]
+- [[capital-allocation-requires-patience-and-value-discipline]]
+- [[certainty-in-future-prospects-matters]]
+- [[circle-of-competence-avoid-untested]]
+- [[deploy-capital-when-prices-are-attractive]]
+- [[diversification-as-default]]
+- [[embrace-market-volatility-as-opportunity]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[focus-on-intrinsic-value-relative-to-interest-rates]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-quality-businesses-not-cigar-butts]]
+- [[humility-in-forecasting]]
+- [[intrinsic-value-depends-on-interest-rates]]
+- [[invest-in-businesses-with-durable-advantages-and-quality-management]]
+- [[invest-in-quality-businesses-at-a-discount]]
+- [[invest-in-strong-brands-with-moats]]
+- [[invest-within-your-competence-and-avoid-piggybacking]]
+- [[keep-it-simple-and-avoid-bureaucracy]]
+- [[long-term-compounding]]
+- [[long-term-relationships]]
+- [[macro-predictions-are-not-investment-edge]]
+- [[moats-are-key-to-long-term-success]]
+- [[moats-brand-power-differentiation]]
+- [[owner-alignment-and-long-term-orientation-drive-better-results]]
+- [[prefer-capital-efficient-businesses-but-scale-matters]]
+- [[prefer-quality-businesses-at-fair-prices]]
+- [[price-matters-in-buybacks-and-investments]]
+- [[prioritize-share-repurchase-over-dividends-when-stock-undervalued]]
+- [[quality-vs-price-overpaying-risk]]
+- [[seek-businesses-with-sticky-products-and-customer-loyalty]]
+- [[seek-businesses-with-sticky-products-and-wide-moats]]
+- [[stick-with-great-businesses-through-tough-times]]
+- [[stocks-are-part-ownership-in-businesses]]
+- [[turn-every-page]]
+- [[wait-for-understandable-opportunities]]

@@ -1,0 +1,224 @@
+{
+  "question": "How do moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, opportunity cost, patience, and compounding constitute a full theory of business value?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, opportunity cost, patience, and compounding together form a comprehensive theory of business value as articulated by Buffett and Munger:\n\n- **Moats** are the structural advantages that allow a business to earn returns above its cost of capital for long periods, protecting high returns from competition and enabling durable compounding [[moats]]. A business with a wide, sustainable moat can redeploy earnings at attractive rates for decades, which is the foundation for long-term value creation [[moat-float-patience-as-a-self-reinforcing-compounding-machine]].\n\n- **Quality-vs-price** reflects the evolution from buying statistically cheap businesses to buying wonderful businesses at fair prices. The quality of the business\u2014primarily its moat and ability to reinvest at high returns\u2014often outweighs a low entry price, because compounding at high rates over time produces far greater value than a one-time bargain [[quality-vs-price]]. This principle is central to avoiding the error of buying low-quality businesses just because they are cheap.\n\n- **Intrinsic value** is the present value of all future cash that can be taken out of a business, discounted at an appropriate rate [[intrinsic-value]], [[intrinsic-value-as-discounted-cash-flows]], [[intrinsic-value-is-discounted-future-cash]]. All investment decisions should be anchored in an independent estimate of intrinsic value, not market price or accounting metrics [[focus-on-intrinsic-value-not-book-value]], [[focus-on-intrinsic-value-over-market-prices]], [[focus-on-business-intrinsic-value-not-market-price]], [[value-business-before-price]], [[intrinsic-value-over-market-price]].\n\n- **Owner earnings** are the true cash flows available to shareholders, calculated as reported earnings plus non-cash charges minus maintenance capital expenditures. This is the key input for estimating intrinsic value, as it reflects the actual economic benefit owners can extract from the business [[owner-earnings]], [[focus-on-owners-earnings]], [[owner-earnings-matter-more-than-reported-earnings]], [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]].\n\n- **Capital allocation** is how management deploys owner earnings\u2014whether reinvesting in the business, acquiring others, paying down debt, buying back shares, or paying dividends. Superior capital allocation maximizes long-term value by putting each dollar to its best use, always considering opportunity cost [[capital-allocation]], [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]. Poor allocation can destroy value even in businesses with strong moats and earnings.\n\n- **Opportunity cost** is the discipline of comparing every capital decision to the next-best alternative. Each dollar retained or invested must be justified by its expected return relative to other available opportunities [[capital-allocation]].\n\n- **Patience** is the behavioral foundation that allows compounding to work. Holding quality businesses with durable moats and letting capital allocation play out over long periods enables the geometric growth of value through compounding [[compounding]], [[moat-float-patience-as-a-self-reinforcing-compounding-machine]], [[shareholder-letters-on-patience-and-the-compounding-machine]].\n\n- **Compounding** is the process by which returns earn returns, leading to exponential growth in value. The combination of a durable moat, disciplined capital allocation, and patience creates a self-reinforcing compounding machine, which is the ultimate engine of long-term business value [[compounding]], [[moat-float-patience-as-a-self-reinforcing-compounding-machine]], [[shareholder-letters-on-patience-and-the-compounding-machine]].\n\nIn summary, these principles interlock: a moat enables high returns; quality-vs-price ensures you pay sensibly for those returns; intrinsic value provides the anchor for decision-making; owner earnings are the fuel; capital allocation and opportunity cost determine how well that fuel is used; patience allows compounding to work its magic over time. Together, they constitute a full, coherent theory of business value as practiced by Buffett and Munger [[moat-float-patience-as-a-self-reinforcing-compounding-machine]], [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]], [[quality-vs-price]], [[intrinsic-value]], [[compounding]].",
+  "sources": [
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-incentives-and-structure",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43027469515800476,
+      "citation": "[[focus-on-incentives-and-structure]]",
+      "source_note": "[[charlie-munger-the-moment-he-outgrew-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.49817919731140137,
+      "citation": "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-book-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44545236229896545,
+      "citation": "[[focus-on-intrinsic-value-not-book-value]]",
+      "source_note": "[[2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-as-discounted-cash-flows",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4558846056461334,
+      "citation": "[[intrinsic-value-as-discounted-cash-flows]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[owner-earnings]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4589434266090393,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moats]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-is-discounted-future-cash",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4738331735134125,
+      "citation": "[[intrinsic-value-is-discounted-future-cash]]",
+      "source_note": "[[2000-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[quality-vs-price]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-metrics",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4760535657405853,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-metrics]]",
+      "source_note": "[[berkshire-letter-2006]]",
+      "resolves": true
+    },
+    {
+      "slug": "DABUR",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[DABUR]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-over-market-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47918078303337097,
+      "citation": "[[focus-on-intrinsic-value-over-market-prices]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-evening-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "shareholder-letters-on-patience-and-the-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[shareholder-letters-on-patience-and-the-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-over-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4866039454936981,
+      "citation": "[[intrinsic-value-over-market-price]]",
+      "source_note": "[[berkshire-letter-1982]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5095547437667847,
+      "citation": "[[intrinsic-value]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4892301857471466,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter-more-than-reported-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49470043182373047,
+      "citation": "[[owner-earnings-matter-more-than-reported-earnings]]",
+      "source_note": "[[berkshire-letter-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "when-to-sell-versus-hold-through-a-steep-decline",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[when-to-sell-versus-hold-through-a-steep-decline]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-business-intrinsic-value-not-market-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49751362204551697,
+      "citation": "[[focus-on-business-intrinsic-value-not-market-price]]",
+      "source_note": "[[5-tips-on-investing-for-beginners-by-warren-buffett-warren-buffett-investment-st]]",
+      "resolves": true
+    },
+    {
+      "slug": "FEDERALBNK",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[FEDERALBNK]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "value-business-before-price",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49795442819595337,
+      "citation": "[[value-business-before-price]]",
+      "source_note": "[[5-tips-on-investing-for-beginners-by-warren-buffett-warren-buffett-investment-st]]",
+      "resolves": true
+    }
+  ]
+}

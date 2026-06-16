@@ -1,0 +1,652 @@
+{
+  "fund_detail": {
+    "SipMaxInstallmentAmount": 10000000,
+    "SipMinInstallmentAmount": 100,
+    "aum": 6669,
+    "benchmark_name": "BSE Healthcare TR INR",
+    "bseMaximumPurchaseAmount": 999999999,
+    "bseMinimumPurchaseAmount": 5000,
+    "category": "sector - healthcare",
+    "expense_ratio": 0.86,
+    "fund_app_short_name": "ICICI Prudential Pharma Healthcare and Diagnostics P.H.D Fund",
+    "image_url": "https://indcdn.indmoney.com/public/images/amc_icici.png",
+    "ind_ranking": {
+      "cost_rank": 3,
+      "cost_score": 0.5494505336154795,
+      "percentile_rank": 2,
+      "perf_rank": 1,
+      "performance_score": 0.8583848604392942,
+      "rank": "3/8",
+      "ranking_category": "Equity",
+      "ranking_sub_category": "sector - healthcare",
+      "risk_rank": 4,
+      "risk_score": 0.4030497195686141,
+      "total_score": 0.6453573714086407
+    },
+    "name": "ICICI Prudential Pharma Healthcare and Diagnostics P.H.D Fund",
+    "nav": 44.4,
+    "returns": {
+      "1D": -0.11249,
+      "1M": -1.35525,
+      "1Y": 6.19469,
+      "3M": 8.00292,
+      "3Y": 27.08925,
+      "5Y": 16.12046,
+      "6M": 3.56893,
+      "MAX": 20.74679,
+      "cumulative_five_year_return": 117.47336,
+      "cumulative_three_year_return": 111.83406
+    },
+    "strategy": "To generate long-term capital appreciation by creating a portfolio that is invested in equity and equity related securities of pharma, healthcare, hospitals, diagnostics, wellness and allied companies. However there can be no assurance or guarantee that the investment objectives of the scheme would be achieved."
+  },
+  "fund_performance": {
+    "benchmark_returns": {
+      "1M": -4.074944896639293,
+      "1Y": -4.27971387993144,
+      "3M": -1.368248277457258,
+      "3Y": 11.674878093197183,
+      "5Y": 10.439156226198666,
+      "6M": -5.748909726177623
+    },
+    "best_in_category": {
+      "1M": 5.30511,
+      "1Y": 20.44612,
+      "3M": 11.51653,
+      "3Y": 27.35319,
+      "5Y": 16.7487,
+      "6M": 12.94863
+    },
+    "category_rank": {
+      "1M": "3/8",
+      "1Y": "2/8",
+      "3M": "1/8",
+      "3Y": "3/8",
+      "5Y": "--",
+      "6M": "2/8"
+    },
+    "category_returns": {
+      "1M": 0.4425,
+      "1Y": 10.01787,
+      "3M": 7.14268,
+      "3Y": 23.58471,
+      "5Y": 13.39922,
+      "6M": 7.2959
+    },
+    "returns": {
+      "1M": -1.35525,
+      "1Y": 6.19469,
+      "3M": 8.00292,
+      "3Y": 27.08925,
+      "5Y": 16.12046,
+      "6M": 3.56893
+    },
+    "worst_in_category": {
+      "1M": 1.57678,
+      "1Y": 4.79149,
+      "3M": 4.48331,
+      "3Y": 21.78991,
+      "5Y": 11.938,
+      "6M": 2.01821
+    }
+  },
+  "asset_allocation": [
+    {
+      "name": "Equity",
+      "perc": "96.8%",
+      "PercentageVal": 96.8,
+      "market_cap_distribution": {
+        "display_name": "Size breakup",
+        "market_cap": [
+          {
+            "name": "Small cap",
+            "perc": "38.3%",
+            "value": 38.321,
+            "color": "#544CC9"
+          },
+          {
+            "name": "Large cap",
+            "perc": "31.9%",
+            "value": 31.922,
+            "color": "#017AFF"
+          },
+          {
+            "name": "Mid cap",
+            "perc": "26.5%",
+            "value": 26.513,
+            "color": "#BD5E89"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.2%",
+      "PercentageVal": 3.2,
+      "market_cap_distribution": {
+        "display_name": "Credit rating breakup",
+        "market_cap": [
+          {
+            "name": "AAA",
+            "perc": "100%",
+            "value": 100,
+            "color": "#544CC9"
+          }
+        ]
+      }
+    }
+  ],
+  "sector_allocation": [
+    {
+      "name": "Equity",
+      "perc": "96.8%",
+      "PercentageVal": 96.8,
+      "sectors": [
+        {
+          "name": "Health",
+          "perc": "97.6%",
+          "percValue": 97.6
+        },
+        {
+          "name": "Basic Materials",
+          "perc": "1.2%",
+          "percValue": 1.2
+        },
+        {
+          "name": "Financial Services",
+          "perc": "1.2%",
+          "percValue": 1.2
+        }
+      ]
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "3.2%",
+      "PercentageVal": 3.2,
+      "sectors": [
+        {
+          "name": "Cash Equivalent",
+          "perc": "100%",
+          "percValue": 100
+        }
+      ]
+    }
+  ],
+  "holdings": {
+    "display_name": "Top Holdings",
+    "holdings_count": [
+      {
+        "name": "Total Holdings",
+        "count": 20
+      },
+      {
+        "name": "Equity Holdings",
+        "count": 20,
+        "perc": 96.75558
+      }
+    ],
+    "holdings": [
+      {
+        "name": "All",
+        "holds": [
+          {
+            "name": "Sun Pharmaceuticals Industries Ltd",
+            "perc": "11.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00814.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4338091,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Mankind Pharma Ltd",
+            "perc": "7.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/mankindpharma.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2248970,
+            "share_change_percentage": "2.2%"
+          },
+          {
+            "name": "Dr Reddy's Laboratories Ltd",
+            "perc": "5.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01519.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2995363,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Biocon Ltd",
+            "perc": "5.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03052.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 10778690,
+            "share_change_percentage": "1.7%"
+          },
+          {
+            "name": "Cohance Lifesciences Ltd",
+            "perc": "4.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03198.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 6121393,
+            "share_change_percentage": "-7.7%"
+          },
+          {
+            "name": "Lupin Ltd",
+            "perc": "3.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00663.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1100365,
+            "share_change_percentage": "-1%"
+          },
+          {
+            "name": "Aurobindo Pharma Ltd",
+            "perc": "1.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00845.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 928453,
+            "share_change_percentage": "-41.7%"
+          },
+          {
+            "name": "Thyrocare Technologies Ltd",
+            "perc": "1.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00759.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 3124484,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Alembic Pharmaceuticals Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03313.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1541322,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Alivus Life Sciences Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04082.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1107360,
+            "share_change_percentage": "-29.8%"
+          },
+          {
+            "name": "Zydus Lifesciences Ltd",
+            "perc": "1.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03509.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1017617,
+            "share_change_percentage": "-30.6%"
+          },
+          {
+            "name": "Metropolis Healthcare Ltd",
+            "perc": "1.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03663.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1831008,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Medi Assist Healthcare Services Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS28865.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2407739,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Hikal Ltd",
+            "perc": "1.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02461.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4000094,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Windlas Biotech Ltd",
+            "perc": "1.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04093.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 857651,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Aarti Drugs Ltd",
+            "perc": "1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/default_logo8.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1835062,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Laxmi Dental Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS34678.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2207859,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Shilpa Medicare Ltd",
+            "perc": "0.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01510.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 994826,
+            "share_change_percentage": "-26.8%"
+          },
+          {
+            "name": "Nephrocare Health Services Ltd",
+            "perc": "0.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS40167.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 526952,
+            "share_change_percentage": "-4.2%"
+          },
+          {
+            "name": "Senores Pharmaceuticals Ltd",
+            "perc": "0.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS34393.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 153502,
+            "share_change_percentage": "-75.7%"
+          }
+        ]
+      },
+      {
+        "name": "Equity",
+        "holds": [
+          {
+            "name": "Zydus Lifesciences Ltd",
+            "perc": "1.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03509.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1017617,
+            "share_change_percentage": "-30.6%"
+          },
+          {
+            "name": "Cohance Lifesciences Ltd",
+            "perc": "4.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03198.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 6121393,
+            "share_change_percentage": "-7.7%"
+          },
+          {
+            "name": "Hikal Ltd",
+            "perc": "1.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02461.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4000094,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Thyrocare Technologies Ltd",
+            "perc": "1.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00759.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 3124484,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Senores Pharmaceuticals Ltd",
+            "perc": "0.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS34393.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 153502,
+            "share_change_percentage": "-75.7%"
+          },
+          {
+            "name": "Metropolis Healthcare Ltd",
+            "perc": "1.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03663.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1831008,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Shilpa Medicare Ltd",
+            "perc": "0.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01510.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 994826,
+            "share_change_percentage": "-26.8%"
+          },
+          {
+            "name": "Alembic Pharmaceuticals Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03313.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1541322,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Lupin Ltd",
+            "perc": "3.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00663.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1100365,
+            "share_change_percentage": "-1%"
+          },
+          {
+            "name": "Windlas Biotech Ltd",
+            "perc": "1.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04093.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 857651,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Dr Reddy's Laboratories Ltd",
+            "perc": "5.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01519.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2995363,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Alivus Life Sciences Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04082.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1107360,
+            "share_change_percentage": "-29.8%"
+          },
+          {
+            "name": "Biocon Ltd",
+            "perc": "5.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03052.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 10778690,
+            "share_change_percentage": "1.7%"
+          },
+          {
+            "name": "Aurobindo Pharma Ltd",
+            "perc": "1.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00845.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 928453,
+            "share_change_percentage": "-41.7%"
+          },
+          {
+            "name": "Nephrocare Health Services Ltd",
+            "perc": "0.4%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS40167.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 526952,
+            "share_change_percentage": "-4.2%"
+          },
+          {
+            "name": "Medi Assist Healthcare Services Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS28865.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2407739,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Laxmi Dental Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS34678.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2207859,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Aarti Drugs Ltd",
+            "perc": "1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/default_logo8.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 1835062,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Mankind Pharma Ltd",
+            "perc": "7.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/mankindpharma.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 2248970,
+            "share_change_percentage": "2.2%"
+          },
+          {
+            "name": "Sun Pharmaceuticals Industries Ltd",
+            "perc": "11.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00814.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4338091,
+            "share_change_percentage": "0%"
+          }
+        ]
+      }
+    ]
+  },
+  "category_tables": {
+    "asset_class_distribution": {
+      "category": {
+        "avg_debt_cash_percentage": 2.186995780599806,
+        "avg_large_cap_percentage": 33.077464706466216,
+        "avg_mid_cap_percentage": 27.014196125259783,
+        "avg_small_cap_percentage": 35.582418010282204,
+        "max_debt_cash_percentage": 11.04387,
+        "max_large_cap_percentage": 45.22,
+        "max_mid_cap_percentage": 36.305,
+        "max_small_cap_percentage": 61.898,
+        "min_debt_cash_percentage": 0.03687,
+        "min_large_cap_percentage": 3.798,
+        "min_mid_cap_percentage": 16.681,
+        "min_small_cap_percentage": 23.514
+      },
+      "this_fund": {
+        "debt_cash_percentage": 3.24442,
+        "large_cap_percentage": 31.922,
+        "mid_cap_percentage": 26.513,
+        "small_cap_percentage": 38.321
+      }
+    },
+    "sector_distribution": {
+      "category": {
+        "basic": {
+          "avg": 2.3047696545336627,
+          "max": 8.98397,
+          "min": 0
+        },
+        "cash": {
+          "avg": 99.24639066470664,
+          "max": 100,
+          "min": 71.61063
+        },
+        "communication": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "corporate": {
+          "avg": 0.2228877682212028,
+          "max": 23.42014,
+          "min": 0
+        },
+        "cyclical": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "defensive": {
+          "avg": 0.16291200401979206,
+          "max": 10.72035,
+          "min": 0
+        },
+        "derivatives": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "energy": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "financial": {
+          "avg": 0.39807462226062273,
+          "max": 9.41302,
+          "min": 0
+        },
+        "government": {
+          "avg": 0.530721567072153,
+          "max": 12.58074,
+          "min": 0
+        },
+        "health": {
+          "avg": 97.04205997774133,
+          "max": 100,
+          "min": 71.60779
+        },
+        "industrial": {
+          "avg": 0.006316583371180387,
+          "max": 0.93467,
+          "min": 0
+        },
+        "municipal": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "real_estate": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "securitized": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "technology": {
+          "avg": 0.08586683923533855,
+          "max": 8.25884,
+          "min": 0
+        },
+        "utilities": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        }
+      },
+      "this_fund": {
+        "basic": 1.19172,
+        "cash": 100,
+        "communication": 0,
+        "corporate": 0,
+        "cyclical": 0,
+        "defensive": 0,
+        "derivatives": 0,
+        "energy": 0,
+        "financial": 0,
+        "government": 0,
+        "health": 98.80828,
+        "industrial": 0,
+        "municipal": 0,
+        "real_estate": 0,
+        "securitized": 0,
+        "technology": 0,
+        "utilities": 0
+      }
+    }
+  }
+}

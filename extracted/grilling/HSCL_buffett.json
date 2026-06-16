@@ -1,0 +1,98 @@
+{
+  "question": "owner earnings through a commodity-linked cycle and margin of safety when part of the value is unproven optionality",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes evaluating investments based on their ability to generate owner earnings, which are defined as reported earnings plus non-cash charges minus capital required to maintain the competitive position. This approach is particularly useful when you need to understand a business deeply before sizing a position, and it helps counteract bias in decision-making. However, it is less applicable when the investment edge is purely statistical or when rapid risk management is required[[owner-earnings-vs-accounting-earnings]][[owner-earnings-focus]].\n\nRegarding margin of safety, Buffett insists on purchasing assets at a significant discount to their intrinsic value, which provides protection against uncertainties, including those arising from commodity-linked cycles or unproven optionality. The margin of safety is achieved by undervaluation and by ensuring that the purchase price is well below calculated value[[maintain-margin-of-safety]][[demand-a-margin-of-safety]][[margin-of-safety-through-undervaluation]].\n\nWhen part of the value is unproven optionality (such as potential upside from commodity cycles or other uncertain factors), the margin of safety becomes even more critical. Buffett\u2019s approach is to insist on a margin of safety in the purchase price, so that even if the optionality does not materialize, the investment remains protected by the underlying value[[demand-a-margin-of-safety]][[maintain-margin-of-safety]][[margin-of-safety-through-undervaluation]].\n\nIn summary: Through commodity-linked cycles, owner earnings provide a more reliable measure of value than reported profits. When optionality is unproven, a substantial margin of safety\u2014achieved by buying at a significant discount to intrinsic value\u2014protects the investor from downside risk[[owner-earnings-vs-accounting-earnings]][[owner-earnings-focus]][[demand-a-margin-of-safety]][[maintain-margin-of-safety]][[margin-of-safety-through-undervaluation]].",
+  "sources": [
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4625724256038666,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-margin-of-safety-against-liabilities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46682116389274597,
+      "citation": "[[build-margin-of-safety-against-liabilities]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4751996397972107,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48738861083984375,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-as-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4923379719257355,
+      "citation": "[[patience-as-advantage]]",
+      "source_note": "[[charlie-munger-a-legacy-of-success]]",
+      "resolves": true
+    },
+    {
+      "slug": "3-what-is-a-balance-sheet-and-margin-of-safety",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[3-what-is-a-balance-sheet-and-margin-of-safety#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49291229248046875,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "think-like-an-owner",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[think-like-an-owner]]",
+      "source_note": "[[2-value-a-small-business-like-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5017892718315125,
+      "citation": "[[margin-of-safety-through-undervaluation]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5023084282875061,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    }
+  ]
+}

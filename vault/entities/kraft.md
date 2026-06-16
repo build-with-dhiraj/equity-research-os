@@ -1,0 +1,83 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Kraft"
+members: ["[[2008-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2009-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2015-berkshire-hathaway-annual-meeting-full-version]]", "[[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[berkshire-cnbc-meeting-2010]]", "[[berkshire-hathaway-annual-meeting-2019-morning-warren-buffett-and-charlie-munger]]", "[[berkshire-letter-1982]]", "[[berkshire-letter-2015]]", "[[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2018-berkshire-hathaway-an]]", "[[warren-buffett-bnsf-acquisition-january-20-2010]]", "[[warren-buffett-charlie-munger-bill-gates-liz-2014-2015-berkshire-annual-meeting]]", "[[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]", "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]", "[[warren-buffett-we-don-t-want-any-day-traders-may-6-2011]]", "[[accounting-earnings-are-not-economic-earnings]]", "[[adaptability-to-market-change]]", "[[adaptability-is-key-to-business-survival]]", "[[align-incentives-and-act-on-misbehavior]]", "[[all-investing-is-value-investing]]", "[[avoid-activity-bias]]", "[[avoid-buying-ipos]]", "[[avoid-day-trading-mentality]]", "[[buybacks-only-below-intrinsic-value]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[know-your-circle-of-competence]]", "[[circle-of-competence-avoid-untested]]", "[[conduct-post-mortems-on-acquisitions]]", "[[continuous-questioning-for-understanding]]", "[[maintain-calm-and-patience-during-panics]]", "[[culture-as-competitive-advantage]]", "[[culture-drives-long-term-success]]", "[[demand-a-large-margin-of-safety]]", "[[wait-for-opportunity]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[focus-on-circle-of-competence]]", "[[focus-on-intrinsic-value-and-future-income]]", "[[focus-on-operating-earnings-not-gaap-distortions]]", "[[focus-on-per-share-results-not-just-total-earnings]]", "[[focus-on-productive-assets-over-speculation]]", "[[intrinsic-value-over-market-price]]", "[[invest-in-businesses-with-enduring-competitive-advantages]]", "[[invest-with-long-term-horizon]]", "[[long-term-orientation]]", "[[minimize-share-issuance]]", "[[moats-brand-power-differentiation]]", "[[moats-drive-long-term-value]]", "[[moats-matter-in-commodity-industries]]", "[[issue-shares-only-for-equal-value]]", "[[no-one-size-fits-all-in-investing]]", "[[owner-earnings-capital-allocation-test]]", "[[owner-mindset-in-business]]", "[[patience-opportunity-preparedness]]", "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]", "[[prioritize-risk-control-over-maximizing-returns]]", "[[quality-of-acquisitions-matters-more-than-size]]", "[[quality-vs-price-overpaying-risk]]", "[[buybacks-only-when-undervalued]]", "[[seamless-web-of-deserved-trust]]", "[[shareholder-value-dilution-must-be-weighed-carefully]]", "[[skin-in-the-game-in-lending]]", "[[skin-in-the-game-mortgage-lending]]", "[[tax-efficiency-in-transactions-is-crucial]]", "[[tie-incentives-to-controllable-performance]]"]
+---
+
+# Kraft
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2008-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2009-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2015-berkshire-hathaway-annual-meeting-full-version]]
+- [[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[berkshire-cnbc-meeting-2010]]
+- [[berkshire-hathaway-annual-meeting-2019-morning-warren-buffett-and-charlie-munger]]
+- [[berkshire-letter-1982]]
+- [[berkshire-letter-2015]]
+- [[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2018-berkshire-hathaway-an]]
+- [[warren-buffett-bnsf-acquisition-january-20-2010]]
+- [[warren-buffett-charlie-munger-bill-gates-liz-2014-2015-berkshire-annual-meeting]]
+- [[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]
+- [[warren-buffett-on-energy-climate-change-education-may-4-2015]]
+- [[warren-buffett-we-don-t-want-any-day-traders-may-6-2011]]
+
+## Principles distilled from these case-studies
+
+- [[accounting-earnings-are-not-economic-earnings]]
+- [[adaptability-to-market-change]]
+- [[adaptability-is-key-to-business-survival]]
+- [[align-incentives-and-act-on-misbehavior]]
+- [[all-investing-is-value-investing]]
+- [[avoid-activity-bias]]
+- [[avoid-buying-ipos]]
+- [[avoid-day-trading-mentality]]
+- [[buybacks-only-below-intrinsic-value]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[know-your-circle-of-competence]]
+- [[circle-of-competence-avoid-untested]]
+- [[conduct-post-mortems-on-acquisitions]]
+- [[continuous-questioning-for-understanding]]
+- [[maintain-calm-and-patience-during-panics]]
+- [[culture-as-competitive-advantage]]
+- [[culture-drives-long-term-success]]
+- [[demand-a-large-margin-of-safety]]
+- [[wait-for-opportunity]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[focus-on-circle-of-competence]]
+- [[focus-on-intrinsic-value-and-future-income]]
+- [[focus-on-operating-earnings-not-gaap-distortions]]
+- [[focus-on-per-share-results-not-just-total-earnings]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[intrinsic-value-over-market-price]]
+- [[invest-in-businesses-with-enduring-competitive-advantages]]
+- [[invest-with-long-term-horizon]]
+- [[long-term-orientation]]
+- [[minimize-share-issuance]]
+- [[moats-brand-power-differentiation]]
+- [[moats-drive-long-term-value]]
+- [[moats-matter-in-commodity-industries]]
+- [[issue-shares-only-for-equal-value]]
+- [[no-one-size-fits-all-in-investing]]
+- [[owner-earnings-capital-allocation-test]]
+- [[owner-mindset-in-business]]
+- [[patience-opportunity-preparedness]]
+- [[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]
+- [[prioritize-risk-control-over-maximizing-returns]]
+- [[quality-of-acquisitions-matters-more-than-size]]
+- [[quality-vs-price-overpaying-risk]]
+- [[buybacks-only-when-undervalued]]
+- [[seamless-web-of-deserved-trust]]
+- [[shareholder-value-dilution-must-be-weighed-carefully]]
+- [[skin-in-the-game-in-lending]]
+- [[skin-in-the-game-mortgage-lending]]
+- [[tax-efficiency-in-transactions-is-crucial]]
+- [[tie-incentives-to-controllable-performance]]

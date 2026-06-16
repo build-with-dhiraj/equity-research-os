@@ -1,0 +1,98 @@
+{
+  "question": "For a thin-margin commodity converter with a potential pivot to higher-value products, how does Buffett evaluate owner earnings quality and whether working capital intensity and commodity pass-through economics disqualify a business from being a quality investment?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett evaluates owner earnings quality by focusing on the true economic earnings of a business\u2014specifically, owner earnings, which he defines as reported earnings plus non-cash charges minus the capital required to maintain the business\u2019s competitive position. This approach is preferred over relying solely on GAAP accounting numbers or reported profits, as owner earnings better approximate the real cash-generating ability of a business [[owner-earnings-focus]], [[owner-earnings-vs-accounting-earnings]], [[focus-on-intrinsic-value-not-accounting-numbers]].\n\nFor a thin-margin commodity converter, Buffett is cautious. He prefers businesses that generate strong returns on tangible assets and are not overly dependent on commodity price movements or speculation [[evaluate-businesses-by-return-on-tangible-assets]], [[focus-on-productive-assets-over-speculation]], [[invest-in-productive-assets]]. High working capital intensity and commodity pass-through economics can be red flags, as they often indicate that a business requires significant ongoing investment just to maintain its position, which reduces true owner earnings and makes the business less attractive as a quality investment [[owner-earnings-vs-accounting-earnings]].\n\nBuffett\u2019s framework also emphasizes staying within one\u2019s circle of competence\u2014only investing in businesses you truly understand, including their economics and capital requirements [[circle-of-competence-stay-inside]]. If a business\u2019s economics are dominated by commodity price pass-through and require heavy working capital, it may not qualify as a quality investment under Buffett\u2019s criteria, unless you have a clear understanding and conviction about a sustainable pivot to higher-value products that would improve owner earnings and returns on tangible assets [[owner-earnings-vs-accounting-earnings]], [[evaluate-businesses-by-return-on-tangible-assets]].\n\nIn summary, Buffett disqualifies businesses with poor owner earnings quality, high working capital needs, and commodity-linked economics from being quality investments unless there is a clear, sustainable path to higher returns and lower capital intensity [[owner-earnings-vs-accounting-earnings]], [[evaluate-businesses-by-return-on-tangible-assets]], [[focus-on-productive-assets-over-speculation]].",
+  "sources": [
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41406911611557007,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-productive-assets-over-speculation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41663041710853577,
+      "citation": "[[focus-on-productive-assets-over-speculation]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4167325794696808,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-over-market-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4261873960494995,
+      "citation": "[[focus-on-intrinsic-value-over-market-prices]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-evening-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46585261821746826,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-undervalued-assets-and-special-situations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43596211075782776,
+      "citation": "[[invest-in-undervalued-assets-and-special-situations]]",
+      "source_note": "[[buffett-partnership-letter-1959]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-businesses-by-return-on-tangible-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43670231103897095,
+      "citation": "[[evaluate-businesses-by-return-on-tangible-assets]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-productive-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4385685920715332,
+      "citation": "[[invest-in-productive-assets]]",
+      "source_note": "[[warren-buffett-if-a-100-billion-deal-came-along-we-d-get-it-done-may-7-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4390968084335327,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4414854049682617,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    }
+  ]
+}

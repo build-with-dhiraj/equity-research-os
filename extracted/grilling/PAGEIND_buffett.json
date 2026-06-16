@@ -1,0 +1,98 @@
+{
+  "question": "A wonderful business at a fair price vs a fair business at a wonderful price \u2014 Page Industries has exceptional ROCE 60%+ and brand loyalty (Jockey) but is a licensee not the brand owner. Does the licensee dependency make this a fair business or does execution excellence in distribution and manufacturing create its own enduring moat? How do we think about paying up for quality consumer franchises?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The investing wisdom of Warren Buffett and Charlie Munger consistently emphasizes prioritizing the purchase of wonderful businesses at fair prices over fair businesses at wonderful prices. This approach is favored because quality and durability in a business create superior long-term results, and time compounds value in quality enterprises [[buy-wonderful-businesses-at-fair-prices]], [[prioritize-quality-over-price]], [[prefer-great-businesses-at-fair-prices]], [[prefer-quality-businesses-at-fair-prices]], [[focus-on-quality-over-cheapness]], [[wonderful-business-at-fair-price]], [[quality-business-at-fair-price-beats-bargain-in-poor-business]], [[buy-good-businesses-at-fair-prices]].\n\nRegarding Page Industries, the question centers on whether licensee dependency makes it a fair business or if execution excellence in distribution and manufacturing creates its own enduring moat. The retrieved notes do not directly address the specific issue of licensee dependency versus brand ownership. However, they do provide clear guidance: the most important factor is the quality and durability of the business's competitive advantage, not merely the price paid or the ownership structure. If Page Industries demonstrates exceptional ROCE and brand loyalty through operational excellence, and these advantages are durable, it may qualify as a wonderful business, even if it is a licensee rather than a brand owner [[prioritize-quality-over-price]], [[wonderful-business-at-fair-price]].\n\nWhen considering paying up for quality consumer franchises, Buffett and Munger advise that it is better to buy wonderful businesses at fair prices than so-so businesses at cheap prices, as the compounding effect of quality over time is powerful [[focus-on-quality-over-cheapness]], [[prefer-quality-businesses-at-fair-prices]]. Thus, if Page Industries' execution excellence creates a durable moat, paying a fair price for such quality is preferable to seeking bargains in less durable businesses.\n\nIn summary: The notes strongly support paying up for quality and durability, regardless of whether the business is a licensee or brand owner, as long as its competitive advantages are enduring. The specific risks of licensee dependency are not addressed in the retrieved notes.",
+  "sources": [
+    {
+      "slug": "buy-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4509139060974121,
+      "citation": "[[buy-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4702116549015045,
+      "citation": "[[prefer-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4726683497428894,
+      "citation": "[[prioritize-quality-over-price]]",
+      "source_note": "[[berkshire-letter-1981]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-great-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47393637895584106,
+      "citation": "[[prefer-great-businesses-at-fair-prices]]",
+      "source_note": "[[warren-buffett-heinz-deal-march-4-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-good-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49627363681793213,
+      "citation": "[[buy-good-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-quality-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5028432607650757,
+      "citation": "[[prefer-quality-businesses-at-fair-prices]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-their-friendship-may-2-2016]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-over-cheapness",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5037822723388672,
+      "citation": "[[focus-on-quality-over-cheapness]]",
+      "source_note": "[[warren-buffett-lecture-university-of-georgia-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-business-at-fair-price-beats-bargain-in-poor-business",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5086749196052551,
+      "citation": "[[quality-business-at-fair-price-beats-bargain-in-poor-business]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5185356736183167,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-fair-businesses-at-wonderful-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5228205323219299,
+      "citation": "[[buy-fair-businesses-at-wonderful-prices]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc]]",
+      "resolves": true
+    }
+  ]
+}

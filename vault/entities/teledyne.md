@@ -1,0 +1,81 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Teledyne"
+members: ["[[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2006-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2009-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2011-berkshire-hathaway-annual-meeting-full-version]]", "[[2013-berkshire-hathaway-annual-meeting-full-version]]", "[[2013-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2014-berkshire-hathaway-annual-meeting-full-version]]", "[[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[berkshire-letter-1981]]", "[[djco-meeting-2017]]", "[[djco-meeting-2019]]", "[[timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]", "[[timesaver-edit-2019-daily-journal-annual-meeting-full-introduction-q-a-with-char]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2006-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]", "[[accounting-headlines-can-be-misleading]]", "[[adaptability-is-key-to-business-survival]]", "[[adaptability-to-market-change]]", "[[align-incentives-to-what-management-controls]]", "[[align-incentives-with-owner-earnings]]", "[[avoid-false-precision]]", "[[avoid-false-precision-in-analysis]]", "[[avoid-incentives-that-encourage-bad-behavior]]", "[[avoid-incentives-that-encourage-bad-business]]", "[[avoid-overdiversification]]", "[[avoid-overstating-intrinsic-value]]", "[[avoid-unnecessary-diversification]]", "[[beware-of-believing-your-own-projections]]", "[[buy-great-businesses-not-just-cheap-ones]]", "[[buy-quality-businesses-at-reasonable-prices]]", "[[buy-quality-businesses-over-cheap-assets]]", "[[competitive-advantages-increase-value-over-time]]", "[[minimize-costs-and-friction]]", "[[culture-and-management-drive-long-term-success]]", "[[culture-and-management-matter-most]]", "[[culture-drives-long-term-success]]", "[[culture-of-integrity-and-long-termism]]", "[[customize-management-to-industry-characteristics]]", "[[deferred-gratification-leads-to-success]]", "[[destroy-bad-ideas-to-improve]]", "[[discipline-over-growth]]", "[[discipline-over-volume-in-insurance]]", "[[do-not-outsource-your-investment-judgment]]", "[[few-big-opportunities-act-aggressively]]", "[[focus-on-economic-substance-over-accounting-appearance]]", "[[focus-on-long-term-intrinsic-value]]", "[[focus-on-long-term-operating-performance]]", "[[focus-on-obvious-value]]", "[[focus-on-operating-earnings-not-short-term-market-fluctuations]]", "[[intangible-assets-can-be-as-real-as-tangible-assets]]", "[[invest-within-circle-of-competence]]", "[[keep-promises-to-acquired-owners]]", "[[long-term-orientation-trumps-short-term-results]]", "[[maintain-reputation-and-trust-with-business-owners]]", "[[moats-drive-long-term-business-value]]", "[[no-one-size-fits-all-in-investing]]", "[[only-buy-back-shares-below-intrinsic-value]]", "[[owner-earnings-are-key-to-long-term-value]]", "[[pay-up-for-extraordinary-businesses]]", "[[preserve-and-strengthen-corporate-culture]]", "[[quality-over-price]]", "[[repurchase-shares-only-below-intrinsic-value]]"]
+---
+
+# Teledyne
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2006-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2009-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2011-berkshire-hathaway-annual-meeting-full-version]]
+- [[2013-berkshire-hathaway-annual-meeting-full-version]]
+- [[2013-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2014-berkshire-hathaway-annual-meeting-full-version]]
+- [[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[berkshire-letter-1981]]
+- [[djco-meeting-2017]]
+- [[djco-meeting-2019]]
+- [[timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]
+- [[timesaver-edit-2019-daily-journal-annual-meeting-full-introduction-q-a-with-char]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2006-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]
+
+## Principles distilled from these case-studies
+
+- [[accounting-headlines-can-be-misleading]]
+- [[adaptability-is-key-to-business-survival]]
+- [[adaptability-to-market-change]]
+- [[align-incentives-to-what-management-controls]]
+- [[align-incentives-with-owner-earnings]]
+- [[avoid-false-precision]]
+- [[avoid-false-precision-in-analysis]]
+- [[avoid-incentives-that-encourage-bad-behavior]]
+- [[avoid-incentives-that-encourage-bad-business]]
+- [[avoid-overdiversification]]
+- [[avoid-overstating-intrinsic-value]]
+- [[avoid-unnecessary-diversification]]
+- [[beware-of-believing-your-own-projections]]
+- [[buy-great-businesses-not-just-cheap-ones]]
+- [[buy-quality-businesses-at-reasonable-prices]]
+- [[buy-quality-businesses-over-cheap-assets]]
+- [[competitive-advantages-increase-value-over-time]]
+- [[minimize-costs-and-friction]]
+- [[culture-and-management-drive-long-term-success]]
+- [[culture-and-management-matter-most]]
+- [[culture-drives-long-term-success]]
+- [[culture-of-integrity-and-long-termism]]
+- [[customize-management-to-industry-characteristics]]
+- [[deferred-gratification-leads-to-success]]
+- [[destroy-bad-ideas-to-improve]]
+- [[discipline-over-growth]]
+- [[discipline-over-volume-in-insurance]]
+- [[do-not-outsource-your-investment-judgment]]
+- [[few-big-opportunities-act-aggressively]]
+- [[focus-on-economic-substance-over-accounting-appearance]]
+- [[focus-on-long-term-intrinsic-value]]
+- [[focus-on-long-term-operating-performance]]
+- [[focus-on-obvious-value]]
+- [[focus-on-operating-earnings-not-short-term-market-fluctuations]]
+- [[intangible-assets-can-be-as-real-as-tangible-assets]]
+- [[invest-within-circle-of-competence]]
+- [[keep-promises-to-acquired-owners]]
+- [[long-term-orientation-trumps-short-term-results]]
+- [[maintain-reputation-and-trust-with-business-owners]]
+- [[moats-drive-long-term-business-value]]
+- [[no-one-size-fits-all-in-investing]]
+- [[only-buy-back-shares-below-intrinsic-value]]
+- [[owner-earnings-are-key-to-long-term-value]]
+- [[pay-up-for-extraordinary-businesses]]
+- [[preserve-and-strengthen-corporate-culture]]
+- [[quality-over-price]]
+- [[repurchase-shares-only-below-intrinsic-value]]

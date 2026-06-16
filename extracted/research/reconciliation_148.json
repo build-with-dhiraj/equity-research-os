@@ -1,0 +1,1642 @@
+[
+  {
+    "ticker": "BLUEJET",
+    "company": "Blue Jet Healthcare",
+    "writers": [
+      "Rohit",
+      "Manthan",
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-06-03",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "SHILPAMED",
+    "company": "Shilpa Medicare",
+    "writers": [
+      "Rohit",
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-28",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "UNICOMMERCE",
+    "company": "Unicommerce eSolutions",
+    "writers": [
+      "Uday",
+      "Neel"
+    ],
+    "conviction": "high",
+    "date": "2026-02-24",
+    "onboarded": true,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SAMMAANCAP",
+    "company": "Sammaan Capital",
+    "writers": [
+      "Uday",
+      "FirstPrinciples"
+    ],
+    "conviction": "high",
+    "date": "2026-06-10",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "AARTIDRUGS",
+    "company": "Aarti Drugs",
+    "writers": [
+      "Rohit",
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-22",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "TARSONS",
+    "company": "Tarsons Products",
+    "writers": [
+      "Rohit",
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-17",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "IEX",
+    "company": "Indian Energy Exchange",
+    "writers": [
+      "Sajal",
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-14",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "NATCOPHARM",
+    "company": "Natco Pharma",
+    "writers": [
+      "Sajal",
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-30",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "CARBORUNIV",
+    "company": "Carborundum Universal (CUMI)",
+    "writers": [
+      "Sajal",
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-10",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "SYNGENE",
+    "company": "Syngene International",
+    "writers": [
+      "Sajal",
+      "Neel"
+    ],
+    "conviction": "high",
+    "date": "2026-04-04",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "INTELLECT",
+    "company": "Intellect Design Arena",
+    "writers": [
+      "Sajal",
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2025-10-31",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "NEULANDLAB",
+    "company": "Neuland Laboratories",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-13",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "DIVISLAB",
+    "company": "Divi's Laboratories",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-14",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "SAILIFE",
+    "company": "Sai Life Sciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-02-08",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "AETHER",
+    "company": "Aether Industries",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-04-15",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "PPLPHARMA",
+    "company": "Piramal Pharma",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-04-16",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "SHIVALIK",
+    "company": "Shivalik Rasayan",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-02-16",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "HIKAL",
+    "company": "Hikal",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2025-11-14",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "SEQUENT",
+    "company": "SeQuent Scientific",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2025-11-18",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "ANTHEM",
+    "company": "Anthem Biosciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-02-05",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "NAVINFLUOR",
+    "company": "Navin Fluorine International",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-02-09",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "JAGSNPHARM",
+    "company": "Jagsonpal Pharma",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-03-12",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "AARTIPHARM",
+    "company": "Aarti Pharmalabs",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-30",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "INTERARCH",
+    "company": "Interarch Building Solutions",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2025-11-09",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "AZAD",
+    "company": "Azad Engineering",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-27",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "SANSERA",
+    "company": "Sansera Engineering",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-05-29",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "SOLARA",
+    "company": "Solara Active Pharma Sciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "high",
+    "date": "2026-02-07",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "FDC",
+    "company": "FDC",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-06",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KAJARIACER",
+    "company": "Kajaria Ceramics",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-05-08",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "EUREKAFORBE",
+    "company": "Eureka Forbes",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-15",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "JUBLINGREA",
+    "company": "Jubilant Ingrevia",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-05",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DEEPAKNTR",
+    "company": "Deepak Nitrite",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ORCHPHARM",
+    "company": "Orchid Pharma",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-06",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SUPRIYA",
+    "company": "Supriya Lifesciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-29",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "WINDLAS",
+    "company": "Windlas Biotech",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-12-18",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KOPRAN",
+    "company": "Kopran",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-14",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ADVENZYMES",
+    "company": "Advanced Enzyme Technologies",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-12",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PRIVISCL",
+    "company": "Privi Speciality Chemicals",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "NH-DUP",
+    "company": "Narayana Hrudayalaya (sector framing)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-12-17",
+    "onboarded": true,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "NEWGEN",
+    "company": "Newgen Software Technologies",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-02",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SONACOMS",
+    "company": "Sona BLW Precision Forgings (Sona Comstar)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-26",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RATEGAIN",
+    "company": "RateGain Travel Technologies",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-22",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "GLAND",
+    "company": "Gland Pharma",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-19",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "COHANCE",
+    "company": "Cohance Lifesciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-04",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ALIVUS",
+    "company": "Alivus Life Sciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-22",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DISHMAN",
+    "company": "Dishman Carbogen Amcis (DCAL)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-06",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "CHAMBLFERT",
+    "company": "Chambal Fertilisers & Chemicals",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-11",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PRAJIND-DUP",
+    "company": "Praj Industries (sector framing)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-09-30",
+    "onboarded": true,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SAGILITY",
+    "company": "Sagility India",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-10-29",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "TATAELXSI",
+    "company": "Tata Elxsi",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-10-25",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PERSISTENT",
+    "company": "Persistent Systems",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-10-25",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ATHERENERG",
+    "company": "Ather Energy",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-10-17",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "CHEMPLASTS",
+    "company": "Chemplast Sanmar",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-02-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "MAXIND",
+    "company": "Max India",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-06-12",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "TEJASNET",
+    "company": "Tejas Networks",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-12-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "INOXINDIA",
+    "company": "INOX India",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-11",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "CONCORDBIO",
+    "company": "Concord Biotech",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-08-06",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SENORES",
+    "company": "Senores Pharmaceuticals",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-02-07",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "LUPIN",
+    "company": "Lupin",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-01-02",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PANACEABIO",
+    "company": "Panacea Biotec",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-07-17",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "MAHLOG",
+    "company": "Mahindra Logistics",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-15",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "BRANDCONC",
+    "company": "Brand Concepts",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-23",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "LANDMARK",
+    "company": "Landmark Cars",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-27",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "CSBBANK",
+    "company": "CSB Bank",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-28",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DAMCAPITAL",
+    "company": "DAM Capital Advisors",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "AGI",
+    "company": "AGI Greenpac",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SHRIRAMPPS",
+    "company": "Shriram Properties",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-17",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SWPEL",
+    "company": "Southwest Pinnacle Exploration",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-24",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RAYMONDREL",
+    "company": "Raymond Realty",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-01",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KRONOX-DUP",
+    "company": "Kronox Lab Sciences (dup)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-10-28",
+    "onboarded": true,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ROSSARI",
+    "company": "Rossari Biotech",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-26",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "UNIMECH",
+    "company": "Unimech Aerospace & Manufacturing",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-18",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KIRLOSENG",
+    "company": "Kirloskar Oil Engines (KOEL)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-13",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SHAILY",
+    "company": "Shaily Engineering Plastics",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-19",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SUNDARMFIN",
+    "company": "Sundaram Finance",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-08-25",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ONESOURCE",
+    "company": "OneSource Specialty Pharma",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-28",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "NOCIL",
+    "company": "NOCIL",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-16",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PIIND",
+    "company": "PI Industries",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2026-01-14",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "APOLLOHOSP",
+    "company": "Apollo Hospitals Enterprise",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-23",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "BIOCON",
+    "company": "Biocon",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2026-06-02",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "WOCKPHARMA",
+    "company": "Wockhardt",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-06-06",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "AARTIIND",
+    "company": "Aarti Industries",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2025-11-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "AKUMS",
+    "company": "Akums Drugs & Pharmaceuticals",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-10-14",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KRN",
+    "company": "KRN Heat Exchanger and Refrigeration",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PAYTM",
+    "company": "Paytm (One97 Communications)",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2026-05-15",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "UNIPARTS",
+    "company": "Uniparts India",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-30",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RPGLIFE",
+    "company": "RPG Life Sciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-30",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ASTEC",
+    "company": "Astec LifeSciences",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "flagged",
+    "date": "2025-12-30",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ANURAS",
+    "company": "Anupam Rasayan India",
+    "writers": [
+      "Sajal"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-25",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PINELABS",
+    "company": "Pine Labs",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-18",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PENIND",
+    "company": "Pennar Industries",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-27",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PARAGMILK",
+    "company": "Parag Milk Foods",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-03",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "unclear",
+    "company": "Meesho",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-16",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SAREGAMA",
+    "company": "Saregama India",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2025-12-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "PDSL",
+    "company": "PDS Limited",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2025-04-24",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KOTAKBANK",
+    "company": "Kotak Mahindra Bank",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2022-07-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "LTIM",
+    "company": "L&T Infotech / LTIMindtree",
+    "writers": [
+      "Neel"
+    ],
+    "conviction": "medium",
+    "date": "2022-04-03",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "VEEFIN",
+    "company": "Veefin Solutions",
+    "writers": [
+      "Uday"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-27",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "LEMONTREE",
+    "company": "Lemon Tree Hotels",
+    "writers": [
+      "Uday"
+    ],
+    "conviction": "medium",
+    "date": "2026-01-16",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RELAXO",
+    "company": "Relaxo Footwears",
+    "writers": [
+      "Uday"
+    ],
+    "conviction": "high",
+    "date": "2025-12-11",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "V2RETAIL",
+    "company": "V2 Retail",
+    "writers": [
+      "Uday"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DEEPAKFERT",
+    "company": "Deepak Fertilisers and Petrochemicals (DFPCL)",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-06-07",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RAJRATAN",
+    "company": "Rajratan Global Wire",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-30",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "HLEGLAS",
+    "company": "HLE Glascoat",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-14",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ICIL",
+    "company": "Indo Count Industries",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-03",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RHIM",
+    "company": "RHI Magnesita India",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-28",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DODLA",
+    "company": "Dodla Dairy",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-13",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "GALAXYSURF",
+    "company": "Galaxy Surfactants",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-03",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "MAYURUNIQ",
+    "company": "Mayur Uniquoters",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-25",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "VIMTALABS",
+    "company": "Vimta Labs",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-23",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KPIGREEN",
+    "company": "KPI Green Energy",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "flagged",
+    "date": "2026-02-27",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "HARIOMPIPE",
+    "company": "Hari Om Pipes Industries",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-24",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "BALAMINES",
+    "company": "Balaji Amines",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-20",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "HERITGFOOD",
+    "company": "Heritage Foods",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ARVINDFASN",
+    "company": "Arvind Fashions",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-09",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "WSTCSTPAPR",
+    "company": "West Coast Paper Mills",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-01",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "CAPACITE",
+    "company": "Capacite Infraprojects",
+    "writers": [
+      "Rohit"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-01",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "unclear",
+    "company": "Sigma Advanced Systems",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-31",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ASALCOHOL",
+    "company": "Associated Alcohols & Breweries",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2025-03-31",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "NITINSPIN",
+    "company": "Nitin Spinners",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2025-02-12",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ITCHOTELS",
+    "company": "ITC Hotels",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2025-01-04",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DHARMAJ",
+    "company": "Dharmaj Crop Guard",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "medium",
+    "date": "2024-10-11",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "unclear",
+    "company": "Bansal Roofing Products",
+    "writers": [
+      "Manthan"
+    ],
+    "conviction": "high",
+    "date": "2024-09-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "TECHNVI (BSE 501421, no NSE)",
+    "company": "TechNVision Venture Ltd",
+    "writers": [
+      "value2wealth"
+    ],
+    "conviction": "high",
+    "date": "2026-02-01",
+    "onboarded": true,
+    "verdict": "AVOID"
+  },
+  {
+    "ticker": "PACEDIGITEK (verify)",
+    "company": "Pace Digitek",
+    "writers": [
+      "value2wealth"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-16",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RBA",
+    "company": "Restaurant Brands Asia (Burger King India)",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-19",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "INOXGREEN",
+    "company": "Inox Green Energy Services",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-24",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RELIGARE",
+    "company": "Religare Enterprises",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-31",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "VIPIND",
+    "company": "VIP Industries",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-17",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "flagged",
+    "company": "Hindware / Somany Home Innovation (HSIL group)",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "EPL",
+    "company": "EPL Ltd (formerly Essel Propack)",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-05-03",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "TRIVENI",
+    "company": "Triveni Engineering & Industries",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-26",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KIRLOSBROS",
+    "company": "Kirloskar Brothers",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-04-12",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KSB",
+    "company": "KSB Ltd",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-03-22",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "STYRENIX",
+    "company": "Styrenix Performance Materials",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "high",
+    "date": "2026-03-15",
+    "onboarded": true,
+    "verdict": "WATCH"
+  },
+  {
+    "ticker": "unclear (BSE 506265, no NSE)",
+    "company": "Alufluoride Ltd",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2026-02-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KRBL",
+    "company": "KRBL Ltd",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2025-08-10",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "KSCL",
+    "company": "Kaveri Seed Company",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2025-03-27",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "COALINDIA",
+    "company": "Coal India",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2025-02-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "VEDL",
+    "company": "Vedanta Ltd",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2025-01-28",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "RAYMONDLSL",
+    "company": "Raymond Lifestyle",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2024-10-22",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "HDFCBANK",
+    "company": "HDFC Bank",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2024-09-05",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "INOXWIND",
+    "company": "Inox Wind",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "high",
+    "date": "2024-05-07",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "DYCL",
+    "company": "Dynamic Cables",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2024-05-02",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SUZLON",
+    "company": "Suzlon Energy",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "high",
+    "date": "2024-03-21",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SOUTHBANK",
+    "company": "South Indian Bank",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "high",
+    "date": "2024-03-13",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "SANGHVMOV",
+    "company": "Sanghvi Movers",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2024-02-22",
+    "onboarded": false,
+    "verdict": "\u2014"
+  },
+  {
+    "ticker": "ASTERDM",
+    "company": "Aster DM Healthcare",
+    "writers": [
+      "FirstPrinciples"
+    ],
+    "conviction": "medium",
+    "date": "2023-12-05",
+    "onboarded": false,
+    "verdict": "\u2014"
+  }
+]

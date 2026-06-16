@@ -1,0 +1,67 @@
+{
+  "lens": "charlie-munger",
+  "as_of": "2026-06-11",
+  "method": "Independent Munger-voice ranking of 10 dossiers. Ordering principle is avoidance-of-error first: earned-and-durable moat over granted/contingent/commoditizable; governance and incentive alignment; aversion to leverage and to policy/cycle dependence; and willingness to say TOO-HARD or PASS rather than reach. Price matters, but moat QUALITY and the probability of permanent loss dominate. Rank 1 = most want-to-own-for-life; 10 = avoid.",
+  "ranking": [
+    {
+      "rank": 1,
+      "ticker": "IGI",
+      "disposition": "WATCH",
+      "how_charlie_grills": "Invert it: the whole asset is trust, and trust is the one thing you can lose in a single morning, so I'd hunt the 2005 integrity flap and the softer-than-GIA grading floor before I'd admire the 70% margins. It's the only name here pairing a genuinely earned, hard-to-copy moat with a real discount, and a Blackstone exit is a finite-horizon owner, not a forever one, so I'd want it cheaper before I'd call it a forever holding rather than a fine watch."
+    },
+    {
+      "rank": 2,
+      "ticker": "CAMS",
+      "disposition": "WATCH",
+      "how_charlie_grills": "A duopoly toll-booth on India's savings flow is exactly the kind of wonderful business I like, but show me the incentive and I'll show you the outcome: the regulator, not a competitor, sets the fee, and SEBI's BER unbundling is a quiet way to thin the toll while you sleep. At twice my fair value you're paying a greedy price for a regulated moat with a zero-promoter ownership gap, so the discipline is plain: a great business at a greedy price loses money slowly. Queue it; don't chase it."
+    },
+    {
+      "rank": 3,
+      "ticker": "MSTC",
+      "disposition": "WATCH",
+      "how_charlie_grills": "What the government grants, the government can withdraw with a single notification, so a 59%-margin auction monopoly is only as durable as a procurement rule, and that's a moat I rent, not own. The cheap-looking P/E is on a stale legacy base while the price quietly demands heroic growth from an EPR exchange that hasn't earned a rupee yet, and a board flirting with bolting on a travel agency is the di-worsification tell. Fine business, granted moat, optionality paid for in full: bench it."
+    },
+    {
+      "rank": 4,
+      "ticker": "IKS",
+      "disposition": "WATCH",
+      "how_charlie_grills": "Buying a target that carries an adverse audit opinion on its own internal controls is, by my lights, close to disqualifying — it tells you what the acquired culture tolerates, and goodwill that is nearly the whole equity is an impairment waiting to be written. Worse, I won't be charmed by a switching-cost moat sitting on a labour-arbitrage business at the exact moment AI is racing toward a touchless revenue cycle; if the software replaces the coder instead of arming her, you paid 40x for a business in run-off. Hold what you own, but adding here at a demanding price with fresh leverage is the avoidable error."
+    },
+    {
+      "rank": 5,
+      "ticker": "SHARDA",
+      "disposition": "PASS",
+      "how_charlie_grills": "A registration portfolio is paperwork anyone else can also file — it's a toll to enter, not a toll others must pay you — and underneath it sits a China-sourced commodity chemical with no cost edge of its own, which is the textbook case of being charmed by a moat that isn't one. Cheap at 11.8x, sure, but that's a peak-cycle denominator and a 12% cushion on a price-taker that needs to survive a full bad year. I'd file it under too-hard-charmed and wait for an unambiguous franchise rather than a clever distributor."
+    },
+    {
+      "rank": 6,
+      "ticker": "AJAX",
+      "disposition": "PASS",
+      "how_charlie_grills": "Category leadership that's slid from 86% to 73% isn't a moat, it's a lead under siege — Schwing Stetter and the multinationals are at the gate — and a moat you must defend every quarter against deep pockets is one to re-evaluate, not romanticise. It's a fine asset-light, net-cash cyclical, but cyclical is the operative word, and at a price asking 35% growth against 22% delivered there's no safety. Admire it from the bench; the price and the share trend both have to come to me first."
+    },
+    {
+      "rank": 7,
+      "ticker": "SHILCHAR",
+      "disposition": "PASS",
+      "how_charlie_grills": "This is the classic trap: a genuinely excellent little transformer maker whose 50% ROCE is almost certainly peak-cycle dressed up as a structural moat, and the author himself admits the ratios are inflated. A narrow engineering-and-certification edge in the competitive low-voltage segment, capitalised at 29x and above its own DCF fair value at the top of a capex cycle, is exactly the way to lose money admiring a moat. Q4 already wobbled — PAT down half — so the cycle is whispering. Wrong price, wrong point in the cycle: pass."
+    },
+    {
+      "rank": 8,
+      "ticker": "ECOS",
+      "disposition": "PASS",
+      "how_charlie_grills": "A cheap multiple on a commoditising services business with falling margins and Uber building a dedicated ETS vertical into the exact metros you depend on is not a bargain, it's a value trap, and the cheapness changes nothing about the underlying vulnerability. The 2.5% so-called margin of safety is hope contingent on a margin recovery management keeps praying for and missing. Relationship stickiness with no brand and no network effect, being re-priced in real time by a better-capitalised disruptor: I don't get past the moat filter."
+    },
+    {
+      "rank": 9,
+      "ticker": "TINNA",
+      "disposition": "TOO-HARD",
+      "how_charlie_grills": "The entire bull case is a bet on a government mandate that's been recommended but not gazetted, and predicting whether and when a ministry signs a notification is not a competence, it's a gamble — a moat manufactured by regulation that doesn't yet exist is no moat at all. The avoidable error here is paying a heroic price, 60% over a conservative value, in advance and in full for a policy outcome you cannot forecast. Good little operating business, aligned owners — but it's squarely on the too-hard pile until the mandate is real and the price is sane."
+    },
+    {
+      "rank": 10,
+      "ticker": "NORTHARC",
+      "disposition": "TOO-HARD",
+      "how_charlie_grills": "It's almost impossible to go broke without leverage in the equation, and this is a 3x-levered lender into India's most socially volatile credit pool, earning an 11% ROE that sits below its own cost of equity, with provision coverage too light to trust the reported profit. Combining borrowed money with a book whose risk you cannot verify from the outside is the canonical permanent-loss machine, and trading above book on a sub-Ke return means you're paying for a turnaround that hasn't happened. Zero promoter, PE backers heading for the exit, no through-cycle record: I just say no and move on."
+    }
+  ]
+}

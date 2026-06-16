@@ -1,0 +1,116 @@
+{
+  "question": "How do Munger's psychology-of-human-misjudgment biases show up in real investing mistakes?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Munger\u2019s psychology-of-human-misjudgment biases manifest in real investing mistakes when investors allow multiple cognitive biases to combine, leading to irrational decisions and severe errors. He warns that when several psychological tendencies act together\u2014what he calls the \"lollapalooza effect\"\u2014they can drive extreme misjudgments and market irrationality. For example, in environments like open outcry auctions or speculative manias, the convergence of biases such as social proof, overoptimism, and commitment can cause investors to overpay or act against their own interests [[lollapalooza-effects-of-multiple-biases]] [[recognize-and-counter-lollapalooza-effects]] [[recognize-and-avoid-negative-lollapalooza]] [[recognize-psychological-manipulation-in-markets]].\n\nSpecific biases include inconsistency avoidance, where investors stick with poor decisions and ignore disconfirming evidence, leading to persistent cognitive errors [[beware-inconsistency-avoidance]] [[first-conclusion-bias-and-inconsistency-avoidance]]. Munger also emphasizes that investors must actively recognize and mitigate their personal biases\u2014such as liking/loving or disliking/hating tendencies\u2014to make more rational decisions [[recognize-and-mitigate-bias]].\n\nHe stresses that these compounded biases are not theoretical: \"maybe you think this doesn\u2019t happen in picking investments if so you\u2019re living in a different world than I am\" [[beware-psychological-bias-in-investment-decisions]]. Thus, real investing mistakes often arise when investors fail to recognize and guard against the compounded influence of these psychological biases, especially in high-stress or competitive market situations [[psychology-of-human-misjudgment-lollapalooza]].",
+  "sources": [
+    {
+      "slug": "lollapalooza-effects-of-multiple-biases",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3074456751346588,
+      "citation": "[[lollapalooza-effects-of-multiple-biases]]",
+      "source_note": "[[charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-psychology-of-human-misjudgment",
+      "anchor": "p-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-psychology-of-human-misjudgment#^p-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "beware-psychological-bias-in-investment-decisions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.33594387769699097,
+      "citation": "[[beware-psychological-bias-in-investment-decisions]]",
+      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-and-counter-lollapalooza-effects",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40806207060813904,
+      "citation": "[[recognize-and-counter-lollapalooza-effects]]",
+      "source_note": "[[charlie-munger-s-misjudgment-13-overoptimism-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-inconsistency-avoidance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3648655116558075,
+      "citation": "[[beware-inconsistency-avoidance]]",
+      "source_note": "[[charlie-munger-s-misjudgment-5-inconsistency-avoidance-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "psychology-of-human-misjudgment-lollapalooza",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[psychology-of-human-misjudgment-lollapalooza]]",
+      "source_note": "[[charlie-munger-psychology-of-human-misjudgment#^p-7]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-and-avoid-negative-lollapalooza",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.36947518587112427,
+      "citation": "[[recognize-and-avoid-negative-lollapalooza]]",
+      "source_note": "[[charlie-munger-s-misjudgment-25-lollapalooza-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "first-conclusion-bias-and-inconsistency-avoidance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[first-conclusion-bias-and-inconsistency-avoidance]]",
+      "source_note": "[[charlie-munger-psychology-of-human-misjudgment]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-and-mitigate-bias",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.37941256165504456,
+      "citation": "[[recognize-and-mitigate-bias]]",
+      "source_note": "[[charlie-munger-s-misjudgment-3-disliking-hating-tendency]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "recognize-psychological-manipulation-in-markets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38076111674308777,
+      "citation": "[[recognize-psychological-manipulation-in-markets]]",
+      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-s-misjudgment-2-liking-loving-tendency",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-s-misjudgment-2-liking-loving-tendency#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

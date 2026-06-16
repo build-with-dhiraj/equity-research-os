@@ -1,0 +1,194 @@
+[
+  {
+    "ticker": "BLUEJET",
+    "company": "Blue Jet Healthcare",
+    "handles": [
+      "rtomar",
+      "manthanrastogi",
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-06-03",
+    "thesis": "Contrast-media/specialty-intermediate CDMO supplying all four global imaging giants at ~65% margins; one ship-"
+  },
+  {
+    "ticker": "SAMMAANCAP",
+    "company": "Sammaan Capital",
+    "handles": [
+      "udaychandak",
+      "firstprinciplesinvesting"
+    ],
+    "model": "bank",
+    "date": "2026-06-10",
+    "thesis": "Post-IHC cleaned-up NBFC (ex-Indiabulls Housing): legacy book written down, NPAs reset; thesis hinges on profi"
+  },
+  {
+    "ticker": "SHILPAMED",
+    "company": "Shilpa Medicare",
+    "handles": [
+      "rtomar",
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-05-28",
+    "thesis": "Oncology-API + biologics + novel-formulation turnaround; CEO 'heavy lifting complete', FY27 framed as inflecti"
+  },
+  {
+    "ticker": "SYNGENE",
+    "company": "Syngene International",
+    "handles": [
+      "antifragilethinking",
+      "neelchhabra-note"
+    ],
+    "model": "general",
+    "date": "2026-04-04",
+    "thesis": "'Big daddy of CRDMO', Biocon-parent skin-in-the-game; waiting for the second (manufacturing) engine to fire (2"
+  },
+  {
+    "ticker": "TARSONS",
+    "company": "Tarsons Products",
+    "handles": [
+      "rtomar",
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-05-17",
+    "thesis": "Lab-plasticware franchise (>50% EBITDA margins) down ~75-82% from post-IPO peak for non-business reasons; nerb"
+  },
+  {
+    "ticker": "AARTIDRUGS",
+    "company": "Aarti Drugs",
+    "handles": [
+      "rtomar",
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-04-22",
+    "thesis": "API maker (<Rs3,500 Cr) embedded in global pharma supply chains at ~16x PE, 117% cash flow, expansion done, re"
+  },
+  {
+    "ticker": "CARBORUNIV",
+    "company": "Carborundum Universal",
+    "handles": [
+      "antifragilethinking",
+      "neelchhabra-note"
+    ],
+    "model": "capital-goods",
+    "date": "2026-04-10",
+    "thesis": "Abrasives/ceramics/electrominerals Murugappa franchise moving from commodities to solutions; surrogate on Indi"
+  },
+  {
+    "ticker": "NATCOPHARM",
+    "company": "Natco Pharma",
+    "handles": [
+      "antifragilethinking",
+      "manthanrastogi"
+    ],
+    "model": "general",
+    "date": "2026-03-30",
+    "thesis": "Post-gRevlimid base-rebuild; ~Rs2,000 Cr net cash funding complex-generics + agrochem + new-API reinvention (2"
+  },
+  {
+    "ticker": "UNICOMMERCE",
+    "company": "Unicommerce eSolutions",
+    "handles": [
+      "udaychandak",
+      "neelchhabra-note"
+    ],
+    "model": "general",
+    "date": "2026-02-24",
+    "thesis": "Picks-and-shovels omnichannel order-management SaaS 'digital toll-booth' for fragmenting Indian e-commerce; lo"
+  },
+  {
+    "ticker": "INTELLECT",
+    "company": "Intellect Design Arena",
+    "handles": [
+      "antifragilethinking",
+      "neelchhabra-note"
+    ],
+    "model": "general",
+    "date": "2025-10-31",
+    "thesis": "Banking/financial-services product-IP platform built on first-principles 'design DNA' with surface-area option"
+  },
+  {
+    "ticker": "IEX",
+    "company": "Indian Energy Exchange",
+    "handles": [
+      "antifragilethinking",
+      "manthanrastogi"
+    ],
+    "model": "general",
+    "date": "2026-02-14",
+    "thesis": "Power-trading near-monopoly, asset-light compounding machine; key debate is market-coupling regulatory risk to"
+  },
+  {
+    "ticker": "NEULANDLAB",
+    "company": "Neuland Laboratories",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-05-13",
+    "thesis": "Lumpy-but-predictable CMS/CDMO with deep IP and 40-year fractal patterns; ride quarterly volatility for termin"
+  },
+  {
+    "ticker": "DIVISLAB",
+    "company": "Divi's Laboratories",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-05-14",
+    "thesis": "'TSMC of pharma' \u2014 backward-integrated, debt-free, capability-dense API/CDMO foundry innovators outsource to ("
+  },
+  {
+    "ticker": "AETHER",
+    "company": "Aether Industries",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-04-15",
+    "thesis": "R&D-led specialty/CDMO chemistry with long growth runway; capex-to-revenue optionality, infinite-game framing "
+  },
+  {
+    "ticker": "PPLPHARMA",
+    "company": "Piramal Pharma",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-04-16",
+    "thesis": "Complex multi-segment global CDMO + consumer + hospital generics; near-term volatility unlocking long-term val"
+  },
+  {
+    "ticker": "SAILIFE",
+    "company": "Sai Life Sciences",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-02-08",
+    "thesis": "CRDMO compounder; long-term integrated discovery-to-manufacturing signal amid post-IPO noise (~10 posts)."
+  },
+  {
+    "ticker": "ANTHEM",
+    "company": "Anthem Biosciences",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-02-05",
+    "thesis": "High-margin CRDMO + specialty fermentation; second-level-thinking quality compounder post-IPO (~5 posts)."
+  },
+  {
+    "ticker": "NAVINFLUOR",
+    "company": "Navin Fluorine International",
+    "handles": [
+      "antifragilethinking"
+    ],
+    "model": "general",
+    "date": "2026-02-09",
+    "thesis": "Fluorine-specialty CDMO, antifragile-by-design, disciplined high-quality growth, preferred over commodity Vina"
+  }
+]

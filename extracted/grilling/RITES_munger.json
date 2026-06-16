@@ -1,0 +1,44 @@
+{
+  "question": "RITES is a government-owned (72% GoI) railway PSU providing consultancy, engineering supervision, and rolling stock export. It earns 22% ROCE with clean FCF but has a government monopsony as its main client (Indian Railways) and a high dividend payout ratio of ~90%. Is this a circle-of-competence business, and does government control over a fee-earning consultancy create or destroy moat durability?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes do not directly answer whether RITES is a circle-of-competence business or specifically address the impact of government control over a fee-earning consultancy on moat durability.\n\nHowever, some relevant principles from Munger and Buffett can be applied:\n\n- Judging whether a business is within one's circle of competence depends on understanding the quality of the business and the integrity and ability of its management, which are critical factors beyond formal due diligence [[prioritize-business-and-management-quality]]. If you do not deeply understand the dynamics of government-owned consultancies and their client relationships, it may not be within your circle of competence.\n- A strong market position or 'moat'\u2014such as a government monopsony\u2014does not guarantee investment success if the business remains vulnerable or highly competitive in other ways [[do-not-be-charmed-by-moats-alone]]. Government control could either stabilize the business (through guaranteed contracts) or introduce risks (such as policy changes or limited growth), affecting moat durability.\n- The durability of a moat is also linked to maintaining a strong culture and disciplined business practices [[preserve-culture-and-low-markup-for-moat]], which may be challenged under government ownership.\n\nIn summary, while the notes do not directly answer the specifics for RITES, they suggest that understanding the true quality of the business and management, and not being charmed by apparent moats alone, are essential. Government control can both create and destroy moat durability, depending on how it affects these underlying factors [[prioritize-business-and-management-quality]][[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6426791548728943,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-business-and-management-quality",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6433326601982117,
+      "citation": "[[prioritize-business-and-management-quality]]",
+      "source_note": "[[warren-buffett-munger-negotiating-tactics-acquisition-deal-making-analysis]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.653952956199646,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6563721299171448,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    }
+  ]
+}

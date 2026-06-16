@@ -1,0 +1,98 @@
+{
+  "question": "PSU government-controlled commodity refinery pricing power capital allocation cyclical business owner earnings FCF",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating a PSU (public sector undertaking) government-controlled commodity refinery, especially one in a cyclical business, Warren Buffett\u2019s and Charlie Munger\u2019s investing wisdom emphasizes several key principles:\n\n1. **Owner Earnings and Free Cash Flow (FCF):** The focus should be on the business\u2019s ability to generate sustainable owner earnings and free cash flow, rather than just reported accounting profits. Owner earnings represent the true cash available to owners after necessary capital expenditures, which is crucial for assessing the economic performance of cyclical and capital-intensive businesses like refineries[[focus-on-owner-earnings]][[focus-on-owner-earnings-not-accounting-profits]][[owner-earnings-focus]].\n\n2. **Owner-Oriented Analysis:** Investors should analyze the business as if they are long-term owners, paying attention to long-term earnings power and prudent capital allocation. This is especially important in government-controlled or cyclical sectors, where capital allocation decisions may be influenced by non-economic factors[[owner-oriented-analysis]][[owner-oriented-thinking-in-investment]].\n\n3. **Intrinsic Business Value:** Investment decisions should be based on the intrinsic value and earning power of the business, not on market prices or accounting figures. For cyclical businesses, this means looking through the cycle and focusing on normalized earning power rather than peak or trough profits[[focus-on-intrinsic-business-value]].\n\n4. **Capital Allocation:** The retention and reinvestment of earnings within the business is a key driver of compounding and long-term value creation. However, in government-controlled entities, capital allocation may not always be optimal, so this risk should be carefully considered[[retained-earnings-drive-compounding-and-value]].\n\n5. **Consistent Criteria Across Sectors:** The same investment criteria\u2014understanding the business, its economics, and its ability to generate owner earnings\u2014should be applied regardless of the sector, including commodity refineries[[apply-same-criteria-to-all-businesses]].\n\nIn summary, for a PSU commodity refinery, focus on sustainable owner earnings and free cash flow, prudent capital allocation, and intrinsic business value, while being mindful of the unique risks posed by government control and cyclicality[[focus-on-owner-earnings]][[focus-on-owner-earnings-not-accounting-profits]][[owner-oriented-analysis]][[focus-on-intrinsic-business-value]][[retained-earnings-drive-compounding-and-value]][[apply-same-criteria-to-all-businesses]].",
+  "sources": [
+    {
+      "slug": "retained-earnings-drive-compounding-and-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5413273572921753,
+      "citation": "[[retained-earnings-drive-compounding-and-value]]",
+      "source_note": "[[berkshire-letter-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5449035167694092,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5950125455856323,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5486343502998352,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-assets-not-total-control",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5507051348686218,
+      "citation": "[[focus-on-quality-assets-not-total-control]]",
+      "source_note": "[[berkshire-hathaway-to-buy-occidental-s-petrochemical-business-in-all-cash-deal-w]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-business-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[focus-on-intrinsic-business-value]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5542781352996826,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "apply-same-criteria-to-all-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5686896443367004,
+      "citation": "[[apply-same-criteria-to-all-businesses]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "portfolio-allocation-based-on-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5728773474693298,
+      "citation": "[[portfolio-allocation-based-on-opportunity]]",
+      "source_note": "[[buffett-partnership-letter-1957]]",
+      "resolves": true
+    }
+  ]
+}

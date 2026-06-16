@@ -1,0 +1,83 @@
+---
+note_type: entity
+entity_type: person
+display_name: "David Sokol"
+members: ["[[2003-berkshire-hathaway-annual-meeting-full-version]]", "[[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2004-berkshire-hathaway-annual-meeting-full-version]]", "[[2010-berkshire-hathaway-annual-meeting-full-version]]", "[[2010-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2011-berkshire-hathaway-annual-meeting-full-version]]", "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[berkshire-cnbc-meeting-2002]]", "[[berkshire-cnbc-meeting-2003]]", "[[berkshire-cnbc-meeting-2011]]", "[[berkshire-cnbc-meeting-2012]]", "[[berkshire-letter-1999]]", "[[berkshire-letter-2021]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2010-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]", "[[warren-buffett-charlie-rose-november-26-2012]]", "[[warren-buffett-i-support-obama-100-may-4-2012]]", "[[accounting-headlines-can-be-misleading]]", "[[allocate-capital-to-high-return-opportunities]]", "[[avoid-declining-businesses]]", "[[avoid-incentives-that-encourage-bad-business]]", "[[avoid-ipos-and-high-commission-offerings]]", "[[avoid-predicting-short-term-markets]]", "[[beware-risky-derivatives]]", "[[business-standards-should-exceed-legal-requirements]]", "[[capital-allocation-is-key]]", "[[capital-allocation-requires-patience-and-value-discipline]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[quality-vs-price-in-acquisitions]]", "[[checklists-are-no-substitute-for-thinking]]", "[[competitive-advantages-increase-value-over-time]]", "[[customize-management-to-industry-characteristics]]", "[[decline-legal-but-unethical-business]]", "[[discipline-over-volume-in-insurance]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[evaluate-investments-on-intrinsic-value-growth]]", "[[fairness-to-all-shareholder-classes]]", "[[focus-on-long-term-business-value]]", "[[focus-on-operating-earnings-not-short-term-market-fluctuations]]", "[[focus-on-operating-earnings-not-quarterly-results]]", "[[focus-on-owner-earnings]]", "[[focus-on-owner-earnings-over-book-value]]", "[[focus-on-productive-assets-over-speculation]]", "[[focus-on-relative-performance]]", "[[focus-on-underwriting-profit-not-growth]]", "[[honor-explicit-commitments-to-shareholders]]", "[[independent-decision-making]]", "[[intangible-assets-can-be-as-real-as-tangible-assets]]", "[[intrinsic-value-exceeds-book-value]]", "[[invest-in-businesses-with-durable-advantages-and-quality-management]]", "[[invest-within-your-understanding]]", "[[maintain-rationality-and-discipline]]", "[[margin-of-safety-over-mathematical-risk]]", "[[moats-drive-long-term-business-value]]", "[[own-businesses-with-pricing-power-and-low-capital-needs]]", "[[owner-alignment-and-long-term-orientation-drive-better-results]]", "[[owners-should-think-like-owners]]", "[[price-must-match-risk-otherwise-walk-away]]", "[[seek-enduring-competitive-advantages]]", "[[snowball-effect-compounding]]", "[[systematic-capital-allocation]]", "[[temperament-over-anger-in-decision-making]]", "[[shareholder-partnership-orientation]]", "[[value-of-insurance-float]]", "[[wait-for-fat-pitch-opportunities]]"]
+---
+
+# David Sokol
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2003-berkshire-hathaway-annual-meeting-full-version]]
+- [[2004-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2004-berkshire-hathaway-annual-meeting-full-version]]
+- [[2010-berkshire-hathaway-annual-meeting-full-version]]
+- [[2010-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2011-berkshire-hathaway-annual-meeting-full-version]]
+- [[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[berkshire-cnbc-meeting-2002]]
+- [[berkshire-cnbc-meeting-2003]]
+- [[berkshire-cnbc-meeting-2011]]
+- [[berkshire-cnbc-meeting-2012]]
+- [[berkshire-letter-1999]]
+- [[berkshire-letter-2021]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2010-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]
+- [[warren-buffett-charlie-rose-november-26-2012]]
+- [[warren-buffett-i-support-obama-100-may-4-2012]]
+
+## Principles distilled from these case-studies
+
+- [[accounting-headlines-can-be-misleading]]
+- [[allocate-capital-to-high-return-opportunities]]
+- [[avoid-declining-businesses]]
+- [[avoid-incentives-that-encourage-bad-business]]
+- [[avoid-ipos-and-high-commission-offerings]]
+- [[avoid-predicting-short-term-markets]]
+- [[beware-risky-derivatives]]
+- [[business-standards-should-exceed-legal-requirements]]
+- [[capital-allocation-is-key]]
+- [[capital-allocation-requires-patience-and-value-discipline]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[quality-vs-price-in-acquisitions]]
+- [[checklists-are-no-substitute-for-thinking]]
+- [[competitive-advantages-increase-value-over-time]]
+- [[customize-management-to-industry-characteristics]]
+- [[decline-legal-but-unethical-business]]
+- [[discipline-over-volume-in-insurance]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[evaluate-investments-on-intrinsic-value-growth]]
+- [[fairness-to-all-shareholder-classes]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-operating-earnings-not-short-term-market-fluctuations]]
+- [[focus-on-operating-earnings-not-quarterly-results]]
+- [[focus-on-owner-earnings]]
+- [[focus-on-owner-earnings-over-book-value]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[focus-on-relative-performance]]
+- [[focus-on-underwriting-profit-not-growth]]
+- [[honor-explicit-commitments-to-shareholders]]
+- [[independent-decision-making]]
+- [[intangible-assets-can-be-as-real-as-tangible-assets]]
+- [[intrinsic-value-exceeds-book-value]]
+- [[invest-in-businesses-with-durable-advantages-and-quality-management]]
+- [[invest-within-your-understanding]]
+- [[maintain-rationality-and-discipline]]
+- [[margin-of-safety-over-mathematical-risk]]
+- [[moats-drive-long-term-business-value]]
+- [[own-businesses-with-pricing-power-and-low-capital-needs]]
+- [[owner-alignment-and-long-term-orientation-drive-better-results]]
+- [[owners-should-think-like-owners]]
+- [[price-must-match-risk-otherwise-walk-away]]
+- [[seek-enduring-competitive-advantages]]
+- [[snowball-effect-compounding]]
+- [[systematic-capital-allocation]]
+- [[temperament-over-anger-in-decision-making]]
+- [[shareholder-partnership-orientation]]
+- [[value-of-insurance-float]]
+- [[wait-for-fat-pitch-opportunities]]

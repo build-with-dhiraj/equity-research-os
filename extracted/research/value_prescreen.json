@@ -1,0 +1,3649 @@
+{
+  "meta": {
+    "n_merged_unique": 177,
+    "n_screened_fetched": 110,
+    "n_fetch_fail": 9,
+    "fetch_fail_tickers": [
+      "EUREKAFORBE",
+      "ORCHPHARM",
+      "DISHMAN",
+      "BRANDCONC",
+      "SWPEL",
+      "ASALCOHOL",
+      "PACEDIGITEK",
+      "SWANENERGY",
+      "EAF"
+    ],
+    "excluded_counts": {
+      "dossier": 44,
+      "bad_ticker": 3,
+      "nonindian": 0,
+      "stale": 11
+    },
+    "excluded_detail": {
+      "dossier": [
+        "BLUEJET",
+        "SHILPAMED",
+        "UNICOMMERCE",
+        "SAMMAANCAP",
+        "AARTIDRUGS",
+        "TARSONS",
+        "IEX",
+        "NATCOPHARM",
+        "CARBORUNIV",
+        "SYNGENE",
+        "INTELLECT",
+        "NEULANDLAB",
+        "DIVISLAB",
+        "SAILIFE",
+        "AETHER",
+        "PPLPHARMA",
+        "SHIVALIK",
+        "HIKAL",
+        "SEQUENT",
+        "ANTHEM",
+        "NAVINFLUOR",
+        "JAGSNPHARM",
+        "AARTIPHARM",
+        "INTERARCH",
+        "AZAD",
+        "SANSERA",
+        "SOLARA",
+        "RELAXO",
+        "STYRENIX",
+        "JINDRILL",
+        "VENUSREM",
+        "NH",
+        "PFC",
+        "RECLTD",
+        "MEDIASSIST",
+        "TEGA",
+        "WENDT",
+        "IRIS",
+        "KRONOX",
+        "EDELWEISS",
+        "NH",
+        "PRAJIND",
+        "KRONOX",
+        "TECHNVI"
+      ],
+      "bad_ticker": [
+        "Meesho",
+        "Hindware / Somany Home Innovation (HSIL group)",
+        "Alufluoride Ltd"
+      ],
+      "nonindian": [],
+      "stale": [
+        "KOTAKBANK (2022-07-21)",
+        "LTIM (2022-04-03)",
+        "DHARMAJ (2024-10-11)",
+        "RAYMONDLSL (2024-10-22)",
+        "HDFCBANK (2024-09-05)",
+        "INOXWIND (2024-05-07)",
+        "DYCL (2024-05-02)",
+        "SUZLON (2024-03-21)",
+        "SOUTHBANK (2024-03-13)",
+        "SANGHVMOV (2024-02-22)",
+        "ASTERDM (2023-12-05)"
+      ]
+    },
+    "cheapness_formula": "pct_below_52w_high*1.0 + (1-position_in_range)*0.6 + pe_bonus(<10:0.30,<15:0.22,<20:0.15,<25:0.05,neg/NA:0.10)"
+  },
+  "cheapest_ranked": [
+    {
+      "ticker": "VEDL",
+      "company": "Vedanta Ltd",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Six-way demerger into pure-play verticals as a sum-of-the-parts value-unlock (stale, Jan-2025; likely played out).",
+      "latest_post_date": "2025-01-28",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "VEDL.NS",
+      "price": 309.65,
+      "high_52w": 795.0,
+      "low_52w": 268.7,
+      "pe_ttm": 6.34,
+      "pb": 1.76,
+      "eps_ttm": 48.85,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.6105,
+      "position_in_range": 0.0778,
+      "cheapness": 1.4638
+    },
+    {
+      "ticker": "CHEMPLASTS",
+      "company": "Chemplast Sanmar",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Specialty-PVC/custom-manufacturing chemistry; cyclical 'Santaap mein Sukh' contrarian (~2 posts, may be stale).",
+      "latest_post_date": "2025-02-10",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "CHEMPLASTS.NS",
+      "price": 202.94,
+      "high_52w": 477.75,
+      "low_52w": 193.11,
+      "pe_ttm": null,
+      "pb": 1.83,
+      "eps_ttm": -17.7,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.5752,
+      "position_in_range": 0.0345,
+      "cheapness": 1.2545
+    },
+    {
+      "ticker": "NEWGEN",
+      "company": "Newgen Software Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Low-code BPM/ECM product IP with R&D-driven asymmetry; don't be fooled by quarterly randomness (~3 posts).",
+      "latest_post_date": "2026-02-02",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "NEWGEN.NS",
+      "price": 464.25,
+      "high_52w": 1267.8,
+      "low_52w": 401.05,
+      "pe_ttm": 21.15,
+      "pb": 4.32,
+      "eps_ttm": 21.95,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.6338,
+      "position_in_range": 0.0729,
+      "cheapness": 1.2401
+    },
+    {
+      "ticker": "DAMCAPITAL",
+      "company": "DAM Capital Advisors",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Capital-light merchant-bank/ECM franchise 'what was always there is now being seen'.",
+      "latest_post_date": "2026-04-10",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "DAMCAPITAL.NS",
+      "price": 147.29,
+      "high_52w": 287.4,
+      "low_52w": 119.22,
+      "pe_ttm": 14.32,
+      "pb": 3.14,
+      "eps_ttm": 10.28,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4875,
+      "position_in_range": 0.1669,
+      "cheapness": 1.2074
+    },
+    {
+      "ticker": "CSBBANK",
+      "company": "CSB Bank",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Mannsher Gill"
+      ],
+      "paywalled": false,
+      "thesis": "Century-old Kerala bank quietly modernizing; gold-loan + retail-franchise inflection.",
+      "latest_post_date": "2026-03-28",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "CSBBANK.NS",
+      "price": 366.35,
+      "high_52w": 574.4,
+      "low_52w": 324.8,
+      "pe_ttm": 9.81,
+      "pb": 1.27,
+      "eps_ttm": 37.36,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3622,
+      "position_in_range": 0.1665,
+      "cheapness": 1.1623
+    },
+    {
+      "ticker": "CAPACITE",
+      "company": "Capacite Infraprojects",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Mukul Agrawal add: specialist high-rise EPC contractor (not developer) compounding 18-20% with a public-sector-backed order book.",
+      "latest_post_date": "2026-05-01",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "CAPACITE.NS",
+      "price": 220.96,
+      "high_52w": 350.45,
+      "low_52w": 180.0,
+      "pe_ttm": 9.76,
+      "pb": 0.98,
+      "eps_ttm": 22.64,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3695,
+      "position_in_range": 0.2403,
+      "cheapness": 1.1253
+    },
+    {
+      "ticker": "COHANCE",
+      "company": "Cohance Lifesciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Merged Suven-led ADC/specialty-API CDMO; skin-in-the-game quality compounder (~2 posts).",
+      "latest_post_date": "2026-04-04",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "COHANCE.NS",
+      "price": 426.95,
+      "high_52w": 1121.15,
+      "low_52w": 266.7,
+      "pe_ttm": 91.25,
+      "pb": 4.05,
+      "eps_ttm": 4.68,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.6192,
+      "position_in_range": 0.1875,
+      "cheapness": 1.1067
+    },
+    {
+      "ticker": "PENIND",
+      "company": "Pennar Industries",
+      "conviction": "medium",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "paywalled": false,
+      "thesis": "Diversified engineering conglomerate where multi-segment complexity is the moat, not the discount; mispriced by conglomerate-discount lens.",
+      "latest_post_date": "2026-03-27",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PENIND.NS",
+      "price": 155.06,
+      "high_52w": 279.9,
+      "low_52w": 129.1,
+      "pe_ttm": 15.07,
+      "pb": 1.8,
+      "eps_ttm": 10.29,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.446,
+      "position_in_range": 0.1721,
+      "cheapness": 1.0927
+    },
+    {
+      "ticker": "SAMHI",
+      "company": "SAMHI Hotels",
+      "conviction": "flagged",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Contrarian/cautious take \u2014 author is explicitly NOT bullish while the street is; a 'why am I not' deep-dive, not a buy.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "SAMHI.NS",
+      "price": 163.49,
+      "high_52w": 254.5,
+      "low_52w": 127.0,
+      "pe_ttm": 7.96,
+      "pb": 1.59,
+      "eps_ttm": 20.55,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3576,
+      "position_in_range": 0.2862,
+      "cheapness": 1.0859
+    },
+    {
+      "ticker": "JPASSOCIAT",
+      "company": "Jaiprakash Associates",
+      "conviction": "flagged",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Special-situation / insolvency-resolution drama on the heavily-indebted Jaypee group \u2014 analytical and skeptical, not a clean buy.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "JPASSOCIAT.NS",
+      "price": 2.42,
+      "high_52w": 4.23,
+      "low_52w": 2.28,
+      "pe_ttm": null,
+      "pb": null,
+      "eps_ttm": -4.79,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4279,
+      "position_in_range": 0.0718,
+      "cheapness": 1.0848
+    },
+    {
+      "ticker": "MTNL",
+      "company": "MTNL",
+      "conviction": "flagged",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "'The company that forgot to die' \u2014 PSU-telecom special-situation on land monetisation / govt backing, not a quality pitch.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "MTNL.NS",
+      "price": 30.84,
+      "high_52w": 58.2,
+      "low_52w": 21.26,
+      "pe_ttm": null,
+      "pb": null,
+      "eps_ttm": -49.32,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4701,
+      "position_in_range": 0.2593,
+      "cheapness": 1.0145
+    },
+    {
+      "ticker": "PINELABS",
+      "company": "Pine Labs",
+      "conviction": "medium",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "paywalled": false,
+      "thesis": "Payments terminal at every retailer is the 'door' to a higher-margin merchant platform; device counters mislead analysts (post-2026-IPO listing).",
+      "latest_post_date": "2026-04-18",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PINELABS.NS",
+      "price": 150.57,
+      "high_52w": 284.0,
+      "low_52w": 134.73,
+      "pe_ttm": 222.73,
+      "pb": 2.93,
+      "eps_ttm": 0.68,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4698,
+      "position_in_range": 0.1061,
+      "cheapness": 1.0062
+    },
+    {
+      "ticker": "HERITGFOOD",
+      "company": "Heritage Foods",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Sunil Singhania (Abakkus) pick: 30-yr South-Indian dairy (400+ products, 3 lakh farmers) trading at a cyclical bottom.",
+      "latest_post_date": "2026-05-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "HERITGFOOD.NS",
+      "price": 320.0,
+      "high_52w": 540.0,
+      "low_52w": 292.55,
+      "pe_ttm": 21.63,
+      "pb": 2.68,
+      "eps_ttm": 14.79,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4074,
+      "position_in_range": 0.1109,
+      "cheapness": 0.9908
+    },
+    {
+      "ticker": "KSCL",
+      "company": "Kaveri Seed Company",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Coat-tailing Kenneth Andrade: cheap, cash-rich seed company doing large buybacks (stale, Mar-2025).",
+      "latest_post_date": "2025-03-27",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KSCL.NS",
+      "price": 878.85,
+      "high_52w": 1420.0,
+      "low_52w": 705.1,
+      "pe_ttm": 15.16,
+      "pb": 2.56,
+      "eps_ttm": 57.96,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3811,
+      "position_in_range": 0.243,
+      "cheapness": 0.9853
+    },
+    {
+      "ticker": "AGI",
+      "company": "AGI Greenpac",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": false,
+      "thesis": "Container-glass leader; competitive-exit-driven margin expansion and pricing power.",
+      "latest_post_date": "2026-04-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "AGI.NS",
+      "price": 645.75,
+      "high_52w": 1009.0,
+      "low_52w": 465.0,
+      "pe_ttm": 11.22,
+      "pb": 1.74,
+      "eps_ttm": 57.54,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.36,
+      "position_in_range": 0.3323,
+      "cheapness": 0.9807
+    },
+    {
+      "ticker": "RAYMONDREL",
+      "company": "Raymond Realty",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Newly-demerged Mumbai-focused real-estate developer; value 'beyond the demerger'.",
+      "latest_post_date": "2026-05-01",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "RAYMONDREL.NS",
+      "price": 593.4,
+      "high_52w": 1050.0,
+      "low_52w": 349.0,
+      "pe_ttm": 16.93,
+      "pb": 2.52,
+      "eps_ttm": 35.06,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4349,
+      "position_in_range": 0.3486,
+      "cheapness": 0.9757
+    },
+    {
+      "ticker": "TATAELXSI",
+      "company": "Tata Elxsi",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Design/ER&D services comparative thought-experiment vs Persistent \u2014 not a hard buy.",
+      "latest_post_date": "2025-10-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "TATAELXSI.NS",
+      "price": 4064.9,
+      "high_52w": 6647.0,
+      "low_52w": 3945.0,
+      "pe_ttm": 39.2,
+      "pb": 8.33,
+      "eps_ttm": 103.7,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3885,
+      "position_in_range": 0.0444,
+      "cheapness": 0.9618
+    },
+    {
+      "ticker": "VIPIND",
+      "company": "VIP Industries",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Multiples PE (Renuka Ramnath) took control from Piramals at Rs388; stock ~21% below \u2014 new-promoter luggage turnaround.",
+      "latest_post_date": "2026-05-17",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "VIPIND.NS",
+      "price": 314.95,
+      "high_52w": 492.3,
+      "low_52w": 278.25,
+      "pe_ttm": null,
+      "pb": 15.45,
+      "eps_ttm": -23.79,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3602,
+      "position_in_range": 0.1715,
+      "cheapness": 0.9574
+    },
+    {
+      "ticker": "LEMONTREE",
+      "company": "Lemon Tree Hotels",
+      "conviction": "medium",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "paywalled": false,
+      "thesis": "Contrarian counter-positioning bet (heavy assets, Fleur demerger) creating a moat incumbents are structurally paralyzed to copy.",
+      "latest_post_date": "2026-01-16",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "LEMONTREE.NS",
+      "price": 107.23,
+      "high_52w": 180.68,
+      "low_52w": 99.61,
+      "pe_ttm": 37.39,
+      "pb": 4.08,
+      "eps_ttm": 2.87,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4065,
+      "position_in_range": 0.094,
+      "cheapness": 0.9501
+    },
+    {
+      "ticker": "GALAXYSURF",
+      "company": "Galaxy Surfactants",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "~Rs5,000 Cr specialty-chem maker of 200+ surfactants embedded in global FMCG (shampoo/face wash) supply chains; the invisible backend.",
+      "latest_post_date": "2026-04-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "GALAXYSURF.NS",
+      "price": 1704.1,
+      "high_52w": 2750.1,
+      "low_52w": 1510.0,
+      "pe_ttm": 23.31,
+      "pb": 2.27,
+      "eps_ttm": 73.1,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3803,
+      "position_in_range": 0.1565,
+      "cheapness": 0.9364
+    },
+    {
+      "ticker": "ITCHOTELS",
+      "company": "ITC Hotels",
+      "conviction": "medium",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "paywalled": false,
+      "thesis": "Special-situation/demerger play on the carved-out ITC Hotels (index/passive exit pressure). Stale (Jan-2025), likely played out.",
+      "latest_post_date": "2025-01-04",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ITCHOTELS.NS",
+      "price": 154.05,
+      "high_52w": 261.62,
+      "low_52w": 137.3,
+      "pe_ttm": 34.1,
+      "pb": 2.74,
+      "eps_ttm": 4.52,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4112,
+      "position_in_range": 0.1347,
+      "cheapness": 0.9303
+    },
+    {
+      "ticker": "TRIGYN",
+      "company": "Trigyn Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "paywalled": false,
+      "thesis": "Deep-value IT name: market cap below net cash + receivables, seven straight profitable years, zero debt, yet ignored by institutions.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "TRIGYN.NS",
+      "price": 54.39,
+      "high_52w": 102.4,
+      "low_52w": 37.55,
+      "pe_ttm": 84.28,
+      "pb": 0.21,
+      "eps_ttm": 0.65,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4688,
+      "position_in_range": 0.2597,
+      "cheapness": 0.913
+    },
+    {
+      "ticker": "LICI",
+      "company": "Life Insurance Corporation of India (LIC)",
+      "conviction": "flagged",
+      "writers": [
+        "Mannsher Gill"
+      ],
+      "paywalled": false,
+      "thesis": "Story-driven look at LIC's evolution from mission-led monopoly to listed insurer; narrative/setup piece rather than a hard buy call.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "LICI.NS",
+      "price": 399.35,
+      "high_52w": 490.0,
+      "low_52w": 360.75,
+      "pe_ttm": 7.61,
+      "pb": 2.86,
+      "eps_ttm": 52.48,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.185,
+      "position_in_range": 0.2986,
+      "cheapness": 0.9058
+    },
+    {
+      "ticker": "PROSTARM",
+      "company": "Prostarm Info Systems",
+      "conviction": "flagged",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Soft 'quiet wave' mention riding the BESS / energy-storage theme \u2014 concept post, not a full pitch.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "PROSTARM.NS",
+      "price": 141.6,
+      "high_52w": 253.49,
+      "low_52w": 108.0,
+      "pe_ttm": 25.3,
+      "pb": 2.91,
+      "eps_ttm": 5.6,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4414,
+      "position_in_range": 0.2309,
+      "cheapness": 0.9028
+    },
+    {
+      "ticker": "ROSSARI",
+      "company": "Rossari Biotech",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Specialty-chemicals (textile/home-care/animal-nutrition) with customer exit-barriers and pricing power.",
+      "latest_post_date": "2025-11-26",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ROSSARI.NS",
+      "price": 503.95,
+      "high_52w": 766.0,
+      "low_52w": 375.0,
+      "pe_ttm": 19.02,
+      "pb": 2.09,
+      "eps_ttm": 26.5,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3421,
+      "position_in_range": 0.3298,
+      "cheapness": 0.8942
+    },
+    {
+      "ticker": "RHIM",
+      "company": "RHI Magnesita India",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Refractories (heat-proof bricks/flow-control) supplier whose product is <1% of customer budget but failure shuts the factory; flipped to net cash, 30% CAGR for six years.",
+      "latest_post_date": "2026-04-28",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "RHIM.NS",
+      "price": 367.8,
+      "high_52w": 537.7,
+      "low_52w": 323.05,
+      "pe_ttm": null,
+      "pb": 2.13,
+      "eps_ttm": -18.54,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.316,
+      "position_in_range": 0.2085,
+      "cheapness": 0.8909
+    },
+    {
+      "ticker": "RBZJEWEL",
+      "company": "RBZ Jewellers (best-guess, name withheld by author)",
+      "conviction": "unclear",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Two-segment jewellery retailer \u2014 stable high-cash-margin core funding a calibrated high-ROI store-expansion engine \u2014 at ~6x FY28 EPS; re-rate to 20x implies >3x. Author did NOT name it; commenters guess RBZ Jewellers (UNCONFIRMED).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "RBZJEWEL.NS",
+      "price": 134.51,
+      "high_52w": 179.0,
+      "low_52w": 100.0,
+      "pe_ttm": 9.82,
+      "pb": 1.79,
+      "eps_ttm": 13.7,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2485,
+      "position_in_range": 0.4368,
+      "cheapness": 0.8864
+    },
+    {
+      "ticker": "PIIND",
+      "company": "PI Industries",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Agrochem CSM leader studied as a fragility/mastery case \u2014 cautionary more than a clean buy.",
+      "latest_post_date": "2026-01-14",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PIIND.NS",
+      "price": 2841.7,
+      "high_52w": 4330.0,
+      "low_52w": 2657.2,
+      "pe_ttm": 32.64,
+      "pb": 3.84,
+      "eps_ttm": 87.06,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3437,
+      "position_in_range": 0.1103,
+      "cheapness": 0.8775
+    },
+    {
+      "ticker": "KPIGREEN",
+      "company": "KPI Green Energy",
+      "conviction": "flagged",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "BEARISH/forensic teardown \u2014 cash-flow gaps, heavy capital dependence, governance signals under a 300x return. A cautionary short-thesis, NOT a buy.",
+      "latest_post_date": "2026-02-27",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KPIGREEN.NS",
+      "price": 401.4,
+      "high_52w": 563.0,
+      "low_52w": 335.65,
+      "pe_ttm": 16.14,
+      "pb": 2.42,
+      "eps_ttm": 24.87,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.287,
+      "position_in_range": 0.2892,
+      "cheapness": 0.8635
+    },
+    {
+      "ticker": "PARAGMILK",
+      "company": "Parag Milk Foods",
+      "conviction": "medium",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "paywalled": false,
+      "thesis": "Asia's largest private cheese plant turns waste whey into high-margin whey protein; disliked dairy stock as value-added play.",
+      "latest_post_date": "2026-03-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PARAGMILK.NS",
+      "price": 233.5,
+      "high_52w": 376.95,
+      "low_52w": 177.84,
+      "pe_ttm": 21.87,
+      "pb": 2.35,
+      "eps_ttm": 10.67,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3806,
+      "position_in_range": 0.2795,
+      "cheapness": 0.8628
+    },
+    {
+      "ticker": "SUNDARMFIN",
+      "company": "Sundaram Finance",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "High-quality conservative vehicle-finance NBFC; fractal-pattern through-cycle compounding.",
+      "latest_post_date": "2025-08-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SUNDARMFIN.NS",
+      "price": 4159.0,
+      "high_52w": 5642.0,
+      "low_52w": 4000.0,
+      "pe_ttm": 21.58,
+      "pb": 3.08,
+      "eps_ttm": 192.69,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2629,
+      "position_in_range": 0.0968,
+      "cheapness": 0.8548
+    },
+    {
+      "ticker": "MAXIND",
+      "company": "Max India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Senior-care + health-allied holding 'building a lighthouse before the ships arrive'; long-runway optionality (freshest, 2026-06-12).",
+      "latest_post_date": "2026-06-12",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "MAXIND.NS",
+      "price": 158.44,
+      "high_52w": 241.57,
+      "low_52w": 120.0,
+      "pe_ttm": null,
+      "pb": 2.04,
+      "eps_ttm": -23.17,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3441,
+      "position_in_range": 0.3162,
+      "cheapness": 0.8544
+    },
+    {
+      "ticker": "HLEGLAS",
+      "company": "HLE Glascoat",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "41-yr pharma/process engineering (glass-lined + filtration/heat-transfer, Kinam acquisition) underpinning Indian pharma after a brutal valuation reset.",
+      "latest_post_date": "2026-05-14",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "HLEGLAS.NS",
+      "price": 381.4,
+      "high_52w": 661.95,
+      "low_52w": 250.0,
+      "pe_ttm": 55.46,
+      "pb": 4.28,
+      "eps_ttm": 6.88,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.4238,
+      "position_in_range": 0.319,
+      "cheapness": 0.8324
+    },
+    {
+      "ticker": "KRBL",
+      "company": "KRBL Ltd",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Basmati-rice market leader (India Gate) re-rating thesis after a weak patch.",
+      "latest_post_date": "2025-08-10",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KRBL.NS",
+      "price": 366.8,
+      "high_52w": 495.0,
+      "low_52w": 274.65,
+      "pe_ttm": 12.96,
+      "pb": 1.45,
+      "eps_ttm": 28.31,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.259,
+      "position_in_range": 0.4182,
+      "cheapness": 0.8281
+    },
+    {
+      "ticker": "SAGILITY",
+      "company": "Sagility India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "US healthcare-payer BPM outsourcing; AI-augmented scale opportunity (~2 posts, paired with IKS).",
+      "latest_post_date": "2025-10-29",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SAGILITY.NS",
+      "price": 40.47,
+      "high_52w": 57.89,
+      "low_52w": 35.83,
+      "pe_ttm": 22.12,
+      "pb": 1.96,
+      "eps_ttm": 1.83,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3009,
+      "position_in_range": 0.2103,
+      "cheapness": 0.8247
+    },
+    {
+      "ticker": "DODLA",
+      "company": "Dodla Dairy",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Overlooked South-Indian dairy small-cap quietly outcompeting peers; best hidden compounder deep-dive.",
+      "latest_post_date": "2026-04-13",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "DODLA.NS",
+      "price": 1084.8,
+      "high_52w": 1525.0,
+      "low_52w": 964.1,
+      "pe_ttm": 24.3,
+      "pb": 3.91,
+      "eps_ttm": 44.64,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2887,
+      "position_in_range": 0.2152,
+      "cheapness": 0.8095
+    },
+    {
+      "ticker": "LANDMARK",
+      "company": "Landmark Cars",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Premium auto-dealership chasing 'escape velocity' (after-sales annuity) in an unforgiving industry.",
+      "latest_post_date": "2026-02-27",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "LANDMARK.NS",
+      "price": 422.95,
+      "high_52w": 662.8,
+      "low_52w": 339.5,
+      "pe_ttm": 47.0,
+      "pb": 3.0,
+      "eps_ttm": 9.0,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3619,
+      "position_in_range": 0.2581,
+      "cheapness": 0.807
+    },
+    {
+      "ticker": "PVRINOX",
+      "company": "PVR INOX",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Contrarian value buy of India's largest multiplex operator: cyclical content weakness + OTT-disruption fears depress valuation; latent screen-addition and recovery optionality for patient investors.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "PVRINOX.NS",
+      "price": 943.5,
+      "high_52w": 1249.7,
+      "low_52w": 907.4,
+      "pe_ttm": 89.61,
+      "pb": 1.26,
+      "eps_ttm": 10.53,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.245,
+      "position_in_range": 0.1055,
+      "cheapness": 0.7817
+    },
+    {
+      "ticker": "VIMTALABS",
+      "company": "Vimta Labs",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Testing/CRO lab whose certification gates what pharma/food can sell; ~80-90% repeat business, scaling toward Rs1,000 Cr.",
+      "latest_post_date": "2026-03-23",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "VIMTALABS.NS",
+      "price": 554.85,
+      "high_52w": 902.65,
+      "low_52w": 376.05,
+      "pe_ttm": 32.06,
+      "pb": 5.44,
+      "eps_ttm": 17.31,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3853,
+      "position_in_range": 0.3395,
+      "cheapness": 0.7816
+    },
+    {
+      "ticker": "CONCORDBIO",
+      "company": "Concord Biotech",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Fermentation-based API (immunosuppressants/oncology) leader expanding into CDMO.",
+      "latest_post_date": "2025-08-06",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "CONCORDBIO.NS",
+      "price": 1353.8,
+      "high_52w": 2146.0,
+      "low_52w": 987.0,
+      "pe_ttm": 54.57,
+      "pb": 7.03,
+      "eps_ttm": 24.81,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3692,
+      "position_in_range": 0.3165,
+      "cheapness": 0.7793
+    },
+    {
+      "ticker": "CHAMBLFERT",
+      "company": "Chambal Fertilisers & Chemicals",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Cash-generative urea + crop-nutrition; cheap-optionality valuation via Talebian heuristics (a trade that 'played out').",
+      "latest_post_date": "2026-03-11",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "CHAMBLFERT.NS",
+      "price": 470.2,
+      "high_52w": 580.7,
+      "low_52w": 399.75,
+      "pe_ttm": 13.13,
+      "pb": 1.81,
+      "eps_ttm": 35.82,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1903,
+      "position_in_range": 0.3893,
+      "cheapness": 0.7767
+    },
+    {
+      "ticker": "ZOTA",
+      "company": "Zota Healthcare (Davaindia)",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Disrupting branded pharma via Davaindia generic-retail model \u2014 WHO-GMP private-label generics 50-60% cheaper than branded; retail roll-out optionality on the base pharma business.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "ZOTA.NS",
+      "price": 1225.2,
+      "high_52w": 1740.0,
+      "low_52w": 917.2,
+      "pe_ttm": null,
+      "pb": 5.34,
+      "eps_ttm": -23.37,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2959,
+      "position_in_range": 0.3743,
+      "cheapness": 0.7713
+    },
+    {
+      "ticker": "PERSISTENT",
+      "company": "Persistent Systems",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Mid-cap IT-services growth comparative vs Tata Elxsi; thought-experiment on durable compounding.",
+      "latest_post_date": "2025-10-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PERSISTENT.NS",
+      "price": 4811.0,
+      "high_52w": 6599.0,
+      "low_52w": 4449.1,
+      "pe_ttm": 42.0,
+      "pb": 9.59,
+      "eps_ttm": 114.54,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.271,
+      "position_in_range": 0.1683,
+      "cheapness": 0.77
+    },
+    {
+      "ticker": "SBFC",
+      "company": "SBFC Finance",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Secured-MSME / 'missing middle-class' lender with a granular book and structural credit-penetration runway.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "SBFC.NS",
+      "price": 90.59,
+      "high_52w": 123.0,
+      "low_52w": 79.6,
+      "pe_ttm": 22.99,
+      "pb": 2.69,
+      "eps_ttm": 3.94,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2635,
+      "position_in_range": 0.2532,
+      "cheapness": 0.7616
+    },
+    {
+      "ticker": "HARIOMPIPE",
+      "company": "Hari Om Pipes Industries",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Small-cap steel-pipe play where Malabar Investments raised stake 5.62%->9.17%; smart-money accumulation ahead of capacity/capital raises.",
+      "latest_post_date": "2026-02-24",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "HARIOMPIPE.NS",
+      "price": 408.2,
+      "high_52w": 572.2,
+      "low_52w": 268.05,
+      "pe_ttm": 16.7,
+      "pb": 1.95,
+      "eps_ttm": 24.45,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2866,
+      "position_in_range": 0.4608,
+      "cheapness": 0.7601
+    },
+    {
+      "ticker": "FDC",
+      "company": "FDC",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": false,
+      "thesis": "Cash-rich branded-formulation OTC play; debate on whether stagnation is terminal vs fixable 'turkey' problem (~4 posts).",
+      "latest_post_date": "2025-11-06",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "FDC.NS",
+      "price": 387.85,
+      "high_52w": 527.8,
+      "low_52w": 312.95,
+      "pe_ttm": 22.44,
+      "pb": 2.54,
+      "eps_ttm": 17.29,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2652,
+      "position_in_range": 0.3486,
+      "cheapness": 0.706
+    },
+    {
+      "ticker": "PDSL",
+      "company": "PDS Limited",
+      "conviction": "medium",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "paywalled": false,
+      "thesis": "Asset-light, entrepreneur-led global apparel sourcing platform; invisible power broker between brands and factories.",
+      "latest_post_date": "2025-04-24",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PDSL.NS",
+      "price": 305.8,
+      "high_52w": 433.9,
+      "low_52w": 246.05,
+      "pe_ttm": 34.07,
+      "pb": 2.33,
+      "eps_ttm": 8.98,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2952,
+      "position_in_range": 0.3181,
+      "cheapness": 0.7044
+    },
+    {
+      "ticker": "JUBLINGREA",
+      "company": "Jubilant Ingrevia",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Specialty-chem + nutrition + life-sciences-chem; ambidextrous growth with smart price-war strategy (~5 posts).",
+      "latest_post_date": "2026-02-05",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "JUBLINGREA.NS",
+      "price": 623.4,
+      "high_52w": 851.8,
+      "low_52w": 537.3,
+      "pe_ttm": 34.8,
+      "pb": 3.15,
+      "eps_ttm": 17.91,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2681,
+      "position_in_range": 0.2738,
+      "cheapness": 0.7039
+    },
+    {
+      "ticker": "ONESOURCE",
+      "company": "OneSource Specialty Pharma",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Demerged injectables/drug-delivery (GLP-1 devices) CDMO; 'icing' optionality on a Gland-linked cake.",
+      "latest_post_date": "2026-01-28",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ONESOURCE.NS",
+      "price": 1612.5,
+      "high_52w": 2248.0,
+      "low_52w": 1057.0,
+      "pe_ttm": null,
+      "pb": 3.17,
+      "eps_ttm": -6.44,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2827,
+      "position_in_range": 0.4664,
+      "cheapness": 0.7028
+    },
+    {
+      "ticker": "KIRLOSBROS",
+      "company": "Kirloskar Brothers",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Pump maker positioned as a challenger to KSB in India's nuclear power capex cycle.",
+      "latest_post_date": "2026-04-12",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KIRLOSBROS.NS",
+      "price": 1729.4,
+      "high_52w": 2475.0,
+      "low_52w": 1335.0,
+      "pe_ttm": 31.24,
+      "pb": 5.55,
+      "eps_ttm": 55.36,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3013,
+      "position_in_range": 0.346,
+      "cheapness": 0.6937
+    },
+    {
+      "ticker": "ARVINDFASN",
+      "company": "Arvind Fashions",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Sunil Singhania pick: asset-light play on India's premiumization via Tommy Hilfiger/Calvin Klein/Arrow/US Polo, despite GST-hike headwind.",
+      "latest_post_date": "2026-05-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ARVINDFASN.NS",
+      "price": 450.2,
+      "high_52w": 579.0,
+      "low_52w": 366.2,
+      "pe_ttm": null,
+      "pb": 5.18,
+      "eps_ttm": -0.6,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2225,
+      "position_in_range": 0.3947,
+      "cheapness": 0.6856
+    },
+    {
+      "ticker": "INOXGREEN",
+      "company": "Inox Green Energy Services",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "India's only listed pure-play wind O&M provider; reverse demerger keeps the recurring-revenue gem and spins out heavy machinery (special situation).",
+      "latest_post_date": "2026-05-24",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "INOXGREEN.NS",
+      "price": 189.9,
+      "high_52w": 279.0,
+      "low_52w": 132.58,
+      "pe_ttm": 74.45,
+      "pb": 4.45,
+      "eps_ttm": 2.55,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.3194,
+      "position_in_range": 0.3915,
+      "cheapness": 0.6845
+    },
+    {
+      "ticker": "RBA",
+      "company": "Restaurant Brands Asia (Burger King India)",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Burger King India turnaround framed alongside successful new-promoter/control-change re-ratings (event-driven, finite half-life).",
+      "latest_post_date": "2026-04-19",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "RBA.NS",
+      "price": 68.85,
+      "high_52w": 87.65,
+      "low_52w": 57.15,
+      "pe_ttm": null,
+      "pb": 7.11,
+      "eps_ttm": -2.6,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2145,
+      "position_in_range": 0.3836,
+      "cheapness": 0.6843
+    },
+    {
+      "ticker": "VEEFIN",
+      "company": "Veefin Solutions",
+      "conviction": "medium",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "paywalled": false,
+      "thesis": "Supply-chain-finance SaaS 'jockey' building physical on-ground distribution plus a financial clean-up to prime for scale.",
+      "latest_post_date": "2026-01-27",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "VEEFIN.BO",
+      "price": 306.05,
+      "high_52w": 429.2,
+      "low_52w": 211.05,
+      "pe_ttm": 22.86,
+      "pb": 1.08,
+      "eps_ttm": 13.39,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2869,
+      "position_in_range": 0.4355,
+      "cheapness": 0.6756
+    },
+    {
+      "ticker": "PAYTM",
+      "company": "Paytm (One97 Communications)",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Payments + lending-distribution turnaround study \u2014 analytical, cautious framing.",
+      "latest_post_date": "2026-05-15",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "PAYTM.NS",
+      "price": 1073.9,
+      "high_52w": 1381.8,
+      "low_52w": 857.15,
+      "pe_ttm": null,
+      "pb": 4.29,
+      "eps_ttm": -0.13,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2228,
+      "position_in_range": 0.4131,
+      "cheapness": 0.6749
+    },
+    {
+      "ticker": "SHRIRAMPPS",
+      "company": "Shriram Properties",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "South-India mid-income real-estate developer; 'Say-Do-Trust-Time' execution-trust thesis.",
+      "latest_post_date": "2026-04-17",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "SHRIRAMPPS.NS",
+      "price": 85.97,
+      "high_52w": 105.58,
+      "low_52w": 60.57,
+      "pe_ttm": 14.55,
+      "pb": 1.0,
+      "eps_ttm": 5.91,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1857,
+      "position_in_range": 0.5643,
+      "cheapness": 0.6671
+    },
+    {
+      "ticker": "WINDLAS",
+      "company": "Windlas Biotech",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "CDMO/CMO formulations + trade-generics + complex products; clear-thinking quality small-cap (~3 posts).",
+      "latest_post_date": "2025-12-18",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "WINDLAS.NS",
+      "price": 824.3,
+      "high_52w": 1097.9,
+      "low_52w": 697.4,
+      "pe_ttm": 25.6,
+      "pb": 2.93,
+      "eps_ttm": 32.2,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2492,
+      "position_in_range": 0.3169,
+      "cheapness": 0.6591
+    },
+    {
+      "ticker": "RPGLIFE",
+      "company": "RPG Life Sciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": false,
+      "thesis": "Niche branded-formulations + API RPG-group pharma; slow-thinking, fast-compounding quality small-cap.",
+      "latest_post_date": "2026-01-30",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "RPGLIFE.NS",
+      "price": 2216.7,
+      "high_52w": 2725.0,
+      "low_52w": 1733.0,
+      "pe_ttm": 18.74,
+      "pb": 6.06,
+      "eps_ttm": 118.31,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1865,
+      "position_in_range": 0.4876,
+      "cheapness": 0.644
+    },
+    {
+      "ticker": "MAHLOG",
+      "company": "Mahindra Logistics",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "3PL/logistics turnaround under parent-capital discipline; operating-leverage recovery play.",
+      "latest_post_date": "2026-01-15",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "MAHLOG.NS",
+      "price": 337.7,
+      "high_52w": 450.0,
+      "low_52w": 275.05,
+      "pe_ttm": 568.89,
+      "pb": 2.79,
+      "eps_ttm": 0.59,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2496,
+      "position_in_range": 0.3581,
+      "cheapness": 0.6347
+    },
+    {
+      "ticker": "COALINDIA",
+      "company": "Coal India",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Coat-tailing PPFAS: high-dividend, cheap-cashflow value thesis (most-reacted post; stale, Feb-2025).",
+      "latest_post_date": "2025-02-21",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "COALINDIA.NS",
+      "price": 443.5,
+      "high_52w": 491.25,
+      "low_52w": 368.65,
+      "pe_ttm": 7.49,
+      "pb": 2.26,
+      "eps_ttm": 59.21,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0972,
+      "position_in_range": 0.6105,
+      "cheapness": 0.6309
+    },
+    {
+      "ticker": "ASTEC",
+      "company": "Astec LifeSciences",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": false,
+      "thesis": "Godrej-owned agrochem-active-ingredient + CDMO; cyclical-recovery watch note.",
+      "latest_post_date": "2025-12-30",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ASTEC.NS",
+      "price": 769.6,
+      "high_52w": 998.4,
+      "low_52w": 513.4,
+      "pe_ttm": null,
+      "pb": 4.39,
+      "eps_ttm": -32.57,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2292,
+      "position_in_range": 0.5282,
+      "cheapness": 0.6122
+    },
+    {
+      "ticker": "NOCIL",
+      "company": "NOCIL",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Net-cash rubber-chemicals leader with ready capacity; 'x is not f(x)' cyclical-upturn optionality.",
+      "latest_post_date": "2026-03-16",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "NOCIL.NS",
+      "price": 161.55,
+      "high_52w": 208.02,
+      "low_52w": 125.31,
+      "pe_ttm": 41.96,
+      "pb": 1.52,
+      "eps_ttm": 3.85,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.2234,
+      "position_in_range": 0.4382,
+      "cheapness": 0.5605
+    },
+    {
+      "ticker": "TRIVENI",
+      "company": "Triveni Engineering & Industries",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "NCLT-sanctioned demerger spinning the ~36%-margin power-transmission/gears business out from sugar \u2014 value-unlock special situation.",
+      "latest_post_date": "2026-04-26",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "TRIVENI.NS",
+      "price": 385.95,
+      "high_52w": 438.6,
+      "low_52w": 317.55,
+      "pe_ttm": 19.37,
+      "pb": 2.54,
+      "eps_ttm": 19.92,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.12,
+      "position_in_range": 0.5651,
+      "cheapness": 0.531
+    },
+    {
+      "ticker": "RACLGEAR",
+      "company": "RACL Geartech",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Auto-ancillary proxy: precision gear supplier embedding into next-gen mobility drivetrains/systems with strong OEM alignment in fast-growing niches \u2014 enable-the-industry multibagger template.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "RACLGEAR.NS",
+      "price": 1277.4,
+      "high_52w": 1691.9,
+      "low_52w": 805.0,
+      "pe_ttm": 30.82,
+      "pb": 4.28,
+      "eps_ttm": 41.45,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.245,
+      "position_in_range": 0.5326,
+      "cheapness": 0.5254
+    },
+    {
+      "ticker": "RELIGARE",
+      "company": "Religare Enterprises",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Post-fraud, post-Burman-takeover turnaround/value-unlock in the Religare holding-co structure (special situation).",
+      "latest_post_date": "2026-05-31",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "RELIGARE.NS",
+      "price": 239.82,
+      "high_52w": 295.0,
+      "low_52w": 196.51,
+      "pe_ttm": 95.15,
+      "pb": 2.11,
+      "eps_ttm": 2.52,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1871,
+      "position_in_range": 0.4397,
+      "cheapness": 0.5232
+    },
+    {
+      "ticker": "GHCLTEXTIL",
+      "company": "GHCL Textiles",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Demerger special-situation: forced-selling of the spun-off GHCL spinning business creates technical mispricing; positive on textile cycle at depressed valuations after headwinds.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "GHCLTEXTIL.NS",
+      "price": 91.69,
+      "high_52w": 103.37,
+      "low_52w": 65.26,
+      "pe_ttm": 12.45,
+      "pb": 0.58,
+      "eps_ttm": 7.36,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.113,
+      "position_in_range": 0.6935,
+      "cheapness": 0.5169
+    },
+    {
+      "ticker": "KSB",
+      "company": "KSB Ltd",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Specialist pump maker as a picks-and-shovels play on India's nuclear power buildout.",
+      "latest_post_date": "2026-03-22",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KSB.NS",
+      "price": 834.8,
+      "high_52w": 1028.3,
+      "low_52w": 666.65,
+      "pe_ttm": 56.16,
+      "pb": 8.65,
+      "eps_ttm": 14.86,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1882,
+      "position_in_range": 0.465,
+      "cheapness": 0.5092
+    },
+    {
+      "ticker": "KAJARIACER",
+      "company": "Kajaria Ceramics",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Tiles market-leader cyclical bet on demand recovery; quality franchise waiting for growth (~6 posts, mostly early-2025 \u2014 may be stale).",
+      "latest_post_date": "2025-05-08",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KAJARIACER.NS",
+      "price": 1082.3,
+      "high_52w": 1321.9,
+      "low_52w": 869.6,
+      "pe_ttm": 54.39,
+      "pb": 6.13,
+      "eps_ttm": 19.9,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1813,
+      "position_in_range": 0.4703,
+      "cheapness": 0.4991
+    },
+    {
+      "ticker": "EPL",
+      "company": "EPL Ltd (formerly Essel Propack)",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Indorama raising stake in EPL via no-cash rigid-packaging merger after buying Blackstone's stake at Rs240; open-offer/arbitrage angle.",
+      "latest_post_date": "2026-05-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "EPL.NS",
+      "price": 224.8,
+      "high_52w": 251.0,
+      "low_52w": 176.4,
+      "pe_ttm": 18.51,
+      "pb": 2.51,
+      "eps_ttm": 12.14,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1044,
+      "position_in_range": 0.6488,
+      "cheapness": 0.4651
+    },
+    {
+      "ticker": "TEJASNET",
+      "company": "Tejas Networks",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Telecom-equipment (Tata-backed) via-negativa framing of order-book vs execution risk.",
+      "latest_post_date": "2025-12-10",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "TEJASNET.NS",
+      "price": 598.85,
+      "high_52w": 731.9,
+      "low_52w": 294.0,
+      "pe_ttm": null,
+      "pb": 3.63,
+      "eps_ttm": -37.95,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1818,
+      "position_in_range": 0.6962,
+      "cheapness": 0.4641
+    },
+    {
+      "ticker": "PANACEABIO",
+      "company": "Panacea Biotec",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Vaccines + complex pharma turnaround; trust-in-biosciences contrarian small-cap.",
+      "latest_post_date": "2025-07-17",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PANACEABIO.NS",
+      "price": 536.0,
+      "high_52w": 647.0,
+      "low_52w": 292.4,
+      "pe_ttm": null,
+      "pb": 3.96,
+      "eps_ttm": -0.88,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1716,
+      "position_in_range": 0.687,
+      "cheapness": 0.4594
+    },
+    {
+      "ticker": "WSTCSTPAPR",
+      "company": "West Coast Paper Mills",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Mukul Agrawal add: integrated paper+cables maker (Optilinks optical-fiber subsidiary, BharatNet Phase 3) bought even as profits fell ~70%.",
+      "latest_post_date": "2026-05-01",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "WSTCSTPAPR.NS",
+      "price": 494.35,
+      "high_52w": 583.0,
+      "low_52w": 375.0,
+      "pe_ttm": 21.68,
+      "pb": 0.78,
+      "eps_ttm": 22.8,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1521,
+      "position_in_range": 0.5738,
+      "cheapness": 0.4578
+    },
+    {
+      "ticker": "DEEPAKNTR",
+      "company": "Deepak Nitrite",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": false,
+      "thesis": "Phenol/intermediates chemistry leader; cyclical 'Santaap mein Sukh' run-rate / expectations-investing watch (~4 posts).",
+      "latest_post_date": "2025-11-21",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "DEEPAKNTR.NS",
+      "price": 1669.9,
+      "high_52w": 2012.0,
+      "low_52w": 1280.0,
+      "pe_ttm": 41.38,
+      "pb": 3.88,
+      "eps_ttm": 40.36,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.17,
+      "position_in_range": 0.5327,
+      "cheapness": 0.4504
+    },
+    {
+      "ticker": "AARTIIND",
+      "company": "Aarti Industries",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Benzene-chain specialty-chem leader navigating cyclical headwinds toward downstream value-add.",
+      "latest_post_date": "2025-11-10",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "AARTIIND.NS",
+      "price": 440.6,
+      "high_52w": 523.1,
+      "low_52w": 338.05,
+      "pe_ttm": 39.07,
+      "pb": 2.68,
+      "eps_ttm": 11.28,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1577,
+      "position_in_range": 0.5542,
+      "cheapness": 0.4252
+    },
+    {
+      "ticker": "WOCKPHARMA",
+      "company": "Wockhardt",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Novel-antibiotic (Zaynich/Miqnaf) approval optionality; turnaround 'approval of possibility' (also in Investor Lens feed).",
+      "latest_post_date": "2026-06-06",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "WOCKPHARMA.NS",
+      "price": 1938.0,
+      "high_52w": 2422.3,
+      "low_52w": 1086.7,
+      "pe_ttm": 286.28,
+      "pb": 5.96,
+      "eps_ttm": 6.77,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1999,
+      "position_in_range": 0.6374,
+      "cheapness": 0.4175
+    },
+    {
+      "ticker": "SAREGAMA",
+      "company": "Saregama India",
+      "conviction": "medium",
+      "writers": [
+        "Neel Chhabra"
+      ],
+      "paywalled": false,
+      "thesis": "Music-IP library is a compounding annuity asset misread as cyclical media; content spend is capital allocation. Uday also favorably framed it in his Nostalgia Arbitrage piece.",
+      "latest_post_date": "2025-12-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SAREGAMA.NS",
+      "price": 455.85,
+      "high_52w": 554.5,
+      "low_52w": 307.05,
+      "pe_ttm": 39.16,
+      "pb": 5.16,
+      "eps_ttm": 11.64,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1779,
+      "position_in_range": 0.6013,
+      "cheapness": 0.4171
+    },
+    {
+      "ticker": "RAMCOSYS",
+      "company": "Ramco Systems",
+      "conviction": "flagged",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Turnaround watch on an enterprise-software laggard \u2014 'turnarounds seldom turn, but when they turn\u2026'; cautious framing.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "RAMCOSYS.NS",
+      "price": 562.15,
+      "high_52w": 682.35,
+      "low_52w": 342.1,
+      "pe_ttm": 50.5,
+      "pb": 5.97,
+      "eps_ttm": 11.13,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1762,
+      "position_in_range": 0.6467,
+      "cheapness": 0.3881
+    },
+    {
+      "ticker": "ANURAS",
+      "company": "Anupam Rasayan India",
+      "conviction": "medium",
+      "writers": [
+        "The Investor Lens (Sajal Kapoor)"
+      ],
+      "paywalled": true,
+      "thesis": "Controlling-stake acquisition of Bliss GVS Pharma framed as forward integration from specialty chemicals into finished formulations \u2014 value creation vs buying time (unique to Investor Lens feed).",
+      "latest_post_date": "2026-05-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ANURAS.NS",
+      "price": 1250.3,
+      "high_52w": 1415.0,
+      "low_52w": 1045.2,
+      "pe_ttm": 91.34,
+      "pb": 4.62,
+      "eps_ttm": 13.69,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1164,
+      "position_in_range": 0.5546,
+      "cheapness": 0.3836
+    },
+    {
+      "ticker": "UNIMECH",
+      "company": "Unimech Aerospace & Manufacturing",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Aero-tooling/precision-components recent-IPO microcap; Taleb Black-Swan-lens quality bet.",
+      "latest_post_date": "2026-02-18",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "UNIMECH.NS",
+      "price": 1159.55,
+      "high_52w": 1397.0,
+      "low_52w": 695.0,
+      "pe_ttm": 93.19,
+      "pb": 8.0,
+      "eps_ttm": 12.44,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.17,
+      "position_in_range": 0.6618,
+      "cheapness": 0.3729
+    },
+    {
+      "ticker": "KOPRAN",
+      "company": "Kopran",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "API + sterile formulations small-cap; contrarian 'pain-to-gain' turnaround \u2014 also flagged among 'never-performers' (~4 posts).",
+      "latest_post_date": "2025-11-14",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KOPRAN.NS",
+      "price": 181.64,
+      "high_52w": 219.0,
+      "low_52w": 107.0,
+      "pe_ttm": 34.09,
+      "pb": 1.65,
+      "eps_ttm": 5.33,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1706,
+      "position_in_range": 0.6664,
+      "cheapness": 0.3707
+    },
+    {
+      "ticker": "RAJRATAN",
+      "company": "Rajratan Global Wire",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Tyre bead-wire small-cap (~Rs2,000 Cr); margins fell but promoter keeps buying as Chennai capacity doubles to 60,000t by Q2 FY27.",
+      "latest_post_date": "2026-05-30",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "RAJRATAN.NS",
+      "price": 459.2,
+      "high_52w": 540.0,
+      "low_52w": 305.55,
+      "pe_ttm": 35.96,
+      "pb": 3.58,
+      "eps_ttm": 12.77,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1496,
+      "position_in_range": 0.6554,
+      "cheapness": 0.3564
+    },
+    {
+      "ticker": "V2RETAIL",
+      "company": "V2 Retail",
+      "conviction": "medium",
+      "writers": [
+        "Uday Chandak"
+      ],
+      "paywalled": false,
+      "thesis": "Value-fashion retailer whose real story is each new store becoming part of local routine and repeat demand.",
+      "latest_post_date": "2026-05-21",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "V2RETAIL.NS",
+      "price": 223.48,
+      "high_52w": 259.25,
+      "low_52w": 158.56,
+      "pe_ttm": 50.47,
+      "pb": 9.03,
+      "eps_ttm": 4.43,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.138,
+      "position_in_range": 0.6448,
+      "cheapness": 0.3511
+    },
+    {
+      "ticker": "ADVENZYMES",
+      "company": "Advanced Enzyme Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Enzyme-platform niche leader; probiotics/nutraceutical optionality on a high-ROCE base (~3 posts).",
+      "latest_post_date": "2025-11-12",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ADVENZYMES.NS",
+      "price": 368.95,
+      "high_52w": 419.0,
+      "low_52w": 251.95,
+      "pe_ttm": 24.49,
+      "pb": 2.45,
+      "eps_ttm": 15.07,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1195,
+      "position_in_range": 0.7004,
+      "cheapness": 0.3492
+    },
+    {
+      "ticker": "STARHEALTH",
+      "company": "Star Health & Allied Insurance",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Of the two pure-play health insurers analysed (vs Niva Bupa), Star Health offers good risk-reward off a cyclical low with loss-ratio/claims cycle expected to improve.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "STARHEALTH.NS",
+      "price": 519.6,
+      "high_52w": 586.25,
+      "low_52w": 412.6,
+      "pe_ttm": 60.83,
+      "pb": 4.05,
+      "eps_ttm": 8.54,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1137,
+      "position_in_range": 0.6162,
+      "cheapness": 0.344
+    },
+    {
+      "ticker": "ALIVUS",
+      "company": "Alivus Life Sciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Ex-Glenmark Life API leader; clean balance sheet, enduring cash, economies-of-scope into CDMO (~2 posts).",
+      "latest_post_date": "2026-01-22",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ALIVUS.NS",
+      "price": 1045.7,
+      "high_52w": 1148.4,
+      "low_52w": 819.0,
+      "pe_ttm": 22.27,
+      "pb": 3.85,
+      "eps_ttm": 46.96,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0894,
+      "position_in_range": 0.6882,
+      "cheapness": 0.3265
+    },
+    {
+      "ticker": "DEEPAKFERT",
+      "company": "Deepak Fertilisers and Petrochemicals (DFPCL)",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Largest ammonium-nitrate maker moving from product supplier to total-cost-of-ownership mining partner; new factories + 15-yr gas contract just activated.",
+      "latest_post_date": "2026-06-07",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "DEEPAKFERT.NS",
+      "price": 1554.6,
+      "high_52w": 1778.6,
+      "low_52w": 866.4,
+      "pe_ttm": 24.52,
+      "pb": 2.63,
+      "eps_ttm": 63.41,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1259,
+      "position_in_range": 0.7544,
+      "cheapness": 0.3233
+    },
+    {
+      "ticker": "LUPIN",
+      "company": "Lupin",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Large-cap generics turnaround; complex-generics/inhalation pipeline past-present-future framing (stale).",
+      "latest_post_date": "2025-01-02",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "LUPIN.NS",
+      "price": 2293.3,
+      "high_52w": 2494.0,
+      "low_52w": 1836.8,
+      "pe_ttm": 22.66,
+      "pb": 4.66,
+      "eps_ttm": 101.21,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0805,
+      "position_in_range": 0.6946,
+      "cheapness": 0.3137
+    },
+    {
+      "ticker": "MAYURUNIQ",
+      "company": "Mayur Uniquoters",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Synthetic-leather supplier to premium autos (Mercedes/BMW), cheap, cash-rich, ignored for a decade while promoters keep buying.",
+      "latest_post_date": "2026-03-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "MAYURUNIQ.NS",
+      "price": 793.2,
+      "high_52w": 849.15,
+      "low_52w": 471.2,
+      "pe_ttm": 17.98,
+      "pb": 3.04,
+      "eps_ttm": 44.13,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0659,
+      "position_in_range": 0.852,
+      "cheapness": 0.3047
+    },
+    {
+      "ticker": "DELHIVERY",
+      "company": "Delhivery",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Fundamental deep-dive on India's largest 3PL/logistics-tech platform and its path to operating leverage.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "DELHIVERY.NS",
+      "price": 440.5,
+      "high_52w": 490.0,
+      "low_52w": 342.85,
+      "pe_ttm": 119.7,
+      "pb": 3.41,
+      "eps_ttm": 3.68,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.101,
+      "position_in_range": 0.6636,
+      "cheapness": 0.3029
+    },
+    {
+      "ticker": "PURPLEFIN",
+      "company": "Purple Finance",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Early-stage secured-MSME lender \u2014 long structural tailwind but short operating history (screener 544191).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "PURPLEFIN.BO",
+      "price": 67.77,
+      "high_52w": 75.1,
+      "low_52w": 33.0,
+      "pe_ttm": null,
+      "pb": 3.04,
+      "eps_ttm": -1.48,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0976,
+      "position_in_range": 0.8259,
+      "cheapness": 0.3021
+    },
+    {
+      "ticker": "SOUTHWEST",
+      "company": "Southwest Pinnacle Exploration",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "NSE-Emerge-to-mainboard mineral-exploration/drilling contractor gaining relevance as commodity/critical-mineral demand rises. Ticker best-guess (unverified in body).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "SOUTHWEST.NS",
+      "price": 242.5,
+      "high_52w": 275.0,
+      "low_52w": 121.0,
+      "pe_ttm": 21.9,
+      "pb": 3.55,
+      "eps_ttm": 11.07,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1182,
+      "position_in_range": 0.789,
+      "cheapness": 0.2948
+    },
+    {
+      "ticker": "SUPRIYA",
+      "company": "Supriya Lifesciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Niche API leader (antihistamine/analgesic) with backward integration and export franchise (~3 posts).",
+      "latest_post_date": "2026-01-29",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SUPRIYA.NS",
+      "price": 977.15,
+      "high_52w": 1085.0,
+      "low_52w": 545.5,
+      "pe_ttm": 37.61,
+      "pb": 6.57,
+      "eps_ttm": 25.98,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0994,
+      "position_in_range": 0.8001,
+      "cheapness": 0.2193
+    },
+    {
+      "ticker": "KRN",
+      "company": "KRN Heat Exchanger and Refrigeration",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "HVAC/heat-exchanger maker riding data-centre cooling demand; management-quality bet.",
+      "latest_post_date": "2026-04-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KRN.NS",
+      "price": 1261.2,
+      "high_52w": 1405.0,
+      "low_52w": 589.8,
+      "pe_ttm": 112.61,
+      "pb": 14.38,
+      "eps_ttm": 11.2,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1023,
+      "position_in_range": 0.8236,
+      "cheapness": 0.2082
+    },
+    {
+      "ticker": "INOXINDIA",
+      "company": "INOX India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Cryogenic-tank leader pivoting into clean-energy/LNG/hydrogen 'zero-to-one' optionality.",
+      "latest_post_date": "2026-04-11",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "INOXINDIA.NS",
+      "price": 1808.2,
+      "high_52w": 1980.0,
+      "low_52w": 1065.0,
+      "pe_ttm": 62.51,
+      "pb": 14.68,
+      "eps_ttm": 28.93,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0868,
+      "position_in_range": 0.8122,
+      "cheapness": 0.1994
+    },
+    {
+      "ticker": "UNIPARTS",
+      "company": "Uniparts India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Off-highway 3-point-linkage/precision-parts exporter; good business riding out a cyclical bad phase.",
+      "latest_post_date": "2026-01-30",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "UNIPARTS.NS",
+      "price": 659.7,
+      "high_52w": 670.7,
+      "low_52w": 335.0,
+      "pe_ttm": 18.79,
+      "pb": 3.42,
+      "eps_ttm": 35.1,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0164,
+      "position_in_range": 0.9672,
+      "cheapness": 0.1861
+    },
+    {
+      "ticker": "SHAILY",
+      "company": "Shaily Engineering Plastics",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Engineering-plastics + GLP-1 drug-delivery-device optionality; competitive-fitness quality test.",
+      "latest_post_date": "2025-11-19",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SHAILY.NS",
+      "price": 2972.0,
+      "high_52w": 3233.9,
+      "low_52w": 1535.9,
+      "pe_ttm": 80.45,
+      "pb": 19.07,
+      "eps_ttm": 36.94,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.081,
+      "position_in_range": 0.8458,
+      "cheapness": 0.1735
+    },
+    {
+      "ticker": "NITINSPIN",
+      "company": "Nitin Spinners",
+      "conviction": "medium",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "paywalled": false,
+      "thesis": "Cotton-yarn manufacturer moving up the value chain into fabric for better margins/realisations (stale, Feb-2025).",
+      "latest_post_date": "2025-02-12",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "NITINSPIN.NS",
+      "price": 559.35,
+      "high_52w": 564.7,
+      "low_52w": 302.2,
+      "pe_ttm": 17.71,
+      "pb": 2.14,
+      "eps_ttm": 31.58,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0095,
+      "position_in_range": 0.9796,
+      "cheapness": 0.1717
+    },
+    {
+      "ticker": "ATHERENERG",
+      "company": "Ather Energy",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "EV two-wheeler 'zero-to-one' optionality-to-dominance pioneer bet (multibagger framing).",
+      "latest_post_date": "2025-10-17",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ATHERENERG.NS",
+      "price": 1028.7,
+      "high_52w": 1069.0,
+      "low_52w": 306.25,
+      "pe_ttm": null,
+      "pb": 15.32,
+      "eps_ttm": -13.5,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0377,
+      "position_in_range": 0.9472,
+      "cheapness": 0.1694
+    },
+    {
+      "ticker": "BIOCON",
+      "company": "Biocon",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Biosimilars + Syngene-parent 'capability-accumulation paradox' \u2014 admired capability but balance-sheet/execution worry.",
+      "latest_post_date": "2026-06-02",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "BIOCON.NS",
+      "price": 419.0,
+      "high_52w": 440.4,
+      "low_52w": 331.0,
+      "pe_ttm": 175.98,
+      "pb": 1.85,
+      "eps_ttm": 2.38,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0486,
+      "position_in_range": 0.8044,
+      "cheapness": 0.166
+    },
+    {
+      "ticker": "APOLLO",
+      "company": "Apollo Micro Systems",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Defence-electronics microcap leveraged to the war/defence capex super-cycle. NOTE: distinct from dossiered Astra Microwave (ASTRAMICRO) \u2014 verify exact NSE code (Apollo Micro Systems).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "APOLLO.NS",
+      "price": 409.4,
+      "high_52w": 446.9,
+      "low_52w": 162.34,
+      "pe_ttm": 154.12,
+      "pb": 11.29,
+      "eps_ttm": 2.66,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0839,
+      "position_in_range": 0.8682,
+      "cheapness": 0.163
+    },
+    {
+      "ticker": "GLAND",
+      "company": "Gland Pharma",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Injectable B2B generics + Cenexi biologics; patient 'waiting by the tree' optionality (Cake-Icing with OneSource) (~3 posts).",
+      "latest_post_date": "2026-05-19",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "GLAND.NS",
+      "price": 2262.2,
+      "high_52w": 2396.0,
+      "low_52w": 1573.6,
+      "pe_ttm": 36.22,
+      "pb": 3.6,
+      "eps_ttm": 62.45,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0558,
+      "position_in_range": 0.8373,
+      "cheapness": 0.1535
+    },
+    {
+      "ticker": "SONACOMS",
+      "company": "Sona BLW Precision Forgings (Sona Comstar)",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "EV-driveline content-per-vehicle flywheel; challenges-to-cashflow compounding (~2 posts).",
+      "latest_post_date": "2026-01-26",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SONACOMS.NS",
+      "price": 593.05,
+      "high_52w": 621.8,
+      "low_52w": 402.3,
+      "pe_ttm": 58.41,
+      "pb": 6.02,
+      "eps_ttm": 10.15,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0462,
+      "position_in_range": 0.869,
+      "cheapness": 0.1248
+    },
+    {
+      "ticker": "BALAMINES",
+      "company": "Balaji Amines",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Debt-free amines maker positioned as a chemical proxy on pharma, EVs and India's import-substitution theme.",
+      "latest_post_date": "2026-02-20",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "BALAMINES.NS",
+      "price": 2133.0,
+      "high_52w": 2262.5,
+      "low_52w": 968.1,
+      "pe_ttm": 41.33,
+      "pb": 3.21,
+      "eps_ttm": 51.6,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0572,
+      "position_in_range": 0.9,
+      "cheapness": 0.1173
+    },
+    {
+      "ticker": "ICIL",
+      "company": "Indo Count Industries",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Home-textiles small-cap Mukul Agrawal has accumulated since 2020 (~Rs83 Cr/30 lakh shares); four-step framework on an ignored textile name.",
+      "latest_post_date": "2026-05-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ICIL.NS",
+      "price": 344.45,
+      "high_52w": 360.4,
+      "low_52w": 216.9,
+      "pe_ttm": 54.38,
+      "pb": 2.9,
+      "eps_ttm": 6.33,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0443,
+      "position_in_range": 0.8889,
+      "cheapness": 0.1109
+    },
+    {
+      "ticker": "KIRLOSENG",
+      "company": "Kirloskar Oil Engines (KOEL)",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Diesel-engine + power-gen + financial-services (Arka) strategic evolution; antifragile re-rating.",
+      "latest_post_date": "2025-11-13",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KIRLOSENG.NS",
+      "price": 1890.5,
+      "high_52w": 1990.8,
+      "low_52w": 825.6,
+      "pe_ttm": 47.85,
+      "pb": 7.69,
+      "eps_ttm": 39.5,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0504,
+      "position_in_range": 0.9139,
+      "cheapness": 0.102
+    },
+    {
+      "ticker": "PRIVISCL",
+      "company": "Privi Speciality Chemicals",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Aroma-chemicals specialty leader; steady growth with smart pivots and sustainable advantages (~3 posts).",
+      "latest_post_date": "2025-11-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PRIVISCL.NS",
+      "price": 3444.3,
+      "high_52w": 3590.9,
+      "low_52w": 2050.0,
+      "pe_ttm": 44.83,
+      "pb": 9.34,
+      "eps_ttm": 76.84,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0408,
+      "position_in_range": 0.9049,
+      "cheapness": 0.0979
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "company": "Apollo Hospitals Enterprise",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Hospital + pharmacy + digital-health (24/7) platform; value beyond physical beds (also in Investor Lens feed).",
+      "latest_post_date": "2026-05-23",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "APOLLOHOSP.NS",
+      "price": 8498.0,
+      "high_52w": 8624.0,
+      "low_52w": 6696.5,
+      "pe_ttm": 65.91,
+      "pb": 12.25,
+      "eps_ttm": 128.94,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0146,
+      "position_in_range": 0.9346,
+      "cheapness": 0.0538
+    },
+    {
+      "ticker": "RATEGAIN",
+      "company": "RateGain Travel Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": true,
+      "thesis": "Travel/hospitality SaaS distribution-tech; AI-led acceleration and scale (~2 posts).",
+      "latest_post_date": "2025-11-22",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "RATEGAIN.NS",
+      "price": 783.05,
+      "high_52w": 802.0,
+      "low_52w": 417.6,
+      "pe_ttm": 47.57,
+      "pb": 4.61,
+      "eps_ttm": 16.46,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0236,
+      "position_in_range": 0.9507,
+      "cheapness": 0.0532
+    },
+    {
+      "ticker": "AKUMS",
+      "company": "Akums Drugs & Pharmaceuticals",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Largest India CDMO formulations player flagged in a paired pharma note (with Aarti Drugs).",
+      "latest_post_date": "2025-10-14",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "AKUMS.NS",
+      "price": 622.9,
+      "high_52w": 634.0,
+      "low_52w": 409.3,
+      "pe_ttm": 37.37,
+      "pb": 2.86,
+      "eps_ttm": 16.67,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0175,
+      "position_in_range": 0.9506,
+      "cheapness": 0.0471
+    },
+    {
+      "ticker": "SENORES",
+      "company": "Senores Pharmaceuticals",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Gaurav Agrawal"
+      ],
+      "paywalled": true,
+      "thesis": "US-regulated-market niche generics + CDMO recent IPO; early Q&A-stage interest.",
+      "latest_post_date": "2025-02-07",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "SENORES.NS",
+      "price": 1290.0,
+      "high_52w": 1296.0,
+      "low_52w": 513.0,
+      "pe_ttm": 51.49,
+      "pb": 6.16,
+      "eps_ttm": 25.05,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0046,
+      "position_in_range": 0.9923,
+      "cheapness": 0.0092
+    }
+  ],
+  "near_52w_high_already_ran": [
+    {
+      "ticker": "SENORES",
+      "company": "Senores Pharmaceuticals",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Gaurav Agrawal"
+      ],
+      "paywalled": true,
+      "thesis": "US-regulated-market niche generics + CDMO recent IPO; early Q&A-stage interest.",
+      "latest_post_date": "2025-02-07",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "SENORES.NS",
+      "price": 1290.0,
+      "high_52w": 1296.0,
+      "low_52w": 513.0,
+      "pe_ttm": 51.49,
+      "pb": 6.16,
+      "eps_ttm": 25.05,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0046,
+      "position_in_range": 0.9923,
+      "cheapness": 0.0092
+    },
+    {
+      "ticker": "NITINSPIN",
+      "company": "Nitin Spinners",
+      "conviction": "medium",
+      "writers": [
+        "Manthan Rastogi"
+      ],
+      "paywalled": false,
+      "thesis": "Cotton-yarn manufacturer moving up the value chain into fabric for better margins/realisations (stale, Feb-2025).",
+      "latest_post_date": "2025-02-12",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "NITINSPIN.NS",
+      "price": 559.35,
+      "high_52w": 564.7,
+      "low_52w": 302.2,
+      "pe_ttm": 17.71,
+      "pb": 2.14,
+      "eps_ttm": 31.58,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0095,
+      "position_in_range": 0.9796,
+      "cheapness": 0.1717
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "company": "Apollo Hospitals Enterprise",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Hospital + pharmacy + digital-health (24/7) platform; value beyond physical beds (also in Investor Lens feed).",
+      "latest_post_date": "2026-05-23",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "APOLLOHOSP.NS",
+      "price": 8498.0,
+      "high_52w": 8624.0,
+      "low_52w": 6696.5,
+      "pe_ttm": 65.91,
+      "pb": 12.25,
+      "eps_ttm": 128.94,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0146,
+      "position_in_range": 0.9346,
+      "cheapness": 0.0538
+    },
+    {
+      "ticker": "UNIPARTS",
+      "company": "Uniparts India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Off-highway 3-point-linkage/precision-parts exporter; good business riding out a cyclical bad phase.",
+      "latest_post_date": "2026-01-30",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "UNIPARTS.NS",
+      "price": 659.7,
+      "high_52w": 670.7,
+      "low_52w": 335.0,
+      "pe_ttm": 18.79,
+      "pb": 3.42,
+      "eps_ttm": 35.1,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0164,
+      "position_in_range": 0.9672,
+      "cheapness": 0.1861
+    },
+    {
+      "ticker": "AKUMS",
+      "company": "Akums Drugs & Pharmaceuticals",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Largest India CDMO formulations player flagged in a paired pharma note (with Aarti Drugs).",
+      "latest_post_date": "2025-10-14",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "AKUMS.NS",
+      "price": 622.9,
+      "high_52w": 634.0,
+      "low_52w": 409.3,
+      "pe_ttm": 37.37,
+      "pb": 2.86,
+      "eps_ttm": 16.67,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0175,
+      "position_in_range": 0.9506,
+      "cheapness": 0.0471
+    },
+    {
+      "ticker": "RATEGAIN",
+      "company": "RateGain Travel Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor",
+        "Ankit Kanodia"
+      ],
+      "paywalled": true,
+      "thesis": "Travel/hospitality SaaS distribution-tech; AI-led acceleration and scale (~2 posts).",
+      "latest_post_date": "2025-11-22",
+      "sources": [
+        "audit8",
+        "new_analyst"
+      ],
+      "symbol": "RATEGAIN.NS",
+      "price": 783.05,
+      "high_52w": 802.0,
+      "low_52w": 417.6,
+      "pe_ttm": 47.57,
+      "pb": 4.61,
+      "eps_ttm": 16.46,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0236,
+      "position_in_range": 0.9507,
+      "cheapness": 0.0532
+    },
+    {
+      "ticker": "ATHERENERG",
+      "company": "Ather Energy",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "EV two-wheeler 'zero-to-one' optionality-to-dominance pioneer bet (multibagger framing).",
+      "latest_post_date": "2025-10-17",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ATHERENERG.NS",
+      "price": 1028.7,
+      "high_52w": 1069.0,
+      "low_52w": 306.25,
+      "pe_ttm": null,
+      "pb": 15.32,
+      "eps_ttm": -13.5,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0377,
+      "position_in_range": 0.9472,
+      "cheapness": 0.1694
+    },
+    {
+      "ticker": "PRIVISCL",
+      "company": "Privi Speciality Chemicals",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Aroma-chemicals specialty leader; steady growth with smart pivots and sustainable advantages (~3 posts).",
+      "latest_post_date": "2025-11-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "PRIVISCL.NS",
+      "price": 3444.3,
+      "high_52w": 3590.9,
+      "low_52w": 2050.0,
+      "pe_ttm": 44.83,
+      "pb": 9.34,
+      "eps_ttm": 76.84,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0408,
+      "position_in_range": 0.9049,
+      "cheapness": 0.0979
+    },
+    {
+      "ticker": "ICIL",
+      "company": "Indo Count Industries",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Home-textiles small-cap Mukul Agrawal has accumulated since 2020 (~Rs83 Cr/30 lakh shares); four-step framework on an ignored textile name.",
+      "latest_post_date": "2026-05-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ICIL.NS",
+      "price": 344.45,
+      "high_52w": 360.4,
+      "low_52w": 216.9,
+      "pe_ttm": 54.38,
+      "pb": 2.9,
+      "eps_ttm": 6.33,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0443,
+      "position_in_range": 0.8889,
+      "cheapness": 0.1109
+    },
+    {
+      "ticker": "SONACOMS",
+      "company": "Sona BLW Precision Forgings (Sona Comstar)",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "EV-driveline content-per-vehicle flywheel; challenges-to-cashflow compounding (~2 posts).",
+      "latest_post_date": "2026-01-26",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SONACOMS.NS",
+      "price": 593.05,
+      "high_52w": 621.8,
+      "low_52w": 402.3,
+      "pe_ttm": 58.41,
+      "pb": 6.02,
+      "eps_ttm": 10.15,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0462,
+      "position_in_range": 0.869,
+      "cheapness": 0.1248
+    },
+    {
+      "ticker": "BIOCON",
+      "company": "Biocon",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Biosimilars + Syngene-parent 'capability-accumulation paradox' \u2014 admired capability but balance-sheet/execution worry.",
+      "latest_post_date": "2026-06-02",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "BIOCON.NS",
+      "price": 419.0,
+      "high_52w": 440.4,
+      "low_52w": 331.0,
+      "pe_ttm": 175.98,
+      "pb": 1.85,
+      "eps_ttm": 2.38,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0486,
+      "position_in_range": 0.8044,
+      "cheapness": 0.166
+    },
+    {
+      "ticker": "KIRLOSENG",
+      "company": "Kirloskar Oil Engines (KOEL)",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Diesel-engine + power-gen + financial-services (Arka) strategic evolution; antifragile re-rating.",
+      "latest_post_date": "2025-11-13",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KIRLOSENG.NS",
+      "price": 1890.5,
+      "high_52w": 1990.8,
+      "low_52w": 825.6,
+      "pe_ttm": 47.85,
+      "pb": 7.69,
+      "eps_ttm": 39.5,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0504,
+      "position_in_range": 0.9139,
+      "cheapness": 0.102
+    },
+    {
+      "ticker": "GLAND",
+      "company": "Gland Pharma",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Injectable B2B generics + Cenexi biologics; patient 'waiting by the tree' optionality (Cake-Icing with OneSource) (~3 posts).",
+      "latest_post_date": "2026-05-19",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "GLAND.NS",
+      "price": 2262.2,
+      "high_52w": 2396.0,
+      "low_52w": 1573.6,
+      "pe_ttm": 36.22,
+      "pb": 3.6,
+      "eps_ttm": 62.45,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0558,
+      "position_in_range": 0.8373,
+      "cheapness": 0.1535
+    },
+    {
+      "ticker": "BALAMINES",
+      "company": "Balaji Amines",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Debt-free amines maker positioned as a chemical proxy on pharma, EVs and India's import-substitution theme.",
+      "latest_post_date": "2026-02-20",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "BALAMINES.NS",
+      "price": 2133.0,
+      "high_52w": 2262.5,
+      "low_52w": 968.1,
+      "pe_ttm": 41.33,
+      "pb": 3.21,
+      "eps_ttm": 51.6,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0572,
+      "position_in_range": 0.9,
+      "cheapness": 0.1173
+    },
+    {
+      "ticker": "MAYURUNIQ",
+      "company": "Mayur Uniquoters",
+      "conviction": "medium",
+      "writers": [
+        "Rohit Tomar"
+      ],
+      "paywalled": false,
+      "thesis": "Synthetic-leather supplier to premium autos (Mercedes/BMW), cheap, cash-rich, ignored for a decade while promoters keep buying.",
+      "latest_post_date": "2026-03-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "MAYURUNIQ.NS",
+      "price": 793.2,
+      "high_52w": 849.15,
+      "low_52w": 471.2,
+      "pe_ttm": 17.98,
+      "pb": 3.04,
+      "eps_ttm": 44.13,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0659,
+      "position_in_range": 0.852,
+      "cheapness": 0.3047
+    },
+    {
+      "ticker": "LUPIN",
+      "company": "Lupin",
+      "conviction": "flagged",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Large-cap generics turnaround; complex-generics/inhalation pipeline past-present-future framing (stale).",
+      "latest_post_date": "2025-01-02",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "LUPIN.NS",
+      "price": 2293.3,
+      "high_52w": 2494.0,
+      "low_52w": 1836.8,
+      "pe_ttm": 22.66,
+      "pb": 4.66,
+      "eps_ttm": 101.21,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0805,
+      "position_in_range": 0.6946,
+      "cheapness": 0.3137
+    },
+    {
+      "ticker": "SHAILY",
+      "company": "Shaily Engineering Plastics",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Engineering-plastics + GLP-1 drug-delivery-device optionality; competitive-fitness quality test.",
+      "latest_post_date": "2025-11-19",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SHAILY.NS",
+      "price": 2972.0,
+      "high_52w": 3233.9,
+      "low_52w": 1535.9,
+      "pe_ttm": 80.45,
+      "pb": 19.07,
+      "eps_ttm": 36.94,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.081,
+      "position_in_range": 0.8458,
+      "cheapness": 0.1735
+    },
+    {
+      "ticker": "APOLLO",
+      "company": "Apollo Micro Systems",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Defence-electronics microcap leveraged to the war/defence capex super-cycle. NOTE: distinct from dossiered Astra Microwave (ASTRAMICRO) \u2014 verify exact NSE code (Apollo Micro Systems).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "APOLLO.NS",
+      "price": 409.4,
+      "high_52w": 446.9,
+      "low_52w": 162.34,
+      "pe_ttm": 154.12,
+      "pb": 11.29,
+      "eps_ttm": 2.66,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0839,
+      "position_in_range": 0.8682,
+      "cheapness": 0.163
+    },
+    {
+      "ticker": "INOXINDIA",
+      "company": "INOX India",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Cryogenic-tank leader pivoting into clean-energy/LNG/hydrogen 'zero-to-one' optionality.",
+      "latest_post_date": "2026-04-11",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "INOXINDIA.NS",
+      "price": 1808.2,
+      "high_52w": 1980.0,
+      "low_52w": 1065.0,
+      "pe_ttm": 62.51,
+      "pb": 14.68,
+      "eps_ttm": 28.93,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0868,
+      "position_in_range": 0.8122,
+      "cheapness": 0.1994
+    },
+    {
+      "ticker": "ALIVUS",
+      "company": "Alivus Life Sciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Ex-Glenmark Life API leader; clean balance sheet, enduring cash, economies-of-scope into CDMO (~2 posts).",
+      "latest_post_date": "2026-01-22",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ALIVUS.NS",
+      "price": 1045.7,
+      "high_52w": 1148.4,
+      "low_52w": 819.0,
+      "pe_ttm": 22.27,
+      "pb": 3.85,
+      "eps_ttm": 46.96,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0894,
+      "position_in_range": 0.6882,
+      "cheapness": 0.3265
+    },
+    {
+      "ticker": "COALINDIA",
+      "company": "Coal India",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Coat-tailing PPFAS: high-dividend, cheap-cashflow value thesis (most-reacted post; stale, Feb-2025).",
+      "latest_post_date": "2025-02-21",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "COALINDIA.NS",
+      "price": 443.5,
+      "high_52w": 491.25,
+      "low_52w": 368.65,
+      "pe_ttm": 7.49,
+      "pb": 2.26,
+      "eps_ttm": 59.21,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0972,
+      "position_in_range": 0.6105,
+      "cheapness": 0.6309
+    },
+    {
+      "ticker": "PURPLEFIN",
+      "company": "Purple Finance",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Early-stage secured-MSME lender \u2014 long structural tailwind but short operating history (screener 544191).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "PURPLEFIN.BO",
+      "price": 67.77,
+      "high_52w": 75.1,
+      "low_52w": 33.0,
+      "pe_ttm": null,
+      "pb": 3.04,
+      "eps_ttm": -1.48,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0976,
+      "position_in_range": 0.8259,
+      "cheapness": 0.3021
+    },
+    {
+      "ticker": "SUPRIYA",
+      "company": "Supriya Lifesciences",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Niche API leader (antihistamine/analgesic) with backward integration and export franchise (~3 posts).",
+      "latest_post_date": "2026-01-29",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "SUPRIYA.NS",
+      "price": 977.15,
+      "high_52w": 1085.0,
+      "low_52w": 545.5,
+      "pe_ttm": 37.61,
+      "pb": 6.57,
+      "eps_ttm": 25.98,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.0994,
+      "position_in_range": 0.8001,
+      "cheapness": 0.2193
+    },
+    {
+      "ticker": "DELHIVERY",
+      "company": "Delhivery",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "Fundamental deep-dive on India's largest 3PL/logistics-tech platform and its path to operating leverage.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "DELHIVERY.NS",
+      "price": 440.5,
+      "high_52w": 490.0,
+      "low_52w": 342.85,
+      "pe_ttm": 119.7,
+      "pb": 3.41,
+      "eps_ttm": 3.68,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.101,
+      "position_in_range": 0.6636,
+      "cheapness": 0.3029
+    },
+    {
+      "ticker": "KRN",
+      "company": "KRN Heat Exchanger and Refrigeration",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "HVAC/heat-exchanger maker riding data-centre cooling demand; management-quality bet.",
+      "latest_post_date": "2026-04-09",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "KRN.NS",
+      "price": 1261.2,
+      "high_52w": 1405.0,
+      "low_52w": 589.8,
+      "pe_ttm": 112.61,
+      "pb": 14.38,
+      "eps_ttm": 11.2,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1023,
+      "position_in_range": 0.8236,
+      "cheapness": 0.2082
+    },
+    {
+      "ticker": "EPL",
+      "company": "EPL Ltd (formerly Essel Propack)",
+      "conviction": "medium",
+      "writers": [
+        "First Principles Investing"
+      ],
+      "paywalled": false,
+      "thesis": "Indorama raising stake in EPL via no-cash rigid-packaging merger after buying Blackstone's stake at Rs240; open-offer/arbitrage angle.",
+      "latest_post_date": "2026-05-03",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "EPL.NS",
+      "price": 224.8,
+      "high_52w": 251.0,
+      "low_52w": 176.4,
+      "pe_ttm": 18.51,
+      "pb": 2.51,
+      "eps_ttm": 12.14,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1044,
+      "position_in_range": 0.6488,
+      "cheapness": 0.4651
+    },
+    {
+      "ticker": "GHCLTEXTIL",
+      "company": "GHCL Textiles",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Demerger special-situation: forced-selling of the spun-off GHCL spinning business creates technical mispricing; positive on textile cycle at depressed valuations after headwinds.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "GHCLTEXTIL.NS",
+      "price": 91.69,
+      "high_52w": 103.37,
+      "low_52w": 65.26,
+      "pe_ttm": 12.45,
+      "pb": 0.58,
+      "eps_ttm": 7.36,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.113,
+      "position_in_range": 0.6935,
+      "cheapness": 0.5169
+    },
+    {
+      "ticker": "STARHEALTH",
+      "company": "Star Health & Allied Insurance",
+      "conviction": "medium",
+      "writers": [
+        "Gaurav Agrawal"
+      ],
+      "paywalled": false,
+      "thesis": "Of the two pure-play health insurers analysed (vs Niva Bupa), Star Health offers good risk-reward off a cyclical low with loss-ratio/claims cycle expected to improve.",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "STARHEALTH.NS",
+      "price": 519.6,
+      "high_52w": 586.25,
+      "low_52w": 412.6,
+      "pe_ttm": 60.83,
+      "pb": 4.05,
+      "eps_ttm": 8.54,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1137,
+      "position_in_range": 0.6162,
+      "cheapness": 0.344
+    },
+    {
+      "ticker": "ANURAS",
+      "company": "Anupam Rasayan India",
+      "conviction": "medium",
+      "writers": [
+        "The Investor Lens (Sajal Kapoor)"
+      ],
+      "paywalled": true,
+      "thesis": "Controlling-stake acquisition of Bliss GVS Pharma framed as forward integration from specialty chemicals into finished formulations \u2014 value creation vs buying time (unique to Investor Lens feed).",
+      "latest_post_date": "2026-05-25",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ANURAS.NS",
+      "price": 1250.3,
+      "high_52w": 1415.0,
+      "low_52w": 1045.2,
+      "pe_ttm": 91.34,
+      "pb": 4.62,
+      "eps_ttm": 13.69,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1164,
+      "position_in_range": 0.5546,
+      "cheapness": 0.3836
+    },
+    {
+      "ticker": "SOUTHWEST",
+      "company": "Southwest Pinnacle Exploration",
+      "conviction": "medium",
+      "writers": [
+        "Ankit Kanodia"
+      ],
+      "paywalled": false,
+      "thesis": "NSE-Emerge-to-mainboard mineral-exploration/drilling contractor gaining relevance as commodity/critical-mineral demand rises. Ticker best-guess (unverified in body).",
+      "latest_post_date": null,
+      "sources": [
+        "new_analyst"
+      ],
+      "symbol": "SOUTHWEST.NS",
+      "price": 242.5,
+      "high_52w": 275.0,
+      "low_52w": 121.0,
+      "pe_ttm": 21.9,
+      "pb": 3.55,
+      "eps_ttm": 11.07,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1182,
+      "position_in_range": 0.789,
+      "cheapness": 0.2948
+    },
+    {
+      "ticker": "ADVENZYMES",
+      "company": "Advanced Enzyme Technologies",
+      "conviction": "medium",
+      "writers": [
+        "Sajal Kapoor"
+      ],
+      "paywalled": true,
+      "thesis": "Enzyme-platform niche leader; probiotics/nutraceutical optionality on a high-ROCE base (~3 posts).",
+      "latest_post_date": "2025-11-12",
+      "sources": [
+        "audit8"
+      ],
+      "symbol": "ADVENZYMES.NS",
+      "price": 368.95,
+      "high_52w": 419.0,
+      "low_52w": 251.95,
+      "pe_ttm": 24.49,
+      "pb": 2.45,
+      "eps_ttm": 15.07,
+      "fetch_ok": true,
+      "pct_below_52w_high": 0.1195,
+      "position_in_range": 0.7004,
+      "cheapness": 0.3492
+    }
+  ]
+}

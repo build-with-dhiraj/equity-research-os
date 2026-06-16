@@ -1,0 +1,100 @@
+{
+  "vault_root": "/Users/pw/invest/vault",
+  "total_notes": 2593,
+  "directed_edges": 8407,
+  "undirected_edges": 6323,
+  "dangling_links": 46,
+  "dangling_examples": {
+    "ATOMIC-NOTE-1": 12,
+    "ATOMIC-NOTE-2": 12,
+    "1989-shareholder-letter": 2,
+    "REPLACE-WITH-RAW-NOTE-SLUG": 2,
+    "ANOTHER-ATOMIC-NOTE": 2,
+    "example-atomic-on-brand-moat": 2,
+    "example-atomic-on-circle-of-competence-test": 2,
+    "raw-note-slug": 1,
+    "atomic-note": 1,
+    "Circle of Competence": 1,
+    "Charlie Munger": 1,
+    "raw-note": 1,
+    "1993-shareholder-letter": 1,
+    "ATOMIC-PRINCIPLE-SLUG": 1,
+    "ANOTHER-PRINCIPLE": 1,
+    "A-THIRD-PRINCIPLE": 1,
+    "REPLACE-WITH-THEME": 1,
+    "note": 1,
+    "atomic-note-about-moat-source": 1
+  },
+  "orphans": 17,
+  "near_orphans": 41,
+  "connected_ge2": 2469,
+  "top_hub": {
+    "id": "temperament-and-patience",
+    "degree": 807
+  },
+  "next_hub": {
+    "id": "mental-models",
+    "degree": 608
+  },
+  "frontmatter_wikilink_notes": 1914,
+  "modularity_method": "louvain (python-louvain, seed=42, weighted)",
+  "dimensions": [
+    {
+      "n": 1,
+      "name": "Link density",
+      "value": 3.2422,
+      "display": "3.242",
+      "grade": "B"
+    },
+    {
+      "n": 2,
+      "name": "Orphan %",
+      "value": 0.6556,
+      "display": "0.66%",
+      "grade": "A"
+    },
+    {
+      "n": 3,
+      "name": "Near-orphan %",
+      "value": 1.5812,
+      "display": "1.58%",
+      "grade": "A"
+    },
+    {
+      "n": 4,
+      "name": "Connected >=2 %",
+      "value": 95.2179,
+      "display": "95.22%",
+      "grade": "A"
+    },
+    {
+      "n": 5,
+      "name": "Top-hub edge-share",
+      "value": 12.7629,
+      "display": "12.76%",
+      "grade": "C"
+    },
+    {
+      "n": 6,
+      "name": "Top:next hub ratio",
+      "value": 1.3273,
+      "display": "1.327",
+      "grade": "A"
+    },
+    {
+      "n": 7,
+      "name": "Modularity",
+      "value": 0.5198,
+      "display": "0.5198",
+      "grade": "A"
+    },
+    {
+      "n": 8,
+      "name": "Frontmatter-wikilink adoption",
+      "value": 73.8141,
+      "display": "73.81%",
+      "grade": "B"
+    }
+  ],
+  "overall_grade": "C"
+}

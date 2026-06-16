@@ -1,0 +1,224 @@
+{
+  "question": "How do circle of competence, temperament, margin of safety, Mr. Market, and patience keep an investor rational and compounding through a crash?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Circle of competence, temperament, margin of safety, Mr. Market, and patience are the core behavioral and analytical tools that keep an investor rational and compounding through a crash, according to Buffett and Munger:\n\n- **Circle of Competence:** By investing only in businesses you deeply understand, you avoid unpredictable risks and severe losses that come from ignorance or misunderstanding. Staying inside your circle of competence means you are less likely to panic or make errors during a crash, because you know what you own and why [[circle-of-competence]], [[circle-of-competence-stay-inside]], [[inversion-and-circle-of-competence-as-paired-risk-reducers]]. Munger is explicit: \"First, is it within my circle of competence? Second, does it offer a margin of safety? ... If it fails any of those tests, I walk away\" [[circle-of-competence-and-margin-of-safety]].\n\n- **Margin of Safety:** Buying only when the price is well below a conservatively estimated intrinsic value protects you from errors in judgment and unforeseen events. The greater the uncertainty or volatility, the larger the margin of safety required. This principle means that even if a crash occurs, you have a buffer against permanent loss, which helps you stay rational and avoid panic selling [[margin-of-safety-volatility-and-the-sell-decision]], [[circle-of-competence-and-margin-of-safety]].\n\n- **Temperament:** Temperament\u2014emotional stability, patience, and rationality\u2014is repeatedly emphasized as more important than intelligence. The ability to remain calm and objective, especially when others are fearful, is what allows you to hold through panics and benefit from compounding. \"It's not that we're so smart, it's we stayed sane\" [[stay-sane-amidst-excess-and-folly]]. \"Our greatest advantage is temperament, not intellect... The difference between people who stay successful and those who crash is emotional stability\" [[cultivate-emotional-restraint]], [[master-emotional-restraint]], [[temperament-over-iq]], [[temperament-over-intellect]], [[temperament-to-hold-through-panics-djco]].\n\n- **Mr. Market:** The Mr. Market parable teaches that market volatility is not risk but opportunity. The rational investor uses volatility to buy at attractive prices and does not sell simply because of price swings. Instead, you hold as long as the business fundamentals are intact and the margin of safety remains, insulating yourself from market emotions [[margin-of-safety-volatility-and-the-sell-decision]], [[temperament-and-patience]], [[proper-attitude-toward-market-movements]].\n\n- **Patience:** The biggest gains come from waiting, not from frequent action. \"Most of the money Warren and I made came from doing absolutely nothing... The big money isn\u2019t in the buying or the selling. It\u2019s in the waiting\" [[patience-and-rationality-win]]. Patience allows compounding to work, as selling in a panic interrupts the compounding process and forfeits long-term gains [[compounding]], [[patience-compounds-over-decades]], [[temperament-and-patience]], [[temperament-to-withstand-volatility]].\n\nTogether, these principles reinforce each other: understanding your investments (circle of competence) and demanding a margin of safety keep you out of trouble; temperament and patience prevent emotional mistakes; and the Mr. Market framework helps you see crashes as opportunities, not threats. This disciplined approach is what allows investors to remain rational, avoid permanent losses, and let compounding work through market crashes [[margin-of-safety-volatility-and-the-sell-decision]], [[temperament-and-patience]], [[compounding]], [[temperament-to-hold-through-panics-djco]], [[contrarian-temperament-during-panic]], [[maintain-rationality-and-discipline]].",
+  "sources": [
+    {
+      "slug": "margin-of-safety-volatility-and-the-sell-decision",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5307919979095459,
+      "citation": "[[margin-of-safety-volatility-and-the-sell-decision]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-hold-through-panics-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3898332118988037,
+      "citation": "[[temperament-to-hold-through-panics-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4306870102882385,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4618994891643524,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-in-the-shareholder-letters-holding-through-panics",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4484046697616577,
+      "citation": "[[temperament-in-the-shareholder-letters-holding-through-panics]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "fear-and-greed-drive-markets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.485566645860672,
+      "citation": "[[fear-and-greed-drive-markets]]",
+      "source_note": "[[warren-buffett-charlie-rose-october-22-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion-and-circle-of-competence-as-paired-risk-reducers",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[inversion-and-circle-of-competence-as-paired-risk-reducers]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48850610852241516,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-iq",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4979950487613678,
+      "citation": "[[temperament-over-iq]]",
+      "source_note": "[[charlie-munger-s-first-1-000-000-the-story-you-ve-never-heard]]",
+      "resolves": true
+    },
+    {
+      "slug": "contrarian-temperament-during-panic",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5102688670158386,
+      "citation": "[[contrarian-temperament-during-panic]]",
+      "source_note": "[[berkshire-cnbc-meeting-2010]]",
+      "resolves": true
+    },
+    {
+      "slug": "RVNL",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[RVNL]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intellect",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5106130242347717,
+      "citation": "[[temperament-over-intellect]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "grow-your-circle-of-competence-through-lifelong-learning",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[grow-your-circle-of-competence-through-lifelong-learning]]",
+      "source_note": "[[how-to-invest-like-buffett-grow-your-circle-of-competence]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-withstand-volatility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5111007690429688,
+      "citation": "[[temperament-to-withstand-volatility]]",
+      "source_note": "[[charlie-munger-reveals-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "stay-sane-amidst-excess-and-folly",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5121500492095947,
+      "citation": "[[stay-sane-amidst-excess-and-folly]]",
+      "source_note": "[[timesaver-edit-2020-daily-journal-annual-meeting-full-introduction-q-a-with-char]]",
+      "resolves": true
+    },
+    {
+      "slug": "cultivate-emotional-restraint",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[cultivate-emotional-restraint]]",
+      "source_note": "[[charlie-munger-how-i-beat-envy-greed-and-fomo]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-rationality-and-discipline",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5132732391357422,
+      "citation": "[[maintain-rationality-and-discipline]]",
+      "source_note": "[[warren-buffett-charlie-rose-november-26-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "master-emotional-restraint",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5163643956184387,
+      "citation": "[[master-emotional-restraint]]",
+      "source_note": "[[charlie-munger-how-i-beat-envy-greed-and-fomo]]",
+      "resolves": true
+    },
+    {
+      "slug": "proper-attitude-toward-market-movements",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5145214200019836,
+      "citation": "[[proper-attitude-toward-market-movements]]",
+      "source_note": "[[charlie-munger-why-calculating-cash-flow-is-a-waste-of-time]]",
+      "resolves": true
+    },
+    {
+      "slug": "TITAGARH",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[TITAGARH]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5157616138458252,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

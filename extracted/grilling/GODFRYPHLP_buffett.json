@@ -1,0 +1,98 @@
+{
+  "question": "Should I pay up for a wonderful consumer franchise like a tobacco company even when it has license risk, ESG headwinds, and expensive valuation? When does the price become too high for even a quality compounder?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "You should be cautious about paying up for a wonderful consumer franchise, even if it has a strong track record. Warren Buffett emphasizes that \"no matter how wonderful a business it is... there always is a risk that you will pay a price where it will take a few years for the business to catch up with the stock\u2014that the stock can get ahead of the business\" [[price-matters-even-for-wonderful-businesses]]. Paying too high a price for a quality business can lead to poor outcomes: \"you can always pay too much for anything\" [[quality-vs-price-overpaying-risk]]. \n\nBuffett and Munger consistently advise that it is \"far better to buy a wonderful company at a fair price than a fair company at a wonderful price\" [[quality-over-price]] [[prioritize-quality-over-price]] [[wonderful-business-at-fair-price]] [[buy-wonderful-businesses-at-fair-prices]]. This means quality matters, but price still matters\u2014a wonderful business does not justify any price.\n\nRegarding license risk and ESG headwinds (such as those facing tobacco companies), Buffett also warns to avoid businesses with \"moral risk,\" as these can be expensive regardless of terms [[avoid-business-with-moral-risk]]. While this note focuses on ethical counterparties, it signals caution around businesses with significant regulatory or reputational risks.\n\nIn summary: Even for a quality compounder, the price can become too high if the stock gets ahead of the business. You should only pay a fair price for a wonderful business, and be especially cautious if there are additional risks such as regulatory or ESG concerns [[price-matters-even-for-wonderful-businesses]] [[quality-vs-price-overpaying-risk]] [[quality-over-price]] [[prioritize-quality-over-price]] [[avoid-business-with-moral-risk]].",
+  "sources": [
+    {
+      "slug": "price-matters-even-for-wonderful-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6081212759017944,
+      "citation": "[[price-matters-even-for-wonderful-businesses]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-business-with-moral-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5842962861061096,
+      "citation": "[[avoid-business-with-moral-risk]]",
+      "source_note": "[[berkshire-letter-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-economic-franchises-with-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5936198830604553,
+      "citation": "[[seek-economic-franchises-with-moats]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price-overpaying-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.606205940246582,
+      "citation": "[[quality-vs-price-overpaying-risk]]",
+      "source_note": "[[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6405186653137207,
+      "citation": "[[quality-over-price]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-with-wonderful-businesses-pays",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6009228229522705,
+      "citation": "[[patience-with-wonderful-businesses-pays]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-of-acquisitions-matters-more-than-size",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.604446291923523,
+      "citation": "[[quality-of-acquisitions-matters-more-than-size]]",
+      "source_note": "[[warren-buffett-bnsf-acquisition-january-20-2010]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6153442859649658,
+      "citation": "[[prioritize-quality-over-price]]",
+      "source_note": "[[berkshire-letter-1981]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6096911430358887,
+      "citation": "[[buy-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    }
+  ]
+}

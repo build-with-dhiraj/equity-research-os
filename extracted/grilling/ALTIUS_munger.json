@@ -1,0 +1,98 @@
+{
+  "question": "how should I judge a levered infrastructure income vehicle, the durability of its cash distributions, and where leverage and tenant concentration could kill me",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To judge a levered infrastructure income vehicle and the durability of its cash distributions, you should assess both quantitative and qualitative factors such as competitive position, management quality, and financial strength [[evaluate-multiple-business-factors]] [[consider-qualitative-factors]]. Focus on the overall business model and capital allocation, not just operational details [[focus-on-big-picture-not-detail]].\n\nRegarding leverage, excessive leverage is one of the main factors that can ruin investors. It should generally be avoided unless the opportunity is extraordinary and the risks are well understood [[margin-of-safety-avoid-excessive-leverage]]. You should never use so much leverage that a single event can wipe you out, and you should structure your investments so that no single event can cause a catastrophic loss [[never-risk-catastrophic-loss]]. This means being wary of both high leverage and tenant concentration, as either could threaten the durability of cash distributions and potentially lead to permanent capital loss [[avoid-permanent-capital-loss]].\n\nIn summary:  \n- Assess both the numbers and the qualitative strengths of the vehicle [[evaluate-multiple-business-factors]].\n- Avoid excessive leverage and high tenant concentration to prevent catastrophic loss [[never-risk-catastrophic-loss]] [[margin-of-safety-avoid-excessive-leverage]].\n- Prioritize the durability and safety of cash flows over chasing higher returns with riskier structures [[avoid-permanent-capital-loss]].",
+  "sources": [
+    {
+      "slug": "evaluate-business-qualitatively-and-quantitatively",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4944639801979065,
+      "citation": "[[evaluate-business-qualitatively-and-quantitatively]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-leverage-not-trade-time-for-money",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[build-leverage-not-trade-time-for-money]]",
+      "source_note": "[[charlie-munger-6-career-mistakes-that-keep-you-poor-no-matter-how-hard-you-work]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-multiple-business-factors",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5128472447395325,
+      "citation": "[[evaluate-multiple-business-factors]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-leverage-not-just-trade-time",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[build-leverage-not-just-trade-time]]",
+      "source_note": "[[charlie-munger-6-career-mistakes-that-keep-you-poor-no-matter-how-hard-you-work]]",
+      "resolves": true
+    },
+    {
+      "slug": "consider-qualitative-factors",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5131900310516357,
+      "citation": "[[consider-qualitative-factors]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    },
+    {
+      "slug": "never-risk-catastrophic-loss",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[never-risk-catastrophic-loss]]",
+      "source_note": "[[charlie-munger-s-secret-strategy-that-keeps-you-rich-even-when-others-go-broke]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-permanent-capital-loss",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5210525393486023,
+      "citation": "[[avoid-permanent-capital-loss]]",
+      "source_note": "[[charlie-munger-always-hold-cash-to-prepare-for-crashes]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-big-picture-not-detail",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5210579037666321,
+      "citation": "[[focus-on-big-picture-not-detail]]",
+      "source_note": "[[charlie-munger-always-hold-cash-to-prepare-for-crashes]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-avoid-excessive-leverage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5211010575294495,
+      "citation": "[[margin-of-safety-avoid-excessive-leverage]]",
+      "source_note": "[[timesaver-2023-daily-journal-annual-meeting-with-charlie-munger-of-berkshire-hat]]",
+      "resolves": true
+    },
+    {
+      "slug": "concentrate-on-understood-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[concentrate-on-understood-businesses]]",
+      "source_note": "[[charlie-munger-how-to-invest-small-amounts-of-money]]",
+      "resolves": true
+    }
+  ]
+}

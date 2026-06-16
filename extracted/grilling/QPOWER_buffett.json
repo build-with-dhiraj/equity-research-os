@@ -1,0 +1,98 @@
+{
+  "question": "quality of earnings and margin of safety when a small company scales capacity aggressively ahead of demand at a very high multiple",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When a small company aggressively scales capacity ahead of demand and trades at a very high multiple, both the quality of earnings and the margin of safety are critical concerns.\n\nA high price-to-book ratio (which often accompanies high multiples) typically indicates a very low margin of safety for investors, suggesting increased risk if future expectations are not met [[31-how-to-calculate-stock-terms]]. Warren Buffett emphasizes that a margin of safety in the purchase price is essential for investment success, and investors should only buy at prices significantly below calculated value [[insist-on-margin-of-safety]] [[maintain-margin-of-safety]]. This principle is even more important when uncertainty is high, as with companies making aggressive capacity expansions ahead of proven demand; in such cases, the required margin of safety should be larger [[circle-of-competence-and-margin-of-safety]].\n\nRegarding earnings quality, Buffett stresses the importance of being able to reasonably predict future earnings and focusing on per-share results rather than just total earnings, as dilution or overexpansion can erode shareholder value [[focus-on-per-share-results-not-just-total-earnings]] [[maintain-margin-of-safety]]. If a company\u2019s earnings are not predictable due to aggressive expansion, the investment becomes riskier and demands an even greater margin of safety [[circle-of-competence-and-margin-of-safety]].\n\nIn summary, investing in a small company scaling aggressively at a high multiple presents significant risks to both earnings quality and margin of safety. Buffett\u2019s approach would require a clear, substantial margin of safety and a high degree of confidence in the predictability and quality of future earnings before considering such an investment [[require-margin-of-safety]] [[circle-of-competence-and-margin-of-safety]] [[31-how-to-calculate-stock-terms]].",
+  "sources": [
+    {
+      "slug": "insist-on-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.52138352394104,
+      "citation": "[[insist-on-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5238926410675049,
+      "citation": "[[margin-of-safety-through-undervaluation]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-growth-for-large-firms",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5289495587348938,
+      "citation": "[[quality-over-growth-for-large-firms]]",
+      "source_note": "[[berkshire-hathaway-stock-pulls-back-from-record-high-on-earnings]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-per-share-results-not-just-total-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5306127071380615,
+      "citation": "[[focus-on-per-share-results-not-just-total-earnings]]",
+      "source_note": "[[berkshire-letter-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "require-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[require-margin-of-safety]]",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5323719382286072,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "low-price-to-book-indicates-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[low-price-to-book-indicates-margin-of-safety]]",
+      "source_note": "[[31-how-to-calculate-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5411344766616821,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5445757508277893,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation-and-diversification",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5499886274337769,
+      "citation": "[[margin-of-safety-through-undervaluation-and-diversification]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    }
+  ]
+}

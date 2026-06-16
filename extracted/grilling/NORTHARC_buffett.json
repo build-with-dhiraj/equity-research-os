@@ -1,0 +1,98 @@
+{
+  "question": "How do Buffett and Munger evaluate a bank/lender \u2014 cost of funds, underwriting discipline, ROA/ROE, leverage, management quality and margin of safety? Apply to a financial-inclusion NBFC at ~1.2x book and 11% ROE.",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett and Munger evaluate banks and lenders by focusing on several key criteria:\n\n1. **Underwriting Discipline:** They emphasize that underwriting discipline and caution must take precedence over growth ambitions to ensure long-term profitability and safety. This means the lender must prioritize sound lending practices over rapid expansion [[underwriting-discipline-trumps-growth-in-insurance]], [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]].\n\n2. **Return on Equity (ROE):** High ROE is a sign of quality. Applying multiple financial criteria, including high ROE, helps filter for higher-quality, safer investments [[apply-multiple-financial-criteria-to-narrow-candidates]].\n\n3. **Leverage and Cost of Funds:** Low debt-to-equity (i.e., prudent leverage) is preferred, as excessive leverage increases risk. The cost of funds should be low enough to allow for profitable lending [[apply-multiple-financial-criteria-to-narrow-candidates]].\n\n4. **Margin of Safety:** They require a margin of safety between the price paid and a conservative estimate of intrinsic value. A low price-to-book ratio typically indicates a higher margin of safety [[intrinsic-value-discount-to-value]], [[demand-margin-of-safety-in-valuations]], [[low-price-to-book-indicates-margin-of-safety]].\n\n5. **Management Quality:** While not explicitly detailed in the retrieved notes, underwriting discipline and conservative reserving are seen as proxies for strong management [[underwriting-discipline-trumps-growth-in-insurance]], [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]].\n\n6. **Relative Value:** Asset values should be measured relative to prevailing interest rates and alternative returns [[value-assets-relative-to-interest-rates]], [[focus-on-intrinsic-value-relative-to-interest-rates]].\n\n**Application to a financial-inclusion NBFC at ~1.2x book and 11% ROE:**\n\n- **Price-to-Book:** At 1.2x book, the margin of safety is modest but not excessive. Buffett prefers lower price-to-book for greater safety, but 1.2x is not high [[low-price-to-book-indicates-margin-of-safety]].\n- **ROE:** An 11% ROE is reasonable but not outstanding. Buffett and Munger would compare this to alternative returns and prevailing interest rates to judge adequacy [[apply-multiple-financial-criteria-to-narrow-candidates]], [[focus-on-intrinsic-value-relative-to-interest-rates]].\n- **Underwriting Discipline:** The investment is more attractive if the NBFC demonstrates strong underwriting discipline and conservative risk management [[underwriting-discipline-trumps-growth-in-insurance]], [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]].\n- **Leverage and Cost of Funds:** These should be prudent and competitive, supporting sustainable owner earnings [[apply-multiple-financial-criteria-to-narrow-candidates]], [[focus-on-owner-earnings]].\n- **Margin of Safety:** The modest price-to-book and average ROE suggest a limited margin of safety unless underwriting and management are clearly superior [[intrinsic-value-discount-to-value]], [[demand-margin-of-safety-in-valuations]], [[low-price-to-book-indicates-margin-of-safety]].\n\nIn summary, Buffett and Munger would require evidence of strong underwriting discipline, prudent leverage, and a clear margin of safety at the current valuation. An 11% ROE at 1.2x book is acceptable but not compelling unless the NBFC\u2019s management and risk controls are demonstrably superior [[apply-multiple-financial-criteria-to-narrow-candidates]], [[underwriting-discipline-trumps-growth-in-insurance]], [[low-price-to-book-indicates-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5630794763565063,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-assets-relative-to-interest-rates",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5168195962905884,
+      "citation": "[[value-assets-relative-to-interest-rates]]",
+      "source_note": "[[warren-buffett-on-pilot-flying-j-deal-wells-fargo-scandal-october-3-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety-in-valuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5245188474655151,
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-margin-of-safety-against-liabilities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.526311993598938,
+      "citation": "[[build-margin-of-safety-against-liabilities]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "underwriting-discipline-trumps-growth-in-insurance",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[underwriting-discipline-trumps-growth-in-insurance]]",
+      "source_note": "[[berkshire-letter-2005]]",
+      "resolves": true
+    },
+    {
+      "slug": "apply-multiple-financial-criteria-to-narrow-candidates",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5292848348617554,
+      "citation": "[[apply-multiple-financial-criteria-to-narrow-candidates]]",
+      "source_note": "[[32-how-to-use-a-stock-screener]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-relative-to-interest-rates",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.539277970790863,
+      "citation": "[[focus-on-intrinsic-value-relative-to-interest-rates]]",
+      "source_note": "[[warren-buffett-on-apple-airlines-trump-berkshire-s-cash-pile-february-27-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]",
+      "source_note": "[[berkshire-letter-2002]]",
+      "resolves": true
+    },
+    {
+      "slug": "low-price-to-book-indicates-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[low-price-to-book-indicates-margin-of-safety]]",
+      "source_note": "[[31-how-to-calculate-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5459052324295044,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    }
+  ]
+}

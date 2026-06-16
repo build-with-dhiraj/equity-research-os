@@ -1,0 +1,98 @@
+{
+  "question": "How does Buffett evaluate owner earnings and quality of earnings for a cyclical capital-intensive manufacturer, and when does a mid-cycle valuation justify buying a business with lumpy earnings and high reinvestment needs?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett evaluates owner earnings as the key metric, rather than just reported profits, especially for capital-intensive and cyclical businesses. Owner earnings represent the true cash flow available to owners after accounting for necessary reinvestment in the business [[owner-earnings-focus]]. He emphasizes that investment decisions should be based on the intrinsic value of the business and its ability to generate owner earnings, not on short-term accounting numbers or market fluctuations [[focus-on-intrinsic-value-not-accounting-numbers]].\n\nFor cyclical, capital-intensive manufacturers with lumpy earnings and high reinvestment needs, Buffett prefers businesses with high returns on capital and low capital requirements, as these allow for more reliable and attractive owner earnings [[prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements]]. However, if considering a business with lumpy earnings and high reinvestment needs, a mid-cycle valuation may only justify buying if the long-term owner earnings and intrinsic value are compelling, and if capital allocation is prudent and likely to increase per-share intrinsic value [[capital-allocation-matters]].\n\nBuffett also stresses the importance of understanding the business and its stability, as this allows for a more reliable assessment of future value [[invest-in-understandable-and-stable-businesses]]. In summary, for such manufacturers, Buffett would focus on normalized owner earnings over the cycle, prudent capital allocation, and intrinsic value\u2014buying only if these factors justify the investment at a sensible price [[owner-earnings-focus]][[capital-allocation-matters]][[focus-on-intrinsic-value-not-accounting-numbers]].",
+  "sources": [
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40155380964279175,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41677340865135193,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41840124130249023,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[capital-allocation-matters]]",
+      "source_note": "[[berkshire-letter-1977]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-short-term-stock-movements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43597984313964844,
+      "citation": "[[focus-on-intrinsic-value-not-short-term-stock-movements]]",
+      "source_note": "[[warren-buffett-on-why-berkshire-doesn-t-pay-dividends-may-7-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4360477328300476,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-numbers",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4396840035915375,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-numbers]]",
+      "source_note": "[[berkshire-letter-1983]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-and-stable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4447842538356781,
+      "citation": "[[invest-in-understandable-and-stable-businesses]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-high-returns-on-capital-and-low-capital-requirements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    }
+  ]
+}

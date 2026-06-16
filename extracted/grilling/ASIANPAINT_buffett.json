@@ -1,0 +1,98 @@
+{
+  "question": "Asian Paints is a market-dominant franchise in decorative paints \u2014 Buffett on whether you should pay up significantly (P/E 58x) for a wonderful consumer franchise that is well-known and admired but facing genuine competitive disruption for the first time in decades, with ROCE compressing from 38% to 26%. Is it a wonderful business at a fair price or a fair business at a wonderful price trap?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett consistently emphasizes that it is better to buy a wonderful (high-quality, market-dominant) business at a fair price than a fair business at a wonderful price, because quality and durability matter more than initial bargain pricing. He notes, \"It\u2019s far better to buy a wonderful company at a fair price than a fair company at a wonderful price\" and that \"time is the friend of the wonderful business\" [[quality-over-price]], [[focus-on-quality-over-cheapness]], [[wonderful-business-at-fair-price]], [[prefer-great-businesses-at-fair-prices]]. \n\nHowever, the context also warns that this principle applies only if the business remains wonderful\u2014meaning it retains its durable competitive advantages. If genuine competitive disruption is eroding those advantages (as seen in compressing ROCE and new threats), the business may no longer qualify as \"wonderful,\" and paying up for it could become a trap. Buffett\u2019s wisdom suggests careful evaluation: if Asian Paints is still a wonderful business despite disruption, paying a fair price (not an excessive one) is justified. If disruption has materially weakened its franchise, it may be a fair business at a wonderful price trap [[wonderful-business-at-fair-price]], [[quality-over-price]], [[focus-on-quality-over-cheapness]], [[prefer-great-businesses-at-fair-prices]].\n\nIn summary: Buffett would advise prioritizing quality and durability, but warns that paying up for a business facing genuine competitive disruption and declining returns may not be wise unless its competitive advantages remain intact [[wonderful-business-at-fair-price]], [[quality-over-price]], [[focus-on-quality-over-cheapness]], [[prefer-great-businesses-at-fair-prices]].",
+  "sources": [
+    {
+      "slug": "prefer-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.592427134513855,
+      "citation": "[[prefer-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-fair-businesses-at-wonderful-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6081571578979492,
+      "citation": "[[buy-fair-businesses-at-wonderful-prices]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc]]",
+      "resolves": true
+    },
+    {
+      "slug": "adapt-to-local-tastes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6137987375259399,
+      "citation": "[[adapt-to-local-tastes]]",
+      "source_note": "[[warren-buffett-and-berkshire-hathaway-why-dairy-queen-is-popular-around-the-worl]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-partial-ownership-of-wonderful-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.620271623134613,
+      "citation": "[[prefer-partial-ownership-of-wonderful-businesses]]",
+      "source_note": "[[berkshire-letter-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-wonderful-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.622663676738739,
+      "citation": "[[buy-wonderful-businesses-at-fair-prices]]",
+      "source_note": "[[berkshire-letter-2023]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6276401281356812,
+      "citation": "[[quality-over-price]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-quality-businesses-over-full-ownership-of-mediocre-ones",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.630718469619751,
+      "citation": "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]",
+      "source_note": "[[berkshire-letter-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6962361335754395,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-over-cheapness",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6334920525550842,
+      "citation": "[[focus-on-quality-over-cheapness]]",
+      "source_note": "[[warren-buffett-lecture-university-of-georgia-2001]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-great-businesses-at-fair-prices",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.640954315662384,
+      "citation": "[[prefer-great-businesses-at-fair-prices]]",
+      "source_note": "[[warren-buffett-heinz-deal-march-4-2013]]",
+      "resolves": true
+    }
+  ]
+}

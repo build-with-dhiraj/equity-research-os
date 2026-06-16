@@ -1,0 +1,98 @@
+{
+  "question": "Buffett owner-earnings quality test: How should I evaluate a small-cap manufacturer with high working capital intensity and lumpy capex? What does normalized owner earnings look like for a capital goods business and when does inventory-heavy manufacturing still generate real shareholder value?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To evaluate a small-cap manufacturer with high working capital intensity and lumpy capex, you should focus on owner earnings rather than reported profits or GAAP net income. Owner earnings are calculated as reported earnings plus non-cash charges minus the capital required to maintain the business's competitive position, which better approximates the true economic earnings for shareholders, especially in capital-intensive businesses[[owner-earnings-vs-accounting-earnings]][[owner-earnings-focus]][[owners-earnings-vs-accounting-earnings]][[focus-on-owner-earnings-not-accounting-profits]].\n\nFor a capital goods business, normalized owner earnings reflect the sustainable cash generation after accounting for the recurring capital expenditures needed to maintain and grow the business. This means you must adjust for the lumpy nature of capex by averaging maintenance capital spending over a cycle, rather than relying on a single year's figure. Similarly, high working capital intensity (such as inventory-heavy manufacturing) requires careful assessment of whether the business consistently converts its operating earnings into cash for shareholders, after funding necessary inventory and receivables[[owner-earnings-vs-accounting-earnings]][[focus-on-intrinsic-value-not-accounting-noise]].\n\nInventory-heavy manufacturing can still generate real shareholder value if the business produces normalized owner earnings that exceed the capital it must continually invest. The key is to focus on the cash generated for owners, not just reported earnings, and to judge management by their capital allocation skill and owner alignment[[judge-management-by-capital-allocation-and-owner-alignment]][[value-of-owner-aligned-capital-allocation]]. Even in capital-intensive businesses, shareholder value is created when thoughtful capital allocation and a focus on owner earnings drive long-term returns[[prefer-capital-efficient-businesses-but-scale-matters]][[value-of-owner-aligned-capital-allocation]].\n\nIn summary, for such a manufacturer:\n- Calculate owner earnings by adjusting reported profits for non-cash charges and averaging maintenance capex and working capital needs.\n- Focus on normalized earning power, not short-term accounting fluctuations.\n- Assess whether management allocates capital wisely and treats shareholders well.\n- Real shareholder value is generated when normalized owner earnings consistently exceed the capital required to sustain and grow the business[[owner-earnings-vs-accounting-earnings]][[focus-on-intrinsic-value-not-accounting-noise]][[judge-management-by-capital-allocation-and-owner-alignment]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3506277799606323,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-alignment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3511274456977844,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-alignment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.353970468044281,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35501667857170105,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3683885931968689,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3710804581642151,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3731282949447632,
+      "citation": "[[focus-on-operating-earnings-not-accounting-noise]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-capital-efficient-businesses-but-scale-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[prefer-capital-efficient-businesses-but-scale-matters]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.37528955936431885,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price-in-acquisitions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[quality-vs-price-in-acquisitions]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    }
+  ]
+}

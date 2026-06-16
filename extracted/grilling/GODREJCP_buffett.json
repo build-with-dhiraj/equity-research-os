@@ -1,0 +1,98 @@
+{
+  "question": "Godrej Consumer Products (India) earns ROCE 17% with clean FCF over 4 years, holds 48% insecticide market share (Goodknight/HIT), number 1 in hair colour by volume, number 2 in soaps. But international business (Africa, Indonesia) adds execution risk and the stock trades at PE 50-55x. How does Buffett think about consumer staples franchises with emerging market exposure and the margin of safety required for such premium valuations?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes investing in companies with enduring competitive advantages\u2014strong moats\u2014such as dominant brands and market leadership, which support long-term value creation and resilience [[moats-drive-long-term-value]]. In the case of consumer staples franchises, a leading market share and strong brands (like Goodknight/HIT in insecticides and leadership in hair colour and soaps) provide pricing power and act as a protective moat, especially during inflationary periods [[brands-as-inflation-protection]].\n\nHowever, Buffett is also clear that a margin of safety is essential: one should only invest at a significant discount to intrinsic value [[demand-a-margin-of-safety]]. He favors companies with low price-to-earnings ratios and healthy dividends to ensure value and income [[seek-value-in-low-pe-high-dividend-stocks]]. A high PE ratio (such as 50-55x) suggests a premium valuation, which reduces the margin of safety and increases risk, especially when combined with execution risks from international operations [[demand-a-margin-of-safety]].\n\nBuffett also stresses the importance of understanding the business and its risks thoroughly before investing [[avoid-investing-in-industries-you-dont-understand]]. Emerging market exposure adds complexity and potential execution risk, which would require an even greater margin of safety.\n\nIn summary, while Buffett appreciates strong consumer franchises with durable moats, he insists on a margin of safety\u2014buying well below intrinsic value\u2014and prefers lower PE ratios. Premium valuations with added execution risks from emerging markets would make him cautious, and he would likely avoid paying such high multiples without a substantial margin of safety [[demand-a-margin-of-safety]] [[seek-value-in-low-pe-high-dividend-stocks]] [[avoid-investing-in-industries-you-dont-understand]].",
+  "sources": [
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5008236169815063,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-investing-in-industries-you-dont-understand",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5256255865097046,
+      "citation": "[[avoid-investing-in-industries-you-dont-understand]]",
+      "source_note": "[[berkshire-cnbc-meeting-1994]]",
+      "resolves": true
+    },
+    {
+      "slug": "buybacks-only-when-below-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5411852598190308,
+      "citation": "[[buybacks-only-when-below-intrinsic-value]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-value-in-low-pe-high-dividend-stocks",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5412580370903015,
+      "citation": "[[seek-value-in-low-pe-high-dividend-stocks]]",
+      "source_note": "[[warren-buffett-is-ahead-of-the-game-with-japanese-investments-laductrading-found]]",
+      "resolves": true
+    },
+    {
+      "slug": "brands-as-inflation-protection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5426682233810425,
+      "citation": "[[brands-as-inflation-protection]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5451990962028503,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-margin-of-safety-by-comparing-book-value-and-market-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[use-margin-of-safety-by-comparing-book-value-and-market-price]]",
+      "source_note": "[[4-pe-finding-basic-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-as-an-investment-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5476842522621155,
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-companies-with-strong-capital-return",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5521013736724854,
+      "citation": "[[seek-companies-with-strong-capital-return]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-2023-annual-shareholders-me]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-integral-companies-with-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5531338453292847,
+      "citation": "[[invest-in-integral-companies-with-moats]]",
+      "source_note": "[[warren-buffett-is-ahead-of-the-game-with-japanese-investments-laductrading-found]]",
+      "resolves": true
+    }
+  ]
+}

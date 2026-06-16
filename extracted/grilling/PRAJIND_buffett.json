@@ -1,0 +1,98 @@
+{
+  "question": "For a cyclical order-book business with trough earnings: how does Buffett think about owner earnings on normalised margins, buying quality compounders at fair price versus great price, and what margin of safety is appropriate when the business has a narrow moat and lumpy revenue?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett emphasizes that investors should only invest in businesses they can understand and that are stable, as this allows for reliable assessment of future value and owner earnings. For cyclical, order-book businesses with trough earnings, instability and lumpy revenue make intrinsic value estimation difficult, so Buffett would likely be cautious unless he can confidently normalize margins and earnings [[invest-in-understandable-and-stable-businesses]], [[stability-required-for-intrinsic-value-estimation]].\n\nWhen a business has a narrow moat and unpredictable earnings, Buffett insists on a larger margin of safety\u2014meaning the purchase price must be significantly below calculated intrinsic value to compensate for uncertainty and volatility [[circle-of-competence-and-margin-of-safety]], [[maintain-margin-of-safety]], [[buy-with-margin-of-safety-using-intrinsic-value]]. He advises buying at prices so attractive that even a mediocre outcome yields satisfactory results [[margin-of-safety-through-purchase-price]].\n\nBuffett is comfortable buying quality compounders at fair value and accumulating patiently, but he avoids paying large premiums, especially for businesses with less predictable earnings and narrower moats [[buy-at-fair-value-and-accumulate-patiently]]. Ultimately, he approaches investments with an owner-oriented mindset, focusing on long-term earnings and prudent capital allocation, but only when the business is understandable and stable enough for reliable forecasts [[owner-oriented-thinking-in-investment]], [[invest-in-understandable-and-stable-businesses]], [[stability-required-for-intrinsic-value-estimation]].\n\nIn summary: For a cyclical, narrow-moat business with lumpy revenue, Buffett would require a substantial margin of safety, only invest if he can reasonably normalize earnings, and would be wary of paying more than fair value unless the business is stable and understandable [[circle-of-competence-and-margin-of-safety]], [[maintain-margin-of-safety]], [[stability-required-for-intrinsic-value-estimation]], [[buy-at-fair-value-and-accumulate-patiently]].",
+  "sources": [
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.393014520406723,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-with-margin-of-safety-using-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3999575078487396,
+      "citation": "[[buy-with-margin-of-safety-using-intrinsic-value]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-purchase-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4009227156639099,
+      "citation": "[[margin-of-safety-through-purchase-price]]",
+      "source_note": "[[buffett-partnership-letter-1963]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-at-fair-value-and-accumulate-patiently",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4016484022140503,
+      "citation": "[[buy-at-fair-value-and-accumulate-patiently]]",
+      "source_note": "[[berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40292343497276306,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-health",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4046045243740082,
+      "citation": "[[focus-on-long-term-business-health]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40850603580474854,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-and-stable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40997055172920227,
+      "citation": "[[invest-in-understandable-and-stable-businesses]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4105049669742584,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "stability-required-for-intrinsic-value-estimation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4109843373298645,
+      "citation": "[[stability-required-for-intrinsic-value-estimation]]",
+      "source_note": "[[21-warren-buffett-intrinsic-value-calculation-rule-4]]",
+      "resolves": true
+    }
+  ]
+}

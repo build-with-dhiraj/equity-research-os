@@ -1,0 +1,98 @@
+{
+  "question": "what is a real durable moat in specialized capital equipment, and how do I invert the risk of paying ninety times earnings for a niche maker",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A real durable moat in specialized capital equipment is a sustainable competitive advantage that protects a business from competition and allows it to prosper over the long term. Such moats can be created by factors like economies of scale, strong brand, or superior distribution, making it very hard for competitors to dislodge the company [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[advantages-of-scale-and-moats]], [[invest-in-durable-competitive-advantage]]. However, it is crucial to recognize that not all moats are permanent\u2014technological change and competition can erode even strong advantages [[recognize-the-limits-of-moats]].\n\nTo invert the risk of paying ninety times earnings for a niche maker, you must not be charmed by the appearance of a moat alone. Even a strong market position does not guarantee investment success if the underlying business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]]. You should focus on businesses with durable competitive advantages that you can understand and reasonably predict will persist for many years [[focus-on-durable-competitive-advantage]]. Additionally, always consider the possibility that the moat may not be as enduring as it appears, and be wary of overpaying for growth or perceived safety [[recognize-the-limits-of-moats]].\n\nIn summary: Seek truly durable moats, be skeptical of high valuations even in niche markets, and rigorously assess whether the competitive advantage will last over the long term [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[focus-on-durable-competitive-advantage]], [[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4041424095630646,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40488511323928833,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43455302715301514,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43663713335990906,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44074392318725586,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45047277212142944,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4525548219680786,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4554174542427063,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46377789974212646,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-leverage-and-complexity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[avoid-leverage-and-complexity]]",
+      "source_note": "[[charlie-munger-why-20-000-changes-everything-the-number-wall-street-laughs-at]]",
+      "resolves": true
+    }
+  ]
+}

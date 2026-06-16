@@ -1,0 +1,98 @@
+{
+  "question": "How should an investor evaluate owner earnings quality and margin of safety for a capital goods / engineering company in an operating-leverage inflection phase - with high working capital, low current ROCE but strong order book growth?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To evaluate owner earnings quality and margin of safety for a capital goods or engineering company in an operating-leverage inflection phase, you should:\n\n1. Focus on owner earnings, not just reported profits. Owner earnings are calculated as reported earnings plus non-cash charges minus the capital required to maintain the business\u2019s competitive position. This measure gives a truer picture of economic earnings, especially important when current ROCE is low but the order book is growing, as it reflects the underlying earning power rather than short-term accounting results or temporary working capital swings [[owner-earnings-focus]] [[owner-earnings-vs-accounting-earnings]].\n\n2. Analyze the business as an owner would, emphasizing long-term normalized earning power and intrinsic value, not short-term accounting fluctuations. This is crucial during inflection phases when reported metrics may be temporarily depressed due to high working capital needs or investments for future growth [[focus-on-intrinsic-value-not-accounting-noise]] [[focus-on-intrinsic-value-and-owner-earnings]] [[owner-oriented-analysis]].\n\n3. Insist on a margin of safety by purchasing at a significant discount to intrinsic value. This is especially important in capital-intensive, cyclical businesses where operating leverage can amplify both upside and downside. A low price-to-book ratio can indicate a higher margin of safety, but you must ensure the book value reflects real, productive assets and not just inflated working capital [[insist-on-margin-of-safety]] [[demand-a-margin-of-safety]] [[low-price-to-book-indicates-margin-of-safety]].\n\n4. Evaluate whether you truly understand the business\u2019s economics and capital needs before sizing your position. In inflection phases, it\u2019s critical to assess if the company\u2019s investments and working capital build-up will translate into sustainable owner earnings growth [[owner-earnings-vs-accounting-earnings]].\n\nIn summary: Focus on normalized owner earnings and intrinsic value, not just current ROCE or accounting profits. Insist on a margin of safety in your purchase price, and analyze the business as a long-term owner, especially during periods of operating leverage and growth investment [[owner-earnings-focus]] [[owner-earnings-vs-accounting-earnings]] [[focus-on-intrinsic-value-not-accounting-noise]] [[insist-on-margin-of-safety]] [[owner-oriented-analysis]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44900816679000854,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45202213525772095,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "insist-on-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4833839237689972,
+      "citation": "[[insist-on-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48384255170822144,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48444950580596924,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "low-price-to-book-indicates-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[low-price-to-book-indicates-margin-of-safety]]",
+      "source_note": "[[31-how-to-calculate-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49130740761756897,
+      "citation": "[[owner-oriented-analysis]]",
+      "source_note": "[[berkshire-letter-1980]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-and-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49371689558029175,
+      "citation": "[[focus-on-intrinsic-value-and-owner-earnings]]",
+      "source_note": "[[berkshire-letter-2020]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-market-swings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49587059020996094,
+      "citation": "[[focus-on-operating-earnings-not-market-swings]]",
+      "source_note": "[[berkshire-letter-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49690258502960205,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    }
+  ]
+}

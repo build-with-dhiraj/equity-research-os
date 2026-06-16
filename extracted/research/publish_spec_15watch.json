@@ -1,0 +1,372 @@
+{
+  "stocks": [
+    {
+      "ticker": "UNIECOM",
+      "company": "Unicommerce eSolutions Ltd",
+      "verdict": "WATCH",
+      "conviction": 3,
+      "current_price": 90.17,
+      "buy_below": 77,
+      "sell_target": 176,
+      "mos_pct": 48.7,
+      "iv_low": 106,
+      "iv_base": 176,
+      "iv_high": 350,
+      "expected_irr_pct": 16.6,
+      "primary_author": "Uday Chandak",
+      "author_handle": "udaychandak",
+      "author_rgb": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "capture_path": "extracted/research/source_captures/UNICOMMERCE.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/UNICOMMERCE.md",
+      "note": "sell re-anchored to iv_base per inversion (iv_high suspect)"
+    },
+    {
+      "ticker": "ANTHEM",
+      "company": "Anthem Biosciences Ltd",
+      "verdict": "WATCH",
+      "conviction": 3,
+      "current_price": 788.7,
+      "buy_below": 420,
+      "sell_target": 793,
+      "mos_pct": -40.9,
+      "iv_low": 377,
+      "iv_base": 560,
+      "iv_high": 793,
+      "expected_irr_pct": -6.6,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/ANTHEM.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/ANTHEM.md"
+    },
+    {
+      "ticker": "BLUEJET",
+      "company": "Blue Jet Healthcare Ltd",
+      "verdict": "WATCH",
+      "conviction": 3,
+      "current_price": 512.5,
+      "buy_below": 255,
+      "sell_target": 496,
+      "mos_pct": -48.6,
+      "iv_low": 200,
+      "iv_base": 345,
+      "iv_high": 496,
+      "expected_irr_pct": -7.6,
+      "primary_author": "Manthan Rastogi",
+      "author_handle": "manthanrastogi",
+      "author_rgb": [
+        0.7,
+        0.2,
+        0.45
+      ],
+      "capture_path": "extracted/research/source_captures/BLUEJET.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/BLUEJET.md"
+    },
+    {
+      "ticker": "CARBORUNIV",
+      "company": "Carborundum Universal Ltd",
+      "verdict": "WATCH",
+      "conviction": 3,
+      "current_price": 1053,
+      "buy_below": 780,
+      "sell_target": 1024,
+      "mos_pct": -54.3,
+      "iv_low": 462,
+      "iv_base": 682,
+      "iv_high": 1024,
+      "expected_irr_pct": 4,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/CARBORUNIV.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/CARBORUNIV.md"
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "company": "Neuland Laboratories Ltd",
+      "verdict": "WATCH",
+      "conviction": 3,
+      "current_price": 17198,
+      "buy_below": 10360,
+      "sell_target": 14465,
+      "mos_pct": -66,
+      "iv_low": 6830,
+      "iv_base": 10360,
+      "iv_high": 14465,
+      "expected_irr_pct": -0.6,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/NEULANDLAB.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/NEULANDLAB.md"
+    },
+    {
+      "ticker": "TARSONS",
+      "company": "Tarsons Products Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 205.35,
+      "buy_below": 133,
+      "sell_target": 413,
+      "mos_pct": 7.1,
+      "iv_low": 109,
+      "iv_base": 221,
+      "iv_high": 413,
+      "expected_irr_pct": 8,
+      "primary_author": "Rohit Tomar",
+      "author_handle": "rtomar",
+      "author_rgb": [
+        0.5,
+        0.45,
+        0.05
+      ],
+      "capture_path": "extracted/research/source_captures/TARSONS.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/TARSONS.md"
+    },
+    {
+      "ticker": "AARTIDRUGS",
+      "company": "Aarti Drugs Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 371.7,
+      "buy_below": 300,
+      "sell_target": 560,
+      "mos_pct": -3.2,
+      "iv_low": 250,
+      "iv_base": 360,
+      "iv_high": 560,
+      "expected_irr_pct": 11,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/AARTIDRUGS.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/AARTIDRUGS.md"
+    },
+    {
+      "ticker": "SAMMAANCAP",
+      "company": "Sammaan Capital Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 174.42,
+      "buy_below": 96,
+      "sell_target": 210,
+      "mos_pct": -9,
+      "iv_low": 125,
+      "iv_base": 160,
+      "iv_high": 210,
+      "expected_irr_pct": 8,
+      "primary_author": "Uday Chandak",
+      "author_handle": "udaychandak",
+      "author_rgb": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "capture_path": "extracted/research/source_captures/SAMMAANCAP.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/SAMMAANCAP.md"
+    },
+    {
+      "ticker": "SAILIFE",
+      "company": "Sai Life Sciences Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 1218,
+      "buy_below": 692,
+      "sell_target": 1395,
+      "mos_pct": -32,
+      "iv_low": 628,
+      "iv_base": 923,
+      "iv_high": 1395,
+      "expected_irr_pct": 4,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/SAILIFE.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/SAILIFE.md"
+    },
+    {
+      "ticker": "DIVISLAB",
+      "company": "Divi's Laboratories Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 6638,
+      "buy_below": 3400,
+      "sell_target": 7151,
+      "mos_pct": -33.6,
+      "iv_low": 3298,
+      "iv_base": 4969,
+      "iv_high": 7151,
+      "expected_irr_pct": 7.5,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/DIVISLAB.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/DIVISLAB.md"
+    },
+    {
+      "ticker": "IEX",
+      "company": "Indian Energy Exchange Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 120.84,
+      "buy_below": 81,
+      "sell_target": 133,
+      "mos_pct": -37.6,
+      "iv_low": 49,
+      "iv_base": 87.8,
+      "iv_high": 133,
+      "expected_irr_pct": 3.7,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/IEX.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/IEX.md"
+    },
+    {
+      "ticker": "INTELLECT",
+      "company": "Intellect Design Arena Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 743,
+      "buy_below": 480,
+      "sell_target": 560,
+      "mos_pct": -58.1,
+      "iv_low": 375,
+      "iv_base": 470,
+      "iv_high": 560,
+      "expected_irr_pct": 5.2,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/INTELLECT.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/INTELLECT.md"
+    },
+    {
+      "ticker": "AETHER",
+      "company": "Aether Industries Limited",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 1142.9,
+      "buy_below": 630,
+      "sell_target": 1220,
+      "mos_pct": -60.7,
+      "iv_low": 319,
+      "iv_base": 711,
+      "iv_high": 1220,
+      "expected_irr_pct": 3.7,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/AETHER.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/AETHER.md"
+    },
+    {
+      "ticker": "SYNGENE",
+      "company": "Syngene International Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 458.55,
+      "buy_below": 160.5,
+      "sell_target": 388.2,
+      "mos_pct": -71.4,
+      "iv_low": 142,
+      "iv_base": 267.5,
+      "iv_high": 388.2,
+      "expected_irr_pct": 6.4,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/SYNGENE.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/SYNGENE.md"
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "company": "Navin Fluorine International Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 7303,
+      "buy_below": 5067,
+      "sell_target": 6372,
+      "mos_pct": -76.3,
+      "iv_low": 2915,
+      "iv_base": 4143,
+      "iv_high": 6372,
+      "expected_irr_pct": 6,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/NAVINFLUOR.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/NAVINFLUOR.md"
+    }
+  ],
+  "new_author_colors": {
+    "Sajal Kapoor (antifragilethinking)": [
+      0.6,
+      0.1,
+      0.1
+    ],
+    "Uday Chandak (udaychandak)": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "Manthan Rastogi (manthanrastogi)": [
+      0.7,
+      0.2,
+      0.45
+    ],
+    "Rohit Tomar (rtomar)": [
+      0.5,
+      0.45,
+      0.05
+    ]
+  }
+}

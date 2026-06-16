@@ -1,0 +1,98 @@
+{
+  "question": "In pharma distribution buy-and-build roll-ups with thin margins and working capital intensity, what does Munger say about the durability of scale advantages, and what mental models help invert the failure modes of acquisition-heavy compounders?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger emphasizes that scale advantages can create self-reinforcing competitive moats, allowing dominant firms to outcompete rivals. He notes, \"This advantage is self-reinforcing like crazy\" [[scale-creates-self-reinforcing-moats]]. However, to assess the durability of these advantages\u2014especially in acquisition-heavy, thin-margin, working capital\u2013intensive sectors like pharma distribution\u2014Munger advocates building a broad latticework of mental models from multiple disciplines (e.g., biology, engineering, economics). This approach helps investors see risks and opportunities others might miss [[build-latticework-of-mental-models]].\n\nTo invert and avoid the common failure modes of roll-up compounders, Munger recommends the mental model of inversion: \"Invert, always invert\u2014solve hard problems by asking what would guarantee failure, then systematically avoid those paths.\" This means identifying what would cause an acquisition-heavy strategy to fail (e.g., overpaying, integration failures, excessive leverage, or eroding margins) and deliberately steering clear of those pitfalls [[inversion-avoid-stupidity]].\n\nIn summary: Munger sees scale as a potentially durable moat but insists on using multidisciplinary mental models and the principle of inversion to rigorously analyze and avoid the typical failure modes of acquisition-driven compounders [[scale-creates-self-reinforcing-moats]][[build-latticework-of-mental-models]][[inversion-avoid-stupidity]].",
+  "sources": [
+    {
+      "slug": "read-across-disciplines-build-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4417365789413452,
+      "citation": "[[read-across-disciplines-build-mental-models]]",
+      "source_note": "[[charlie-munger-how-he-turned-1-000-into-billions]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience-and-consistency",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4513607323169708,
+      "citation": "[[compounding-requires-patience-and-consistency]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46431535482406616,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-compounds-over-decades",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47374317049980164,
+      "citation": "[[patience-compounds-over-decades]]",
+      "source_note": "[[think-like-the-rich-charlie-munger-s-psychology]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47396838665008545,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "multidisciplinary-mental-architecture",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47503411769866943,
+      "citation": "[[multidisciplinary-mental-architecture]]",
+      "source_note": "[[charlie-munger-the-moment-he-outgrew-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-lattice-of-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.479131817817688,
+      "citation": "[[build-lattice-of-mental-models]]",
+      "source_note": "[[charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to]]",
+      "resolves": true
+    },
+    {
+      "slug": "short-term-gain-long-term-cost",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4802492558956146,
+      "citation": "[[short-term-gain-long-term-cost]]",
+      "source_note": "[[charlie-munger-interview-2017-negotiation-tactics-ethics-with-suppliers-general]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion-avoid-stupidity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[inversion-avoid-stupidity]]",
+      "source_note": "[[charlie-munger-psychology-of-human-misjudgment#^p-27]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-latticework-of-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48928868770599365,
+      "citation": "[[build-latticework-of-mental-models]]",
+      "source_note": "[[charlie-munger-he-read-10-000-pages-so-you-wouldn-t-have-to]]",
+      "resolves": true
+    }
+  ]
+}

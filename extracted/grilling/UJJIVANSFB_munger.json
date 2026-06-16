@@ -1,0 +1,98 @@
+{
+  "question": "how do Buffett and Munger judge a bank, leverage and the credit cycle, and where does a lender kill you",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Buffett and Munger judge banks primarily by their approach to leverage, simplicity, and risk management. They believe banks should operate with limited leverage and avoid complex, speculative activities such as derivatives, which can introduce systemic risks and catastrophic losses. Munger has stated, \"I would turn Investment Banking back into a very boring utility like business... I would limit the amount they could have... I would go back to controlling margin credit\" [[limit-leverage-and-complexity-in-banking]], [[charlie-munger-on-banks-and-derivatives#^ts-1]]. Excessive leverage is seen as the main reason even highly intelligent investors or institutions go broke: \"Whenever a bright person really bright person goes broke that has a lot of money it's because of leverage... it's be almost impossible to go broke without borrowed money being in the equation\" [[avoid-leverage-to-prevent-catastrophic-loss]].\n\nRegarding the credit cycle, Munger emphasizes the importance of a margin of safety\u2014careful capital allocation and choosing provisions that cannot fail, such as good mortgages, provide protection during downturns [[margin-of-safety-in-capital-allocation]]. Both Buffett and Munger insist on always requiring a margin of safety between intrinsic value and price to protect against errors and uncertainty [[demand-a-margin-of-safety]], [[demand-margin-of-safety]].\n\nA lender \"kills you\" when leverage is excessive and risk controls are weak, especially during adverse turns in the credit cycle. Complex derivatives and high leverage can quickly erase capital and lead to catastrophic outcomes [[avoid-leverage-and-complexity]], [[charlie-munger-on-banks-and-derivatives#^ts-1]]. In summary, Buffett and Munger judge banks harshly if they use high leverage, engage in complex speculative activities, or lack a strong margin of safety\u2014these are the environments where lenders (and leverage) can \"kill you.\"",
+  "sources": [
+    {
+      "slug": "avoid-leverage-to-prevent-catastrophic-loss",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4642832279205322,
+      "citation": "[[avoid-leverage-to-prevent-catastrophic-loss]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "limit-leverage-and-complexity-in-banking",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5295233130455017,
+      "citation": "[[limit-leverage-and-complexity-in-banking]]",
+      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-on-banks-and-derivatives",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-on-banks-and-derivatives#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-in-capital-allocation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4835372269153595,
+      "citation": "[[margin-of-safety-in-capital-allocation]]",
+      "source_note": "[[what-i-learned-growing-up-in-the-great-depression-charlie-munger-michigan-ross-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48416948318481445,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48545604944229126,
+      "citation": "[[demand-margin-of-safety]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "define-what-is-enough",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[define-what-is-enough]]",
+      "source_note": "[[charlie-munger-how-i-beat-envy-greed-and-fomo]]",
+      "resolves": true
+    },
+    {
+      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-bill-ackman]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-leverage-and-complexity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[avoid-leverage-and-complexity]]",
+      "source_note": "[[charlie-munger-why-20-000-changes-everything-the-number-wall-street-laughs-at]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett-munger-negotiating-tactics-acquisition-deal-making-analysis",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.5114316344261169,
+      "citation": "[[warren-buffett-munger-negotiating-tactics-acquisition-deal-making-analysis#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

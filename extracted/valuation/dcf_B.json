@@ -1,0 +1,112 @@
+{
+  "valuations": [
+    {
+      "company": "Computer Age Management Services (CAMS)",
+      "current_price": 761.0,
+      "shares_out_cr": 24.8,
+      "net_debt_cr": -382.0,
+      "wacc": 0.1288,
+      "assumptions": {
+        "rev_growth": [
+          0.11,
+          0.095,
+          0.08,
+          0.065,
+          0.05
+        ],
+        "ebitda_margin": 0.45,
+        "capex_pct": 0.1,
+        "nwc_pct": 0.1,
+        "terminal_growth": 0.05,
+        "beta": 0.85,
+        "cost_of_debt": 0.085
+      },
+      "ev_cr": 5911.4,
+      "equity_value_cr": 6293.4,
+      "fair_value_base": 253.8,
+      "fair_value_bear": 180.6,
+      "fair_value_bull": 340.2,
+      "upside_pct_base": -0.6665,
+      "terminal_pct_of_ev": 70.5,
+      "sensitivity_note": "WACC x terminal-growth grid (FV Rs/share). Base WACC 12.88%, terminal 5.0% -> FV Rs253.8. Grid: {\"11.88%\": {\"4.0%\": 261.7, \"4.5%\": 274.4, \"5.0%\": 289.0, \"5.5%\": 305.8}, \"12.88%\": {\"4.0%\": 233.5, \"4.5%\": 243.1, \"5.0%\": 253.9, \"5.5%\": 266.1}, \"13.88%\": {\"4.0%\": 211.1, \"4.5%\": 218.5, \"5.0%\": 226.8, \"5.5%\": 236.0}, \"14.38%\": {\"4.0%\": 201.5, \"4.5%\": 208.1, \"5.0%\": 215.4, \"5.5%\": 223.5}} | sanity:OK",
+      "data_sources": [
+        "screener.in/company/CAMS/consolidated/ (price 761, mcap 18872cr, FY23-26 sales/EBITDA, capex, borrowings 64cr, investments 446cr)",
+        "enriched/batch_4.json (price, PAT, net cash, ROCE/ROE, Q4 FY26)"
+      ],
+      "caveats": "Asset-light MF RTA; DCF appropriate. Net cash shown conservatively as -382cr (investments 446 less borrowings 64); incl ~871cr other liquid assets net cash is ~1,250cr (would raise FV ~Rs35/sh). beta 0.85 ASSUMED (low-beta financial infra). cost_of_debt 8.5% ASSUMED. FY26 capex (270cr) elevated vs ~130-190cr run-rate; base capex% normalized to 10%. EBITDA margin held at FY26 45%. Model depreciation=capex assumption applies."
+    },
+    {
+      "company": "Ajax Engineering",
+      "current_price": 602.0,
+      "shares_out_cr": 11.43,
+      "net_debt_cr": -1120.8,
+      "wacc": 0.1515,
+      "assumptions": {
+        "rev_growth": [
+          0.12,
+          0.1025,
+          0.085,
+          0.0675,
+          0.05
+        ],
+        "ebitda_margin": 0.135,
+        "capex_pct": 0.03,
+        "nwc_pct": 0.06,
+        "terminal_growth": 0.05,
+        "beta": 1.1,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 1894.7,
+      "equity_value_cr": 3015.5,
+      "fair_value_base": 263.8,
+      "fair_value_bear": 220.3,
+      "fair_value_bull": 311.5,
+      "upside_pct_base": -0.5618,
+      "terminal_pct_of_ev": 64.6,
+      "sensitivity_note": "WACC x terminal-growth grid (FV Rs/share). Base WACC 15.15%, terminal 5.0% -> FV Rs263.8. Grid: {\"14.15%\": {\"4.0%\": 269.0, \"4.5%\": 275.3, \"5.0%\": 282.3, \"5.5%\": 290.1}, \"15.15%\": {\"4.0%\": 253.3, \"4.5%\": 258.3, \"5.0%\": 263.8, \"5.5%\": 269.9}, \"16.15%\": {\"4.0%\": 240.1, \"4.5%\": 244.2, \"5.0%\": 248.6, \"5.5%\": 253.5}, \"16.65%\": {\"4.0%\": 234.3, \"4.5%\": 238.0, \"5.0%\": 242.0, \"5.5%\": 246.4}} | sanity:OK",
+      "data_sources": [
+        "screener.in/company/AJAXENGG/ (price/mcap; detailed financials gated)",
+        "FY26 results coverage: revenue 2103cr, EBITDA 266cr/12.6%, net cash 1120.8cr, NWC 21 days (realtynmore.com, constructionworld.in)",
+        "equitymaster/IPO data: FY22 763cr, FY23 1151cr/EBITDA 171, FY24 1741cr/EBITDA 278",
+        "enriched/batch_1.json (price 602, mcap 6884, PAT, debt-free, promoter 80%)"
+      ],
+      "caveats": "Recently-listed cyclical capital-goods (SLCM leader ~73.5% share). Revenue FLAT FY25->FY26 (emission-norm transition); 3Y CAGR 22% overstates current momentum, so base start set to 12%. EBITDA margin normalized to 13.5% (FY26 12.6%, historically 15-16%). capex% (3%) and nwc% (6%) are ESTIMATES (screener financials gated; NWC days ~21 reported). beta 1.1 ASSUMED, cost_of_debt 9% ASSUMED. Net cash 1,120.8cr is large vs 6,884cr mcap (~16%)."
+    },
+    {
+      "company": "Sharda Cropchem",
+      "current_price": 893.0,
+      "shares_out_cr": 9.02,
+      "net_debt_cr": -702.0,
+      "wacc": 0.1515,
+      "assumptions": {
+        "rev_growth": [
+          0.1,
+          0.0875,
+          0.075,
+          0.0625,
+          0.05
+        ],
+        "ebitda_margin": 0.18,
+        "capex_pct": 0.1,
+        "nwc_pct": 0.35,
+        "terminal_growth": 0.05,
+        "beta": 1.1,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 2447.8,
+      "equity_value_cr": 3149.8,
+      "fair_value_base": 349.2,
+      "fair_value_bear": 302.4,
+      "fair_value_bull": 401.8,
+      "upside_pct_base": -0.609,
+      "terminal_pct_of_ev": 68.4,
+      "sensitivity_note": "WACC x terminal-growth grid (FV Rs/share). Base WACC 15.15%, terminal 5.0% -> FV Rs349.2. Grid: {\"14.15%\": {\"4.0%\": 358.0, \"4.5%\": 368.9, \"5.0%\": 381.0, \"5.5%\": 394.5}, \"15.15%\": {\"4.0%\": 331.0, \"4.5%\": 339.6, \"5.0%\": 349.2, \"5.5%\": 359.7}, \"16.15%\": {\"4.0%\": 308.5, \"4.5%\": 315.5, \"5.0%\": 323.2, \"5.5%\": 331.6}, \"16.65%\": {\"4.0%\": 298.6, \"4.5%\": 304.9, \"5.0%\": 311.9, \"5.5%\": 319.4}} | sanity:OK",
+      "data_sources": [
+        "screener.in/company/SHARDACROP/consolidated/ (price 893, mcap 8054cr, FY23-26 sales/EBITDA, capex, WC 127 days)",
+        "FY26 investor presentation/press: net cash ~702cr, equity 3137cr (agrospectrumindia.com, investywise.com)",
+        "enriched/batch_2.json (price, PAT +124%, net cash, zero pledge)"
+      ],
+      "caveats": "Asset-light registration-led agrochem but WORKING-CAPITAL & REGISTRATION-CAPEX HEAVY (WC ~127 days => nwc% 35%; capex ~10% incl capitalized intangibles) \u2014 these depress FCF materially, so DCF FV sits below a simple PE read. FY26 was a cyclical PEAK (PAT +124%, OPM 20%); margin normalized to 18% and growth to 10% (3Y CAGR 9%). Cash figure 702cr (full liquid position) vs screener's narrower 'investments' 361cr \u2014 using 702cr; lower figure trims FV ~Rs38/sh. beta 1.1 ASSUMED, cost_of_debt 9% ASSUMED. Inherently cyclical to global agrochem pricing."
+    }
+  ]
+}

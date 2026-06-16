@@ -1,0 +1,116 @@
+{
+  "question": "How does a durable moat translate into pricing power and protection against inflation?",
+  "mentor": null,
+  "k": 12,
+  "answer": "A durable moat translates into pricing power and protection against inflation by enabling a business to maintain strong competitive advantages\u2014such as brand strength, scale, or distribution\u2014that allow it to raise prices in response to rising costs without losing customers. Warren Buffett emphasizes that \"the best defense against inflation is to own high-quality businesses with pricing power and low capital requirements,\" meaning these businesses can adjust prices to keep pace with inflation while not needing to invest heavily just to maintain their sales volume [[own-businesses-with-pricing-power-and-low-capital-needs]], [[capital-light-moats-perform-best-in-inflation]]. Strong brands, in particular, act as a protective moat during inflationary periods, as their value and pricing power increase when costs rise [[brands-as-inflation-protection]]. Stocks of companies with pricing power and no debt can generally keep pace with inflation because they can pass increased costs to customers [[stocks-can-protect-against-inflation]]. Charlie Munger adds that sustainable advantages like economies of scale, brand, and distribution make it \"very hard for anybody to dislodge you,\" reinforcing the link between durable moats and long-term profitability, including resilience against inflation [[advantages-of-scale-and-moats]].",
+  "sources": [
+    {
+      "slug": "brands-as-inflation-protection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.39465731382369995,
+      "citation": "[[brands-as-inflation-protection]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.47461453080177307,
+      "citation": "[[moats]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45823466777801514,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "DABUR",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[DABUR]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45906612277030945,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "own-businesses-with-pricing-power-and-low-capital-needs",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47250235080718994,
+      "citation": "[[own-businesses-with-pricing-power-and-low-capital-needs]]",
+      "source_note": "[[2004-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "HDFCLIFE",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[HDFCLIFE]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4829546809196472,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "stocks-can-protect-against-inflation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[stocks-can-protect-against-inflation]]",
+      "source_note": "[[13-what-is-inflation]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4861251711845398,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-light-moats-perform-best-in-inflation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5526890754699707,
+      "citation": "[[capital-light-moats-perform-best-in-inflation]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4910145103931427,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    }
+  ]
+}

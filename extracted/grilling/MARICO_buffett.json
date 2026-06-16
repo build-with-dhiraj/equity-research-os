@@ -1,0 +1,98 @@
+{
+  "question": "How should one evaluate a consumer goods franchise like Parachute coconut oil where the brand has 60%+ market share but the raw material (copra) is a commodity? Is brand strength over commodity input risk sufficient for a forever hold? What about the risk that growth slows to high single digits in a maturing category?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating a consumer goods franchise like Parachute coconut oil\u2014with a 60%+ market share but a commodity raw material input\u2014Warren Buffett\u2019s and Charlie Munger\u2019s wisdom suggests focusing on several key factors:\n\n1. **Brand Strength as a Moat:** A strong brand provides pricing power and acts as a protective moat, especially during inflationary periods. Buffett notes that \"a brand is a wonderful thing to own during inflation ... the value of that brand increases during inflation\" [[brands-as-inflation-protection]]. Building long-term brand value in the minds of customers is foundational for sustainable revenue, margin, and profitability [[focus-on-long-term-brand-value]]. If Parachute\u2019s brand is deeply entrenched in consumer minds, this can help offset the risks associated with commodity input costs.\n\n2. **Economic Franchise and Pricing Power:** Buffett emphasizes investing in businesses with enduring economic franchises\u2014those able to price aggressively and earn high returns on capital due to strong competitive advantages [[seek-economic-franchises-with-moats]]. If Parachute\u2019s brand strength allows it to pass on input cost increases to consumers without losing market share, this is a sign of a robust franchise.\n\n3. **Commodity Input Risk:** While brand strength is crucial, the risk from commodity input (copra) cannot be ignored. The ability to maintain margins despite input volatility is a test of the franchise\u2019s strength. If the company cannot pass on cost increases, profitability may suffer.\n\n4. **Growth Slowdown in a Maturing Category:** Buffett and Munger suggest investing in companies with products that have widespread, enduring demand and fit your established investment pattern [[invest-in-core-holdings-with-enduring-demand]]. However, if growth slows to high single digits due to market maturity, the investment thesis should shift from growth to stable cash generation and capital allocation. The intrinsic value should be assessed based on realistic future cash flows, not just past growth [[focus-on-intrinsic-value-not-market-mood]].\n\n**Conclusion:** Brand strength can provide a significant moat and help offset commodity input risk, but it is not always sufficient for a \"forever hold\" if the company cannot maintain pricing power or if growth slows significantly. Continuous evaluation of the company\u2019s ability to generate high returns on capital, maintain its moat, and adapt to changing market conditions is essential [[seek-economic-franchises-with-moats]] [[moats-drive-long-term-value]]. If the business remains understandable and future cash flows can be reasonably estimated, it may still be a solid long-term holding [[avoid-speculation-and-stick-to-understandable-businesses]]. However, if uncertainty about future performance grows, the investment becomes more speculative.\n\nIn summary, brand strength is a powerful advantage, but it must be weighed alongside input cost risks and the realities of category maturity. A \"forever hold\" is justified only if the franchise\u2019s moat remains intact and future cash flows are predictable [[seek-economic-franchises-with-moats]] [[focus-on-intrinsic-value-not-market-mood]].",
+  "sources": [
+    {
+      "slug": "focus-on-long-term-brand-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5028871893882751,
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "resolves": true
+    },
+    {
+      "slug": "brands-as-inflation-protection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5415546298027039,
+      "citation": "[[brands-as-inflation-protection]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-economic-franchises-with-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5477760434150696,
+      "citation": "[[seek-economic-franchises-with-moats]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-core-holdings-with-enduring-demand",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5530581474304199,
+      "citation": "[[invest-in-core-holdings-with-enduring-demand]]",
+      "source_note": "[[charlie-munger-warns-of-inflation-bolsters-apple-and-chevron]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-speculation-and-stick-to-understandable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5608521103858948,
+      "citation": "[[avoid-speculation-and-stick-to-understandable-businesses]]",
+      "source_note": "[[berkshire-letter-2000]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-market-mood",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5691596865653992,
+      "citation": "[[focus-on-intrinsic-value-not-market-mood]]",
+      "source_note": "[[berkshire-letter-2000]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price-value-proposition",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.569995641708374,
+      "citation": "[[quality-vs-price-value-proposition]]",
+      "source_note": "[[warren-buffett-and-berkshire-hathaway-why-dairy-queen-is-popular-around-the-worl]]",
+      "resolves": true
+    },
+    {
+      "slug": "berkshire-letter-1980",
+      "anchor": "p-1",
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[berkshire-letter-1980#^p-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5709342956542969,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "assess-company-financial-health-before-buying",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[assess-company-financial-health-before-buying]]",
+      "source_note": "[[23-calculate-yield-to-call-and-how-to-buy-preferred-stock]]",
+      "resolves": true
+    }
+  ]
+}

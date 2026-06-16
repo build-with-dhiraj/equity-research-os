@@ -1,0 +1,98 @@
+{
+  "question": "For a water-wastewater EPC business (asset-light, order-book-driven, government-dependent), what is Munger's framework for assessing moat durability versus commodity-like execution risk? How should I think about circle-of-competence and inversion for this business model?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger\u2019s framework for assessing moat durability emphasizes prioritizing businesses with enduring, sustainable competitive advantages that protect against competition. He stresses that not all moats are permanent\u2014technological change and competition can erode even strong advantages, so it is crucial to continuously defend and improve the moat [[recognize-the-limits-of-moats]] [[defend-and-improve-your-moat]] [[focus-on-businesses-with-durable-moats]]. For a water-wastewater EPC business, which is asset-light, order-book-driven, and government-dependent, this means carefully evaluating whether any competitive advantage (such as relationships, scale, or technical expertise) is truly durable or if the business is exposed to commodity-like execution risk, where contracts are won mainly on price and execution, making the moat weak or easily breached [[do-not-be-charmed-by-moats-alone]].\n\nMunger warns not to be charmed by the mere appearance of a moat if the underlying business remains highly competitive or vulnerable, as is often the case in order-book-driven, government-dependent sectors [[do-not-be-charmed-by-moats-alone]]. He advises focusing on the probability and durability of the competitive advantage before investing [[prioritize-durable-competitive-advantage]].\n\nRegarding circle-of-competence, Munger\u2019s approach is to only invest in businesses you truly understand, including the nature and durability of their moats [[prioritize-durable-competitive-advantage]]. Inversion\u2014thinking about what could go wrong\u2014means asking how the moat could be breached, what would make the business lose its advantage, and whether the business could devolve into a commodity-like, low-margin operation [[recognize-the-limits-of-moats]].\n\nIn summary, for a water-wastewater EPC business:\n- Rigorously assess if any moat is truly durable or if the business is inherently commodity-like and vulnerable to competition.\n- Do not be swayed by surface-level advantages; focus on the probability and durability of the moat [[do-not-be-charmed-by-moats-alone]] [[prioritize-durable-competitive-advantage]].\n- Stay within your circle of competence and use inversion to identify risks to the moat and long-term profitability [[prioritize-durable-competitive-advantage]] [[recognize-the-limits-of-moats]].\n- Only invest if you are confident in the business\u2019s ability to defend and widen its moat over time [[defend-and-improve-your-moat]] [[focus-on-businesses-with-durable-moats]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4812093675136566,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48856669664382935,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49627795815467834,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5097366571426392,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5112312436103821,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5122122168540955,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5202122926712036,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5270560383796692,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5349779725074768,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5358941555023193,
+      "citation": "[[focus-on-businesses-with-durable-moats]]",
+      "source_note": "[[poor-charlie-s-almanack-charles-t-munger-book-summary-part-two]]",
+      "resolves": true
+    }
+  ]
+}

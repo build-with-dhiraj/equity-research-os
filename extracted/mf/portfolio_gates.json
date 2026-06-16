@@ -1,0 +1,12 @@
+{
+  "mf_book": 925707.12,
+  "scheme_count": 37,
+  "small_cap_mf_value": 178218.13999999998,
+  "small_cap_mf_pct_of_mf": 19.3,
+  "global_mf_value": 267681.11,
+  "monthly_sip_total": 40500.0,
+  "gates_triggered": [
+    "GLOBAL: intl FOF >28% of MF \u2014 consolidate",
+    "FRAGMENTATION: 37 schemes \u2014 target 8-12"
+  ]
+}

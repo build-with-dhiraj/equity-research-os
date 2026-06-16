@@ -1,0 +1,98 @@
+{
+  "question": "For a consumer brand with thin margins and recent profitability: how to assess owner earnings quality, normalized earnings power, and margin of safety when reported PAT is inflated by one-time accounting credits?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To assess owner earnings quality, normalized earnings power, and margin of safety for a consumer brand with thin margins and recent profitability\u2014especially when reported PAT is inflated by one-time accounting credits\u2014Buffett and Munger advise:\n\n1. **Focus on Owner Earnings, Not Reported Profits:**  \n   Owner earnings are calculated as reported earnings plus non-cash charges (like depreciation, depletion, amortization) minus the capital required to maintain the business\u2019s competitive position. This measure strips out one-time accounting credits and better reflects the true cash flow available to shareholders, thus providing a more accurate picture of economic performance than GAAP profits or PAT alone [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-matter]] [[owner-earnings-are-key-metric]] [[focus-on-owner-earnings-not-accounting-profits]].\n\n2. **Normalize Earnings Power:**  \n   Investors should focus on the business\u2019s normalized earning power\u2014what it can sustainably earn in a typical year\u2014rather than short-term accounting fluctuations or one-off items. This means adjusting reported profits to exclude non-recurring credits and focusing on the underlying, repeatable cash generation ability of the business [[focus-on-intrinsic-value-not-accounting-noise]].\n\n3. **Assess Margin of Safety via Retained Earnings and Equity:**  \n   Margin of safety is increased when the business retains earnings and pays down debt, thereby increasing equity. A strong equity base and prudent capital allocation reduce risk, especially important for thin-margin businesses [[retained-earnings-increase-equity-and-margin-of-safety]].\n\n4. **Evaluate Brand Strength for Long-Term Value:**  \n   For consumer brands, sustainable profitability and margin depend on long-term brand value in the minds of customers. Assess whether the brand\u2019s competitive position is durable, as this underpins normalized earnings power and the quality of owner earnings [[focus-on-long-term-brand-value]].\n\n**Summary:**  \nExclude one-time accounting credits from your analysis. Calculate owner earnings to gauge true cash flow, normalize for recurring earning power, and ensure the business is building equity and brand value to provide a margin of safety [[owner-earnings-vs-accounting-earnings]] [[focus-on-intrinsic-value-not-accounting-noise]] [[retained-earnings-increase-equity-and-margin-of-safety]] [[focus-on-long-term-brand-value]].",
+  "sources": [
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5539774298667908,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47631603479385376,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5179676413536072,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5212504863739014,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-brand-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5245551466941833,
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "resolves": true
+    },
+    {
+      "slug": "real-return-must-exceed-inflation-and-tax",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[real-return-must-exceed-inflation-and-tax]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5256052017211914,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5288376212120056,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5322016477584839,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5353575944900513,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "stocks": [
+    {
+      "ticker": "STYRENIX",
+      "company": "Styrenix Performance Materials Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 2133,
+      "buy_below": 1483,
+      "sell_target": 3865,
+      "mos_pct": 13.7,
+      "iv_low": 1296,
+      "iv_base": 2472,
+      "iv_high": 3865,
+      "expected_irr_pct": 5.5,
+      "primary_author": "First Principles",
+      "author_handle": "firstprinciplesinvesting",
+      "author_rgb": [
+        0.28,
+        0.42,
+        0.55
+      ],
+      "capture_path": "extracted/research/source_captures/STYRENIX.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/STYRENIX.md"
+    },
+    {
+      "ticker": "AZAD",
+      "company": "Azad Engineering Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 2150,
+      "buy_below": 1500,
+      "sell_target": 1950,
+      "mos_pct": -43.3,
+      "iv_low": 1150,
+      "iv_base": 1500,
+      "iv_high": 1950,
+      "expected_irr_pct": 14,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/AZAD.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/AZAD.md"
+    },
+    {
+      "ticker": "RELAXO",
+      "company": "Relaxo Footwears Ltd",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 342.65,
+      "buy_below": 230,
+      "sell_target": 300,
+      "mos_pct": -37.1,
+      "iv_low": 200,
+      "iv_base": 250,
+      "iv_high": 300,
+      "expected_irr_pct": 6,
+      "primary_author": "Uday Chandak",
+      "author_handle": "udaychandak",
+      "author_rgb": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "capture_path": "extracted/research/source_captures/RELAXO.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/RELAXO.md"
+    },
+    {
+      "ticker": "SANSERA",
+      "company": "Sansera Engineering Limited",
+      "verdict": "WATCH",
+      "conviction": 2,
+      "current_price": 2914,
+      "buy_below": 1300,
+      "sell_target": 3125,
+      "mos_pct": -25.7,
+      "iv_low": 1520,
+      "iv_base": 2165,
+      "iv_high": 3125,
+      "expected_irr_pct": 2,
+      "primary_author": "Sajal Kapoor",
+      "author_handle": "antifragilethinking",
+      "author_rgb": [
+        0.6,
+        0.1,
+        0.1
+      ],
+      "capture_path": "extracted/research/source_captures/SANSERA.md",
+      "dossier": "/Users/pw/invest/vault/research/dossiers/SANSERA.md"
+    }
+  ],
+  "new_author_colors": {
+    "First Principles (firstprinciplesinvesting)": [
+      0.28,
+      0.42,
+      0.55
+    ]
+  }
+}

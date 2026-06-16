@@ -1,0 +1,131 @@
+{
+  "vault": "/Users/pw/invest/vault",
+  "total_notes": 2596,
+  "resolved_internal_edges": 6355,
+  "link_density": 2.448,
+  "orphan_count": 15,
+  "orphan_pct": 0.58,
+  "near_orphan_count": 41,
+  "near_orphan_pct": 1.58,
+  "connected_2plus_count": 2474,
+  "connected_2plus_pct": 95.3,
+  "fm_wikilink_adoption_pct": 73.73,
+  "top_hub": "temperament-and-patience",
+  "top_hub_edge_share_pct": 4.97,
+  "top_hub_next_ratio": 1.345,
+  "modularity": 0.5186,
+  "n_communities": 62,
+  "top_bridges": [
+    [
+      "temperament-and-patience",
+      0.3035
+    ],
+    [
+      "mental-models",
+      0.1686
+    ],
+    [
+      "intrinsic-value",
+      0.1633
+    ],
+    [
+      "circle-of-competence",
+      0.1463
+    ],
+    [
+      "capital-allocation",
+      0.1427
+    ],
+    [
+      "quality-vs-price",
+      0.1176
+    ],
+    [
+      "margin-of-safety",
+      0.0966
+    ],
+    [
+      "moats",
+      0.0877
+    ],
+    [
+      "inversion",
+      0.0585
+    ],
+    [
+      "owner-earnings",
+      0.0493
+    ]
+  ],
+  "top_hubs_weighted": [
+    [
+      "temperament-and-patience",
+      849.0
+    ],
+    [
+      "mental-models",
+      631.0
+    ],
+    [
+      "intrinsic-value",
+      554.0
+    ],
+    [
+      "capital-allocation",
+      503.0
+    ],
+    [
+      "circle-of-competence",
+      429.0
+    ],
+    [
+      "quality-vs-price",
+      422.0
+    ],
+    [
+      "margin-of-safety",
+      356.0
+    ],
+    [
+      "owner-earnings",
+      325.0
+    ],
+    [
+      "moats",
+      285.0
+    ],
+    [
+      "inversion",
+      266.0
+    ]
+  ],
+  "hub_alias_total": 0,
+  "hub_alias_covered": 0,
+  "hub_alias_coverage_pct": 0.0,
+  "note_class_counts": {
+    "source": 2596
+  },
+  "note_class_breakdown": {
+    "source": {
+      "count": 2530,
+      "connected": 2515,
+      "orphans": 15,
+      "orphan_pct": 0.59
+    }
+  },
+  "type_counts": {
+    "_none": 2596
+  },
+  "overall_grade": "C",
+  "score": 90.62,
+  "per_dimension_grades": {
+    "link_density": "C",
+    "orphan_pct": "A",
+    "near_orphan_pct": "A",
+    "connected_2plus_pct": "A",
+    "top_hub_edge_share_pct": "A",
+    "top_hub_next_ratio": "A",
+    "modularity": "A",
+    "fm_wikilink_adoption_pct": "B"
+  }
+}

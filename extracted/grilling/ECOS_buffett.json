@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings and margin-of-safety to an asset-light mobility-services firm trading near fair value: which moat (switching costs/relationships), does profit convert to owner earnings, how to read margin compression, how to judge management?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To analyze an asset-light mobility-services firm trading near fair value using Buffett and Munger\u2019s frameworks:\n\n**1. Moat Source (Switching Costs/Relationships):**  \nBuffett emphasizes investing in businesses with wide and durable moats, which protect high returns on capital from competitors [[seek-businesses-with-wide-moats]], [[focus-on-durable-moats]], [[seek-enduring-moats]]. For an asset-light mobility-services firm, the most likely moat sources are switching costs (difficulty for customers to change platforms) and relationships (network effects or sticky partnerships). The durability of these moats is crucial\u2014Buffett prioritizes businesses where the moat is not only present but widening over time [[focus-on-durable-moats]].\n\n**2. Profit Conversion to Owner Earnings:**  \nBuffett\u2019s preferred measure is owner earnings: reported net income plus depreciation and amortization, minus the required maintenance capital expenditures needed to maintain the business\u2019s competitive position [[warren-buffett]]. For asset-light firms, required maintenance capex is typically low, so a higher proportion of reported profit should convert to owner earnings. The key is to honestly estimate what must be reinvested to keep the business competitive\u2014precision is less important than a conservative, reality-based estimate [[warren-buffett]].\n\n**3. Reading Margin Compression:**  \nIf margins are compressing, it may signal that the moat is narrowing or under attack. Buffett stresses the importance of enduring moats to protect returns; margin compression could indicate increased competition or weakening customer loyalty, both of which threaten the moat [[seek-enduring-moats]], [[focus-on-durable-moats]]. Careful analysis is needed to determine if this is temporary or structural.\n\n**4. Judging Management:**  \nBuffett holds managers responsible for delivering profitable growth, not just growth for its own sake [[profitable-float-over-growth]]. In asset-light businesses, this means management should focus on profitable customer acquisition and retention, not just expanding gross transaction volume. Assess whether management is allocating capital wisely, maintaining the moat, and being candid about challenges [[warren-buffett]].\n\n**5. Margin of Safety:**  \nBuffett insists on a margin of safety\u2014buying at a significant discount to a conservatively estimated intrinsic value [[demand-a-margin-of-safety]], [[intrinsic-value-discount-to-value]], [[margin-of-safety-essential-in-utility-and-investment-decisions]]. If the firm is trading near fair value, the margin of safety may be thin, so extra caution is warranted unless you have high conviction in the durability of the moat and the quality of management.\n\n**Summary:**  \n- Focus on the durability of switching costs and relationship-based moats [[seek-businesses-with-wide-moats]], [[seek-enduring-moats]].\n- Ensure profits convert to owner earnings, with honest estimates of required reinvestment [[warren-buffett]].\n- Treat margin compression as a potential moat warning sign [[focus-on-durable-moats]].\n- Judge management by their ability to deliver profitable, not just nominal, growth [[profitable-float-over-growth]].\n- Demand a margin of safety; be wary if the price is only fair [[demand-a-margin-of-safety]], [[intrinsic-value-discount-to-value]].\n\nIf these criteria are not met, Buffett and Munger would likely pass on the investment.",
+  "sources": [
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4572908878326416,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45758774876594543,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45860108733177185,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.461953729391098,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-essential-in-utility-and-investment-decisions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46410271525382996,
+      "citation": "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+      "source_note": "[[2021-afternoon-berkshire-hathaway-annual-meeting-with-warren-buffett-and-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "profitable-float-over-growth",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46437135338783264,
+      "citation": "[[profitable-float-over-growth]]",
+      "source_note": "[[2003-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47051623463630676,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47295936942100525,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "wonderful-business-at-fair-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4731582999229431,
+      "citation": "[[wonderful-business-at-fair-price]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    }
+  ]
+}

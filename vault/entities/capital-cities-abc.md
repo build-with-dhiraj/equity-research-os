@@ -1,0 +1,80 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Capital Cities/ABC"
+members: ["[[1994-berkshire-hathaway-annual-meeting-full-version]]", "[[1995-berkshire-hathaway-annual-meeting-full-version]]", "[[1996-berkshire-hathaway-annual-meeting-full-version]]", "[[1996-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]", "[[1997-berkshire-hathaway-annual-meeting-full-version]]", "[[1997-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]", "[[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]", "[[2019-berkshire-hathaway-annual-meeting-full-version]]", "[[berkshire-letter-1985]]", "[[berkshire-letter-1990]]", "[[charlie-munger-elementary-worldly-wisdom]]", "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1997-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]", "[[warren-buffett-lecture-omaha-press-club-1992]]", "[[warren-buffett-lecture-university-of-north-carolina-1996]]", "[[advantages-of-scale-and-moats]]", "[[align-actions-with-long-term-shareholder-interests]]", "[[align-offerings-with-long-term-owners]]", "[[align-shareholder-base-with-long-term-owners]]", "[[avoid-creating-unrealistic-expectations]]", "[[avoid-ignorance-with-leverage]]", "[[avoid-overstating-intrinsic-value]]", "[[avoid-selling-to-uninformed-investors]]", "[[fairness-to-existing-shareholders-in-capital-actions]]", "[[avoid-uninformed-investors-with-unrealistic-expectations]]", "[[avoid-unrealistic-expectations-and-speculation]]", "[[be-patient-and-wait-for-favorable-odds]]", "[[wait-for-fat-pitches]]", "[[bet-selectively-with-margin-of-safety]]", "[[beware-of-dilution-from-overpaying]]", "[[business-quality-trumps-managerial-brilliance]]", "[[business-risk-over-market-risk]]", "[[certainty-drives-required-return]]", "[[circle-of-competence]]", "[[circle-of-competence-and-manager-quality]]", "[[define-your-circle-of-competence]]", "[[ensure-equal-information-in-share-repurchases]]", "[[excellence-not-required-for-profit-in-monopolies]]", "[[focus-on-businesses-with-inherent-low-risk-and-strong-capital-structures]]", "[[focus-on-intrinsic-value-and-future-earning-power]]", "[[form-of-consideration-is-secondary-to-economic-value]]", "[[hold-great-businesses-long-term]]", "[[invest-in-businesses-you-understand-and-trust]]", "[[invest-with-long-term-business-owner-mindset]]", "[[keep-promises-to-acquired-owners]]", "[[latticework-of-mental-models]]", "[[look-through-owner-earnings]]", "[[moats-create-durable-profitability]]", "[[never-sell-assets-below-intrinsic-value]]", "[[only-buy-back-shares-below-intrinsic-value]]", "[[patience-in-investing]]", "[[price-matters-even-for-wonderful-businesses]]", "[[recognize-industry-structure-before-investing]]", "[[return-on-incremental-capital-is-key]]", "[[simplicity-over-complexity]]", "[[technology-can-destroy-commodity-businesses]]", "[[think-like-an-owner-long-term]]", "[[use-inversion-to-avoid-adverse-outcomes]]", "[[value-received-equals-value-given]]", "[[volatility-is-opportunity-not-risk]]"]
+---
+
+# Capital Cities/ABC
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[1994-berkshire-hathaway-annual-meeting-full-version]]
+- [[1995-berkshire-hathaway-annual-meeting-full-version]]
+- [[1996-berkshire-hathaway-annual-meeting-full-version]]
+- [[1996-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]
+- [[1997-berkshire-hathaway-annual-meeting-full-version]]
+- [[1997-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[1997-full-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]
+- [[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2019-berkshire-hathaway-annual-meeting-afternoon-session-with-warren-buffett-and]]
+- [[2019-berkshire-hathaway-annual-meeting-full-version]]
+- [[berkshire-letter-1985]]
+- [[berkshire-letter-1990]]
+- [[charlie-munger-elementary-worldly-wisdom]]
+- [[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1997-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]
+- [[warren-buffett-lecture-omaha-press-club-1992]]
+- [[warren-buffett-lecture-university-of-north-carolina-1996]]
+
+## Principles distilled from these case-studies
+
+- [[advantages-of-scale-and-moats]]
+- [[align-actions-with-long-term-shareholder-interests]]
+- [[align-offerings-with-long-term-owners]]
+- [[align-shareholder-base-with-long-term-owners]]
+- [[avoid-creating-unrealistic-expectations]]
+- [[avoid-ignorance-with-leverage]]
+- [[avoid-overstating-intrinsic-value]]
+- [[avoid-selling-to-uninformed-investors]]
+- [[fairness-to-existing-shareholders-in-capital-actions]]
+- [[avoid-uninformed-investors-with-unrealistic-expectations]]
+- [[avoid-unrealistic-expectations-and-speculation]]
+- [[be-patient-and-wait-for-favorable-odds]]
+- [[wait-for-fat-pitches]]
+- [[bet-selectively-with-margin-of-safety]]
+- [[beware-of-dilution-from-overpaying]]
+- [[business-quality-trumps-managerial-brilliance]]
+- [[business-risk-over-market-risk]]
+- [[certainty-drives-required-return]]
+- [[circle-of-competence]]
+- [[circle-of-competence-and-manager-quality]]
+- [[define-your-circle-of-competence]]
+- [[ensure-equal-information-in-share-repurchases]]
+- [[excellence-not-required-for-profit-in-monopolies]]
+- [[focus-on-businesses-with-inherent-low-risk-and-strong-capital-structures]]
+- [[focus-on-intrinsic-value-and-future-earning-power]]
+- [[form-of-consideration-is-secondary-to-economic-value]]
+- [[hold-great-businesses-long-term]]
+- [[invest-in-businesses-you-understand-and-trust]]
+- [[invest-with-long-term-business-owner-mindset]]
+- [[keep-promises-to-acquired-owners]]
+- [[latticework-of-mental-models]]
+- [[look-through-owner-earnings]]
+- [[moats-create-durable-profitability]]
+- [[never-sell-assets-below-intrinsic-value]]
+- [[only-buy-back-shares-below-intrinsic-value]]
+- [[patience-in-investing]]
+- [[price-matters-even-for-wonderful-businesses]]
+- [[recognize-industry-structure-before-investing]]
+- [[return-on-incremental-capital-is-key]]
+- [[simplicity-over-complexity]]
+- [[technology-can-destroy-commodity-businesses]]
+- [[think-like-an-owner-long-term]]
+- [[use-inversion-to-avoid-adverse-outcomes]]
+- [[value-received-equals-value-given]]
+- [[volatility-is-opportunity-not-risk]]

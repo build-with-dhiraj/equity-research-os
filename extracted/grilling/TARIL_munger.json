@@ -1,0 +1,98 @@
+{
+  "question": "For a cyclical capital-goods manufacturer (power transformers) that is capacity-constrained by long lead times \u2014 what does Munger say about distinguishing a genuinely durable moat from a commodity-cycle disguised as a moat? When does high ROCE in a capital-intensive industry reflect competitive advantage vs temporary pricing power?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger emphasizes that a genuinely durable moat in a capital-intensive, cyclical industry is rare and difficult to sustain. He warns that many businesses which appear to have an advantage\u2014such as high returns on capital employed (ROCE)\u2014can be quickly commoditized, especially in environments with high-powered competition. Temporary pricing power due to favorable commodity cycles or capacity constraints does not equate to a lasting competitive advantage; these situations are \"dangerous\" and often fleeting, as technological change or increased competition can erode perceived moats [[moats-are-hard-to-maintain]].\n\nTo distinguish a real moat from a commodity-cycle illusion, Munger suggests prioritizing businesses with enduring competitive advantages that protect them from competition, such as scale, brand, or being the low-cost producer. These advantages are self-reinforcing and difficult for competitors to replicate, leading to sustainable high returns rather than temporary spikes [[seek-durable-moats]], [[scale-creates-self-reinforcing-moats]], [[advantages-of-scale-and-moats]], [[recognize-limits-of-innovation-as-moat]]. He also notes that extraordinary execution in difficult, capital-intensive industries can signal a unique and durable advantage, but this is not the norm and should be recognized as exceptional [[recognize-extraordinary-execution-in-difficult-industries]].\n\nUltimately, Munger advises not to be \"charmed\" by apparent moats or high ROCE alone, especially in competitive or cyclical industries, and to focus on businesses with durable, structural advantages that will persist over time [[do-not-be-charmed-by-moats-alone]], [[focus-on-quality-businesses-with-durable-competitive-advantages]].",
+  "sources": [
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3357051908969879,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3965328335762024,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4022717773914337,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4068717062473297,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.41553521156311035,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.43168434500694275,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4416085481643677,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44621697068214417,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-extraordinary-execution-in-difficult-industries",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[recognize-extraordinary-execution-in-difficult-industries]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4540059566497803,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    }
+  ]
+}

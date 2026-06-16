@@ -1,0 +1,98 @@
+{
+  "question": "What are the key tests for circle of competence in capital goods / engineering-to-order businesses - when is the moat real vs cyclically disguised and what Munger inversion questions should an investor ask to find the fatal flaw in this business model?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To assess the circle of competence in capital goods or engineering-to-order businesses, Munger and Buffett emphasize several key tests:\n\n1. **Understandability and Predictability:** Only invest in businesses you can truly understand and confidently predict their future. If you can't grasp the business model or foresee its prospects, it's outside your circle of competence and should be avoided [[stick-to-circle-of-competence]], [[circle-of-competence-and-simplicity]], [[circle-of-competence-and-humility]], [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]].\n\n2. **Margin of Safety:** Beyond understanding, the opportunity must offer a margin of safety. If you can't identify this, walk away [[circle-of-competence-and-margin-of-safety]].\n\n3. **Moat Reality vs. Cyclical Disguise:** A strong market position or 'moat' is not enough if the business is fundamentally competitive or vulnerable to cycles. Munger warns not to be charmed by apparent moats\u2014ask whether the moat is durable or merely disguised by favorable cyclical conditions [[do-not-be-charmed-by-moats-alone]], [[seek-durable-moats]].\n\n4. **Inversion Principle\u2014Seek Fatal Flaws:** Begin analysis by asking how the business could fail, not how it could succeed. Actively seek to disconfirm your thesis and look for reasons to walk away. For engineering-to-order businesses, this means probing for structural weaknesses: Is the moat sustainable, or will it erode in a downturn? Are margins protected, or will competition and cyclicality destroy them? [[invert-and-seek-failure-first]].\n\n5. **Too Hard Pile:** If the business is too complex or unpredictable, put it in the \"too hard\" pile and move on. Munger and Buffett routinely avoid businesses they can't analyze with confidence [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]].\n\n**Summary of Munger inversion questions for fatal flaws:**\n- What would reliably destroy this business? (e.g., cyclical downturns, technological obsolescence, margin compression)\n- Is the moat durable, or is it just a temporary advantage masked by favorable cycles?\n- Is the business fundamentally competitive, making long-term returns uncertain?\n- Do I truly understand the business, or am I fooling myself?\n\nIf you can't answer these questions with clarity and confidence, the business is outside your circle of competence and should be avoided [[circle-of-competence-and-humility]], [[circle-of-competence-and-margin-of-safety]], [[invert-and-seek-failure-first]], [[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "warren-buffett-charlie-munger-circle-of-competence",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.4155331552028656,
+      "citation": "[[warren-buffett-charlie-munger-circle-of-competence#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "stick-to-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4371934235095978,
+      "citation": "[[stick-to-circle-of-competence]]",
+      "source_note": "[[charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.45162445306777954,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4585984945297241,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.46020209789276123,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-seek-failure-first",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4695671796798706,
+      "citation": "[[invert-and-seek-failure-first]]",
+      "source_note": "[[charlie-munger-the-400-000-000-mistake-he-bragged-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-humility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4703596830368042,
+      "citation": "[[circle-of-competence-and-humility]]",
+      "source_note": "[[charlie-munger-how-to-never-lose-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47827085852622986,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4839942455291748,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}

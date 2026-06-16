@@ -1,0 +1,98 @@
+{
+  "question": "Bikaji ethnic snacks namkeen brand moat pricing power consumer staples FMCG quality durable competitive advantage",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger and Warren Buffett emphasize investing in high-quality consumer staples and FMCG (Fast-Moving Consumer Goods) brands that possess durable competitive advantages, or \"moats.\" These moats often arise from strong, enduring brands, pricing power, product stickiness, economies of scale, and customer loyalty. For example, brands like Coca-Cola and Gillette are cited as having such advantages, allowing them to maintain market dominance and pricing power over decades [[invest-in-strong-brands-with-moats]], [[own-high-quality-businesses-with-pricing-power]], [[durable-competitive-advantage]].\n\nThey specifically advocate for investing in businesses where the brand creates a durable competitive advantage, enabling the company to raise prices when costs rise and to generate cash even in tough times [[own-high-quality-businesses-with-pricing-power]]. The quality and reliability of the product, combined with strong customer dependence, make it irrational for customers to switch to competitors, further strengthening the moat [[seek-businesses-with-durable-competitive-advantages]].\n\nIn summary, for a brand like Bikaji in the ethnic snacks and namkeen FMCG space, Munger and Buffett would look for evidence of a strong brand, pricing power, customer loyalty, and other durable competitive advantages that can protect the business from competition and support long-term profitability [[invest-in-strong-brands-with-moats]], [[focus-on-quality-businesses-with-durable-competitive-advantages]], [[advantages-of-scale-and-moats]].",
+  "sources": [
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7094562649726868,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7317085862159729,
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "resolves": true
+    },
+    {
+      "slug": "own-high-quality-businesses-with-pricing-power",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[own-high-quality-businesses-with-pricing-power]]",
+      "source_note": "[[charlie-munger-if-you-re-over-55-move-your-money-out-of-these-4-places-now]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7724074125289917,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-quality-businesses-with-moats]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-quality-businesses]]",
+      "source_note": "[[charlie-munger-portfolio-investing-style-explained-2022]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.8162116408348083,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7903459072113037,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-3]]",
+      "resolves": true
+    }
+  ]
+}

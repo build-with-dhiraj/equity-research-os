@@ -1,0 +1,116 @@
+{
+  "question": "Why do patience and long holding periods drive compounding?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Patience and long holding periods drive compounding because compounding is a geometric process whose rewards accrue most powerfully at the far end of a long, uninterrupted timeline. Both Buffett and Munger emphasize that the key variables are the rate of return and, crucially, the length of time returns are allowed to accumulate without interruption. Selling too soon, paying unnecessary taxes or fees, or frequently trading resets the compounding curve and destroys its power [[shareholder-letters-on-patience-and-the-compounding-machine]].\n\nMunger puts it plainly: \u201cThe big money is not in the buying or selling, but in the waiting\u201d [[compounding-requires-patience-and-consistency]] [[patience-compounds-over-decades]] [[patience-and-rationality-win]]. He argues that patience is not just a virtue layered on top of compounding, but the mechanism that lets it work\u2014interrupting compounding resets the curve and forfeits the geometric growth [[patience-and-long-holding-periods-drive-compounding-djco]] [[compounding-requires-patience]].\n\nBuffett\u2019s track record at Berkshire Hathaway demonstrates that letting investments compound over decades leads to extraordinary results: \u201cif you get a long enough Runway you know it just keeps compounding\u201d [[power-of-compounding-over-time]]. The letters further argue that retained earnings and reinvestment within a business are key drivers of compounding and long-term value creation [[shareholder-letters-on-patience-and-the-compounding-machine]].\n\nIn summary, patience and long holding periods allow compounding to work its full magic, as the geometric growth of returns becomes dominant only over long, uninterrupted stretches. Discipline and patience reliably beat brilliance that trades too much, and the greatest investment outcomes come from finding quality businesses, holding them for decades, and letting compounding work without unnecessary interruption [[discipline-and-patience-beat-brilliance]] [[shareholder-letters-on-patience-and-the-compounding-machine]] [[patience-and-long-holding-periods-drive-compounding-djco]].",
+  "sources": [
+    {
+      "slug": "shareholder-letters-on-patience-and-the-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3174053430557251,
+      "citation": "[[shareholder-letters-on-patience-and-the-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-long-holding-periods-drive-compounding-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.21636132895946503,
+      "citation": "[[patience-and-long-holding-periods-drive-compounding-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.47980839014053345,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience-and-consistency",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3469943106174469,
+      "citation": "[[compounding-requires-patience-and-consistency]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "discipline-and-patience-beat-brilliance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5004518032073975,
+      "citation": "[[discipline-and-patience-beat-brilliance]]",
+      "source_note": "[[charlie-munger-why-the-first-100-000-is-the-hardest-and-the-next-is-easy]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3764144480228424,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40240803360939026,
+      "citation": "[[compounding-requires-patience]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-low-cost-index-funds-for-most-investors",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[prefer-low-cost-index-funds-for-most-investors]]",
+      "source_note": "[[warren-buffett-on-the-future-of-ai-self-driving-cars-mankind-may-5-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-compounds-over-decades",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4437501132488251,
+      "citation": "[[patience-compounds-over-decades]]",
+      "source_note": "[[think-like-the-rich-charlie-munger-s-psychology]]",
+      "resolves": true
+    },
+    {
+      "slug": "wait-for-attractive-valuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[wait-for-attractive-valuations]]",
+      "source_note": "[[why-berkshire-hathaway-is-holding-a-record-325b-in-cash]]",
+      "resolves": true
+    },
+    {
+      "slug": "power-of-compounding-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4569621682167053,
+      "citation": "[[power-of-compounding-over-time]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    }
+  ]
+}

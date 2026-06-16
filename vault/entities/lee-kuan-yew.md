@@ -1,0 +1,81 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Lee Kuan Yew"
+members: ["[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2019-berkshire-hathaway-annual-meeting-full-version]]", "[[berkshire-hathaway-annual-meeting-2019-morning-warren-buffett-and-charlie-munger]]", "[[charlie-munger-on-lee-kuan-yew-and-singapore-s-success-daily-journal-2017-c-c-m]]", "[[charlie-munger-on-lee-kuan-yew-singapore]]", "[[charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy]]", "[[charlie-munger-s-speech-on-lee-kuan-yew-will-give-you-goosebumps-um-2010-c-c-m-e]]", "[[charlie-munger-speaks-at-the-daily-journal-annual-meeting]]", "[[djco-meeting-2015]]", "[[djco-meeting-2017]]", "[[djco-meeting-2018]]", "[[djco-meeting-2019]]", "[[djco-meeting-2020]]", "[[djco-meeting-2021]]", "[[djco-meeting-2022]]", "[[supplemental-youtube-zfzxrlldofy-ZFZXrllDOfY]]", "[[timesaver-2019-berkshire-hathaway-annual-meeting-with-charlie-munger-and-warren]]", "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]", "[[timesaver-edit-2019-daily-journal-annual-meeting-full-introduction-q-a-with-char]]", "[[timesaver-edit-2020-daily-journal-annual-meeting-full-introduction-q-a-with-char]]", "[[timesaver-edit-2021-daily-journal-annual-meeting-full-q-a-with-charlie-munger]]", "[[adapt-solutions-to-circumstances]]", "[[align-incentives-and-act-on-misbehavior]]", "[[align-incentives-and-act-on-problems-quickly]]", "[[all-good-investing-is-value-investing]]", "[[attack-problems-early]]", "[[avoid-commoditized-businesses]]", "[[avoid-heavy-capital-investment-in-inflation]]", "[[inversion-avoid-idiocy]]", "[[avoid-overdiversification]]", "[[avoid-speculation-and-frenzy]]", "[[avoid-speculative-frenzies]]", "[[avoid-structural-handicaps]]", "[[avoid-unnecessary-diversification]]", "[[avoid-wretched-excess-and-gambling-mentality]]", "[[brands-as-inflation-protection]]", "[[circle-of-competence-focus]]", "[[concentrate-when-you-know]]", "[[concentrated-bets-over-diversification]]", "[[minimize-costs-and-friction]]", "[[deferred-gratification-leads-to-success]]", "[[destroy-bad-ideas-to-improve]]", "[[ensure-equal-information-in-share-repurchases]]", "[[few-big-opportunities-act-aggressively]]", "[[fish-where-the-fish-are]]", "[[focus-on-long-term-business-health]]", "[[focus-on-operating-earnings-not-gaap-distortions]]", "[[focus-on-quality-businesses-not-cigar-butts]]", "[[get-rich-slowly-with-discipline-and-patience]]", "[[integrity-and-discipline-create-moats]]", "[[invest-in-your-circle-of-competence]]", "[[moats-are-constantly-under-threat]]", "[[moats-are-hard-to-maintain]]", "[[patience-in-difficult-ventures]]", "[[practical-judgment-over-convention]]", "[[pragmatism-over-ideology]]", "[[rationality-and-objectivity]]", "[[repurchase-only-below-intrinsic-value]]", "[[buybacks-only-when-undervalued]]", "[[seek-value-over-hype]]", "[[seek-value-over-price]]", "[[stay-sane-amidst-excess-and-folly]]", "[[study-exemplary-models]]", "[[systemic-quality-matters]]", "[[take-the-high-road-less-crowded]]"]
+---
+
+# Lee Kuan Yew
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2019-berkshire-hathaway-annual-meeting-full-version]]
+- [[berkshire-hathaway-annual-meeting-2019-morning-warren-buffett-and-charlie-munger]]
+- [[charlie-munger-on-lee-kuan-yew-and-singapore-s-success-daily-journal-2017-c-c-m]]
+- [[charlie-munger-on-lee-kuan-yew-singapore]]
+- [[charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy]]
+- [[charlie-munger-s-speech-on-lee-kuan-yew-will-give-you-goosebumps-um-2010-c-c-m-e]]
+- [[charlie-munger-speaks-at-the-daily-journal-annual-meeting]]
+- [[djco-meeting-2015]]
+- [[djco-meeting-2017]]
+- [[djco-meeting-2018]]
+- [[djco-meeting-2019]]
+- [[djco-meeting-2020]]
+- [[djco-meeting-2021]]
+- [[djco-meeting-2022]]
+- [[supplemental-youtube-zfzxrlldofy-ZFZXrllDOfY]]
+- [[timesaver-2019-berkshire-hathaway-annual-meeting-with-charlie-munger-and-warren]]
+- [[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]
+- [[timesaver-edit-2019-daily-journal-annual-meeting-full-introduction-q-a-with-char]]
+- [[timesaver-edit-2020-daily-journal-annual-meeting-full-introduction-q-a-with-char]]
+- [[timesaver-edit-2021-daily-journal-annual-meeting-full-q-a-with-charlie-munger]]
+
+## Principles distilled from these case-studies
+
+- [[adapt-solutions-to-circumstances]]
+- [[align-incentives-and-act-on-misbehavior]]
+- [[align-incentives-and-act-on-problems-quickly]]
+- [[all-good-investing-is-value-investing]]
+- [[attack-problems-early]]
+- [[avoid-commoditized-businesses]]
+- [[avoid-heavy-capital-investment-in-inflation]]
+- [[inversion-avoid-idiocy]]
+- [[avoid-overdiversification]]
+- [[avoid-speculation-and-frenzy]]
+- [[avoid-speculative-frenzies]]
+- [[avoid-structural-handicaps]]
+- [[avoid-unnecessary-diversification]]
+- [[avoid-wretched-excess-and-gambling-mentality]]
+- [[brands-as-inflation-protection]]
+- [[circle-of-competence-focus]]
+- [[concentrate-when-you-know]]
+- [[concentrated-bets-over-diversification]]
+- [[minimize-costs-and-friction]]
+- [[deferred-gratification-leads-to-success]]
+- [[destroy-bad-ideas-to-improve]]
+- [[ensure-equal-information-in-share-repurchases]]
+- [[few-big-opportunities-act-aggressively]]
+- [[fish-where-the-fish-are]]
+- [[focus-on-long-term-business-health]]
+- [[focus-on-operating-earnings-not-gaap-distortions]]
+- [[focus-on-quality-businesses-not-cigar-butts]]
+- [[get-rich-slowly-with-discipline-and-patience]]
+- [[integrity-and-discipline-create-moats]]
+- [[invest-in-your-circle-of-competence]]
+- [[moats-are-constantly-under-threat]]
+- [[moats-are-hard-to-maintain]]
+- [[patience-in-difficult-ventures]]
+- [[practical-judgment-over-convention]]
+- [[pragmatism-over-ideology]]
+- [[rationality-and-objectivity]]
+- [[repurchase-only-below-intrinsic-value]]
+- [[buybacks-only-when-undervalued]]
+- [[seek-value-over-hype]]
+- [[seek-value-over-price]]
+- [[stay-sane-amidst-excess-and-folly]]
+- [[study-exemplary-models]]
+- [[systemic-quality-matters]]
+- [[take-the-high-road-less-crowded]]

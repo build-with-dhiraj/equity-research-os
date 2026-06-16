@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "bae156527219c40b",
+    "type": "split",
+    "children": [
+      {
+        "id": "0166c3bc665cba5f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c61ecf1bafde066",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "999f88c1349fe920",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f651f81000c0c8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9dbb3bee100b4b65",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2c254befb81580fe",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6fcdca651d8e8a8f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "7db5eecd5f42fe9b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a10d3a0f292a18a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7b69b34ab09df0e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "31cd33587319be3a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "47e3b054828bff31",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "89dac59f25674cbc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8f2d9798a1528855",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9c61ecf1bafde066",
+  "lastOpenFiles": [
+    "research/dossiers/UNIPARTS.md",
+    "research/dossiers/ASTEC.md",
+    "research/dossiers/RPGLIFE.md",
+    "research/dossiers/VEEFIN.md",
+    "research/dossiers/ANURAS.md",
+    "research/dossiers/V2RETAIL.md",
+    "research/dossiers/LEMONTREE.md",
+    "research/dossiers/PAYTM.md",
+    "research/dossiers/AARTIIND.md",
+    "research/dossiers/AKUMS.md",
+    "research/dossiers/KRN.md",
+    "research/dossiers/WOCKPHARMA.md",
+    "research/dossiers/BIOCON.md",
+    "research/dossiers/APOLLOHOSP.md",
+    "research/dossiers/SUNDARMFIN.md",
+    "research/dossiers/PIIND.md",
+    "research/dossiers/ONESOURCE.md",
+    "research/dossiers/NOCIL.md",
+    "research/dossiers/SHAILY.md",
+    "research/dossiers/SWPEL.md",
+    "research/dossiers/KIRLOSENG.md",
+    "research/dossiers/AGI.md",
+    "research/dossiers/UNIMECH.md",
+    "research/dossiers/ROSSARI.md",
+    "research/dossiers/RAYMONDREL.md",
+    "research/dossiers/DAMCAPITAL.md",
+    "_archive/merged-atomics/warren-buffett",
+    "_archive/merged-atomics/charlie-munger",
+    "_archive/merged-atomics",
+    "_archive",
+    "entities",
+    "research/dossiers",
+    "research",
+    "_synthesis"
+  ]
+}

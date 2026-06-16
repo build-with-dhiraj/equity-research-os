@@ -1,0 +1,98 @@
+{
+  "question": "For a commodity copper-conversion business pivoting to silver-plated busbars with thin margins, what is Munger's framework for judging whether the moat is durable - specifically inversion (what would destroy this business) and whether it falls within a sensible circle of competence?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger\u2019s framework for judging whether a moat is durable begins with seeking businesses that have an enduring competitive advantage\u2014one that is wide, sustainable, and difficult for competitors to cross. He emphasizes that the primary criterion of a great business is the ability to keep the moat wide and to make it increasingly difficult for competitors to breach it each year [[focus-on-businesses-with-durable-moats]]. However, Munger also warns that not all moats are permanent; technological change and competition can erode even strong competitive advantages, so it is crucial to recognize the limits of moats and not assume they are invulnerable [[recognize-the-limits-of-moats]].\n\nApplying inversion, Munger would ask: what could destroy this business? For a commodity copper-conversion business pivoting to silver-plated busbars with thin margins, threats could include technological advancements, new competitors, or changes in market demand that erode the already thin margins. Munger stresses the importance of not being charmed by a moat alone if the underlying business remains highly competitive or vulnerable, as a strong market position does not guarantee investment success in such cases [[do-not-be-charmed-by-moats-alone]].\n\nRegarding the circle of competence, Munger\u2019s approach is to only invest in businesses where you truly understand the nature and durability of the moat. If the business is highly competitive, has thin margins, and is susceptible to technological or market changes, it may not fall within a sensible circle of competence unless you have deep expertise in the industry and its risks [[do-not-be-charmed-by-moats-alone]].\n\nIn summary, Munger\u2019s framework involves:\n- Prioritizing businesses with wide, durable moats [[focus-on-businesses-with-durable-moats]].\n- Continuously defending and improving the moat [[defend-and-improve-your-moat]].\n- Using inversion to identify what could destroy the business [[recognize-the-limits-of-moats]].\n- Avoiding businesses where the moat is easily eroded or the industry is highly competitive, especially if it falls outside your circle of competence [[do-not-be-charmed-by-moats-alone]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49511393904685974,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49629461765289307,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.523125171661377,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5354264974594116,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5384418368339539,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5411661267280579,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5425888895988464,
+      "citation": "[[focus-on-businesses-with-durable-moats]]",
+      "source_note": "[[poor-charlie-s-almanack-charles-t-munger-book-summary-part-two]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.543768048286438,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5459652543067932,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5515094995498657,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    }
+  ]
+}

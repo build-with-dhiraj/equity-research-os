@@ -1,0 +1,116 @@
+{
+  "question": "What gives an investor the temperament to hold through market panics?",
+  "mentor": null,
+  "k": 12,
+  "answer": "An investor\u2019s temperament to hold through market panics is not rooted in intelligence or analytical skill, but in behavioral habits: rationality, willingness to face reality, and patience practiced before the crisis arrives. Munger and Buffett emphasize that rationality and objectivity\u2014actively seeking disconfirming evidence and confronting unpleasant truths\u2014help prevent panic selling. The capacity to endure adversity is built through ordinary patience, developed by holding through difficult ventures. This temperament, not IQ, is the real driver of long-term investment success; it allows investors to treat panics as opportunities rather than threats and avoid permanent losses by not panic-selling into downturns [[temperament-to-hold-through-panics-djco]].\n\nBuffett\u2019s shareholder letters reinforce that emotional stability and patience are essential. Investors should view stocks as ownership in real businesses, focus on long-term fundamentals, and ignore short-term market fluctuations. Reacting emotionally to market declines can turn temporary setbacks into permanent losses. Buffett and Munger both teach that \u201cthe stock market is a mechanism that transfers money from the active to the patient,\u201d and that temperament\u2014qualities like patience, discipline, and emotional control\u2014trumps intellect [[temperament-in-the-shareholder-letters-holding-through-panics]], [[temperament-over-intellect]], [[temperament-over-intelligence]], [[temperament-and-patience]].\n\nMunger specifically states that enduring significant market declines without panic is a requirement for successful investing: \u201cif you're not willing to react with Equanimity to a market price decline of 50% two or three times a century you're not fit to be a common shareholder\u201d [[temperament-to-withstand-volatility]]. Buffett adds that successful investing requires remaining calm and rational when others are fearful: \u201cIn investing, you can't be scared when others are scared\u201d [[contrarian-temperament-during-panic]].\n\nIn summary, the temperament to hold through panics comes from rationality, facing reality, and pre-built patience\u2014qualities that enable investors to remain calm, avoid emotional reactions, and focus on long-term value while others capitulate [[temperament-to-hold-through-panics-djco]], [[temperament-in-the-shareholder-letters-holding-through-panics]], [[temperament-and-patience]], [[temperament-over-intellect]], [[temperament-over-intelligence]], [[temperament-to-withstand-volatility]], [[contrarian-temperament-during-panic]].",
+  "sources": [
+    {
+      "slug": "temperament-to-hold-through-panics-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.25969621539115906,
+      "citation": "[[temperament-to-hold-through-panics-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-in-the-shareholder-letters-holding-through-panics",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3114842474460602,
+      "citation": "[[temperament-in-the-shareholder-letters-holding-through-panics]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4133697748184204,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-withstand-volatility",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3815608620643616,
+      "citation": "[[temperament-to-withstand-volatility]]",
+      "source_note": "[[charlie-munger-reveals-secrets-to-getting-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intellect",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4000178575515747,
+      "citation": "[[temperament-over-intellect]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "when-to-sell-versus-hold-through-a-steep-decline",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4900991916656494,
+      "citation": "[[when-to-sell-versus-hold-through-a-steep-decline]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intelligence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4731306731700897,
+      "citation": "[[temperament-over-intelligence]]",
+      "source_note": "[[charlie-munger-explains-the-psychology-of-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "fear-and-greed-drive-markets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41595378518104553,
+      "citation": "[[fear-and-greed-drive-markets]]",
+      "source_note": "[[warren-buffett-charlie-rose-october-22-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-quality-assets-during-crisis",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[hold-quality-assets-during-crisis]]",
+      "source_note": "[[why-every-war-makes-smart-investors-rich-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "proper-attitude-toward-market-movements",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4206172525882721,
+      "citation": "[[proper-attitude-toward-market-movements]]",
+      "source_note": "[[charlie-munger-why-calculating-cash-flow-is-a-waste-of-time]]",
+      "resolves": true
+    },
+    {
+      "slug": "best-opportunities-arise-in-panic",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4624880850315094,
+      "citation": "[[best-opportunities-arise-in-panic]]",
+      "source_note": "[[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]",
+      "resolves": true
+    },
+    {
+      "slug": "contrarian-temperament-during-panic",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4244341254234314,
+      "citation": "[[contrarian-temperament-during-panic]]",
+      "source_note": "[[berkshire-cnbc-meeting-2010]]",
+      "resolves": true
+    }
+  ]
+}

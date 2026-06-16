@@ -1,0 +1,80 @@
+---
+note_type: entity
+entity_type: company
+display_name: "Acme Brick"
+members: ["[[2005-berkshire-hathaway-annual-meeting-full-version]]", "[[2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2007-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2009-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2015-berkshire-hathaway-annual-meeting-full-version]]", "[[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[berkshire-letter-2001]]", "[[berkshire-letter-2002]]", "[[berkshire-letter-2003]]", "[[berkshire-letter-2006]]", "[[berkshire-letter-2007]]", "[[berkshire-letter-2008]]", "[[berkshire-letter-2010]]", "[[berkshire-letter-2011]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2005-berkshire-hathaway-an]]", "[[warren-buffett-bnsf-acquisition-january-20-2010]]", "[[warren-buffett-charlie-munger-bill-gates-liz-2016-berkshire-hathaway-annual-meet]]", "[[warren-buffett-i-missed-the-boat-on-google-may-8-2017]]", "[[adaptability-to-market-change]]", "[[align-compensation-with-what-managers-control]]", "[[all-investing-is-value-investing]]", "[[avoid-aggregation-and-correlated-risks]]", "[[avoid-anchoring-to-past-prices]]", "[[avoid-business-with-moral-risk]]", "[[avoid-businesses-requiring-constant-reinvestment]]", "[[avoid-envy-and-the-ratcheting-effect]]", "[[avoid-investing-in-things-you-dont-understand]]", "[[avoid-stupid-actions-when-underutilized]]", "[[be-fearful-when-others-are-greedy]]", "[[be-wary-of-excessive-financial-innovation]]", "[[buy-businesses-with-good-economics-great-managers-and-fair-prices]]", "[[buy-durable-moats-during-unpleasantness]]", "[[capital-allocation-driven-by-relative-value]]", "[[capital-allocation-flexibility]]", "[[capital-light-moats-perform-best-in-inflation]]", "[[circle-of-competence-awareness]]", "[[conduct-post-mortems-on-acquisitions]]", "[[culture-as-competitive-advantage]]", "[[wait-for-opportunities-within-framework]]", "[[evaluate-businesses-by-return-on-tangible-assets]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[focus-on-intrinsic-value-growth]]", "[[focus-on-intrinsic-value-not-accounting-metrics]]", "[[focus-on-owner-earnings-not-accounting-gains]]", "[[focus-on-productive-assets-over-speculation]]", "[[temperament-trumps-intellect]]", "[[long-term-orientation-over-short-term-results]]", "[[maintain-financial-strength-and-liquidity]]", "[[owner-earnings-matter-more-than-reported-earnings]]", "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]", "[[quality-of-acquisitions-matters-more-than-size]]", "[[quality-of-management-matters]]", "[[read-and-learn-constantly]]", "[[recognize-limits-of-prediction-and-accept-uncertainty]]", "[[seamless-web-of-deserved-trust]]", "[[seek-enduring-moats]]", "[[shareholder-value-dilution-must-be-weighed-carefully]]", "[[skin-in-the-game-mortgage-lending]]", "[[tax-efficiency-in-transactions-is-crucial]]", "[[temperament-over-emotion-in-market-fluctuations]]", "[[temperament-trumps-intellect-in-investing]]", "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]", "[[widen-moats-for-durable-advantage]]"]
+---
+
+# Acme Brick
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[2005-berkshire-hathaway-annual-meeting-full-version]]
+- [[2005-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2007-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2009-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2011-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2015-berkshire-hathaway-annual-meeting-full-version]]
+- [[2015-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[berkshire-letter-2001]]
+- [[berkshire-letter-2002]]
+- [[berkshire-letter-2003]]
+- [[berkshire-letter-2006]]
+- [[berkshire-letter-2007]]
+- [[berkshire-letter-2008]]
+- [[berkshire-letter-2010]]
+- [[berkshire-letter-2011]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2005-berkshire-hathaway-an]]
+- [[warren-buffett-bnsf-acquisition-january-20-2010]]
+- [[warren-buffett-charlie-munger-bill-gates-liz-2016-berkshire-hathaway-annual-meet]]
+- [[warren-buffett-i-missed-the-boat-on-google-may-8-2017]]
+
+## Principles distilled from these case-studies
+
+- [[adaptability-to-market-change]]
+- [[align-compensation-with-what-managers-control]]
+- [[all-investing-is-value-investing]]
+- [[avoid-aggregation-and-correlated-risks]]
+- [[avoid-anchoring-to-past-prices]]
+- [[avoid-business-with-moral-risk]]
+- [[avoid-businesses-requiring-constant-reinvestment]]
+- [[avoid-envy-and-the-ratcheting-effect]]
+- [[avoid-investing-in-things-you-dont-understand]]
+- [[avoid-stupid-actions-when-underutilized]]
+- [[be-fearful-when-others-are-greedy]]
+- [[be-wary-of-excessive-financial-innovation]]
+- [[buy-businesses-with-good-economics-great-managers-and-fair-prices]]
+- [[buy-durable-moats-during-unpleasantness]]
+- [[capital-allocation-driven-by-relative-value]]
+- [[capital-allocation-flexibility]]
+- [[capital-light-moats-perform-best-in-inflation]]
+- [[circle-of-competence-awareness]]
+- [[conduct-post-mortems-on-acquisitions]]
+- [[culture-as-competitive-advantage]]
+- [[wait-for-opportunities-within-framework]]
+- [[evaluate-businesses-by-return-on-tangible-assets]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[focus-on-intrinsic-value-growth]]
+- [[focus-on-intrinsic-value-not-accounting-metrics]]
+- [[focus-on-owner-earnings-not-accounting-gains]]
+- [[focus-on-productive-assets-over-speculation]]
+- [[temperament-trumps-intellect]]
+- [[long-term-orientation-over-short-term-results]]
+- [[maintain-financial-strength-and-liquidity]]
+- [[owner-earnings-matter-more-than-reported-earnings]]
+- [[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]
+- [[quality-of-acquisitions-matters-more-than-size]]
+- [[quality-of-management-matters]]
+- [[read-and-learn-constantly]]
+- [[recognize-limits-of-prediction-and-accept-uncertainty]]
+- [[seamless-web-of-deserved-trust]]
+- [[seek-enduring-moats]]
+- [[shareholder-value-dilution-must-be-weighed-carefully]]
+- [[skin-in-the-game-mortgage-lending]]
+- [[tax-efficiency-in-transactions-is-crucial]]
+- [[temperament-over-emotion-in-market-fluctuations]]
+- [[temperament-trumps-intellect-in-investing]]
+- [[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]
+- [[widen-moats-for-durable-advantage]]

@@ -1,0 +1,116 @@
+{
+  "question": "Why is opportunity cost the master filter for every capital-allocation decision?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Opportunity cost is the master filter for every capital-allocation decision because it forces you to compare every possible use of capital against the best available alternative, ensuring that resources are only committed to opportunities with the highest expected returns. Charlie Munger describes opportunity cost as a \"superpower\" for getting the right answer, emphasizing that it should be the primary filter for all investment options [[opportunity-cost-as-investment-filter]]. He also notes that most people do not pay enough attention to opportunity costs, even though it is crucial for sound decision-making [[opportunity-cost-central]].\n\nBoth Munger and Buffett argue that the true cost of any decision is not just the money spent, but the value of the best alternative forgone. This discipline is what allows investors to be patient, to hold cash when no superior opportunity exists, and to avoid mediocre investments that look good only in isolation. The relevant comparison is always \"this deal versus the single best thing we could otherwise own,\" not just \"this deal versus holding cash\" [[opportunity-cost]]. This approach turns opportunity cost into the hidden hurdle rate behind every other investing principle, enforcing capital discipline and ensuring that every dollar is allocated where it can compound most effectively [[opportunity-cost]], [[opportunity-cost-compounding]], [[capital-allocation]].\n\nIn summary, opportunity cost is the master filter because it ensures that capital is only deployed when the expected return exceeds that of every other available alternative, maximizing long-term value creation [[opportunity-cost-as-investment-filter]], [[opportunity-cost-central]], [[opportunity-cost]], [[capital-allocation]].",
+  "sources": [
+    {
+      "slug": "opportunity-cost-as-investment-filter",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3226832449436188,
+      "citation": "[[opportunity-cost-as-investment-filter]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4350866973400116,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-central",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3594462275505066,
+      "citation": "[[opportunity-cost-central]]",
+      "source_note": "[[timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.50144362449646,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.41422149538993835,
+      "citation": "[[opportunity-cost-compounding]]",
+      "source_note": "[[charlie-munger-7-mind-tricks-billionaires-won-t-tell-you]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-decisions-by-opportunity-cost-in-time",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4250192940235138,
+      "citation": "[[evaluate-decisions-by-opportunity-cost-in-time]]",
+      "source_note": "[[charlie-munger-s-way-of-thinking-that-turns-time-into-money]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-awareness",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4482734799385071,
+      "citation": "[[opportunity-cost-awareness]]",
+      "source_note": "[[charlie-munger-7-mind-tricks-billionaires-won-t-tell-you]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-cost-awareness-in-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44282007217407227,
+      "citation": "[[capital-cost-awareness-in-management]]",
+      "source_note": "[[1995-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "filter-noise-relentlessly",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[filter-noise-relentlessly]]",
+      "source_note": "[[charlie-munger-why-he-ignored-99-of-financial-news]]",
+      "resolves": true
+    },
+    {
+      "slug": "filter-ruthlessly-for-alignment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[filter-ruthlessly-for-alignment]]",
+      "source_note": "[[charlie-munger-said-no-to-50m-smiled-later]]",
+      "resolves": true
+    },
+    {
+      "slug": "no-one-size-fits-all-in-investing",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4565674960613251,
+      "citation": "[[no-one-size-fits-all-in-investing]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "systematic-filtering-and-inversion",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[systematic-filtering-and-inversion]]",
+      "source_note": "[[charlie-munger-the-mindset-that-made-him-walk-away-from-easy-money]]",
+      "resolves": true
+    }
+  ]
+}

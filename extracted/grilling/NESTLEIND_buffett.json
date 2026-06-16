@@ -1,0 +1,98 @@
+{
+  "question": "When is it right to pay a premium multiple for a wonderful consumer franchise with durable brand moat, high returns on capital, and negative working capital? What are the moat characteristics of packaged food brands, and what would make the thesis break?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "It can be right to pay a premium multiple for a wonderful consumer franchise with a durable brand moat, high returns on capital, and negative working capital if the business possesses enduring competitive advantages that are likely to persist over time. Warren Buffett emphasizes that a truly great business must have an enduring \"moat\" that protects excellent returns on invested capital [[seek-enduring-moats]]. Such moats are often found in economic franchises\u2014businesses whose products are needed or desired, have no close substitutes in the minds of customers, and are not subject to price regulation. These characteristics allow the company to price aggressively and earn high returns on capital [[seek-economic-franchises-with-moats]].\n\nStrong brands, especially in consumer goods, provide pricing power and act as a protective moat, particularly during inflationary periods [[brands-as-inflation-protection]]. However, not all products benefit equally from branding; the moat is strongest when the brand creates a unique consumer preference that cannot be easily substituted [[moats-brand-power-differentiation]]. For example, Buffett notes the strength of Coca-Cola's competitive position due to its global consumption and brand loyalty [[moats-drive-long-term-value]].\n\nThe moat characteristics of packaged food brands include:\n- Strong brand recognition and loyalty, leading to repeat purchases.\n- The ability to raise prices without losing customers, especially during inflation [[brands-as-inflation-protection]].\n- High returns on capital due to the brand's pricing power and customer preference [[seek-economic-franchises-with-moats]].\n- Durable competitive advantages that are difficult for competitors to erode [[moats-are-key-to-long-term-success]].\n\nHowever, it is crucial to continuously reevaluate the strength of the business's moat, as industry dynamics and competitive advantages can change over time. What was a strong franchise decades ago may not be as strong today if consumer preferences or competitive landscapes shift [[reevaluate-moats-over-time]]. The investment thesis would break if the brand loses its pricing power, if close substitutes emerge, or if the moat narrows due to changing industry conditions or consumer tastes.\n\nIn summary, paying a premium is justified when the business has a demonstrably durable moat, high returns on capital, and the ability to maintain or widen its competitive advantages over time. Continuous reevaluation is necessary to ensure the moat remains intact [[seek-enduring-moats]] [[seek-economic-franchises-with-moats]] [[brands-as-inflation-protection]] [[moats-brand-power-differentiation]] [[reevaluate-moats-over-time]].",
+  "sources": [
+    {
+      "slug": "reevaluate-moats-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4381159842014313,
+      "citation": "[[reevaluate-moats-over-time]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "brands-as-inflation-protection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47459346055984497,
+      "citation": "[[brands-as-inflation-protection]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-brand-power-differentiation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4763885736465454,
+      "citation": "[[moats-brand-power-differentiation]]",
+      "source_note": "[[warren-buffett-is-surrounded-by-female-reporters-may-4-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4766540825366974,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48099496960639954,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-economic-franchises-with-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.484483003616333,
+      "citation": "[[seek-economic-franchises-with-moats]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "widen-moats-for-durable-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4993216097354889,
+      "citation": "[[widen-moats-for-durable-advantage]]",
+      "source_note": "[[berkshire-letter-2008]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5039573907852173,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-health",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5045795440673828,
+      "citation": "[[focus-on-long-term-business-health]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5059633851051331,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    }
+  ]
+}

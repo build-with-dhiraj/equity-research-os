@@ -1,0 +1,98 @@
+{
+  "question": "What does Munger say about moat durability and circle of competence for a capital-intensive industrial recycler with regulatory-driven demand \u2014 how do you invert and identify what would destroy the franchise?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger emphasizes that not all moats are permanent\u2014technological change and competition can erode even strong competitive advantages, so it is crucial to recognize the limits of any moat, especially in capital-intensive industries with regulatory-driven demand[[recognize-the-limits-of-moats]]. He also stresses the importance of continuously defending and improving your moat to maintain long-term success[[defend-and-improve-your-moat]].\n\nRegarding the circle of competence, Munger advocates for inverting problems to identify what would destroy a franchise, not just what would make it succeed. He says, \"Always invert. That meant look at the problem backward. Think in reverse. Find out what destroys success and avoid it\"[[invert-to-avoid-mistakes]][[inversion-and-error-avoidance]][[invert-to-avoid-failure]]. For a capital-intensive industrial recycler, this means you should actively seek out the vulnerabilities\u2014such as regulatory changes that reduce demand, technological innovations that make your process obsolete, or competitors achieving lower costs\u2014and focus on avoiding or mitigating these risks.\n\nIn summary, Munger would advise:\n- Recognize that your moat (even if regulatory-driven) is not guaranteed to last; be vigilant for changes that could erode it[[recognize-the-limits-of-moats]].\n- Continuously work to defend and improve your competitive position[[defend-and-improve-your-moat]].\n- Invert: systematically identify and avoid the factors that could destroy your franchise, such as regulatory shifts, cost disadvantages, or technological disruption[[invert-to-avoid-mistakes]][[invert-to-avoid-failure]].",
+  "sources": [
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4372795820236206,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "defend-and-improve-your-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.44354867935180664,
+      "citation": "[[defend-and-improve-your-moat]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4504854083061218,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-to-avoid-mistakes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-to-avoid-mistakes]]",
+      "source_note": "[[charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4881781339645386,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4931950271129608,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "inversion-and-error-avoidance",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[inversion-and-error-avoidance]]",
+      "source_note": "[[charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49683207273483276,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-to-avoid-failure",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-to-avoid-failure]]",
+      "source_note": "[[charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5100573897361755,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    }
+  ]
+}

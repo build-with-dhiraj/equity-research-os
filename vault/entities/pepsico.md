@@ -1,0 +1,81 @@
+---
+note_type: entity
+entity_type: company
+display_name: "PepsiCo"
+members: ["[[1995-berkshire-hathaway-annual-meeting-full-version]]", "[[1998-berkshire-hathaway-annual-meeting-full-version]]", "[[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2002-berkshire-hathaway-annual-meeting-full-version]]", "[[2002-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2005-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2010-berkshire-hathaway-annual-meeting-full-version]]", "[[2014-berkshire-hathaway-annual-meeting-full-version]]", "[[2014-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[berkshire-letter-2003]]", "[[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]", "[[the-psychology-of-human-misjudgment]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2010-berkshire-hathaway-an]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]", "[[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-2]]", "[[warren-buffett-we-don-t-want-any-day-traders-may-6-2011]]", "[[avoid-day-trading-mentality]]", "[[avoid-folly]]", "[[avoid-overstating-intrinsic-value]]", "[[avoid-stupid-actions-when-underutilized]]", "[[beware-of-dilution-from-overpaying]]", "[[build-cumulative-knowledge]]", "[[business-standards-should-exceed-legal-requirements]]", "[[capital-allocation-driven-by-relative-value]]", "[[know-your-circle-of-competence]]", "[[decline-legal-but-unethical-business]]", "[[delegate-to-great-managers]]", "[[do-less-but-better]]", "[[focus-on-high-return-businesses]]", "[[focus-on-intelligent-growth-not-growth-for-its-own-sake]]", "[[focus-on-intrinsic-value-and-future-income]]", "[[focus-on-long-term-business-value]]", "[[focus-on-long-term-intrinsic-value]]", "[[focus-on-operating-earnings-not-quarterly-results]]", "[[form-of-consideration-is-secondary-to-economic-value]]", "[[hold-quality-businesses-long-term]]", "[[hold-unless-better-opportunity-or-deterioration]]", "[[hold-unless-better-opportunity-or-moat-declines]]", "[[maintain-reputation-and-trust-with-business-owners]]", "[[ignore-macro-factors-in-investment-decisions]]", "[[ignore-short-term-earnings-fluctuations]]", "[[inflation-hurts-capital-intensive-businesses]]", "[[intrinsic-value-must-account-for-future-competitive-pressures]]", "[[invest-in-businesses-with-enduring-competitive-advantages]]", "[[invest-with-long-term-horizon]]", "[[keep-promises-to-acquired-owners]]", "[[lollapalooza-effect]]", "[[avoid-man-with-a-hammer-syndrome]]", "[[minimize-share-issuance]]", "[[only-buy-back-shares-below-intrinsic-value]]", "[[owner-earnings-capital-allocation-test]]", "[[patience-opportunity-preparedness]]", "[[reevaluate-holdings-as-facts-change]]", "[[reevaluate-moats-over-time]]", "[[sell-when-moat-erodes]]", "[[repurchase-shares-only-below-intrinsic-value]]", "[[seek-simple-opportunities]]", "[[sell-when-competitive-advantage-erodes]]", "[[simplicity-over-complexity]]", "[[simplicity-over-complexity-in-investing]]", "[[value-received-equals-value-given]]"]
+---
+
+# PepsiCo
+
+Buffett/Munger case-studies and principles touching this company.
+
+## Source case-studies
+
+- [[1995-berkshire-hathaway-annual-meeting-full-version]]
+- [[1998-berkshire-hathaway-annual-meeting-full-version]]
+- [[1998-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2002-berkshire-hathaway-annual-meeting-full-version]]
+- [[2002-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2003-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2005-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2010-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2010-berkshire-hathaway-annual-meeting-full-version]]
+- [[2014-berkshire-hathaway-annual-meeting-full-version]]
+- [[2014-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[berkshire-letter-2003]]
+- [[everything-warren-buffett-charlie-munger-of-berkshire-hathaway-ever-said-on-coke]]
+- [[the-psychology-of-human-misjudgment]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1998-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2010-berkshire-hathaway-an]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2014-berkshire-hathaway-an]]
+- [[warren-buffett-charlie-munger-s-funniest-wittiest-moments-part-2]]
+- [[warren-buffett-we-don-t-want-any-day-traders-may-6-2011]]
+
+## Principles distilled from these case-studies
+
+- [[avoid-day-trading-mentality]]
+- [[avoid-folly]]
+- [[avoid-overstating-intrinsic-value]]
+- [[avoid-stupid-actions-when-underutilized]]
+- [[beware-of-dilution-from-overpaying]]
+- [[build-cumulative-knowledge]]
+- [[business-standards-should-exceed-legal-requirements]]
+- [[capital-allocation-driven-by-relative-value]]
+- [[know-your-circle-of-competence]]
+- [[decline-legal-but-unethical-business]]
+- [[delegate-to-great-managers]]
+- [[do-less-but-better]]
+- [[focus-on-high-return-businesses]]
+- [[focus-on-intelligent-growth-not-growth-for-its-own-sake]]
+- [[focus-on-intrinsic-value-and-future-income]]
+- [[focus-on-long-term-business-value]]
+- [[focus-on-long-term-intrinsic-value]]
+- [[focus-on-operating-earnings-not-quarterly-results]]
+- [[form-of-consideration-is-secondary-to-economic-value]]
+- [[hold-quality-businesses-long-term]]
+- [[hold-unless-better-opportunity-or-deterioration]]
+- [[hold-unless-better-opportunity-or-moat-declines]]
+- [[maintain-reputation-and-trust-with-business-owners]]
+- [[ignore-macro-factors-in-investment-decisions]]
+- [[ignore-short-term-earnings-fluctuations]]
+- [[inflation-hurts-capital-intensive-businesses]]
+- [[intrinsic-value-must-account-for-future-competitive-pressures]]
+- [[invest-in-businesses-with-enduring-competitive-advantages]]
+- [[invest-with-long-term-horizon]]
+- [[keep-promises-to-acquired-owners]]
+- [[lollapalooza-effect]]
+- [[avoid-man-with-a-hammer-syndrome]]
+- [[minimize-share-issuance]]
+- [[only-buy-back-shares-below-intrinsic-value]]
+- [[owner-earnings-capital-allocation-test]]
+- [[patience-opportunity-preparedness]]
+- [[reevaluate-holdings-as-facts-change]]
+- [[reevaluate-moats-over-time]]
+- [[sell-when-moat-erodes]]
+- [[repurchase-shares-only-below-intrinsic-value]]
+- [[seek-simple-opportunities]]
+- [[sell-when-competitive-advantage-erodes]]
+- [[simplicity-over-complexity]]
+- [[simplicity-over-complexity-in-investing]]
+- [[value-received-equals-value-given]]

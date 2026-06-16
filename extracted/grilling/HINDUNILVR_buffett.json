@@ -1,0 +1,98 @@
+{
+  "question": "consumer franchise FMCG brand moat durability pricing power owner earnings high ROCE reinvestment runway long term hold",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett emphasizes that consumer franchise FMCG (Fast-Moving Consumer Goods) brands with durable moats\u2014such as strong brands and competitive advantages\u2014are well-positioned for long-term value creation. A strong brand acts as a protective moat, providing pricing power, especially during inflationary periods: \"a brand is a wonderful thing to own during inflation ... the value of that brand increases during inflation\" [[brands-as-inflation-protection]]. The durability of a moat is critical, as businesses with strong competitive advantages are more likely to deliver superior long-term returns [[moats-are-key-to-long-term-success]].\n\nBuffett also stresses the importance of continuously reevaluating the strength of a business's moat, recognizing that industry dynamics and competitive advantages can change over time [[reevaluate-moats-over-time]]. Building long-term brand value in the minds of customers is foundational for sustainable revenue, margin, and profitability [[focus-on-long-term-brand-value]]. Consistently earning customer trust through product quality further reinforces this durable advantage [[earn-customer-trust-every-day]].\n\nOwner earnings and high ROCE (Return on Capital Employed) are supported by superior capital allocation\u2014deploying retained earnings into high-return opportunities, which is crucial for long-term shareholder value creation [[capital-allocation-matters]]. Finally, having long-term oriented owners enables management to prioritize enduring value and reinvestment runway over short-term results, supporting the case for long-term holding of such businesses [[align-with-long-term-owners]].",
+  "sources": [
+    {
+      "slug": "reevaluate-moats-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5271878838539124,
+      "citation": "[[reevaluate-moats-over-time]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.531923770904541,
+      "citation": "[[moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2016]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-and-competitive-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.541361391544342,
+      "citation": "[[moats-and-competitive-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5458980202674866,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5460940599441528,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-brand-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.550281286239624,
+      "citation": "[[focus-on-long-term-brand-value]]",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-with-long-term-owners",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5635749697685242,
+      "citation": "[[align-with-long-term-owners]]",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "resolves": true
+    },
+    {
+      "slug": "brands-as-inflation-protection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5639007687568665,
+      "citation": "[[brands-as-inflation-protection]]",
+      "source_note": "[[2015-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5647416710853577,
+      "citation": "[[capital-allocation-matters]]",
+      "source_note": "[[berkshire-letter-1977]]",
+      "resolves": true
+    },
+    {
+      "slug": "earn-customer-trust-every-day",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5668644309043884,
+      "citation": "[[earn-customer-trust-every-day]]",
+      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
+      "resolves": true
+    }
+  ]
+}

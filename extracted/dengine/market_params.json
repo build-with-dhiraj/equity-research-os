@@ -1,0 +1,10 @@
+{
+  "rf_annual": 0.0695,
+  "rf_source": "TradingEconomics - India 10-Year Government Bond Yield: 6.95% close on 5 Jun 2026 (latest published close; early-June 2026 range 6.90-6.98%); accessed 11 Jun 2026",
+  "T_years": 1.0,
+  "trading_days": 252,
+  "tau_prior_sd": 0.15,
+  "nu0_policy": "ln(1+rf)",
+  "altius_income_carry": 0.0605,
+  "as_of": "2026-06-10"
+}

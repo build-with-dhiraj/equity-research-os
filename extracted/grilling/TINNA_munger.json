@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what makes a tyre-recycling business whose thesis depends on a not-yet-announced government blending mandate a risky 10-year hold?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A tyre-recycling business whose investment thesis depends on a not-yet-announced government blending mandate is a risky 10-year hold when analyzed through the lenses of inversion, circle-of-competence, and limits-of-moats:\n\n- Using inversion, Munger advises to \"reverse engineer\" and focus on avoiding adverse outcomes. A business reliant on a government policy that is not yet announced faces a significant risk: if the mandate does not materialize, the core thesis collapses, leading to potentially unhappy investors years later [[use-inversion-to-avoid-adverse-outcomes]].\n- The circle-of-competence principle stresses investing only in businesses you can understand and reasonably predict. If the business's future depends on unpredictable regulatory action, it falls outside a clear circle of competence, making it difficult to assess or forecast its prospects over a decade [[focus-on-durable-competitive-advantage]].\n- Regarding moats, Munger and Buffett emphasize investing in businesses with durable competitive advantages that are resistant to change and competition [[prefer-businesses-resistant-to-change-and-competition]] [[invest-in-durable-competitive-advantage]] [[prioritize-durable-competitive-advantage]]. A business whose moat depends on a government mandate is inherently fragile: the competitive advantage is not intrinsic but contingent on external, changeable policy. This lack of a sustainable, durable moat exposes the business to disruption and decline if the anticipated regulation does not occur or is later reversed [[advantages-of-scale-and-moats]] [[focus-on-durable-competitive-advantage]].\n\nIn summary, such a business is risky because its success hinges on an uncertain, external event, lacks a proven durable moat, and falls outside the realm of predictable, understandable businesses that Munger and Buffett favor for long-term investment [[use-inversion-to-avoid-adverse-outcomes]] [[focus-on-durable-competitive-advantage]] [[invest-in-durable-competitive-advantage]] [[prefer-businesses-resistant-to-change-and-competition]].",
+  "sources": [
+    {
+      "slug": "prefer-businesses-resistant-to-change-and-competition",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.48773759603500366,
+      "citation": "[[prefer-businesses-resistant-to-change-and-competition]]",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "vertical-integration-as-a-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.493588924407959,
+      "citation": "[[vertical-integration-as-a-competitive-advantage]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49708497524261475,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.503423810005188,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5138458609580994,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5164541602134705,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5189442038536072,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5195724368095398,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-management-quality",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5249260663986206,
+      "citation": "[[preserve-culture-and-management-quality]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2013-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5272805690765381,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    }
+  ]
+}

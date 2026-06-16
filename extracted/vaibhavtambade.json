@@ -1,0 +1,194 @@
+{
+  "publication": "vaibhavtambade",
+  "author": "Vaibhav Tambade",
+  "stocks": [
+    {
+      "company": "PTC India Ltd",
+      "ticker": "PTC",
+      "source_title": "The Invisible Giant: A Crash Course in India's Power Trading & Why PTC India Owns the Bridge",
+      "source_date": "2025-12-28",
+      "source_url": "https://vaibhavtambade.substack.com/p/the-invisible-giant-a-crash-course",
+      "sector": "Power trading / utilities",
+      "market_cap": "",
+      "valuation": "P/E 7.22; 0.8x book value",
+      "profitability": "Long-term trading margin 7.02 paise/unit (Q2 FY26)",
+      "growth": "",
+      "balance_sheet": "Net cash; ~80% of market value is cash on bank; ~Rs 5000+ crore balance sheet",
+      "other_metric": "7-11% consistent dividend yield; India's #1 power trader for 24 consecutive years; sole govt nodal agency for Bhutan cross-border power trade (effective monopoly)",
+      "upside_target": "",
+      "thesis_crux": "An indispensable credit-bridge intermediary in India's structurally growing power market, protected by a government-backed cross-border monopoly and deep network effects, yet trading at a deep-value sub-8 P/E and below book with most of its market cap in cash.",
+      "key_risk": "Cyclical NBFC subsidiary (PFS); structural narrative around power-market reforms/exchanges potentially disintermediating traders (author argues this is misplaced)."
+    },
+    {
+      "company": "International Gemmological Institute (IGI)",
+      "ticker": "IGIL",
+      "source_title": "A Gem hidden in plain sight - a potential multi-bagger",
+      "source_date": "2026-01-07",
+      "source_url": "https://vaibhavtambade.substack.com/p/a-gem-hidden-in-plain-sight-a-potential",
+      "sector": "Diamond & jewellery certification",
+      "market_cap": "",
+      "valuation": "P/E 27.2x trailing",
+      "profitability": "ROCE 68%; operating margins above 60%",
+      "growth": "Profit growth over 30% CAGR; certification volumes growing ~25% CAGR",
+      "balance_sheet": "",
+      "other_metric": "CFO/PAT ~0.86x; ~35% global share in natural diamond certification, ~65% (effective monopoly) in lab-grown diamond certification; 31 labs across 10 countries",
+      "upside_target": "Potential 10-bagger (25% volume CAGR for 10 years = ~10x), plus possible re-rating once LGD prices stabilise",
+      "thesis_crux": "A near-monopoly certification business with software-like margins riding the structural lab-grown-diamond adoption wave, where certification remains indispensable across the value chain even as diamond prices fall.",
+      "key_risk": "Private-equity ownership (eventual PE exit / supply overhang) - the one risk the author says he cannot refute; falling lab-grown diamond prices pressuring certification fees."
+    },
+    {
+      "company": "Shilchar Technologies",
+      "ticker": "SHILCTECH",
+      "source_title": "The Transformer Industry's Hidden BKT. A solid bet to ride for the next decade.",
+      "source_date": "2026-02-08",
+      "source_url": "https://vaibhavtambade.substack.com/p/the-transformer-industrys-hidden",
+      "sector": "Capital goods / renewable-energy transformers",
+      "market_cap": "",
+      "valuation": "P/E 23.6; below 25x earnings",
+      "profitability": "ROCE and ROE both exceeding 50% over the past two years (author notes currently inflated)",
+      "growth": "Five-year earnings growth 151%",
+      "balance_sheet": "Nearly debt-free; capacity expansion (~doubling) funded entirely through internal accruals",
+      "other_metric": "~50-60% revenue from renewable (solar/wind) transformers; ~50% exports; premium margins from engineering-heavy custom niche",
+      "upside_target": "",
+      "thesis_crux": "A high-ROCE, debt-free niche specialist in custom renewable-energy transformers, riding the multi-decade energy-transition/grid-replacement tailwind with genuine engineering and certification moats, available below 25x earnings.",
+      "key_risk": "High return ratios may be cyclically inflated; fears of Chinese competition and margin erosion as capex floods the sector (author argues technical moats hold); order/earnings cyclicality."
+    },
+    {
+      "company": "Radiant Cash Management Services",
+      "ticker": "RADIANTCMS",
+      "source_title": "Why Is a 26% ROCE Business Available at Sub-10 PE? Study This Before the Valuations Take Off.",
+      "source_date": "2026-03-08",
+      "source_url": "https://vaibhavtambade.substack.com/p/why-is-a-26-roce-business-available",
+      "sector": "Cash logistics / retail cash management",
+      "market_cap": "",
+      "valuation": "Sub-10 TTM P/E (at depressed earnings); CMP/FCF 7.98x",
+      "profitability": "ROCE 26.2%",
+      "growth": "",
+      "balance_sheet": "60% of market cap sitting as cash on the balance sheet",
+      "other_metric": "Dividend yield ~6.8%; 40% market share in retail cash management (largest player); 70,000+ pickup points across 14,095 PIN codes; route-density and regulatory (PSARA/RBI net-worth) moats; DBJ (diamond/bullion/jewellery) logistics optionality",
+      "upside_target": "",
+      "thesis_crux": "A moated, cash-rich market leader in the fastest-growing (retail) segment of cash logistics with deep downside protection, mispriced on the UPI-kills-cash narrative while currency-in-circulation keeps rising and high-margin DBJ adjacencies provide upside.",
+      "key_risk": "Market fear of digital payments (UPI) eroding cash usage; execution risk in the new DBJ logistics adjacency; whether management deserves the trust the market is withholding (Part 2 topic)."
+    },
+    {
+      "company": "Northern Arc Capital",
+      "ticker": "NORTHARC",
+      "source_title": "Smart Money Is Quietly Buying This Long Term Compounder | Northern Arc Capital (Part 2)",
+      "source_date": "2026-03-29",
+      "source_url": "https://vaibhavtambade.substack.com/p/smart-money-is-quietly-buying-this",
+      "sector": "Financials / NBFC (diversified credit platform)",
+      "market_cap": "~Rs 4,000 crore",
+      "valuation": "1.1-1.3x book value; ~12-13x earnings",
+      "profitability": "RoA 2.7%; NIM 9.9% and rising; credit cost 2.9% expected to normalise to 1.5-1.8%",
+      "growth": "AUM growth 23%; D2C AUM 64% CAGR FY21-25; core fee income +24% YoY FY25",
+      "balance_sheet": "Capital adequacy 26% (vs 15% regulatory min); leverage ~3.0x (headroom to 5x); GNPA 1.36%; cost of funds ~8.5%; credit rating AA- (Stable)",
+      "other_metric": "Three-engine platform (lending + placements + fund management); non-interest fee income ~36% of PBT; 350+ originator partners, 1,400+ investor partners; listed Sept 2024",
+      "upside_target": "At least a 2x (doubler); even a re-rating to 2x book gives a double",
+      "thesis_crux": "A diversified, fortress-balance-sheet credit platform mispriced as a plain wholesale NBFC at ~1.1-1.3x book, set to re-rate as its mix shifts to higher-yield retail (D2C) and capital-light fee businesses scale, right as the credit cycle turns in its favour.",
+      "key_risk": "MFI asset-quality normalisation not guaranteed (Karnataka stress); D2C/retail execution risk; concentration in the NBFC/fintech ecosystem; small-cap liquidity; PCR at 52% below comfort."
+    },
+    {
+      "company": "Computer Age Management Services (CAMS)",
+      "ticker": "CAMS",
+      "source_title": "The Long-Term Structural Multibagger Hidden Inside India's Mutual Fund Industry (CAMS, Part 2)",
+      "source_date": "2026-04-12",
+      "source_url": "https://vaibhavtambade.substack.com/p/the-long-term-structural-multibagger",
+      "sector": "Capital-markets infrastructure / mutual fund RTA",
+      "market_cap": "",
+      "valuation": "~40-42x TTM earnings (author argues these are trough earnings)",
+      "profitability": "ROCE 50%+; EBITDA margins 44-46%",
+      "growth": "5-year revenue CAGR ~15%, PAT CAGR 23%; management guides ~17% revenue / 18% EBITDA-PAT 5-yr CAGR; non-MF revenue ~26% CAGR (CAMSPay +41% YoY)",
+      "balance_sheet": "Debt-free",
+      "other_metric": "68% market share by MF AUM (services 4 of top 5 AMCs); 82% NFO market share FY25; regulated duopoly with KFin (no new RTA in 20 years); 'spawner' optionality via CAMSPay, CAMSRep, CAMS KRA",
+      "upside_target": "DCF fair value ~Rs 3,500-4,000 on MF RTA alone; author argues 'spawner re-rating' (Bajaj Finance analogy) drives meaningfully higher value as non-MF legs scale",
+      "thesis_crux": "A toll-booth on India's multi-decade savings-financialisation wave: a 50%+ ROCE, debt-free regulated-duopoly RTA with the strongest moat in capital-markets infrastructure, least cyclical revenue, and under-priced 'spawner' optionality from scaling adjacent fee businesses.",
+      "key_risk": "TER compression by SEBI flowing through to RTA fees; AMC client concentration (top 5 = ~65-67% of MF revenue); near-term margin pressure from non-MF investment; non-MF execution risk; regulatory risk on RTA fee structure."
+    },
+    {
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "ticker": "IKS",
+      "source_title": "The Jhunjhunwala family did not just buy this stock. They built it! Brokerage reports won't tell you this.",
+      "source_date": "2026-04-19",
+      "source_url": "https://vaibhavtambade.substack.com/p/jhunjhunwala-bought-this-smallcap",
+      "sector": "Healthcare IT / US revenue-cycle & administrative outsourcing",
+      "market_cap": "",
+      "valuation": "",
+      "profitability": "EBITDA margins ~35% (and expanding); ROE 30-33%",
+      "growth": "Revenue +24% YoY (Q1FY25-Q3FY26) on ~0.5% headcount growth (operating leverage)",
+      "balance_sheet": "Net debt fell from Rs 850 crore to Rs 322 crore in 18 months",
+      "other_metric": "USD-denominated revenue; ~$330M revenue, ~1% share of a ~$260B US healthcare-admin TAM (~13% outsourced, growing 12-14%); 650+ client orgs, ~150,000 physicians, 95%+ recurring revenue, near-zero churn; only platform with all 16 admin features; NEVA upfront-cash/equity JV model; backed by the Jhunjhunwala family",
+      "upside_target": "",
+      "thesis_crux": "A platform monopolist solving the entire US physician administrative burden with AI plus human-in-the-loop, where AI is a margin-expansion tailwind (not a threat like for legacy IT), protected by extreme switching costs, big-logo sales moats and outcome-based contracts, growing revenue far ahead of headcount.",
+      "key_risk": "Single-promoter / sponsor concentration; reliance on continued AI-driven operating leverage; execution risk in large health-system land-and-expand; possibility (the author flags he will examine) of earnings/revenue quality concerns (covered behind paywall)."
+    },
+    {
+      "company": "Praj Industries",
+      "ticker": "PRAJIND",
+      "source_title": "I Mapped India's Entire Ethanol Blending Value Chain. Here's What I Found.",
+      "source_date": "2026-05-16",
+      "source_url": "https://vaibhavtambade.substack.com/p/i-mapped-indias-entire-ethanol-blending",
+      "sector": "Bioenergy / distillery & biorefinery engineering (EPC + technology)",
+      "market_cap": "",
+      "valuation": "",
+      "profitability": "",
+      "growth": "Management guides revenue to triple by 2030 (~Rs 3,400 crore to Rs 10,000 crore); export share targeted at 50%",
+      "balance_sheet": "Asset-light, debt-free",
+      "other_metric": "Only company in India engineering/building biorefinery plants at scale; 1,000+ customer references across 100+ countries; 40%+ revenue from repeat clients; dedicated Pune R&D centre (100+ technologists, 20 PhDs); no feedstock or govt-procurement-price risk; diversifying into SAF, CBG, bioplastics. (Cyclical secondary names noted: Balrampur Chini, Triveni Engineering)",
+      "upside_target": "",
+      "thesis_crux": "The single moated, asset-light compounder in India's fast-expanding ethanol-blending (E20 to E25/E30) value chain - it books orders on every distillery capex cycle regardless of which sugar mill wins, while carrying no feedstock or administered-price risk and adding SAF/CBG growth legs.",
+      "key_risk": "Order lumpiness (project-based, uneven quarters); rich valuation (author is not comfortable at current prices and is only monitoring); long-dated risk of faster EV adoption shrinking petrol/ethanol demand."
+    }
+  ],
+  "no_pick_posts": [
+    {
+      "title": "Rethinking User Flow Design: From Linear Funnels to Living Networks",
+      "date": "2025-09-04",
+      "reason": "Product/UX design essay (network-based user flows). No stock pick."
+    },
+    {
+      "title": "Stop Optimizing Pages. Start Optimizing Ecosystems.",
+      "date": "2025-09-04",
+      "reason": "Product/UX design essay (state clusters). No stock pick."
+    },
+    {
+      "title": "Critical Junctions: Where User Flow Splits and Magic Happens",
+      "date": "2025-09-04",
+      "reason": "Product/UX design essay (behavioural junctions). No stock pick."
+    },
+    {
+      "title": "The Art of Invisible Selling: How Top Consumer Apps Master Cross-Sell & Upsell",
+      "date": "2025-09-05",
+      "reason": "Product/UX cross-sell strategy essay. Companies named (Amazon, Swiggy, etc.) are illustrative, not recommendations."
+    },
+    {
+      "title": "Impact of AI on Internet Companies",
+      "date": "2026-01-05",
+      "reason": "Framework/educational essay on how AI affects internet-company moats. No specific stock recommended to buy."
+    },
+    {
+      "title": "Don't blindly buy the dip. What made you money for the last 20 years won't make you in the next 20.",
+      "date": "2026-03-15",
+      "reason": "Pure macro/geopolitics essay (petrodollar, de-dollarisation, regime change in markets). Gives thematic guidance (hard assets, defence, gold) but names no specific stock to buy."
+    },
+    {
+      "title": "Iran, Oil, and Your Portfolio: What to Own, What to Avoid, and Why.",
+      "date": "2026-04-04",
+      "reason": "Macro/geopolitics essay on the energy/AI chessboard and oil-shock sector impacts. Author explicitly states 'No stock tips here'; only sector-level framing (cross-references prior Shilchar/T&D pieces)."
+    },
+    {
+      "title": "The Jhunjhunwala family built this stock. A high growth high runway stock. Check it out",
+      "date": "2026-04-20",
+      "reason": "Podcast/audio post (type=podcast) with empty body and no written content; audio companion to the 2026-04-19 written IKS Health article (same pick, already extracted)."
+    },
+    {
+      "title": "How 46 Stocks Delivered 40% Annual Returns (And the 5 Patterns They All Shared)",
+      "date": "2026-04-29",
+      "reason": "Study/framework piece summarising Motilal Oswal's Wealth Creation Study; identifies patterns and sectors but recommends no specific stock (historical names are illustrative)."
+    },
+    {
+      "title": "Why Traditional Investors Are Getting Internet Stocks Wrong",
+      "date": "2026-05-22",
+      "reason": "Valuation-framework essay on how to value internet/new-age businesses. No specific stock recommended to buy."
+    }
+  ]
+}

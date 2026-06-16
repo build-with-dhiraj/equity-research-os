@@ -1,0 +1,98 @@
+{
+  "question": "return on equity versus cost of capital, book value and when a bank is actually cheap on price to book",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Return on equity (ROE) is a crucial metric for assessing a business\u2019s earning power relative to its book value. Warren Buffett emphasizes that ROE provides a realistic snapshot of a company\u2019s profitability and capital allocation skill, and investors should avoid companies with low or declining ROE, as this often signals poor management and limited growth prospects[[return-on-equity-is-key-to-realistic-valuation]][[avoid-low-or-declining-return-on-equity]].\n\nWhen evaluating banks or other financial institutions on a price-to-book basis, it\u2019s important to recognize that book value alone is not sufficient. The change in a company\u2019s intrinsic value over time closely tracks the growth in its book value, but intrinsic value is ultimately more meaningful for valuation, especially as operating businesses grow in importance[[intrinsic-value-tracks-book-value-growth]][[focus-on-intrinsic-value-not-book-value]]. Thus, a bank is only truly \u201ccheap\u201d on a price-to-book basis if it can earn a high and sustainable ROE that exceeds its cost of capital. If a bank\u2019s ROE is low or declining, even a low price-to-book ratio may not represent a bargain[[avoid-low-or-declining-return-on-equity]].\n\nAdditionally, leverage can artificially boost ROE but also increases risk, so investors must carefully evaluate whether high ROE is sustainable and not simply a result of excessive borrowing[[leverage-increases-risk-and-expected-returns]].\n\nFinally, when calculating book value per share, always subtract the value of preferred stock from total equity before dividing by common shares outstanding, as preferred shareholders have a claim on equity that must be accounted for[[always-account-for-preferred-stock-in-book-value-calculation]].\n\nIn summary: A bank is actually cheap on price-to-book only if it earns a high ROE (well above its cost of capital), that ROE is sustainable (not just due to leverage), and book value is properly calculated. However, intrinsic value should always be the primary focus, not just book value or price-to-book ratios[[focus-on-intrinsic-value-not-book-value]][[return-on-equity-is-key-to-realistic-valuation]].",
+  "sources": [
+    {
+      "slug": "always-account-for-preferred-stock-in-book-value-calculation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[always-account-for-preferred-stock-in-book-value-calculation]]",
+      "source_note": "[[24-calculate-book-value-with-preferred-stock]]",
+      "resolves": true
+    },
+    {
+      "slug": "leverage-increases-risk-and-expected-returns",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41232407093048096,
+      "citation": "[[leverage-increases-risk-and-expected-returns]]",
+      "source_note": "[[supplemental-youtube-o3n-gc0y7oc-o3N-gC0Y7oc]]",
+      "resolves": true
+    },
+    {
+      "slug": "return-on-equity-is-key-to-realistic-valuation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41428205370903015,
+      "citation": "[[return-on-equity-is-key-to-realistic-valuation]]",
+      "source_note": "[[29pe-return-on-equity-practical-exercise]]",
+      "resolves": true
+    },
+    {
+      "slug": "distinguish-accounting-vs-economic-goodwill",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4359354078769684,
+      "citation": "[[distinguish-accounting-vs-economic-goodwill]]",
+      "source_note": "[[33-what-is-goodwill-on-a-balance-sheet]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-low-or-declining-return-on-equity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43652456998825073,
+      "citation": "[[avoid-low-or-declining-return-on-equity]]",
+      "source_note": "[[29-what-is-return-on-equity-warren-buffett-s-favorite-number]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-book-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4420473277568817,
+      "citation": "[[focus-on-intrinsic-value-not-book-value]]",
+      "source_note": "[[2017-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-quarterly-market-fluctuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44706419110298157,
+      "citation": "[[focus-on-operating-earnings-not-quarterly-market-fluctuations]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-short-term-market-fluctuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45174509286880493,
+      "citation": "[[focus-on-operating-earnings-not-short-term-market-fluctuations]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-tracks-book-value-growth",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[intrinsic-value-tracks-book-value-growth]]",
+      "source_note": "[[29-what-is-return-on-equity-warren-buffett-s-favorite-number]]",
+      "resolves": true
+    },
+    {
+      "slug": "29-what-is-return-on-equity-warren-buffett-s-favorite-number",
+      "anchor": "ts-1",
+      "mentor": "warren-buffett",
+      "score": 0.45217129588127136,
+      "citation": "[[29-what-is-return-on-equity-warren-buffett-s-favorite-number#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

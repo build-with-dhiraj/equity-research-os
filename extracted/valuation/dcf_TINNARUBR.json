@@ -1,0 +1,39 @@
+{
+  "valuations": [
+    {
+      "company": "Tinna Rubber and Infrastructure Ltd",
+      "current_price": 870.0,
+      "shares_out_cr": 1.8,
+      "net_debt_cr": 95.0,
+      "wacc": 0.1214,
+      "assumptions": {
+        "rev_growth": [
+          0.18,
+          0.15,
+          0.12,
+          0.09,
+          0.07
+        ],
+        "ebitda_margin": 0.17,
+        "capex_pct": 0.07,
+        "nwc_pct": 0.17,
+        "terminal_growth": 0.05,
+        "beta": 1.0,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 641.3,
+      "equity_value_cr": 546.3,
+      "fair_value_base": 303.51,
+      "fair_value_bear": 188.28,
+      "fair_value_bull": 441.53,
+      "upside_pct_base": -65.1,
+      "terminal_pct_of_ev": 80.0,
+      "sensitivity_note": "WACC x terminal-growth grid. Rows=WACC[11.1%, 12.1%, 13.1%, 14.1%], Cols=terminal[4.0%, 4.5%, 5.0%, 5.5%]. FV/share range Rs 196-400. Base (WACC 12.1%, term 5.0%)=Rs 304.",
+      "data_sources": [
+        "https://www.screener.in/company/TINNARUBR/consolidated/ (P&L FY23-FY26, capex FY25-26, balance sheet)",
+        "batch_7_topup.json enriched hint (price 870.35, PB 5.37, D/E 0.42, Q4 FY26 details)"
+      ],
+      "caveats": "Illustrative, assumption-driven. Micro-cap (~Rs1,615cr) tyre-recycler; low liquidity. IMPORTANT capex note: reported capex is EXPANSION-elevated (FY26 ~19% of rev, FY25 ~13.5%); the projection uses a STEADY-STATE/maintenance capex of 7% of revenue (~ true D&A on the Rs249cr net block) because this DCFModel forces depreciation=capex, and using peak capex collapses EBIT and produces a non-sensical negative EV. Fair value is therefore highly sensitive to the capex assumption: if elevated capex persists, FCF and fair value are materially lower. NWC 17% ESTIMATED from cash-conversion-cycle ~64 days. Net debt ~95cr (borrowings 129 - investments 34). Beta 1.0 ASSUMED. Shares = 1.8cr (NOT 18cr; equity capital Rs18cr at Rs10 face value; confirmed by mktcap 1567/870=1.80). FY26 revenue growth decelerated to +8% vs ~23% 3Y CAGR."
+    }
+  ]
+}

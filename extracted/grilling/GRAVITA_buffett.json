@@ -1,0 +1,98 @@
+{
+  "question": "normalised owner earnings through a commodity cycle and margin of safety for a fast-growing capital-intensive recycler",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To evaluate normalized owner earnings through a commodity cycle for a fast-growing, capital-intensive recycler, Warren Buffett emphasizes focusing on owner earnings rather than reported profits. Owner earnings are calculated as net income plus depreciation and amortization, minus necessary capital expenditures required to maintain the business's competitive position [[owner-earnings-focus]], [[focus-on-owner-earnings-not-accounting-profits]], [[subtract-capex-to-calculate-owners-earnings]]. This approach is particularly important in capital-intensive industries, where reasonable returns on invested capital are considered sufficient and sustainable, rather than expecting spectacular returns [[reasonable-returns-are-acceptable-in-essential-industries]].\n\nFor margin of safety, Buffett notes that retaining earnings and paying off debts increases equity and thus the margin of safety in a business [[retained-earnings-increase-equity-and-margin-of-safety]]. Additionally, the true return to shareholders is the sum of dividends received and growth in book value per share, which reflects the actual owner's earnings [[book-value-growth-and-dividends-matter-most]].\n\nIn summary, for a capital-intensive recycler, normalize owner earnings by subtracting required capital expenditures from operating cash flow, and ensure a margin of safety by increasing equity through retained earnings and prudent debt management. Expect reasonable, not spectacular, returns in such essential industries [[subtract-capex-to-calculate-owners-earnings]], [[reasonable-returns-are-acceptable-in-essential-industries]], [[retained-earnings-increase-equity-and-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5407528877258301,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.546616792678833,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5601345300674438,
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-capital-efficient-businesses-but-scale-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[prefer-capital-efficient-businesses-but-scale-matters]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5622043609619141,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5782933235168457,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "book-value-growth-and-dividends-matter-most",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5799722671508789,
+      "citation": "[[book-value-growth-and-dividends-matter-most]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "subtract-capex-to-calculate-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5821874141693115,
+      "citation": "[[subtract-capex-to-calculate-owners-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "operate-with-integrity-and-long-term-orientation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5802991986274719,
+      "citation": "[[operate-with-integrity-and-long-term-orientation]]",
+      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-holding-of-productive-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5807222723960876,
+      "citation": "[[long-term-holding-of-productive-assets]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "question": "How do opportunity cost, patience, and capital allocation combine to drive long-term compounding?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Opportunity cost, patience, and capital allocation combine to drive long-term compounding by creating a disciplined framework that maximizes the geometric growth of capital over decades:\n\n- **Opportunity Cost** acts as the master filter for all investment decisions. Buffett and Munger only deploy capital when a new opportunity clearly surpasses the best alternative available\u2014including holding cash or existing positions. This discipline prevents capital from being wasted on mediocre opportunities and ensures that resources are concentrated in the highest-returning ideas [[opportunity-cost-new-investment-versus-cash-or-holding]] [[opportunity-cost-as-the-master-capital-allocation-filter-djco]] [[opportunity-cost]] [[opportunity-cost-as-investment-filter]].\n\n- **Patience** is the behavioral foundation that allows compounding to work. By waiting for truly superior opportunities and holding quality investments for long periods, investors avoid the interruptions (such as unnecessary selling, taxes, or fees) that would reset the compounding curve. Munger and Buffett emphasize that \"the big money isn\u2019t in the buying or the selling. It\u2019s in the waiting\" [[compounding-requires-patience-and-consistency]] [[patience-compounds-over-decades]] [[patience-and-long-holding-periods-drive-compounding-djco]] [[compounding-requires-patience]] [[patience-and-rationality-win]].\n\n- **Capital Allocation** is the process of directing capital to its highest and best use. Superior capital allocation\u2014whether reinvesting in the business, acquiring new assets, or holding cash\u2014amplifies compounding by ensuring that every dollar is put to work where it can earn the highest risk-adjusted return. Buffett calls this one of Berkshire\u2019s core competitive advantages [[capital-allocation-as-core-advantage]] [[capital-allocation]] [[value-of-owner-aligned-capital-allocation]].\n\nWhen these three principles are combined:\n- Opportunity cost ensures only the best ideas are funded.\n- Patience allows compounding to run uninterrupted for decades.\n- Thoughtful capital allocation channels resources to the highest-returning uses.\n\nThis disciplined approach produces extraordinary long-term results, as even small annual advantages in return rates, when compounded over long periods, lead to enormous differences in outcomes [[compounding-small-edges-matters]] [[compounding]] [[long-term-compounding]] [[power-of-compounding-over-time]]. The process is self-reinforcing: patience and opportunity cost discipline prevent errors, while superior capital allocation accelerates the compounding engine [[moat-float-patience-as-a-self-reinforcing-compounding-machine]] [[insurance-float-and-disciplined-capital-allocation-compounding]].",
+  "sources": [
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3874463438987732,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-long-holding-periods-drive-compounding-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.30653929710388184,
+      "citation": "[[patience-and-long-holding-periods-drive-compounding-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "shareholder-letters-on-patience-and-the-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.3527289032936096,
+      "citation": "[[shareholder-letters-on-patience-and-the-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "insurance-float-and-disciplined-capital-allocation-compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.43982744216918945,
+      "citation": "[[insurance-float-and-disciplined-capital-allocation-compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience-and-consistency",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.35476982593536377,
+      "citation": "[[compounding-requires-patience-and-consistency]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.35811781883239746,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-as-core-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[capital-allocation-as-core-advantage]]",
+      "source_note": "[[warren-buffett-on-his-aspiring-legacy-may-16-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "power-of-compounding-over-time",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3627703785896301,
+      "citation": "[[power-of-compounding-over-time]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "start-investing-early-and-stay-invested",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[start-investing-early-and-stay-invested]]",
+      "source_note": "[[top-5-wealth-killers-you-need-to-avoid-at-all-costs-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38425853848457336,
+      "citation": "[[compounding-requires-patience]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-the-master-capital-allocation-filter-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "value-of-owner-aligned-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[value-of-owner-aligned-capital-allocation]]",
+      "source_note": "[[warren-buffett-we-had-a-record-year-may-6-2013]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-in-acquisition",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3903552293777466,
+      "citation": "[[patience-in-acquisition]]",
+      "source_note": "[[buffett-partnership-letter-1957]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-small-edges-matters",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4029058814048767,
+      "citation": "[[compounding-small-edges-matters]]",
+      "source_note": "[[buffett-partnership-letter-1964]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-compounds-over-decades",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4046007990837097,
+      "citation": "[[patience-compounds-over-decades]]",
+      "source_note": "[[think-like-the-rich-charlie-munger-s-psychology]]",
+      "resolves": true
+    },
+    {
+      "slug": "emotional-control-and-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[emotional-control-and-patience]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4055224061012268,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "long-term-relationships",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41658806800842285,
+      "citation": "[[long-term-relationships]]",
+      "source_note": "[[2025-berkshire-hathaway-shareholder-meeting-morning-session-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-as-investment-filter",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[opportunity-cost-as-investment-filter]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-2]]",
+      "resolves": true
+    },
+    {
+      "slug": "long-term-compounding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4193837642669678,
+      "citation": "[[long-term-compounding]]",
+      "source_note": "[[2024-berkshire-hathaway-warren-buffett-leads-annual-shareholders-meeting-full-co]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-requires-patience-and-value-discipline",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[capital-allocation-requires-patience-and-value-discipline]]",
+      "source_note": "[[berkshire-letter-2021]]",
+      "resolves": true
+    }
+  ]
+}

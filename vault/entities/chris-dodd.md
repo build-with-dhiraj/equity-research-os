@@ -1,0 +1,20 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Chris Dodd"
+members: ["[[warren-buffett-charlie-rose-november-13-2009]]", "[[avoid-holding-excess-cash-long-term]]", "[[invest-in-essential-and-durable-businesses]]", "[[reasonable-returns-are-acceptable-in-essential-industries]]"]
+---
+
+# Chris Dodd
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[warren-buffett-charlie-rose-november-13-2009]]
+
+## Principles distilled from these case-studies
+
+- [[avoid-holding-excess-cash-long-term]]
+- [[invest-in-essential-and-durable-businesses]]
+- [[reasonable-returns-are-acceptable-in-essential-industries]]

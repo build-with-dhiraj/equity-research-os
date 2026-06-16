@@ -1,0 +1,98 @@
+{
+  "question": "How should I assess owner earnings and quality of earnings for a business that is GAAP loss-making due to heavy depreciation on GPU hardware but strongly cash-generative at the EBITDA level \u2014 is EBITDA a valid proxy for owner earnings here, and what margin of safety discipline applies when valuing a hyper-growth infrastructure business on revenue multiples rather than earnings?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When assessing a business that is GAAP loss-making due to heavy depreciation on GPU hardware but strongly cash-generative at the EBITDA level, you should focus on owner earnings rather than reported GAAP earnings. Owner earnings are defined as reported earnings plus non-cash charges (such as depreciation) minus the capital expenditures required to maintain the business\u2019s competitive position [[owner-earnings-vs-accounting-earnings]].\n\nEBITDA can be a starting point, as it adds back non-cash charges like depreciation, but it is not a complete proxy for owner earnings. The key adjustment is to subtract the capital expenditures necessary to sustain the business. If the business requires significant ongoing investment in hardware (e.g., GPUs) to remain competitive, these maintenance capex needs must be deducted from EBITDA to arrive at a true owner earnings figure [[owner-earnings-vs-accounting-earnings]].\n\nBuffett emphasizes that owner earnings, not accounting profits or EBITDA alone, reflect the true cash benefit to shareholders and are the best measure of business value [[owner-earnings-are-key-metric]] [[owner-earnings-matter]] [[focus-on-owner-earnings-not-accounting-profits]] [[owner-earnings-focus]] [[focus-on-owners-earnings]].\n\nWhen valuing a hyper-growth infrastructure business on revenue multiples rather than earnings, you must apply a strong margin of safety discipline. Buffett\u2019s approach would caution against relying solely on revenue multiples, especially if owner earnings are not robust or are difficult to estimate due to high capital intensity. The discipline involves ensuring you truly understand the business\u2019s economics and the sustainability of its cash generation before sizing a position [[owner-earnings-vs-accounting-earnings]]. Overpaying for growth without clear owner earnings can be risky.\n\nIn summary:\n- EBITDA is not a valid proxy for owner earnings unless you adjust for required maintenance capex.\n- Focus on the cash the business can actually return to owners after sustaining its competitive position.\n- Apply a strong margin of safety, especially when using revenue multiples, by ensuring you understand the business\u2019s true economics and do not overpay for growth [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-are-key-metric]] [[owner-earnings-matter]] [[focus-on-owner-earnings-not-accounting-profits]] [[owner-earnings-focus]] [[focus-on-owners-earnings]].",
+  "sources": [
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.35981038212776184,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42177286744117737,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings-not-accounting-profits",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43052321672439575,
+      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43335795402526855,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-matter",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4346199929714203,
+      "citation": "[[owner-earnings-matter]]",
+      "source_note": "[[berkshire-letter-1988]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4360440969467163,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45598551630973816,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "beware-deceptive-accounting-changes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4698971211910248,
+      "citation": "[[beware-deceptive-accounting-changes]]",
+      "source_note": "[[warren-buffett-on-the-problems-with-american-healthcare-february-26-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-short-term-market-fluctuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4699951410293579,
+      "citation": "[[focus-on-operating-earnings-not-short-term-market-fluctuations]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-gaap-distortions",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49623000621795654,
+      "citation": "[[focus-on-operating-earnings-not-gaap-distortions]]",
+      "source_note": "[[berkshire-hathaway-annual-meeting-2019-morning-warren-buffett-and-charlie-munger]]",
+      "resolves": true
+    }
+  ]
+}

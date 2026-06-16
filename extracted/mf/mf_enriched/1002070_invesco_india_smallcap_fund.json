@@ -1,0 +1,674 @@
+{
+  "fund_detail": {
+    "SipMaxInstallmentAmount": 10000000,
+    "SipMinInstallmentAmount": 100,
+    "aum": 11038,
+    "benchmark_name": "BSE 250 SmallCap TR INR",
+    "bseMaximumPurchaseAmount": 999999999,
+    "bseMinimumPurchaseAmount": 100,
+    "category": "small-cap",
+    "expense_ratio": 0.4,
+    "fund_app_short_name": "Invesco India Smallcap Fund",
+    "image_url": "https://indcdn.indmoney.com/public/images/amc_invesco.png",
+    "ind_ranking": {
+      "cost_rank": 1,
+      "cost_score": 0.9469026525332976,
+      "percentile_rank": 1,
+      "perf_rank": 2,
+      "performance_score": 0.6632162221528377,
+      "rank": "2/22",
+      "ranking_category": "Equity",
+      "ranking_sub_category": "small-cap",
+      "risk_rank": 1,
+      "risk_score": 0.6157808586283011,
+      "total_score": 0.6726107197810691
+    },
+    "name": "Invesco India Smallcap Fund",
+    "nav": 48.31,
+    "returns": {
+      "1D": -1.20654,
+      "1M": -1.30746,
+      "1Y": 4.88493,
+      "3M": 8.51303,
+      "3Y": 23.20761,
+      "5Y": 20.78752,
+      "6M": 5.43431,
+      "MAX": 23.00898,
+      "cumulative_five_year_return": 164.37608,
+      "cumulative_three_year_return": 91.06081
+    },
+    "strategy": "To generate capital appreciation by investing predominantly in stocks of Smallcap companies."
+  },
+  "fund_performance": {
+    "benchmark_returns": {
+      "1M": -3.948960573476694,
+      "1Y": -3.1057373848401055,
+      "3M": 8.602534009415002,
+      "3Y": 18.08945095927834,
+      "5Y": 14.956170714204365,
+      "6M": 3.901364764267999
+    },
+    "best_in_category": {
+      "1M": 5.49451,
+      "1Y": 21.2828,
+      "3M": 21.69102,
+      "3Y": 29.55029,
+      "5Y": 22.1696,
+      "6M": 16.0693
+    },
+    "category_rank": {
+      "1M": "2/18",
+      "1Y": "2/18",
+      "3M": "2/18",
+      "3Y": "13/15",
+      "5Y": "--",
+      "6M": "2/18"
+    },
+    "category_returns": {
+      "1M": -2.83716,
+      "1Y": 1.89495,
+      "3M": 9.23588,
+      "3Y": 17.02989,
+      "5Y": 16.67498,
+      "6M": 4.79721
+    },
+    "returns": {
+      "1M": -1.30746,
+      "1Y": 4.88493,
+      "3M": 8.51303,
+      "3Y": 23.20761,
+      "5Y": 20.78752,
+      "6M": 5.43431
+    },
+    "worst_in_category": {
+      "1M": -1.2574,
+      "1Y": -7.20217,
+      "3M": 2.99808,
+      "3Y": 13.04653,
+      "5Y": 14.52461,
+      "6M": -3.62955
+    }
+  },
+  "asset_allocation": [
+    {
+      "name": "Equity",
+      "perc": "99.9%",
+      "PercentageVal": 99.9,
+      "market_cap_distribution": {
+        "display_name": "Size breakup",
+        "market_cap": [
+          {
+            "name": "Small cap",
+            "perc": "65.1%",
+            "value": 65.124,
+            "color": "#544CC9"
+          },
+          {
+            "name": "Mid cap",
+            "perc": "19.6%",
+            "value": 19.644,
+            "color": "#BD5E89"
+          },
+          {
+            "name": "Large cap",
+            "perc": "13.8%",
+            "value": 13.784,
+            "color": "#017AFF"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "0.1%",
+      "PercentageVal": 0.1,
+      "market_cap_distribution": {
+        "display_name": "Credit rating breakup"
+      }
+    }
+  ],
+  "sector_allocation": [
+    {
+      "name": "Equity",
+      "perc": "99.9%",
+      "PercentageVal": 99.9,
+      "sectors": [
+        {
+          "name": "Financial Services",
+          "perc": "27.7%",
+          "percValue": 27.7
+        },
+        {
+          "name": "Consumer Cyclical",
+          "perc": "19.1%",
+          "percValue": 19.1
+        },
+        {
+          "name": "Health",
+          "perc": "18.3%",
+          "percValue": 18.3
+        },
+        {
+          "name": "Industrial",
+          "perc": "16.7%",
+          "percValue": 16.7
+        },
+        {
+          "name": "Basic Materials",
+          "perc": "6.3%",
+          "percValue": 6.3
+        },
+        {
+          "name": "Real Estate",
+          "perc": "5.7%",
+          "percValue": 5.7
+        },
+        {
+          "name": "Tech",
+          "perc": "4.4%",
+          "percValue": 4.4
+        },
+        {
+          "name": "Consumer Defensive",
+          "perc": "1.3%",
+          "percValue": 1.3
+        },
+        {
+          "name": "Energy",
+          "perc": "0.4%",
+          "percValue": 1
+        }
+      ]
+    },
+    {
+      "name": "Debt & Cash",
+      "perc": "0.1%",
+      "PercentageVal": 0.1,
+      "sectors": [
+        {
+          "name": "Cash Equivalent",
+          "perc": "100%",
+          "percValue": 100
+        }
+      ]
+    }
+  ],
+  "holdings": {
+    "display_name": "Top Holdings",
+    "holdings_count": [
+      {
+        "name": "Total Holdings",
+        "count": 20
+      },
+      {
+        "name": "Equity Holdings",
+        "count": 20,
+        "perc": 99.87387
+      }
+    ],
+    "holdings": [
+      {
+        "name": "All",
+        "holds": [
+          {
+            "name": "Max Healthcare Institute Ltd Ordinary Shares",
+            "perc": "4.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02399.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4578635,
+            "share_change_percentage": "8.9%"
+          },
+          {
+            "name": "Krishna Institute of Medical Sciences Ltd",
+            "perc": "3.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02608.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 6356662,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Eternal Ltd",
+            "perc": "3.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04037.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 15711365,
+            "share_change_percentage": "67.4%"
+          },
+          {
+            "name": "RBL Bank Ltd",
+            "perc": "2.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02982.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 8816432,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "The Federal Bank Ltd",
+            "perc": "2.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00520.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 8442053,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Ather Energy Ltd",
+            "perc": "2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS36409.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 2417269,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "IndusInd Bank Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00228.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 1988865,
+            "share_change_percentage": "67.8%"
+          },
+          {
+            "name": "Craftsman Automation Ltd",
+            "perc": "1.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02246.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 227860,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Brigade Enterprises Ltd",
+            "perc": "1.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02713.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 1812778,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Ceat Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01148.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 395254,
+            "share_change_percentage": "109.1%"
+          },
+          {
+            "name": "Safari Industries (India) Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00956.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 924546,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Leela Palaces Hotels and Resorts Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS36862.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 2976934,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Afcons Infrastructure Ltd",
+            "perc": "0.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS33600.png",
+            "sector": "Industrials",
+            "current_number_of_shares": 2864647,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Central Depository Services (India) Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03470.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 613999,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Phoenix Mills Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01905.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 406953,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Chalet Hotels Ltd",
+            "perc": "0.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00828.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 770357,
+            "share_change_percentage": "85.2%"
+          },
+          {
+            "name": "Hexaware Technologies Ltd Ordinary Shares",
+            "perc": "0.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS35147.png",
+            "sector": "Technology",
+            "current_number_of_shares": 1169011,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Orchid Pharma Ltd",
+            "perc": "0.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01267.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 455183,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Max Estates Ltd",
+            "perc": "0.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS27685.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 649828,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Deepak Nitrite Ltd",
+            "perc": "0.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01782.png",
+            "sector": "Basic Materials",
+            "current_number_of_shares": 33367,
+            "share_change_percentage": "0%"
+          }
+        ]
+      },
+      {
+        "name": "Equity",
+        "holds": [
+          {
+            "name": "Hexaware Technologies Ltd Ordinary Shares",
+            "perc": "0.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS35147.png",
+            "sector": "Technology",
+            "current_number_of_shares": 1169011,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Phoenix Mills Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01905.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 406953,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Safari Industries (India) Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00956.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 924546,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Ather Energy Ltd",
+            "perc": "2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS36409.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 2417269,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Afcons Infrastructure Ltd",
+            "perc": "0.9%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS33600.png",
+            "sector": "Industrials",
+            "current_number_of_shares": 2864647,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Leela Palaces Hotels and Resorts Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS36862.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 2976934,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "IndusInd Bank Ltd",
+            "perc": "1.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00228.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 1988865,
+            "share_change_percentage": "67.8%"
+          },
+          {
+            "name": "Craftsman Automation Ltd",
+            "perc": "1.6%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02246.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 227860,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Max Estates Ltd",
+            "perc": "0.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/INDS27685.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 649828,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Max Healthcare Institute Ltd Ordinary Shares",
+            "perc": "4.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02399.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 4578635,
+            "share_change_percentage": "8.9%"
+          },
+          {
+            "name": "Orchid Pharma Ltd",
+            "perc": "0.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01267.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 455183,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "RBL Bank Ltd",
+            "perc": "2.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02982.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 8816432,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Ceat Ltd",
+            "perc": "1.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01148.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 395254,
+            "share_change_percentage": "109.1%"
+          },
+          {
+            "name": "Deepak Nitrite Ltd",
+            "perc": "0.1%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS01782.png",
+            "sector": "Basic Materials",
+            "current_number_of_shares": 33367,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "The Federal Bank Ltd",
+            "perc": "2.2%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00520.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 8442053,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Central Depository Services (India) Ltd",
+            "perc": "0.7%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS03470.png",
+            "sector": "Financial Services",
+            "current_number_of_shares": 613999,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Eternal Ltd",
+            "perc": "3.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS04037.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 15711365,
+            "share_change_percentage": "67.4%"
+          },
+          {
+            "name": "Chalet Hotels Ltd",
+            "perc": "0.5%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS00828.png",
+            "sector": "Consumer Cyclical",
+            "current_number_of_shares": 770357,
+            "share_change_percentage": "85.2%"
+          },
+          {
+            "name": "Brigade Enterprises Ltd",
+            "perc": "1.3%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02713.png",
+            "sector": "Real Estate",
+            "current_number_of_shares": 1812778,
+            "share_change_percentage": "0%"
+          },
+          {
+            "name": "Krishna Institute of Medical Sciences Ltd",
+            "perc": "3.8%",
+            "image_url": "https://indcdn.indmoney.com/cdn-cgi/image/quality=90,format=auto,metadata=copyright,width=500/https://indcdn.indmoney.com/public/images/instocks/1X/INDS02608.png",
+            "sector": "Healthcare",
+            "current_number_of_shares": 6356662,
+            "share_change_percentage": "0%"
+          }
+        ]
+      }
+    ]
+  },
+  "category_tables": {
+    "asset_class_distribution": {
+      "category": {
+        "avg_debt_cash_percentage": 5.89433775014418,
+        "avg_large_cap_percentage": 6.930560693458189,
+        "avg_mid_cap_percentage": 11.962396155395663,
+        "avg_small_cap_percentage": 73.36860709870744,
+        "max_debt_cash_percentage": 23.70178,
+        "max_large_cap_percentage": 21.517,
+        "max_mid_cap_percentage": 30.151,
+        "max_small_cap_percentage": 91.323,
+        "min_debt_cash_percentage": 0.12612,
+        "min_large_cap_percentage": 0,
+        "min_mid_cap_percentage": 0,
+        "min_small_cap_percentage": 64.641
+      },
+      "this_fund": {
+        "debt_cash_percentage": 0.12612,
+        "large_cap_percentage": 13.784,
+        "mid_cap_percentage": 19.644,
+        "small_cap_percentage": 65.124
+      }
+    },
+    "sector_distribution": {
+      "category": {
+        "basic": {
+          "avg": 11.797718424402207,
+          "max": 20.93492,
+          "min": 2.22265
+        },
+        "cash": {
+          "avg": 97.36831640225651,
+          "max": 100,
+          "min": 68.45926
+        },
+        "communication": {
+          "avg": 1.3482308181737626,
+          "max": 5.83861,
+          "min": 0
+        },
+        "corporate": {
+          "avg": 1.4638114211952813,
+          "max": 14.83888,
+          "min": 0
+        },
+        "cyclical": {
+          "avg": 18.74924245970914,
+          "max": 35.05341,
+          "min": 9.66649
+        },
+        "defensive": {
+          "avg": 5.5422008482055665,
+          "max": 10.26959,
+          "min": 0
+        },
+        "derivatives": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "energy": {
+          "avg": 1.5401641962524886,
+          "max": 14.92614,
+          "min": 0
+        },
+        "financial": {
+          "avg": 17.42403163548041,
+          "max": 37.62664,
+          "min": 6.03637
+        },
+        "government": {
+          "avg": 1.167872176548202,
+          "max": 16.70186,
+          "min": 0
+        },
+        "health": {
+          "avg": 11.615547566620624,
+          "max": 22.85177,
+          "min": 2.54267
+        },
+        "industrial": {
+          "avg": 21.349754549209095,
+          "max": 34.25659,
+          "min": 6.69241
+        },
+        "municipal": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "real_estate": {
+          "avg": 2.4558168928274964,
+          "max": 9.23054,
+          "min": 0
+        },
+        "securitized": {
+          "avg": 0,
+          "max": 0,
+          "min": 0
+        },
+        "technology": {
+          "avg": 6.376123034418243,
+          "max": 14.64638,
+          "min": 1.01374
+        },
+        "utilities": {
+          "avg": 1.8011681707755063,
+          "max": 7.25268,
+          "min": 0
+        }
+      },
+      "this_fund": {
+        "basic": 5.47542,
+        "cash": 100,
+        "communication": 0,
+        "corporate": 0,
+        "cyclical": 23.71482,
+        "defensive": 2.04431,
+        "derivatives": 0,
+        "energy": 0.33459,
+        "financial": 21.60501,
+        "government": 0,
+        "health": 20.52356,
+        "industrial": 16.406,
+        "municipal": 0,
+        "real_estate": 7.5896,
+        "securitized": 0,
+        "technology": 2.3067,
+        "utilities": 0
+      }
+    }
+  }
+}

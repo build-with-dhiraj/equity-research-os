@@ -1,0 +1,39 @@
+{
+  "valuations": [
+    {
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "current_price": 1659.0,
+      "shares_out_cr": 17.17,
+      "net_debt_cr": 742.0,
+      "wacc": 0.1243,
+      "assumptions": {
+        "rev_growth": [
+          0.28,
+          0.24,
+          0.18,
+          0.13,
+          0.09
+        ],
+        "ebitda_margin": 0.34,
+        "capex_pct": 0.03,
+        "nwc_pct": 0.05,
+        "terminal_growth": 0.05,
+        "beta": 1.1,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 17931.5,
+      "equity_value_cr": 17189.5,
+      "fair_value_base": 1001.14,
+      "fair_value_bear": 625.74,
+      "fair_value_bull": 1475.74,
+      "upside_pct_base": -39.7,
+      "terminal_pct_of_ev": 73.9,
+      "sensitivity_note": "WACC x terminal-growth grid. Rows=WACC[11.4%, 12.4%, 13.4%, 14.4%], Cols=terminal[4.0%, 4.5%, 5.0%, 5.5%]. FV/share range Rs 714-1,253. Base (WACC 12.4%, term 5.0%)=Rs 1,001.",
+      "data_sources": [
+        "https://www.screener.in/company/IKS/consolidated/ (P&L FY23-FY26, balance sheet, shares)",
+        "batch_4.json enriched hint (price Rs1659, mktcap 28481cr, D/E 0.48, total debt 856cr)"
+      ],
+      "caveats": "Illustrative, assumption-driven; high-growth name extremely sensitive to inputs. 3Y revenue CAGR ~46% is inflated by the FY24 acquisition; organic growth ~20% (FY26 +19.9%) so growth tapered aggressively (28%->9%). Capex (~3% of rev) and NWC (~5%) are ESTIMATES - IKS is asset-light IT/RCM and screener's investing cash flow is distorted by the FY24 -1137cr acquisition. Net debt ~742cr approximated as borrowings 856 minus investments 114 (cash not separately itemized; some ambiguity whether 856cr is the Mar-25 or Mar-26 figure). Beta 1.1 ASSUMED (no screener beta). INR-listed but USD-heavy US/Canada/Australia payer revenue = FX & client-concentration risk. Trades at premium (PE ~39); base DCF below market implies the price embeds higher/longer growth than modeled."
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "k": 10,
+  "n_questions": 40,
+  "hits": 25,
+  "recall_at_k": 0.625,
+  "target": 0.85,
+  "pass": false,
+  "per_question": [
+    {
+      "question": "How can focusing on a limited number of investment opportunities lead to superior results?",
+      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-few-great-opportunities.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1959.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1962.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1961.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1960.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-4.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1968.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md"
+      ]
+    },
+    {
+      "question": "Why should investors focus on finding inefficiently priced securities?",
+      "source_note": "vault/mentors/charlie-munger/atomic/seek-inefficiently-priced-securities.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/seek-inefficiently-priced-securities.md",
+        "vault/mentors/charlie-munger/raw/the-roughly-efficient-market-theory-starring-warren-buffett-charlie-munger.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/atomic/seek-inefficiently-priced-securities.md",
+        "vault/mentors/charlie-munger/raw/the-roughly-efficient-market-theory-starring-warren-buffett-charlie-munger.md",
+        "vault/mentors/warren-buffett/raw/charlie-munger-and-warren-buffett-s-legacy-of-value-investing.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-on-the-art-of-successful-investment-building-wealth.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-interview-china-2018.md",
+        "vault/mentors/warren-buffett/raw/1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-market-forecasts.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md"
+      ]
+    },
+    {
+      "question": "Why is issuing shares considered less desirable than using cash for acquisitions?",
+      "source_note": "vault/mentors/warren-buffett/atomic/minimize-share-issuance.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/minimize-share-issuance.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/minimize-share-issuance.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1997.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1998.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2012.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2019.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md"
+      ]
+    },
+    {
+      "question": "How does customer loyalty contribute to a company's competitive advantage?",
+      "source_note": "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md",
+      "hit": true,
+      "first_hit_rank": 7,
+      "matched": [
+        "vault/_moc/themes/moats.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/customer-love-as-indicator-of-moat.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
+        "vault/mentors/warren-buffett/atomic/seek-businesses-with-sticky-products-and-customer-loyalty.md",
+        "vault/personas/charlie-munger.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md",
+        "vault/personas/warren-buffett.md",
+        "vault/_moc/themes/moats.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/charlie-munger/atomic/seek-businesses-with-durable-competitive-advantages.md",
+        "vault/mentors/warren-buffett/atomic/superior-customer-service-creates-advantage.md"
+      ]
+    },
+    {
+      "question": "Why is it important for investors to avoid following the crowd and think independently?",
+      "source_note": "vault/mentors/charlie-munger/atomic/think-independently-avoid-herd-behavior.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-15-social-proof-tendency.md",
+        "vault/mentors/charlie-munger/atomic/think-independently-avoid-herd-behavior.md",
+        "vault/_moc/themes/temperament-and-patience.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-15-social-proof-tendency.md",
+        "vault/mentors/warren-buffett/atomic/practice-patience-and-independent-thinking.md",
+        "vault/mentors/charlie-munger/atomic/think-independently-avoid-herd-behavior.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1997.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-99-years-of-investing-wisdom-in-60-minutes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-why-he-ignored-99-of-financial-news.md",
+        "vault/_moc/themes/temperament-and-patience.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-he-turned-1-000-into-billions.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2000.md"
+      ]
+    },
+    {
+      "question": "Why is compounding considered so important for long-term investors like Buffett and Munger?",
+      "source_note": "vault/_moc/themes/compounding.md",
+      "hit": true,
+      "first_hit_rank": 9,
+      "matched": [
+        "vault/_moc/themes/compounding.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2019.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-100k-trap-no-one-talks-about.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-why-he-ignored-99-of-financial-news.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2001.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/_moc/themes/compounding.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2021.md"
+      ]
+    },
+    {
+      "question": "Why is it important to choose simple investments or business decisions over complex ones?",
+      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-simplicity-and-avoid-complexity.md",
+      "hit": true,
+      "first_hit_rank": 3,
+      "matched": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-changed-my-life-8-lessons.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/think-like-the-rich-charlie-munger-s-psychology.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-15-rules-of-money-i-learned-over-a-lifetime.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-changed-my-life-8-lessons.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-3.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1998.md",
+        "vault/mentors/charlie-munger/atomic/avoid-complexity-embrace-simplicity.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-biggest-lie-financial-advisors-tell-you.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-shocking-reason-he-got-rich-after-50.md"
+      ]
+    },
+    {
+      "question": "How can comparing myself to others impact my peace of mind and investment outcomes?",
+      "source_note": "vault/mentors/charlie-munger/atomic/avoid-envy-and-comparison.md",
+      "hit": true,
+      "first_hit_rank": 2,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/avoid-envy-and-comparison.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-explains-the-psychology-of-money.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-i-beat-envy-greed-and-fomo.md",
+        "vault/mentors/charlie-munger/atomic/avoid-envy-and-comparison.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-99-years-of-investing-wisdom-in-60-minutes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-mindset-that-made-him-walk-away-from-easy-money.md",
+        "vault/mentors/charlie-munger/raw/why-calm-thinkers-always-win-when-everyone-else-loses-their-minds.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-explains-the-psychology-of-money.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-said-no-to-50m-smiled-later.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-airline-captain-s-1-2m-lesson-in-overconfidence.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-he-got-rich-doing-what-schools-tell-you-to-avoid.md",
+        "vault/mentors/charlie-munger/raw/the-charlie-munger-mental-model-that-keeps-you-rich-once-you-get-there.md"
+      ]
+    },
+    {
+      "question": "How can I benefit from market downturns when investing in stocks?",
+      "source_note": "vault/mentors/charlie-munger/atomic/take-advantage-of-volatility-with-patience.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/avoid-leverage-to-survive-market-downturns.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-biggest-lie-financial-advisors-tell-you.md",
+        "vault/mentors/charlie-munger/atomic/do-not-panic-sell-in-downturns.md",
+        "vault/mentors/warren-buffett/atomic/adjust-criteria-to-market-conditions.md",
+        "vault/mentors/warren-buffett/atomic/endure-market-downturns-with-patience.md",
+        "vault/mentors/charlie-munger/atomic/build-a-war-chest-for-opportunity.md",
+        "vault/mentors/charlie-munger/atomic/avoid-leverage-and-prepare-for-crashes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-shocking-reason-he-got-rich-after-50.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1958.md"
+      ]
+    },
+    {
+      "question": "Why is it better to invest in high-quality companies even if their prices aren't the lowest?",
+      "source_note": "vault/mentors/warren-buffett/atomic/prioritize-quality-over-price.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/raw/charlie-munger-and-warren-buffett-s-legacy-of-value-investing.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2001.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+        "vault/mentors/charlie-munger/raw/poor-charlie-s-almanack-charles-t-munger-book-summary-part-two.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2009.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2004.md"
+      ]
+    },
+    {
+      "question": "Why is it important to keep emotions out of investment and business decisions?",
+      "source_note": "vault/mentors/warren-buffett/atomic/avoid-emotional-investment-decisions.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/the-charlie-munger-mental-model-that-keeps-emotions-out-of-money.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-15-rules-of-money-i-learned-over-a-lifetime.md",
+        "vault/mentors/charlie-munger/raw/seth-klarman-how-to-achieve-a-20-return-per-year-10-investing-rules.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md",
+        "vault/mentors/charlie-munger/atomic/emotional-detachment-in-investing.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-99-years-of-investing-wisdom-in-60-minutes.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2023.md"
+      ]
+    },
+    {
+      "question": "Why is it important for buyers to read a prospectus before purchasing shares?",
+      "source_note": "vault/mentors/warren-buffett/atomic/avoid-creating-unrealistic-expectations.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/avoid-creating-unrealistic-expectations.md",
+        "vault/mentors/warren-buffett/raw/1996-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/avoid-creating-unrealistic-expectations.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1997.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2010.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2006.md",
+        "vault/mentors/warren-buffett/raw/1996-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2019.md"
+      ]
+    },
+    {
+      "question": "Why is it important for investors to care about the business itself rather than just the profits?",
+      "source_note": "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2004.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2000.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2001.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2023.md"
+      ]
+    },
+    {
+      "question": "What should I look for when choosing businesses to invest in for long-term success?",
+      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-durable-competitive-advantage.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/the-best-financial-advice-you-ll-ever-hear-charlie-munger-wisdom.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway.md",
+        "vault/mentors/warren-buffett/raw/supplemental-youtube-6qjlynugc5e-6qJlYnUGc5E.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2009.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-7-mind-tricks-billionaires-won-t-tell-you.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-4.md",
+        "vault/mentors/charlie-munger/raw/think-like-the-rich-charlie-munger-s-psychology.md",
+        "vault/_moc/themes/capital-allocation.md"
+      ]
+    },
+    {
+      "question": "Why is it important for investors to prioritize long-term earning power over short-term market changes when making investment decisions?",
+      "source_note": "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2019.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2015.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md"
+      ]
+    },
+    {
+      "question": "How does the cash a business generates impact its long-term value?",
+      "source_note": "vault/mentors/charlie-munger/atomic/intrinsic-value-determines-long-term-returns.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/_moc/themes/capital-allocation.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1998.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money.md",
+        "vault/mentors/warren-buffett/raw/2014-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/mentors/warren-buffett/raw/supplemental-youtube-6qjlynugc5e-6qJlYnUGc5E.md"
+      ]
+    },
+    {
+      "question": "Why is it important to avoid doing business with unethical or dishonest people?",
+      "source_note": "vault/mentors/warren-buffett/atomic/avoid-business-with-moral-risk.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/avoid-business-with-moral-risk.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/avoid-business-with-moral-risk.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-shocking-reason-he-got-rich-after-50.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-said-most-people-fail-because-they-rush.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-to-never-lose-money.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-99-years-of-investing-wisdom-in-60-minutes.md",
+        "vault/mentors/charlie-munger/atomic/wide-berth-to-crooks-and-crazies.md",
+        "vault/mentors/charlie-munger/atomic/align-incentives-to-minimize-misconduct.md",
+        "vault/mentors/charlie-munger/atomic/avoid-envy-and-competitive-mimicry.md",
+        "vault/mentors/charlie-munger/atomic/structure-incentives-to-prevent-misbehavior.md",
+        "vault/mentors/charlie-munger/atomic/tight-accounting-prevents-bad-behavior.md"
+      ]
+    },
+    {
+      "question": "How can social scientists improve their ability to identify flaws in conventional wisdom?",
+      "source_note": "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-100-years-of-wisdom-summed-up-in-20-minutes.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-warned-that-complexity-destroys-wealth.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-psychology-of-human-misjudgment.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-23-twaddle-tendency.md",
+        "vault/mentors/charlie-munger/raw/i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-shocking-reason-he-got-rich-after-50.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-why-your-friends-are-destroying-your-wealth-stop-them-now.md",
+        "vault/mentors/charlie-munger/raw/5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger.md",
+        "vault/mentors/charlie-munger/raw/supplemental-youtube-4icaakuaudq-4ICaAKuAudQ.md"
+      ]
+    },
+    {
+      "question": "How did Warren Buffett's investment philosophy shift from focusing on cheap prices to prioritizing business quality, and what role did Charlie Munger play in this change?",
+      "source_note": "vault/_moc/themes/quality-vs-price.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-he-turned-1-000-into-billions.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1995.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+        "vault/personas/warren-buffett.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-moment-he-outgrew-warren-buffett.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-to-never-lose-money.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-100k-trap-no-one-talks-about.md",
+        "vault/mentors/charlie-munger/raw/looking-back-at-the-life-and-legacy-of-investing-legend-charlie-munger.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md"
+      ]
+    },
+    {
+      "question": "How do market prices relate to fundamentals versus people's perception of those fundamentals?",
+      "source_note": "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md",
+      "hit": true,
+      "first_hit_rank": 2,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md",
+        "vault/_moc/themes/temperament-and-patience.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/price-moves-on-perception-not-fundamentals.md",
+        "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md",
+        "vault/mentors/warren-buffett/raw/22-what-is-preferred-stock.md",
+        "vault/_moc/themes/temperament-and-patience.md",
+        "vault/mentors/charlie-munger/raw/seth-klarman-how-to-achieve-a-20-return-per-year-10-investing-rules.md",
+        "vault/mentors/charlie-munger/raw/why-every-war-makes-smart-investors-rich-charlie-munger.md",
+        "vault/mentors/charlie-munger/raw/signs-you-re-doing-well-financially-even-if-it-doesn-t-feel-like-it-charlie-mung.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-changed-my-life-8-lessons.md",
+        "vault/mentors/warren-buffett/raw/5-warren-buffett-stock-basics.md",
+        "vault/mentors/charlie-munger/atomic/seek-undervalued-quality-companies.md"
+      ]
+    },
+    {
+      "question": "Why is having a natural interest important for excelling in a field like investing?",
+      "source_note": "vault/mentors/charlie-munger/atomic/intense-interest-drives-excellence.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/intense-interest-drives-excellence.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/atomic/intense-interest-drives-excellence.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1995.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2005.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2003.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md"
+      ]
+    },
+    {
+      "question": "What are the main financial statements I should review to evaluate a company's financial health?",
+      "source_note": "vault/mentors/warren-buffett/atomic/understand-key-financial-statements.md",
+      "hit": true,
+      "first_hit_rank": 4,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/understand-key-financial-statements.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2000.md",
+        "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
+        "vault/mentors/warren-buffett/atomic/understand-key-financial-statements.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2018.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-warned-that-complexity-destroys-wealth.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2017.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md"
+      ]
+    },
+    {
+      "question": "How does reducing bureaucracy impact decision-making and efficiency?",
+      "source_note": "vault/mentors/charlie-munger/atomic/avoid-bureaucracy-to-improve-decisions.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/avoid-bureaucracy-to-improve-decisions.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/atomic/avoid-bureaucracy-to-improve-decisions.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-way-of-thinking-that-turns-time-into-money.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-5.md",
+        "vault/mentors/charlie-munger/atomic/keep-it-simple-and-avoid-bureaucracy.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-21-senescence-misinfluence-tendency.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-elementary-worldly-wisdom.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-harsh-truth-about-corporate-bureaucracy-daily-journal-2022.md",
+        "vault/mentors/warren-buffett/raw/warren-buffett-gates-foundation-charlie-rose-june-26-2006.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-1999.md"
+      ]
+    },
+    {
+      "question": "How do Munger and Buffett define effective corporate governance, and why is it important for evaluating company management?",
+      "source_note": "vault/_moc/themes/corporate-governance.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/_moc/themes/corporate-governance.md"
+      ],
+      "topk": [
+        "vault/_moc/themes/corporate-governance.md",
+        "vault/personas/warren-buffett.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2001.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2022.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2012.md",
+        "vault/mentors/warren-buffett/raw/1999-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2018.md"
+      ]
+    },
+    {
+      "question": "When do share repurchases actually benefit existing shareholders?",
+      "source_note": "vault/mentors/warren-buffett/atomic/buybacks-only-below-intrinsic-value.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2012.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2021.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2018.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2015.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2022.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2020.md"
+      ]
+    },
+    {
+      "question": "How should I mentally approach buying stocks according to Warren Buffett?",
+      "source_note": "vault/mentors/warren-buffett/atomic/stocks-are-businesses.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-brutal-truth-on-investing-daily-journal-2023-insights-restful-i.md",
+        "vault/mentors/warren-buffett/raw/warren-buffett-to-step-down-as-ceo-of-berkshire-hathaway.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-to-invest-small-amounts-of-money.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-portfolio-investing-style-explained-2022.md",
+        "vault/personas/warren-buffett.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2023.md",
+        "vault/mentors/charlie-munger/raw/poor-charlie-s-almanack-by-charlie-munger.md",
+        "vault/mentors/warren-buffett/raw/charlie-munger-and-warren-buffett-s-legacy-of-value-investing.md",
+        "vault/mentors/warren-buffett/raw/warren-buffett-s-investment-strategy-value-investing-explained.md"
+      ]
+    },
+    {
+      "question": "Why is intrinsic value important when assessing margin of safety in investing?",
+      "source_note": "vault/_moc/themes/intrinsic-value.md",
+      "hit": true,
+      "first_hit_rank": 5,
+      "matched": [
+        "vault/_moc/themes/intrinsic-value.md"
+      ],
+      "topk": [
+        "vault/_moc/themes/margin-of-safety.md",
+        "vault/mentors/warren-buffett/atomic/build-margin-of-safety-against-liabilities.md",
+        "vault/_moc/themes/quality-vs-price.md",
+        "vault/personas/warren-buffett.md",
+        "vault/_moc/themes/intrinsic-value.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-portfolio-investing-style-explained-2022.md",
+        "vault/mentors/warren-buffett/atomic/balance-sheet-analysis-essential-for-risk-assessment.md",
+        "vault/mentors/charlie-munger/atomic/demand-a-margin-of-safety.md",
+        "vault/mentors/charlie-munger/atomic/demand-margin-of-safety.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-2.md"
+      ]
+    },
+    {
+      "question": "Why is it important to focus on the decision-making process rather than just the results when evaluating investment decisions?",
+      "source_note": "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-said-most-people-fail-because-they-rush.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-7.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-rational-lens-for-making-better-financial-decisions.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2023.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1964.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-elementary-worldly-wisdom.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md"
+      ]
+    },
+    {
+      "question": "What are the main types of economic moats that can protect a business from competition, and why are they important for investors to consider?",
+      "source_note": "vault/_moc/themes/moats.md",
+      "hit": true,
+      "first_hit_rank": 2,
+      "matched": [
+        "vault/_moc/themes/moats.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2015.md",
+        "vault/_moc/themes/moats.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2019.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2017.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/personas/warren-buffett.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2023.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md"
+      ]
+    },
+    {
+      "question": "Why do some investors recommend staying away from speculative assets with no intrinsic value?",
+      "source_note": "vault/mentors/charlie-munger/atomic/avoid-assets-with-no-intrinsic-value.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/mentors/charlie-munger/raw/why-every-war-makes-smart-investors-rich-charlie-munger.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2013.md",
+        "vault/mentors/charlie-munger/atomic/avoid-worthless-and-speculative-assets.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2012.md",
+        "vault/mentors/charlie-munger/raw/how-charlie-munger-made-his-first-1-000-000.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2022.md"
+      ]
+    },
+    {
+      "question": "How does speculation affect wealth creation compared to actual business value?",
+      "source_note": "vault/mentors/charlie-munger/atomic/speculation-creates-wealth-transfer-not-wealth-creation.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-best-one-liner.md",
+        "vault/mentors/charlie-munger/atomic/speculation-creates-wealth-transfer-not-wealth-creation.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-best-one-liner.md",
+        "vault/mentors/charlie-munger/atomic/speculation-creates-wealth-transfer-not-wealth-creation.md",
+        "vault/mentors/charlie-munger/atomic/understand-and-counteract-human-nature.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-biggest-lesson-on-bitcoin-wealth-money.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2021.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2000.md",
+        "vault/mentors/charlie-munger/atomic/positioning-trumps-effort.md",
+        "vault/mentors/charlie-munger/raw/the-best-financial-advice-you-ll-ever-hear-charlie-munger-wisdom.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/mentors/charlie-munger/raw/signs-you-re-doing-well-financially-even-if-it-doesn-t-feel-like-it-charlie-mung.md"
+      ]
+    },
+    {
+      "question": "Why is it important to start accumulating knowledge early for success in investing and business?",
+      "source_note": "vault/mentors/warren-buffett/atomic/accumulate-knowledge-early-and-continually.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/warren-buffett/atomic/accumulate-knowledge-early-and-continually.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/atomic/accumulate-knowledge-early-and-continually.md",
+        "vault/mentors/warren-buffett/raw/10-stock-market-crash-and-market-bubbles.md",
+        "vault/mentors/charlie-munger/raw/5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-99-years-of-investing-wisdom-in-60-minutes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-psychology-of-human-misjudgment.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-100k-trap-no-one-talks-about.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2013.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-one-financial-decision-i-wish-i-made-at-age-45.md",
+        "vault/mentors/charlie-munger/raw/15-lessons-rich-parents-teach-their-kids-that-the-poor-don-t.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-the-15-rules-of-money-i-learned-over-a-lifetime.md"
+      ]
+    },
+    {
+      "question": "How does the concept of lollapalooza effects relate to investing, and what should an analyst look for to identify genuine lollapalooza setups?",
+      "source_note": "vault/_moc/themes/lollapalooza-effects.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/_moc/themes/lollapalooza-effects.md"
+      ],
+      "topk": [
+        "vault/_moc/themes/lollapalooza-effects.md",
+        "vault/mentors/charlie-munger/raw/poor-charlie-s-almanack-by-charlie-munger.md",
+        "vault/personas/charlie-munger.md",
+        "vault/mentors/charlie-munger/atomic/lollapalooza-effects-multidisciplinary.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-25-lollapalooza-tendency.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-13-overoptimism-tendency.md",
+        "vault/CLAUDE.md",
+        "vault/mentors/charlie-munger/atomic/recognize-and-counter-lollapalooza-effects.md",
+        "vault/mentors/charlie-munger/raw/i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-20-drug-misinfluence-tendency.md"
+      ]
+    },
+    {
+      "question": "Why is it important to look beyond credit rating letters when making investment decisions?",
+      "source_note": "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/mentors/warren-buffett/raw/14-what-is-the-s-p-rating.md",
+        "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/14-what-is-the-s-p-rating.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2008.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2015.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2020.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2004.md"
+      ]
+    },
+    {
+      "question": "How does Warren Buffett define owner earnings, and why is maintenance capital expenditure important in this calculation?",
+      "source_note": "vault/_moc/themes/owner-earnings.md",
+      "hit": true,
+      "first_hit_rank": 1,
+      "matched": [
+        "vault/_moc/themes/owner-earnings.md"
+      ],
+      "topk": [
+        "vault/_moc/themes/owner-earnings.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/34-warren-bufett-s-owner-s-earnings-calculation.md",
+        "vault/personas/warren-buffett.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2021.md",
+        "vault/mentors/warren-buffett/atomic/subtract-capex-to-calculate-owners-earnings.md",
+        "vault/_moc/themes/intrinsic-value.md"
+      ]
+    },
+    {
+      "question": "Why is it important to focus on a company's long-term potential rather than short-term performance when making investment decisions?",
+      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1963.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1998.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2006.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1966.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md"
+      ]
+    },
+    {
+      "question": "What is considered the main factor that helps the economy recover from recessions?",
+      "source_note": "vault/mentors/warren-buffett/atomic/natural-workings-of-capitalism-drive-recovery.md",
+      "hit": false,
+      "first_hit_rank": null,
+      "matched": [],
+      "topk": [
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-1-investing-rule-for-building-wealth-after-50.md",
+        "vault/mentors/charlie-munger/raw/supplemental-youtube-hbqtcafw0xs-hbQTcaFw0Xs.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2010.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2009.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2008.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-misjudgment-20-drug-misinfluence-tendency.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2011.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2022.md",
+        "vault/mentors/charlie-munger/raw/what-i-learned-growing-up-in-the-great-depression-charlie-munger-michigan-ross-2.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1967.md"
+      ]
+    },
+    {
+      "question": "Why is it important to consider multiple causes when analyzing extraordinary results in social sciences?",
+      "source_note": "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
+      "hit": true,
+      "first_hit_rank": 2,
+      "matched": [
+        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
+        "vault/_moc/themes/lollapalooza-effects.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-100-years-of-wisdom-summed-up-in-20-minutes.md"
+      ],
+      "topk": [
+        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-lollapalooza-results.md",
+        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
+        "vault/mentors/charlie-munger/raw/i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep.md",
+        "vault/_moc/themes/lollapalooza-effects.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-100-years-of-wisdom-summed-up-in-20-minutes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-psychology-of-human-misjudgment.md",
+        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-caltech-2008-dubridge-distinguished-lecture-in-beckman-auditorium.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-mental-models-for-the-rest-of-your-life-part-7.md",
+        "vault/mentors/charlie-munger/raw/supplemental-youtube-4icaakuaudq-4ICaAKuAudQ.md"
+      ]
+    },
+    {
+      "question": "Why is capital allocation considered such a critical responsibility for CEOs, and how can poor decisions in this area impact shareholder value?",
+      "source_note": "vault/_moc/themes/capital-allocation.md",
+      "hit": true,
+      "first_hit_rank": 2,
+      "matched": [
+        "vault/_moc/themes/capital-allocation.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/_moc/themes/capital-allocation.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2014.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2010.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1969.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2012.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2005.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2003.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2016.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md"
+      ]
+    },
+    {
+      "question": "Why is it important to evaluate the management team when considering an investment in a business?",
+      "source_note": "vault/mentors/warren-buffett/atomic/quality-of-management-matters.md",
+      "hit": true,
+      "first_hit_rank": 6,
+      "matched": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2006.md"
+      ],
+      "topk": [
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1992.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-1986.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2001.md",
+        "vault/mentors/charlie-munger/raw/what-self-made-millionaires-do-differently-7-habits-that-matter-evan-carmichael.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1965.md",
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2006.md",
+        "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1960.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2023.md",
+        "vault/mentors/charlie-munger/atomic/evaluate-multiple-business-factors.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-bought-37m-of-alibaba-stock.md"
+      ]
+    }
+  ]
+}

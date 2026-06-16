@@ -1,0 +1,89 @@
+{
+  "question": "Does paying a premium multiple (60x PE) for a branded FMCG franchise like coconut oil and edible oil make sense? Is brand moat in commodity-adjacent categories durable enough to justify forever holding at elevated prices?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Paying a premium multiple (such as 60x PE) for a branded FMCG franchise can be justified if the business possesses extraordinary quality and durable competitive advantages. Munger and Buffett have stated, \"paying up for an extraordinary business is not a mistake\" when the business has durable advantages[[pay-up-for-quality-businesses]]. They also emphasize that their favorite holding period for such high-quality businesses is \"forever\"[[hold-quality-businesses-long-term]].\n\nHowever, they caution that a strong market position or 'moat' alone does not guarantee investment success, especially if the underlying business remains highly competitive or vulnerable[[do-not-be-charmed-by-moats-alone]]. In commodity-adjacent categories, the durability of the brand moat must be carefully scrutinized, as competition can erode advantages.\n\nAdditionally, they stress the importance of requiring a margin of safety in valuations, using conservative assumptions and only buying at a significant discount to intrinsic value\u2014even for great businesses[[demand-margin-of-safety-in-valuations]]. There is no universal formula; each industry and business must be evaluated on its own merits[[no-one-size-fits-all-in-investing]].\n\nIn summary, while a durable brand moat in an FMCG business can justify a premium valuation and long-term holding, investors must be cautious not to overpay, must assess the true durability of the moat in a competitive environment, and should always demand a margin of safety[[pay-up-for-quality-businesses]][[do-not-be-charmed-by-moats-alone]][[demand-margin-of-safety-in-valuations]][[no-one-size-fits-all-in-investing]].",
+  "sources": [
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5232909321784973,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "align-incentives-for-franchise-success",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5468674302101135,
+      "citation": "[[align-incentives-for-franchise-success]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5581249594688416,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "business-model-matters-in-capital-returns",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.558323860168457,
+      "citation": "[[business-model-matters-in-capital-returns]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-quality-businesses-long-term",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5612322688102722,
+      "citation": "[[hold-quality-businesses-long-term]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "pay-up-for-quality-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5626716613769531,
+      "citation": "[[pay-up-for-quality-businesses]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2013-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-margin-of-safety-in-valuations",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.563369870185852,
+      "citation": "[[demand-margin-of-safety-in-valuations]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-1999-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.569892168045044,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    },
+    {
+      "slug": "no-one-size-fits-all-in-investing",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5741485357284546,
+      "citation": "[[no-one-size-fits-all-in-investing]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

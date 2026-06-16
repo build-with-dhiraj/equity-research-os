@@ -1,0 +1,98 @@
+{
+  "question": "Defence electronics business with high P/E, genuine technological moat through vertical integration, government-as-sole-customer, working capital intensity, and order-driven lumpy FCF - how should Buffett think about margin of safety, intrinsic value range, and whether to wait for price vs buy quality at any price?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Buffett would insist on a margin of safety by only purchasing the defence electronics business at a significant discount to his conservative estimate of intrinsic value, regardless of its technological moat or quality[[demand-a-margin-of-safety]][[buy-with-margin-of-safety-using-intrinsic-value]][[require-margin-of-safety]]. He would not buy at any price, even for a high-quality business; instead, he would wait for the price to offer a clear margin of safety[[require-margin-of-safety]][[intrinsic-value-discount-to-value]]. \n\nGiven the business\u2019s high P/E, working capital intensity, lumpy free cash flow, and government customer concentration, Buffett would likely adopt a pessimistic view of risks and factor these into a conservative intrinsic value estimate[[margin-of-safety-in-risk-assessment]][[build-margin-of-safety-against-liabilities]]. He would only invest if the market price sits well below this conservative value, ensuring that even a mediocre outcome yields satisfactory results[[margin-of-safety-through-purchase-price]]. \n\nIn summary: Buffett would determine a conservative intrinsic value range, demand a margin of safety in the purchase price, and exercise patience\u2014waiting for the right price rather than buying quality at any price[[demand-a-margin-of-safety-in-valuations]][[buy-at-fair-value-and-accumulate-patiently]].",
+  "sources": [
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41160935163497925,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-with-margin-of-safety-using-intrinsic-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42210477590560913,
+      "citation": "[[buy-with-margin-of-safety-using-intrinsic-value]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-margin-of-safety-against-liabilities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.42999693751335144,
+      "citation": "[[build-margin-of-safety-against-liabilities]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4321692883968353,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43972206115722656,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety-in-valuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4410575032234192,
+      "citation": "[[demand-a-margin-of-safety-in-valuations]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-purchase-price",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4528881907463074,
+      "citation": "[[margin-of-safety-through-purchase-price]]",
+      "source_note": "[[buffett-partnership-letter-1963]]",
+      "resolves": true
+    },
+    {
+      "slug": "require-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4542936682701111,
+      "citation": "[[require-margin-of-safety]]",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-in-risk-assessment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45792609453201294,
+      "citation": "[[margin-of-safety-in-risk-assessment]]",
+      "source_note": "[[2001-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-at-fair-value-and-accumulate-patiently",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46107909083366394,
+      "citation": "[[buy-at-fair-value-and-accumulate-patiently]]",
+      "source_note": "[[berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort]]",
+      "resolves": true
+    }
+  ]
+}

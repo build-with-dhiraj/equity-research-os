@@ -1,0 +1,224 @@
+{
+  "question": "Unify moats, intrinsic value, owner earnings, capital allocation, margin of safety, circle of competence, temperament, patience, opportunity cost, and compounding into one coherent Buffett-Munger philosophy.",
+  "mentor": null,
+  "k": 24,
+  "answer": "The unified Buffett-Munger investment philosophy weaves together moats, intrinsic value, owner earnings, capital allocation, margin of safety, circle of competence, temperament, patience, opportunity cost, and compounding into a coherent, disciplined approach:\n\n1. **Start with Circle of Competence:** Only invest in businesses you truly understand and can confidently predict their future economics. Both Buffett and Munger stress that knowing the boundaries of your competence is more important than its size; most opportunities should be declined if they fall outside this circle [[circle-of-competence]] [[stick-to-circle-of-competence]] [[warren-buffett-charlie-munger-circle-of-competence#^ts-1]].\n\n2. **Seek Durable Moats:** Within your circle, prioritize businesses with wide, sustainable competitive advantages\u2014moats\u2014that protect high returns on capital from being eroded by competition. The moat is what enables long-term compounding of value [[moats]] [[focus-on-businesses-with-durable-moats]] [[focus-on-compounding-and-business-quality]].\n\n3. **Focus on Owner Earnings:** Judge businesses by the cash they generate for owners (owner earnings), not just accounting profits. This is the true fuel for compounding and the foundation for estimating intrinsic value [[owner-earnings]] [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]].\n\n4. **Disciplined Capital Allocation:** Insist on management that allocates capital rationally\u2014reinvesting only where returns exceed opportunity cost, buying back shares when undervalued, or returning cash when no better use exists. Every dollar retained must be compared to its best alternative use [[capital-allocation]] [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]] [[opportunity-cost]].\n\n5. **Intrinsic Value as North Star:** Value a business as the present value of all future owner earnings, discounted appropriately. Intrinsic value is the anchor for all investment decisions [[intrinsic-value]] [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]].\n\n6. **Demand a Margin of Safety:** Only buy when the market price is well below a conservative estimate of intrinsic value, providing a cushion against errors and unforeseen events. The greater the uncertainty, the larger the margin of safety required [[margin-of-safety-volatility-and-the-sell-decision]].\n\n7. **Temperament and Patience:** Success depends on the discipline to wait for the right opportunity, resist market emotions, and hold quality businesses for the long term. Compounding rewards patience and punishes unnecessary activity; the big money is made in the waiting [[compounding]] [[compounding-requires-patience]] [[temperament-and-patience]].\n\n8. **Opportunity Cost as Discipline:** Every investment must clear the hurdle of being better than your best existing idea or holding cash. This discipline enforces patience and selectivity, ensuring capital is only deployed when the odds are clearly in your favor [[opportunity-cost]] [[opportunity-cost-new-investment-versus-cash-or-holding]].\n\n9. **Harness Compounding:** The entire philosophy is oriented toward capturing the geometric growth that comes from uninterrupted compounding of high returns over long periods. This requires holding quality businesses, avoiding unnecessary turnover, and letting the \u201cmachine do the work\u201d [[compounding]] [[moat-float-patience-as-a-self-reinforcing-compounding-machine]].\n\nIn essence, the Buffett-Munger approach is to patiently and rationally allocate capital to high-quality, understandable businesses with durable moats, bought at a discount to intrinsic value, and to let compounding work over time\u2014always guided by the discipline of opportunity cost and the humility to stay within one\u2019s circle of competence [[moats]] [[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]] [[capital-allocation]] [[intrinsic-value]] [[margin-of-safety-volatility-and-the-sell-decision]] [[circle-of-competence]] [[compounding]] [[opportunity-cost]].",
+  "sources": [
+    {
+      "slug": "margin-of-safety-volatility-and-the-sell-decision",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[margin-of-safety-volatility-and-the-sell-decision]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5302670001983643,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6041064858436584,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "multidisciplinary-mental-architecture",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5418804287910461,
+      "citation": "[[multidisciplinary-mental-architecture]]",
+      "source_note": "[[charlie-munger-the-moment-he-outgrew-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5891315340995789,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "read-across-disciplines-build-mental-models",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5559731721878052,
+      "citation": "[[read-across-disciplines-build-mental-models]]",
+      "source_note": "[[charlie-munger-how-he-turned-1-000-into-billions]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-and-capital-allocation-as-intrinsic-value-engine",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "power-of-constructive-partnership",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5594427585601807,
+      "citation": "[[power-of-constructive-partnership]]",
+      "source_note": "[[charlie-munger-s-approach-to-investing-life-and-businesses-made-him-just-as-powe]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-vs-price",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[quality-vs-price]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5772790908813477,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc",
+      "anchor": "ts-1",
+      "mentor": "joint",
+      "score": 0.5787217617034912,
+      "citation": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-a-look-at-the-stock-and-suc#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5891340970993042,
+      "citation": "[[moats]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5790068507194519,
+      "citation": "[[invest-in-understandable-businesses]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[owner-earnings]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-compounding-and-business-quality",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.580659806728363,
+      "citation": "[[focus-on-compounding-and-business-quality]]",
+      "source_note": "[[berkshire-s-occidental-stake-shows-good-and-fair-value-warren-buffett-is-comfort]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[capital-allocation]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett-charlie-munger-circle-of-competence",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": 0.5826987624168396,
+      "citation": "[[warren-buffett-charlie-munger-circle-of-competence#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[intrinsic-value]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "README",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5856868028640747,
+      "citation": "[[README]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "stick-to-circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5872930884361267,
+      "citation": "[[stick-to-circle-of-competence]]",
+      "source_note": "[[charlie-munger-the-man-who-built-berkshire-hathaway-a-documentary]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "ETERNAL",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[ETERNAL]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "NMDC",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[NMDC]]",
+      "source_note": null,
+      "resolves": true
+    }
+  ]
+}

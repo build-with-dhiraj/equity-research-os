@@ -1,0 +1,39 @@
+{
+  "valuations": [
+    {
+      "company": "ECOS (India) Mobility & Hospitality",
+      "current_price": 126.0,
+      "shares_out_cr": 5.98,
+      "net_debt_cr": -95.0,
+      "wacc": 0.1418,
+      "assumptions": {
+        "rev_growth": [
+          0.22,
+          0.18,
+          0.14,
+          0.1,
+          0.07
+        ],
+        "ebitda_margin": 0.12,
+        "capex_pct": 0.05,
+        "nwc_pct": 0.13,
+        "terminal_growth": 0.05,
+        "beta": 1.0,
+        "cost_of_debt": 0.09
+      },
+      "ev_cr": 522.7,
+      "equity_value_cr": 617.7,
+      "fair_value_base": 103.29,
+      "fair_value_bear": 80.13,
+      "fair_value_bull": 127.67,
+      "upside_pct_base": -18.0,
+      "terminal_pct_of_ev": 74.9,
+      "sensitivity_note": "WACC x terminal-growth grid. Rows=WACC[13.2%, 14.2%, 15.2%, 16.2%], Cols=terminal[4.0%, 4.5%, 5.0%, 5.5%]. FV/share range Rs 81-121. Base (WACC 14.2%, term 5.0%)=Rs 103.",
+      "data_sources": [
+        "https://www.screener.in/company/ECOSMOBLTY/ (P&L FY23-FY26, capex, balance sheet)",
+        "batch_6.json enriched hint (price Rs126, mktcap 753cr, D/E 0.03, net cash, margin compression flag)"
+      ],
+      "caveats": "Illustrative, assumption-driven. Asset-light corporate car-rental/ETS operator (90%+ vendor-owned fleet), low capex (~5% rev, FY26 actual 5.1%). MARGIN COMPRESSION is the key risk: EBITDA margin fell to 12% (FY26) from 14% (FY25) on aggressive fleet expansion & higher driver/operating costs; model uses 12% (current). A recovery to 14% would lift fair value notably; sustained compression would lower it. Net CASH ~95cr (investments 103 > borrowings 8), so equity value > EV. NWC 13% ESTIMATED from debtor days ~48. Beta 1.0 ASSUMED (IPO'd 2024, limited price history). Note PAT was flat/down YoY in FY26 despite +24% revenue."
+    }
+  ]
+}

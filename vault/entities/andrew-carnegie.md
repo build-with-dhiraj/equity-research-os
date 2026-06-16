@@ -1,0 +1,81 @@
+---
+note_type: entity
+entity_type: person
+display_name: "Andrew Carnegie"
+members: ["[[2000-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[2003-berkshire-hathaway-annual-meeting-full-version]]", "[[2017-berkshire-hathaway-annual-meeting-full-version]]", "[[2017-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]", "[[2017-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]", "[[2020-berkshire-hathaway-annual-meeting-full-version]]", "[[2020-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-greg-abel]]", "[[berkshire-cnbc-meeting-2017]]", "[[berkshire-letter-1987]]", "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]", "[[supplemental-youtube-k6rs-pqudxu-K6RS_PqudxU]]", "[[timesaver-edit-2003-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]", "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]", "[[warren-buffett-charlie-rose-june-16-2010]]", "[[warren-buffett-charlie-rose-pt-3-july-12-2006]]", "[[warren-buffett-gates-foundation-charlie-rose-june-26-2006]]", "[[warren-buffett-lecture-georgetown-university-september-19-2013]]", "[[warren-buffett-lecture-nebraska-educational-forum-1999]]", "[[uncertainty-is-inherent-in-investing]]", "[[act-while-thinking-is-clear]]", "[[admit-what-you-dont-know]]", "[[align-interests-with-shareholders]]", "[[allocate-capital-to-best-operators]]", "[[american-economic-resilience]]", "[[avoid-bad-businesses-and-seek-quality]]", "[[avoid-terrible-businesses-regardless-of-price]]", "[[avoid-high-interest-debt]]", "[[avoid-macroeconomic-predictions]]", "[[avoid-market-timing-and-stock-picking]]", "[[buybacks-only-when-stock-is-below-intrinsic-value]]", "[[continuous-learning-and-adaptation]]", "[[continuous-learning-and-avoiding-mistakes]]", "[[continuous-learning-improves-investment-results]]", "[[culture-and-incentives-drive-long-term-results]]", "[[delay-philanthropy-for-compounding]]", "[[endure-and-persevere-through-crises]]", "[[fairness-to-all-shareholder-classes]]", "[[focus-on-durable-competitive-advantage]]", "[[focus-on-effectiveness-and-impact]]", "[[focus-on-equities-over-gold]]", "[[focus-on-intrinsic-business-value]]", "[[focus-on-intrinsic-value-not-accounting-gains]]", "[[focus-on-intrinsic-value-not-earnings-timing]]", "[[focus-on-intrinsic-value-over-price]]", "[[focus-on-your-circle-of-competence]]", "[[honor-explicit-commitments-to-shareholders]]", "[[honor-explicit-shareholder-compacts]]", "[[insulate-from-market-emotions-and-use-volatility]]", "[[focus-on-long-term-business-value]]", "[[invest-with-sound-framework]]", "[[learn-from-others-experiences]]", "[[live-below-your-means]]", "[[demand-a-margin-of-safety-in-valuations]]", "[[managerial-alignment-and-incentives]]", "[[market-cycles-are-driven-by-human-nature]]", "[[opportunities-arise-with-right-philosophy]]", "[[psychology-of-loss-impacts-markets]]", "[[seek-businesses-with-sticky-products-and-wide-moats]]", "[[seek-durable-competitive-advantage]]", "[[seek-durable-moats-and-quality-management]]", "[[seek-efficient-business-operations]]", "[[seek-quality-businesses-at-sensible-prices]]", "[[structure-incentives-to-avoid-perverse-behavior]]", "[[temperament-over-intellect]]", "[[shareholder-partnership-orientation]]"]
+---
+
+# Andrew Carnegie
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2000-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+- [[2003-berkshire-hathaway-annual-meeting-full-version]]
+- [[2017-berkshire-hathaway-annual-meeting-full-version]]
+- [[2017-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]
+- [[2017-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]
+- [[2020-berkshire-hathaway-annual-meeting-full-version]]
+- [[2020-morning-berkshire-hathaway-annual-meeting-with-warren-buffett-and-greg-abel]]
+- [[berkshire-cnbc-meeting-2017]]
+- [[berkshire-letter-1987]]
+- [[everything-warren-buffett-charlie-munger-ever-said-on-apple]]
+- [[supplemental-youtube-k6rs-pqudxu-K6RS_PqudxU]]
+- [[timesaver-edit-2003-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe]]
+- [[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]
+- [[warren-buffett-charlie-rose-june-16-2010]]
+- [[warren-buffett-charlie-rose-pt-3-july-12-2006]]
+- [[warren-buffett-gates-foundation-charlie-rose-june-26-2006]]
+- [[warren-buffett-lecture-georgetown-university-september-19-2013]]
+- [[warren-buffett-lecture-nebraska-educational-forum-1999]]
+
+## Principles distilled from these case-studies
+
+- [[uncertainty-is-inherent-in-investing]]
+- [[act-while-thinking-is-clear]]
+- [[admit-what-you-dont-know]]
+- [[align-interests-with-shareholders]]
+- [[allocate-capital-to-best-operators]]
+- [[american-economic-resilience]]
+- [[avoid-bad-businesses-and-seek-quality]]
+- [[avoid-terrible-businesses-regardless-of-price]]
+- [[avoid-high-interest-debt]]
+- [[avoid-macroeconomic-predictions]]
+- [[avoid-market-timing-and-stock-picking]]
+- [[buybacks-only-when-stock-is-below-intrinsic-value]]
+- [[continuous-learning-and-adaptation]]
+- [[continuous-learning-and-avoiding-mistakes]]
+- [[continuous-learning-improves-investment-results]]
+- [[culture-and-incentives-drive-long-term-results]]
+- [[delay-philanthropy-for-compounding]]
+- [[endure-and-persevere-through-crises]]
+- [[fairness-to-all-shareholder-classes]]
+- [[focus-on-durable-competitive-advantage]]
+- [[focus-on-effectiveness-and-impact]]
+- [[focus-on-equities-over-gold]]
+- [[focus-on-intrinsic-business-value]]
+- [[focus-on-intrinsic-value-not-accounting-gains]]
+- [[focus-on-intrinsic-value-not-earnings-timing]]
+- [[focus-on-intrinsic-value-over-price]]
+- [[focus-on-your-circle-of-competence]]
+- [[honor-explicit-commitments-to-shareholders]]
+- [[honor-explicit-shareholder-compacts]]
+- [[insulate-from-market-emotions-and-use-volatility]]
+- [[focus-on-long-term-business-value]]
+- [[invest-with-sound-framework]]
+- [[learn-from-others-experiences]]
+- [[live-below-your-means]]
+- [[demand-a-margin-of-safety-in-valuations]]
+- [[managerial-alignment-and-incentives]]
+- [[market-cycles-are-driven-by-human-nature]]
+- [[opportunities-arise-with-right-philosophy]]
+- [[psychology-of-loss-impacts-markets]]
+- [[seek-businesses-with-sticky-products-and-wide-moats]]
+- [[seek-durable-competitive-advantage]]
+- [[seek-durable-moats-and-quality-management]]
+- [[seek-efficient-business-operations]]
+- [[seek-quality-businesses-at-sensible-prices]]
+- [[structure-incentives-to-avoid-perverse-behavior]]
+- [[temperament-over-intellect]]
+- [[shareholder-partnership-orientation]]

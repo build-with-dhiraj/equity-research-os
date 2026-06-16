@@ -1,0 +1,98 @@
+{
+  "question": "For a capital-intensive defence manufacturer with high P/E (90x) and 12% ROE, how do I calculate owner earnings versus accounting earnings? How should I think about margin of safety when a business is genuinely unique but priced for perfection?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To calculate owner earnings for a capital-intensive defence manufacturer, you should start with reported (accounting) earnings, add back non-cash charges (like depreciation and amortization), and subtract the capital expenditures required to maintain the business\u2019s competitive position. This gives a better measure of the true cash flow available to shareholders than accounting earnings alone [[owners-earnings-vs-accounting-earnings]] [[owner-earnings-vs-accounting-earnings]] [[owner-earnings-are-key-metric]] [[focus-on-owners-earnings]]. In capital-intensive businesses, the gap between accounting earnings and owner earnings can be significant because much of the reported profit may need to be reinvested just to sustain operations.\n\nRegarding margin of safety, even if the business is genuinely unique, a high P/E (such as 90x) and modest ROE (12%) suggest the market price is very high relative to current earnings. Buffett and Munger emphasize that a margin of safety is essential\u2014this means buying at a significant discount to a conservatively estimated intrinsic value [[demand-a-margin-of-safety]] [[intrinsic-value-discount-to-value]] [[insist-on-margin-of-safety]]. When uncertainty is high (as with a unique business or one with volatile prospects), you should demand an even larger margin of safety [[circle-of-competence-and-margin-of-safety]]. A high price-to-book or high P/E typically means a low margin of safety and increased risk [[low-price-to-book-indicates-margin-of-safety]].\n\nIn summary:\n- Calculate owner earnings as:  \n  Owner earnings = Reported earnings + Non-cash charges \u2013 Capital expenditures required to maintain the business [[owner-earnings-vs-accounting-earnings]] [[owners-earnings-vs-accounting-earnings]].\n- Focus on owner earnings, not just accounting profits, to estimate intrinsic value [[focus-on-owners-earnings]].\n- Be cautious: a high valuation (P/E 90x) and only moderate ROE means the margin of safety is likely low, even if the business is unique. Insist on a margin of safety by only buying at a price well below intrinsic value, especially when uncertainty is high [[demand-a-margin-of-safety]] [[circle-of-competence-and-margin-of-safety]] [[low-price-to-book-indicates-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "owners-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3915286362171173,
+      "citation": "[[owners-earnings-vs-accounting-earnings]]",
+      "source_note": "[[34-warren-bufett-s-owner-s-earnings-calculation]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-vs-accounting-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3944912850856781,
+      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4144631326198578,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4315258860588074,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "intrinsic-value-discount-to-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43214210867881775,
+      "citation": "[[intrinsic-value-discount-to-value]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^p-1]]",
+      "resolves": true
+    },
+    {
+      "slug": "insist-on-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4435874819755554,
+      "citation": "[[insist-on-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "low-price-to-book-indicates-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[low-price-to-book-indicates-margin-of-safety]]",
+      "source_note": "[[31-how-to-calculate-stock-terms]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owners-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4447900652885437,
+      "citation": "[[focus-on-owners-earnings]]",
+      "source_note": "[[35-warren-buffett-dcf-intrinsic-value-calculator]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-are-key-metric",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4473680555820465,
+      "citation": "[[owner-earnings-are-key-metric]]",
+      "source_note": "[[berkshire-letter-1979]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-operating-earnings-not-quarterly-market-fluctuations",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4486706256866455,
+      "citation": "[[focus-on-operating-earnings-not-quarterly-market-fluctuations]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    }
+  ]
+}

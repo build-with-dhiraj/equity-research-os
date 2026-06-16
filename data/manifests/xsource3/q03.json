@@ -1,0 +1,224 @@
+{
+  "question": "How do temperament, opportunity cost, a durable moat, and patience together build a compounding machine?",
+  "mentor": null,
+  "k": 24,
+  "answer": "Temperament, opportunity cost, a durable moat, and patience together build a compounding machine by reinforcing each other in a self-sustaining cycle:\n\n- **Temperament** is the behavioral foundation. Munger and Buffett emphasize that long-term investment success depends more on temperament\u2014patience, discipline, and emotional control\u2014than on intelligence or technical knowledge. The market rewards those who can wait and act rationally, especially during volatility or panics [[temperament-over-intellect]] [[temperament-and-patience]] [[emotional-control-and-patience]] [[patience-and-rationality-win]] [[temperament-in-the-shareholder-letters-holding-through-panics]].\n- **Opportunity cost** is central to disciplined capital allocation. Both mentors rigorously compare every new investment to their best current alternative (including holding cash), acting only when the new opportunity is clearly superior. This discipline prevents chasing mediocre opportunities and enables patience, as they wait for investments that truly exceed their current holdings [[opportunity-cost-new-investment-versus-cash-or-holding]].\n- A **durable moat** provides a lasting structural advantage, allowing a business to earn high returns on capital over long periods without those returns being eroded by competition. This stability is essential for compounding, as it ensures that the business can redeploy earnings at attractive rates for decades [[moat-float-patience-as-a-self-reinforcing-compounding-machine]] [[moats]] [[seek-businesses-with-wide-moats]] [[prioritize-durability-and-compounding]].\n- **Patience** is what allows compounding to work. By holding quality businesses with durable moats and reinvesting capital over long periods, investors capture the geometric growth that comes from uninterrupted compounding. Munger states, \"The big money is not in the buying or selling, but in the waiting\" [[compounding-requires-patience-and-consistency]] [[compounding-requires-patience]] [[patience-and-long-holding-periods-drive-compounding-djco]] [[patience-and-rationality-win]] [[moat-float-patience-as-a-self-reinforcing-compounding-machine]].\n\nTogether, these elements create a compounding machine: temperament enables rational patience and emotional control; opportunity cost discipline ensures only the best opportunities are pursued; a durable moat protects high returns; and patience allows the process to run for decades, producing extraordinary long-term results [[moat-float-patience-as-a-self-reinforcing-compounding-machine]] [[compounding]] [[patience-and-long-holding-periods-drive-compounding-djco]] [[shareholder-letters-on-patience-and-the-compounding-machine]].",
+  "sources": [
+    {
+      "slug": "moat-float-patience-as-a-self-reinforcing-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.39089295268058777,
+      "citation": "[[moat-float-patience-as-a-self-reinforcing-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5970408320426941,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience-and-consistency",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5253129601478577,
+      "citation": "[[compounding-requires-patience-and-consistency]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "emotional-control-and-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6573969721794128,
+      "citation": "[[emotional-control-and-patience]]",
+      "source_note": "[[warren-buffett-charlie-munger-on-what-makes-them-successful-investors]]",
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-rationality-win",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5645591616630554,
+      "citation": "[[patience-and-rationality-win]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-patience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5832107067108154,
+      "citation": "[[compounding-requires-patience]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6238378286361694,
+      "citation": "[[moats]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-and-long-holding-periods-drive-compounding-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5912908911705017,
+      "citation": "[[patience-and-long-holding-periods-drive-compounding-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-to-hold-through-panics-djco",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6511048674583435,
+      "citation": "[[temperament-to-hold-through-panics-djco]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "HDFCLIFE",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[HDFCLIFE]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-and-patience",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.5994412302970886,
+      "citation": "[[temperament-and-patience]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "FEDERALBNK",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[FEDERALBNK]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durability-and-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6180161833763123,
+      "citation": "[[prioritize-durability-and-compounding]]",
+      "source_note": "[[charlie-munger-saying-no-made-me-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "moat-pricing-power-and-inflation-protection",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[moat-pricing-power-and-inflation-protection]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "temperament-over-intellect",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6252069473266602,
+      "citation": "[[temperament-over-intellect]]",
+      "source_note": "[[charlie-munger-the-100k-trap-no-one-talks-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "define-purpose-to-activate-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6260674595832825,
+      "citation": "[[define-purpose-to-activate-compounding]]",
+      "source_note": "[[5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-new-investment-versus-cash-or-holding",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[opportunity-cost-new-investment-versus-cash-or-holding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "compounding-requires-clear-purpose",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6275267601013184,
+      "citation": "[[compounding-requires-clear-purpose]]",
+      "source_note": "[[5-things-i-did-to-stop-wasting-my-evenings-after-work-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "shareholder-letters-on-patience-and-the-compounding-machine",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.6542633175849915,
+      "citation": "[[shareholder-letters-on-patience-and-the-compounding-machine]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "small-annual-advantages-compound-to-large-long-term-results",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.6363747119903564,
+      "citation": "[[small-annual-advantages-compound-to-large-long-term-results]]",
+      "source_note": "[[berkshire-letter-2000]]",
+      "resolves": true
+    },
+    {
+      "slug": "temperament-in-the-shareholder-letters-holding-through-panics",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[temperament-in-the-shareholder-letters-holding-through-panics]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "patience-in-difficult-ventures",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.643058180809021,
+      "citation": "[[patience-in-difficult-ventures]]",
+      "source_note": "[[djco-meeting-2020]]",
+      "resolves": true
+    }
+  ]
+}

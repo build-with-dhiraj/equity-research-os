@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-06-11",
+  "peaks": [
+    {
+      "ticker": "MSTC",
+      "company": "MSTC Limited",
+      "current_price": 555.75,
+      "base_fair_value": 367,
+      "peak_sell_price": 690,
+      "peak_range": "[620-760]",
+      "method": "bull-DCF (full EPR-exchange conversion)",
+      "rationale": "Assumes the 7x-take-rate CPCB/EPR exchange ramps to real P&L (rev ~3.6-4.6x by FY30) + a re-rate to ~22-24x on grown EPS, Ke trimmed to ~11.5%. Price (Rs 556) already embeds 17% growth, so it sits only ~20% below this hyper-bull ceiling \u2014 most EPR upside is already paid for.",
+      "confidence": "med"
+    },
+    {
+      "ticker": "IKS",
+      "company": "Inventurus Knowledge Solutions (IKS Health)",
+      "current_price": 1659,
+      "base_fair_value": 1252,
+      "peak_sell_price": 2100,
+      "peak_range": "[1900-2350]",
+      "method": "bull-DCF (flawless land-and-expand + accretive TruBridge)",
+      "rationale": "Assumes ~26-27% growth sustained 5y, 34%+ OPM held, AI a margin tailwind not a threat, TruBridge integrates accretively (EBITDA toward Rs 3,000cr by FY30), exit ~30-32x. Current Rs 1,659 is ~21% below this ceiling \u2014 only Demanding (not Heroic), so meaningful bull headroom remains if the deal proves out.",
+      "confidence": "med"
+    },
+    {
+      "ticker": "AJAX",
+      "company": "Ajax Engineering Ltd",
+      "current_price": 570,
+      "base_fair_value": 428,
+      "peak_sell_price": 790,
+      "peak_range": "[720-860]",
+      "method": "peak-cycle PE x mid-to-peak EPS / bull-DCF",
+      "rationale": "Cyclical: normalise PAT off the FY26 emission-transition dip to ~Rs 300-320cr mid-to-peak, apply a generous ~28-30x category-leader peak multiple (also ~30% bull growth 4y, Ke ~12%). Current ~Rs 570 is ~28% below ceiling \u2014 share erosion (86%->73.5%) caps how heroic the multiple can defensibly be.",
+      "confidence": "med"
+    },
+    {
+      "ticker": "SHARDA",
+      "company": "Sharda Cropchem Ltd",
+      "current_price": 893,
+      "base_fair_value": 1010,
+      "peak_sell_price": 1375,
+      "peak_range": "[1250-1500]",
+      "method": "peak-cycle PE x peak EPS (agrochem up-cycle)",
+      "rationale": "Cyclical: at a full agrochem up-cycle peak (EPS toward ~Rs 75-85 on Rs 680-760cr PAT) a generous ~16-17x for a debt-free 30% ROCE asset-light name gives ~Rs 1,300-1,450. Above both the base reverse-DCF (646) and the dossier through-cycle IV (~1,010); current Rs 893 sits ~35% below ceiling. NOTE: peak earnings mean-revert, so this ceiling is only touchable at a cycle top.",
+      "confidence": "med"
+    },
+    {
+      "ticker": "SHILCHAR",
+      "company": "Shilchar Technologies Ltd",
+      "current_price": 3850,
+      "base_fair_value": 3478,
+      "peak_sell_price": 5100,
+      "peak_range": "[4600-5600]",
+      "method": "bull-DCF (grid/renewable supercycle) + peak PE",
+      "rationale": "Hyper-bull assumes the grid/renewable transformer up-cycle extends, Shilchar moves up-voltage (220kV by FY28) and HOLDS ~30% margins + ~50% ROCE (i.e. NOT a peak) at ~35% growth, exit ~32x. Current ~Rs 3,850 is only ~25% below ceiling. LOW-confidence: Q4 FY26 PAT already -49% YoY signals the cycle may be rolling over \u2014 this is peak-on-peak, so ceiling is fragile.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "ECOS",
+      "company": "ECOS (India) Mobility & Hospitality Ltd",
+      "current_price": 126,
+      "base_fair_value": 129,
+      "peak_sell_price": 235,
+      "peak_range": "[200-275]",
+      "method": "bull-DCF (margin recovery 11.6%->14% + operating leverage)",
+      "rationale": "Bull assumes the deferred operating-leverage inflection finally lands at the Rs 1,000-1,200cr run-rate (EBITDA back to ~14-15%), ECOS holds ETS share vs Uber, PAT recovers to ~Rs 100cr by FY28 + a re-rate to ~20-22x. Current Rs 126 is ~46% below ceiling, but this is the highest-uncertainty bull (margin recovery has NOT shown up); the old Rs 358 high was euphoria, not a defensible ceiling.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "TINNA",
+      "company": "Tinna Rubber and Infrastructure Ltd",
+      "current_price": 868,
+      "base_fair_value": 540,
+      "peak_sell_price": 1200,
+      "peak_range": "[1050-1400]",
+      "method": "bull-DCF (CRMB mandate gazetted + Vision-2028 delivered)",
+      "rationale": "Hyper-bull assumes the refinery CRMB blending mandate is actually gazetted/enforced (4x market), Vision-2028 lands (Rs 1,000cr rev, EBITDA >18%, ROCE ~30%) and the market pays a peak ~28-30x on stepped-up EPS. Current Rs 868 already discounts much of the policy hope (Heroic, ~61% above base FV), so it sits only ~28% below ceiling. Full-euphoria (mandate + every leg) could reach ~Rs 1,600, but that is a policy bet, not a defensible value.",
+      "confidence": "low"
+    },
+    {
+      "ticker": "NORTHARC",
+      "company": "Northern Arc Capital Ltd",
+      "current_price": 296.45,
+      "base_fair_value": 297,
+      "peak_sell_price": 520,
+      "peak_range": "[460-580]",
+      "method": "justified-P/B at peak ROE (15-16%) on grown book",
+      "rationale": "Bull assumes the ROE re-rates to the 15-16% target through a benign credit cycle, PCR rebuilds, and the PE/VC overhang clears -> a quality NBFC P/B of ~1.9-2.1x on FY28 book (~Rs 310-330 BVPS) gives ~Rs 460-580. Above the sell-side Rs 390 re-rating targets. Current Rs 296 (~book) is ~43% below ceiling, but the ceiling requires three things to go right (turnaround + benign cycle + overhang clears).",
+      "confidence": "med"
+    }
+  ]
+}

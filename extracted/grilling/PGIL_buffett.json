@@ -1,0 +1,98 @@
+{
+  "question": "For an apparel exporter growing PAT at 26% CAGR but with only 9-10% EBITDA margins and ROCE ~13-14%, how should an investor think about owner earnings quality, reinvestment rate, and margin of safety? Does thin-margin manufacturing deserve a high multiple if growth is visible?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "When evaluating an apparel exporter with high PAT growth (26% CAGR) but thin EBITDA margins (9-10%) and moderate ROCE (~13-14%), an investor should focus on several key principles from Buffett and Munger:\n\n1. **Owner Earnings Quality:** Buffett emphasizes that \"owner earnings are what really count\"\u2014not just reported profits[[owner-earnings-focus]]. Investors should assess whether the business is generating sustainable, after-tax owner earnings, not just accounting profits or headline growth[[focus-on-owner-earnings]]. Thin margins and moderate ROCE may indicate that the business requires significant capital to grow, which can limit the quality and sustainability of owner earnings.\n\n2. **Reinvestment Rate:** The ability to reinvest at high rates of return is crucial. If ROCE is only 13-14%, each dollar reinvested generates a modest return, which may not justify a high multiple, especially if the business is capital intensive and growth requires heavy reinvestment[[owner-earnings-focus]].\n\n3. **Margin of Safety:** Buffett insists on a margin of safety\u2014buying at a significant discount to intrinsic value[[demand-a-margin-of-safety]][[maintain-margin-of-safety]]. For businesses with thin margins and moderate returns, the margin of safety should be even larger, as these businesses are more vulnerable to competitive pressures and downturns[[circle-of-competence-and-margin-of-safety]].\n\n4. **Growth vs. Quality:** Do not extrapolate past high growth rates indefinitely[[avoid-extrapolating-past-growth]]. As companies grow, sustaining high growth becomes harder, and the focus should shift to the quality and durability of the business[[quality-over-growth-for-large-firms]]. Thin-margin manufacturing businesses often lack durable competitive advantages, making future growth less certain.\n\n5. **Valuation Multiple:** Visible growth alone does not justify a high multiple if the underlying business quality (margins, returns on capital, competitive advantage) is mediocre. Investors should focus on normalized earning power and intrinsic value, not just recent growth or accounting profits[[focus-on-intrinsic-value-not-accounting-noise]].\n\n**Conclusion:** Thin-margin manufacturing businesses with moderate ROCE generally do not deserve high multiples, even if recent growth is strong. The quality of owner earnings, ability to reinvest at high returns, and a substantial margin of safety are far more important than headline growth rates[[owner-earnings-focus]][[demand-a-margin-of-safety]][[avoid-extrapolating-past-growth]].",
+  "sources": [
+    {
+      "slug": "demand-a-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44585075974464417,
+      "citation": "[[demand-a-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1991]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44982680678367615,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-extrapolating-past-growth",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.45550981163978577,
+      "citation": "[[avoid-extrapolating-past-growth]]",
+      "source_note": "[[29pe-return-on-equity-practical-exercise]]",
+      "resolves": true
+    },
+    {
+      "slug": "quality-over-growth-for-large-firms",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[quality-over-growth-for-large-firms]]",
+      "source_note": "[[berkshire-hathaway-stock-pulls-back-from-record-high-on-earnings]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46005338430404663,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-accounting-noise",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46521109342575073,
+      "citation": "[[focus-on-intrinsic-value-not-accounting-noise]]",
+      "source_note": "[[berkshire-letter-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46771958470344543,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4677240550518036,
+      "citation": "[[focus-on-long-term-business-earnings]]",
+      "source_note": "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-owner-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4678214490413666,
+      "citation": "[[focus-on-owner-earnings]]",
+      "source_note": "[[berkshire-cnbc-meeting-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-per-share-results-not-just-total-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4690823554992676,
+      "citation": "[[focus-on-per-share-results-not-just-total-earnings]]",
+      "source_note": "[[berkshire-letter-2015]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "PTC": {
+    "buy_below": 175,
+    "sell": 240,
+    "price": 184,
+    "verdict": "COMPOUND"
+  },
+  "QPOWER": {
+    "buy_below": 560,
+    "sell": 1560,
+    "price": 1072,
+    "verdict": "WATCH"
+  },
+  "ATLANTAELE": {
+    "buy_below": 675,
+    "sell": 1300,
+    "price": 1856,
+    "verdict": "WATCH"
+  },
+  "HSCL": {
+    "buy_below": 305,
+    "sell": 900,
+    "price": 685,
+    "verdict": "WATCH"
+  },
+  "WAAREERTL": {
+    "buy_below": 550,
+    "sell": 1300,
+    "price": 970,
+    "verdict": "WATCH"
+  },
+  "RADIANTCMS": {
+    "buy_below": 33,
+    "sell": 75,
+    "price": 38,
+    "verdict": "WATCH"
+  },
+  "GRAVITA": {
+    "buy_below": 680,
+    "sell": 1750,
+    "price": 1631,
+    "verdict": "WATCH"
+  },
+  "UJJIVANSFB": {
+    "buy_below": 35,
+    "sell": 68,
+    "price": 54,
+    "verdict": "WATCH"
+  },
+  "ALTIUS": {
+    "buy_below": 120,
+    "sell": 190,
+    "price": 170,
+    "verdict": "WATCH"
+  },
+  "HINDCOPPER": {
+    "buy_below": 95,
+    "sell": 380,
+    "price": 526,
+    "verdict": "AVOID"
+  }
+}

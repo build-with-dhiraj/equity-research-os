@@ -1,0 +1,18 @@
+---
+note_type: entity
+entity_type: person
+display_name: "St. Augustine"
+members: ["[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]", "[[focus-on-underwriting-profit-not-growth]]"]
+---
+
+# St. Augustine
+
+Buffett/Munger case-studies and principles touching this person.
+
+## Source case-studies
+
+- [[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]
+
+## Principles distilled from these case-studies
+
+- [[focus-on-underwriting-profit-not-growth]]

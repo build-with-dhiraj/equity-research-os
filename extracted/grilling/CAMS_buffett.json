@@ -1,0 +1,98 @@
+{
+  "question": "Apply the four moat sources, owner-earnings and margin-of-safety to a high-ROCE asset-light duopoly platform: which moat (switching costs/scale), is it priced heroically, does profit convert to owner earnings, how to judge management with 0% promoter holding?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "For a high-ROCE, asset-light duopoly platform, applying Buffett and Munger\u2019s frameworks:\n\n**1. Moat Source (Switching Costs vs. Scale):**  \nBuffett emphasizes that the best businesses have wide, durable moats\u2014competitive advantages that protect high returns on capital from competitors [[focus-on-durable-moats]], [[seek-enduring-moats]], [[moats-are-key-to-long-term-success]]. Among the four canonical moat types (intangibles, switching costs, network effects, cost advantages), switching costs and scale are both relevant for platform duopolies. The right moat depends on the business specifics:  \n- If customers find it hard to leave due to integration, data, or ecosystem lock-in, switching costs are the moat.  \n- If the platform benefits from lower unit costs or network effects as it grows, scale (cost advantage or network effect) is the moat [[seek-businesses-with-wide-moats]], [[moats-drive-long-term-value]].  \nBuffett also notes that customer love can be a powerful moat\u2014if users are deeply attached, that\u2019s a sign of switching costs [[customer-love-as-moat]].\n\n**2. Is It Priced Heroically?**  \nBuffett warns that high-quality, wide-moat companies with high returns on equity are often \u201cendlessly picked over,\u201d meaning they can be priced at levels that leave little margin for error [[prioritize-quality-and-moats]]. To judge if it\u2019s \u201cpriced heroically,\u201d compare the current price to a conservative estimate of owner earnings (see below) and ask if the implied growth or return assumptions are realistic.\n\n**3. Profit Conversion to Owner Earnings:**  \nBuffett\u2019s preferred measure is owner earnings: reported net income plus depreciation/amortization, minus the maintenance capital expenditures required to sustain the business [[owner-earnings-focus]]. Asset-light businesses often have low maintenance capex, so profits may convert well to owner earnings\u2014but you must check if reported profits are inflated by under-investment or aggressive accounting. \u201cOwner earnings are what really count\u201d [[owner-earnings-focus]], [[berkshire-letter-1996]].\n\n**4. Judging Management with 0% Promoter Holding:**  \nThe retrieved notes do not directly address how to judge management quality when there is 0% promoter holding. Buffett does stress the importance of management in widening the moat, but no specific guidance is given here for this ownership structure.\n\n**Summary:**  \n- Identify the moat: switching costs if users are locked in, scale if cost or network effects dominate [[seek-businesses-with-wide-moats]], [[customer-love-as-moat]].\n- Check if the stock is \u201cpriced heroically\u201d by comparing price to realistic owner earnings and required returns [[prioritize-quality-and-moats]].\n- Focus on owner earnings, not just reported profits, especially in asset-light models [[owner-earnings-focus]].\n- The notes do not provide a method for judging management with 0% promoter holding.\n\nReferences: [[moats-are-key-to-long-term-success]], [[focus-on-durable-moats]], [[seek-enduring-moats]], [[moats-drive-long-term-value]], [[seek-businesses-with-wide-moats]], [[prioritize-quality-and-moats]], [[customer-love-as-moat]], [[owner-earnings-focus]]",
+  "sources": [
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4244134724140167,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "customer-love-as-moat",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4246147871017456,
+      "citation": "[[customer-love-as-moat]]",
+      "source_note": "[[charlie-munger-talks-investing-becoming-a-billionaire-the-fed-tech-crypto-and-mo]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43031659722328186,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43398019671440125,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "value-of-insurance-float",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4354150891304016,
+      "citation": "[[value-of-insurance-float]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-value",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4370182454586029,
+      "citation": "[[moats-drive-long-term-value]]",
+      "source_note": "[[warren-buffett-on-energy-climate-change-education-may-4-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43711477518081665,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-quality-and-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4403696060180664,
+      "citation": "[[prioritize-quality-and-moats]]",
+      "source_note": "[[warren-buffett-s-investment-strategy-value-investing-explained]]",
+      "resolves": true
+    },
+    {
+      "slug": "warren-buffett",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[warren-buffett]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "owner-earnings-focus",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4415632486343384,
+      "citation": "[[owner-earnings-focus]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    }
+  ]
+}

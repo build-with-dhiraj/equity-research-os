@@ -1,0 +1,98 @@
+{
+  "question": "For a capital-intensive AI GPU cloud business with fast-growing revenue but GAAP losses from depreciation and no traditional moat \u2014 is this within circle of competence, what is the inversion test (what kills it), and how durable can the competitive advantage actually be when GPU hardware is a commodity anyone can rent?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A capital-intensive AI GPU cloud business with fast-growing revenue but GAAP losses from depreciation and no traditional moat presents several concerns from the Munger/Buffett perspective:\n\n1. Circle of Competence: Munger and Buffett emphasize investing only in businesses you truly understand, including their competitive dynamics and durability of advantage. If the business lacks a clear, durable competitive advantage and operates in a highly competitive, commoditized space (as with GPU hardware anyone can rent), it is likely outside their circle of competence for investment, unless you have a unique insight into its future moat or business quality [[prioritize-durable-competitive-advantage]].\n\n2. Inversion Test (What Kills It): The inversion principle suggests you should focus on what could cause the business to fail. In this case, the lack of a durable moat and the commoditization of GPU hardware are key risks. Munger warns that even strong market positions can be eroded in highly competitive or commoditized industries, making it \"very, very hard to avoid being commoditized in high-powered competition in the modern world\" [[moats-are-hard-to-maintain]]. The inversion test would highlight the risk that, since anyone can rent GPU hardware, the business could be outcompeted on price or scale, leading to poor returns or eventual decline [[use-inversion-to-avoid-adverse-outcomes]] [[invert-and-prevent-bad-decisions]].\n\n3. Durability of Competitive Advantage: Both Munger and Buffett stress the importance of a durable competitive advantage. Without a moat\u2014such as proprietary technology, brand, or scale advantages\u2014a business is vulnerable, regardless of current growth or revenue. They note that companies without durable advantages are likely to disappear over time, even if they have good workers and equipment [[invest-in-durable-competitive-advantage]] [[do-not-be-charmed-by-moats-alone]]. In a commoditized market like GPU cloud, unless the business can develop self-reinforcing scale advantages or other moats, its competitive advantage is likely to be weak and short-lived [[moats-are-hard-to-maintain]] [[scale-creates-self-reinforcing-moats]].\n\nIn summary, such a business would generally not meet Munger and Buffett\u2019s criteria for investment due to the lack of a durable moat, high risk of commoditization, and questionable long-term advantage. The inversion test would focus on the ease with which competitors can enter and erode margins, and the absence of a sustainable edge [[moats-are-hard-to-maintain]] [[use-inversion-to-avoid-adverse-outcomes]] [[invest-in-durable-competitive-advantage]].",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5168524384498596,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5230292081832886,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5292859077453613,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5371867418289185,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5416015386581421,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5474748611450195,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-inversion-to-avoid-adverse-outcomes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.549100399017334,
+      "citation": "[[use-inversion-to-avoid-adverse-outcomes]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-full-q-a]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5525223016738892,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-prevent-bad-decisions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5559616088867188,
+      "citation": "[[invert-and-prevent-bad-decisions]]",
+      "source_note": "[[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions]]",
+      "resolves": true
+    },
+    {
+      "slug": "evaluate-business-quality-and-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5595969557762146,
+      "citation": "[[evaluate-business-quality-and-moat]]",
+      "source_note": "[[charlie-munger-explains-the-simple-way-to-identify-winning-stocks]]",
+      "resolves": true
+    }
+  ]
+}

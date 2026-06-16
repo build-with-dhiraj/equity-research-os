@@ -1,0 +1,116 @@
+{
+  "question": "How do Buffett and Munger weigh opportunity cost when choosing between a new investment and holding cash or an existing position?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Buffett and Munger weigh opportunity cost as a central discipline when choosing between a new investment and holding cash or an existing position. Munger emphasizes that every decision should be judged against the best alternative available, not just in isolation. He argues that intelligent investors should always compare a new opportunity to their next-best existing idea, and only act if the new investment clearly surpasses what they already own. This approach is what allows Berkshire to be patient and reject most opportunities, waiting for those rare cases that truly exceed their current best options [[opportunity-cost]].\n\nBuffett applies this by holding large cash positions when he cannot find investments that meet his high standards, viewing cash not as a liability but as an asset that provides flexibility and a competitive advantage. He insists that the relevant comparison is always \"this deal versus the single best thing we could otherwise own,\" not just \"this deal versus cash.\" This discipline leads him to hold cash rather than invest in merely adequate opportunities, deploying capital only when a new investment offers a higher expected return relative to risk than existing holdings [[opportunity-cost]], [[opportunity-cost-and-capital-allocation]], [[capital-allocation-requires-patience-and-value-discipline]], [[exercise-patience-and-wait-for-opportunity]], [[hold-cash-for-opportunity-and-safety]], [[maintain-cash-for-opportunity]], [[hold-cash-for-opportunity-and-resilience]].\n\nIn summary, both Buffett and Munger rigorously apply opportunity cost by comparing every new investment to their best current alternative (including holding cash), and only act when the new opportunity is clearly superior [[opportunity-cost]], [[opportunity-cost-and-capital-allocation]], [[opportunity-cost-central]].",
+  "sources": [
+    {
+      "slug": "opportunity-cost",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.4380059838294983,
+      "citation": "[[opportunity-cost]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "hold-cash-for-opportunity-and-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[hold-cash-for-opportunity-and-safety]]",
+      "source_note": "[[charlie-munger-always-hold-cash-to-prepare-for-crashes]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-cash-for-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.46739909052848816,
+      "citation": "[[maintain-cash-for-opportunity]]",
+      "source_note": "[[warren-buffett-s-2-key-tenets-are-diversification-and-time-cfra-vice-president-s]]",
+      "resolves": true
+    },
+    {
+      "slug": "capital-allocation-requires-patience-and-value-discipline",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48930075764656067,
+      "citation": "[[capital-allocation-requires-patience-and-value-discipline]]",
+      "source_note": "[[berkshire-letter-2021]]",
+      "resolves": true
+    },
+    {
+      "slug": "exercise-patience-and-wait-for-opportunity",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48105067014694214,
+      "citation": "[[exercise-patience-and-wait-for-opportunity]]",
+      "source_note": "[[warren-buffett-s-investment-strategy-value-investing-explained]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-cash-for-opportunity-and-resilience",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.527542769908905,
+      "citation": "[[hold-cash-for-opportunity-and-resilience]]",
+      "source_note": "[[charlie-munger-always-hold-cash-to-prepare-for-crashes]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-and-capital-allocation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4880797863006592,
+      "citation": "[[opportunity-cost-and-capital-allocation]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "opportunity-cost-central",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[opportunity-cost-central]]",
+      "source_note": "[[timesaver-edit-2016-daily-journal-annual-meeting-complete-charlie-munger-q-a-no]]",
+      "resolves": true
+    },
+    {
+      "slug": "README",
+      "anchor": null,
+      "mentor": null,
+      "score": null,
+      "citation": "[[README]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "consider-position-size-and-liquidity-in-portfolio-management",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49244436621665955,
+      "citation": "[[consider-position-size-and-liquidity-in-portfolio-management]]",
+      "source_note": "[[warren-buffett-on-his-first-tech-investment-may-7-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "compounding",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.49568527936935425,
+      "citation": "[[compounding]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "be-patient-and-avoid-market-gambling",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[be-patient-and-avoid-market-gambling]]",
+      "source_note": "[[warren-buffett-2026-why-he-s-holding-380b-cash-warning-about-market-gambling]]",
+      "resolves": true
+    }
+  ]
+}

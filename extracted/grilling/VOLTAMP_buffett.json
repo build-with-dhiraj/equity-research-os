@@ -1,0 +1,98 @@
+{
+  "question": "Durable moat in an industrial niche supplier with pricing power, debt-free balance sheet, and clean FCF \u2014 how to judge if a capital goods maker is a wonderful business worth owning for 10 years?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "To judge if a capital goods maker is a wonderful business worth owning for 10 years, you should focus on whether it possesses a durable and enduring competitive advantage\u2014a \"moat\"\u2014that can protect high returns on capital from competitors and is likely to last over a decade or more [[seek-durable-competitive-advantage-moats]], [[seek-enduring-moats]], [[seek-businesses-with-wide-moats]], [[focus-on-durable-moats]], [[moats-are-key-to-long-term-success]], [[seek-durable-moats-and-quality-management]], [[moats-and-predictability]], [[seek-durable-competitive-advantage]], [[seek-enduring-competitive-advantages]], [[focus-on-moats-and-hold-long-term]]. \n\nKey criteria include:\n- The moat must be durable and predictable, so you can reasonably look out 10 years and expect the competitive advantage to persist [[seek-durable-competitive-advantage-moats]], [[seek-enduring-competitive-advantages]], [[moats-and-predictability]].\n- The business should generate excellent returns on invested capital, protected by its moat [[seek-enduring-moats]].\n- Trustworthy and capable management is important for maintaining the moat and business quality over time [[seek-durable-moats-and-quality-management]], [[seek-enduring-competitive-advantages]].\n- Wide moats are preferable, as they are likely to generate substantial long-term value and withstand competition [[focus-on-durable-moats]], [[seek-businesses-with-wide-moats]], [[moats-are-key-to-long-term-success]].\n- You should be able to largely ignore short-term market fluctuations and hold the business for the long term if its moat is strong [[focus-on-moats-and-hold-long-term]].\n\nIn summary, a capital goods maker is wonderful if you can confidently predict its competitive advantage, returns, and management quality will endure for at least 10 years, supported by a wide and durable moat [[seek-durable-competitive-advantage-moats]], [[seek-enduring-moats]], [[seek-durable-moats-and-quality-management]], [[moats-and-predictability]].",
+  "sources": [
+    {
+      "slug": "seek-durable-competitive-advantage-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5140737891197205,
+      "citation": "[[seek-durable-competitive-advantage-moats]]",
+      "source_note": "[[2017-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.521146297454834,
+      "citation": "[[seek-enduring-moats]]",
+      "source_note": "[[berkshire-letter-2007]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-wide-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5309935212135315,
+      "citation": "[[seek-businesses-with-wide-moats]]",
+      "source_note": "[[berkshire-cnbc-meeting-2019]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-moats",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5318037867546082,
+      "citation": "[[focus-on-durable-moats]]",
+      "source_note": "[[warren-buffett-india-interview-april-15-2011]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-are-key-to-long-term-success",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5320284366607666,
+      "citation": "[[moats-are-key-to-long-term-success]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats-and-quality-management",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5370044112205505,
+      "citation": "[[seek-durable-moats-and-quality-management]]",
+      "source_note": "[[2017-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-and-predictability",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5370230078697205,
+      "citation": "[[moats-and-predictability]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5429572463035583,
+      "citation": "[[seek-durable-competitive-advantage]]",
+      "source_note": "[[berkshire-cnbc-meeting-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-enduring-competitive-advantages",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5553532838821411,
+      "citation": "[[seek-enduring-competitive-advantages]]",
+      "source_note": "[[warren-buffett-charlie-rose-november-26-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-moats-and-hold-long-term",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5602954030036926,
+      "citation": "[[focus-on-moats-and-hold-long-term]]",
+      "source_note": "[[charlie-munger-and-warren-buffett-s-legacy-of-value-investing]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "What does Buffett say about paying up for growth businesses that are not yet profitable? About investing in education technology, consumer brand businesses dependent on one person's celebrity, and businesses with negative working capital that generates cash from customer prepayments \u2014 is that real owner earnings or a float that can reverse?",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "The retrieved notes do not directly address Buffett's views on paying up for growth businesses that are not yet profitable, nor do they specifically mention education technology, consumer brand businesses dependent on one person's celebrity, or the treatment of negative working capital from customer prepayments as real owner earnings or reversible float.\n\nHowever, Buffett's general principles can be inferred from the context:\n\n- He emphasizes investing in businesses that are stable, understandable, and have predictable, durable cash flows, allowing for reliable assessment of future value and intrinsic value estimation [[invest-in-understandable-and-stable-businesses]], [[invest-in-stable-and-predictable-businesses]], [[invest-in-quality-assets-with-durable-cash-flows]].\n- Investment decisions should be based on the cash a business will generate over its lifetime, not on market prices or speculation [[focus-on-intrinsic-value-not-market-quotes]], [[distinguish-investing-from-speculation]].\n- He stresses the importance of focusing on long-term business earnings and growth prospects, not just short-term results or undervalued assets [[focus-on-long-term-business-earnings]], [[focus-on-growth-and-forward-looking-analysis]].\n- Buffett prefers businesses whose value comes from productive assets and real earnings, not from hope or financial engineering [[invest-in-productive-assets]].\n\nThere is no direct commentary in the notes about education technology, celebrity-dependent brands, or the specifics of negative working capital and customer prepayments.\n\nIn summary: The notes emphasize Buffett's preference for understandable, stable, and cash-generative businesses with predictable long-term earnings, but do not directly answer the specific questions about unprofitable growth businesses, education technology, celebrity brands, or negative working capital from prepayments.",
+  "sources": [
+    {
+      "slug": "invest-in-productive-assets",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.3683703541755676,
+      "citation": "[[invest-in-productive-assets]]",
+      "source_note": "[[warren-buffett-if-a-100-billion-deal-came-along-we-d-get-it-done-may-7-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-and-stable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.37921780347824097,
+      "citation": "[[invest-in-understandable-and-stable-businesses]]",
+      "source_note": "[[5-warren-buffett-stock-basics]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-understandable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40434297919273376,
+      "citation": "[[invest-in-understandable-businesses]]",
+      "source_note": "[[warren-buffett-charlie-munger-and-berkshire-hathaway-2023-annual-shareholders-me]]",
+      "resolves": true
+    },
+    {
+      "slug": "distinguish-investing-from-speculation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4055582284927368,
+      "citation": "[[distinguish-investing-from-speculation]]",
+      "source_note": "[[2018-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger]]",
+      "resolves": true
+    },
+    {
+      "slug": "owner-oriented-thinking-in-investment",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.40681198239326477,
+      "citation": "[[owner-oriented-thinking-in-investment]]",
+      "source_note": "[[berkshire-letter-1978]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-long-term-business-earnings",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41091248393058777,
+      "citation": "[[focus-on-long-term-business-earnings]]",
+      "source_note": "[[warren-buffett-people-focus-too-much-on-the-short-term-march-3-2014]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-quality-assets-with-durable-cash-flows",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41467738151550293,
+      "citation": "[[invest-in-quality-assets-with-durable-cash-flows]]",
+      "source_note": "[[warren-buffett-s-cash-pile-reaches-record-325-billion]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-intrinsic-value-not-market-quotes",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4169689416885376,
+      "citation": "[[focus-on-intrinsic-value-not-market-quotes]]",
+      "source_note": "[[2002-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-stable-and-predictable-businesses",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41753309965133667,
+      "citation": "[[invest-in-stable-and-predictable-businesses]]",
+      "source_note": "[[20-warren-buffett-s-3rd-rule-a-stock-must-be-stable-and-understandable]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-growth-and-forward-looking-analysis",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.41883301734924316,
+      "citation": "[[focus-on-growth-and-forward-looking-analysis]]",
+      "source_note": "[[charlie-munger-and-warren-buffett-experts-detail-a-legendary-partnership]]",
+      "resolves": true
+    }
+  ]
+}

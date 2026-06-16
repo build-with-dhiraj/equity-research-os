@@ -1,0 +1,213 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'note_type'
+
+formulas:
+  days_since_created: '(now() - file.ctime).days'
+  is_orphan: 'file.backlinks.length == 0'
+  no_principles_cited: 'note_type == "position" && (!cites_principles || cites_principles.length == 0)'
+  no_themes: 'note_type == "atomic" && (!themes || themes.length == 0)'
+  stale_draft: 'status == "draft" && (now() - file.ctime).days > 30'
+
+properties:
+  note_type:
+    displayName: "Type"
+  mentor:
+    displayName: "Mentor"
+  kind:
+    displayName: "Kind"
+  status:
+    displayName: "Status"
+  themes:
+    displayName: "Themes"
+  cites_principles:
+    displayName: "Cites"
+  source_note:
+    displayName: "Source"
+  source_type:
+    displayName: "Src kind"
+  ticker:
+    displayName: "Ticker"
+  master_score:
+    displayName: "Master"
+  formula.days_since_created:
+    displayName: "Age (d)"
+  formula.is_orphan:
+    displayName: "Orphan?"
+  formula.no_principles_cited:
+    displayName: "Thesis gap?"
+  formula.no_themes:
+    displayName: "Theme gap?"
+  formula.stale_draft:
+    displayName: "Stale draft?"
+
+views:
+
+  - type: table
+    name: "All notes"
+    order:
+      - file.name
+      - note_type
+      - mentor
+      - status
+      - formula.days_since_created
+    groupBy:
+      property: note_type
+      direction: ASC
+
+  - type: table
+    name: "By mentor"
+    filters:
+      and:
+        - 'note_type == "raw" || note_type == "atomic"'
+    order:
+      - file.name
+      - note_type
+      - kind
+      - status
+      - themes
+      - formula.days_since_created
+    groupBy:
+      property: mentor
+      direction: ASC
+
+  - type: table
+    name: "Atomic by kind"
+    filters:
+      and:
+        - 'note_type == "atomic"'
+    order:
+      - file.name
+      - mentor
+      - themes
+      - status
+      - formula.days_since_created
+    groupBy:
+      property: kind
+      direction: ASC
+
+  - type: table
+    name: "Theme MOCs"
+    filters:
+      and:
+        - 'note_type == "moc"'
+    order:
+      - file.name
+      - theme
+      - rubric_factor
+      - status
+
+  # Browse every atomic grouped by its theme. `themes` is now a list of
+  # wikilinks (e.g. ["[[moats]]", "[[circle-of-competence]]"]); Bases parses
+  # each element as a Link and groups by it, so an atomic appears under every
+  # theme it cites. This is the "By theme" view the theme MOCs point to.
+  - type: table
+    name: "By theme"
+    filters:
+      and:
+        - 'note_type == "atomic"'
+    order:
+      - file.name
+      - mentor
+      - kind
+      - status
+      - formula.days_since_created
+    groupBy:
+      property: themes
+      direction: ASC
+
+  # Single-theme drill-down. Because `themes` holds Link values, match with
+  # `link("<slug>")` (the wikilink-correct equivalent of contains "[[<slug>]]").
+  # Duplicate this view per theme as needed, swapping the slug.
+  - type: table
+    name: "Theme: moats"
+    filters:
+      and:
+        - 'note_type == "atomic"'
+        - 'themes.contains(link("moats"))'
+    order:
+      - file.name
+      - mentor
+      - kind
+      - status
+      - formula.days_since_created
+
+  - type: table
+    name: "Positions"
+    filters:
+      and:
+        - 'note_type == "position"'
+    order:
+      - file.name
+      - ticker
+      - master_score
+      - cites_principles
+      - status
+      - verdict
+
+  - type: table
+    name: "Orphans"
+    filters:
+      and:
+        - 'formula.is_orphan == true'
+        - 'note_type != "schema"'
+        - 'note_type != "index"'
+    order:
+      - file.name
+      - note_type
+      - mentor
+      - formula.days_since_created
+
+  - type: table
+    name: "Stale drafts (>30d)"
+    filters:
+      and:
+        - 'status == "draft"'
+        - 'formula.days_since_created > 30'
+    order:
+      - file.name
+      - note_type
+      - mentor
+      - formula.days_since_created
+    groupBy:
+      property: note_type
+      direction: ASC
+
+  - type: table
+    name: "Atomics without themes"
+    filters:
+      and:
+        - 'formula.no_themes == true'
+    order:
+      - file.name
+      - mentor
+      - kind
+      - formula.days_since_created
+
+  - type: table
+    name: "Positions without principles"
+    filters:
+      and:
+        - 'formula.no_principles_cited == true'
+    order:
+      - file.name
+      - ticker
+      - master_score
+      - status
+      - formula.days_since_created
+
+  - type: table
+    name: "Source notes (raw)"
+    filters:
+      and:
+        - 'note_type == "raw"'
+    order:
+      - file.name
+      - mentor
+      - source_type
+      - published
+      - status
+    groupBy:
+      property: mentor
+      direction: ASC

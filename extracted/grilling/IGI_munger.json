@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence, and the limits-of-moats: what would make a diamond-certification business like IGI a bad 10-year investment, and what could destroy its trust-based moat?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To analyze what would make a diamond-certification business like IGI a bad 10-year investment, and what could destroy its trust-based moat, we apply inversion, circle-of-competence, and limits-of-moats thinking:\n\n**Inversion:** Instead of asking what makes IGI a good investment, ask what could make it fail. Systematically identify and prevent bad decisions by considering what could destroy value. For IGI, downside risks include loss of trust, increased competition, or the business becoming commoditized. Eliminating downside is more valuable than chasing upside, as downside resets compounding and destroys capital[[invert-and-prevent-bad-decisions]][[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions#^ts-1]].\n\n**Circle of Competence:** Only invest if you fully understand the diamond-certification business. If the business is outside your circle of competence, errors and misjudgments are more likely. Investing in a business you do not understand, no matter how attractive it looks, increases risk[[circle-of-competence-and-simplicity]].\n\n**Limits of Moats:** A strong market position or moat does not guarantee success if the underlying business is highly competitive or vulnerable. For IGI, even if it has a trust-based moat, it could still be a \"goddamn retailer\"\u2014meaning it faces intense competition and margin pressure. If the moat is not durable, or if competitors find ways to replicate its certification process or undermine trust, the business could lose its advantage[[do-not-be-charmed-by-moats-alone]]. Sustainable moats require enduring competitive advantages, such as brand, scale, and distribution[[advantages-of-scale-and-moats]][[invest-in-businesses-with-durable-moats]]. If IGI's moat is based solely on trust, scandals, errors, or loss of credibility could destroy it.\n\n**Owner-Minded Management:** The durability of the moat is enhanced by owner-minded management who act as if all their wealth is tied to the business. If IGI lacks such management, or if leadership is not aligned with long-term value, the moat is at risk[[seek-moats-and-owner-minded-management]].\n\n**Summary:** IGI would be a bad 10-year investment if:\n- Its trust-based moat is destroyed by loss of credibility, scandals, or commoditization.\n- The business is highly competitive and margins erode.\n- You do not fully understand the business (outside your circle of competence).\n- Management is not owner-minded or fails to protect the moat.\n\nThe trust-based moat could be destroyed by:\n- Loss of credibility or errors in certification.\n- Scandals or unethical behavior.\n- Competitors replicating the certification process or undermining trust.\n- Failure to maintain unique advantages (brand, scale, distribution).\n\nA strong moat is necessary, but not sufficient; you must also ensure the business is not fundamentally vulnerable or highly competitive[[do-not-be-charmed-by-moats-alone]][[invest-in-businesses-with-durable-moats]][[seek-moats-and-owner-minded-management]].",
+  "sources": [
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4475654363632202,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.47240522503852844,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-assets-with-no-intrinsic-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4908396601676941,
+      "citation": "[[avoid-assets-with-no-intrinsic-value]]",
+      "source_note": "[[timesaver-charlie-munger-interview-may-2018]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4926557242870331,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-prevent-bad-decisions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-and-prevent-bad-decisions]]",
+      "source_note": "[[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.49441078305244446,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[the-charlie-munger-mindset-that-quietly-destroys-bad-financial-decisions#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5003775954246521,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    },
+    {
+      "slug": "charlie-munger-on-banks-and-derivatives",
+      "anchor": "ts-1",
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[charlie-munger-on-banks-and-derivatives#^ts-1]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "do-not-outsource-your-investment-judgment",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5019316077232361,
+      "citation": "[[do-not-outsource-your-investment-judgment]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2009-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "is a government-protected intermediary with most of its value in cash and trading below book a durable moat or a value trap, and how do I invert it",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "A government-protected intermediary trading below book value with most of its value in cash could be either a durable moat or a value trap, depending on the durability and true nature of its competitive advantage. Munger and Buffett emphasize that not all moats are permanent; technological change and competition can erode even strong advantages [[recognize-the-limits-of-moats]]. Simply having a government protection or a strong market position does not guarantee investment success if the underlying business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]].\n\nTo determine if it is a durable moat or a value trap, you should \"invert\" your analysis: start by asking how the investment could fail, not how it could succeed. Actively seek reasons to disconfirm your thesis and look for reasons to walk away. Only if you cannot find a compelling reason to avoid the investment should you proceed [[invert-and-seek-failure-first]].\n\nIn summary, do not be charmed by apparent moats or protections alone. Rigorously test for durability and seek out potential failure points before investing [[do-not-be-charmed-by-moats-alone]][[invert-and-seek-failure-first]].",
+  "sources": [
+    {
+      "slug": "recognize-the-limits-of-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5643132328987122,
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "build-margin-of-safety-first",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5829764008522034,
+      "citation": "[[build-margin-of-safety-first]]",
+      "source_note": "[[charlie-munger-why-20-000-changes-everything-the-number-wall-street-laughs-at]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5915237665176392,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6049428582191467,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6093885898590088,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6117826700210571,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "invert-and-seek-failure-first",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[invert-and-seek-failure-first]]",
+      "source_note": "[[charlie-munger-the-400-000-000-mistake-he-bragged-about]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-businesses-with-durable-moats]]",
+      "source_note": "[[poor-charlie-s-almanack-charles-t-munger-book-summary-part-two]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6318605542182922,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "be-wary-of-excessive-financial-innovation",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6354622840881348,
+      "citation": "[[be-wary-of-excessive-financial-innovation]]",
+      "source_note": "[[warren-buffett-charlie-munger-bill-gates-liz-2016-berkshire-hathaway-annual-meet]]",
+      "resolves": true
+    }
+  ]
+}

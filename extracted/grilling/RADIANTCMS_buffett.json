@@ -1,0 +1,98 @@
+{
+  "question": "a high return on capital business available at a low multiple, owner earnings and margin of safety",
+  "mentor": "warren-buffett",
+  "k": 10,
+  "answer": "Warren Buffett and Charlie Munger emphasize that the ideal investment is a business with high returns on capital and low capital requirements, as this allows excess earnings to be redeployed into new opportunities, compounding value over time [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]] [[prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements]]. When such a business is available at a low multiple (i.e., an attractive price relative to its earnings), it provides a margin of safety\u2014an essential principle for investment success [[insist-on-margin-of-safety]] [[maintain-margin-of-safety]].\n\nOwner earnings, which reflect the true cash-generating ability of a business, are critical for assessing value. Investing at a price significantly below the calculated value of these owner earnings ensures a margin of safety [[maintain-margin-of-safety]] [[seek-margin-of-safety-in-undervalued-securities]]. This margin of safety protects against errors in estimation and unforeseen business risks [[circle-of-competence-and-margin-of-safety]].\n\nIn summary, Buffett and Munger seek businesses with high returns on capital, low reinvestment needs, and strong owner earnings, and insist on buying them at prices that provide a substantial margin of safety [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]] [[insist-on-margin-of-safety]] [[maintain-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "retained-earnings-increase-equity-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4605840742588043,
+      "citation": "[[retained-earnings-increase-equity-and-margin-of-safety]]",
+      "source_note": "[[3-what-is-a-balance-sheet-and-margin-of-safety]]",
+      "resolves": true
+    },
+    {
+      "slug": "maintain-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4782916307449341,
+      "citation": "[[maintain-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1987]]",
+      "resolves": true
+    },
+    {
+      "slug": "insist-on-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4785025417804718,
+      "citation": "[[insist-on-margin-of-safety]]",
+      "source_note": "[[berkshire-letter-1992]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.47906073927879333,
+      "citation": "[[prefer-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
+      "resolves": true
+    },
+    {
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4843798279762268,
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48686379194259644,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[1997-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    },
+    {
+      "slug": "margin-of-safety-through-undervaluation",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4910958409309387,
+      "citation": "[[margin-of-safety-through-undervaluation]]",
+      "source_note": "[[buffett-partnership-letter-1961]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-margin-of-safety-in-undervalued-securities",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49391084909439087,
+      "citation": "[[seek-margin-of-safety-in-undervalued-securities]]",
+      "source_note": "[[buffett-partnership-letter-1958]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-high-returns-on-capital-and-low-capital-requirements",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4977468252182007,
+      "citation": "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-full-version]]",
+      "resolves": true
+    },
+    {
+      "slug": "allocate-capital-productively",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[allocate-capital-productively]]",
+      "source_note": "[[berkshire-letter-1986]]",
+      "resolves": true
+    }
+  ]
+}

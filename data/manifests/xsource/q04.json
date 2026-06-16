@@ -1,0 +1,116 @@
+{
+  "question": "How does staying inside your circle of competence reduce risk and the need for leverage?",
+  "mentor": null,
+  "k": 12,
+  "answer": "Staying inside your circle of competence reduces risk because you only invest in businesses and situations you truly understand, which minimizes the chance of making errors due to ignorance or misunderstanding. Both Buffett and Munger emphasize that knowing the boundaries of your competence is more important than having a large circle; focusing on what you genuinely understand allows you to avoid severe, asymmetric losses that often occur when venturing outside your expertise [[circle-of-competence-stay-inside]], [[circle-of-competence-discipline]], [[know-your-limits-circle-of-competence]], [[circle-of-competence]], [[circle-of-competence-and-simplicity]], [[circle-of-competence-and-selection]], [[define-your-circle-of-competence]], [[operate-within-your-circle-of-competence]].\n\nBy staying within your circle, you are less likely to encounter unpredictable risks that require leverage to compensate for uncertainty or lack of understanding. Munger and Buffett\u2019s approach is to avoid leverage precisely because they only invest where they have a clear edge and high confidence in long-term outcomes, making leverage unnecessary [[circle-of-competence]], [[circle-of-competence-and-simplicity]]. In summary, staying inside your circle of competence reduces risk by keeping you in familiar territory and removes the need for leverage, since you only act when the odds are clearly in your favor.",
+  "sources": [
+    {
+      "slug": "circle-of-competence-stay-inside",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.43663322925567627,
+      "citation": "[[circle-of-competence-stay-inside]]",
+      "source_note": "[[warren-buffett-lecture-university-of-florida-1998#^ts-1094]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-discipline",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5102611780166626,
+      "citation": "[[circle-of-competence-discipline]]",
+      "source_note": "[[charlie-munger-the-5-investing-tricks-that-made-me-a-billionaire-full-speech]]",
+      "resolves": true
+    },
+    {
+      "slug": "know-your-limits-circle-of-competence",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.44220414757728577,
+      "citation": "[[know-your-limits-circle-of-competence]]",
+      "source_note": "[[warren-buffett-charlie-rose-january-27-2017]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": null,
+      "score": 0.47848570346832275,
+      "citation": "[[circle-of-competence]]",
+      "source_note": null,
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-simplicity",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5496718883514404,
+      "citation": "[[circle-of-competence-and-simplicity]]",
+      "source_note": "[[charlie-munger-the-shocking-reason-he-got-rich-after-50]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.4859590232372284,
+      "citation": "[[circle-of-competence]]",
+      "source_note": "[[charlie-munger-elementary-worldly-wisdom]]",
+      "resolves": true
+    },
+    {
+      "slug": "continuous-questioning-for-understanding",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": null,
+      "citation": "[[continuous-questioning-for-understanding]]",
+      "source_note": "[[berkshire-cnbc-meeting-2010]]",
+      "resolves": true
+    },
+    {
+      "slug": "grow-your-circle-of-competence-through-lifelong-learning",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.48986634612083435,
+      "citation": "[[grow-your-circle-of-competence-through-lifelong-learning]]",
+      "source_note": "[[how-to-invest-like-buffett-grow-your-circle-of-competence]]",
+      "resolves": true
+    },
+    {
+      "slug": "know-your-circle-of-competence",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49756935238838196,
+      "citation": "[[know-your-circle-of-competence]]",
+      "source_note": "[[warren-buffett-i-filed-my-first-tax-return-at-14-june-5-2012]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-selection",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.4936031103134155,
+      "citation": "[[circle-of-competence-and-selection]]",
+      "source_note": "[[berkshire-letter-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "define-your-circle-of-competence",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.5288308262825012,
+      "citation": "[[define-your-circle-of-competence]]",
+      "source_note": "[[warren-buffett-lecture-university-of-north-carolina-1996]]",
+      "resolves": true
+    },
+    {
+      "slug": "operate-within-your-circle-of-competence",
+      "anchor": null,
+      "mentor": "warren-buffett",
+      "score": 0.49451613426208496,
+      "citation": "[[operate-within-your-circle-of-competence]]",
+      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "question": "ITC's cigarette moat: how durable is pricing power in a business with regulatory risk and ESG pressure? Can a tobacco franchise be a FOREVER hold?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "The retrieved notes emphasize that while a strong competitive advantage or \"moat\" is crucial for long-term business value and investment success, even dominant businesses can lose their advantage due to external pressures such as regulation, competition, or technological change. Specifically, Charlie Munger notes that \"it's very, very hard to avoid being commoditized in high-powered competition in the modern world,\" and that many businesses once thought to have unassailable advantages can be undermined [[moats-are-hard-to-maintain]]. \n\nMunger and Buffett advocate investing in businesses with \"enduring competitive advantages\"\u2014those with moats that protect them from competition [[seek-durable-moats]] [[invest-in-businesses-with-durable-moats]] [[focus-on-quality-businesses-with-durable-competitive-advantages]]. However, they also caution that a strong market position does not guarantee investment success if the business remains highly vulnerable, for example, to regulatory risk or changing societal attitudes [[do-not-be-charmed-by-moats-alone]].\n\nRegarding tobacco franchises like ITC, while such businesses may have historically demonstrated pricing power and scale advantages, the durability of their moat is threatened by regulatory risk and ESG (Environmental, Social, and Governance) pressures. These external factors can erode even the strongest moats over time, making it difficult to sustain high returns indefinitely [[moats-are-hard-to-maintain]]. \n\nAlthough Buffett has said that the preferred holding period for a high-quality business with a durable competitive advantage is \"forever\" [[hold-quality-businesses-long-term]], this is contingent on the moat remaining intact and not being undermined by external risks. Therefore, a tobacco franchise facing significant regulatory and ESG headwinds may not be a \"forever\" hold, as these pressures can compromise the durability of its pricing power and competitive advantage [[moats-are-hard-to-maintain]] [[do-not-be-charmed-by-moats-alone]].\n\nIn summary, while a strong moat is essential, regulatory and ESG risks can make the pricing power of a tobacco business like ITC less durable, and such a franchise may not be a \"forever\" hold according to Munger and Buffett's principles [[moats-are-hard-to-maintain]] [[do-not-be-charmed-by-moats-alone]] [[focus-on-quality-businesses-with-durable-competitive-advantages]].",
+  "sources": [
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5048032999038696,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5060111880302429,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5224066972732544,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5401674509048462,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5441386103630066,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "hold-quality-businesses-long-term",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[hold-quality-businesses-long-term]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5522918105125427,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5559519529342651,
+      "citation": "[[invest-in-businesses-with-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5560182332992554,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5564263463020325,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    }
+  ]
+}

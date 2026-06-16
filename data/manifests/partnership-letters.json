@@ -1,0 +1,19 @@
+{
+  "description": "Buffett Partnership letters index on csinvesting.org",
+  "index_url": "https://csinvesting.org/buffett-partnership-letters/",
+  "years": [
+    {"year": 1957, "slug": "buffett-partnership-letter-1957"},
+    {"year": 1958, "slug": "buffett-partnership-letter-1958"},
+    {"year": 1959, "slug": "buffett-partnership-letter-1959"},
+    {"year": 1960, "slug": "buffett-partnership-letter-1960"},
+    {"year": 1961, "slug": "buffett-partnership-letter-1961"},
+    {"year": 1962, "slug": "buffett-partnership-letter-1962"},
+    {"year": 1963, "slug": "buffett-partnership-letter-1963"},
+    {"year": 1964, "slug": "buffett-partnership-letter-1964"},
+    {"year": 1965, "slug": "buffett-partnership-letter-1965"},
+    {"year": 1966, "slug": "buffett-partnership-letter-1966"},
+    {"year": 1967, "slug": "buffett-partnership-letter-1967"},
+    {"year": 1968, "slug": "buffett-partnership-letter-1968"},
+    {"year": 1969, "slug": "buffett-partnership-letter-1969"}
+  ]
+}

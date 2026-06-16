@@ -1,0 +1,98 @@
+{
+  "question": "For a D2C consumer brand in a fragmented, non-winner-take-all market with moderate moat: how should we apply the circle of competence and inversion to avoid overrating brand stickiness?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "To avoid overrating brand stickiness for a D2C consumer brand in a fragmented, non-winner-take-all market with only a moderate moat, you should rigorously apply both the circle of competence and inversion:\n\n1. **Circle of Competence:** Admit the limits of your knowledge regarding brand stickiness and consumer loyalty. If you do not have deep, evidence-based insight into how sticky your brand truly is compared to competitors, stay cautious and avoid making assumptions outside your competence. As Munger says, \"Admitting the limits of your knowledge and staying within your circle of competence is essential for sound investing\" [[circle-of-competence-admit-what-you-dont-know]]. Accept that missing some opportunities is inevitable if you focus only on what you truly understand [[accept-missed-opportunities]].\n\n2. **Inversion:** Actively seek reasons why your brand stickiness might be overrated. Munger warns not to be \"charmed by moats alone\"\u2014a strong market position or brand does not guarantee success if the business remains highly competitive or vulnerable [[do-not-be-charmed-by-moats-alone]]. Invert the problem: instead of asking \"How strong is our brand stickiness?\" ask \"What could undermine our brand stickiness in this fragmented market?\" Consider factors such as ease of switching, low barriers to entry, and the lack of scale advantages that create self-reinforcing moats [[scale-creates-self-reinforcing-moats]].\n\n3. **Moat Durability:** Prioritize evidence of enduring competitive advantages, not just moderate ones. Munger and Buffett emphasize seeking businesses with durable moats that truly protect from competition [[seek-durable-moats]]. In fragmented markets, moderate moats are easily breached, so be skeptical of claims about stickiness unless backed by strong, objective data.\n\nIn summary, stay within your circle of competence regarding brand stickiness, use inversion to challenge optimistic assumptions, and demand evidence of durable moats before relying on brand loyalty as a key investment thesis [[circle-of-competence-admit-what-you-dont-know]][[do-not-be-charmed-by-moats-alone]][[seek-durable-moats]].",
+  "sources": [
+    {
+      "slug": "scale-creates-self-reinforcing-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5107871294021606,
+      "citation": "[[scale-creates-self-reinforcing-moats]]",
+      "source_note": "[[charlie-munger-mental-models-for-the-rest-of-your-life-part-5]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5180533528327942,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5226283073425293,
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-admit-what-you-dont-know",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-admit-what-you-dont-know]]",
+      "source_note": "[[charlie-munger-why-ai-is-totally-overrated]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5482823848724365,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5489376187324524,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "accept-missed-opportunities",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[accept-missed-opportunities]]",
+      "source_note": "[[charlie-munger-why-ai-is-totally-overrated]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5512077808380127,
+      "citation": "[[seek-durable-moats]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5526601076126099,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5613828897476196,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    }
+  ]
+}

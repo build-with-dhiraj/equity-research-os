@@ -1,0 +1,98 @@
+{
+  "question": "Using inversion, circle-of-competence and limits-of-moats: what makes an asset-light corporate car-rental/employee-transport platform a risky 10-year hold; is its advantage durable or commoditizable, and is a cheap multiple a value trap?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "An asset-light corporate car-rental or employee-transport platform is a risky 10-year hold if its competitive advantage is not durable. Using inversion, you should ask: what could cause this business to lose value? If its service is easily replicated, lacks strong brand, or faces intense competition, its moat is weak and the business is vulnerable to decline\u2014even if it is currently profitable or growing [[invest-in-durable-competitive-advantage]].\n\nCircle-of-competence means you must honestly assess whether you can understand and predict the persistence of its advantage over a decade. If you cannot confidently determine that its competitive edge will last, it is not a suitable long-term investment [[focus-on-durable-competitive-advantage]].\n\nLimits-of-moats are crucial: even a strong market position can be undermined if the underlying business is inherently commoditized or highly competitive. Munger warns that being \"charmed\" by a company's position is dangerous if the business remains fundamentally vulnerable to competition [[do-not-be-charmed-by-moats-alone]]. Sustainable moats often come from scale, brand, or unique distribution\u2014if the platform lacks these, its advantage is likely commoditizable [[advantages-of-scale-and-moats]].\n\nA cheap multiple alone is not enough; it can be a value trap if the business lacks a durable competitive advantage. Buffett and Munger emphasize buying quality businesses with enduring moats over simply buying what looks cheap on financial metrics [[buy-quality-businesses-over-cheap-assets]]. If the platform's advantage erodes, its value will decline regardless of how inexpensive it appears [[sell-when-competitive-advantage-erodes]].\n\nIn summary: If the asset-light platform\u2019s moat is shallow and easily attacked, its advantage is likely commoditizable, making it a risky long-term hold and a potential value trap despite a low valuation [[invest-in-durable-competitive-advantage]][[focus-on-durable-competitive-advantage]][[do-not-be-charmed-by-moats-alone]][[buy-quality-businesses-over-cheap-assets]].",
+  "sources": [
+    {
+      "slug": "sell-when-competitive-advantage-erodes",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3814758360385895,
+      "citation": "[[sell-when-competitive-advantage-erodes]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38336434960365295,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "do-not-be-charmed-by-moats-alone",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3856831192970276,
+      "citation": "[[do-not-be-charmed-by-moats-alone]]",
+      "source_note": "[[charlie-munger-on-china-tension-is-it-still-a-smart-investment-or-a-risky-bet-da]]",
+      "resolves": true
+    },
+    {
+      "slug": "use-float-for-compounding",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.38571566343307495,
+      "citation": "[[use-float-for-compounding]]",
+      "source_note": "[[from-college-dropout-to-1-trillion-conglomerate-charlie-munger-biography]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.3872344493865967,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.40463483333587646,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "advantages-of-scale-and-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.406917929649353,
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.409502238035202,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-moats-and-owner-minded-management",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.41610339283943176,
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "resolves": true
+    },
+    {
+      "slug": "buy-quality-businesses-over-cheap-assets",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[buy-quality-businesses-over-cheap-assets]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2006-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+[
+  {
+    "code": "1005544",
+    "scheme": "Bandhan Small Cap Fund Direct Growth",
+    "category": "small-cap",
+    "rank_3y": "14/15",
+    "rank_1y": "1/18",
+    "return_3y": 28.38277,
+    "cat_return_3y": 17.02989
+  },
+  {
+    "code": "3229",
+    "scheme": "Parag Parikh Flexi Cap Direct Growth",
+    "category": "flexi cap",
+    "rank_3y": "1/18",
+    "rank_1y": "2/21",
+    "return_3y": 15.11861,
+    "cat_return_3y": 12.76811
+  },
+  {
+    "code": "611",
+    "scheme": "Quant Small Cap Fund Growth Option Direct Plan",
+    "category": "small-cap",
+    "rank_3y": "2/15",
+    "rank_1y": "7/18",
+    "return_3y": 20.23337,
+    "cat_return_3y": 17.02989
+  },
+  {
+    "code": "5485",
+    "scheme": "HSBC Asia Pacific(Ex Japan) Dividend Yield Fund Direct Growth",
+    "category": "global - other",
+    "rank_3y": "--",
+    "rank_1y": "--",
+    "return_3y": 26.117,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "5470",
+    "scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth",
+    "category": "global - other",
+    "rank_3y": "10/19",
+    "rank_1y": "13/13",
+    "return_3y": 22.42736,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "1002070",
+    "scheme": "Invesco India Smallcap Fund Direct Growth",
+    "category": "small-cap",
+    "rank_3y": "13/15",
+    "rank_1y": "2/18",
+    "return_3y": 23.20761,
+    "cat_return_3y": 17.02989
+  },
+  {
+    "code": "3113",
+    "scheme": "Motilal Oswal Midcap Direct Growth",
+    "category": "mid-cap",
+    "rank_3y": "3/18",
+    "rank_1y": "4/19",
+    "return_3y": 17.59739,
+    "cat_return_3y": 19.20662
+  },
+  {
+    "code": "5501",
+    "scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth",
+    "category": "global - other",
+    "rank_3y": "--",
+    "rank_1y": "--",
+    "return_3y": 23.02486,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "21388",
+    "scheme": "ICICI Prudential Pharma Healthcare and Diagnostics (P.H.D) Fund Direct Growth",
+    "category": "sector - healthcare",
+    "rank_3y": "3/8",
+    "rank_1y": "2/8",
+    "return_3y": 27.08925,
+    "cat_return_3y": 23.58471
+  },
+  {
+    "code": "3465",
+    "scheme": "SBI PSU Direct Growth",
+    "category": "equity - other",
+    "rank_3y": "--",
+    "rank_1y": "--",
+    "return_3y": 29.90018,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "3631",
+    "scheme": "Bandhan Value Fund Direct Plan Growth",
+    "category": "value",
+    "rank_3y": "3/9",
+    "rank_1y": "5/14",
+    "return_3y": 12.96779,
+    "cat_return_3y": 14.77749
+  },
+  {
+    "code": "3101",
+    "scheme": "Invesco India Mid Cap Fund Direct Plan Growth Option",
+    "category": "mid-cap",
+    "rank_3y": "5/18",
+    "rank_1y": "5/19",
+    "return_3y": 24.81391,
+    "cat_return_3y": 19.20662
+  },
+  {
+    "code": "1005498",
+    "scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth",
+    "category": "global - other",
+    "rank_3y": "12/19",
+    "rank_1y": "8/13",
+    "return_3y": 32.7663,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "1006301",
+    "scheme": "Axis Greater China Equity Fund of Fund Direct Growth",
+    "category": "global - other",
+    "rank_3y": "--",
+    "rank_1y": "13/15",
+    "return_3y": 20.47469,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "3333",
+    "scheme": "ICICI Prudential Infrastructure Fund Direct Plan Growth",
+    "category": "equity - infrastructure",
+    "rank_3y": "3/13",
+    "rank_1y": "1/14",
+    "return_3y": 21.57647,
+    "cat_return_3y": 19.96757
+  },
+  {
+    "code": "5432",
+    "scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth",
+    "category": "global - other",
+    "rank_3y": "19/19",
+    "rank_1y": "19/23",
+    "return_3y": 29.09514,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "3446",
+    "scheme": "SBI Healthcare Opportunities Fund Direct Growth",
+    "category": "sector - healthcare",
+    "rank_3y": "4/8",
+    "rank_1y": "1/8",
+    "return_3y": 25.99652,
+    "cat_return_3y": 23.58471
+  },
+  {
+    "code": "3647",
+    "scheme": "HSBC Value Fund Direct Plan Growth Option",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "2607",
+    "scheme": "Invesco India Contra Fund Direct Plan Growth",
+    "category": "contra",
+    "rank_3y": "3/3",
+    "rank_1y": "2/3",
+    "return_3y": 16.13106,
+    "cat_return_3y": 16.00669
+  },
+  {
+    "code": "1039583",
+    "scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "3349",
+    "scheme": "Bandhan Infrastructure Fund - Direct Plan - Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1002428",
+    "scheme": "DSP Healthcare Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "5380",
+    "scheme": "ICICI Prudential BHARAT 22 FOF Direct Growth",
+    "category": "equity - other",
+    "rank_3y": "--",
+    "rank_1y": "--",
+    "return_3y": 21.6942,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "3361",
+    "scheme": "Invesco India PSU Equity Fund Direct Plan Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "5439",
+    "scheme": "PGIM India Global Equity Opportunities Fund of Funds Direct Plan Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1005251",
+    "scheme": "Aditya Birla Sun Life PSU Equity Fund Direct Growth",
+    "category": "equity - other",
+    "rank_3y": "--",
+    "rank_1y": "--",
+    "return_3y": 27.0679,
+    "cat_return_3y": 0
+  },
+  {
+    "code": "1047096",
+    "scheme": "Aditya Birla Sun Life Nifty India Defence Index Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1052440",
+    "scheme": "JioBlackRock Nifty Smallcap 250 Index Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "2900",
+    "scheme": "Mirae Asset Large & Midcap Fund Direct Plan Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1052438",
+    "scheme": "JioBlackRock Nifty Midcap 150 Index Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1047419",
+    "scheme": "Invesco India Technology Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1053041",
+    "scheme": "JioBlackRock Flexi Cap Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1047391",
+    "scheme": "UTI Nifty Private Bank Index Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "3184",
+    "scheme": "HDFC Flexi Cap Fund -Direct Plan - Growth Option",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "5481",
+    "scheme": "Franklin U.S. Opportunities Equity Active Fund of Funds - Direct - Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "1042072",
+    "scheme": "ICICI Prudential Transportation and Logistics Fund Direct Growth",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  },
+  {
+    "code": "3570",
+    "scheme": "UTI Transportation & Logistics Fund-Growth Option- Direct",
+    "category": null,
+    "rank_3y": null,
+    "rank_1y": null,
+    "return_3y": null,
+    "cat_return_3y": null
+  }
+]

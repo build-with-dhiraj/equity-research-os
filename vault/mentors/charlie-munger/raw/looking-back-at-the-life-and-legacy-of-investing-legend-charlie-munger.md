@@ -1,0 +1,307 @@
+---
+note_type: raw
+mentor: charlie-munger
+source_type: youtube
+source_id: VJ_K1x3T9ts
+title: Looking back at the life and legacy of investing legend Charlie Munger
+channel: CNBC Television
+published: 2023-11-28
+url: https://www.youtube.com/watch?v=VJ_K1x3T9ts
+status: draft
+created: 2026-06-09
+topics:
+- '[[capital-allocation]]'
+- '[[intrinsic-value]]'
+- '[[quality-vs-price]]'
+- '[[temperament-and-patience]]'
+entities: ["[[berkshire-hathaway]]", "[[coca-cola]]", "[[daily-journal]]", "[[elon-musk]]", "[[munger-tolles]]", "[[see-s-candies]]", "[[wesco-financial]]"]
+---
+
+# Looking back at the life and legacy of investing legend Charlie Munger
+
+Source: https://www.youtube.com/watch?v=VJ_K1x3T9ts
+
+## Transcript
+
+**[00:00]** HATHAWAY HAS PASSED AWAY AT THE ^ts-1
+
+**[00:01]** AGE OF 99. ^ts-2
+
+**[00:03]** HE WAS JUST A MONTH AWAY FROM ^ts-3
+
+**[00:05]** TURNING 100 YEARS OLD. ^ts-4
+
+**[00:06]** OUR BECKY QUICK LOOKS BACK AT ^ts-5
+
+**[00:09]** MUNGER&#39;S LONG LIFE AND HIS ROLE ^ts-6
+
+**[00:10]** IN HELPING WARREN BUFFETT ^ts-7
+
+**[00:12]** BECOMING ONE OF THE RICHEST ^ts-8
+
+**[00:13]** PEOPLE ON EARTH. ^ts-9
+
+**[00:15]** &gt;&gt; CHARLIE MUNGER WAS BEST KNOWN ^ts-10
+
+**[00:17]** AS WARREN BUFFETT&#39;S RIGHT-HAND ^ts-11
+
+**[00:18]** MAN. ^ts-12
+
+**[00:19]** THEIR INVESTING PARTNERSHIP ^ts-13
+
+**[00:20]** DATING BACK DECADES. ^ts-14
+
+**[00:21]** &gt;&gt; I WOULD SAY EVERY TIME I&#39;M ^ts-15
+
+**[00:22]** WITH CHARLIE, I&#39;LL GET AT LEAST ^ts-16
+
+**[00:24]** SOME NEW SLANT ON AN IDEA THAT ^ts-17
+
+**[00:25]** CAUSES ME TO RETHINK CERTAIN ^ts-18
+
+**[00:31]** THINGS AND WE&#39;VE HAD SO MUCH FUN ^ts-19
+
+**[00:34]** IN THE PARTNERSHIP OVER THE ^ts-20
+
+**[00:37]** YEARS, IT&#39;S ALMOST HILARIOUS, ^ts-21
+
+**[00:39]** IT&#39;S BEEN SO MUCH FUN. ^ts-22
+
+**[00:40]** &gt;&gt; BUFFET CREDITS HIM WITH ^ts-23
+
+**[00:43]** TEACHING HIM THE IMPORTANCE OF ^ts-24
+
+**[00:44]** PAYING UP FOR HIGH QUALITY ^ts-25
+
+**[00:45]** BUSINESSES. ^ts-26
+
+**[00:46]** &gt;&gt; WHEN HE WEANED ME AWAY FROM ^ts-27
+
+**[00:47]** THE IDEA OF BUYING VERY SO-SO ^ts-28
+
+**[00:52]** COMPANIES AT VERY CHEAP PRICES, ^ts-29
+
+**[00:55]** KNOWING THAT THERE WAS SOME ^ts-30
+
+**[00:56]** SMALL PROFIT AND LOOKING FOR ^ts-31
+
+**[00:58]** REALLY WONDERFUL BUSINESSES TO ^ts-32
+
+**[00:59]** BUY AT FAIR PRICES. ^ts-33
+
+**[01:00]** &gt;&gt; IT&#39;S NOT THAT MUCH FUN TO BUY ^ts-34
+
+**[01:02]** A BUSINESS WHERE YOU REALLY HOPE ^ts-35
+
+**[01:04]** THIS SUCKER LIQUIDATES BEFORE IT ^ts-36
+
+**[01:05]** GOES BROKE. ^ts-37
+
+**[01:06]** &gt;&gt; THE WILLINGNESS TO PAY FOR ^ts-38
+
+**[01:07]** QUALITY PAID OFF FOR MUNGER AND ^ts-39
+
+**[01:09]** BUFFETT IN DEALS LIKE THEIR ^ts-40
+
+**[01:12]** PURCHASE OF SEE&#39;S CANDIES AND ^ts-41
+
+**[01:14]** THE DECISION TO BUY A ^ts-42
+
+**[01:15]** SUBSTANTIAL STAKE IN COCA-COLA. ^ts-43
+
+**[01:17]** BEFORE HIS BERKSHIRE DAYS, ^ts-44
+
+**[01:19]** MUNGER OWNED HIS OWN SUCCESSFUL ^ts-45
+
+**[01:21]** INVESTMENT FIRM AND PRACTICED ^ts-46
+
+**[01:22]** LAW. ^ts-47
+
+**[01:23]** IN 1962, HE AND A GROUP OF ^ts-48
+
+**[01:25]** ATTORNEYS FOUNDED MUNGER TOLLES, ^ts-49
+
+**[01:28]** A VERY PROMINENT LAW FIRM. ^ts-50
+
+**[01:31]** MUNGER, LIKE BUFFETT, GREW UP IN ^ts-51
+
+**[01:33]** OMAHA, NEBRASKA, AND AS ^ts-52
+
+**[01:35]** TEENAGERS, THEY BOTH WORKED AT ^ts-53
+
+**[01:37]** BUFFETT&#39;S GRANDFATHER&#39;S GROCERY ^ts-54
+
+**[01:38]** STORE, BUT NOT AT THE SAME TIME, ^ts-55
+
+**[01:40]** AS MUNGER WAS SEVEN YEARS OLDER. ^ts-56
+
+**[01:41]** IT WASN&#39;T UNTIL BUFFETT WAS IN ^ts-57
+
+**[01:44]** HIS LATE 20s AND MUNGER IN HIS ^ts-58
+
+**[01:46]** MID 30s THAT THEY WERE ^ts-59
+
+**[01:48]** INTRODUCED TO EACH OTHER BY ^ts-60
+
+**[01:50]** MUTUAL FRIENDS. ^ts-61
+
+**[01:51]** &gt;&gt; WE HAD DINNER TOGETHER IN ^ts-62
+
+**[01:53]** 1959. ^ts-63
+
+**[01:53]** IN FIVE MINUTES, CHARLIE WAS ^ts-64
+
+**[01:54]** ROLLING ON THE FLOOR LAUGHING AT ^ts-65
+
+**[01:56]** HIS OWN JOKES AND I&#39;D DO THE ^ts-66
+
+**[01:57]** SAME THING. ^ts-67
+
+**[01:58]** &gt;&gt; THEY GAB TO SPEECH HOURS EACH ^ts-68
+
+**[01:59]** WEEK ON THE TELEPHONE, TALKING ^ts-69
+
+**[02:01]** INVESTMENTS, AND BUFFETT URGED ^ts-70
+
+**[02:03]** MUNGER TO TURN IN A CAREER IN ^ts-71
+
+**[02:06]** LAW INTO ONE IN INVESTING. ^ts-72
+
+**[02:08]** &gt;&gt; I TOLD LAW WAS OKAY AS A ^ts-73
+
+**[02:11]** HOBBY, BUT IT WAS A LOUSY ^ts-74
+
+**[02:13]** BUSINESS, SO -- ^ts-75
+
+**[02:13]** &gt;&gt; FORTUNATELY, I LISTENED. ^ts-76
+
+**[02:17]** &gt;&gt; FROM 1962 UNTIL 1975, ^ts-77
+
+**[02:20]** MUNGER&#39;S INVESTMENT PARTNERSHIP ^ts-78
+
+**[02:21]** PRODUCED A 19.8% COMPOUND ANNUAL ^ts-79
+
+**[02:24]** RETURN VERSUS JUST 5% FOR THE ^ts-80
+
+**[02:26]** DOW. ^ts-81
+
+**[02:28]** IT WASN&#39;T UNTIL 1978 THAT MUNGER ^ts-82
+
+**[02:31]** FORMALLY JOINED BERKSHIRE AS ^ts-83
+
+**[02:34]** VICE CHAIRMAN. ^ts-84
+
+**[02:36]** MUNGER WAS A MAJOR INFLUENCE ON ^ts-85
+
+**[02:37]** BUFFETT FROM THE TIME THEY FIRST ^ts-86
+
+**[02:39]** MET, HELPING BERKSHIRE HATHAWAY ^ts-87
+
+**[02:40]** GROW INTO A MILLION BILLION ^ts-88
+
+**[02:44]** DOLLAR CONGLOMERATE. ^ts-89
+
+**[02:48]** MUNGER, HOWEVER, DIDN&#39;T LIMIT ^ts-90
+
+**[02:50]** HIMSELF TO JUST BERKSHIRE. ^ts-91
+
+**[02:51]** HE WAS CHAIRMAN OF WESCO ^ts-92
+
+**[02:54]** FINANCIAL FROM 1984 UNTIL 2011, ^ts-93
+
+**[02:56]** WHEN I WAS TOTALLY ASIMULATED ^ts-94
+
+**[02:58]** INTO BERKSHIRE. ^ts-95
+
+**[03:00]** DURING THOSE YEARS, HE WAS KNOWN ^ts-96
+
+**[03:04]** FOR HIS DEAD PAN HUMOR AND ^ts-97
+
+**[03:06]** STRAIGHT-SHOOTING STYLE. ^ts-98
+
+**[03:07]** AFTER WESCO, MUNGER MOVED THE ^ts-99
+
+**[03:09]** SHOW AND HIS GROWING COLLECTION ^ts-100
+
+**[03:10]** OF FANS TO ANOTHER COMPANY, ^ts-101
+
+**[03:12]** WHERE HE REMAINED CHAIRMAN. ^ts-102
+
+**[03:13]** THE DAILY JOURNAL. ^ts-103
+
+**[03:14]** &gt;&gt; CHARLIE? ^ts-104
+
+**[03:15]** &gt;&gt; YEAH. ^ts-105
+
+**[03:16]** &gt;&gt; ONE OF MY FAVORITE LINES FROM ^ts-106
+
+**[03:17]** YOU IS, YOU WANT TO HIRE THE GUY ^ts-107
+
+**[03:20]** WITH THE IQ OF 130 THAT THINKS ^ts-108
+
+**[03:22]** IT&#39;S 120 AND THE GUY WITH AN IQ ^ts-109
+
+**[03:24]** 150 THAT THINKS IS JUST 170 -- ^ts-110
+
+**[03:28]** &gt;&gt; YOU MUST BEEN THINKING ABOUT ^ts-111
+
+**[03:30]** ELON MUSK. ^ts-112
+
+**[03:32]** &gt;&gt; HE BROUGHT HIS BRILISTERING ^ts-113
+
+**[03:37]** ONE-LINERS TO BERKSHIRE ^ts-114
+
+**[03:38]** HATHAWAY, TOO. ^ts-115
+
+**[03:38]** &gt;&gt; I NEEDED TO COMPETE AGAINST ^ts-116
+
+**[03:41]** IDIOTS, AND LUCKILY, THERE&#39;S A ^ts-117
+
+**[03:41]** LARGE SUPPLY. ^ts-118
+
+**[03:44]** PROFESSIONAL TRADERS, THEY GO ^ts-119
+
+**[03:46]** INTO TRADING CRYPTO-CURRENCIES, ^ts-120
+
+**[03:49]** IT&#39;S -- IT&#39;S JUST DISGUSTING. ^ts-121
+
+**[03:51]** IT&#39;S LIKE SOMEBODY ELSE IS T
+E ^ts-122
+
+**[03:53]** TRADING TURDS, AND YOU DECIDE, I ^ts-123
+
+**[03:56]** CAN&#39;T BE LEFT OUT. ^ts-124
+
+**[03:59]** &gt;&gt; CHARLIE IS BIG ON LOWERS ^ts-125
+
+**[04:01]** EXPECTATIONS. ^ts-126
+
+**[04:01]** &gt;&gt; ABSOLUTELY. ^ts-127
+
+**[04:01]** THAT&#39;S THE WAY I GOT MARRIED. ^ts-128
+
+**[04:07]** MY WIFE LOWERED HER ^ts-129
+
+**[04:08]** EXPECTATIONS. ^ts-130
+
+**[04:11]** &gt;&gt; AND DESPITE A NET WORTH OF ^ts-131
+
+**[04:12]** AROUND $2 BILLION, FOR MUNGER, ^ts-132
+
+**[04:17]** MONEY WASN&#39;T EVERYTHING. ^ts-133
+
+**[04:18]** &gt;&gt; ALL YOU SUCCEED IN DOING IN ^ts-134
+
+**[04:19]** YOUR LIFE IS TO GET EARLY RICH ^ts-135
+
+**[04:24]** FROM HOLDING OF LITTLE BITS OF ^ts-136
+
+**[04:25]** PAPER AND YOU GET BETTER AND ^ts-137
+
+**[04:26]** BETTER AT ONLY THAT FOR ALL YOUR ^ts-138
+
+**[04:28]** LIFE, IT&#39;S A FAILED LIFE. ^ts-139
+
+**[04:30]** LIFE IS MORE THAN BEING SHREWD ^ts-140
+
+**[04:38]** AT PASSING WEALTH ACCUMULATI ^ts-141

@@ -1,0 +1,98 @@
+{
+  "question": "Cera Sanitaryware asset-light branded consumer goods durable moat pricing power ROCE reinvestment runway",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Charlie Munger and Warren Buffett emphasize investing in companies with strong, enduring brands that create a durable competitive advantage, or \"moat\"\u2014especially in asset-light, branded consumer goods businesses. Such companies benefit from pricing power, high returns on capital employed (ROCE), and the ability to reinvest for long-term growth. They cite examples like Coca-Cola, which possesses \"one hell of a brand\" and a moat that enables superior performance over time[[invest-in-strong-brands-with-moats]]. They also favor businesses with sticky products and strong consumer loyalty, as these factors contribute to a durable moat and make it irrational for customers to switch to competitors[[seek-businesses-with-sticky-products-and-wide-moats]][[seek-businesses-with-durable-competitive-advantages]]. Furthermore, they stress the importance of investing in businesses with durable competitive advantages, as these moats allow for long-term prosperity and superior returns[[focus-on-quality-businesses-with-durable-competitive-advantages]][[invest-in-durable-competitive-advantage]]. \n\nWhile innovation and adaptability are important, Munger and Buffett recognize that some moats\u2014such as strong brands or low-cost production\u2014can remain robust for decades, providing defensibility and reinvestment runway[[recognize-limits-of-innovation-as-moat]]. In summary, their wisdom suggests that asset-light branded consumer goods companies with durable moats, pricing power, high ROCE, and reinvestment opportunities are highly attractive investments[[invest-in-strong-brands-with-moats]][[focus-on-quality-businesses-with-durable-competitive-advantages]][[seek-businesses-with-sticky-products-and-wide-moats]].",
+  "sources": [
+    {
+      "slug": "invest-in-strong-brands-with-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6479581594467163,
+      "citation": "[[invest-in-strong-brands-with-moats]]",
+      "source_note": "[[charlie-munger-on-aapl-amzn-ko-khc-wfc-ba-brk-influencers-2019-c-c-m-ep-121]]",
+      "resolves": true
+    },
+    {
+      "slug": "preserve-culture-and-low-markup-for-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6629298329353333,
+      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
+      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
+      "resolves": true
+    },
+    {
+      "slug": "prefer-businesses-resistant-to-change-and-competition",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6841545104980469,
+      "citation": "[[prefer-businesses-resistant-to-change-and-competition]]",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
+      "resolves": true
+    },
+    {
+      "slug": "adaptability-is-key-to-business-survival",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6901025772094727,
+      "citation": "[[adaptability-is-key-to-business-survival]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2015-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-sticky-products-and-wide-moats",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6909595131874084,
+      "citation": "[[seek-businesses-with-sticky-products-and-wide-moats]]",
+      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-on-apple]]",
+      "resolves": true
+    },
+    {
+      "slug": "recognize-limits-of-innovation-as-moat",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[recognize-limits-of-innovation-as-moat]]",
+      "source_note": "[[elon-musk-vs-warren-buffett-bill-gates-charlie-munger-the-complete-saga]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7046712636947632,
+      "citation": "[[invest-in-durable-competitive-advantage]]",
+      "source_note": "[[warren-buffett-the-billionaire-next-door-goes-global]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-quality-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.718690812587738,
+      "citation": "[[focus-on-quality-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[charles-munger-interview-the-power-of-partnership-with-warren-buffett]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-essential-products",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7050409913063049,
+      "citation": "[[invest-in-businesses-with-essential-products]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-businesses-with-durable-competitive-advantages",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.7053420543670654,
+      "citation": "[[seek-businesses-with-durable-competitive-advantages]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    }
+  ]
+}

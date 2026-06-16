@@ -1,0 +1,98 @@
+{
+  "question": "For a specialty chemicals company betting on lithium-ion battery electrolytes, how does Munger's circle-of-competence test apply \u2014 can you reliably predict this technology will win over 10 years, and what makes a chemical supplier's position durable versus easily commoditized?",
+  "mentor": "charlie-munger",
+  "k": 10,
+  "answer": "Munger\u2019s circle-of-competence test requires that you only invest in opportunities you deeply understand and can reliably predict their economics and competitive position over a long period\u2014typically 10 years [[circle-of-competence-and-margin-of-safety]]. If you cannot confidently assess whether lithium-ion battery electrolytes will remain the winning technology or whether the specialty chemicals company will maintain its advantage, you should walk away [[focus-on-knowable-businesses]].\n\nEven dominant businesses with strong moats can lose their advantage due to technological change or competition, making it very difficult to sustain high returns over time. Munger warns, \"It's very, very hard to avoid being commoditized in high-powered competition in the modern world... It shows how hard and dangerous it is to make money in a commoditized business\" [[moats-are-hard-to-maintain]]. For a chemical supplier, durability comes from having intrinsic characteristics that provide a durable competitive advantage\u2014such as proprietary technology, essential products, or superior management\u2014not just from being in a hot sector [[seek-durable-competitive-advantage]].\n\nFavor companies whose products are essential to the future needs of society, as this underpins long-term value and defensibility. Lithium batteries are described as \"totally needed in the future of the world\" [[invest-in-businesses-with-essential-products]]. However, you must still assess whether the supplier\u2019s position is protected from commoditization and whether you can reasonably predict its economics and competitive position 10 years out [[focus-on-knowable-businesses]].\n\nIn summary, apply Munger\u2019s circle-of-competence test by:\n- Investing only if you deeply understand the business and can predict its competitive position over 10 years [[circle-of-competence-and-margin-of-safety]], [[focus-on-knowable-businesses]].\n- Focusing on durable competitive advantages, such as essential products, proprietary technology, or superior management [[seek-durable-competitive-advantage]], [[invest-in-businesses-with-essential-products]], [[superior-management-matters-more-in-complex-businesses]].\n- Recognizing the risk of commoditization and technological change, which can erode even strong moats [[moats-are-hard-to-maintain]].\n\nIf you cannot reliably predict the technology\u2019s dominance or the supplier\u2019s durability, Munger would advise walking away [[circle-of-competence-and-margin-of-safety]].",
+  "sources": [
+    {
+      "slug": "moats-are-hard-to-maintain",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[moats-are-hard-to-maintain]]",
+      "source_note": "[[djco-meeting-2015]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.5809012055397034,
+      "citation": "[[focus-on-durable-competitive-advantage]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2017-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "avoid-macroeconomic-predictions",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[avoid-macroeconomic-predictions]]",
+      "source_note": "[[charlie-munger-how-to-get-through-tough-times-university-of-michigan-2010-c-c-m]]",
+      "resolves": true
+    },
+    {
+      "slug": "invest-in-businesses-with-essential-products",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.599920392036438,
+      "citation": "[[invest-in-businesses-with-essential-products]]",
+      "source_note": "[[charlie-munger-byd-is-a-damn-miracle]]",
+      "resolves": true
+    },
+    {
+      "slug": "prioritize-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6096128821372986,
+      "citation": "[[prioritize-durable-competitive-advantage]]",
+      "source_note": "[[charlie-munger-why-picking-great-stocks-requires-more-than-formulas]]",
+      "resolves": true
+    },
+    {
+      "slug": "focus-on-knowable-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[focus-on-knowable-businesses]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2000-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "circle-of-competence-and-margin-of-safety",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": null,
+      "citation": "[[circle-of-competence-and-margin-of-safety]]",
+      "source_note": "[[charlie-munger-99-years-of-investing-wisdom-in-60-minutes]]",
+      "resolves": true
+    },
+    {
+      "slug": "moats-drive-long-term-business-value",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.628754734992981,
+      "citation": "[[moats-drive-long-term-business-value]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2011-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.632032573223114,
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "resolves": true
+    },
+    {
+      "slug": "seek-durable-competitive-advantage",
+      "anchor": null,
+      "mentor": "charlie-munger",
+      "score": 0.6369951963424683,
+      "citation": "[[seek-durable-competitive-advantage]]",
+      "source_note": "[[buffett-munger-value-investing-and-four-filters-innovation]]",
+      "resolves": true
+    }
+  ]
+}
