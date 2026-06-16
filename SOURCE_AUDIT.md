@@ -105,3 +105,36 @@
 ## 7. Data-quality flags
 - The writer-count uses `reconciliation_148.json`'s `writers` field. For **BLUEJET–Sajal, AARTIDRUGS–Sajal, SYNGENE–Neel, INTELLECT–Sajal** the specific article was NOT found in that writer's captured archive → likely fuzzy-match over-attribution; true convergence may be one lower for those. All other counts confirmed in both the raw field AND captured source.
 - `reconciliation_148.json` carried 3 alias dups (UNICOMMERCE→UNIECOM, PRAJIND-DUP, KRONOX-DUP) — resolved 2026-06-16.
+
+---
+
+## 8. Enumeration sweep (2026-06-16) — the unscraped-archive gap CLOSED
+
+**567 posts scanned** across 11 archive-slices (Sajal Kapoor ×3 = 416 posts, Karan, both Tambades, 91capital, zennivesh, theloggicalinvestor, neelchhabra-older, value2wealth). **Paywall-honest: 268 dropped (stock not determinable from free preview) + 28 unresolvable — zero tickers guessed.** Sajal drove ~236 drops (~75% paid feed); 91capital deliberately anonymizes its picks (19 dropped). Full record: `extracted/research/enumeration/_CONSOLIDATED.md` + per-writer JSONs.
+
+**KEY FINDING:** IGI & CAMS — Dhiraj's only two FOREVER holds — are **both Vaibhav Tambade picks.** The mentor signal found both lifetime holds; TINNA shows **both Tambade brothers** converging. The Tambade reading-list is the best FOREVER-finder.
+
+**19 NEW candidates** (not on the 124, not in reconciliation) — folded into the FOREVER pool:
+
+| Ticker | Company | Writer(s) | Conv | FOREVER-likelihood |
+|---|---|---|:--:|---|
+| **CMSINFO** | CMS Info Systems | theloggicalinvestor + zennivesh | **2** | 🏰 platform/franchise (PPFAS accumulating) |
+| **HCG** | HealthCare Global | Sajal (SIP hold) + theloggicalinvestor | **2** | 🏰 oncology hospital franchise (KKR-backed) |
+| INDGN | Indegene | theloggicalinvestor | 1 | 🏰 pharma-commercialization platform |
+| TATATECH | Tata Technologies | Sajal | 1 | 🏰 ER&D software franchise |
+| AXISCADES | AXISCADES Tech | Sajal | 1 | 🏰 aerospace/defence embedded SW |
+| AEROFLEX | Aeroflex Industries | theloggicalinvestor | 1 | 🏰 flow-systems → AI data-centre |
+| DYNAMATECH | Dynamatic Tech | theloggicalinvestor | 1 | 🏰 aerospace/auto engineering |
+| CGRAPHICS | Creative Graphics | 91capital | 1 | 🏰 pharma packaging specialty |
+| GLENMARK | Glenmark Pharma | Sajal | 1 | 🏰 novel-asset out-licensing |
+| EMMBI | Emmbi Industries | Sajal | 1 | 🏰 specialty packaging (micro) |
+| BAJAJCON | Bajaj Consumer Care | Sajal | 1 | 🏰 consumer-brand (hair oil) |
+| ETERNAL | Eternal (Zomato) | neelchhabra | 1 | ⚠️ platform, unproven economics → P2/too-hard |
+| MEESHO | Meesho | neelchhabra | 1 | ⚠️ platform, unproven → P2/too-hard |
+| ARMANFIN | Arman Financial | theloggicalinvestor | 1 | 🅿️ NBFC (vault-discouraged) |
+| FINOPB | Fino Payments Bank | zennivesh | 1 | 🅿️ bank |
+| BALRAMCHIN | Balrampur Chini | Vaibhav Tambade | 1 | 🅿️ sugar/ethanol cyclical |
+| OLAELEC | Ola Electric | theloggicalinvestor | 1 | 🅿️ EV turnaround |
+| BLACKBUCK | Zinka Logistics | theloggicalinvestor | 1 | 🅿️ platform, unprofitable |
+
+(VENUSREM also surfaced from 91capital but is already graded AVOID — excluded.) **Top new FOREVER leads: CMSINFO, HCG** (2-writer), then the moat-shaped single-writer names. These join P1/P2 of the badged FOREVER pool (alongside KFINTECH, CDSL, TRENT, etc.).

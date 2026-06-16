@@ -54,6 +54,8 @@ A personal equity-investing operating system for Dhiraj: find — through strict
 3. **Parked (dedicated session):** D5/D7 brain wisdom-breadth ingestion + D6 embedding upgrade.
 4. **User actions:** activate alerts `launchctl load -w ~/Library/LaunchAgents/com.invest.price-alerts.plist`; confirm where the now-empty US_STOCK sleeve (~₹1.05L) went; decide held-FoF cleanup (stop-add/exit PGIM EM/Global, Kotak, Edelweiss US-Tech + China).
 
+**🎯 FOREVER hunt (the core mission) — search space now FULLY ENUMERATED (2026-06-16):** all writer archives scraped (567 posts, paywall-honest, 268 honest drops). Clean unreviewed FOREVER pool = ~18 held moat-shaped P1 (**KFINTECH = CAMS-twin, run FIRST**, then TRENT, DABUR, GILLETTE, HAVELLS, ASTRAL, LALPATHLAB, METROPOLIS, VIJAYA, ZYDUSLIFE…) + **CDSL** + the new enumeration finds (**CMSINFO, HCG** [2-writer], INDGN, TATATECH, AXISCADES, GLENMARK, EMMBI, BAJAJCON…). KEY: **IGI & CAMS (your only FOREVERs) are both Vaibhav Tambade picks** — his reading-list is the best FOREVER-finder. Run P1 one-at-a-time via stock-onboarding-pipeline (vault = binding CIO). Full pool: `BACKLOG.md` + `SOURCE_AUDIT.md` §8.
+
 **Monitoring:** watch the only IRR-beaters for a dip — PFC (buy<₹362), RECLTD (<₹300), NEWGEN (<₹400); and the FOREVER-in-waiting trio HUL/TITAN/NESTLE for a 30–70% correction. Verify NESTLEIND live price (col G) — was blank at grading.
 
 ## Historical Context (compacted)
