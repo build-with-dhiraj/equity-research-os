@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# DEPRECATED: over-counts top-hub-share; use the canonical obsidian-graph-audit CLI for graph health.
 """
 24_graph_metrics.py — Read-only Obsidian graph-health auditor.
 

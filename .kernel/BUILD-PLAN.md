@@ -49,7 +49,7 @@ Items: **A3**
 - Gate: onboarded count == live-124 cross-ref; spot-check 5 names; remaining set internally consistent.
 - Commit: `build(phase 2): regenerate reconciliation_148 vs live 124 (A3)`
 
-## [ ] Phase 3 — Brain cheap fixes · AI Engineer · **Sonnet** → review: Code Reviewer **Sonnet**
+## [x] Phase 3 — Brain cheap fixes · AI Engineer · **Sonnet** → review: Code Reviewer **Sonnet**
 Items (edit order): **D1, D8, D9, D3, D4, D2**
 - D1: append `launchctl kickstart -k gui/$(id -u)/com.invest.brain-server` to the end of `26_build_lancedb_index.py` (after table create).
 - D8: grep callers; delete `mint_synthesis{,2,3}.py`, `_whisper_once.py`; confirm-then-delete `xsource_provenance.py`/`synthesis_depth.py`/`gapclose_provenance.py`; add 30-day `_backups/` prune note.
