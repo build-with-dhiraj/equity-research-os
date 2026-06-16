@@ -1,0 +1,855 @@
+{
+  "spreadsheetId": "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY",
+  "tab": "🎯 Action Dashboard",
+  "gid": 1722681272,
+  "range": "B4:F172",
+  "timestamp": "20260617T044718",
+  "note": "col B ticker + col F (My avg ₹) snapshot before F-only edit",
+  "rows": [
+    {
+      "row": 4,
+      "B_ticker": "INDIAMART",
+      "F_myavg": ""
+    },
+    {
+      "row": 5,
+      "B_ticker": "3MINDIA",
+      "F_myavg": ""
+    },
+    {
+      "row": 6,
+      "B_ticker": "HINDUNILVR",
+      "F_myavg": ""
+    },
+    {
+      "row": 7,
+      "B_ticker": "TITAN",
+      "F_myavg": "₹3,700"
+    },
+    {
+      "row": 8,
+      "B_ticker": "NESTLEIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 9,
+      "B_ticker": "GILLETTE",
+      "F_myavg": ""
+    },
+    {
+      "row": 10,
+      "B_ticker": "TRENT",
+      "F_myavg": ""
+    },
+    {
+      "row": 11,
+      "B_ticker": "UNIECOM",
+      "F_myavg": ""
+    },
+    {
+      "row": 12,
+      "B_ticker": "DAMCAPITAL",
+      "F_myavg": ""
+    },
+    {
+      "row": 13,
+      "B_ticker": "PFC",
+      "F_myavg": ""
+    },
+    {
+      "row": 14,
+      "B_ticker": "RECLTD",
+      "F_myavg": ""
+    },
+    {
+      "row": 15,
+      "B_ticker": "NEWGEN",
+      "F_myavg": ""
+    },
+    {
+      "row": 16,
+      "B_ticker": "PTC",
+      "F_myavg": "₹189"
+    },
+    {
+      "row": 17,
+      "B_ticker": "BHARTIARTL",
+      "F_myavg": ""
+    },
+    {
+      "row": 18,
+      "B_ticker": "WABAG",
+      "F_myavg": "₹1,468"
+    },
+    {
+      "row": 19,
+      "B_ticker": "NAUKRI",
+      "F_myavg": ""
+    },
+    {
+      "row": 20,
+      "B_ticker": "HDFCLIFE",
+      "F_myavg": ""
+    },
+    {
+      "row": 21,
+      "B_ticker": "APLAPOLLO",
+      "F_myavg": ""
+    },
+    {
+      "row": 22,
+      "B_ticker": "GALAXYSURF",
+      "F_myavg": ""
+    },
+    {
+      "row": 23,
+      "B_ticker": "ZYDUSLIFE",
+      "F_myavg": ""
+    },
+    {
+      "row": 24,
+      "B_ticker": "KAJARIACER",
+      "F_myavg": ""
+    },
+    {
+      "row": 25,
+      "B_ticker": "LUPIN",
+      "F_myavg": ""
+    },
+    {
+      "row": 26,
+      "B_ticker": "SKFINDIA",
+      "F_myavg": ""
+    },
+    {
+      "row": 27,
+      "B_ticker": "SRF",
+      "F_myavg": ""
+    },
+    {
+      "row": 28,
+      "B_ticker": "CASTROLIND",
+      "F_myavg": "₹211"
+    },
+    {
+      "row": 29,
+      "B_ticker": "ITC",
+      "F_myavg": "₹417"
+    },
+    {
+      "row": 30,
+      "B_ticker": "AJAX",
+      "F_myavg": ""
+    },
+    {
+      "row": 31,
+      "B_ticker": "KRONOX",
+      "F_myavg": ""
+    },
+    {
+      "row": 32,
+      "B_ticker": "ASTERDM",
+      "F_myavg": ""
+    },
+    {
+      "row": 33,
+      "B_ticker": "DABUR",
+      "F_myavg": ""
+    },
+    {
+      "row": 34,
+      "B_ticker": "SUNPHARMA",
+      "F_myavg": ""
+    },
+    {
+      "row": 35,
+      "B_ticker": "BIKAJI",
+      "F_myavg": "₹710"
+    },
+    {
+      "row": 36,
+      "B_ticker": "KFINTECH",
+      "F_myavg": ""
+    },
+    {
+      "row": 37,
+      "B_ticker": "SUNDARMFIN",
+      "F_myavg": ""
+    },
+    {
+      "row": 38,
+      "B_ticker": "PERSISTENT",
+      "F_myavg": ""
+    },
+    {
+      "row": 39,
+      "B_ticker": "CDSL",
+      "F_myavg": ""
+    },
+    {
+      "row": 40,
+      "B_ticker": "LALPATHLAB",
+      "F_myavg": ""
+    },
+    {
+      "row": 41,
+      "B_ticker": "MARICO",
+      "F_myavg": "₹729"
+    },
+    {
+      "row": 42,
+      "B_ticker": "IKS",
+      "F_myavg": "₹1,606"
+    },
+    {
+      "row": 43,
+      "B_ticker": "CERA",
+      "F_myavg": ""
+    },
+    {
+      "row": 44,
+      "B_ticker": "GRINDWELL",
+      "F_myavg": ""
+    },
+    {
+      "row": 45,
+      "B_ticker": "DODLA",
+      "F_myavg": ""
+    },
+    {
+      "row": 46,
+      "B_ticker": "DATAPATTNS",
+      "F_myavg": ""
+    },
+    {
+      "row": 47,
+      "B_ticker": "PAGEIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 48,
+      "B_ticker": "SUPREMEIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 49,
+      "B_ticker": "VOLTAMP",
+      "F_myavg": ""
+    },
+    {
+      "row": 50,
+      "B_ticker": "ASIANPAINT",
+      "F_myavg": ""
+    },
+    {
+      "row": 51,
+      "B_ticker": "MARKSANS",
+      "F_myavg": ""
+    },
+    {
+      "row": 52,
+      "B_ticker": "ANTHEM",
+      "F_myavg": ""
+    },
+    {
+      "row": 53,
+      "B_ticker": "TATAELXSI",
+      "F_myavg": ""
+    },
+    {
+      "row": 54,
+      "B_ticker": "BOSCHLTD",
+      "F_myavg": ""
+    },
+    {
+      "row": 55,
+      "B_ticker": "SUNDRMFAST",
+      "F_myavg": ""
+    },
+    {
+      "row": 56,
+      "B_ticker": "ASTRAMICRO",
+      "F_myavg": ""
+    },
+    {
+      "row": 57,
+      "B_ticker": "MSTC",
+      "F_myavg": "₹569"
+    },
+    {
+      "row": 58,
+      "B_ticker": "BLUEJET",
+      "F_myavg": ""
+    },
+    {
+      "row": 59,
+      "B_ticker": "PIDILITIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 60,
+      "B_ticker": "LAURUSLABS",
+      "F_myavg": "₹773"
+    },
+    {
+      "row": 61,
+      "B_ticker": "GODFRYPHLP",
+      "F_myavg": ""
+    },
+    {
+      "row": 62,
+      "B_ticker": "SOLARINDS",
+      "F_myavg": ""
+    },
+    {
+      "row": 63,
+      "B_ticker": "CARBORUNIV",
+      "F_myavg": ""
+    },
+    {
+      "row": 64,
+      "B_ticker": "NEULANDLAB",
+      "F_myavg": ""
+    },
+    {
+      "row": 65,
+      "B_ticker": "VIJAYA",
+      "F_myavg": ""
+    },
+    {
+      "row": 66,
+      "B_ticker": "GODREJCP",
+      "F_myavg": ""
+    },
+    {
+      "row": 67,
+      "B_ticker": "METROPOLIS",
+      "F_myavg": ""
+    },
+    {
+      "row": 68,
+      "B_ticker": "HONAUT",
+      "F_myavg": ""
+    },
+    {
+      "row": 69,
+      "B_ticker": "CONCORDBIO",
+      "F_myavg": ""
+    },
+    {
+      "row": 70,
+      "B_ticker": "KIRLOSENG",
+      "F_myavg": ""
+    },
+    {
+      "row": 71,
+      "B_ticker": "HSCL",
+      "F_myavg": ""
+    },
+    {
+      "row": 72,
+      "B_ticker": "SCHNEIDER",
+      "F_myavg": ""
+    },
+    {
+      "row": 73,
+      "B_ticker": "ASTRAL",
+      "F_myavg": ""
+    },
+    {
+      "row": 74,
+      "B_ticker": "CAMS",
+      "F_myavg": ""
+    },
+    {
+      "row": 75,
+      "B_ticker": "IGI",
+      "F_myavg": "₹363"
+    },
+    {
+      "row": 76,
+      "B_ticker": "LINDEINDIA",
+      "F_myavg": ""
+    },
+    {
+      "row": 77,
+      "B_ticker": "STARHEALTH",
+      "F_myavg": ""
+    },
+    {
+      "row": 78,
+      "B_ticker": "HERITGFOOD",
+      "F_myavg": ""
+    },
+    {
+      "row": 79,
+      "B_ticker": "RADIANTCMS",
+      "F_myavg": "₹39"
+    },
+    {
+      "row": 80,
+      "B_ticker": "TVSSCS",
+      "F_myavg": ""
+    },
+    {
+      "row": 81,
+      "B_ticker": "ENTERO",
+      "F_myavg": ""
+    },
+    {
+      "row": 82,
+      "B_ticker": "RAIN",
+      "F_myavg": "₹822"
+    },
+    {
+      "row": 83,
+      "B_ticker": "STYRENIX",
+      "F_myavg": ""
+    },
+    {
+      "row": 84,
+      "B_ticker": "TARSONS",
+      "F_myavg": ""
+    },
+    {
+      "row": 85,
+      "B_ticker": "SAGILITY",
+      "F_myavg": ""
+    },
+    {
+      "row": 86,
+      "B_ticker": "BSOFT",
+      "F_myavg": ""
+    },
+    {
+      "row": 87,
+      "B_ticker": "ECOS",
+      "F_myavg": "₹126"
+    },
+    {
+      "row": 88,
+      "B_ticker": "RPGLIFE",
+      "F_myavg": ""
+    },
+    {
+      "row": 89,
+      "B_ticker": "COHANCE",
+      "F_myavg": ""
+    },
+    {
+      "row": 90,
+      "B_ticker": "AARTIDRUGS",
+      "F_myavg": ""
+    },
+    {
+      "row": 91,
+      "B_ticker": "EDELWEISS",
+      "F_myavg": ""
+    },
+    {
+      "row": 92,
+      "B_ticker": "IRIS",
+      "F_myavg": ""
+    },
+    {
+      "row": 93,
+      "B_ticker": "SAMMAANCAP",
+      "F_myavg": ""
+    },
+    {
+      "row": 94,
+      "B_ticker": "ALIVUS",
+      "F_myavg": ""
+    },
+    {
+      "row": 95,
+      "B_ticker": "EMMBI",
+      "F_myavg": ""
+    },
+    {
+      "row": 96,
+      "B_ticker": "CGRAPHICS",
+      "F_myavg": ""
+    },
+    {
+      "row": 97,
+      "B_ticker": "NOCIL",
+      "F_myavg": ""
+    },
+    {
+      "row": 98,
+      "B_ticker": "MEDIASSIST",
+      "F_myavg": ""
+    },
+    {
+      "row": 99,
+      "B_ticker": "CMSINFO",
+      "F_myavg": ""
+    },
+    {
+      "row": 100,
+      "B_ticker": "GENUSPOWER",
+      "F_myavg": "₹370"
+    },
+    {
+      "row": 101,
+      "B_ticker": "PARAGMILK",
+      "F_myavg": ""
+    },
+    {
+      "row": 102,
+      "B_ticker": "NORTHARC",
+      "F_myavg": "₹292"
+    },
+    {
+      "row": 103,
+      "B_ticker": "SHILCHAR",
+      "F_myavg": ""
+    },
+    {
+      "row": 104,
+      "B_ticker": "ADVENZYMES",
+      "F_myavg": ""
+    },
+    {
+      "row": 105,
+      "B_ticker": "ROLEXRINGS",
+      "F_myavg": ""
+    },
+    {
+      "row": 106,
+      "B_ticker": "PRAJIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 107,
+      "B_ticker": "SANSERA",
+      "F_myavg": ""
+    },
+    {
+      "row": 108,
+      "B_ticker": "INDGN",
+      "F_myavg": ""
+    },
+    {
+      "row": 109,
+      "B_ticker": "WAAREERTL",
+      "F_myavg": "₹920"
+    },
+    {
+      "row": 110,
+      "B_ticker": "ALTIUS",
+      "F_myavg": ""
+    },
+    {
+      "row": 111,
+      "B_ticker": "UNIPARTS",
+      "F_myavg": ""
+    },
+    {
+      "row": 112,
+      "B_ticker": "AKUMS",
+      "F_myavg": ""
+    },
+    {
+      "row": 113,
+      "B_ticker": "SAILIFE",
+      "F_myavg": ""
+    },
+    {
+      "row": 114,
+      "B_ticker": "V2RETAIL",
+      "F_myavg": ""
+    },
+    {
+      "row": 115,
+      "B_ticker": "DIVISLAB",
+      "F_myavg": ""
+    },
+    {
+      "row": 116,
+      "B_ticker": "HCG",
+      "F_myavg": ""
+    },
+    {
+      "row": 117,
+      "B_ticker": "IRCTC",
+      "F_myavg": ""
+    },
+    {
+      "row": 118,
+      "B_ticker": "ONESOURCE",
+      "F_myavg": ""
+    },
+    {
+      "row": 119,
+      "B_ticker": "RELAXO",
+      "F_myavg": ""
+    },
+    {
+      "row": 120,
+      "B_ticker": "UJJIVANSFB",
+      "F_myavg": "₹49"
+    },
+    {
+      "row": 121,
+      "B_ticker": "IEX",
+      "F_myavg": ""
+    },
+    {
+      "row": 122,
+      "B_ticker": "BIOCON",
+      "F_myavg": ""
+    },
+    {
+      "row": 123,
+      "B_ticker": "IOC",
+      "F_myavg": ""
+    },
+    {
+      "row": 124,
+      "B_ticker": "JUBLINGREA",
+      "F_myavg": ""
+    },
+    {
+      "row": 125,
+      "B_ticker": "SHARDA",
+      "F_myavg": "₹880"
+    },
+    {
+      "row": 126,
+      "B_ticker": "POLYMED",
+      "F_myavg": ""
+    },
+    {
+      "row": 127,
+      "B_ticker": "TARIL",
+      "F_myavg": ""
+    },
+    {
+      "row": 128,
+      "B_ticker": "GRWRHITECH",
+      "F_myavg": ""
+    },
+    {
+      "row": 129,
+      "B_ticker": "AZAD",
+      "F_myavg": ""
+    },
+    {
+      "row": 130,
+      "B_ticker": "KRBL",
+      "F_myavg": ""
+    },
+    {
+      "row": 131,
+      "B_ticker": "SONACOMS",
+      "F_myavg": ""
+    },
+    {
+      "row": 132,
+      "B_ticker": "KRN",
+      "F_myavg": ""
+    },
+    {
+      "row": 133,
+      "B_ticker": "SENORES",
+      "F_myavg": ""
+    },
+    {
+      "row": 134,
+      "B_ticker": "RITES",
+      "F_myavg": ""
+    },
+    {
+      "row": 135,
+      "B_ticker": "WENDT",
+      "F_myavg": ""
+    },
+    {
+      "row": 136,
+      "B_ticker": "PGIL",
+      "F_myavg": ""
+    },
+    {
+      "row": 137,
+      "B_ticker": "GLAND",
+      "F_myavg": ""
+    },
+    {
+      "row": 138,
+      "B_ticker": "GRAVITA",
+      "F_myavg": ""
+    },
+    {
+      "row": 139,
+      "B_ticker": "BSE",
+      "F_myavg": ""
+    },
+    {
+      "row": 140,
+      "B_ticker": "BHAGYANGR",
+      "F_myavg": ""
+    },
+    {
+      "row": 141,
+      "B_ticker": "INTELLECT",
+      "F_myavg": ""
+    },
+    {
+      "row": 142,
+      "B_ticker": "AETHER",
+      "F_myavg": ""
+    },
+    {
+      "row": 143,
+      "B_ticker": "E2E",
+      "F_myavg": ""
+    },
+    {
+      "row": 144,
+      "B_ticker": "INOXINDIA",
+      "F_myavg": ""
+    },
+    {
+      "row": 145,
+      "B_ticker": "APOLLOHOSP",
+      "F_myavg": ""
+    },
+    {
+      "row": 146,
+      "B_ticker": "TINNA",
+      "F_myavg": ""
+    },
+    {
+      "row": 147,
+      "B_ticker": "HAVELLS",
+      "F_myavg": ""
+    },
+    {
+      "row": 148,
+      "B_ticker": "SYNGENE",
+      "F_myavg": ""
+    },
+    {
+      "row": 149,
+      "B_ticker": "ATLANTAELE",
+      "F_myavg": "₹479"
+    },
+    {
+      "row": 150,
+      "B_ticker": "MAHLOG",
+      "F_myavg": ""
+    },
+    {
+      "row": 151,
+      "B_ticker": "NAVINFLUOR",
+      "F_myavg": ""
+    },
+    {
+      "row": 152,
+      "B_ticker": "TATATECH",
+      "F_myavg": ""
+    },
+    {
+      "row": 153,
+      "B_ticker": "TATACONSUM",
+      "F_myavg": ""
+    },
+    {
+      "row": 154,
+      "B_ticker": "MTARTECH",
+      "F_myavg": ""
+    },
+    {
+      "row": 155,
+      "B_ticker": "QPOWER",
+      "F_myavg": ""
+    },
+    {
+      "row": 156,
+      "B_ticker": "GANECOS",
+      "F_myavg": ""
+    },
+    {
+      "row": 157,
+      "B_ticker": "FLUOROCHEM",
+      "F_myavg": ""
+    },
+    {
+      "row": 158,
+      "B_ticker": "PRIVISCL",
+      "F_myavg": ""
+    },
+    {
+      "row": 159,
+      "B_ticker": "UNIMECH",
+      "F_myavg": ""
+    },
+    {
+      "row": 160,
+      "B_ticker": "NEOGEN",
+      "F_myavg": ""
+    },
+    {
+      "row": 161,
+      "B_ticker": "DEEDEV",
+      "F_myavg": ""
+    },
+    {
+      "row": 162,
+      "B_ticker": "AEROFLEX",
+      "F_myavg": ""
+    },
+    {
+      "row": 163,
+      "B_ticker": "SHAILY",
+      "F_myavg": ""
+    },
+    {
+      "row": 164,
+      "B_ticker": "PARAS",
+      "F_myavg": ""
+    },
+    {
+      "row": 165,
+      "B_ticker": "MACPOWER",
+      "F_myavg": ""
+    },
+    {
+      "row": 166,
+      "B_ticker": "WAKEFIT",
+      "F_myavg": ""
+    },
+    {
+      "row": 167,
+      "B_ticker": "ANANTRAJ",
+      "F_myavg": ""
+    },
+    {
+      "row": 168,
+      "B_ticker": "JTLIND",
+      "F_myavg": ""
+    },
+    {
+      "row": 169,
+      "B_ticker": "POCL",
+      "F_myavg": ""
+    },
+    {
+      "row": 170,
+      "B_ticker": "HINDCOPPER",
+      "F_myavg": ""
+    },
+    {
+      "row": 171,
+      "B_ticker": "EXICOM",
+      "F_myavg": ""
+    },
+    {
+      "row": 172,
+      "B_ticker": "JAINRESL",
+      "F_myavg": ""
+    }
+  ]
+}
