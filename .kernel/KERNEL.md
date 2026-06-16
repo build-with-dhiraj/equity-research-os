@@ -1,5 +1,5 @@
 # Project Kernel — Paise se Paisa (Dhiraj's Investing OS)
-Last-Updated: 2026-06-16T07:36:58+0530
+Last-Updated: 2026-06-16T23:55:00+0530
 Kernel-Version: 1
 
 ## North Star
@@ -16,6 +16,7 @@ A personal equity-investing operating system for Dhiraj: find — through strict
 - [2026-06-12] **Penny stocks are NEVER removed from the deep-dive waitlist** — the machine (moat/FCF/MoS gates) filters them; inclusion costs nothing.
 - [2026-06-16] **The Action Dashboard layout is LOCKED / canonical** — the sheet is perfect as-is; NEVER restructure, restyle, or re-order it from your own analysis. The live sheet is the source of truth: when memory or tooling disagrees with it, fix the memory/tool, not the sheet. The dashboard-tooling backlog (BACKLOG §E) applies ONLY to safely adding FUTURE stocks, never to changing the current 124-row layout. See [[feedback-sheet-is-locked]].
 - [2026-06-16] **Global / passive-base strategy** — INR-accessible (no-dollar-conversion) funds FIRST; the automatable anchor is a domestic **Nifty-500 index SIP** (uncapped, equity-taxed 12.5% LTCG), paired with manual lumpsum drips into the cheapest global wrapper (MO Developed-ex-US, 0.04% TER). US-direct via dollar/LRS is DEFERRED to Phase 2 (only after exhausting the no-conversion route). Lives in the `🌍 Global & Passive Base` tab. The passive base stays SMALL (must not crowd the conviction book); held global FoFs are mostly expensive/redundant → stop-add.
+- [2026-06-16] **Dashboard C/J/K auto-color via native conditional formatting** — K & C (Company/Upside): GREEN when upside (H−G)/G > 50% OR Verdict∈{FOREVER,COMPOUND}, YELLOW at 30–50%; J (To buy): YELLOW when (E−G)/G ≥ −20% (in buy-zone); AVOID/TOO_HARD never colored; IFERROR-guarded; col F excluded. NEVER hand-paint C/J/K again — colors recompute from E/G/H. The "Green"/"Yellow" saved filter views are now VALUE-based CUSTOM_FORMULA filters. Spec: `dashboards/conditional-format-rules.md`.
 
 ## Open Questions
 - Is there a single strictly-lifelong **FOREVER hold beyond IGI & CAMS**? — blocking: the project's core goal. Across ~104 machine-reviewed writer names + watchlist Batch 1, ZERO new FOREVER/COMPOUND cleared. HUL/TITAN/NESTLE are the "FOREVER-in-waiting" trio (cv4, blocked on price only).
@@ -30,12 +31,13 @@ A personal equity-investing operating system for Dhiraj: find — through strict
 - Memory files: `/Users/pw/.claude/projects/-Users-pw-invest/memory/` (consolidated 2026-06-16). Index = MEMORY.md.
 - Skill `stock-onboarding-pipeline` (~/.claude/skills/) — the v2 machinery, encoded.
 - Research captures: `extracted/research/` (grades, reconciliation_148 [52/96], global_mf_sleeve_spec.md, source_captures), dossiers in `vault/research/dossiers/`.
+- `/Users/pw/invest/dashboards/conditional-format-rules.md` — canonical record of the dashboard auto-coloring rules (C/J/K conditional-format thresholds, CF rule indices, value-based filter views). As-of 2026-06-16, commit `72e0fc5`; backup `extracted/dengine/backup_condformat_20260616_2345/`.
 - `/Users/pw/invest/SOURCE_AUDIT.md` — verified provenance of every stock source (who suggested what · in-sheet / reviewed-AVOID / not-reviewed) + the multi-writer convergence table (max 3: BLUEJET, IEX). As-of 2026-06-16; refresh after onboarding. Built by 2 gatherers + an independent verifier (caught 5 count errors).
 
 ## Threats & Landmines
 - **Git is LIVE (2026-06-16)** — `/Users/pw/invest` + the `~/.cursor/mcp-servers/google-drive` MCP are version-controlled; secrets gitignored. Commit per change; the build trail is in `.kernel/BUILD-PLAN.md`. (Memory edits under `~/.claude` are outside the repo — tracked by the BUILD-PLAN instead.)
 - **The sheet is LOCKED / canonical** — the user considers the dashboard perfect as-is. Do NOT restructure, restyle, or re-order it from your own analysis; memory and tooling bend to the sheet, never the reverse (Locked Decision 2026-06-16 + `feedback-sheet-is-locked`). §E tooling fixes are future-add-only. (The new 🌍 tab was added without touching the Action Dashboard — keep that discipline.)
-- **Sheet cols E/F/G/H must be NUMBERS** — a row-delete once flattened them to text and killed the GOOGLEFINANCE/Status/sparkline engine.
+- **Sheet cols E/F/G/H must be NUMBERS** — a row-delete once flattened them to text and killed the GOOGLEFINANCE/Status/sparkline engine. **Cols C/J/K are now conditional-format-driven (2026-06-16)** — do NOT manually paint them; their GREEN/YELLOW colors recompute from E/G/H via 5 CUSTOM_FORMULA rules (CF idx 9–13). Manual fills will be overwritten/inconsistent.
 - **Reindex drops+recreates the LanceDB table** → `26_build_lancedb_index.py` now AUTO-reloads the daemon at the end (D1). If you reindex by other means, still `launchctl kickstart -k gui/$(id -u)/com.invest.brain-server`.
 - **Sheet helper scripts** (`~/.cursor/mcp-servers/google-drive`) — E1/E2 fixed 2026-06-16 (hyperlinks preserved, ranges widened, shared `lib/dashboard-format.js`, unit-tested). Their next real run is against the LOCKED sheet — verify on a copy if heavily changed; prefer the `multi_insert_*.js` trio for inserts.
 - **Never fabricate financial numbers** — record only what the source states; use free preview + comments for paywalled posts.
