@@ -194,6 +194,27 @@
       "source_origin": "Aswath Damodaran, DCF/valuation core materials (NYU Stern, free): DCF notes + Growth & Terminal Value + Ten DCF Myths",
       "tos_status": "free academic PDFs on pages.stern.nyu.edu (Damodaran publishes all materials free for educational use). Text PDFs -> pdftotext (no Apify). Web-verified live 2026-06-17 (267,590 + 38,451 + 50,018 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
       "lens_note": "Distill reusable METHOD atomics — the DCF discipline that FIXES the 'five-year DCF truncates long-runway compounders' hole: two/three-stage DCF, how to set and EXTEND the length of the explicit high-growth window for durable compounders, fade/convergence of growth and ROIC toward stable state, reinvestment-driven growth (g = reinvestment rate x ROIC/ROE), terminal-value discipline (stable growth g cannot exceed the risk-free rate; the terminal-value trap that the TV dominates the answer), and sanity-checks (reverse-DCF / implied-growth back-out). Mechanical procedures runnable on any company, NOT opinions or price targets."
+    },
+    "thorndike-outsiders": {
+      "author_slug": "thorndike-outsiders",
+      "display_name": "William Thorndike — The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success",
+      "layer": "academic-canon",
+      "analyst_role": "capital-allocation",
+      "canon_weight": 0.65,
+      "capture": "youtube",
+      "youtube_video_ids": ["D6h5bvxnBKk"],
+      "youtube_titles": {
+        "D6h5bvxnBKk": "The Outsiders | William Thorndike | Talks at Google (2015) — the 8-CEO capital allocation framework: per-share value, buybacks-when-cheap, centralized capital + decentralized ops, cash flow over earnings"
+      },
+      "web_urls": [
+        "https://quartr.com/insights/business-philosophy/unconventional-ceos-william-thorndike-s-book-the-outsiders"
+      ],
+      "web_titles": {
+        "https://quartr.com/insights/business-philosophy/unconventional-ceos-william-thorndike-s-book-the-outsiders": "Unconventional CEOs: William Thorndike's book 'The Outsiders' — Quartr Insights (free, framework summary of 8 outsider-CEO capital allocation traits)"
+      },
+      "source_origin": "William Thorndike, 'The Outsiders' — Talks at Google (YouTube, free, 2015, video ID D6h5bvxnBKk) + Quartr Insights free framework article. Web-verified live 2026-06-17. YouTube: free public video (captioned). Quartr: free public article (no paywall).",
+      "tos_status": "YouTube public video (Talks at Google official channel, free, captioned, no paywall). Quartr public article (no login/paywall). Fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
+      "lens_note": "Distill the THORNDIKE CAPITAL-ALLOCATION METHOD atomics — the framework that is NOT already in the binding Buffett/Munger vault: (1) per-share value as the single CEO scoreboard metric (not EPS growth, not revenue, not organizational size — VALUE PER SHARE); (2) the five-instrument capital-allocation toolkit (reinvest in operations, acquire, pay dividends, repay debt, buy back shares) and the discipline of ranking them by relative return — buybacks when below intrinsic value, acquisitions when cheap, never dividends as default; (3) the centralized-capital + decentralized-operations architecture (CEO controls money, operators control execution — NOT vice versa); (4) cash-flow-per-share as the operating metric, not reported earnings (outsider CEOs ignored GAAP EPS and optimized owner FCF); (5) the opportunistic-buyback method: repurchase aggressively when price is below intrinsic value (Singleton 90% float retired), stop cold when overvalued; (6) the institutional-imperative inversion: reject peer-group benchmarking and analyst-consensus management — treat capital purely as investors do. These are REUSABLE ANALYST PROCEDURES for evaluating whether management is a capital-allocation machine or a capital-destruction bureaucracy. NOT opinions, NOT buy-calls, NOT Buffett letter content already in binding."
     }
   }
 }
