@@ -973,6 +973,117 @@
       },
       "result": "committed",
       "commit": "d542b49"
+    },
+    {
+      "source_id": "damodaran-banks",
+      "tag": "damodaran-banks-20260617T024750",
+      "n_accepted": 12,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/canon/damodaran-banks/atomic/regulatory-capital-constraint-check.md",
+        "vault/canon/damodaran-banks/atomic/mark-to-market-accounting-adjustment.md",
+        "vault/canon/damodaran-banks/atomic/loan-loss-provision-conservatism-test.md",
+        "vault/canon/damodaran-banks/atomic/debt-definition-consistency-check.md",
+        "vault/canon/damodaran-banks/atomic/dividend-discount-model-consistency-test.md",
+        "vault/canon/damodaran-banks/atomic/bottom-up-beta-segment-adjustment.md",
+        "vault/canon/damodaran-banks/atomic/regulatory-risk-premium-adjustment.md",
+        "vault/canon/damodaran-banks/atomic/excess-return-model-for-equity-valuation.md",
+        "vault/canon/damodaran-banks/atomic/regulatory-capital-reinvestment-rate.md",
+        "vault/canon/damodaran-banks/atomic/book-value-market-value-independence-test.md",
+        "vault/canon/damodaran-banks/atomic/dividend-and-buyback-composite-payout-analysis.md",
+        "vault/canon/damodaran-banks/atomic/return-on-equity-growth-linkage.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-17T02:48:30.530111+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 0,
+        "perspectives_paths": [],
+        "top_path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+        "all_paths": [
+          "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-vs-accounting-earnings.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        ]
+      },
+      "result": "committed"
     }
   ]
 }

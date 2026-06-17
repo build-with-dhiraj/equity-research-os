@@ -82,6 +82,44 @@
       "source_origin": "Motilal Oswal Annual Wealth Creation Study",
       "tos_status": "free official PDFs from motilaloswal.com / motilaloswalwcs.com (the QGLP-defining 25th edition + the most-recent 30th). Text PDFs -> pdftotext (no Apify). Fair-use distillation of the QGLP LENS only, short quotes.",
       "lens_note": "Distill the LENS (India-context): the QGLP framework (Quality of business + management, Growth, Longevity of competitive advantage, Price/valuation), India wealth-creation patterns, 'buy right, sit tight', and the value-migration / pricing-power findings. NOT a buy list."
+    },
+    "damodaran-banks": {
+      "author_slug": "damodaran-banks",
+      "display_name": "Aswath Damodaran — Valuing Financial Service Firms",
+      "layer": "academic-canon",
+      "analyst_role": "banks",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/finfirm09.pdf"
+      ],
+      "pdf_titles": {
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/finfirm09.pdf": "Valuing Financial Service Firms (Aswath Damodaran, April 2009) — the definitive free treatment of bank/insurance valuation"
+      },
+      "source_origin": "Aswath Damodaran, 'Valuing Financial Service Firms' (NYU Stern, free, April 2009)",
+      "tos_status": "free academic PDF on pages.stern.nyu.edu (Damodaran publishes all materials free for educational use). Text PDF -> pdftotext (no Apify). Web-verified live 2026-06-17 (84,081 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill reusable METHOD atomics — HOW to value a bank/financial-service firm: equity-DCF not firm-DCF (debt is raw material, FCFF/FCFE break), dividend-discount + FCFE-to-equity discounting, justified P/B = (ROE-g)/(Ke-g), normalizing loan-loss provisioning through the cycle, the regulatory-capital constraint on reinvestment/growth, ROE-vs-cost-of-equity as the value driver, deposit-franchise value. Mechanical analyst procedures runnable on any bank, NOT opinions or buy calls."
+    },
+    "damodaran-valuation": {
+      "author_slug": "damodaran-valuation",
+      "display_name": "Aswath Damodaran — DCF Valuation, Growth & Terminal Value",
+      "layer": "academic-canon",
+      "analyst_role": "valuation",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/eqnotes/dcfallOld.pdf",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/ovhds/dam2ed/growthandtermvalue.pdf",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/country/DCFmythsTemasek.pdf"
+      ],
+      "pdf_titles": {
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/eqnotes/dcfallOld.pdf": "Discounted Cash Flow Valuation (Aswath Damodaran, equity notes) — full DCF packet: two/three-stage models, length of high-growth period, FCFF/FCFE, terminal value",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/ovhds/dam2ed/growthandtermvalue.pdf": "Growth Rates and Terminal Value (Aswath Damodaran) — fundamental growth = reinvestment x return on capital; stable-growth terminal value",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/country/DCFmythsTemasek.pdf": "Ten Myths About Discounted Cash Flow Valuation (Aswath Damodaran) — the terminal-value trap, g<=riskfree discipline, reverse/implied-growth checks"
+      },
+      "source_origin": "Aswath Damodaran, DCF/valuation core materials (NYU Stern, free): DCF notes + Growth & Terminal Value + Ten DCF Myths",
+      "tos_status": "free academic PDFs on pages.stern.nyu.edu (Damodaran publishes all materials free for educational use). Text PDFs -> pdftotext (no Apify). Web-verified live 2026-06-17 (267,590 + 38,451 + 50,018 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill reusable METHOD atomics — the DCF discipline that FIXES the 'five-year DCF truncates long-runway compounders' hole: two/three-stage DCF, how to set and EXTEND the length of the explicit high-growth window for durable compounders, fade/convergence of growth and ROIC toward stable state, reinvestment-driven growth (g = reinvestment rate x ROIC/ROE), terminal-value discipline (stable growth g cannot exceed the risk-free rate; the terminal-value trap that the TV dominates the answer), and sanity-checks (reverse-DCF / implied-growth back-out). Mechanical procedures runnable on any company, NOT opinions or price targets."
     }
   }
 }
