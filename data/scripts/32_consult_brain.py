@@ -244,8 +244,8 @@ def _allowed_for(corpus: str) -> re.Pattern:
 # an external note. For --corpus binding this is a no-op (only binding eligible).
 _LAYER_WEIGHTS: tuple[tuple[re.Pattern, float], ...] = (
     (re.compile(r"^vault/(mentors/|_synthesis/)"), 1.0),
-    (re.compile(r"^vault/perspectives/"),          0.7),
-    (re.compile(r"^vault/canon/"),                 0.5),
+    (re.compile(r"^vault/perspectives/"),          0.85),
+    (re.compile(r"^vault/canon/"),                 0.65),
 )
 
 
