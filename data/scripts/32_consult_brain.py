@@ -198,7 +198,64 @@ def _mod(modname: str, filename: str):
 
 # Principle-bearing notes only. Dossiers are OUR research (citing them back into
 # the pipeline is circular); MOCs/hubs are navigation; _system is plumbing.
-_ALLOWED = re.compile(r"^vault/(mentors/[^/]+/(atomic|raw)/|_synthesis/)")
+#
+# The binding corpus is the Munger/Buffett CIO: mentor atomics/raws + _synthesis.
+# This is the DEFAULT and its regex string is UNCHANGED from the pre-corpus era,
+# so `--corpus binding` (the pipeline's no-flag call) is byte-identical to today.
+_BINDING_RE = r"^vault/(mentors/[^/]+/(atomic|raw)/|_synthesis/)"
+# Two new, separately-scoped, NON-BINDING external layers (Phase 0 scaffolding):
+#   perspectives/ = external-investor voices (labeled PERSPECTIVE, down-weighted)
+#   canon/        = academic/technical METHODS  (a tool, lowest weight)
+_PERSPECTIVES_RE = r"^vault/perspectives/[^/]+/(atomic|raw)/"
+_CANON_RE = r"^vault/canon/[^/]+/(atomic|raw)/"
+
+# Back-compat alias: the binding pattern as a compiled regex. Several call sites
+# (and 33_brain_server's _blend_atomic_floor) reference cb._ALLOWED expecting the
+# binding matcher, so we keep the name pointing at the binding scope.
+_ALLOWED = re.compile(_BINDING_RE)
+
+_CORPUS_PATTERNS: dict[str, re.Pattern] = {
+    "binding":      _ALLOWED,
+    "perspectives": re.compile(_PERSPECTIVES_RE),
+    "canon":        re.compile(_CANON_RE),
+    "blended":      re.compile("|".join((_BINDING_RE, _PERSPECTIVES_RE, _CANON_RE))),
+}
+CORPORA = ["binding", "perspectives", "canon", "blended"]
+
+
+def _allowed_for(corpus: str) -> re.Pattern:
+    """Return the path-allow regex for a corpus scope.
+
+    `binding` is the default and reuses the EXACT pre-corpus regex, so the
+    stock-onboarding pipeline (which never passes --corpus) sees today's exact
+    retrievable set. The other three scopes are the new external layers; only
+    `blended` ever mixes binding with externals (and the RRF down-weight below
+    keeps binding notes ranked first on a tie).
+    """
+    try:
+        return _CORPUS_PATTERNS[corpus]
+    except KeyError:
+        raise ValueError(
+            f"unknown corpus {corpus!r}; choose from {CORPORA}") from None
+
+
+# Per-layer RRF down-weight applied at the merge step. A note's vault path picks
+# its weight; binding (mentors/ + _synthesis/) is 1.0 so on a tie it always beats
+# an external note. For --corpus binding this is a no-op (only binding eligible).
+_LAYER_WEIGHTS: tuple[tuple[re.Pattern, float], ...] = (
+    (re.compile(r"^vault/(mentors/|_synthesis/)"), 1.0),
+    (re.compile(r"^vault/perspectives/"),          0.7),
+    (re.compile(r"^vault/canon/"),                 0.5),
+)
+
+
+def _layer_weight(vault_path: str) -> float:
+    """Per-layer RRF multiplier for a candidate path (default 1.0)."""
+    for pat, w in _LAYER_WEIGHTS:
+        if pat.match(vault_path):
+            return w
+    return 1.0
+
 
 _H1 = re.compile(r"^#\s+(.+?)\s*$", re.MULTILINE)
 _WIKI = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
@@ -257,7 +314,8 @@ def _build_principle(vault_path: str, vc) -> dict | None:
 # ---------------------------------------------------------------------------
 
 def consult_brain(company: str, model: str, step: str,
-                  entities: list[str] | None = None, k: int = 8) -> dict:
+                  entities: list[str] | None = None, k: int = 8,
+                  corpus: str = "binding") -> dict:
     """Retrieve top-k scoped, cited principles for one pipeline step.
 
     Args:
@@ -267,10 +325,17 @@ def consult_brain(company: str, model: str, step: str,
         entities: optional vault entity slugs to scope on (peers/analogues,
                   e.g. ["wells-fargo"]). Triggers the scoped route.
         k:        number of merged principles to return.
+        corpus:   which retrieval scope to admit at the merge — one of
+                  {binding, perspectives, canon, blended}. DEFAULT "binding" =
+                  today's exact behavior (the stock-onboarding pipeline never
+                  passes this, so its path is unchanged). Externals are only ever
+                  visible under perspectives/canon/blended, and `blended` applies
+                  the per-layer RRF down-weight so binding notes rank first.
 
-    Returns a dict: {company, model, step, filters, entities, route,
+    Returns a dict: {company, model, step, filters, entities, corpus, route,
                      questions, azure_calls, degraded, principles:[...]}.
     """
+    allowed = _allowed_for(corpus)   # validates corpus; raises on unknown
     step = STEP_ALIASES.get(step, step)
     if step not in STEP_FILTERS:
         raise ValueError(f"unknown step {step!r}; choose from {sorted(STEP_FILTERS)}")
@@ -324,14 +389,17 @@ def consult_brain(company: str, model: str, step: str,
                                            embedding_model=EMBED_MODEL)
                 per_q_paths.append(plain.topk(q, fetch_n))
 
-    # RRF-merge the per-question rankings, dedupe, hygiene-filter.
+    # RRF-merge the per-question rankings, dedupe, hygiene-filter (scoped to the
+    # requested corpus), and apply the per-layer down-weight. For corpus=binding
+    # `allowed` is the original _ALLOWED and every admitted path weights 1.0, so
+    # this loop is identical to the pre-corpus behavior.
     rrf: dict[str, float] = {}
     hit_qs: dict[str, set[int]] = {}
     for qi, paths in enumerate(per_q_paths):
         for rank, p in enumerate(paths):
-            if not _ALLOWED.match(p):
+            if not allowed.match(p):
                 continue
-            rrf[p] = rrf.get(p, 0.0) + 1.0 / (RRF_C + rank)
+            rrf[p] = rrf.get(p, 0.0) + _layer_weight(p) / (RRF_C + rank)
             hit_qs.setdefault(p, set()).add(qi)
     ordered = sorted(rrf, key=lambda p: (-rrf[p], p))
 
@@ -353,6 +421,7 @@ def consult_brain(company: str, model: str, step: str,
         "step": step,
         "filters": filters,
         "entities": entities,
+        "corpus": corpus,
         "route": route,
         "questions": questions,
         "azure_calls": azure_calls,
@@ -370,6 +439,8 @@ def _render(result: dict) -> str:
         f"CONSULT BRAIN — {result['company']} ({result['model']}) "
         f"@ step: {result['step']}",
         f"route: {result['route']}   azure_calls: {result['azure_calls']}"
+        + (f"   corpus: {result['corpus']}"
+           if result.get("corpus", "binding") != "binding" else "")
         + ("   [DEGRADED — see stderr]" if result["degraded"] else ""),
         f"filters: {' '.join(result['filters'])}"
         + (f"   entities: {' '.join(result['entities'])}" if result["entities"] else ""),
@@ -405,6 +476,9 @@ def main() -> int:
                     choices=sorted(STEP_FILTERS) + sorted(STEP_ALIASES))
     ap.add_argument("--entities", default="",
                     help="comma-separated vault entity slugs (peers/analogues)")
+    ap.add_argument("--corpus", default="binding", choices=CORPORA,
+                    help="retrieval scope (default binding = today's behavior; "
+                         "perspectives/canon/blended admit the external layers)")
     ap.add_argument("--k", type=int, default=8)
     ap.add_argument("--json", action="store_true",
                     help="print the JSON result to stdout instead of text")
@@ -413,7 +487,7 @@ def main() -> int:
 
     entities = [e.strip() for e in args.entities.split(",") if e.strip()]
     result = consult_brain(args.company, args.model, args.step,
-                           entities=entities, k=args.k)
+                           entities=entities, k=args.k, corpus=args.corpus)
     if args.json:
         print(json.dumps(result, indent=2, ensure_ascii=False))
     else:

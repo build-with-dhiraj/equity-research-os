@@ -24,9 +24,12 @@ WHAT IT REUSES (imports, does NOT reimplement)
     One warm instance; per request we set .cached_scopes so the scope is
     caller-supplied (0 Azure), exactly like 32_consult_brain's scoped route.
   * 32_consult_brain                       — build_questions, STEP_FILTERS,
-    STEP_ALIASES, MODELS, RRF_C, _ALLOWED, _build_principle. The consult
-    endpoint runs the SAME question-formulation, RRF-merge, hygiene-filter and
-    principle-extraction as the CLI; only the backend is the warm singleton.
+    STEP_ALIASES, MODELS, RRF_C, _allowed_for, _layer_weight, _build_principle.
+    The consult endpoint runs the SAME question-formulation, corpus-scoped
+    RRF-merge, hygiene-filter and principle-extraction as the CLI; only the
+    backend is the warm singleton. The module-level _ALLOWED (binding scope, used
+    by the /answer atomic-floor blend) is IMPORTED from 32 — single source of
+    truth, no duplicate-regex drift.
   * 30_vault_reranker.RerankLanceDBBackend — lazily, only for a generic
     (model=general, no entities) consult, matching the CLI's generic route.
   * 29_vault_chat                          — build_source, synthesize, and the
@@ -101,12 +104,22 @@ def _save_scope_cache(cache: dict) -> None:
         pass
 
 
-# Principle-bearing notes only — same pattern 32_consult_brain._ALLOWED uses.
-# A module-level copy (not a cross-module import) so the warm blend stays
-# dependency-light and byte-for-byte identical to 29_vault_chat's twin. Used by
-# the atomic-floor blend to partition the pool into mentor atomics/raws
-# (+ _synthesis) vs. dossier/position/MOC grounding.
-_ALLOWED = re.compile(r"^vault/(mentors/[^/]+/(atomic|raw)/|_synthesis/)")
+# Principle-bearing (binding) notes only. IMPORTED from 32_consult_brain rather
+# than re-compiled here, so the binding-scope regex has a SINGLE source of truth
+# and the two files can never drift (Phase 0). Used by the atomic-floor blend to
+# partition the pool into mentor atomics/raws (+ _synthesis) vs. dossier/position/
+# MOC grounding — this is the binding scope (the /answer blend is not corpus-aware
+# and must stay binding-only). Still byte-for-byte the same matcher 29_vault_chat
+# and 32_consult_brain use.
+def _load_consult_brain_module():
+    path = SCRIPT_DIR / "32_consult_brain.py"
+    spec = importlib.util.spec_from_file_location("consult_brain", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_ALLOWED = _load_consult_brain_module()._ALLOWED
 
 
 def _blend_atomic_floor(paths: list[str], k: int,
@@ -207,8 +220,10 @@ class WarmBrain:
 
     # -- scoped consult (warm twin of 32_consult_brain.consult_brain) -------
     def consult(self, company: str, model: str, step: str,
-                entities: list[str] | None = None, k: int = 8) -> dict:
+                entities: list[str] | None = None, k: int = 8,
+                corpus: str = "binding") -> dict:
         cb = self.cb
+        allowed = cb._allowed_for(corpus)   # validates corpus; raises on unknown
         step = cb.STEP_ALIASES.get(step, step)
         if step not in cb.STEP_FILTERS:
             raise ValueError(
@@ -258,15 +273,18 @@ class WarmBrain:
                         self.scoped._be.topk(q, fetch_n))  # warm plain hybrid
         retrieve_ms = round((time.perf_counter() - t_ret) * 1000, 1)
 
-        # RRF-merge + hygiene filter + principle extraction — reuse the CLI's
-        # constants and _build_principle so output is byte-identical in shape.
+        # RRF-merge + hygiene filter (scoped to `corpus`) + per-layer down-weight
+        # + principle extraction — reuse the CLI's constants, _allowed_for,
+        # _layer_weight and _build_principle so the warm path is byte-identical to
+        # the CLI. For corpus=binding (the default) `allowed` is the original
+        # binding regex and every weight is 1.0 -> identical to the pre-corpus loop.
         rrf: dict[str, float] = {}
         hit_qs: dict[str, set] = {}
         for qi, paths in enumerate(per_q_paths):
             for rank, p in enumerate(paths):
-                if not cb._ALLOWED.match(p):
+                if not allowed.match(p):
                     continue
-                rrf[p] = rrf.get(p, 0.0) + 1.0 / (cb.RRF_C + rank)
+                rrf[p] = rrf.get(p, 0.0) + cb._layer_weight(p) / (cb.RRF_C + rank)
                 hit_qs.setdefault(p, set()).add(qi)
         ordered = sorted(rrf, key=lambda p: (-rrf[p], p))
 
@@ -283,8 +301,8 @@ class WarmBrain:
 
         return {
             "company": company, "model": model, "step": step,
-            "filters": filters, "entities": entities, "route": route,
-            "questions": questions, "azure_calls": azure_calls,
+            "filters": filters, "entities": entities, "corpus": corpus,
+            "route": route, "questions": questions, "azure_calls": azure_calls,
             "degraded": degraded, "retrieve_ms": retrieve_ms,
             "principles": principles,
         }
@@ -504,7 +522,8 @@ def make_handler(brain: WarmBrain):
                     out = brain.consult(
                         req["company"], req["model"], req["step"],
                         entities=req.get("entities") or [],
-                        k=int(req.get("k", 8)))
+                        k=int(req.get("k", 8)),
+                        corpus=req.get("corpus") or "binding")
                 elif path == "/answer":
                     _af = req.get("atomic_floor")
                     out = brain.answer(
@@ -573,10 +592,11 @@ class BrainClient:
         with urllib.request.urlopen(self.base + "/health", timeout=10) as r:
             return json.loads(r.read().decode())
 
-    def consult(self, company, model, step, entities=None, k=8) -> dict:
+    def consult(self, company, model, step, entities=None, k=8,
+                corpus="binding") -> dict:
         return self._post("/consult", {
             "company": company, "model": model, "step": step,
-            "entities": entities or [], "k": k})
+            "entities": entities or [], "k": k, "corpus": corpus})
 
     def answer(self, question, k=10, mentor=None, scoped=True,
                terse=False) -> dict:
