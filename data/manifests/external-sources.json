@@ -427,6 +427,127 @@
       "source_origin": "Sanjay Bakshi — Fundoo Professor blog (fundooprofessor.wordpress.com) — Distinguished Adjunct Professor at FLAME University, former MDI Gurgaon professor, Managing Partner ValueQuest Capital LLP. India's Munger/Damodaran hybrid: mental models, moats + management quality, margin of safety, 'heads-I-win-tails-I-don't-lose-much' asymmetry, float-based compounding, avoiding leverage/fraud. All 10 posts free, no paywall. Web-verified live 2026-06-17 (10,500–13,500 chars each via defuddle).",
       "tos_status": "Public blog (fundooprofessor.wordpress.com, no login/paywall); 10 selected high-signal essays (2005–2026). Fair-use distillation of transferable REASONING LENS only; short quotes (<=25 words); no buy calls reproduced.",
       "lens_note": "Distill Bakshi's TRANSFERABLE REASONING LENS — the Indian Munger/Damodaran hybrid — across 12 atomics covering: (1) MENTAL MODELS as the PRIMARY TOOLKIT — Bakshi teaches Munger's full latticework: lollapalooza (multiple forces converging to produce extreme outcomes; never rely on a single reason), the contrast principle (evaluate prices and returns against anchors that mislead), inversion (ask what destroys a business before asking what builds it); (2) MOATS + FLOAT — what Bakshi calls 'floats and moats': FREE MONEY from customers (insurance float, advance deposits, negative working capital) combined with a durable moat = a cash engine that compounds without requiring equity; the float AMPLIFIES returns on capital; (3) MARGIN OF SAFETY IN INDIA — the Indian market regularly re-rates and de-rates businesses for narrative rather than fundamental reasons; buy at a price where even a mediocre outcome makes the investment acceptable (the 'heads-I-win-tails-I-don't-lose-much' asymmetry); (4) RETURN STRUCTURE vs RETURN LEVEL — decompose expected return into (a) dividend yield, (b) earnings/FCF growth (both under the investor's control via conservative estimates), and (c) multiple re-rating (depends entirely on OTHER PEOPLE's moods; Epictetus: do not make happiness dependent on things outside your control); NEVER pay for re-rating; (5) CIRCLE OF COMPETENCE FOR INDIA — know explicitly what you do NOT know; the Indian market has sectors where the accounting is opaque, the promoter behavior is unreliable, and the business model is unstable; the rigorous Buffett test: can you build a 10-year earnings model with genuine conviction? If not, pass; (6) MANAGEMENT QUALITY SIGNALS — operating skills visible through ROIC stability through economic cycles (not just in bull markets), capex discipline (return on incremental capital), absence of related-party tunneling, and the quality of capital-allocation decisions over a full business cycle; (7) FRAUD AVOIDANCE AS ALPHA — in India, promoter fraud and accounting manipulation are systematic risks; Bakshi's forensic training (MDI FACG course) means: check cash vs reported earnings, check promoter pledging trends, check related-party transaction growth, check auditor change signals; losing ground slowly is tolerable; permanent capital impairment from fraud is not; (8) ASYMMETRIC PAYOFF STRUCTURE — seek situations where the downside is bounded (asset backing, cash on the balance sheet, irreplaceable franchise in a large-TAM niche) and the upside is a long runway of compounding; avoid situations where upside is capped and downside is open-ended (leveraged business + cyclical industry + premium valuation); (9) LOLLAPALOOZA for COMPOUNDERS — the best Indian compounders combine: large and growing TAM, high switching costs or network effects, management with long track record of capital discipline, clean balance sheet, and a valuation that does not yet price in the optionality; when all five converge, the compounding is multiplicative not additive; (10) DIVIDEND DISCIPLINE — dividends are NOT just tax drag; for businesses that cannot reinvest at high ROIC, dividends are the honest admission that the business has peaked; a company that retains capital at low reinvestment ROIC while delivering 'earnings growth' is destroying shareholder value; the investor must prefer high-payout companies with lower but honest growth over low-payout companies with headline growth that relies on low-ROIC reinvestment; (11) THE FISHING POND PRINCIPLE — identify which markets/sectors/cap-bands are structurally mispriced (the 'large pond') and fish there; in India the neglected-by-institutions small/mid-cap segment regularly offers mispricings that a concentrated patient investor can exploit; the pond matters as much as the rod; (12) RETURNS PER UNIT OF STRESS — the correct investor objective is NOT maximum return but maximum RISK-ADJUSTED return per unit of irreducible worry; if two investments have the same expected return, prefer the one that lets you sleep. CRITICAL: distill REASONING LENS only — NOT stock tips, NOT price targets, NOT India-specific macro calls. Short fair-use quotes only (<=25 words)."
+    },
+    "substack-sajal": {
+      "author_slug": "sajal-kapoor",
+      "display_name": "Sajal Kapoor (antifragilethinking)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/research/enumeration/antifragilethinking_part1.json",
+        "extracted/research/enumeration/antifragilethinking_part2.json",
+        "extracted/research/enumeration/antifragilethinking_part3.json"
+      ],
+      "source_origin": "Substack: antifragilethinking (Sajal Kapoor) — India's most active CDMO/pharma-quality analyst; ROIC-gate + clockspeed-fitness + moat-or-capacity lens; ~442 posts, 75% paid",
+      "tos_status": "captured-already (enumeration JSONs held in extracted/research/enumeration/; fair-use distillation of reasoning lens and thesis-crux framing; no paywalled article body reproduced)",
+      "lens_note": "Distill Sajal's REPEATABLE REASONING LENS — NOT his picks. Key lenses: (1) ROIC-gate as the primary moat-test (does incremental capital earn above cost?); (2) CDMO/pharma-quality discriminator (capacity expansion must convert to credibility, not just volume — the 'moat-or-just-capacity' question); (3) clockspeed-fitness (three fitness landscapes from Steve Blank — what fitness landscape is the business competing on, and does its strategy match?); (4) the analyst-discipline of refusing to turn a framework essay into a buy call (his dropped-post count is his intellectual honesty signal); (5) the India-specific moat-erosion watch: regulatory moats (IEX), promoter-narrative versus actual capital allocation (screening-without-meeting-promoter). Pitch-side (talks his book), labeled perspective, down-weighted. Short fair-use quotes only."
+    },
+    "substack-91capital": {
+      "author_slug": "91capital",
+      "display_name": "91capital (Gaurav Agrawal)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/research/enumeration/91capital.json"
+      ],
+      "source_origin": "Substack: 91capital — credentialed deep-dive analyst; deliberately anonymizes many picks (discipline signal); cash-generative specialty-niche bias; anti-narrative discipline",
+      "tos_status": "captured-already (enumeration JSON held in extracted/research/enumeration/; fair-use distillation of reasoning lens only; anonymized picks not named)",
+      "lens_note": "Distill 91capital's REPEATABLE REASONING LENS: (1) credentialed-method discipline — the willingness to present at an investor event without a buy call when the situation does not warrant one; (2) the cash-generation-first screen (picks favor businesses where FCF is real and current, not deferred); (3) the deliberately-anonymous pick pattern — he describes the business model and the moat without naming the stock in many posts (intellectual honesty over click-bait); (4) specialty-niche preference (CGRAPHICS: a core that funds a higher-barrier adjacency, not a low-multiple commodity business). Pitch-side, labeled perspective, down-weighted."
+    },
+    "substack-zennivesh": {
+      "author_slug": "zennivesh",
+      "display_name": "Zennivesh / Ankit Kanodia (Zen Nivesh Advisors)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/research/enumeration/zennivesh.json"
+      ],
+      "source_origin": "Substack: zennivesh (Ankit Kanodia, Zen Nivesh Advisors) — credentialed SEBI-registered advisor; asset-light TPA / platform structural-tailwind lens; 23 posts",
+      "tos_status": "captured-already (enumeration JSON held in extracted/research/enumeration/; fair-use distillation of reasoning lens; no article body reproduced)",
+      "lens_note": "Distill Zennivesh's REPEATABLE REASONING LENS: (1) structural-tailwind identification — he looks for businesses that benefit from India's macro tailwinds (health insurance penetration → Medi Assist; digital payments → Pine Labs) rather than one-off catalysts; (2) asset-light platforms with pricing power (TPA, payments rails, B2B SaaS): near-zero capex compounders; (3) the counter-narrative lens (CMS Info: PPFAS accumulating despite 'UPI-kills-cash' narrative — trains himself to invert the dominant story); (4) credentialed analytical discipline (SEBI-registered, explicit disclosures). Pitch-side, labeled perspective, down-weighted."
+    },
+    "substack-uday": {
+      "author_slug": "uday-chandak",
+      "display_name": "Uday Chandak (udaychandak)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "vault/research/dossiers/LEMONTREE.md",
+        "vault/research/dossiers/SAMMAANCAP.md",
+        "vault/research/dossiers/RELAXO.md",
+        "vault/research/dossiers/VEEFIN.md",
+        "vault/research/dossiers/UNICOMMERCE.md"
+      ],
+      "source_origin": "Substack: udaychandak — keeper-tier; Hamilton-Helmer counter-positioning + bamboo-turnaround lens; explicit about special-situation vs compounder; holds disclosed",
+      "tos_status": "captured-already (dossiers in vault/research/dossiers/ capture his thesis framing verbatim from free posts; fair-use only; no paywalled content)",
+      "lens_note": "Distill Uday Chandak's REPEATABLE REASONING LENS from his thesis-crux framing preserved in the dossiers. Key lens: (1) Hamilton-Helmer counter-positioning as a primary analytical tool — he explicitly identifies when an incumbent's business model prevents it from copying an upstart (Lemon Tree's missionary-workforce model paralyzes asset-light hotel chains); (2) the bamboo-theory patience model (Year 4 of invisible root growth before the shoot — useful for identifying temporarily-depressed businesses that are structurally healing below the surface); (3) explicit turnaround-vs-compounder self-labeling (he says 'this is NOT a Coffee Can, it is a Special Situation' — rare intellectual honesty in the pitch-side community); (4) the allocation-discipline signal (caps himself at 1-4% on speculative bets; discloses holding). Extract the LENS (what to look for when applying counter-positioning), NOT the specific stocks."
+    },
+    "substack-karan": {
+      "author_slug": "karan-shah",
+      "display_name": "Karan Shah (karanshah137)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/karanshah137.json"
+      ],
+      "source_origin": "Substack: karanshah137 (Karan Shah) — growth-arc / re-rating thesis writer; nearly-free feed; 22 picks across energy-transition, power infra, EV themes",
+      "tos_status": "captured-already (extracted JSON in extracted/; fair-use distillation of reasoning lens; no article body reproduced)",
+      "lens_note": "Distill Karan Shah's REPEATABLE REASONING LENS: (1) the misclassification re-rating thesis — he looks for companies the market prices as one thing (e.g. Indian EV charger = low-margin product company) that are transforming into a structurally different, higher-value business (global power-infrastructure platform); the upside is in the re-rating when the market sees the transformation; (2) the swing-factor identification — he explicitly names the one variable (e.g. Tritium execution) that determines whether the thesis works; this forces clarity on what you are actually betting on; (3) aggressive capacity-built-ahead-of-demand as a deliberate signal (HVDC order-book 9x capacity) — he reads capex front-running as a buy signal for a secular-demand business; (4) the global-platform vs local-product distinction — he upgrades his thesis when a business crosses a threshold (first US data-center order, first global contract) that proves it is not just domestic. Pitch-side, labeled perspective, down-weighted."
+    },
+    "substack-megatrend": {
+      "author_slug": "megatrend-investor",
+      "display_name": "The Megatrend Investor (themegatrendinvestor)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/themegatrendinvestor.json"
+      ],
+      "source_origin": "Substack: themegatrendinvestor — secular-theme investing; EV/BESS/battery-chemicals lens; transformer infrastructure megatrend; thesis valid 5-7 year time horizon",
+      "tos_status": "captured-already (extracted JSON in extracted/; fair-use distillation of reasoning lens; no article body reproduced)",
+      "lens_note": "Distill The Megatrend Investor's REPEATABLE REASONING LENS: (1) secular-megatrend framing as the primary filter — he only invests when the tailwind is decade-long and non-reversible (global energy transition → battery chemicals → BESS); the megatrend is the first question, the individual company is the second; (2) pure-play vs proxy discrimination — he prefers the most focused play on a megatrend (Neogen = electrolyte-only, vs HSCL = cathode+anode+electrolyte; more diluted) and explicitly compares clarity-of-exposure; (3) the early-R&D-head-start moat (HSCL: decades of lithium chemistry R&D, entry barriers built before the demand curve arrived); (4) explicit thesis-expiry dating ('valid for next 5-7 years' before battery technology risk materializes) — the discipline of knowing when a megatrend ends. Pitch-side, labeled perspective, down-weighted."
+    },
+    "substack-rohit": {
+      "author_slug": "rohit-tomar",
+      "display_name": "Rohit Tomar (rtomar / Small Cap Research Club)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "vault/research/dossiers/AARTIDRUGS.md",
+        "vault/research/dossiers/BLUEJET.md",
+        "vault/research/dossiers/TARSONS.md",
+        "vault/research/dossiers/SHILPAMED.md"
+      ],
+      "source_origin": "Substack: rtomar (Rohit Tomar, Small Cap Research Club) — near-tier; low-cost-producer + delayed-not-lost revenue thesis; Buffett-citation discipline; ~20 picks, mix of durable + cyclical",
+      "tos_status": "captured-already (dossiers in vault/research/dossiers/ capture his thesis framing verbatim from free posts; fair-use only)",
+      "lens_note": "Distill Rohit Tomar's REPEATABLE REASONING LENS from his thesis-crux framing preserved in the dossiers. Key lens: (1) low-cost-producer as a moat source — he explicitly cites Buffett on the low-cost-producer moat (scale purchasing power, decades of process chemistry, customer re-qualification switching costs); he applies this as a structural screen, not just a valuation metric; (2) the 'delayed-not-lost revenue' framing — he distinguishes between revenue that disappeared (demand destruction) and revenue that is temporarily stuck in transit (Red Sea → BLUEJET delayed delivery-based revenue recognition); this temporal precision lets him size a temporary dislocation vs a structural decline; (3) the 82%-drawdown-as-buying-signal pattern (TARSONS: IPO-capex math is temporary pain, the labware monopoly is unchanged) — he looks for drawdowns caused by one-off events, not moat erosion; (4) the 30%-utilization-as-optionality signal (new plants at 30% utilization with pricing-power intact = operating leverage at zero incremental cost). NOT buy calls — extract the LENS. Pitch-side, labeled perspective, down-weighted. Note: he is not SEBI-registered and runs a paid Telegram club — pitch-side incentives are strong."
+    },
+    "substack-neel": {
+      "author_slug": "neel-chhabra",
+      "display_name": "Neel Chhabra (neelchhabra)",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/research/enumeration/neelchhabra.json"
+      ],
+      "source_origin": "Substack: neelchhabra — near-tier; 'coordination node' platform thesis; consumer/digital-native compounders; honest on 'unresolvable' framework posts",
+      "tos_status": "captured-already (enumeration JSON held in extracted/research/enumeration/; fair-use distillation of reasoning lens; no article body reproduced)",
+      "lens_note": "Distill Neel Chhabra's REPEATABLE REASONING LENS: (1) the coordination-node thesis — he frames the best platforms not as marketplaces but as coordination nodes that are structurally impossible to exit once embedded (Unicommerce: 'essentially won India'); the thesis is the switching cost is architectural, not product-based; (2) the banyan-tree-complexity-as-moat lens (Pennar Industries: conglomerate complexity that looks like a discount to outsiders is actually the moat — competitors can't replicate the integrated capability without 60 years); (3) the 'proven learning machine' framing (Eternal/Zomato: Blinkit + District + Zomato are proof that the organization can identify and execute new verticals — the optionality is in the organization, not just the current product); (4) honest framework-essay discipline (16 of 23 posts are framework essays with no named stock — he knows the difference between a thesis and a pick). Pitch-side, labeled perspective, down-weighted."
     }
   }
 }
