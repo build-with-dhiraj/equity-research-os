@@ -232,3 +232,134 @@ Excerpt:
     if raw.startswith("```"):
         raw = raw.split("\n", 1)[-1].rsplit("```", 1)[0]
     return json.loads(raw.strip())
+
+
+# The canonical 11 theme MOCs (vault/CLAUDE.md §9). External atomics must map
+# their themes to these slugs only — no new themes.
+VAULT_THEMES = (
+    "circle-of-competence", "margin-of-safety", "moats", "mental-models",
+    "inversion", "temperament-and-patience", "owner-earnings",
+    "intrinsic-value", "quality-vs-price", "lollapalooza-effects",
+    "capital-allocation",
+)
+
+# Valid analyst_role values for the academic-canon layer (the Pulak desk roles).
+ANALYST_ROLES = (
+    "forensic", "valuation", "moat", "capital-allocation",
+    "behavioral", "banks",
+)
+
+
+def distill_external_principle(
+    raw_text: str,
+    *,
+    source_layer: str,
+    source_origin: str,
+    author: str,
+    source_title: str,
+    analyst_role: str | None = None,
+    max_principles: int = 3,
+    context: str = "",
+) -> list[dict]:
+    """Distill atomic principles/methods from an EXTERNAL (non-binding) source.
+
+    Mirrors ``distill_atomic_from_raw``'s JSON contract exactly, plus the Phase-0
+    external-layer tags, and is layer-aware:
+
+      * ``external-investor`` / ``substack-author`` -> distill each claim as a
+        labeled PERSPECTIVE (an investor's reusable reasoning pattern / lens),
+        NOT a buy call. These talk their own book; we keep the *method*, label it
+        as opinion, and never present it as binding.
+      * ``academic-canon`` -> distill the reusable METHOD (how to value a bank,
+        how to size a position, an earnings-quality red-flag pattern), tagged with
+        an ``analyst_role``. A technique, not a voice.
+
+    Fair-use: never reproduce more than a SHORT verbatim quote; prefer paraphrase.
+    Themes are constrained to the canonical 11 MOCs.
+
+    Returns a list[dict]; each item carries the same keys
+    ``distill_atomic_from_raw`` returns (slug, kind, themes, claim, quote) PLUS
+    ``source_layer``, ``source_origin``, ``analyst_role`` (or null), and a
+    ``label`` ("PERSPECTIVE" | "METHOD") — ready for ``15_distill_atomics_azure.
+    write_atomic``'s optional external fields. ``canon_weight`` is NOT decided by
+    the model (it is a per-layer constant the caller stamps).
+
+    NOTE: defined for Phase 1+; NOT called in Phase 0 scaffolding.
+    """
+    if source_layer not in ("external-investor", "academic-canon", "substack-author"):
+        raise ValueError(
+            f"unknown source_layer {source_layer!r}; choose from "
+            "external-investor | academic-canon | substack-author")
+
+    is_canon = source_layer == "academic-canon"
+    label = "METHOD" if is_canon else "PERSPECTIVE"
+    themes_line = ", ".join(VAULT_THEMES)
+
+    if is_canon:
+        role_hint = (
+            f"\nAnalyst role: {analyst_role}. Frame each method for this role's job "
+            "(e.g. forensic = earnings-quality red flags; valuation = IV/DCF or "
+            "financial-firm valuation technique; banks = deposit/credit/underwriting "
+            "metrics; capital-allocation = reinvestment-quality tests; moat = "
+            "competitive-advantage diagnostics; behavioral = base-rate / decision "
+            "discipline)." if analyst_role else "")
+        guidance = (
+            "Distill each item as a reusable, mechanical METHOD a PhD/MBA-grade "
+            "analyst would apply — the technique or test, not an opinion and not a "
+            "verbatim reproduction. State it so it can be run on any company."
+            + role_hint)
+        sys_prompt = ("You distill academic / technical finance canon into "
+                      "citation-ready, reusable METHODS (techniques, tests, "
+                      "checklists). A method is a tool, never a buy call. JSON only.")
+    else:
+        guidance = (
+            f"Distill each item as a labeled PERSPECTIVE — the repeatable REASONING "
+            f"PATTERN / LENS this investor ({author}) uses to judge durable "
+            "franchises, NOT a stock recommendation and NOT their book. Capture how "
+            "they think (what they look for, what disqualifies a business), so it "
+            "augments — never overrides — the binding Munger/Buffett CIO.")
+        sys_prompt = ("You distill external concentrated-quality investors' writing "
+                      "into citation-ready, labeled PERSPECTIVES (reusable reasoning "
+                      "patterns). These are opinions that talk their own book; keep "
+                      "the method, label it as perspective, never as binding. "
+                      "JSON only.")
+
+    prompt = f"""From this excerpt ({label} layer: {source_layer}; author/source: {author}; origin: {source_origin}), extract up to {max_principles} atomic items.
+
+Source title: {source_title}
+
+{guidance}
+
+Return a JSON array only. Each item:
+{{"slug": "kebab-case-id", "kind": "principle|heuristic|mental-model|method|technical", "themes": ["theme-from-vault"], "claim": "one precise sentence", "quote": "SHORT verbatim quote only if essential (<=25 words); else empty", "label": "{label}"}}
+
+Constrain "themes" to ONLY these canonical slugs (no new themes): {themes_line}.
+
+Fair-use: do NOT reproduce more than a short verbatim quote. Prefer paraphrase. No fabricated quotes — if you cannot ground a quote in the excerpt, leave "quote" empty.
+
+Excerpt:
+---
+{raw_text[:60000]}
+"""
+    raw = chat([
+        {"role": "system", "content": sys_prompt},
+        {"role": "user", "content": prompt},
+    ], max_tokens=4000, context=context)
+    if raw.startswith("```"):
+        raw = raw.split("\n", 1)[-1].rsplit("```", 1)[0]
+    items = json.loads(raw.strip())
+
+    role = analyst_role if (is_canon and analyst_role in ANALYST_ROLES) else None
+    out: list[dict] = []
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        # Constrain themes to the canonical 11; drop anything invented.
+        it["themes"] = [t for t in (it.get("themes") or [])
+                        if t in VAULT_THEMES]
+        it.setdefault("label", label)
+        it["source_layer"] = source_layer
+        it["source_origin"] = source_origin
+        it["analyst_role"] = role
+        out.append(it)
+    return out

@@ -77,8 +77,33 @@ def load_manifest_entries() -> list[dict]:
         return []
 
 
-def write_atomic(mentor: str, spec: dict, source_path: Path) -> Path:
-    atomic_dir = ATOMIC_ROOT / mentor / "atomic"
+def _yaml_scalar(v) -> str:
+    """Render a scalar frontmatter value, quoting strings that need it."""
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, (int, float)):
+        return str(v)
+    s = str(v)
+    # Quote anything with YAML-significant chars or leading/trailing space.
+    if s == "" or s != s.strip() or any(c in s for c in ':#[]{}",\'') :
+        return json.dumps(s)  # JSON string == valid double-quoted YAML scalar
+    return s
+
+
+def write_atomic(mentor: str, spec: dict, source_path: Path,
+                 atomic_dir: Path | None = None) -> Path:
+    """Stamp one atomic note.
+
+    Back-compat: when called as before (mentor atomics), output is unchanged.
+    The OPTIONAL new fields below are written ONLY when present in `spec`, so
+    existing mentor distillation is byte-identical. They are the external-layer
+    tags (Phase 0): a perspectives/canon writer supplies them; the mentor writer
+    does not. `atomic_dir` lets an external-layer caller target
+    vault/perspectives/<author>/atomic or vault/canon/<source>/atomic instead of
+    the default mentors/<mentor>/atomic.
+    """
+    if atomic_dir is None:
+        atomic_dir = ATOMIC_ROOT / mentor / "atomic"
     atomic_dir.mkdir(parents=True, exist_ok=True)
     out = atomic_dir / f"{spec['slug']}.md"
     if out.exists():
@@ -94,7 +119,26 @@ source_note: "[[{source_path.stem}]]"
 status: draft
 created: {datetime.now(timezone.utc).date().isoformat()}
 distillation_path: azure-gpt-4.1
----
+"""
+    # --- Optional external-layer tags (Phase 0; omitted when not provided) ---
+    # source_layer: external-investor | academic-canon | substack-author
+    # source_origin: free-form provenance string
+    # analyst_role: forensic | valuation | moat | capital-allocation | behavioral | banks | null
+    # canon_weight: float (per-layer down-weight hint)
+    # applies_to_filter / applies_to_model: existing scoped-retrieval columns (list)
+    if spec.get("source_layer"):
+        fm += f"source_layer: {_yaml_scalar(spec['source_layer'])}\n"
+    if spec.get("source_origin"):
+        fm += f"source_origin: {_yaml_scalar(spec['source_origin'])}\n"
+    if spec.get("analyst_role"):
+        fm += f"analyst_role: {_yaml_scalar(spec['analyst_role'])}\n"
+    if spec.get("canon_weight") is not None:
+        fm += f"canon_weight: {_yaml_scalar(spec['canon_weight'])}\n"
+    if spec.get("applies_to_filter"):
+        fm += f"applies_to_filter: {json.dumps(spec['applies_to_filter'])}\n"
+    if spec.get("applies_to_model"):
+        fm += f"applies_to_model: {json.dumps(spec['applies_to_model'])}\n"
+    fm += f"""---
 
 # {spec['claim']}
 
