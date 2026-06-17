@@ -611,6 +611,1023 @@
         "n_perspectives_returned": 1
       },
       "result": "written-no-commit"
+    },
+    {
+      "label": "Stallion Asset / Amit Jeswani",
+      "result": "error",
+      "error": "'whisper_local'"
+    },
+    {
+      "label": "Stallion Asset / Amit Jeswani",
+      "result": "error",
+      "error": "Expecting ',' delimiter: line 167 column 68 (char 11563)"
+    },
+    {
+      "label": "Stallion Asset / Amit Jeswani",
+      "channel_slug": "stallion-asset",
+      "author_slug": "amit-jeswani",
+      "tag": "yt-stallion-asset-20260617T090233",
+      "at": "2026-06-17T09:02:33.205097+00:00",
+      "n_enumerated": 71,
+      "n_kept_after_filter": 71,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 71,
+        "from_cache": 71,
+        "apify_batch": 0,
+        "whisper_backlog": 0,
+        "errors": 0,
+        "apify_runs": 0
+      },
+      "n_transcribed": 59,
+      "n_candidates": 236,
+      "n_after_dedup": 235,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 220,
+      "n_quotes_stripped": 131,
+      "checker_drops": [
+        {
+          "reason": "over-cap",
+          "claim": "More money is lost buying bad companies at cheap prices than buying good companies at somewhat expensive prices."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus on companies showing explosive growth and positive momentum during earnings season, using management commentary an"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Trim positions back to target weights after sharp price run-ups to manage risk and avoid overexposure to hot themes."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Hold elevated cash only when unable to find new high-quality ideas or when existing holdings no longer offer sufficient "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In bull markets, high return expectations can rise unsustainably, but true opportunities are scarce; discipline is neede"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize industry leaders who are rapidly gaining market share and scaling faster than peers, as these are likely to b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exclude companies growing below 14% (nominal GDP) and focus on those capable of growing at 1-2x GDP, as high growth is e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor businesses that consistently reinvest capital at high rates of return (20-35%+ ROC), as this compounds value and s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio changes are driven by opportunity cost—only sell a position to buy a demonstrably superior alternative, not to"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are often industry leaders who consistently execute and gain market share, even when sector-wide grow"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Monopolistic or dominant players with scale advantages can sustain high growth and returns, as seen in sectors where a f"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Aggressive, sustained capital investment by market leaders can deepen their moat, outpacing competitors and signaling en"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should seek high-growth, high-ROCE businesses trading at reasonable valuations, as rerating and earnings growt"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize investing in companies with the highest possible growth rates, but only at valuations that are reasonable rel"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Seek businesses that consistently reinvest 100% of their cash flows at high returns on capital, as this signals exceptio"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor sector leaders that demonstrate scalable growth and sustained market share gains, as these traits underpin durable"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Pursue investments in industries with strong tailwinds and proven executors, but size positions small and accept occasio"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business must be a market leader and deliver at least 30% growth to qualify as a high-quality investment, especially i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sectors facing significant regulatory or terminal risks should be avoided until uncertainty is resolved, even if valuati"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "As bull markets mature and breadth peaks, portfolios should be shifted toward higher-quality, more secular growth compan"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment allocations are actively adjusted based on real-time growth data, and positions are exited when growth falls "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business consistently gaining market share, especially in a challenging industry environment, signals durable competit"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained high returns on invested capital combined with 25-30% growth justify paying premium multiples for a business."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If the margin of safety is unclear or difficult to assess, the business is disqualified from investment regardless of it"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Leveraged businesses are only investable if they demonstrate extraordinary growth (30-40%+); moderate growth does not ju"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business must demonstrate at least 15-20% secular growth to be considered for investment; lower growth is only accepta"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The portfolio is managed like a cricket team, with only the best 25 players (stocks) selected and underperformers replac"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained earnings growth and market leadership are prioritized; as long as a company continues to deliver strong number"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation premiums are justified only when accompanied by high growth; otherwise, positions are trimmed or avoided, and "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In risk-off or overextended markets, shift portfolio allocation from emerging monopolies to proven monopolies with long "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize investing in clear sector leaders with dominant market share and minimal competition, as profit pools concent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Seek high-growth companies but only invest when valuations are reasonable relative to expected profit growth and industr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exceptional inventory turnover combined with high gross margins signals a hard-to-replicate business model and potential"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Rapidly exiting positions when thesis breaks, without emotional attachment, is essential to managing risk and capturing "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions are made based on pre-defined frameworks; when a framework fails, the position is exited promptly."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High valuations for tech companies are only justified if they deliver 40-50% growth rates; otherwise, traditional player"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In bull markets, the market often prices in several years of expected growth immediately, requiring investors to continu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies growing earnings at 20-30% with reasonable valuations to outperform broad indexes regardless of mac"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Monitor quarterly earnings closely to identify and ride emerging business leaders, as consistent high growth signals pot"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Look for entrepreneurs capable of hyperscaling in fragmented markets, as this signals potential for durable leadership a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even with top-notch execution, avoid investing in companies where valuations are excessively high, as this undermines lo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses that consistently reinvest 100% of operating cash flows at high ROICs signal durable franchises and superior "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When an entire sector transitions from losses to profits, outsized and trending stock moves often follow, creating alpha"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In consumer companies, higher revenue growth rates justify higher valuation multiples, while slowing growth leads to rap"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Rapidly exiting positions where growth and performance deteriorate is essential to protect portfolio returns and avoid c"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent market share gains, especially in challenging environments, signal a durable competitive advantage."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses with high fixed costs and scalable revenues can deliver outsized profit growth when revenues rise, due to ope"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investing based on short-term events or one-off booms is avoided; focus remains on sustainable, long-term growth drivers"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For leveraged financials, only those growing significantly faster than industry and nominal GDP warrant holding; otherwi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent and superior execution is the primary filter for identifying durable franchises; market leaders who reliably "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Crossing a significant profit threshold (e.g., ₹100 crore) in consumer companies often signals the potential for rapid s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Companies in the ₹50,000–1,00,000 crore market cap range with secular 20%+ growth rates are likely candidates to become "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attractive franchises are those with high ROIC and strong growth, especially when their valuations are significantly low"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market leadership tends to rotate in 18-21 month cycles, with entire sectors moving together and then undergoing prolong"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When a neglected sector transitions from loss to profit, it often presents outsized investment opportunities."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid entering a sector rally in its late stage, even if recent performance has been strong, to preserve alpha and reduc"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying new sector leaders requires close tracking of execution and market share gains, not just thematic trends."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The shift to digital lending is inevitable, and businesses that enable instant, frictionless credit access will have a d"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior user convenience—such as instant loan disbursal—creates a competitive moat in financial services."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Traditional lending models requiring paperwork and in-person visits are likely to be disrupted due to their inefficiency"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Observing high digital loan adoption rates in markets like China can inform expectations for similar shifts in India."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exceptional execution capability is a critical factor in scaling businesses and creating shareholder wealth, often more "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses that transition from losses to profitability often create significant wealth, making this inflection a key si"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Platform businesses with non-linear cost structures can scale revenues without proportional cost increases, leading to h"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Within any sector, consistently backing the highest-growth companies is essential, as market rewards for growth far outw"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Low current branded consumption in India signals long runway for growth as consumers upgrade to branded goods."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Comparing Indian companies' profit pools to global peers highlights potential for domestic market expansion."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Highly fragmented industries with small profit pools per player indicate opportunities for consolidation or outsized gro"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Structural shifts in consumer behavior, such as moving from unbranded to branded products, can drive multi-year compound"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Comparing the current Indian mutual fund industry to the historical trajectory of the U.S. market helps estimate potenti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Industry growth is often propelled by broader macroeconomic expansion, as seen in the U.S. where GDP growth coincided wi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises benefit from long-term compounding in industry scale, which can transform modest beginnings into mass"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognizing patterns in market evolution across geographies enables investors to anticipate similar growth phases and st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In capitalist systems, wealth creation is highly concentrated among a small number of individuals and companies."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Periods of rapid economic expansion create outsized wealth opportunities compared to previous eras."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The key investment question is not whether wealth will be created, but who will capture the disproportionate share of it"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Not all participants benefit equally from economic growth; identifying the few exceptional companies is essential."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Small-cap investments should be considered only when the company demonstrates clear market leadership and the potential "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The most durable franchises are built by promoters driven by ambition beyond personal wealth, who consistently execute a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company that cannot grow earnings at least at the rate of nominal GDP (14% CAGR in India) is not considered for invest"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In periods of exponential economic expansion, investors should focus on identifying secular, scalable opportunities acro"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio weights are dynamically adjusted based on quarterly growth rates, rewarding high performers and reducing expos"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Allocate small capital to high-upside, high-uncertainty opportunities, scaling up only if execution matches expectations"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In bull markets, even mediocre businesses can deliver strong returns if bought at attractive valuations, but long-term h"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prefer investing in industry segments (e.g., auto ancillaries) with clearer growth visibility and less disruption risk, "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identify durable franchises by tracking which companies outperform their peers during industry downturns, as these are l"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In lending businesses, owning the distribution network is a more sustainable moat than capital access, as capital become"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintain a disciplined, data-driven approach by reviewing quarterly results to identify which companies consistently del"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assess true earning power by adjusting for non-recurring items such as one-off credit reversals or asset sales, rather t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are those that consistently gain market share and scale to become dominant players within their secto"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In periods of heightened uncertainty, businesses with questionable corporate governance should be strictly avoided, as t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When market breadth narrows, focus should shift from broad sector bets to careful selection of individual stocks with st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Effective risk management and patience are crucial in narrow markets, as money-making opportunities concentrate in a sma"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid cyclical, low-quality, government-linked (B2G) businesses because consistent compounding is difficult and gains ar"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize businesses that are clear market leaders with scalable growth and the potential for operating leverage, as th"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Growth is essential, but it must be bought at a reasonable valuation; even high-growth stocks require discipline on entr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The biggest returns come from identifying businesses that transition from low P/E (neglect) to high P/E (market leadersh"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained market share gains, especially when paired with high returns on capital, are a core indicator of a durable fra"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoiding significant allocation to lower-quality businesses, even during their rallies, protects long-term returns and r"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prefer businesses that grow at least twice as fast as their industry and can reinvest capital at high rates of return, a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Wait for attractive entry points in quality businesses, especially during periods of supply-driven price weakness, to en"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Adapt investment strategy to market phase: chase emerging and proven monopolies in bull markets, tilt toward quality in "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies where strong earnings growth is confirmed by corresponding stock price appreciation; avoid business"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identify and invest in emerging monopolies with high growth rates, as they offer outsized wealth creation especially dur"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognize inflection points in per capita income as triggers for multi-decade compounding, driven by consumer behavior s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market leadership is a non-negotiable criterion; only companies with clear leadership in their segment are considered, a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses that can consistently reinvest cash flows at high ROIC in large opportunity spaces are preferred, as this ena"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Only companies with predictable, scalable, and durable earnings growth are investable; businesses exposed to unpredictab"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Management selection hinges first on ethics (unethical management is valued at zero) and second on capability to scale a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable investing success comes from recognizing and acting on repeatable patterns, whether they arise from fundamentals"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustainable wealth is created by owning companies that are or can become market leaders in large, scalable opportunity s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Position sizing should be determined primarily by expected downside in adverse scenarios, not just upside potential, wit"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For a company to be a long-term compounder, it must combine high growth rates with high returns on invested capital (ROI"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustainable long-term winners are typically those who dominate expanding profit pools within their sector, often with on"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The ability to reinvest a high percentage of earnings at high returns on incremental capital over long periods is a key "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus on sectors with large, secular, and scalable opportunities—such as consumer, pharma, technology, and financials—wh"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing unit economics and the ability to create sticky customer habits is essential for valuing durable franchises, e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus on businesses with intrinsic 20-25% compounding capabilities and strong competitive advantages, rather than trying"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintain a portfolio balance between high-growth (offensive) and defensive sectors to protect downside in crises and par"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Do not attempt to time the market; remain invested through all cycles, as timing efforts often lead to suboptimal outcom"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies that can reinvest a high proportion of capital at high ROIC, as this drives long-term value creatio"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stallion Asset judges durable franchises by four criteria: large opportunity size, market leadership, management with st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stallion Asset prefers investing in 'shark in an ocean' businesses—market leaders in industries with massive opportunity"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stallion Asset seeks companies with monopoly or dominant market share, since profit pools are disproportionately capture"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stallion Asset favors asset-light businesses that generate high returns on incremental capital and can consistently rein"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When evaluating mid and small caps, prioritize market leadership over cheap valuations, as only market leaders tend to b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Concentrate on sectors where products are essential to customers and less sensitive to economic cycles, such as consumer"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Reduce portfolio beta during bear markets and increase it in bull markets to manage risk and drawdowns."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained growth, especially in companies able to reinvest at high returns on capital, is the primary driver of long-ter"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should not question the prevailing market trend during bull markets and remain fully invested as long as the t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In bull markets characterized by narrow rallies, avoiding companies with management risk is crucial, as leadership quali"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should only consider small-cap stocks when their growth rates significantly exceed those of large caps, ideall"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable real estate franchises are distinguished by superior unit economics, scalable asset-light business models, and s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In financial companies, the primary filter is trust in the promoter, as opaque books and governance issues can destroy v"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor financials with predominantly retail loan books over wholesale/corporate books, as retail franchises are more resi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For highly leveraged conglomerates, the main investment trigger is successful deleveraging, which unlocks compounding po"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Be cautious of businesses where pricing and distribution are heavily controlled by government, as regulatory volatility "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Buying high-quality businesses during significant market corrections provides a margin of safety and long-term value."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Proven moats allow businesses to weather economic slowdowns, with their market position remaining intact even if near-te"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For financial companies, sustainable high return on assets (ROA) is more critical than growth for justifying premium val"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses with platform characteristics can improve with scale, defying the typical trend of declining returns as size "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In highly leveraged financial businesses, the quality and trustworthiness of management is the primary factor to assess,"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Buying stocks that have fallen due to corporate governance issues is not value investing; only buy quality companies in "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In sectors like financials and consumer, following price action and favoring stocks at new highs can be a practical way "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In fragmented and risky sectors, focus on scalable market leaders with potential to consolidate market share, as quality"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize a portfolio of consistent, high-quality compounders over chasing short-term rallies in lower-quality or small"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Do not invest in companies that have happy customers and employees but lack sound unit economics or sustainable profitab"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prefer businesses with proven ability to scale and dominate their sectors, as these are more likely to create enduring m"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Share buybacks are only value-accretive when executed at low valuation multiples relative to reinvestment alternatives; "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are defined by high growth, high return on equity, and leadership in their sector; only these busines"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Only a select few business models, such as financials and consumer companies, improve with scale, while most others dete"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should favor companies exhibiting both strong growth and positive price action, as these signal underlying bus"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Low-quality stocks are best avoided except in the final phase of a bull market; during early or mid phases, focus should"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Unusual price recoveries in large-cap stocks after sharp declines signal strong market conviction about positive develop"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Targeting companies with 20-25% growth rates enables both earnings growth and valuation re-rating, especially when exiti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "During bear markets, focusing on a few sectors with higher growth prospects and avoiding unfamiliar areas enhances disci"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When evaluating financial companies, prioritize high return on equity and strong promoter quality as primary criteria fo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are built by entrepreneurs who can scale up in large opportunity spaces, not just by the size of the "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses where promoters have a track record of not distributing wealth to shareholders are avoided, as poor capital a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investing focus is placed on companies making new highs and emerging as new leaders, rather than legacy leaders from pre"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Insurance businesses have strong moats due to the long-term trust required by customers, making it difficult for new ent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In bull markets, focus on earnings growth; in bear markets, prioritize balance sheet and promoter quality."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Buy high-quality, debt-free, consistently growing compounders when they correct significantly, as their long-term growth"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Treat cyclical businesses with caution, relying on price action and exiting when momentum fades, while holding secular g"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Accept that precise valuation is difficult for high-quality, cash-generative businesses; focus on long-term compounding "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Segment companies into four types—high-growth leaders, consistent compounders, inconsistent performers, and cyclicals—to"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The largest investment gains are made by identifying and concentrating on the emerging leaders of the next bull market, "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid cyclical businesses during bear markets due to their disproportionate downside risk, even if they offer high upsid"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are typically sector leaders with secular, predictable growth and high market share, as these busines"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Government and PSU companies are avoided because their incentives are not aligned with minority shareholders and capital"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses with high return on capital and predictable, contracted cash flows are preferred, as they reduce risk and enh"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In periods of macro or valuation uncertainty, capital protection takes precedence over aggressive alpha-seeking, favorin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "As bull markets mature, investors tend to compromise on portfolio quality by accumulating lower-quality ('junk') stocks,"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor market leaders with durable competitive advantages over smaller, faster-growing competitors, as leadership and qua"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "After sharp corrections in midcaps, wait for a period of consolidation and evidence of a durable trend before deploying "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Monitor global capital flows (e.g., MSCI Emerging Market Index) and underlying company growth rates as the two most corr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus on companies and sectors with consistent, durable growth trends, as these generate outsized returns regardless of "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid companies with questionable corporate governance, as markets are unforgiving of governance failures even if short-"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Leaders of previous bull markets rarely lead the next; new cycles bring new sector and company leaders, so avoid anchori"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Seek investments capable of delivering 25%+ annual returns, as lower-return opportunities are better suited for passive "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize sectors or companies where high earnings growth is visible and likely to persist for multiple quarters, as th"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identify which sector is poised to lead the next phase of the bull market, as sectoral leadership rotates and drives out"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When valuations are already high, future returns are driven almost entirely by earnings growth, not by further re-rating"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Reduce exposure to low-quality or speculative stocks during late-stage bull markets or corrections to preserve capital a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When a sector is distressed and most players are struggling, organized leaders with strong brands can gain market share "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable real estate franchises are typically leaders within their core micro-markets; expansion outside their establishe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid sectors or companies where valuations are high but growth rates are unlikely to justify those multiples, especiall"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent, timely execution of projects—especially when most competitors are impaired—is a key indicator of franchise q"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies experiencing major positive changes—such as new products, management shifts, or favorable policy—th"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Use strong price action as confirmation that the market recognizes and rewards the underlying business momentum."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintain a concentrated portfolio but apply strict risk management to limit downside in adverse markets."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Accept calculated risks in pursuit of outsized gains, understanding that not every position will succeed but overall ret"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market cycles progress from high growth/high quality to high growth/low quality, then to no growth/no quality; recognizi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Promoter buying in cyclical sectors is a strong indicator of potential wealth creation, especially when paired with redu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In infrastructure, only companies with proven execution track records are discounted for future growth; poor executors a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Leaders of the previous bull market typically underperform in the next cycle, so avoid over-allocating to sectors that l"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term investors should not be distracted by short-term market corrections or volatility, as these are normal in an u"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In sectors where most players are struggling financially, prioritize companies with robust balance sheets and superior e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Major disruptions (e.g., regulatory changes, demonetization) create lasting trends and accelerate market share shifts fr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent project execution ahead of schedule and a roster of high-quality clients signal a durable franchise with supe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior market participants focus on reacting to market movements rather than attempting to predict them."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market direction is primarily determined by the flow of funds, both in the short and long term, rather than domestic new"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Tracking the MSCI Emerging Market Index explains a significant portion of Indian market movements, making it a practical"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Domestic news flow is more useful for identifying which sectors within a market may outperform, rather than for predicti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Digital businesses with strong network effects tend to become winner-take-all markets, where the leader captures disprop"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Subscription-based digital businesses with high fixed costs can achieve significant operating leverage as user growth dr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Leveraging an existing user base to expand into adjacent, scalable services (like wedding services) can unlock substanti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuing digital franchises involves comparing market cap to sales and EBITDA multiples against relevant domestic and glo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Patience in waiting for a better entry price can yield superior opportunities, especially after a stock breakdown."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market excitement around special situations like buybacks often overstates the risk-reward, requiring careful scenario a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating buyback opportunities through best, base, and worst-case scenarios clarifies the real margin of safety."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A technical breakdown below long-held price ranges signals caution, as it may indicate underlying business or sentiment "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When most industry players are struggling or loss-making, the few profitable leaders are likely to outperform significan"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Value the business by separating operating earnings and net cash, applying a conservative multiple to earnings and addin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company with dominant market share in a high-margin segment, especially when competitors are weak, possesses a strong "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses with long-term, recession-resistant demand from government or defense customers are structurally less exposed"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to time market corrections is riskier and less profitable than focusing on stock selection."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Major market crashes tend to follow periods of rapid, outsized gains over a few years."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The present bull market's gradual rise suggests lower risk of a severe crash compared to previous sharp rallies."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating crash risk requires understanding historical market cycles and the magnitude of prior rallies."
+        }
+      ],
+      "written_slugs": [
+        "predictable-earnings-over-uncertainty",
+        "competition-as-disqualifier",
+        "dynamic-allocation-based-on-execution",
+        "initial-low-valuation-for-high-growth",
+        "high-growth-market-leadership",
+        "dynamic-portfolio-churn",
+        "execution-over-macro",
+        "opportunistic-small-bets",
+        "earnings-confirmation-over-narrative",
+        "sector-rotation-and-trend-duration",
+        "bet-on-large-earnings-inflections",
+        "quality-and-flexible-capital-allocation",
+        "position-sizing-by-relative-risk-reward",
+        "prefer-market-leaders-with-high-growth-and-roc",
+        "initial-buy-at-reasonable-valuation-then-ride-growth"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3189,
+        "after": 3205,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/know-your-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-valuations.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
