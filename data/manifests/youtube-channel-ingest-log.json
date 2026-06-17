@@ -20847,6 +20847,1869 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "SOIC",
+      "channel_slug": "soic",
+      "author_slug": "soic",
+      "tag": "yt-soic-20260617T110944",
+      "at": "2026-06-17T11:09:44.538680+00:00",
+      "n_enumerated": 556,
+      "n_kept_after_filter": 556,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 556,
+        "from_cache": 0,
+        "apify_batch": 113,
+        "whisper_backlog": 443,
+        "errors": 0,
+        "apify_runs": 5
+      },
+      "n_transcribed": 113,
+      "n_candidates": 449,
+      "n_after_dedup": 449,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 434,
+      "n_quotes_stripped": 24,
+      "checker_drops": [
+        {
+          "reason": "not-a-principle",
+          "claim": "A lender's ability to deliver high growth without compromising asset quality (i.e., maintaining low NPAs) over long peri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversifying across multiple loan products and customer segments reduces concentration risk and enhances franchise resil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining prudent leverage ratios and proactively raising capital before hitting internal thresholds fortifies the bal"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A consistently high price-to-book multiple enables a lender to raise growth capital with minimal dilution, reinforcing i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require investing in ideas that are not already consensus, as consensus pricing bakes in all"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Second-order thinking—anticipating not just the obvious outcomes but the range of possible scenarios and how consensus m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining objectivity and a disciplined selling process—by tracking thesis and antithesis pointers—prevents emotional "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Blocking out short-term market noise and focusing on long-term business fundamentals enables investors to profit from ch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining moderate concentration with diversification allows an investor to benefit from both approaches while managing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Limiting individual stock allocation to around 8-9% helps control downside risk from any single position."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a portfolio of 13 to 20 stocks strikes a balance between focus and diversification."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversification acts as a safeguard against severe losses during market corrections."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies can find durable advantages by identifying and occupying 'white spaces'—market segments underserved by incumbe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Associating a brand with specific lifestyles or subcultures (e.g., extreme sports) can create a defensible moat by deepe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expanding product variations (such as flavors or packaging) helps capture additional market segments and strengthens com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly reassessing the market for overlooked or emerging customer needs enables companies to discover new growth oppo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses with consistent earnings growth above 20-25% supported by industry tailwinds, as this signals dura"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor companies that efficiently convert operating profit into free cash flow and maintain low leverage, indicating high"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess valuation in relation to earnings growth, seeking situations where high earnings growth is not fully reflected in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Share buybacks in small and mid cap companies signal real cash flow and management confidence, serving as a useful filte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A near 100% renewal rate in a business suggests strong customer stickiness and recurring revenue, contributing to a dura"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing business segments with high return on capital and robust EBITDA margins enhances the likelihood of finding "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Demergers can unlock value by separating high-quality business segments from less attractive ones, clarifying intrinsic "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Conducting a targeted Google search for the promoter's name alongside keywords like 'fraud' or 'legal case' helps uncove"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reviewing historical case studies from specialized publications such as Moneylife can reveal long-standing corporate gov"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evidence of corporate governance issues is a strong disqualifier when evaluating the durability of a franchise."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reducing excessive debt through asset sales and capital raising enhances a company's financial resilience and margin of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Streamlining complex corporate structures can improve operational focus and unlock synergies, strengthening competitive "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Divesting non-core assets allows management to concentrate resources on core competencies and higher-return opportunitie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous innovation and entry into emerging sectors are crucial for maintaining and expanding durable competitive moat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dividend yield is a reflection of management's capital allocation decisions, indicating whether they see attractive rein"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A high dividend yield often signals that the company's core business is not growing, as excess cash is returned to share"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dividends are attractive only when the core business is also growing and generating strong free cash flow."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dividends are a negative signal if the core business is stagnating, as it suggests limited reinvestment opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply a time-based stop loss to companies that fail to execute or perform over a defined period, such as six to seven qu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Implement a 40% price stop loss for long-term holdings when a stock declines sharply without sector-wide issues or negat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using stop loss mechanisms helps manage risk and maintain discipline in long-term investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly monitor business execution and performance as a proxy for franchise durability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained subscriber growth is a key signal of a durable competitive advantage in streaming businesses; slowing growth s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Analyzing the impact of external shocks, such as geopolitical events, helps clarify underlying business trends by separa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Experimenting with price increases for shared accounts tests the business's pricing power and its ability to protect mar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rising competition from traditional media companies launching streaming services signals potential weakening of a compan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sell a stock when the original investment thesis no longer holds due to fundamental changes in the business."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A significant negative change in management can invalidate the investment thesis and justify selling."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a stock's valuation becomes extremely high without matching exponential growth prospects, consider selling."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If even the most optimistic projections do not justify holding, invert the thesis and sell."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding a balance sheet requires distinguishing between sources of funds (equity and liabilities) and uses of fund"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Classifying assets as current or non-current based on their expected use within or beyond one year helps assess a compan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Separating liabilities into current and non-current by their repayment timeline is essential for evaluating a company's "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using personal finance analogies (like FDs and current accounts) can make the concepts of current and non-current assets"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Tracking the public portfolios of renowned investors can serve as a starting point for idea generation, but requires fur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on public filings only reveals stakes above regulatory thresholds, so the information is inherently incomplete."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recent buy or sell activity by super investors is a useful signal but not a standalone reason to invest; deeper diligenc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Filtering good from bad investment ideas sourced from others' portfolios requires independent research within one's own "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Free cash flow represents the true cash left for shareholders after all operational and capital expenditures."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies with high free cash flow are consistently valued higher by the market than those with low free cash flow."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained growth in free cash flow at 15–20% annually signals a high-quality business that commands premium market valua"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding free cash flow through a personal budgeting analogy helps clarify its importance for both individuals and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assets without earnings, like gold, are often considered less attractive investments compared to equities that generate "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gold's role in enforcing savings and discouraging frequent selling can help individuals compound wealth over time."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional motivations, such as the desire to save, can drive investment decisions and influence long-term outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating an asset's historical compounding rate provides context for its investment merit relative to alternatives."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buy high-quality businesses and hold them untouched for decades to realize superior long-term returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Portfolios left untouched often outperform those managed actively, highlighting the value of patience and inactivity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Screen for companies with consistent sales growth above 12% annually for at least five years to identify potential compo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Select companies with return on equity above 20% for five consecutive years as a sign of durable competitive advantage."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Return on Capital Employed (ROCE) is considered a 'holy grail' metric for evaluating business quality and durability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "ROCE should be calculated using net fixed assets plus net working capital as capital employed, focusing on where the bus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business consistently earning over 20% ROCE likely possesses strong moats."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business generating less than 15% ROCE in the Indian context is likely misallocating capital or facing structural issu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term patience is essential for compounding wealth in the stock market."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent monthly investments over many years can reliably build significant wealth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Increasing investment amounts as income rises accelerates wealth accumulation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Setting a clear target return rate and time horizon provides a practical framework for achieving financial goals."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learning capital allocation through narrative helps internalize core investing principles more effectively, especially f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Re-reading foundational investing texts deepens understanding of key principles."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a concept is grasped independently by multiple novices, it signals clarity and foundational value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Significant insider share purchases are interpreted as a positive signal about the company's prospects."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically checking official sources for insider trading disclosures is a practical way to monitor management's conv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Insider buying, when combined with other positive signals, can contribute to a lollapalooza effect driving stock perform"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Insider buying indicates management's alignment with shareholder interests and confidence in future owner earnings."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's dominant market share signals a durable competitive advantage in its industry."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A substantial order book from government contracts provides revenue visibility and reduces business risk."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Serving both defense and non-defense customers (like mining) strengthens a company's resilience as a sector proxy."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expanding into related defense products (e.g., drones, military wallets) enhances a company's strategic position and sec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Return on equity (ROE) is a core metric to judge how efficiently a business generates profits from shareholders' capital"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Breaking down ROE into net profit margin, asset turnover, and financial leverage helps reveal the true drivers of busine"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses with either high net profit margins or high asset turnover, as these signal superior profitability or "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess whether high ROE is driven by genuine business strength or by excessive financial leverage, as the latter can mas"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained EBITDA margins far above industry averages signal a durable competitive advantage."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently high return on capital employed is a key indicator of business quality and capital efficiency."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dominance in core products and strong ties with global innovators reinforce a company's competitive position."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Being the lowest-cost producer across the portfolio can create near-monopoly conditions and protect margins."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A low price-to-earnings (PE) ratio can be misleading if recent earnings are inflated by exceptional, non-recurring gains"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should distinguish between book gains from investments and sustainable operating earnings when evaluating a co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The presence of IPO lock-in periods restricts immediate monetization of investment stakes, impacting the company's liqui"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The market value of equity stakes held by a company should be adjusted for realization constraints and not equated direc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying business rivalries and sector histories in analogous markets helps build contextual understanding before analyz"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Examining the evolution of competition in established markets reveals how moats are built and challenged over time."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Breaking down a business to first principles clarifies the core drivers and risks, aiding in fundamental analysis."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Listening to breakdowns of global industry leaders provides transferable insights for analyzing similar businesses in ot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses where the cost of production is low and profit margins are high."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize companies whose customers repeatedly return to purchase their products."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Customer loyalty acts as a durable moat, protecting the business from competition."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Look for opportunities in sectors like FMCG, pharma, or electrical goods where repeat purchases are common."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business with a huge size of opportunity is more likely to achieve significant long-term growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent reinvestment and expansion, such as ongoing capex, signals a company's ambition and potential for compounding"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A steady increase in employee count over years, as seen in annual reports, can indicate underlying business growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Serving tier one clients, especially in B2B, reflects business quality and strengthens competitive advantages."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses selling directly to consumers (B2C), such as FMCG, tend to have high return on capital employed and low money"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "B2B businesses often face longer working capital cycles and lower return on capital due to higher receivables."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses serving governments (B2G) typically have low return on capital and significant capital tied up in receivables"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses dealing with institutions (B2I) generally have higher return on capital than B2G, though some capital remains"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Following sector-specific experts helps deepen understanding within one's circle of competence, improving investment jud"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying forensic accounting insights is crucial for assessing the true quality of financials, especially in banking and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep sectoral knowledge enables more accurate estimation of a business's intrinsic value by understanding industry-speci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Observing investors who emphasize conviction and patience can reinforce the importance of temperament in long-term inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess whether the business's performance depends on a key leader or if its franchise is robust enough to thrive under a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate how much store expansion and operating profit growth are attributable to the current leadership versus structur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consider CEO resignation as a potential risk to continuity and future earnings, requiring a reassessment of margin of sa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply the 'fanatic vs fool' test to judge whether the franchise's durability relies on exceptional management or inheren"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using industry-wide and trade data helps build contextual understanding before analyzing individual companies."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mining long-running investor forums for company threads uncovers nuanced, crowd-sourced insights and historical perspect"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Tracking portfolio XIRR enables ongoing assessment of capital allocation effectiveness and owner earnings."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reviewing company conference calls directly provides primary information about management, strategy, and competitive pos"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gross profit, derived by subtracting cost of goods sold from sales, is a foundational measure for assessing a business's"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically subtracting key expense categories (COGS, SG&A, depreciation, interest, tax) reveals the true profitabili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "EBITDA and EBIT are critical checkpoints for evaluating a company's operating performance before the effects of financin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Earnings per share, calculated after all expenses and taxes, is the ultimate metric for assessing value delivered to sha"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC uses high sector CAGR as a proxy for industry durability and future value creation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC looks for sectors benefiting from macro trends like 'China plus one' as a source of sustainable competitive advanta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC focuses on subsectors and companies with above-average growth within broader industries, believing they may possess"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC identifies sectors at the cusp of cyclical recovery, such as capital goods, as timely opportunities for value creat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Projecting index levels involves forecasting earnings per share growth and applying a reasonable long-term average P/E m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assuming future earnings growth rates based on historical averages is a common approach to estimate long-term outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using the long-term average P/E ratio as a valuation anchor helps avoid over-optimistic or pessimistic projections."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding earnings growth over long periods can lead to significant increases in index levels, especially when paired "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid companies with high debt-to-equity ratios, as excessive leverage increases the risk of business failure."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Steer clear of businesses with persistently poor cash flows, since they may need to take on unsustainable debt to fund g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not invest in companies with poor corporate governance, as dishonest management can destroy shareholder value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid engaging in futures and options trading, as it introduces unnecessary risk and speculation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are vulnerable if their products can be easily replaced by newer alternatives, so investors should as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong barriers to entry, such as brand loyalty or distribution advantages, help protect a company's competitive positio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High competitive rivalry can erode profitability and threaten a franchise, so investors should analyze industry dynamics"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The bargaining power of suppliers and consumers determines pricing power; franchises with weak consumer bargaining or st"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For diversified companies with distinct business segments, use Sum-of-the-Parts (SOTP) valuation to assign different mul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Low employee attrition rates are a significant competitive advantage in IT services, contributing to premium valuations "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A disciplined capital allocation policy, such as committing a high percentage of net income to dividends, reduces the ri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that grow organically, rather than through frequent acquisitions, tend to command higher valuation multiples "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective capital allocation is fundamentally about brutal prioritization of time and resources, both for individuals an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing investments in companies with durable competitive advantages allows investors with limited time to avoid th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a strong valuation discipline and seeking misunderstood or underappreciated companies provides downside prot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A concentrated portfolio of simple, easy-to-understand businesses is preferable for professionals with limited time, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust investing process involves understanding and selectively applying multiple frameworks—such as deep value, growt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Special situation investing seeks idiosyncratic, event-driven opportunities that can create outsized returns, often inde"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying businesses entering periods of strong, fundamental momentum—such as earnings growth and margin expansion—can"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Incorporating forensic analysis into the investment process is essential for detecting accounting loopholes and avoiding"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying and investing early in long-duration structural themes, even if not at the very start, can yield significant"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep domain expertise and bottom-up analysis are essential in chemicals and pharma because each company has unique growt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust investment framework in chemicals and pharma should prioritize safety and compliance, product portfolio quality"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Scalability is critical for generating outsized returns; businesses with high scalability offer greater longevity and po"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain skepticism when management narratives shift, especially regarding explanations for revenue volatility, and wait"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Track segmental margin evolution and revenue mix shifts to assess durability and quality of earnings, focusing on high-m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Monitor capital allocation discipline during acquisitions, as overpaying for inorganic growth can erode future returns a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strengthening catalog increases negotiating power with digital service providers, enhancing pricing power and durability"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises often benefit from value migration, where industry leadership shifts due to technological or strategi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acquiring complementary businesses (bolt-ons) is a key method to expand capabilities and create synergies, enabling non-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise should actively diversify its revenue base across geographies and clients to reduce concentration ri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong corporate governance and clean promoter intentions, evidenced by fair distribution of proceeds and transparent ac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise is built by strategic differentiation that adds value and enables profitability, not by merely striv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consciously making trade-offs, such as avoiding vertical integration to prevent principal-agent conflicts, can help esta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on a robust investment process rather than short-term outcomes helps investors navigate uncertainty and avoid m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mapping the industry value chain clarifies profit pools and competitive advantages, enabling better identification of du"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding global geopolitical shifts and trade tensions is essential for identifying durable industry trends and eme"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When global supply chains shift due to geopolitical or environmental pressures, companies positioned to benefit from imp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regulatory changes, such as anti-pollution clampdowns or import duties, can create structural advantages for compliant o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When dominant players vacate lower-value or high-compliance segments, niche and specialized domestic companies can captu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Breaking down a company's segmental financials is essential to identify which divisions drive profitability, margin stab"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuation multiples reflect the underlying business mix, with B2C and low working capital segments commanding higher mul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building an independent investment framework, rather than copying others' convictions, is crucial for maintaining convic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying and monitoring macro risks such as foreign currency volatility and geopolitical instability is essential, as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained EBITDA margins significantly above industry norms signal a durable competitive advantage in auto ancillary bus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term customer retention, especially in B2B manufacturing, is a strong proxy for product stickiness and business qua"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a company's valuation bakes in perfect execution and rapid growth, the margin of safety is low; it's prudent to pas"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strategic vertical integration and acquisition of proprietary technologies can create entry barriers and reinforce compe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC prioritizes companies with consistent earnings growth of 15-20% and strong profitability as a baseline filter for d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC seeks sectors experiencing structural tailwinds, viewing them as essential for long-term compounding and franchise "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC emphasizes return on incremental invested capital as a key metric, preferring businesses that can deploy new capita"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC stresses the importance of patience and discipline in small and mid-cap investing, accepting volatility as part of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Obvious physical growth in an industry does not guarantee profits for investors, as industry economics may be structural"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to raise prices without losing customers is the single most important factor in evaluating a business's qual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Industries requiring continual heavy capital spending, regardless of returns, are dangerous traps for investors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that loses its monopoly or franchise status due to technological or structural change can rapidly become unin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investing in strong, high-quality businesses over simply seeking cheap valuations, as poor quality at low pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Select companies where earnings are likely to double in three to four years, as sustainable long-term returns are anchor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's ability to consistently gain market share is the most important evidence of competitive advantage and high b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt a probabilistic mindset and diversify across 15–20 stocks to balance risk and improve odds of capturing outsized w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are often found in industries with high entry barriers and significant market share, as these conditi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguishing between cyclical and structural businesses is essential, as cyclicality can undermine the perceived safet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Multiple small advantages—such as just-in-time inventory, logistics scale, and semi-branding—can collectively create a d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even dominant brands are vulnerable to moat attacks; high switching costs and brand loyalty can enable recovery from set"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC values companies that concentrate on a limited number of products to achieve absolute market dominance, rather than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC prefers businesses that are fully backward integrated, as this reduces margin volatility and enhances control over "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC sees value in companies that avoid entering segments where they would compete with their own customers, thereby min"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC identifies process expertise and economies of scale as key sources of competitive advantage, enabling sustained hig"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with reinvestment moats, where profits can be consistently reinvested at high returns, are more likely to com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The impact of investment success is determined more by position sizing than by the number of multi-baggers; concentrated"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing requires a probabilistic mindset, openness to new information, and readiness to revise or invert theses when f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatility is an unavoidable part of long-term investing, and enduring it with patience is essential to benefit from com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful problem solvers and investors identify the deep structure and repeatable patterns within industries before ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable export franchise often relies on a moat built from low cost, good quality, and contract manufacturing for mult"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be wary of capital misallocation when a company deploys excess cash into new segments that lack scalabi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses selling durable goods with long replacement cycles face cyclicality and lumpiness in revenues, lacking annuit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing investing through the lens of a businessman enhances investment decisions, as understanding business operations "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a probabilistic mindset and making peace with uncertainty is essential for long-term investing success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying and aligning with strong sectoral tailwinds can significantly enhance the probability of outsized investment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in thematic opportunities outside your circle of competence; focus on areas where you have deep understa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A chemical company's vertical, backward, and forward integration across its value chain enables sustainable high margins"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying solely on quantitative screens and historical financials is obsolete; durable returns require forward-looking, s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies that manufacture critical application performance products enjoy pricing power and defensible moats, as their "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A board composed of industry veterans and independent directors signals business strength and is a repeatable pattern fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that act as 'toll roads'—collecting a fee on the growth and activity of others with minimal incremental capit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key marker of a great business is its ability to reinvest incremental capital at high rates of return, compounding val"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High operating leverage businesses, where fixed costs dominate and incremental revenue flows through to profits, can ach"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with embedded optionality—such as the potential to expand into adjacent markets or leverage core infrastructu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business should be analyzed as an evolving movie, not a static picture, to better anticipate future developments and a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Each business has unique key variables and mental models; investors must discern and focus on those specific to the busi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying qualitative filters—such as consistent quality standards across markets and management integrity—helps avoid bu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing operating leverage and margin expansion as dual levers is crucial for understanding how earnings and returns"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC emphasizes Occam's Razor, advocating for simplicity in investment analysis and avoiding unnecessary complexity, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC applies the 'Low-Risk, High Uncertainty' lens, seeking investments where downside is limited but upside is uncertai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC prioritizes businesses with a clear reinvestment moat and managements capable of focused capital allocation, favori"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC stresses that investing knowledge is cumulative, advocating for tracking industry tailwinds and structural shifts t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a library of researched business analyses enables investors to act quickly when market conditions change and op"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying sectoral tailwinds and segmenting companies by growth type (e.g., fast growers, stalwarts) helps judge which"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organic growth is preferred over inorganic (acquisition-driven) growth in IT businesses due to concerns about goodwill, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Entering at high valuation multiples requires careful consideration of the likely exit multiple to avoid overpaying for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The stability and longevity of a business's cash flows are fundamental to supporting and justifying higher valuations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business lacking pricing power, especially in commodity or generic markets, is structurally disadvantaged and unlikely"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Heavy reliance on a single product or revenue stream exposes a business to outsized risk from price corrections or suppl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Commodity businesses with little differentiation and high competition tend to lack structural advantages, resulting in l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding where the industry's profit pool is concentrated—often in a few dominant players—reveals structural moats "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A vast and unique content library creates high entry barriers, making it difficult for new entrants to replicate or comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Disciplined capital allocation—focusing investment on high-ROCE segments and avoiding misallocation to low-margin or los"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Staying alert to evolving industry trends, such as shifts in consumption platforms or regulatory changes, is essential f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on sectors and businesses where they have deep understanding, as staying within one's circle of c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess management by their long-term track record, capital allocation decisions, and genuine skin in the game, rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maximum alpha and multibagger potential often arise when investing in sectors with initially poor industry structures, a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses producing critical or essential products/services with high entry and exit barriers and low cash flow "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC uses a four-quadrant framework to judge valuation based on market and investor certainty about future cash flows, f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC seeks opportunities where the market is uncertain but they are certain, applying variant perception and identifying"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC avoids investing in cyclical companies at peak margins and valuations unless they can track commodity prices, viewi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC warns that even with strong earnings growth, buying at high P/E multiples erodes margin of safety and limits future"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a business is too complex or unpredictable to analyze confidently, it belongs in the 'Too Difficult' box, requiring i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Vertical, backward, and forward integration across divisions can strengthen a chemical company's moat and improve capita"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Categorizing chemical businesses by margin profile (low, moderate, high) helps clarify their risk and quality, guiding v"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with commodity-like products exhibit margin and earnings volatility, making future returns harder to predict "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on macroeconomic forecasts is largely a waste of time; instead, investors should concentrate on company-specifi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be based on the underlying business fundamentals and earnings growth, not anchored to past o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Classifying a stock into categories like fast growers, stalwarts, sluggards, turnarounds, cyclicals, or asset plays help"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term patience and emotional discipline are critical advantages, as the market rewards those who can hold through vo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Tracking value migration—how profit pools shift between products, geographies, or industry segments—helps identify emerg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In industries growing at double-digit rates, especially with fading entry barriers, several companies can simultaneously"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rapid capacity expansion (blitzscaling) and building a wide, efficient distribution network are critical for establishin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even high-quality businesses can be unattractive investments if growth is fully priced in, making opportunity cost a key"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable retailers expand in geographic clusters to achieve local economies of scale, reducing logistics and warehousing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sustainable retail moat is built by combining everyday low prices (EDLP) and everyday low cost (EDLC), creating a virt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term franchise durability in retail requires slow, disciplined scaling funded by internal accruals, not debt-fueled"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should identify and track business-specific key variables, validating their investment thesis by understanding"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Transitioning from commodity to value-added products is a repeatable path for mid/small caps to build durable moats and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A shift in product mix toward higher-margin segments, combined with operating leverage, can lead to nonlinear improvemen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep reading of annual reports reveals management's strategic intent and business evolution, which is more predictive th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building operational robustness—such as backward integration and fungible capacity—reduces fragility to supply shocks an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A superior moat is one that allows for reinvestment of excess returns at high rates, enabling compounding, rather than m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Classify businesses into five buckets based on combinations of return on capital and earnings growth to identify value t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek opportunities where your view of future cash flow growth differs from the market's consensus, especially when you s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify businesses with latent operating leverage, where fixed costs are stable but sales growth can drive non-linear p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC applies Porter’s Five Forces to assess industry structure, focusing on threats from substitutes, bargaining power, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC views private label proliferation as a key risk to branded FMCG businesses, especially those lacking strong consume"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC emphasizes that improved capital allocation and structural simplification in conglomerates (e.g., debt reduction, m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC looks for lollapalooza effects—multiple reinforcing psychological biases and operational levers—in consumer busines"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business with untapped pricing power can raise prices without losing customers, indicating a strong moat and potential"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regulated monopolies are vulnerable to policy changes that can abruptly impact revenue streams, so assessing regulatory "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An asset-light business model that integrates across the value chain can generate high owner earnings and defensible eco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Captive user traffic on a platform creates optionality for new revenue streams, such as advertising or payments, amplify"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC judges business quality by decomposing ROCE into EBIT margin (profitability) and capital employed turnover (efficie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC distinguishes moats as demand-side (high margins from pricing power, brand, network effects, technical know-how, ni"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC views high capital employed turnover as evidence of supply-side competitive advantage, especially in businesses wit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC interprets a declining ROCE as a warning sign, often caused by increased fixed assets from capex or rising working "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating the underlying industry structure is essential before assessing a business, as even brilliant management cann"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Industry consolidation, which reduces competition and creates duopolies or oligopolies, often leads to stronger moats an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior capital allocation—through buybacks, dividends, acquisitions, or reinvestment—is a key driver of long-term shar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Overestimating the durability of a moat can lead to overpaying for a business and disappointing returns, so investors mu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating the management's historical track record is crucial in banking, as leadership quality often determines risk m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A diversified retail loan book is structurally less risky than chunky wholesale or infrastructure lending, as defaults a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained reduction in cost-to-income ratio and realization of operating leverage are key indicators of improving effici"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Banks in a 'virtuous cycle' of high price-to-book enjoy lower dilution and faster growth, while those in a 'vicious cycl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A deep understanding of accounting is essential to judge business quality and avoid investing blindly."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in businesses with ethical and competent management, using forensic accounting to detect issues."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Study a company's long-term business history to assess its ability to survive and avoid value traps."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify and invert the main sources of risk—competitive rivalry, customer concentration, substitutes, pricing power, an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying first principles thinking—dismantling problems to their basics and rebuilding solutions from customer pain poin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building 'mini moats' via extensive distribution networks, technical know-how (e.g., patents, R&D), and brand reputation"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a business's accounting, capital allocation, or governance practices are opaque or concerning, it should be placed in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on product mix shifts toward higher-margin offerings has natural limits; once the mix is optimized, future growt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC evaluates durable franchises by looking for industries with high concentration and few suppliers, as this limits co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC prefers chemical companies led by technocrat promoters, believing their domain expertise increases the likelihood o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC warns against buying companies at peak margins and valuations, especially when margin expansion is driven by tempor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "SOIC incorporates capital cycle analysis, recognizing that capacity expansions can lead to oversupply, margin compressio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent reading of annual reports provides a durable informational edge over the majority of investors who neglect th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seek disconfirming evidence in annual reports to challenge and refine investment theses, following a Darwinian "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Analyzing segmental and divisional performance in annual reports reveals which business lines drive growth, profitabilit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Scrutinize management compensation, board changes, promoter holdings, and related party transactions to assess alignment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and managing cognitive dissonance is crucial for investors to avoid rationalizing contradictory evidence and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High levels of related party transactions and poor cash flow from operations are warning signs that require deeper scrut"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Comparing financial metrics across companies is only meaningful when their business models are similar, especially regar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained cash flow from operations is a more reliable indicator of business health than reported profits, especially in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that supply essential tools or services to a booming sector often have more durable economics and lower risk "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Annuity-driven businesses with frequent replacement cycles offer more predictable demand and resilience than capex-drive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Service providers and platforms that act as toll collectors in value chains often achieve higher returns and lower risk "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently high return on capital employed (ROCE) across cycles signals a business with superior economics and potenti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises in custom synthesis manufacturing (CSM) are built on trust and intellectual property protection, crea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A large, executable order book combined with disciplined capex enables predictable revenue growth and compounding in exp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High concentration in products and clients exposes a business to significant risks, requiring constant portfolio refresh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Management's ability to expand into larger adjacent markets multiplies compounding potential, provided execution matches"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Demerger events can unlock value by separating cash-generating and capital-consuming units, allowing clearer valuation a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained high ROCE (40%+) and EBIT margins (40-45%) are rare and signal a high-quality, potentially durable business."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Significant capacity expansion (capex) can be a key catalyst for future sales and profit growth if industry tailwinds ex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business may appear optically cheap relative to peers post-demerger, especially if peers trade at high multiples."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional multi-year growth in an industry often results from the confluence of multiple tailwinds and competitor shoc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In industries where input quality critically impacts outcomes and costs, brand trust and distribution strength drive mar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High volatility in input prices and existential risks like disease outbreaks severely undermine a business's terminal va"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable survivability and resilience to catastrophic risks are more important than historic returns or high ROCE whe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business with strong reported profits but weak cash flows is fundamentally unstable, much like a tall building with we"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Over long periods, cumulative cash flow from operations (CFO) should closely match or exceed cumulative profit after tax"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently negative operating cash flow despite growing reported profits is a red flag, often signaling unsustainable "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A persistent divergence where CFO lags PAT over several years often precedes poor shareholder returns and may indicate d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rational industry research requires matching the narrative or story with underlying numbers, avoiding pure 'story invest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on industries and companies where the size of opportunity is large and enduring, as this increases the probability"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Analyze category penetration and segment growth to avoid value traps and identify areas with genuine volume or value gro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Monitor value migration trends and select the most efficient players in sectors undergoing structural shifts, as these a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In banking, operating cash flow is not a reliable indicator of business quality due to inherent high leverage and the na"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Banks with a high CASA ratio and diversified, retail-heavy term deposits have a more stable and lower-cost funding base,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Retail loans are generally safer for banks than wholesale loans because risk is more granular and less concentrated."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a bank's ROE requires decomposing it into return on assets and financial leverage to distinguish between genu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor enthusiasm driven by compelling narratives often leads to irrational valuations and poor investment outcomes, r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A bubble is often signaled when not just leading companies but entire sectors, including weak and dubious businesses, ex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High leverage in businesses or among investors increases vulnerability to bubbles and magnifies losses when the cycle tu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying stress tests to earnings and questioning their sustainability helps avoid investing in cyclical or bubble-prone"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio allocation should increase in ideas that prove themselves with earnings and business quality, rather than bein"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should focus on improving their investment process and income generation rather than fixating on uncontrollabl"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Analyzing government capital expenditure cycles is crucial for identifying which sectors and value chains will experienc"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When sectoral order books reach a high base due to past capex booms, future growth rates may slow, and multiples can com"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stable and predictable policy, especially regarding taxation, is essential for sustaining investor confidence and long-t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Analyzing which sectors are currently benefiting from macroeconomic or policy tailwinds helps identify where capital and"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Deep local market and supply-demand analysis, especially in sectors like real estate and hotels, is essential to underst"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In inflationary or Capex-driven cycles, asset-heavy businesses with high replacement costs and pricing power tend to out"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying high-quality franchises in temporarily out-of-favor or contrarian sectors requires patience, as value and gr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor businesses and portfolios where the downside is limited but the upside is open-ended, enabling gains from volatili"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In highly uncertain environments, prioritize optionality—multiple projects, customers, and capabilities—to increase resi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In unpredictable businesses, focus on a robust decision-making process rather than short-term outcomes, since outcomes a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Reject investments where small errors can cause outsized losses; seek situations where mistakes are survivable and do no"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In seemingly commoditized businesses, superior execution and entrepreneurial zeal can create durable advantages and outs"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Developing a variant perspective—an informed, differentiated view from consensus—on a business or entrepreneur is essent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Studying the value chain to identify asset-light, high-ROCE proxies to major trends allows for lagged entry, better risk"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a flexible, bias-resistant mindset and being willing to adapt to new facts is critical for long-term success"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market leadership and business models are subject to cycles and mean reversion; what works in one cycle may underperform"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Margin of safety should be sought in the current price and business valuation relative to present earnings, not in futur"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Near-term earnings growth often drives stock multiples and investor behavior more than theoretical terminal value, makin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Combining deep value (low price relative to assets or earnings) with a breakout in business momentum can yield outsized "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stocks that report strong earnings often continue to outperform in the weeks and months following the announcement, a ph"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Screening for companies with high profit after tax growth, strong sales growth, and robust return on capital employed ca"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focusing on companies within a specific market capitalization range (above 500 crore and below 15,000 crore) increases t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Awareness of lesser-known market phenomena, such as post-earnings announcement drift, can provide an edge over retail in"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identify the trend as early as possible and ride it until a clear reversal or exit signal appears, prioritizing capital "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Holding fundamentally strong but non-performing stocks for extended periods incurs significant opportunity cost, so capi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong price moves accompanied by high volume indicate institutional participation and validate the trend, while price m"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stocks that outperform their benchmark over recent periods are likely to be future leaders, especially after market corr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance of a stock relative to its benchmark index is used as a proxy for underlying business strength"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Applying quantitative screens like relative strength indicators helps retail investors systematically identify strong st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "An RS rating above 90 is interpreted as the stock outperforming 90% of the universe, signaling exceptional relative stre"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating outperformance across multiple timeframes (1, 3, and 6 months) increases confidence in the stock's relative s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business with dominant market share in its industry is likely to possess a durable competitive advantage."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying monopolies in specialized or less-visible sectors can reveal overlooked durable franchises."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even cyclical businesses can be attractive if their market dominance provides a margin of safety."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company's products appearing in everyday consumer goods signals a strong, enduring franchise."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Screening for auditor resignations is an effective way to identify companies with a high risk of accounting fraud."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Applying inversion by actively searching for red flags, such as auditor resignations, helps avoid fraudulent companies."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognizing historical patterns, like widespread auditor resignations preceding stock crashes, can inform current fraud "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Cross-verifying auditor resignation history through public search engines adds an extra layer of fraud detection."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistently high operating margins relative to peers can indicate a higher-quality business within a sector."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Demonstrated ability to scale revenues over time is a key indicator of underlying business strength."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Turnarounds led by deeply invested insiders (such as employees) can create alignment and drive successful recoveries."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Screening small caps for outlier financial metrics, like unusually high margins, can uncover overlooked quality business"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The quality, integrity, and execution ability of the promoter is the single most important factor in evaluating small an"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained compounding over long periods (time in the market) is more powerful than chasing high annual returns, so patie"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A high degree of promoter ownership and personal financial commitment signals alignment with minority shareholders and i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Charismatic, storytelling CEOs in microcaps are often a red flag; true long-term winners are led by founders who let exe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies with accelerating quarterly and annual earnings growth, as sustained profit increases are strongly "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exclude one-off or non-recurring income events from earnings analysis to accurately assess the core business's growth tr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Use relative strength ratings to distinguish industry leaders from laggards, focusing on stocks outperforming the majori"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognize that a significant portion of a stock's performance is driven by sector and industry group momentum, so identi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable competitive advantage in paints comes from accumulating many small, operational 'mini moats'—like supply chain o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Economies of scale are central to industry leadership in paints, as larger players enjoy lower costs, higher advertising"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A surge in industry capital expenditure—especially from new entrants—can erode returns on capital and trigger price wars"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When faced with aggressive new entrants, a dominant incumbent can defend its moat by preemptively expanding capacity and"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company planning CapEx significantly greater than its current Net Block is likely expecting high future growth, making"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Not all companies undertaking large CapEx will succeed; investors must perform forensic analysis to ensure capacity addi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Systematically tracking CapEx announcements via Google Alerts, credit rating reports, and investor presentations helps s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If new capacity from CapEx is not utilized efficiently, depreciation and finance costs can erode profits, turning growth"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize businesses undertaking significant capacity expansion (capex), especially when funded by internal accruals or"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor companies with return on capital employed (ROCE) consistently above 15%, ensuring returns exceed cost of capital a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When evaluating commodity businesses, assess them across full market cycles (bottom to peak or peak to peak) to avoid ov"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Implement a disciplined framework for when to buy, pyramid (average up), and sell, to avoid emotional decision-making an"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior lenders proactively recognize and write off bad loans early, rather than extending and pretending, to maintain "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prudent financial institutions ensure inflows consistently exceed outflows across all time buckets to avoid asset-liabil"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying and aggressively entering market 'white spaces'—areas neglected or vacated by competitors—can create durable"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "As a franchise scales, growth rates naturally revert downward due to base effects and increased competition, requiring i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A consistently low or negative CFO to EBITDA ratio signals potential accounting manipulation or poor cash conversion, wa"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High working capital requirements, reflected in low CFO to EBITDA, often indicate weak bargaining power with customers o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Comparing CFO to EBITDA ratios across peers and sectors is essential, as capital intensity and cash conversion norms var"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A poor CFO to EBITDA ratio combined with high borrowings signals financial stress, as the company may need to raise more"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "SOIC prioritizes forensic accounting screens to eliminate companies with questionable accounting or fraud, believing thi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "SOIC advocates for a disciplined, rules-based investment process to systematically remove emotional biases and ensure co"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "SOIC prefers investing styles that emphasize risk-adjusted returns and discipline, likening this to legendary cricketers"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "SOIC sizes portfolio positions based on free cash flow yield, favoring companies that generate strong free cash flows an"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should rely on fundamental analysis and verifiable data rather than market rumors or conspiracy theories when "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Historical valuation ranges such as P/E and P/B should be referenced to gauge whether a sector like banking is reasonabl"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing the actual exposure of financial institutions to troubled groups is essential to determine if systemic risks a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining an opportunity-seeking mindset and avoiding paralysis from negative sentiment allows investors to position t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A diversified revenue base across sponsorships, broadcasting, and matchday income strengthens a franchise's durability."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High fixed costs, such as player wages and staff termination fees, can erode operating margins and threaten financial re"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong brand equity enables lucrative sponsorship and commercial deals, forming a key competitive advantage."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent operating losses, even in high-revenue businesses, signal underlying structural issues that may impair long-t"
+        }
+      ],
+      "written_slugs": [
+        "market-context-matters-for-analysis",
+        "stick-to-strategy-through-cycle",
+        "performance-measurement-over-cycles-not-years",
+        "price-action-for-scanning-not-exits",
+        "quality-plus-margin-of-safety-holy-grail",
+        "price-discipline-can-trump-business-quality",
+        "category-creation-and-penetration-drive-durable-growth",
+        "lead-indicators-over-lagging-financials",
+        "premiumization-financialization-as-moat",
+        "energy-transmission-growth-intrinsic-value",
+        "manufacturing-subsidy-lollapalooza",
+        "income-demographics-circle-of-competence",
+        "time-in-market-over-timing",
+        "earnings-visibility-as-anchor",
+        "concentration-through-conviction"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3307,
+        "after": 3323,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
