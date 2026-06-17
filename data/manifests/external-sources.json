@@ -310,6 +310,63 @@
       "source_origin": "Edward O. Thorp, 'The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market' (Handbook of Asset and Liability Management, Elsevier 2006; gwern.net mirror). And 'Understanding The Kelly Criterion' (Wilmott Magazine, May/September 2008; rybn.org). Thorp is the pioneer who applied Kelly to practical investing from 1966 onward. Both freely available. Web-verified live 2026-06-17 (98,346 + 42,643 chars extracted via pdftotext).",
       "tos_status": "Free academic/practitioner papers: 2006 paper presented at a public conference and widely mirrored (gwern.net); 2008 Wilmott column reprinted on educational sites (rybn.org). Text PDFs -> pdftotext (no Apify). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
       "lens_note": "Distill the THORP KELLY-SIZING METHOD atomics for the behavioral/sizing role: (1) the Kelly criterion definition — bet/invest to maximize the expected growth rate of capital = maximize E[log(wealth)] after each bet/period; this is the log-utility growth-optimal strategy; (2) the coin-toss derivation — for a two-outcome bet with win prob p and payoff odds b, f* = (pb - q)/b where q=1-p; generalizes to multiasset via vector optimization; (3) the stock-market Kelly — for a continuous lognormal security with drift m, variance s^2, risk-free rate r, f* = (m - r)/s^2; for a portfolio of n securities, solve the nonlinear program max E[log(1 + f·x)] subject to 1+f·x > 0; (4) fractional Kelly — betting c·f* (0 < c < 1) preserves the positive-expectation growth property, reduces variance/drawdown substantially, is robust to parameter mis-estimation (the under-estimation of s or over-estimation of edge moves f* well above true optimum; halving reduces this error); (5) the opportunity-cost principle — Kelly fraction for each investment must account for the entire portfolio jointly; n independent equal-opportunity bets each get f*/n; (6) the ruin-avoidance property — Kelly (and any fractional Kelly < 1) never bets everything; total loss requires infinite losses; this is the key safety difference from fixed-dollar betting; (7) Thorp's empirical experience — 30 years of Kelly-sized positions in hedge funds produced sustained above-market growth without catastrophic drawdowns; (8) the 'almost real world' constraints — transaction costs, illiquidity, parameter uncertainty, and correlated positions all reduce the practical Kelly fraction below the theoretical maximum; (9) Kelly vs Samuelson/Markowitz — Kelly maximizes long-run wealth probability; mean-variance maximizes short-run Sharpe; they agree only in the limit of small bets. These are REUSABLE ANALYST PROCEDURES, NOT stock opinions."
+    },
+    "mauboussin-skill-luck": {
+      "author_slug": "mauboussin-skill-luck",
+      "display_name": "Michael Mauboussin — Untangling Skill and Luck (Legg Mason Capital Management, 2010)",
+      "layer": "academic-canon",
+      "analyst_role": "behavioral",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://www.trendfollowing.com/pdfs/UntanglingSkillandLuck.pdf"
+      ],
+      "pdf_titles": {
+        "https://www.trendfollowing.com/pdfs/UntanglingSkillandLuck.pdf": "Untangling Skill and Luck: How to Think About Outcomes — Past, Present, and Future (Michael J. Mauboussin, Legg Mason Capital Management, July 15 2010)"
+      },
+      "source_origin": "Michael J. Mauboussin, 'Untangling Skill and Luck: How to Think About Outcomes — Past, Present, and Future', Legg Mason Capital Management, July 15 2010. Free practitioner research note. Web-verified live 2026-06-17 (127,218 chars extracted via pdftotext).",
+      "tos_status": "Free practitioner white paper (Legg Mason Capital Management research note, widely redistributed for educational use on trendfollowing.com and multiple repositories). Text PDF -> pdftotext (no Apify). Fair-use distillation of reusable METHOD atomics only, short quotes (<=25 words).",
+      "lens_note": "Distill BEHAVIORAL METHOD atomics on the skill-vs-luck framework as a reusable analyst procedure: (1) the skill-luck continuum — place any investment or business-quality assessment along the spectrum from pure-skill (chess) to pure-luck (roulette); most business outcomes sit in between and require disentangling; (2) the 'erase the outcome' test — to assess skill, ask whether the process could have produced a different result given perfect play; a good outcome from a bad process is luck, not skill; (3) base-rate discipline — before assessing any company's future, establish the historical base rate for comparable companies (e.g., how many firms sustaining 20% ROIC for 10 years?); anchor to the outside view before updating with company-specific inside view; (4) mean reversion as the default — high-ROIC and high-growth companies revert toward industry averages; the burden of proof is on the analyst to show WHY this one will not revert; (5) the 'process not outcome' discipline — judge decisions by the quality of the process at the time, not the ex-post result; a correct process produces bad outcomes sometimes and a flawed process produces good outcomes sometimes; (6) the luck-identification test for investing — if you can lose on purpose in the activity, skill dominates; if you cannot lose on purpose (e.g. market timing), luck dominates; (7) the feedback-quality problem — long feedback loops in investing make it hard to distinguish skill from luck; the analyst should therefore seek intermediate process metrics (moat durability, management capital-allocation track record) rather than only tracking price performance. These are REUSABLE ANALYST PROCEDURES for any investment assessment, NOT stock opinions."
+    },
+    "fs-behavioral": {
+      "author_slug": "fs-behavioral",
+      "display_name": "Farnam Street (fs.blog) — Core Behavioral Decision-Making Essays",
+      "layer": "academic-canon",
+      "analyst_role": "behavioral",
+      "canon_weight": 0.65,
+      "capture": "web",
+      "web_urls": [
+        "https://fs.blog/decision-journal/",
+        "https://fs.blog/kahneman-better-decisions/",
+        "https://fs.blog/probabilistic-thinking/",
+        "https://fs.blog/second-order-thinking/",
+        "https://fs.blog/inversion/"
+      ],
+      "web_titles": {
+        "https://fs.blog/decision-journal/": "Decision Journal: Template and Example Included — Farnam Street (fs.blog)",
+        "https://fs.blog/kahneman-better-decisions/": "Daniel Kahneman's Favorite Approach For Making Better Decisions (Pre-Mortem) — Farnam Street (fs.blog)",
+        "https://fs.blog/probabilistic-thinking/": "The Value of Probabilistic Thinking: Spies, Crime, and Lightning Strikes — Farnam Street (fs.blog)",
+        "https://fs.blog/second-order-thinking/": "Second-Order Thinking: What Smart People Use to Outperform — Farnam Street (fs.blog)",
+        "https://fs.blog/inversion/": "Inversion: The Power of Avoiding Stupidity — Farnam Street (fs.blog)"
+      },
+      "source_origin": "Farnam Street (Shane Parrish, fs.blog) — curated set of 5 high-signal free essays on behavioral decision-making: decision journaling, pre-mortems (Kahneman method), probabilistic thinking (Bayesian updating + fat tails + asymmetries), second-order thinking, and inversion. All free, no login/paywall. Web-verified live 2026-06-17.",
+      "tos_status": "Public web (no login/paywall); fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
+      "lens_note": "Distill BEHAVIORAL METHOD atomics — reusable analyst procedures for process-quality, not content opinions: (1) DECISION JOURNALING — before deciding, write down the situation, the variables you're weighing, the expected outcome range with confidence level, and your current mental/physical state; after resolution, compare your prediction to what happened and WHERE the gap came from (process fault vs. luck vs. information); the journal is quality control for your thinking, not a trade log; (2) PRE-MORTEM (Kahneman) — before committing to a thesis, imagine it is 12 months later and the thesis has completely failed; write the most plausible story of why it failed; this exploits psychological distance to surface risks your forward-optimism suppresses; ask: what would have to be true for this to go wrong?; (3) PROBABILISTIC THINKING — express all forward views as probability ranges, not binary yes/no; use Bayesian updating when new facts arrive (prior x likelihood = posterior); beware fat tails — extreme-but-individually-unlikely events are collectively common; correct for optimism asymmetry (people overestimate upside, underestimate downside); (4) SECOND-ORDER THINKING — after forming a first-order view, ask 'and then what?' to examine second and third-order consequences; most crowded-consensus investing mistakes are first-order traps; extraordinary returns come from seeing what others who stopped at first-order missed; (5) INVERSION — before asking 'how does this investment succeed?', ask 'what would cause this investment to fail catastrophically?'; eliminate obvious failure modes (subtractive avoidance) before seeking upside; Munger: 'invert, always invert'. These are REUSABLE ANALYST PROCEDURES for improving decision process quality, NOT investment opinions."
+    },
+    "annie-duke-thinking-bets": {
+      "author_slug": "annie-duke-thinking-bets",
+      "display_name": "Annie Duke — Thinking in Bets | Talks at Google (YouTube, 2018)",
+      "layer": "academic-canon",
+      "analyst_role": "behavioral",
+      "canon_weight": 0.65,
+      "capture": "youtube",
+      "youtube_video_ids": ["uYNsSeYjkp4"],
+      "youtube_titles": {
+        "uYNsSeYjkp4": "Thinking in Bets | Annie Duke | Talks at Google (2018) — resulting, process vs outcome, calibrated probabilistic thinking, decision groups, decision journaling"
+      },
+      "source_origin": "Annie Duke, 'Thinking in Bets' — Talks at Google (YouTube, free public video, 2018, video ID uYNsSeYjkp4). Duke is a former World Series of Poker champion and decision science consultant. Web-verified live 2026-06-17.",
+      "tos_status": "YouTube public video (Talks at Google official channel, free, captioned, no paywall). Fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
+      "lens_note": "Distill BEHAVIORAL METHOD atomics on process-vs-outcome discipline: (1) RESULTING — the cognitive error of judging decision quality by outcome rather than process; a correct process produces bad outcomes sometimes (bad luck); a flawed process produces good outcomes sometimes (good luck); 'resulting' prevents learning from experience; (2) THE BET FRAMING — treating decisions as bets forces explicit acknowledgment of uncertainty and probability; 'I believe X will happen' becomes 'I'm willing to bet Y at Z odds that X will happen'; the bet frame demands calibration; (3) CALIBRATED CONFIDENCE — always attach a probability to a belief; 'I'm 80% sure of X' is more honest and more improvable than 'I believe X'; over time, check whether your 80%-confidence beliefs came true 80% of the time; this is the feedback loop that improves forecasting; (4) DECISION GROUPS / ACCOUNTABILITY — form a small group of trusted peers who will challenge your resulting and demand that you articulate process; peers should evaluate your decision quality at the time of the decision, not after the outcome is known; (5) THE TIME-TRAVEL TRICK — when evaluating a current decision, imagine your future self looking back: what will matter? what will have been the key process fault if it goes wrong?; this is the investor's version of the pre-mortem applied at position initiation; (6) MERITOCRACY OF IDEAS — in a good decision group, the person with the best argument wins regardless of seniority or track record; the goal is truth-seeking not consensus; (7) UNCERTAINTY AS THE DEFAULT — all investment forecasts are probabilistic; refusing to state a probability is itself a decision (it implicitly assigns 50/50); be explicit about uncertainty rather than hiding behind 'we don't know'. These are REUSABLE ANALYST PROCEDURES, NOT stock opinions."
     }
   }
 }
