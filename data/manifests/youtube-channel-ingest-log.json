@@ -27276,6 +27276,553 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "Aswath Damodaran",
+      "channel_slug": "aswath-damodaran",
+      "author_slug": "aswath-damodaran",
+      "tag": "yt-aswath-damodaran-20260617T115900",
+      "at": "2026-06-17T11:59:00.839514+00:00",
+      "n_enumerated": 1407,
+      "n_kept_after_filter": 30,
+      "n_dropped_by_filter": 1377,
+      "transcription": {
+        "requested": 30,
+        "from_cache": 0,
+        "apify_batch": 30,
+        "whisper_backlog": 0,
+        "errors": 0,
+        "apify_runs": 1
+      },
+      "n_transcribed": 30,
+      "n_candidates": 120,
+      "n_after_dedup": 120,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 105,
+      "n_quotes_stripped": 51,
+      "checker_drops": [
+        {
+          "reason": "over-cap",
+          "claim": "Relying on regulatory or institutional system protection can create artificial moats, but these are fragile and not true"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The corporate life cycle is a useful lens for understanding how companies, investors, and managers behave and should ada"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing a company's life cycle stage is best done by analyzing operating metrics like revenue growth and margins, rath"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Effective management and investment require adapting decision focus, valuation methods, and leadership style to the comp"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Modern companies often experience compressed life cycles, scaling up and down rapidly, which demands more flexible valua"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating a business requires understanding its stage in the corporate life cycle, as strategic priorities, risks, and "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A mismatch between management skillset and company life stage is a red flag; the optimal CEO profile changes as the comp"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In early-stage companies, valuation is driven more by narrative, while in mature companies, quantitative metrics dominat"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should align their approach and expertise with the company's life cycle stage, as the skills for early-stage a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A robust valuation process requires constructing a coherent business story, rigorously testing its plausibility and prob"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Effective valuations are built on a minimal set of critical inputs—revenue growth, profitability, reinvestment, and risk"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation stories should be exposed to dissenting viewpoints to refine assumptions, and investors must remain open to up"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Every business story must be tested for possibility, plausibility, and probability, with more ambitious narratives deman"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Intrinsic value is determined by projecting future cash flows, not by relying solely on historical numbers."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company’s sustainable growth rate is a function of how much it reinvests and the returns it earns on that reinvestment"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Estimating a company’s risk is more robust when using a bottom-up beta based on industry peers, adjusted for capital str"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The equity risk premium used in valuation should be weighted by the geographic regions where the company operates, not j"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When facing catastrophic risk, value the business under both normal and catastrophe scenarios, then weight by probabilit"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If catastrophic risk is insurable, treat the insurance cost as a reduction to cash flows; if not, explicitly model the r"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Catastrophic risks affecting entire sectors or markets should be reflected in higher cost of equity or risk premiums, wh"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Markets tend to underprice low-probability catastrophic risks until they become imminent, then overreact with panic-driv"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A key person's value must be observable through their impact on a company's core value drivers: revenue growth, operatin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The importance and value of a key person is highest in young or declining companies and lowest in mature, stable compani"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Companies with strong, sustainable moats are less dependent on key people, whereas those with transitory moats rely more"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Intrinsic value is determined by the measurable effect of a key person on value drivers, not by their tenure, fame, or e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A risk-free rate must be duration- and currency-matched to the investment, as mismatches introduce reinvestment or price"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Default risk exists on a continuum, not in discrete buckets, so even AAA-rated entities may have nonzero default risk th"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Risk-free rates are fundamentally determined by expected inflation and real economic growth, not by central bank actions"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Erosion of trust in governments and institutions undermines the perceived safety of traditional safe havens, requiring i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The effectiveness of a CEO depends on matching their skills and temperament to the company's current stage in the corpor"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A mismatch between CEO capabilities and company needs can be benign, malignant, or intermediate, but always introduces r"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Entrenching founder-CEOs with dual-class shares is increasingly risky as compressed corporate life cycles make leadershi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "There is no universal set of 'great CEO' traits; success depends on context, timing, and the specific challenges facing "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A robust valuation requires connecting a company's narrative to its financial numbers, ensuring that each key assumption"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognizing and managing one's own biases and preconceptions is essential, as strong priors can distort the valuation pr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Every valuation story should be tested for possibility, plausibility, and probability, and checked for internal consiste"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Systematically categorizing uncertainty (estimation vs. economic, micro vs. macro, discrete vs. continuous) and using to"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Value investors primarily seek opportunities where most of the company's value comes from assets in place, believing mar"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even cerebral value investors begin with a measure of cheapness, such as low PE or low price-to-book, before considering"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Value investing derives its durability from a strong connection between compelling investment stories and academic evide"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Value investing encompasses diverse approaches—passive screening, contrarian buying, activist intervention, and minimali"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Price is set by demand and supply, often driven by mood and momentum, while value is determined by expected cash flows, "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Successful value investing requires faith that you can estimate value and that price will eventually adjust to value, ev"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Before acting on value opportunities, investors must honestly assess their liquidity and patience, as lacking either can"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing a business's vulnerability in a crisis involves analyzing its sector, business model (discretionary vs. staple"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "IPO markets are dominated by short-term pricing dynamics (mood, momentum) rather than intrinsic value, so investors must"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Do not anchor on the most recent VC round valuation for IPOs, as these are often inflated by small, structured deals and"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When assessing market cap and valuation multiples for young IPOs, always account for all classes of shares, options, and"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "It is preferable to attempt an imprecise intrinsic valuation of a highly uncertain business than to precisely value a st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises require that the business story is disciplined by numbers; when narrative dominates and numbers are i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business model with long-term fixed commitments and short-term, flexible revenues is structurally fragile and demands "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Opaque, complex governance structures with founder control and conflicts of interest undermine capital allocation discip"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High financial and operating leverage makes outcomes highly volatile, so valuation must account for a wide range of scen"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A robust valuation requires integrating both a compelling narrative and rigorous numbers; each story should have a numbe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Narratives must pass escalating reality checks—possible, plausible, and probable—before being translated into valuation "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Seek feedback from those most likely to disagree with your valuation to strengthen your analysis and improve your narrat"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuations and narratives must evolve as new facts emerge and companies change, requiring ongoing reassessment."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustainable long-term growth must be explicitly linked to both the reinvestment rate and the return on invested capital;"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Incremental growth adds value only when the return on capital exceeds the cost of capital; otherwise, growth is neutral "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Terminal value calculations must recompute reinvestment rates consistent with the stable growth period, not simply exten"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assuming zero reinvestment in terminal value models is only consistent with a zero percent growth rate; any positive gro"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Terminal value in DCF can be estimated using a perpetual growth model, a (growing) annuity, or a liquidation value, not "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Using a perpetuity to estimate terminal value is a practical simplification because, for long-lived assets, the value co"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Applying a market multiple to estimate terminal value turns an intrinsic valuation into a pricing exercise, which is met"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For assets with a clearly bounded life or uncertain continuation, using liquidation value as terminal value is appropria"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable investing requires balancing conviction in one's valuation with openness to new information and market feedback."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should be based on current intrinsic value, not past purchase price or losses."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation should be anchored on operating income adjusted for non-recurring acquisition-related charges to reflect susta"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When a company faces post-acquisition turmoil, incorporate a multi-year period of flat revenues and impaired margins to "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation inputs such as growth rates and risk premiums must adjust dynamically with changes in risk-free rates; holding"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Interest rates are primarily determined by underlying economic fundamentals like real growth and inflation, not solely b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "As risk-free rates decline, equity and default risk premiums tend to rise, reflecting increased investor risk aversion a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If assuming mean reversion in risk-free rates, one must also apply it consistently to growth rates and risk premiums; se"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Discounted cash flow valuation is agnostic to the method used for estimating risk; any reasonable risk measure can be in"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If you reject traditional beta-based models, you can substitute alternative relative risk measures—such as accounting be"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The choice of risk model should be guided by your beliefs about the marginal investor’s diversification and your comfort"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Risk premiums can be adjusted using proxies such as small-cap, price-to-book, or liquidity premiums, either standalone o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Monte Carlo simulations allow investors to confront and quantify uncertainty by generating a distribution of possible ou"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus analysis on the variables that most significantly impact valuation, as determined by sensitivity testing and inves"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assign probability distributions to key inputs based on historical data, sector context, and the nature of the uncertain"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Simulation results can make the margin of safety a flexible, data-driven concept by revealing the probability and magnit"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Increasing margin of safety reduces the risk of buying overvalued assets (type 1 errors) but raises the risk of missing "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A robust and disciplined value estimation process is essential before applying margin of safety; sloppy valuation cannot"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The appropriate margin of safety should be higher for riskier, less diversified, or inefficient markets and lower for sa"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Margin of safety is an additional risk management layer, not a substitute for explicit risk estimation (such as beta); i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When faced with uncertainty, anchor analysis on the base story of the company and only adjust valuation if the fundament"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Classify uncertainties as estimation, economic, micro, macro, discrete, or continuous to avoid double-counting and to ta"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Simplify models and focus on key drivers when uncertainty is high; avoid overcomplicating with excessive detail."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Developing superior coping mechanisms for uncertainty may be the only durable edge in a world where data and models are "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Traditional valuation multiples like P/E and PEG can systematically mislead investors in tech due to compressed life cyc"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The buy-and-hold approach is risky for tech companies because competitive advantages and management quality can deterior"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Dividends are not inherently reliable in tech companies with volatile and short life cycles; flexible capital return met"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Discounted cash flow models for tech firms should use liquidation value, finite growing annuity, or negative terminal gr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The speed of a company's life cycle—how quickly it grows, matures, and declines—directly impacts the risk profile and du"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Competitive advantages in technology companies are typically less durable, making it harder for them to sustain mature p"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Industries with low barriers to entry and easy scaling tend to experience both rapid growth and rapid decline, undermini"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Disrupting an industry is easier than generating sustainable profits from disruption; tech companies must adapt their bu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Beware of 'runaway stories'—narratives so compelling that they discourage critical questioning and due diligence."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assess whether founders are authentic and self-aware, rather than imitating successful archetypes to fit a narrative."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong governance requires a board with relevant expertise to challenge management and oversee critical processes."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Transparency is essential in regulated, science-driven industries; secrecy undermines trust and long-term viability."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating a business requires understanding its position in the corporate life cycle, as investment, financing, and div"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A credible investment case must connect narrative (the story) to numbers, with the balance between the two shifting as a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation metrics must adapt to a company's life cycle stage—early-stage firms require different benchmarks (e.g., price"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Early-stage investments should be valued with an explicit recognition of optionality, as outcomes are highly skewed and "
+        }
+      ],
+      "written_slugs": [
+        "fit-philosophy-to-personal-circumstances",
+        "start-with-beliefs-about-market-mistakes",
+        "execution-costs-and-taxes-limit-strategy-viability",
+        "investment-serenity-over-alpha",
+        "psychological-makeup-contrarianism",
+        "opportunistic-contrarianism-list-building",
+        "constrained-contrarianism-quality-screens",
+        "knee-jerk-contrarianism-selection-bias",
+        "markets-aggregate-information-with-skin-in-the-game",
+        "markets-are-dynamic-but-prone-to-volatility-and-manipulation",
+        "law-of-large-numbers-averages-out-mistakes-in-markets",
+        "market-bias-arises-from-participant-demographics-and-structural-factors",
+        "mechanical-vs-adaptable-work-ai-threat",
+        "generalist-advantage-over-specialists",
+        "storytelling-and-numeric-logic-integration"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3334,
+        "after": 3350,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
