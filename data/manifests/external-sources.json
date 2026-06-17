@@ -548,6 +548,23 @@
       "source_origin": "Substack: neelchhabra — near-tier; 'coordination node' platform thesis; consumer/digital-native compounders; honest on 'unresolvable' framework posts",
       "tos_status": "captured-already (enumeration JSON held in extracted/research/enumeration/; fair-use distillation of reasoning lens; no article body reproduced)",
       "lens_note": "Distill Neel Chhabra's REPEATABLE REASONING LENS: (1) the coordination-node thesis — he frames the best platforms not as marketplaces but as coordination nodes that are structurally impossible to exit once embedded (Unicommerce: 'essentially won India'); the thesis is the switching cost is architectural, not product-based; (2) the banyan-tree-complexity-as-moat lens (Pennar Industries: conglomerate complexity that looks like a discount to outsiders is actually the moat — competitors can't replicate the integrated capability without 60 years); (3) the 'proven learning machine' framing (Eternal/Zomato: Blinkit + District + Zomato are proof that the organization can identify and execute new verticals — the optionality is in the organization, not just the current product); (4) honest framework-essay discipline (16 of 23 posts are framework essays with no named stock — he knows the difference between a thesis and a pick). Pitch-side, labeled perspective, down-weighted."
+    },
+    "raamdeo-qglp": {
+      "author_slug": "raamdeo-agrawal",
+      "display_name": "Raamdeo Agrawal (Motilal Oswal co-founder)",
+      "layer": "external-investor",
+      "analyst_role": null,
+      "canon_weight": 0.85,
+      "capture": "youtube",
+      "youtube_video_ids": ["iG1uuEjywbs", "H2nAbr9aFk0"],
+      "youtube_titles": {
+        "iG1uuEjywbs": "Mr. Raamdeo Agrawal on QGLP @ 5th Value Investing Forum — focused-portfolio conviction, economic moat as 30-year learning, wealth-creation temperament",
+        "H2nAbr9aFk0": "Raamdeo Agrawal on Building Wealth, QGLP Strategy & $1M Investing | Sonia Shenoy Podcast (October 2025) — buy-right-sit-tight mindset, permanent-stake philosophy, concentrated conviction"
+      },
+      "source_origin": "Raamdeo Agrawal — QGLP personal lens (YouTube free public talks)",
+      "source_layer_frontmatter": "external-investor",
+      "tos_status": "YouTube public videos (no paywall, no login). iG1uuEjywbs = Value Investing Forum 5th edition official upload (free, public). H2nAbr9aFk0 = Sonia Shenoy Podcast official upload (October 2025, free, public). Web-verified accessible 2026-06-17. Transcript via Apify supreme_coder/youtube-transcript-scraper (named IDs only, <=4, ~$0.002). Fair-use distillation of transferable PERSONAL LENS only, short quotes (<=25 words).",
+      "lens_note": "IMPORTANT: The Motilal WCS QGLP FRAMEWORK is already ingested as motilal-wcs — do NOT duplicate those atomics. Distill only Raamdeo's PERSONAL lens NOT already covered: (1) WEALTH-CREATION MINDSET — his conviction that India's structural growth makes 'permanent and growing' equity stakes the rational default for a long-horizon investor; the market always goes up over a full cycle; (2) BUY RIGHT SIT TIGHT TEMPERAMENT — the behavioral discipline of staying invested through volatility when you have bought a quality business; the difficulty is NOT finding the stock but holding it when the crowd panics; 'look at portfolio-level returns instead of obsessing over individual stock movements'; (3) PORTFOLIO CONCENTRATION AS CONVICTION SIGNAL — he reduced from 225 stocks to 15; concentration is the outcome of deep understanding, not recklessness; you can only know a few businesses deeply enough to bet conviction-sized; (4) ECONOMIC MOAT AS 30-YEAR EPIPHANY — 'After 30 years, I understood economic moat is the mantra of investing' — the slow dawning that moat (not cheapness, not growth alone) is the durable predictor of compounding; (5) PERMANENT STAKE PHILOSOPHY — 'Your stake in the market should be permanent and growing'; cash timing destroys geometric returns because exit + reentry requires two correct decisions vs zero for a stay-invested owner; (6) BUFFETT VISIT AS CONVICTION CATALYST — his pilgrimage to meet Buffett and systematic study of Berkshire letters as a turning point that crystallized the QUALITY-MOAT-HOLD framework from a looser growth-buying style. Keep LIGHT (~6 atomics). Do NOT write: buy calls, price targets, stock names, or QGLP checklist items that duplicate motilal-wcs content."
     }
   }
 }
