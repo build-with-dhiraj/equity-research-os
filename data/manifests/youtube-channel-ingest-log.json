@@ -5877,6 +5877,2520 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "Guy Spier",
+      "channel_slug": "guy-spier",
+      "author_slug": "guy-spier",
+      "tag": "yt-guy-spier-20260617T100204",
+      "at": "2026-06-17T10:02:04.816791+00:00",
+      "n_enumerated": 155,
+      "n_kept_after_filter": 155,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 155,
+        "from_cache": 0,
+        "apify_batch": 153,
+        "whisper_backlog": 2,
+        "errors": 0,
+        "apify_runs": 2
+      },
+      "n_transcribed": 153,
+      "n_candidates": 609,
+      "n_after_dedup": 608,
+      "n_checker_accepted": 10,
+      "n_checker_rejected": 598,
+      "n_quotes_stripped": 5,
+      "checker_drops": [
+        {
+          "reason": "not-a-principle",
+          "claim": "Data should be used as leverage to create compounding value, not treated as a commodity or 'new oil'—the key is using da"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize that demand and value capture in most businesses follow a power law, so structuring offerings to serve both th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diligently assessing how one can lose is essential to underwriting any investment, regardless of trust or reputation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Operating within a network of deserved trust is a foundational aspiration, but does not replace the need for independent"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gathering and sharing stories is a time-tested method for accumulating practical wisdom relevant to investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most successful investors often emulate entrepreneurs who hold and nurture their businesses for the long term, rathe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier values original, creative research over repeating established narratives, seeking direct source documents to b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier views concentrated portfolios as a structural advantage, noting Buffett's persistent focus on a few high-quality p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier highlights activist investing and creative deal structuring as essential for identifying and enhancing durable fra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier emphasizes the importance of continuously refining one's filter for business quality, contrasting Buffett's evolut"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier advocates reading the US government's annual reports to understand the fiscal realities impacting all business"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier emphasizes that businesses thriving due to government-mandated spending or regulatory capture may have high-qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier suggests amending Porter's Five Forces to include lobbying as a sixth force, recognizing its outsized impact on pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier views systemic inefficiency—such as opaque pricing and excessive costs in healthcare—as a fundamental disqualifier"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are judged by distinguishing what is permanent (long-term value creation) from what is transient (sho"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The evolution from value 1.0 to 3.0 requires a multidisciplinary mindset and updated toolkit to recognize value in busin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing a business involves mapping the range of possible outcomes (vectors of asymmetry) to protect the downside whil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining analytical left-brain skills with creative right-brain thinking enables investors to see both detail and the b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business's long-term durability and attractiveness are fundamentally linked to the integrity and ethics with which it "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No matter how high the quality of a business, there comes a price at which it is no longer a good investment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Admitting mistakes and being willing to change one's mind, even late in a career, is essential for long-term investment "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining capital allocation flexibility, including holding cash when opportunities are scarce, is a prudent response "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A culture built on a web of deserved trust enables efficient, large-scale transactions with minimal friction, creating a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor behavior—specifically, poor timing in buying and selling—can significantly erode returns, often more than the u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining healthy skepticism is essential for investors, but falling into cynicism is destructive to both investment o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on macroeconomic forecasts for investment decisions is futile, as such predictions have no demonstrated predicti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier values businesses where the parent company demonstrates deep trust in local management, enabling entrepreneuri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are characterized by clear, consistently communicated rules and expectations, especially regarding re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term continuity in leadership and relationships, both internally and with parent company contacts, is a hallmark of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A values-driven culture, prioritizing reputation and integrity over short-term profits, is essential for sustainable fra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business's durability requires examining near misses and unsafe behaviors, not just its track record of avo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying how both smart and less successful people failed helps reveal emotional blind spots and risks outside one's exp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk management should be viewed as a tool to unlock upside and enable growth, not merely to avoid downside."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Changing organizational habits and improving risk management depends on altering the track record of how issues are rais"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises require responsible, thoughtful ownership that actively considers future potential, not just algorith"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Passive investing shifts markets from mean-reverting valuation anchored by fundamentals to mean-expanding valuation driv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As passive share grows, equities become inelastic and market concentration increases, raising the risk of extraordinary "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A collapse in fundamental trading activity signals a market environment where durable franchises are harder to identify "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt an entrepreneurial mindset by holding onto great businesses for the long term, as the best returns come from rarel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Truly great investment ideas are rare, so it's rational to concentrate capital in a few high-conviction positions rather"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme aversion to leverage is a key filter for resilient businesses, as leverage is the most common reason investments"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When cloning other investors, only consider their top two or three highest-conviction ideas and ensure the thesis is imm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier favors businesses that act as agnostic toll bridges, earning fees regardless of market direction or participan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dominant stock exchanges are judged as durable franchises due to their natural monopoly status, high margins, and operat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier values highly regulated businesses that have demonstrated resilience and adaptability to regulatory interventions,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier looks for high-quality businesses trading at a significant discount to inferior publicly traded peers as a sig"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong, consistent corporate culture acts as a durable competitive advantage, enabling extraordinary outcomes over lon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality and development of people is the primary pillar for building and sustaining high-performing organizations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous pursuit of marginal gains in efficiency compounds over time and is more valuable than one-off cost-cutting."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selecting talent requires balancing ambition and humility, alongside technical and cultural fit, to ensure long-term org"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk should be defined as paying more than an asset's intrinsic value, not as price volatility."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrated, low-turnover portfolios managed with high conviction outperform broadly diversified, high-turnover portfol"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Portfolios with high active share consistently outperform broadly diversified portfolios that follow modern portfolio th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Public markets provide a wider and more attractive menu of opportunities, including occasional bargains, compared to pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are judged by separating permanent, long-term business qualities from transient, short-term noise or "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A margin of safety remains the central principle for evaluating investments, regardless of how value investing evolves."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying multidisciplinary frameworks from fields like physics, math, and history strengthens the ability to judge busin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leaders and investors who demonstrate deep, compound learning in their domain and high integrity are best positioned to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investor distinguishes between risk (modelable, statistical, repeatable) and uncertainty (context-specific, in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and interpreting business stories and narratives is essential because real-world decision-making often rel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Imagination, grounded in relevant facts, is a critical tool for investors to envision possible futures and navigate unce"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be aware of the collective creation of business narratives by insiders and outsiders, as these can shap"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core risk in banking is the mismatch between the repricing frequency of assets and liabilities, which can erode margin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using interest rate swaps is a more practical and economical way to hedge interest rate risk than attempting to match-fu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Banks should model the behavioral duration of non-maturing deposits to partially hedge asset-liability mismatches, but m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing interest rate risk requires analyzing exposures at different tenors and currencies, not just aggregate measure"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Outperformance requires not just accepting surface facts but reflecting on their deeper implications, how others will re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Choosing between maximizing assets under management and prioritizing investment performance is a foundational decision t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional composure and resisting the urge to react to market panic is essential for long-term investment su"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Since macro events and their market impacts are fundamentally unpredictable, investors should focus on bottom-up analysi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A well-functioning economy should allocate credit toward productive investment rather than consumption, as only investme"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Banks holding long-term fixed-rate assets funded by short-term liabilities are exposed to significant losses if funding "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk management should focus on modeling extreme scenarios and behavioral shifts, not just steady-state assumptions, esp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In valuation and risk modeling, being approximately right is preferable to being precisely wrong, especially given sensi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Increasing regulatory complexity and compliance costs create a durable barrier to entry, reinforcing the competitive adv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regulatory frameworks in banking evolve reactively, with new rules and standards typically emerging in response to crise"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective risk management, especially of interest rate and liquidity risk, is central to the durability of a bank’s fran"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enhanced and standardized regulatory disclosure requirements increase transparency, enabling better risk assessment and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotions like anxiety and suspicion are evolved informational signals that should be acknowledged and used as guides, no"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable success requires balancing bold ambition with humility and awareness of downside risk; overemphasis on eithe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent small actions shape habits, which in turn shape character and ultimately determine destiny, so focus on actio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For risk-averse individuals, taking small, incremental risks is a practical way to expand possibilities without jeopardi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Banks that fail to hedge interest rate risk on their asset side expose themselves to insolvency and liquidity crises, re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A bank can be liquid but insolvent, or solvent but illiquid; prudent analysis distinguishes between the ability to meet "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A concentrated customer base amplifies run risk, as coordinated withdrawals can rapidly destabilize even otherwise well-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The absence of explicit capital requirements for certain risks (like interest rate risk in the banking book) can lead to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain a clear separation between investment capital and living expenses to avoid forced drawdowns and preserve compou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Divide capital into several meaningful bets that each have high upside but are structured to avoid complete loss, balanc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively strengthen your willingness to take calculated risks for outsized returns, but always with the constraint of ne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mentally prepare for negative scenarios by assuming that any investment you make could immediately decline, as a check a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investment analysis prioritizes seeking disconfirming evidence (falsification) over simply looking for confirm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Decomposing investment theses into their underlying argument forms (authority, analogy, anecdote) and explicitly checkin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term perseverance through setbacks by founders or key managers is a strong indicator of genuine passion, which can "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing business quality should be based on empirical, continuous scales rather than binary checklists, as most qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognition and symbolic gestures, even when non-monetary, can be a powerful tool to build loyalty and extend a business"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attention to symbolism and ritual in business communications and actions enhances perceived authenticity and strengthens"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Being conscious of the underlying myths and narratives guiding oneself and others leads to wiser, more consistent decisi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating decisions by imagining a thousand alternate replays and aiming for satisfactory outcomes across all scenarios"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The primary focus should be on avoiding blow-up risk and ensuring survival, rather than maximizing returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be driven by financial statements and replicable quantitative processes, not by grand narrat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A systematic, rules-based investment process helps mitigate cognitive biases and emotional errors, especially during mar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing winners to compound by holding for the long term, rather than frequent trading, can lead to outsized portfolio "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Great investors are not unemotional but have developed nuanced ways to process and respond to emotions during turbulent "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is often wiser to default to inaction and only make portfolio changes when conviction is overwhelming, as excessive a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding one's own emotional responses and limitations is critical to navigating investment decisions, especially i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Having partners or stakeholders who provide emotional support without undermining decision-making authority is vital for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining an 'anti-library' of unread books is a deliberate reminder of how much there is still to learn, fostering hu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using physical piles and spatial organization for documents enables repeated exposure and serendipitous rediscovery, dee"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying a small number of shares in a company to receive annual reports and track its progress is a practical way to stay"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust knowledge management system requires immediate capture of insights, regular review, and pruning to deepen under"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep understanding in any domain is only achieved by actively struggling with problems, not by passive consumption or en"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Approaching subjects from multiple angles—visual, tactile, conceptual—expands access and unlocks potential for more dive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained improvement requires embedding growth mindset principles into the culture and assessment of organizations, not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Passive exposure to information, especially visually engaging content, can create a false sense of competence that only "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize survival and avoiding ruin over maximizing returns, as staying in the game is more important than swinging fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer investments where the downside is limited and not fatal, avoiding situations with binary outcomes that could lead"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understand that risks which seem small in a single instance can become near certainties if repeated often enough; avoid "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses analogous to evolutionary stasis—those with stable industry structures and enduring moats—over those in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Speaking to management is a powerful but risky tool; use it carefully and only after building your own understanding to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in businesses that require ongoing access to capital markets to fund operations, as they lack self-suffi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuously improve your investment checklist by studying where others have erred, adding new items to avoid repeating "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reduce the frequency of checking stock prices and trading activity to avoid unnecessary mental distraction and focus on "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business led by a fanatical founder or CEO with deep ownership and emotional investment often outperforms due to super"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Charismatic, aggressive leaders must be balanced by a strong, independent board or co-leader to avoid reckless risk-taki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Substantial ownership by the board and CEO aligns incentives, gamifies stewardship, and increases the likelihood of shar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term, patient ownership works best when the business is led by disciplined, mission-driven management with sound ca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately engaging with intelligent opposing viewpoints is essential to avoid ideological echo chambers and reinforce"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expressing empathy and genuinely seeking to understand others' narratives—even if you disagree—enables more constructive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion—asking what could ruin the next phase of life or investment and then avoiding those pitfalls—is a pra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A meaningful life and durable success require investing in both financial security and the non-financial side of one’s b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Persistent, high-volume outreach (e.g., sending hundreds of letters) is a key to unlocking rare opportunities, as succes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep immersion in a market or culture—such as living, working, and building relationships locally—sharpens one’s circle "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When investing in sectors with opaque risks (e.g., Indian financials), diversify across several names and size the total"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Unique regulatory structures and demographic trends can create durable moats and long-term tailwinds for certain busines"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rapidly learning from frequent, small failures and iterating is essential for compounding knowledge and improving invest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying regret minimization by envisioning your obituary and working backwards helps align investment decisions with lo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses you would be comfortable owning beyond your death, ensuring they are durable, understandable, and requ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a stable, low-turnover portfolio reflects conviction in durable franchises and avoids unnecessary trading co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Real estate in highly constrained locations—where new supply is limited—tends to develop durable franchise value and pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding the specific requirements of tenants for each asset type and location is essential; what constitutes a 'go"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only a small fraction of commercial real estate stock is structurally convertible to other uses; most assets are strande"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Luxury retail real estate requires a curated central landlord to maintain brand association and exclusivity; value is co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing success depends more on consistently practicing the investor's craft than on timing market entry or exit."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Macroeconomic factors and news are distractions for individual investors and should be blocked out from decision-making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring one's environment—including relationships and routines—is critical to counteract mental weaknesses and foste"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment process improvement is achieved through many small, incremental steps rather than a single transformative act"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior returns are more likely found in unloved and overlooked areas of the market rather than in popular, widely disc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market narratives and momentum can create self-fulfilling cycles that inflate valuations, so investors should be cautiou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Implementing simple, reproducible rules (such as position sizing or partial sells) helps protect against emotional biase"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be wary of learning from visible winners alone, as survivorship bias can distort perceptions of what strategies are trul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only invest in businesses where you can clearly see and want the long-term destination, avoiding those with uncertain or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results often come from doing less, resisting the urge to act during emotional or adverse periods, a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "After overpaying for a quality business, the greater error is often selling at the wrong time due to emotional distress,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize that emotional pain can hijack rational decision-making, so instituting a 'freeze'—doing nothing during period"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding leverage and shorting is essential to long-term compounding, as both introduce risks that can cause catastrophi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only invest in businesses with assets that are highly durable and unlikely to evaporate, even under extreme scenarios."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continually narrow your investment universe to areas you deeply understand and can reliably assess for long-term surviva"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Stable personal relationships and a calm environment are foundational for rational decision-making and sustained compoun"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learning from great investors often comes more from observing their behavior and decision-making process than from their"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a promising opportunity presents itself, one should act decisively and persistently to pursue it, as its outcomes a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A calm, tamed mind is the foundation for lasting success; material achievement without inner equanimity is hollow."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Envy, properly understood and channeled, can reveal what you truly value and motivate constructive action toward a life "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying great literature and extracting its lessons about human nature enhances discernment and judgment, which are tra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the unknowable and contradictory aspects of human nature cautions against simplistic narratives and hasty ju"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A successful investor must anchor themselves in valuation reality, developing a visceral understanding of numbers and wh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should honestly assess their own strengths and weaknesses, playing to their strengths and delegating or outsou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every decision should be evaluated for its long-term reputational impact, discarding actions with even slightly negative"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Social capital—built through genuine, repeated, value-adding interactions—is a more enduring and powerful source of weal"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term, high-quality relationships are foundational to enduring success in both investing and life."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep, obsessive preparation is essential to truly understand a subject or person and to distill their essence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek the core essence or 'eye of the bullseye' in any analysis, rather than being distracted by surface details."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring your environment with reminders of admirable people helps tilt your behavior toward higher standards."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Optimizing for daily results can undermine long-term franchise durability, as it neglects investments in skills, relatio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building long-term assets like skills, trust, and relationships is essential for sustainable growth and competitive adva"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk-taking should be calibrated for repeated interactions; strategies that succeed short-term may fail catastrophically"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in employee training and development expands a company's long-term potential and resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivating relationships with super connectors amplifies access to high-quality opportunities and insights."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relentless persistence in pursuing appealing opportunities often leads to unexpected and valuable outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful leaders rigorously guard their time, ensuring focus on high-impact activities rather than being overscheduled"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Surrounding oneself with individuals possessing high emotional intelligence fosters personal growth and improved decisio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Observing the habits and behaviors of highly successful people provides actionable clues for personal and professional i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained, undistracted focus is a distinguishing trait of outstanding performers and a critical ingredient for long-ter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Open communication and mutual trust are foundational for productive, enduring professional relationships."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Careful spending and seeking value in operational decisions reflect disciplined capital allocation, even in small expend"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking out opportunities and engaging with the world increases the probability of encountering valuable luck a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Playing long-term games with consistent partners leads to extraordinary results and builds durable business advantages."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favoring simplicity and trust over complexity and maximizing profit enables smoother negotiations and enduring business "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reflecting honestly on one’s motives and correcting course when self-interest overrides genuine value creation is essent"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying a structured, transparent methodology to break down complex problems and map choices increases the probability "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Explicitly identifying and prioritizing the wants of all stakeholders creates more robust decision criteria and helps av"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seeking analogs and best practices from other industries and times can generate differentiated solutions, but only if th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Decision-support tools should be used as aids, not replacements for human judgment, since their outputs are limited by t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Humility is essential for long-term success, as it prevents underestimating competitors and enables learning from others"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on genuine passion ensures sustained engagement and excellence, making work feel less like a chore and more lik"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Constantly reflecting on performance, even after success, drives ongoing improvement and adaptability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Balancing humility with self-confidence enables resilience through setbacks and sustains progress despite criticism or a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises in complex sectors like healthcare require operators and investors with deep, inside-out knowledge; d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with reliable, recurring cash flows in massive, essential markets are attractive for long-term investment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest in businesses that provide essential needs rather than discretionary wants, as demand is non-negotiable and less "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systemic inertia in large industries can be overcome by catalyzing or leveraging crises, which accelerate adoption and t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business's long-term durability is better judged by its alignment with core values and integrity than by short-term fi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are led by individuals who prioritize mission and meaning over simply accepting every opportunity, re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that actively foster inclusivity and shared ownership across diverse stakeholders build greater resilience"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring organizations embrace both their complex history and future aspirations, using honest reflection and inspiratio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor a business-driven investing approach focused on economic returns and intrinsic value, rather than the volatility-c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True investment risk is paying above intrinsic value, not short-term price volatility."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Major shifts in investment thinking occur not by convincing opponents but as new generations adopt superior paradigms."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emphasizing short-term performance and volatility leads to underperformance in active management."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's valuation is heavily influenced by market-implied growth expectations, not just its current earnings power."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuation analysis should explicitly separate stable earnings power from the value attributed to future growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Forecasting future growth is inherently uncertain and introduces significant risk into valuation estimates."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High market-implied value of growth signals elevated expectations and potential overvaluation risk."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable lessons about business and life are best learned by observing the behavior and interactions of great investors, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key to long-term success is cultivating acceptance and stoicism in the face of adversity, setbacks, or changing circum"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to rapidly recall and synthesize multiple mental models enables superior decision-making, especially when mo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Explaining investment ideas to a trusted counterpart clarifies thinking and exposes weaknesses in reasoning."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High alignment between fund managers and their investment partners is a key indicator of integrity and long-term steward"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality and durability of an asset management business is fundamentally tied to the integrity and competence of its "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A transparent and understandable investment process is essential for judging the reliability of a manager and the durabi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly revisiting classic investor writings helps refresh and reinforce foundational reasoning patterns for identifyi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Imposed constraints, such as regulatory requirements or formal pre-trade checks, act as circuit breakers that force deli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important objective in investing is survival and avoiding catastrophic loss, even if it means accepting lower l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sound decision-making process should be prioritized over short-term outcomes, since good processes can yield bad resul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most investors should prioritize portfolio resilience and broad survivability over making concentrated, bold bets, as on"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A collection of mental models is only useful if woven into a coherent latticework that makes sense and can be applied in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Winning over the long term requires prioritizing actions that build durable assets—skills, trust, relationships—even whe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Imitate only strategies that are reproducible and robust over many iterations, not those that succeed by chance or short"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's long-term potential is ultimately capped by the potential of its people, so investing in their development i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable wealth is built by owning productive assets—businesses that consistently deliver value to society—rather than no"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer assets where the risks and depreciation rates are predictable, as this allows for better planning and reduces exp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Network dominance creates exceptionally high barriers to entry, making such businesses extraordinarily durable and diffi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable success is not the result of a few big moves but of persistent, incremental improvement and grappling with u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding businesses and markets as complex adaptive systems is more realistic than relying solely on elegant but ov"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the role of luck, circumstance, and inherited traits in outlier investment success fosters humility and real"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Surrounding oneself with high-achieving peers can raise personal standards and ambition, but can also create unhealthy c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "While elegant economic models are appealing and sometimes useful, investors must remember that real-world markets are of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid organizations and people whose business models rely on exploiting clients or burning relationships, as these envir"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Self-awareness of your emotional relationship with money, shaped by personal and family history, is essential for making"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Never judge an investor's actions without understanding the context of their entire portfolio, as isolated moves can be "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The older you are, the more costly and time-consuming it is to recover from reputational mistakes, so exercise greater c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective nonprofits require leaders with business experience and entrepreneurial skills, not just good intentions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Physical and operational distance from day-to-day management can enhance strategic clarity and add value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in opportunities that are blindingly obvious, avoiding those requiring lengthy, complex explanations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hiring people from varied industries and disciplines fosters novel approaches and strengthens organizational capability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pursue opportunities where the downside is limited and affordable, but the upside is potentially transformative or unlim"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allocating resources to be around extraordinary people and environments enhances your own growth and judgment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True personal and professional growth often requires enduring discomfort and friction, not just seeking harmony."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt inaction as the default stance in investing, acting only when opportunities are clear and compelling."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier tends to avoid investing in globally established, high-quality franchises when their valuations are high and a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "He prioritizes identifying hidden or underappreciated moats over simply buying cheap assets, believing durable competiti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier looks for businesses with clearly visible moats and then searches for similar models in other geographies or marke"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "He views failure as a key driver of personal and investment growth, believing that setbacks provide more valuable lesson"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Global ratings agencies often lack nuanced understanding of local economies, leading to misjudged credit ratings."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Credit ratings agencies tend to adjust their ratings in response to market movements rather than providing forward-looki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrated power among a few global ratings agencies reduces diversity of opinion and may perpetuate systemic biases."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empowering local rating agencies to issue sovereign ratings can enhance information flow, lower borrowing costs, and fos"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing outside the United States and select stable countries introduces unpredictable geopolitical risks that can und"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that proactively care for all stakeholders—customers, employees, suppliers, and society—are more likely to su"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in countries where basic freedoms are suppressed, such as those imprisoning journalists, since the gover"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Network dominance creates exceptionally high barriers to entry, making it nearly impossible for competitors to displace "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing an inner scorecard—writing or investing to satisfy one's own standards rather than external validation—lead"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing early when an idea or project is not working and cutting losses quickly preserves energy for higher-quality "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep insights often emerge from paying close attention to ordinary, everyday experiences and connecting them to broader "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Awareness of missing or skewed sample sizes is crucial to avoid drawing misleading conclusions from incomplete data or a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Creating a distraction-free environment—without phones, internet, or computers—enables deeper, higher-quality thinking e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a library with a significant proportion of unread books encourages ongoing curiosity and learning, which bro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying and emulating the habits and methods of proven great operators and investors is a smart way to improve one’s ow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only when the opportunity is so obvious and favorable—akin to 'shooting fish in a barrel with no water'—that the "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately modeling mentors or 'cloning' their approaches taps into ancient, evolutionarily hardwired learning mechani"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most effective mentors or role models are those who evoke strong positive emotions in you, as emotional resonance se"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seeking out mentors and role models who are candid about their failures and shortcomings is crucial, as honesty fosters "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing the cultivation of goodwill and surrounding yourself with the right people is foundational to long-term suc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learning from mentors—even those you haven't met—by deeply modeling their behavior and emotional responses activates anc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Radical honesty with oneself and others aligns you with reality, reducing self-delusion and improving long-term decision"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Always examine the context and potential biases behind investor communication, as motives like business-building or pers"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately compounding goodwill through small, genuine actions helps attract high-quality people into your life, which"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing readiness to manage capital is best understood as a spectrum between overconfidence and underconfidence, with "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Having a committed pool of capital that will stay with you for years is a strong indicator of readiness to start managin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Quantitative screens often miss the best investment ideas, as many great businesses do not screen well and their advanta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Tracking growth in sales per share alongside reductions in share count is a robust way to identify companies with discip"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When evaluating investments in complex or opaque systems (e.g., China), assume rational behavior but recognize that some"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A system or organization’s ability to self-correct after mistakes is a critical factor in assessing its long-term durabi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assume you and others are capable of unethical behavior and proactively implement structures and habits to prevent it."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses and innovations that demonstrate longevity and gradual adoption (Lindy effect) over those with rapid, h"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding goodwill over time, through consistent positive actions, creates powerful, nonlinear benefits in both invest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Openly acknowledging one’s own irrationality enables the design of workarounds and heuristics that improve investment de"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Refusing to engage with sales-driven pitches and only evaluating opportunities in calm, written form reduces bias and ti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emulating great investors is valuable, but long-term success requires adapting their methods to fit your own temperament"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the holdings and actions of great investors provides a seed for deeper research and can spark unique insights th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The holy grail is to identify hidden moats or moats in the process of being built, rather than simply buying cheap asset"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only invest when the opportunity is blindingly obvious and offers a clear margin of safety, avoiding situations that req"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failures and mistakes are the primary drivers of growth and improved judgment, as they prompt the creation of checklists"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engaging directly with management is essential for understanding both the business and the trustworthiness of its leader"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cross-checking what management says with what is disclosed in formal filings (10-K, 10-Q) helps reveal inconsistencies a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acknowledging and deliberately working on personal weaknesses—such as evaluating people—can transform them into strength"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a broad, adaptive reading program—sampling widely and selecting what fits your current needs—develops the intui"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying the ideas and reasoning of great thinkers from the past is a powerful way to improve investment judgment and de"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately revisiting and repeatedly studying foundational investment talks or writings helps internalize their lesson"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying the mental exercise of asking 'what would Munger do' in a given situation helps guide decisions toward rational"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gaining insights through summaries and secondhand accounts from trusted sources can extend one’s circle of competence, e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking serendipitous encounters with diverse individuals accelerates learning and expands one's circle of comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Delivering full attention and effort in exchanges ensures participants receive value commensurate with their investment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven approaches from successful investors is an effective method for personal and professional development."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building relationships with a broad network of investors and industry experts multiplies learning opportunities and insi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess investors and business leaders by what they actually do, not just what they say, as actions often diverge from pu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify strong business models in one geography and seek analogous companies in other countries, but recognize this app"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuously update your investment approach rather than rigidly applying past strategies, as market conditions and comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Build your investment checklist by systematically analyzing your own and others' mistakes, extracting observable warning"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses with glacial rates of change, as their durability allows for less frequent monitoring and reduces the r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid overly complex investment stories; prefer simple, durable businesses that any fool can run, as complexity increase"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Construct an investing environment where even the least sophisticated investor can succeed, rather than relying on intel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with classic manufacturing models—capital invested in inventory and distribution—are easier to analyze and ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building multi-generational wealth requires investing and operating in jurisdictions with strong stability and low risk "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even if the underlying business is high quality, poor or fragile funding structures (e.g., reliance on capital markets, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Country-level risks—such as political instability, regulatory unpredictability, or adverse neighborhood effects—can over"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Industries with inherent ethical or operational hazards (e.g., mining, tobacco, or those requiring questionable dealings"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allocating significant resources to be in the presence of exceptional people is a high-return investment in one's psycho"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Personal and professional growth often requires enduring discomfort or pain, as true development rarely occurs in a stat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accepting one's own limitations, rather than aspiring to emulate a hero exactly, frees an investor to focus on maximizin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Developing an investing style where inaction is usually the right choice helps avoid unnecessary activity and reduces co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term survival and success require avoiding hidden, cumulative risks that can irreversibly impair future opportuniti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is wiser to optimize for the best worst-case outcome (maximin) rather than chasing extreme upside, since maximizing u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on averages or formulas can be misleading; investors should focus on the full distribution of outcomes and recog"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion—systematically mapping out potential failure modes and gray swans—helps identify and mitigate risks t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An investor must deeply understand their own relationship with money and risk, shaped by personal history and temperamen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judging an investor's actions without seeing their entire portfolio and agenda is misleading; context is essential for a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If the downside is affordable and limited, it is rational to pursue opportunities with potentially unlimited upside."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and accounting for the psychological and cultural backgrounds that shape one's risk preferences improves inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The messy, unpredictable nature of markets is better understood through the lens of complex adaptive systems rather than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the role of luck and circumstances in investment outcomes fosters humility and helps investors focus on thei"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing internal values and long-term relationships over external validation or titles leads to more sustainable an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reputational mistakes made earlier in one's career are easier to recover from than those made later, as trust takes long"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment has the potential for large upside but also significant risk of total loss, it can be appropriate to si"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in countries with unstable political regimes or problematic histories demands deeper, second- and third-level "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A disciplined, process-driven funnel for sourcing and evaluating investment ideas is superior to relying solely on unstr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Meeting company management is valuable if done after thorough independent research, so that first impressions are formed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Opportunities promising easy or 'free money' are almost always illusory and should be approached with extreme skepticism"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Arbitrage profits are typically captured by highly resourced professionals with superior information and technology, mak"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If someone is selling a method for easy profits rather than using it themselves, the method is likely unreliable or frau"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Following Buffett’s investing principles and temperament offers a more reliable path to durable success than chasing spe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor behavior is highly influenced by environment and systems, so deliberately structuring one's environment to redu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Decisions should be evaluated as if they will be repeated infinitely, choosing only those whose cumulative effect would "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods of market turmoil or uncertainty, defaulting to inaction ('freezing') and careful observation is often prefer"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Global systemic risks and geopolitical instability warrant heightened caution, favoring investments in jurisdictions wit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Before making a major decision, pause to explicitly ask yourself if you are making a significant mistake, especially at "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective due diligence means always considering whether you should dig one layer deeper, rather than accepting surface-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assume you are not always rational and proactively set up your environment and processes to minimize the impact of inevi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Treat compelling narratives and industry buzzwords (like 'best practices' or 'due diligence') as potential red flags, an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should cultivate a portfolio that supports their psychological health, balancing positions to withstand emotio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring a portfolio to be error-resistant is crucial, so it can survive periods when the investor is not operating a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Position sizing should account for the investor’s emotional capacity, avoiding concentrations that could trigger debilit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Surrounding oneself with 'truth tellers'—people who provide honest feedback and counteract periods of overconfidence or "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise should be able to fund all growth and discretionary investment from internally generated cash flows,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuation models that require heroic assumptions about future customer behavior or asset longevity are a red flag for bu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Analyzing unit economics—customer acquisition cost and lifetime value—can be useful, but relying on it over actual cash "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pattern recognition is essential for identifying durable franchises, but investors must apply tremendous nuance to avoid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The habits and standards you develop early in your career are foundational and difficult to change later, so prioritize "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gaining operational experience and learning from established organizations before starting your own venture reduces avoi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High-quality content and strong copyright ownership create a durable moat that is difficult for competitors to replicate"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with high capital intensity and uncertain returns are often placed in the 'too hard pile' and avoided due to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business or writer that demonstrates unwavering commitment to factual truthfulness earns a higher degree of trust and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises and quality investments are best understood by embracing complexity and uncertainty, rather than seek"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The willingness to be vulnerable and authentic—openly sharing failures and struggles—creates genuine connection and last"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be wary of frameworks, leaders, or businesses that interpret the world through a single lens or 'schtick,' as reality is"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investment process requires holding oneself and counterparties to ethical standards far above the legal minimu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively reflecting on and publicly acknowledging mistakes—rather than hiding them—enables deeper learning and career re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring investment vehicles so that managers are paid only when clients make money, and minimizing conflicts of inte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than relying on innate temperament, investors should deliberately design their environment (e.g., investor base, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable investors continuously tinker with strategies, accepting failures as part of the process and moving on quickly w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying the scientific method—testing, learning, and iterating—enables investors to systematically refine their approac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Careful position sizing ensures that failures do not prevent investors from continuing to take new bets, preserving resi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A pervasive, humble, and hard-working corporate culture acts as a durable moat, underpinning long-term business success "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing temperament is heavily influenced by one's environment; a calm, stable setting enables better focus and emotio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pattern recognition in investing is powerful but dangerous; extrapolating from past successes requires nuance, as appare"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No investor, regardless of intelligence or experience, is immune to market moods and psychological contagion; deliberate"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Teaching valuation to others forces deeper mastery and reveals common cognitive errors, improving one's own investment p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions made by individuals are less prone to correlated errors than those made by committees, which can am"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a world where analytical and informational edges are increasingly scarce, the primary remaining edge is behavioral—es"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a culture of humor helps investors stick with quantitatively-driven, contrarian portfolios of 'ugly' or out-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success in private markets depends more on temperament and patience than on technical skill, since investments"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating private equity should center on whether the investor is adequately compensated for the risk and fees, not jus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key trait of successful private equity investors is seeking out complexity—whether in technology, distressed assets, o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring private equity franchises develop moats through cumulative data, intelligence, and network effects, making them"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a world of constant change, focus on businesses that serve enduring human desires, such as convenience, low cost, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Brutal honesty with oneself and others is essential for long-term success and trust, even when it is uncomfortable or un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Working in public and exposing your thinking to feedback accelerates learning and career progress, despite the risk of f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Careful position sizing is critical to manage unpredictable risks, especially in markets or geographies with opaque or s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should expect a high error rate in their decisions and focus on holding onto winners rather than avoiding all "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Position sizes should be tailored to personal risk tolerance to ensure setbacks do not force an investor out of the game"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Conducting granular, on-the-ground due diligence—such as talking to customers or suppliers—can yield valuable insights, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Self-awareness of one’s own risk tolerance and emotional limits is essential for determining appropriate position sizes "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Writing about an investment thesis forces the investor to clarify their own thinking and exposes gaps in understanding."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sharing unfinished research publicly invites critical feedback, which helps refine the thesis and reduces the risk of bl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The global acceptance and ubiquity of payment networks like Visa and Mastercard create a powerful network effect that is"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Persistent regulatory and litigation threats are a fundamental risk for payment networks and must be monitored closely a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective leadership—whether in government or business—requires building consensus through open discussion and ensuring "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Modern technology, by improving access to timely and verifiable data, enhances decision quality and should be leveraged "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable influence and critique across borders should be grounded in clear values and expressed through open dialogue"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True democracy acts as a durable moat against internal and external instability, as wars rarely occur between real democ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A great investor must be brutally honest with themselves about what they actually know and do not know, rather than comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Living and investing with complete truthfulness and alignment with reality reduces stress, builds trust, and compounds g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Constantly leaving more on the table than you take—being a giver rather than a matcher or taker—creates lasting relation"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mistakes are inevitable in investing; the key is to be intellectually honest, learn what you can, and move on without tr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engaging with international institutions and diverse viewpoints broadens an investor's circle of competence and enhances"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Collaborating with other thoughtful investors and students fosters better investment thinking through shared learning."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exposure to different business cultures and educational environments can reveal new frameworks for evaluating companies."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facilitating access to influential circles can create ongoing value and network effects that extend beyond the initial t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring charitable actions to benefit both the cause and the organizer can yield compounding positive outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Unexpected connections formed through open-ended interactions can lead to valuable long-term relationships and learning."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Approaching new opportunities with curiosity and openness increases the likelihood of discovering unique value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of the questions you ask is more important than the sources of information you access when seeking investmen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cognitive diversity within an analytic group increases the likelihood of identifying blind spots and reduces the risk of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking disconfirming evidence and interrogating anomalies is essential to avoid confirmation bias and improve "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using structured analytic techniques to elicit and preserve minority views leads to better decisions on complex, hard-to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Research quality is structurally impaired when analysts must serve too many masters, diluting insight to avoid offending"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distributing differentiated research too widely erodes its value, as market prices adjust instantly, so selective sharin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying divergence between dominant market narratives and complex on-the-ground realities is a repeatable source of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Segmenting retail into trend-driven (e.g., apparel) and staple-driven (e.g., hardline, discount) is essential, as the la"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When facing complex regulatory or legal challenges, prioritize working with practitioners who have real-world experience"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises often emerge from leaders who combine creative thinking, willingness to act on unconventional ideas, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In venture investing, focus on opportunities that align with your vision and expertise, even if it means turning down at"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The rise of decentralization enables global collaboration and investment, making geographic boundaries less relevant for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Openness, preparation, and readiness to seize opportunities are more important than deliberate planning for achieving me"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The structure through which information is conveyed is as important as the content itself, shaping how audiences receive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigid expectations prevent genuine engagement and learning, making openness to the unexpected crucial for growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excessive focus on entrepreneurship can erode creativity and authenticity; maintaining balance favors long-term artistic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engage deeply with an expert only after studying their published work, as it efficiently leverages their accumulated kno"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A society's success is determined by its 'cultural operating system'—the accumulated practices and values that enable po"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable societal improvement arises from bottom-up cultural education and practice adoption, not from top-down governmen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent, impartial, and enlightened rule of law is more fundamental to societal flourishing than democracy itself, cr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that can shift its geographic mix toward higher-margin markets structurally increases its overall profitabili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Western brands often command premium pricing in emerging markets while benefiting from lower local operating costs, resu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Aggressive capital return programs, such as large-scale share buybacks funded by strong free cash flow and moderate leve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a large company can retire a substantial portion of its share base in a short period, it signals both capital alloc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Approach business analysis from first principles, breaking down operations to fundamental drivers before making judgment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguish between true technology moats (e.g., cloud/SaaS with scale/network effects) and businesses misclassified as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize that value and growth investing are not mutually exclusive; the best opportunities often combine prudent price"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses in highly competitive markets where network effects are local and easily eroded, leading to margin dest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should prioritize managing your own psychology and emotional comfort over trying to time the market"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Entering equity positions can be done incrementally, allowing investors to adjust to volatility and emotional responses "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Your financial commitments, liabilities, and lifestyle needs should determine your risk tolerance and equity allocation,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frequent trimming or trading around positions can create a damaging habit that undermines long-term compounding; it's be"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to endure adversity and suffering is a key indicator of an investor's temperament and potential for long-ter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Self-pity in response to setbacks is destructive and should be actively avoided to maintain sound judgment and resilienc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Transforming suffering into meaningful action—such as helping others or finding joy—strengthens character and improves i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must be patient and resilient when holding undervalued assets, as recognition and value realization often requ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is essential to distinguish between luck and skill when evaluating investment outcomes, as the financial industry oft"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Always ensure you stay in business and remain liquid, never betting the house, so you can survive even the worst situati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain emotional control and rationality during crises, as panic can lead to poor decisions and most crises are not as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success hinges on the simple principle that terminal value should exceed purchase price, regardless of market"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A practical grounding in applied mathematics enables clearer, more empirical thinking about the world, which is essentia"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True understanding of mathematical concepts comes from working through many problem sets, not just grasping the theory, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Theoretical models or formulas (like Kelly criterion) are only useful if their assumptions and probabilities are empiric"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Bayesian reasoning—updating beliefs based on base rates and new evidence—should be a core skill for evaluating risk and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To succeed in complex markets like Brazil, investors must operate on the ground and build deep local knowledge rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on long-term business fundamentals and filter out macroeconomic and political noise when evaluati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Observing and adapting successful business models from one Latin American country to another can create investment oppor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in Brazilian private equity requires patient capital and acceptance of long holding periods, as liquidity events"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Designing a capital-raising funnel should focus on disqualifying unsuitable prospects early, so only the most aligned an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Willingness to make oneself vulnerable—financially and emotionally—can be a source of strength and resilience in buildin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should seek businesses where management's incentives and actions are closely aligned with long-term value crea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deeply misunderstood or complex assets can present asymmetric opportunities when their intrinsic value is obscured by ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations built on committed volunteer networks possess a unique moat of resilience and adaptability, enabling them "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations focus on mission-driven service rather than sectarian or proselytizing motives, ensuring broader a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective organizations demonstrate resourcefulness by leveraging donations, using out-of-date supplies where permissibl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Solving for extreme design constraints—such as cost, durability, and ease of use—enables scalable innovation that can cr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset selection should be driven by the investor's time horizon: cash for short-term needs, equities for long-term growt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fiat currencies lose value over time, so they are unsuitable as long-term stores of value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Productive assets like equities and unlevered real estate generate and compound wealth, outperforming non-productive sto"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Crypto assets are too unproven and volatile to serve as reliable long-term stores of value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must secure non-financial downsides—such as health, housing, and relationships—before pursuing long-term oppor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a resilient environment, including healthcare coverage for oneself and one's network, is foundational to succes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in personal well-being is a prerequisite to capturing long-term upside in investments."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively identify and minimize risks that could 'take you out' of the game, such as unexpected health emergencies."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A franchise's durability is enhanced when its culture consistently instills values like respect, consideration, and self"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High teacher engagement and genuine enjoyment in their roles signal a quality institution that leaves lasting positive i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business or institution thrives when its participants feel a strong sense of belonging and fit, which can be more impo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Small, thoughtful actions by individuals within a franchise can compound to shape a positive environment, ultimately aff"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained passion for investing enables resilience through repeated rejection and setbacks, which is essential for compo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically capturing insights and ideas as they occur creates a personal knowledge base that compounds over time and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual honesty and humility in editing—ruthlessly removing non-essential content—reflects respect for the reader a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth and investing success come from defining 'enough,' focusing on long-term value creation, and prioritizing co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Having permanent capital allows investors to adopt a longer investment horizon and avoid forced selling during market do"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For very large pools of capital, only opportunities that are sufficiently large to 'move the needle' are actionable, whi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior long-term performance in large pools of capital depends on strong governance, robust investment procedures, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Matching asset duration and risk profile to future liabilities is essential for risk control, especially in pension and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Offering genuine, non-transactional value—such as attentive listening—builds goodwill and social capital that compounds "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The rare ability to listen with full, non-judgmental attention is a powerful differentiator in relationships and decisio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivating mindfulness and awareness of one’s emotions enhances clarity, patience, and the quality of decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A mindset of curiosity and openness to diverse cultures and experiences expands one’s circle of competence and adaptabil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and admiring everyday heroism in challenging circumstances builds humility and perspective, which are essent"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking to see situations through others' perspectives can reveal overlooked truths and foster better decision-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Embracing diversity and resisting the urge to conform can lead to deeper fulfillment and more authentic outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Finding or creating an environment that allows unique strengths to flourish is critical for long-term well-being and suc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Conducting research and due diligence in public, such as through podcasts or published interviews, creates a powerful fe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most profitable investment insights come from recognizing the deep reality of a business, not from seeking to be mor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective primary research requires high self-awareness to avoid bias, manipulation, and extractive questioning, focusin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every piece of information from an interview should be handicapped for the potential biases of the interviewee, recogniz"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Highly durable and successful businesses can emerge from industries that appear unsexy or overlooked, especially when th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently underestimating the true size of a market can provide a margin of safety and upside optionality for operato"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on customer experience and maximizing net promoter score (NPS) is a leading indicator of a business’s long-term"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively fostering collaboration between incumbents, startups, academia, and government strengthens the innovation ecosy"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing an internal scorecard over seeking external validation is essential for long-term success and integrity in "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating businesses as evolving movies rather than static snapshots enables better understanding of capital allocation"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is less costly to miss out on a good opportunity (false negative) than to act on a bad one (false positive), so inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mature or slow-growth niche industries can provide durable moats due to entrenched relationships and limited competition"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Contingency-based legal work aligns the lawyer's incentives with the client's, making the lawyer highly selective and fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The viability of a class action depends on overcoming multiple legal and economic hurdles, including clear wrongdoing, l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Widespread use of arbitration clauses in consumer and brokerage contracts acts as a structural moat for companies, effec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The legal system is an imperfect tool for justice, often constrained by statutory design, procedural barriers, and polit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on platform algorithms for discovery limits exposure to high-quality or culturally significant works; investors "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep understanding of an industry or art form requires studying its foundational works and history, as this context reve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Significant creative or analytical work often involves discomfort or struggle, and willingness to endure this pain is a "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As distribution platforms scale globally, there is a risk that only mass-appeal, formulaic content thrives, potentially "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Guy Spier values the ability to distill vast information into the core essence of an idea or personality, seeking the 'e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier judges franchises partly by their capacity to compound goodwill through honorable, mensch-like behavior, viewing t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "He prioritizes a service mindset over ego, believing that focusing on helping others removes psychological barriers and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spier looks for businesses and investors who emphasize avoiding catastrophe and minimizing stupidity, taking simple but "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations increasingly focus on maximizing value for all stakeholders, not just shareholders, as societal ex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying business principles of effectiveness and efficiency to social impact organizations enhances their ability to cr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success in mission-driven organizations requires integrating social, economic, and community needs rather than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective leaders and mentors maintain humility and contextual awareness, recognizing their own privilege and the broade"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business's future adaptability and competitive advantage is more important than relying solely on past fina"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investment requires: (1) an adaptable business model, (2) durable pricing power protected by a growing moat, ("
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Modern scuttlebutt involves leveraging podcasts, expert networks, and direct outreach to industry participants for riche"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Margin of safety today is less about low multiples and more about understanding whether a business is evolving its compe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep domain expertise in a sector provides a unique edge in identifying meaningful applications of new technology, espec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that leverage technology to scale impact beyond one-to-one interactions are more likely to build durable comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A commitment to lifelong learning and adaptability is essential for navigating industries undergoing rapid technological"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facilitating meaningful connections and knowledge exchange within a network accelerates learning and opportunity discove"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building authentic, personal connections is a repeatable advantage for opening doors and accessing unique opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with social impact embedded in their core model—not as afterthoughts—are more likely to build durable reputat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leaders and businesses that treat crises as opportunities for reinvention demonstrate the adaptability necessary for lon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exposure to diverse perspectives and cultures expands opportunity recognition and is a source of creative business advan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment teams with diverse backgrounds and perspectives produce superior long-term results compared to homogenous tea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Visible role models from similar backgrounds expand perceived career possibilities and encourage entry into underreprese"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Setting long-term, realistic targets avoids short-term distortions and allows for experimentation and sustainable progre"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Creating peer groups for underrepresented professionals reduces isolation and increases retention and success in male-do"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Collaborating with people who have different backgrounds and skillsets expands your own perspective and can reveal insig"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that stays true to its core values and vision, even at the expense of short-term profit opportunities, builds"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a truly global perspective, rather than a parochial one, differentiates a brand and can create a durable compet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that can pivot and adapt to technological and structural changes, such as hybrid digital-physical models, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engaging in public learning, such as podcasting or sharing research, accelerates knowledge acquisition and deepens under"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively curating and managing knowledge sources enhances investment research quality and helps filter distractions from"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building social capital on platforms like Twitter enables investors to crowdsource insights, ask targeted questions, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuously seeking out and supporting the best people within one's ecosystem creates compounding rewards and opportuni"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying mental models from outside investing, such as physics or philosophy, can yield valuable analogies and insights "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the inherent limits of knowledge and predictability, as in physics, encourages humility and caution when mak"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize practical, hands-on experimentation and engagement with real-world data over waiting for perfect theoretical "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Harnessing collaborative platforms and collective intelligence, as seen in citizen science, can create powerful discover"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investing in businesses where management and employees are genuinely passionate about the product, as this in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek franchises with deeply committed, almost fanatical customer bases, as this creates a powerful moat that is difficul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not judge businesses solely by industry taxonomy or superficial similarities; instead, analyze their unique economics"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Shift investment focus from price-driven bargains to prioritizing quality franchises, even if they appear expensive, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable brand must be built on authentic values and a clear, true narrative that resonates emotionally and rationally "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best creative outcomes arise from genuine, long-term relationships where both client and creator deeply care about e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a noisy, democratized media environment, long-term value accrues to those who create and give, rather than merely con"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To maintain clarity and avoid overwhelm, actively curate information sources and block unwholesome content, much like an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To maintain objectivity in investment research, prioritize reading written material before engaging in conversations, as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A broad range of real-world experiences enhances judgment and insight, making for better analysis and decision-making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Before consulting experts, develop a foundational understanding of the subject to ensure meaningful engagement and avoid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately seeking out challenging, unfamiliar activities is essential for ongoing cognitive development and adaptabil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Position sizing and cash levels should be set to ensure you can sleep well at night, even if it means sacrificing some r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept that mistakes will happen, learn from them, and adjust their process and portfolio accordingly r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "All sources of information—including management and analysts—are valuable if used with caution and only after forming yo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must update their understanding of which business models and sectors are central to the economy, especially as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investor advantage comes from maintaining humility and openness to learning, enabling continuous self-improvem"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and addressing one's emotional patterns is essential for sound judgment and avoiding repeated mistakes in "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Developing emotional intelligence provides a competitive edge by allowing investors to recognize and manage emotional bi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Addressing and resolving emotional traumas can restore innate capacities—such as clear thinking and resilience—that are "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A deeply embedded culture and core values, such as Chick-fil-A's Sabbath observance and employee care, can create a dura"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring business success often results from consistently executing many small things well, rather than relying on a sin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately imposing constraints, such as closing on Sundays, can strengthen a company's brand and operational discipli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's commitment to its values, even at the expense of short-term profits, signals long-term orientation and can a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The approach to integrating acquisitions—whether to synergize or allow autonomy—must adapt to the company's financial co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allocating R&D budgets in pharmaceuticals is an art involving probabilistic thinking, multidisciplinary input, and marke"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "From the outside, evaluating R&D effectiveness requires understanding industry context, pipeline attrition rates, and th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The effectiveness of a CEO depends on their fit with the company's current life stage and strategic challenges, not just"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable investors should prioritize independent analysis of raw data and original sources over narratives from authority"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating businesses and societal decisions requires explicit recognition and management of trade-offs between safety a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A franchise's resilience is partly determined by the degree to which its stakeholders exercise personal responsibility a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior judgment emerges when decision-makers invert the typical single-discipline approach and integrate perspectives "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Decency and honesty in management are more important than sheer brilliance, as intelligence without integrity can be dan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of market panic and uncertainty often create advantageous pricing and opportunities for patient, rational invest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building and sustaining long-term relationships—with partners, investors, and management—is a key indicator of a durable"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly identifying and studying managers you admire, both public and private, helps refine your understanding of what"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success and fulfillment depend on investing in non-financial forms of capital—personal, family, and social—not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Outperformance in investing is often indistinguishable from luck, even over long periods, so one should be humble about "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most investment managers do not add net value for clients compared to passive alternatives, so one should question the t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors are prone to denial and self-deception about their own value-add and performance, making self-awareness and hu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engaging with a community of thoughtful investors in informal settings fosters the exchange of ideas and perspectives th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Stepping away from routine work environments into nature or novel contexts can refresh the mind and lead to better, more"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing continuous learning and idea exchange is essential for long-term success in investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building genuine relationships with other investors provides enduring value beyond immediate investment returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are anchored in serving fundamental human needs that persist before, during, and after crises; busine"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most decisions made when the world feels upside down are likely to be wrong; patience and restraint during periods of hi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The strength and width of a business's moat are dynamic and require continual reassessment, as competitive environments "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining optimism, especially in the face of adversity, is a key trait for successful long-term investing, as optimis"
+        }
+      ],
+      "written_slugs": [
+        "joyful-process-over-networking",
+        "daily-points-against-grim-reaper",
+        "learning-from-each-other",
+        "buffett-realized-joy-earlier",
+        "cross-disciplinary-networking",
+        "incremental-safety-validation",
+        "mentorship-driven-innovation",
+        "regulatory-barrier-as-moat",
+        "focus-on-non-digital-moats",
+        "technology-as-defensive-not-differentiator"
+      ],
+      "n_written": 10,
+      "items_delta": {
+        "before": 3253,
+        "after": 3264,
+        "delta": 11
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 0
+      },
+      "result": "written"
     }
   ]
 }
