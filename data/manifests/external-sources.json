@@ -1,7 +1,24 @@
 {
-  "_doc": "Per-source registry for 60_ingest_external.py (the reusable external-canon orchestrator). Each source declares its capture method, vault layer, optional analyst_role, canon_weight (per-layer down-weight hint), and ToS status. WORKING capture paths in Phase 1: 'captured' (distill-from-already-held content, zero scraping — Tambades), 'youtube' (named video IDs via the proven Apify youtube_caption chain, with free-transcript fallback — Li Lu), and 'pdf' (download free text PDF -> local pdftotext -> idempotent cache under data/apify_runs/_external_captures/<author_slug>/<sha10>.txt — Nomad letters, Motilal WCS; scanned/image PDFs STOP loud pointing at the parseforge Apify OCR fallback). The 'defuddle' (blog) path remains a stub for a later phase. To add a PDF source: capture=pdf, pdf_urls=[...], optional pdf_titles={url:title}, author_slug.",
+  "_doc": "Per-source registry for 60_ingest_external.py (the reusable external-canon orchestrator). Each source declares its capture method, vault layer, optional analyst_role, canon_weight (per-layer down-weight hint), and ToS status. WORKING capture paths: 'captured' (distill-from-already-held content, zero scraping — Tambades), 'youtube' (named video IDs via the proven Apify youtube_caption chain, with free-transcript fallback — Li Lu), 'pdf' (download free text PDF -> local pdftotext -> idempotent cache under data/apify_runs/_external_captures/<author_slug>/<sha10>.txt — Nomad letters, Motilal WCS; scanned/image PDFs STOP loud pointing at the parseforge Apify OCR fallback), 'web' (public HTML/blog URL -> defuddle local first -> Apify rag-web-browser fallback -> idempotent cache as <sha10>.md or <sha10>.txt; supports web_urls list + optional web_titles dict). To add a web source: capture=web, web_urls=[...], optional web_titles={url:title}, author_slug.",
   "_canon_weight_policy": "perspectives layer 0.7, canon layer 0.5 (matches 32_consult_brain._LAYER_WEIGHTS). The model never decides this; the orchestrator stamps it from the source's layer.",
   "sources": {
+    "25iq-test": {
+      "author_slug": "25iq",
+      "display_name": "Farnam Street — Mental Models (fs.blog)",
+      "layer": "external-investor",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "web",
+      "web_urls": [
+        "https://fs.blog/mental-models/"
+      ],
+      "web_titles": {
+        "https://fs.blog/mental-models/": "Farnam Street — The Mental Models You Need to Know (fs.blog)"
+      },
+      "source_origin": "fs.blog (Farnam Street — Munger/Buffett-aligned mental-model library)",
+      "tos_status": "public web (no login/paywall); fair-use distillation of transferable principles, short quotes only",
+      "lens_note": "TEST SOURCE — proof of web capture path only. Do NOT run the full ingest pipeline on this entry."
+    },
     "vaibhav-tambade": {
       "author_slug": "vaibhav-tambade",
       "display_name": "Vaibhav Tambade",
@@ -99,6 +116,63 @@
       "source_origin": "Aswath Damodaran, 'Valuing Financial Service Firms' (NYU Stern, free, April 2009)",
       "tos_status": "free academic PDF on pages.stern.nyu.edu (Damodaran publishes all materials free for educational use). Text PDF -> pdftotext (no Apify). Web-verified live 2026-06-17 (84,081 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
       "lens_note": "Distill reusable METHOD atomics — HOW to value a bank/financial-service firm: equity-DCF not firm-DCF (debt is raw material, FCFF/FCFE break), dividend-discount + FCFE-to-equity discounting, justified P/B = (ROE-g)/(Ke-g), normalizing loan-loss provisioning through the cycle, the regulatory-capital constraint on reinvestment/growth, ROE-vs-cost-of-equity as the value driver, deposit-franchise value. Mechanical analyst procedures runnable on any bank, NOT opinions or buy calls."
+    },
+    "damodaran-forensic": {
+      "author_slug": "damodaran-forensic",
+      "display_name": "Aswath Damodaran — Accounting Earnings, Financial Statement Red Flags & Transparency",
+      "layer": "academic-canon",
+      "analyst_role": "forensic",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://pages.stern.nyu.edu/~adamodar/podcasts/valspr24/session8slides.pdf",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/acf4E/presentations/accountingprep.pdf",
+        "https://www.stern.nyu.edu/~adamodar/pdfiles/papers/Transparency.pdf"
+      ],
+      "pdf_titles": {
+        "https://pages.stern.nyu.edu/~adamodar/podcasts/valspr24/session8slides.pdf": "Accounting Earnings, Flawed but Important (Aswath Damodaran, Valuation Spring 2024, Session 8) — normalizing earnings, operating lease / R&D adjustments, one-time charges, Accounting Malfeasance red flags, cash-flow divergence signals",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/acf4E/presentations/accountingprep.pdf": "Financial Statement Analysis (Aswath Damodaran, Applied Corporate Finance 4E) — income statement / balance sheet / cash-flow statement structure and distortions",
+        "https://www.stern.nyu.edu/~adamodar/pdfiles/papers/Transparency.pdf": "The Value of Transparency and the Cost of Complexity (Aswath Damodaran, 2006) — how opacity and complexity in financial statements destroy value and obscure fraud"
+      },
+      "source_origin": "Aswath Damodaran, forensic/earnings-quality core materials (NYU Stern, free): Session 8 Accounting slides (Spring 2024) + Financial Statement Analysis deck + Transparency paper",
+      "tos_status": "free academic PDFs on pages.stern.nyu.edu / stern.nyu.edu (Damodaran publishes all course and paper materials free for educational use). Text PDFs -> pdftotext (no Apify). Web-verified live 2026-06-17 (15,419 + 15,408 + 92,314 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill METHOD atomics for the forensic role: the cash-flow-vs-PAT divergence signal (accrual earnings running ahead of cash earnings consistently is a fraud warning), operating lease / R&D off-balance-sheet accounting distortions, the specific accounting malfeasance red flags Damodaran enumerates (income from unspecified sources / SPEs, asset-sale income in non-financial firms, sudden S,G&A or R&D drops as % revenue, frequent restatements, big tax-vs-reported-income gaps), normalizing earnings through the cycle, and the transparency/complexity valuation penalty. Mechanical analyst procedures applicable to any company, NOT opinions."
+    },
+    "sebi-satyam": {
+      "author_slug": "sebi-satyam",
+      "display_name": "SEBI — Landmark Orders in the Matter of Satyam Computer Services Ltd.",
+      "layer": "academic-canon",
+      "analyst_role": "forensic",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/1441894262377.pdf",
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2018/1541165887415.pdf"
+      ],
+      "pdf_titles": {
+        "https://www.sebi.gov.in/sebi_data/attachdocs/1441894262377.pdf": "SEBI Order WTM/RKA/EFD-SRO/108-117/2015 — Satyam Computer Services Ltd. (September 2015) — findings on cash-balance fabrication, promoter pledging, related-party siphoning anatomy",
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2018/1541165887415.pdf": "SEBI Order WTM/GM/EFD/74/2018-19 — Satyam (November 2018 modification) — final debarment and disgorgement findings; board complicity, auditor failure, related-party loan chain"
+      },
+      "source_origin": "SEBI enforcement orders (public, sebi.gov.in) in the Satyam Computer Services fraud — India's landmark accounting fraud anatomy: inflated cash balances, fabricated bank confirmations, promoter share pledging to fund related-party entities, auditor (Price Waterhouse) failure",
+      "tos_status": "public government enforcement orders on sebi.gov.in (SEBI regulatory orders are public records under Indian law). Text PDFs -> pdftotext. Web-verified live 2026-06-17 (109,616 + 60,499 extracted chars). Fair-use distillation of fraud RED-FLAG patterns only — the WHAT signals, not legal arguments.",
+      "lens_note": "Distill FORENSIC RED-FLAG patterns from India's most-studied accounting fraud: how Satyam inflated cash/bank balances (fictitious FD receipts, fake bank confirmations unverified by auditors), how promoter share pledging financed acquisition of related-party real-estate entities (Maytas) creating circular value extraction, the specific failure of auditor PricewaterhouseCoopers to verify cash independently, the board's failure to question 'cash-rich' status vs. simultaneous equity dilution. These are reusable detection signals — any investor can ask: does the company have large un-deployed cash + simultaneous equity raises? Do promoter pledged-share levels rise alongside 'record profits'? Is operating cash flow chronically below reported PAT?"
+    },
+    "sebi-ilfs-cra": {
+      "author_slug": "sebi-ilfs-cra",
+      "display_name": "SEBI — Adjudication Order: India Ratings in the Matter of IL&FS NCD Rating Failure",
+      "layer": "academic-canon",
+      "analyst_role": "forensic",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2019/1577373778086.pdf"
+      ],
+      "pdf_titles": {
+        "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2019/1577373778086.pdf": "SEBI Adjudication Order SS/AS/2019-20/6282 — India Ratings & Research in the matter of IL&FS NCD rating failure (December 2019) — anatomy of AAA→default: liquidity masking, provisioning games, group-entity interdependency ignored by CRA"
+      },
+      "source_origin": "SEBI adjudication order (public, sebi.gov.in) against India Ratings & Research for failing to detect IL&FS liquidity crisis in its NCD ratings — IL&FS anatomy: 348 group entities, inter-company loan recycling to mask liquidity, short-term borrowing to fund long-term infrastructure assets (maturity mismatch), provisioning games, CRA over-reliance on management representations",
+      "tos_status": "public government enforcement order on sebi.gov.in (SEBI regulatory orders are public records under Indian law). Text PDF -> pdftotext. Web-verified live 2026-06-17 (168,082 extracted chars). Fair-use distillation of fraud RED-FLAG patterns only.",
+      "lens_note": "Distill FORENSIC RED-FLAG patterns from IL&FS: the maturity-mismatch red flag (short-term commercial paper funding long-gestation infrastructure assets — the structural liquidity bomb), the group-entity complexity trap (348 entities, inter-company loans that cycle cash to mask parent's inability to service debt independently), the CRA failure mode (over-reliance on management representations, failure to stress-test standalone liquidity without group support), the provisioning game (classifying NPAs as 'standard assets' at group level while individual SPVs defaulted), and the 'too big to fail' governance failure (government infrastructure mandate insulated IL&FS from market discipline). Detection procedure: for any conglomerate, test STANDALONE debt-service capacity of the holding entity stripping out group-level inter-company supports."
     },
     "damodaran-valuation": {
       "author_slug": "damodaran-valuation",
