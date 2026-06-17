@@ -154,7 +154,12 @@ def grill_query(query: str, corpus: str = "blended", k: int = 10,
         if pr is None:                 # does not resolve on disk -> never cite
             continue
         meta = _frontmatter_meta(p)
-        if role is not None and meta["analyst_role"] != role:
+        # Inclusive role filter (cb._role_admits, single source of truth): keep a
+        # note if its analyst_role matches OR it sits in an untagged layer
+        # (binding/perspectives). This NARROWS to role-relevant material without
+        # suppressing the perspectives/binding layers, which carry analyst_role:
+        # null and would otherwise be silently dropped (the over-filter bug).
+        if not cb._role_admits(p, meta["analyst_role"], role):
             continue
         out.append({
             "rank": len(out) + 1,
