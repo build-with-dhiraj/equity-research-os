@@ -1,0 +1,34 @@
+{
+  "_doc": "Per-source registry for 60_ingest_external.py (the reusable external-canon orchestrator). Each source declares its capture method, vault layer, optional analyst_role, canon_weight (per-layer down-weight hint), and ToS status. Only the 'captured' capture method has a WORKING path in Phase 1 (distill-from-already-held content, zero scraping). The pdf/defuddle/youtube methods are stubbed with TODOs — they route to the proven repo-native / JoVE-Apify tooling when implemented (Phase 1 scrape sources: Nomad, Motilal WCS, Li Lu).",
+  "_canon_weight_policy": "perspectives layer 0.7, canon layer 0.5 (matches 32_consult_brain._LAYER_WEIGHTS). The model never decides this; the orchestrator stamps it from the source's layer.",
+  "sources": {
+    "vaibhav-tambade": {
+      "author_slug": "vaibhav-tambade",
+      "display_name": "Vaibhav Tambade",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/vaibhavtambade.json"
+      ],
+      "source_origin": "Substack: vaibhavtambade (India concentrated-quality single-stock theses; the IGI & CAMS FOREVER-finder)",
+      "tos_status": "captured-already (no scrape; fair-use distillation of reasoning lens, short quotes only)",
+      "lens_note": "Distill HOW he reasons about durable franchises (toll-booth / structural-tailwind / mispriced-on-popular-bear-narrative lens), NOT a re-list of his picks."
+    },
+    "gaurav-tambade": {
+      "author_slug": "gaurav-tambade",
+      "display_name": "Gaurav Tambade",
+      "layer": "substack-author",
+      "analyst_role": null,
+      "canon_weight": 0.7,
+      "capture": "captured",
+      "captured_inputs": [
+        "extracted/gauravtambade.json"
+      ],
+      "source_origin": "Substack: gauravtambade (India concentrated-quality single-stock theses; capital-cycle / qualification-gate lens)",
+      "tos_status": "captured-already (no scrape; fair-use distillation of reasoning lens, short quotes only)",
+      "lens_note": "Distill HOW he reasons (re-rating of mis-categorised platforms, qualification-gated industries, lollapalooza of stacked tailwinds), NOT a re-list of his picks."
+    }
+  }
+}

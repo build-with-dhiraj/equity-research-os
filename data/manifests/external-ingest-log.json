@@ -1,0 +1,50 @@
+{
+  "runs": [
+    {
+      "source_id": "vaibhav-tambade",
+      "tag": "vaibhav-tambade-20260617T012939",
+      "n_accepted": 12,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/perspectives/vaibhav-tambade/atomic/asset-light-compounder-in-multi-cycle-value-chain.md",
+        "vault/perspectives/vaibhav-tambade/atomic/decline-to-pick-without-stock-specific-durability.md",
+        "vault/perspectives/vaibhav-tambade/atomic/discipline-against-macro-or-sector-only-stock-picks.md",
+        "vault/perspectives/vaibhav-tambade/atomic/fortress-balance-sheet-platform-mispriced-on-mix-shift.md",
+        "vault/perspectives/vaibhav-tambade/atomic/high-roce-niche-specialist-in-secular-tailwind.md",
+        "vault/perspectives/vaibhav-tambade/atomic/indispensable-intermediary-with-network-effects.md",
+        "vault/perspectives/vaibhav-tambade/atomic/moated-market-leader-with-downside-protection.md",
+        "vault/perspectives/vaibhav-tambade/atomic/monopoly-certification-with-software-margins.md",
+        "vault/perspectives/vaibhav-tambade/atomic/platform-monopolist-with-switching-costs-and-ai-leverage.md",
+        "vault/perspectives/vaibhav-tambade/atomic/regulated-duopoly-toll-booth-with-spawner-optionalities.md",
+        "vault/perspectives/vaibhav-tambade/atomic/risk-framing-as-bear-case-inversion.md",
+        "vault/perspectives/vaibhav-tambade/atomic/valuation-frameworks-not-sufficient-for-stock-picks.md"
+      ],
+      "result": "committed",
+      "at": "2026-06-17T01:31:24.395019+00:00"
+    },
+    {
+      "source_id": "vaibhav-tambade",
+      "tag": "vaibhav-tambade-20260617T012939",
+      "n_accepted": 12,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/perspectives/vaibhav-tambade/atomic/asset-light-compounder-in-multi-cycle-value-chain.md",
+        "vault/perspectives/vaibhav-tambade/atomic/decline-to-pick-without-stock-specific-durability.md",
+        "vault/perspectives/vaibhav-tambade/atomic/discipline-against-macro-or-sector-only-stock-picks.md",
+        "vault/perspectives/vaibhav-tambade/atomic/fortress-balance-sheet-platform-mispriced-on-mix-shift.md",
+        "vault/perspectives/vaibhav-tambade/atomic/high-roce-niche-specialist-in-secular-tailwind.md",
+        "vault/perspectives/vaibhav-tambade/atomic/indispensable-intermediary-with-network-effects.md",
+        "vault/perspectives/vaibhav-tambade/atomic/moated-market-leader-with-downside-protection.md",
+        "vault/perspectives/vaibhav-tambade/atomic/monopoly-certification-with-software-margins.md",
+        "vault/perspectives/vaibhav-tambade/atomic/platform-monopolist-with-switching-costs-and-ai-leverage.md",
+        "vault/perspectives/vaibhav-tambade/atomic/regulated-duopoly-toll-booth-with-spawner-optionalities.md",
+        "vault/perspectives/vaibhav-tambade/atomic/risk-framing-as-bear-case-inversion.md",
+        "vault/perspectives/vaibhav-tambade/atomic/valuation-frameworks-not-sufficient-for-stock-picks.md"
+      ],
+      "result": "committed",
+      "at": "2026-06-17T01:32:02.051761+00:00"
+    }
+  ]
+}
