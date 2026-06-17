@@ -1,0 +1,32 @@
+---
+note_type: atomic
+kind: heuristic
+mentor: desk-synthesis
+themes: ["[[margin-of-safety]]", "[[capital-allocation]]"]
+source_note: "[[grilling-exercise-2026-06-17]]"
+status: draft
+created: 2026-06-17
+distillation_path: grilling-synthesis
+source_layer: desk-synthesis
+source_origin: "grilling-exercise-2026-06-17"
+analyst_role: forensic
+canon_weight: 0.9
+related:
+  - "[[distinguish-accounting-vs-economic-goodwill]]"
+  - "[[prefer-cash-acquisitions-over-stock]]"
+  - "[[shareholder-value-dilution-must-be-weighed-carefully]]"
+  - "[[decompose-return-on-capital]]"
+---
+
+# Acquisition Accounting is a Shared Forensic and Capital Allocation Redflag
+
+Stock-funded serial acquisitions and ballooning accounting goodwill are simultaneously a forensic red flag (organic decline masked by acquisition accounting) and a capital-allocation red flag (value-destroying empire-building); both desks should screen it with the same instrument — Damodaran's return-on-capital decomposition and the accounting-vs-economic-goodwill distinction.
+
+**Source basis:** vault/mentors/warren-buffett/atomic/distinguish-accounting-vs-economic-goodwill.md; vault/mentors/warren-buffett/atomic/prefer-cash-acquisitions-over-stock.md; vault/canon/damodaran-forensic/atomic/decompose-return-on-capital.md
+
+## Links
+
+- [[distinguish-accounting-vs-economic-goodwill]]
+- [[prefer-cash-acquisitions-over-stock]]
+- [[shareholder-value-dilution-must-be-weighed-carefully]]
+- [[decompose-return-on-capital]]
