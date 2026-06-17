@@ -80,6 +80,54 @@ LAYER_CANON_WEIGHT = {
     "canon": 0.5,
 }
 
+# --- scoped-retrieval columns for canon METHOD atomics --------------------
+# The single-index scope/route lever (31_vault_scoped) BOOSTS notes whose
+# applies_to_model / applies_to_filter match the query's scope; an empty tag
+# gets no boost, so a method-atomic with no scope tag ranks below the fetch
+# window on a model-scoped consult (e.g. --model bank). We therefore stamp
+# canon atomics with the scope columns derived deterministically from:
+#   * analyst_role -> the business model(s) the method is FOR (banks valuation
+#     are about lending/insurance businesses; the other roles are model-
+#     agnostic methods, left untagged so they apply across all models).
+#   * the atomic's canonical themes -> the subset that are also the 6 scoped
+#     investing filters (so an intrinsic-value/owner-earnings method boosts on
+#     an intrinsic-value-step consult).
+# These columns are ADDITIVE retrieval hints; they never touch the binding
+# corpus (canon paths are invisible to --corpus binding) and never change a
+# canon atomic's down-weight. write_atomic already supports both columns.
+_ROLE_TO_MODELS: dict[str, list[str]] = {
+    "banks": ["bank", "insurance"],
+}
+# canonical-theme slug -> scoped-filter slug (only where they map; the rest of
+# the 11 themes have no scoped-filter twin and are simply not emitted as filters)
+_THEME_TO_FILTER: dict[str, str] = {
+    "circle-of-competence": "circle",
+    "moats": "moat",
+    "owner-earnings": "owner-earnings",
+    "margin-of-safety": "margin-of-safety",
+    # intrinsic-value has no 1:1 scoped-filter twin, but in this vault owner-
+    # earnings is the cash-flow primitive every IV/DCF method operates on, and
+    # the intrinsic-value STEP filters on owner-earnings + margin-of-safety.
+    # Mapping it lets DCF method-atomics (themed intrinsic-value) surface on an
+    # intrinsic-value-step consult, matching how binding IV atomics are filtered.
+    "intrinsic-value": "owner-earnings",
+}
+
+
+def _scope_columns(themes: list[str], analyst_role: str | None
+                   ) -> tuple[list[str], list[str]]:
+    """Derive (applies_to_filter, applies_to_model) for a canon method-atomic.
+
+    Pure, deterministic, vocabulary-constrained — the model never decides this.
+    """
+    filt = []
+    for t in themes:
+        f = _THEME_TO_FILTER.get(t)
+        if f and f not in filt:
+            filt.append(f)
+    models = _ROLE_TO_MODELS.get(analyst_role or "", [])
+    return filt, list(models)
+
 
 # ---------------------------------------------------------------------------
 # Lazy load of the digit-prefixed consult module (for the canary gate)
@@ -643,7 +691,8 @@ def write_accepted(accepted: list[dict], *, author_dir: Path, author_slug: str,
             slug = f"{slug}-{len(seen_slugs)}"
         seen_slugs.add(slug)
         # themes -> wikilink strings (the indexer/scope reads them as terms).
-        theme_links = [f"[[{t}]]" for t in c.get("themes", [])]
+        bare_themes = c.get("themes", [])
+        theme_links = [f"[[{t}]]" for t in bare_themes]
         spec = {
             "slug": slug,
             "kind": c.get("kind", "principle"),
@@ -655,6 +704,15 @@ def write_accepted(accepted: list[dict], *, author_dir: Path, author_slug: str,
             "analyst_role": analyst_role,
             "canon_weight": canon_weight,
         }
+        # Canon METHOD atomics get scoped-retrieval columns so a model/step-
+        # scoped consult (e.g. --model bank --step intrinsic-value) actually
+        # surfaces them. Perspective lenses are intentionally broad -> untagged.
+        if source_layer == "academic-canon":
+            filt, models = _scope_columns(bare_themes, analyst_role)
+            if filt:
+                spec["applies_to_filter"] = filt
+            if models:
+                spec["applies_to_model"] = models
         # write_atomic targets atomic_dir; source_note back-points at the raw stub.
         p = write_atomic(author_slug, spec, raw_stub, atomic_dir=atomic_dir)
         written.append(p)

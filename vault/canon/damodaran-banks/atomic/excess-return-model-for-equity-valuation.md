@@ -11,8 +11,10 @@ source_layer: academic-canon
 source_origin: "Aswath Damodaran, 'Valuing Financial Service Firms' (NYU Stern, free, April 2009)"
 analyst_role: banks
 canon_weight: 0.65
+applies_to_filter: ["owner-earnings", "moat"]
+applies_to_model: ["bank", "insurance"]
 ---
 
-# Value bank equity as the sum of current book equity and the present value of expected excess returns over the cost of equity.
+# Value bank equity as the sum of current book equity and the present value of future excess returns (ROE minus cost of equity), focusing on sustainable competitive advantage.
 
 Source: [[damodaran-banks-source]]
