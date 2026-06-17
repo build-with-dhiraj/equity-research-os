@@ -1771,6 +1771,124 @@
         ]
       },
       "result": "committed"
+    },
+    {
+      "source_id": "damodaran-valuation",
+      "tag": "damodaran-valuation-20260617T025422",
+      "n_accepted": 18,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/canon/damodaran-valuation/atomic/match-cash-flows-and-discount-rates.md",
+        "vault/canon/damodaran-valuation/atomic/bottom-up-beta-estimation.md",
+        "vault/canon/damodaran-valuation/atomic/synthetic-credit-rating-for-cost-of-debt.md",
+        "vault/canon/damodaran-valuation/atomic/country-risk-premium-adjustment.md",
+        "vault/canon/damodaran-valuation/atomic/implied-equity-risk-premium-extraction.md",
+        "vault/canon/damodaran-valuation/atomic/market-value-weights-in-wacc.md",
+        "vault/canon/damodaran-valuation/atomic/fundamental-growth-rate-formula.md",
+        "vault/canon/damodaran-valuation/atomic/stable-growth-terminal-value-formula.md",
+        "vault/canon/damodaran-valuation/atomic/limits-on-stable-growth-rate.md",
+        "vault/canon/damodaran-valuation/atomic/terminal-value-excess-returns-assumption.md",
+        "vault/canon/damodaran-valuation/atomic/reinvestment-rate-in-stable-growth.md",
+        "vault/canon/damodaran-valuation/atomic/stable-growth-characteristics-checklist.md",
+        "vault/canon/damodaran-valuation/atomic/claimholder-cashflow-discount-rate-consistency.md",
+        "vault/canon/damodaran-valuation/atomic/currency-consistency-cashflow-discount-rate.md",
+        "vault/canon/damodaran-valuation/atomic/terminal-growth-rate-riskfree-rate-cap.md",
+        "vault/canon/damodaran-valuation/atomic/reverse-implied-growth-check.md",
+        "vault/canon/damodaran-valuation/atomic/reinvestment-rate-terminal-value-consistency.md",
+        "vault/canon/damodaran-valuation/atomic/terminal-value-percent-dcf-value-not-a-reliability-test.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/charlie-munger/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-17T02:55:20.319073+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 0,
+        "perspectives_paths": [],
+        "top_path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md"
+        ]
+      },
+      "result": "committed",
+      "commit": "f91d681"
     }
   ]
 }
