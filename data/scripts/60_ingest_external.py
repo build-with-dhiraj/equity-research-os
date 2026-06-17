@@ -217,12 +217,10 @@ def capture_raw(src: dict) -> list[tuple[str, str, Path]]:
     if method == "pdf":
         return capture_pdf(src)
 
+    if method == "web":
+        return capture_web(src)
+
     # ---- stubbed scrape paths (Phase 1 routes these but they do not run) ----
-    if method == "defuddle":
-        raise NotImplementedError(
-            "TODO(phase1-scrape): defuddle path. Use the `defuddle` skill on the "
-            "blog URL (Bakshi 'Fundoo Professor', Anand Sridharan) -> clean "
-            "markdown -> distill. Verify the live URL via idea-researcher first.")
     if method == "youtube":
         return capture_youtube(src)
     raise ValueError(f"unknown capture method {method!r} for source")
@@ -344,6 +342,171 @@ def capture_pdf(src: dict) -> list[tuple[str, str, Path]]:
         print(f"   [pdf] NOTE: {len(scanned)} PDF(s) were scanned and skipped: "
               f"{scanned} (OCR via parseforge Apify actor if needed).")
     print(f"   [pdf] usable units={len(units)} "
+          f"({sum(len(u[0]) for u in units)} chars total)")
+    return units
+
+
+# ---- Web / HTML capture (free blog posts: 25iq, Fundoo Professor, etc.) ----
+# Capture a public HTML URL -> clean markdown for the distiller.
+#
+# PRIMARY path: `defuddle parse <url> --md` (local, free, no API spend).
+#   defuddle 0.18.1 can take a URL directly (fetches + parses in-process).
+#   The result is article-only markdown — boilerplate stripped.
+#
+# FALLBACK path: when defuddle yields < _MIN_WEB_TEXT_CHARS (JS-heavy / gated
+#   pages), run the `web_page` Apify chain (apify/rag-web-browser first, then
+#   apify/website-content-crawler) via the proven run_chain_for_task() helper.
+#   Cost: ~$0.001–$0.005 per page (cap via the budget guard in the manifest).
+#
+# Idempotent: cached under data/apify_runs/_external_captures/<author_slug>/
+#   <sha10>.md  — defuddle result
+#   <sha10>.txt — Apify result  (mutually exclusive per URL, first one wins)
+#   <sha10>.meta.json — provenance (url, captured_via, char_count)
+# A re-run reads the cache and never re-fetches / re-spends.
+#
+# To add a web source to the manifest:
+#   "capture": "web",
+#   "web_urls": ["https://25iq.com/2014/..."],          # list of essay URLs
+#   "web_titles": {"https://...": "Human title"},        # optional
+#   "author_slug": "25iq"
+#
+# STOP loud if a page is empty after both paths — never write empty atomics.
+
+_MIN_WEB_TEXT_CHARS = 400  # below this we treat the page as blocked/empty
+
+
+def _web_urls(src: dict) -> list[str]:
+    """Ordered, de-duped list of web URLs declared for this source."""
+    urls: list[str] = []
+    for u in src.get("web_urls") or ([src["web_url"]] if src.get("web_url") else []):
+        if u and u not in urls:
+            urls.append(u)
+    return urls
+
+
+def _defuddle_url(url: str) -> str:
+    """Run `defuddle parse <url> --md` and return the markdown text.
+
+    Returns empty string on any failure (caller falls through to Apify)."""
+    try:
+        r = subprocess.run(
+            ["defuddle", "parse", url, "--md"],
+            capture_output=True, text=True, timeout=90)
+        if r.returncode != 0:
+            # defuddle exits non-zero for network errors, JS-only pages, etc.
+            return ""
+        return (r.stdout or "").strip()
+    except FileNotFoundError:
+        # defuddle not installed — fall through to Apify (don't abort)
+        return ""
+    except Exception as e:  # noqa: BLE001
+        print(f"   [web] defuddle failed for {url}: {e}", file=sys.stderr)
+        return ""
+
+
+def capture_web(src: dict) -> list[tuple[str, str, Path]]:
+    """Capture each manifest web URL to clean markdown; idempotent cache.
+
+    Tries defuddle (local, free) first; falls back to the `web_page` Apify chain
+    (apify/rag-web-browser) for JS-heavy / blocked pages.  Returns
+    (raw_text, title, cache_path) units for the distiller.  Stops loud if a URL
+    produces no usable text after both paths — never writes empty atomics.
+    """
+    import hashlib
+
+    source_id = src.get("author_slug") or "external"
+    cache_dir = _YT_CAPTURE_DIR / source_id
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
+    urls = _web_urls(src)
+    if not urls:
+        raise ValueError("web capture: no web_urls/web_url declared in manifest for source")
+    titles = src.get("web_titles") or {}
+
+    # Load Apify token lazily (only needed when defuddle falls through)
+    _apify_token: list[str] = []  # 1-element box so the closure can assign it
+
+    def _get_token() -> str:
+        if not _apify_token:
+            import apify_common as ac  # noqa: E402
+            _apify_token.append(ac.load_token())
+        return _apify_token[0]
+
+    units: list[tuple[str, str, Path]] = []
+    empty: list[str] = []
+
+    for url in urls:
+        sha = __import__("hashlib").sha1(url.encode()).hexdigest()[:10]
+        md_cache  = cache_dir / f"{sha}.md"
+        txt_cache = cache_dir / f"{sha}.txt"
+        meta_path = cache_dir / f"{sha}.meta.json"
+        title = titles.get(url, url.rsplit("/", 1)[-1])
+
+        # ---- idempotent: reuse whichever cache file already exists ----
+        for cached in (md_cache, txt_cache):
+            if cached.exists():
+                text = cached.read_text(errors="replace")
+                via = json.loads(meta_path.read_text()).get("captured_via", "?") \
+                      if meta_path.exists() else "cache"
+                print(f"   [web] {title}: cached ({len(text)} chars, via={via})")
+                if text.strip():
+                    units.append((text, title, cached))
+                break
+        else:
+            # ---- primary: defuddle (free, local) ----
+            text = _defuddle_url(url)
+            captured_via = "defuddle"
+            if len(text) < _MIN_WEB_TEXT_CHARS:
+                if text:
+                    print(f"   [web] {title}: defuddle yielded only {len(text)} chars "
+                          "-> trying Apify web_page chain")
+                else:
+                    print(f"   [web] {title}: defuddle returned empty -> trying Apify")
+
+                # ---- fallback: Apify rag-web-browser ----
+                try:
+                    token = _get_token()
+                    import apify_common as ac  # noqa: E402
+                    text_apify, actor, _run_id, _segs = ac.run_chain_for_task(
+                        token, "web_page", url)
+                    if text_apify and len(text_apify) >= _MIN_WEB_TEXT_CHARS:
+                        text = text_apify
+                        captured_via = f"apify:{actor}"
+                        print(f"   [web] {title}: Apify {actor} -> {len(text)} chars")
+                    else:
+                        print(f"   [web] {title}: Apify also returned "
+                              f"{len(text_apify or '')} chars -> treating as empty",
+                              file=sys.stderr)
+                except Exception as e:  # noqa: BLE001
+                    print(f"   [web] {title}: Apify error: {e}", file=sys.stderr)
+
+            else:
+                print(f"   [web] {title}: defuddle -> {len(text)} chars")
+
+            if len(text) < _MIN_WEB_TEXT_CHARS:
+                empty.append(url)
+                continue
+
+            # ---- write cache ----
+            dest = md_cache if captured_via == "defuddle" else txt_cache
+            dest.write_text(text)
+            meta_path.write_text(json.dumps({
+                "url": url, "title": title,
+                "captured_via": captured_via,
+                "char_count": len(text),
+            }, ensure_ascii=False))
+            units.append((text, title, dest))
+
+    if not units:
+        raise RuntimeError(
+            "web capture produced no usable text. "
+            + (f"Empty/blocked page(s): {empty}. " if empty else "")
+            + "Check that the URLs are publicly accessible. "
+              "STOP — do not write empty atomics.")
+    if empty:
+        print(f"   [web] NOTE: {len(empty)} page(s) returned no usable text and "
+              f"were skipped: {empty}")
+    print(f"   [web] usable units={len(units)} "
           f"({sum(len(u[0]) for u in units)} chars total)")
     return units
 

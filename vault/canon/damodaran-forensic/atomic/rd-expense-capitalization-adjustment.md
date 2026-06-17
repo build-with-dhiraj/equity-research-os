@@ -1,0 +1,19 @@
+---
+note_type: atomic
+kind: method
+mentor: damodaran-forensic
+themes: ["[[owner-earnings]]", "[[intrinsic-value]]"]
+source_note: "[[damodaran-forensic-source]]"
+status: draft
+created: 2026-06-17
+distillation_path: azure-gpt-4.1
+source_layer: academic-canon
+source_origin: "Aswath Damodaran, forensic/earnings-quality core materials (NYU Stern, free): Session 8 Accounting slides (Spring 2024) + Financial Statement Analysis deck + Transparency paper"
+analyst_role: forensic
+canon_weight: 0.65
+applies_to_filter: ["owner-earnings"]
+---
+
+# Capitalize R&D expenses by specifying an amortizable life, summing unamortized R&D over the period, and adjust operating income by replacing current R&D expense with amortization of the research asset.
+
+Source: [[damodaran-forensic-source]]
