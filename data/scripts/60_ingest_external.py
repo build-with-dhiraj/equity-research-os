@@ -166,13 +166,10 @@ def capture_raw(src: dict) -> list[tuple[str, str, Path]]:
                 units.append((p.read_text(errors="replace"), p.stem, p))
         return units
 
-    # ---- stubbed scrape paths (Phase 1 routes these but they do not run) ----
     if method == "pdf":
-        raise NotImplementedError(
-            "TODO(phase1-scrape): pdftotext path. Wire pdftotext on the source PDF "
-            "(Nomad IGY letters, Motilal WCS) -> raw text -> distill. Use the "
-            "repo-native pdftotext pattern; fall back to parseforge/pdf-to-json "
-            "per data/config/apify-actor-registry.json.")
+        return capture_pdf(src)
+
+    # ---- stubbed scrape paths (Phase 1 routes these but they do not run) ----
     if method == "defuddle":
         raise NotImplementedError(
             "TODO(phase1-scrape): defuddle path. Use the `defuddle` skill on the "
@@ -181,6 +178,126 @@ def capture_raw(src: dict) -> list[tuple[str, str, Path]]:
     if method == "youtube":
         return capture_youtube(src)
     raise ValueError(f"unknown capture method {method!r} for source")
+
+
+# ---- PDF capture (free text PDFs: Nomad IGY letters, Motilal Oswal WCS) ----
+# Download a free PDF URL -> `pdftotext` (local, free) -> raw text for the
+# distiller. Mirrors the YouTube path's structure: idempotent per-URL cache under
+# data/apify_runs/_external_captures/<source>/<sha10>.{pdf,txt}, so a re-run reuses
+# the extracted text and never re-downloads / re-extracts.
+#
+# These are TEXT PDFs, so NO Apify is needed. pdftotext (poppler) is the local,
+# free extractor. The ONLY fallback (and only if pdftotext yields ~no text, i.e.
+# a SCANNED/image PDF) is the parseforge/pdf-to-json-parser Apify actor — we do
+# NOT wire it automatically; we STOP loud with a pointer so a human decides,
+# because for the Phase-1 sources pdftotext is sufficient and we never want to
+# silently spend Apify or write empty atomics.
+#
+# To add a future PDF source (e.g. Damodaran NYU materials), declare in the
+# manifest: "capture": "pdf", "pdf_urls": ["https://.../file.pdf", ...],
+# optionally "pdf_titles": {"https://.../file.pdf": "Human title"}, and an
+# "author_slug". Then run:
+#   60_ingest_external.py --source <id> --layer {perspectives|canon} [--role ...]
+
+_MIN_PDF_TEXT_CHARS = 600  # below this we treat the PDF as scanned/unreadable
+
+
+def _pdf_urls(src: dict) -> list[str]:
+    """Ordered, de-duped list of PDF URLs declared for this source."""
+    urls: list[str] = []
+    for u in src.get("pdf_urls") or ([src["pdf_url"]] if src.get("pdf_url") else []):
+        if u and u not in urls:
+            urls.append(u)
+    return urls
+
+
+def _pdftotext(pdf_path: Path) -> str:
+    """Local poppler extraction. -layout keeps tables/columns readable; on any
+    failure return empty string (caller decides scanned-PDF fallback)."""
+    try:
+        r = subprocess.run(
+            ["pdftotext", "-layout", "-q", str(pdf_path), "-"],
+            capture_output=True, text=True, timeout=300)
+    except FileNotFoundError as e:  # noqa: BLE001
+        raise RuntimeError(
+            "pdftotext (poppler) is not installed — `brew install poppler`. "
+            "Required for the pdf capture path.") from e
+    except Exception as e:  # noqa: BLE001
+        print(f"   [pdf] pdftotext failed for {pdf_path.name}: {e}", file=sys.stderr)
+        return ""
+    return (r.stdout or "").strip()
+
+
+def capture_pdf(src: dict) -> list[tuple[str, str, Path]]:
+    """Download each manifest PDF URL, extract its text with pdftotext, cache both.
+
+    Idempotent: the extracted .txt is cached per URL (sha10 of the URL); a re-run
+    reads the cache and never re-downloads / re-extracts. Returns (raw_text, title,
+    cache_txt_path) units for the distiller. If pdftotext yields almost no text
+    (a scanned/image PDF), STOP loud pointing at the parseforge Apify fallback —
+    we never write empty atomics or silently spend Apify.
+    """
+    import hashlib
+    import urllib.request
+
+    source_id = src.get("author_slug") or "external"
+    cache_dir = _YT_CAPTURE_DIR / source_id
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
+    urls = _pdf_urls(src)
+    if not urls:
+        raise ValueError("pdf capture: no pdf_urls/pdf_url in manifest for source")
+    titles = src.get("pdf_titles") or {}
+
+    units: list[tuple[str, str, Path]] = []
+    scanned: list[str] = []
+    for url in urls:
+        sha = hashlib.sha1(url.encode()).hexdigest()[:10]
+        txt_cache = cache_dir / f"{sha}.txt"
+        pdf_cache = cache_dir / f"{sha}.pdf"
+        title = titles.get(url, url.rsplit("/", 1)[-1])
+        if txt_cache.exists():  # idempotent: reuse, never re-download/extract
+            text = txt_cache.read_text(errors="replace")
+            print(f"   [pdf] {title}: cached ({len(text)} chars)")
+            if text.strip():
+                units.append((text, title, txt_cache))
+            continue
+        # download (cache the raw bytes too, so re-extraction never re-downloads)
+        if not pdf_cache.exists():
+            try:
+                req = urllib.request.Request(
+                    url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=180) as resp:
+                    blob = resp.read()
+                pdf_cache.write_bytes(blob)
+                print(f"   [pdf] {title}: downloaded {len(blob)} bytes")
+            except Exception as e:  # noqa: BLE001
+                raise RuntimeError(f"pdf download failed for {url}: {e}") from e
+        text = _pdftotext(pdf_cache)
+        if len(text) < _MIN_PDF_TEXT_CHARS:
+            print(f"   [pdf] {title}: pdftotext yielded only {len(text)} chars "
+                  "-> likely SCANNED/image PDF")
+            scanned.append(url)
+            continue
+        txt_cache.write_text(text)
+        print(f"   [pdf] {title}: pdftotext -> {len(text)} chars (cached)")
+        units.append((text, title, txt_cache))
+
+    if not units:
+        raise RuntimeError(
+            "pdf capture produced no usable text. "
+            + (f"Scanned/image PDF(s): {scanned}. These need OCR — run the "
+               "parseforge/pdf-to-json-parser Apify actor "
+               "(data/config/apify-actor-registry.json) on them manually, cache "
+               "the result as <sha10>.txt under "
+               f"{cache_dir}, and re-run. " if scanned else "")
+            + "STOP — do not write empty atomics.")
+    if scanned:
+        print(f"   [pdf] NOTE: {len(scanned)} PDF(s) were scanned and skipped: "
+              f"{scanned} (OCR via parseforge Apify actor if needed).")
+    print(f"   [pdf] usable units={len(units)} "
+          f"({sum(len(u[0]) for u in units)} chars total)")
+    return units
 
 
 # ---- YouTube / Apify capture (Li Lu Columbia lectures) ----
