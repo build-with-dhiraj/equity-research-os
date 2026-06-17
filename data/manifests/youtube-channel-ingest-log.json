@@ -8391,6 +8391,3633 @@
         "n_perspectives_returned": 0
       },
       "result": "written"
+    },
+    {
+      "label": "Safal Niveshak / Vishal Khandelwal",
+      "channel_slug": "vishal-khandelwal",
+      "author_slug": "vishal-khandelwal",
+      "tag": "yt-vishal-khandelwal-20260617T102352",
+      "at": "2026-06-17T10:23:52.507491+00:00",
+      "n_enumerated": 257,
+      "n_kept_after_filter": 257,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 257,
+        "from_cache": 0,
+        "apify_batch": 223,
+        "whisper_backlog": 34,
+        "errors": 0,
+        "apify_runs": 3
+      },
+      "n_transcribed": 223,
+      "n_candidates": 891,
+      "n_after_dedup": 890,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 875,
+      "n_quotes_stripped": 5,
+      "checker_drops": [
+        {
+          "reason": "not-a-principle",
+          "claim": "Value investing only works over the long run because most participants abandon it during inevitable periods of underperf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience in investing is not an innate trait but an outcome of having systems and habits that allow you to stick with yo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Writing a pre-commitment journal with a clear thesis and specific sell conditions before investing helps override emotio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only buy a stock if you would be comfortable not checking its price for three years, which tests your understanding of t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An investor's edge lies in cultivating clarity by filtering out noise and focusing only on what truly matters, not by ac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion—actively asking what could go wrong with a business—helps avoid permanent capital loss and is essenti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you cannot explain your investment thesis simply, you likely do not understand the business well enough and should av"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Slowing down, resisting the urge to act on every opportunity, and waiting for clear, high-quality pitches is a repeatabl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The chain of small, seemingly harmless decisions made during calm periods, not dramatic external events, is what most of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors tend to focus their fears on external, headline risks rather than the internal, solitary decisions that actual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failing to maintain a margin during good times leaves investors vulnerable when conditions inevitably change."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most consequential investment decisions are made alone, not in the comfort of crowds, requiring acceptance of solitu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Integrity is a non-negotiable filter for evaluating people and, by extension, business partners or leaders."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Energy and intelligence, when not anchored by integrity, can harm rather than help an organization."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True integrity is revealed when someone can be trusted to do the right thing even when it is inconvenient or costly."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Integrity is the foundational trait that enables other strengths to become durable advantages rather than liabilities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable investors prioritize personal clarity over societal conformity, filtering out external noise to make independent"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key to sound decision-making is distinguishing your own clarity from the fears projected by others."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid making decisions based on societal images of success, focusing instead on intrinsic understanding"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success requires tuning out the constant noise of others’ opinions and trusting your own process."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only when you find businesses within your circle of competence at prices offering a margin of safety; otherwise, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Automate systematic investments (like SIPs) to avoid emotional interference and ensure consistent capital allocation reg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Real optionality from holding cash only exists if you have pre-identified, well-understood businesses and predetermined "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hold cash in liquid funds as a buffer and source of future opportunity, not as a tactical market call, and only deploy w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing and wealth-building should be driven by clarity and intention, not by fear or anxiety about arbitrary targets."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True financial freedom is a mindset and daily practice, not a fixed number or external milestone."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on externally set financial targets or influencer advice can create unnecessary anxiety and distract from person"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pursuing long-term financial goals should not come at the expense of present well-being and meaningful experiences."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding debt in investing prevents forced selling during market volatility, allowing investors to wait out downturns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market volatility benefits long-term investors by offering opportunities to buy quality stocks at lower prices."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatility is dangerous primarily for those with short-term goals or who use leverage, as they may be forced to sell at "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For patient, unleveraged investors with long-term goals, market volatility is just noise to be ignored."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investors distinguish between surface-level fears (e.g., portfolio declines) and deeper identity-driven anxiet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on specific, bounded actions within their control—such as reassessing fundamentals—rather than re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "After taking appropriate action, investors should practice detachment from outcomes, recognizing that obsessing over res"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional mastery in investing is not a one-time achievement but an ongoing practice of narrowing the gap between feelin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment losses are primarily caused by an inability to accept market realities, not by the market itself."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding leverage preserves the freedom to wait out downturns and prevents forced selling during market stress."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on achieving sufficient returns for their goals rather than chasing extraordinary gains, which of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Holding cash provides valuable optionality and the ability to act when others are paralyzed by market turmoil."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should concentrate their energy on factors within their control—such as emergency funds, asset allocation, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sensible asset allocation should reflect both the investor's time horizon and their ability to withstand market downtu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should act according to their values and plans, releasing attachment to outcomes, as excessive focus on result"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "During crises, investors' minds tend to treat current turmoil as permanent, but history shows that markets eventually re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Each generation must adapt its approach to wealth-building and career decisions to the realities of its own economic env"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound decision-making requires confronting current economic constraints with clear-eyed math, not relying on past assump"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth is defined by the flexibility and options it provides, not by replicating past outcomes or specific asset ac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective guidance and capital allocation across generations starts with empathetic listening to the actual context and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The PE ratio is a useful first filter but dangerously incomplete; it should not be treated as a verdict on value without"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Earnings quality must be verified through cash flow and consistency before trusting the PE ratio, as reported profits ca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "PE ratios must be contextualized with balance sheet strength and realistic growth expectations; ignoring debt or growth "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The meaning of PE ratios changes with the prevailing interest rate environment; comparing PE across time without adjusti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should deliberately choose an investment approach that fits their own temperament and goals, rather than copyi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained investing success comes from finding joy and absorption in the process itself, not from external validation or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Making investment decisions based on others' actions—especially those playing a different game—leads to poor outcomes an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly reflect on whether your investment approach genuinely suits your skills and interests, rather than being adopt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of thinking you absorb early in your career shapes your long-term outcomes more than the salary you earn."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be ruthlessly intentional about whose thinking you let shape your mind, prioritizing mentors whose judgment and intellec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learning from the 'eminent dead'—thinkers whose ideas have endured—offers unbiased guidance and intellectual standards n"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining rationality and intellectual honesty is a moral responsibility to oneself and others, not merely a technical"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simplicity in investing means focusing only on what you deeply understand and ignoring the constant noise and distractio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Placing businesses or problems outside your understanding in a 'too hard pile' is an act of honesty, not avoidance, and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately choosing investments and commitments, rather than accumulating them by default or social pressure, leads to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Complexity in investment strategies typically adds fees, anxiety, and mistakes, but rarely improves returns for most inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable success comes from developing a personal compass—clear purpose and values—rather than following backward-looking"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses and careers anchored in purpose, not just tasks, are resilient to disruption and automation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize building skills that compound across change—such as learning how to learn, communication, first principles th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify and build around the invariant human needs in any domain, as these are stable sources of value regardless of te"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Technological disruption rarely eliminates the underlying human need; it only changes the method of fulfilling it."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Moats based on cost advantages, such as cheap labor, are inherently fragile because technology eventually finds a cheape"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The window for adaptation during disruption is usually longer than pessimists fear and shorter than optimists hope, requ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's true response to disruption is revealed by its capital allocation and hiring decisions, not by public statem"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on their own financial goals and risk tolerance, not mimic others, by investing with an 'inner sc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investors habitually invert by asking what can go wrong and whether they have the capacity to suffer the downs"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing mistakes as tuition or lessons, not sources of regret, builds the emotional resilience needed for long-term inve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment strategies should be chosen based on personal circumstances, including income stability and the ability to wi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are best judged by internal standards of character and effort, not by external validation or transien"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus analysis on what is within control—such as management's choices and values—rather than unpredictable externalities"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate businesses by distinguishing enduring substance (core value, culture) from changing forms (market trends, reput"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excellence of character—courage, honesty, wisdom, fairness, self-discipline—is the true moat for long-term business dura"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize physical well-being—rest, nutrition, movement—before seeking mental models or strategies, as clear thinking d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managing energy and emotions is more critical to sound investing than accumulating knowledge or analytical techniques."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adequate rest and physical care directly improve decision quality and reduce the likelihood of panic-driven mistakes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simplicity in maintaining basic physical needs—rest, sunlight, food, movement—underpins resilience and long-term investi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resist the urge to chase others' rapid gains, as envy-driven decisions undermine disciplined investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term wealth is built by following your own investment plan, not by copying others’ successes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth creation favors patient compounding over the appearance of quick riches."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing time to compound returns is a core advantage for patient investors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The stock market reflects collective investor emotions more than underlying business fundamentals."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market prices are driven more by aggregated fear and greed than by earnings or logic."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success depends more on emotional composure than on intelligence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should check their own emotional state before making portfolio decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguish between companies built on compelling narratives and those grounded in real earnings, profits, and cash flow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor belief and market stories are powerful but must be anchored in business reality to avoid self-deception."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses where founders and managers have personal accountability and skin in the game, aligning their interest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Approach investment opportunities with curiosity but maintain skepticism, especially when stories are seductive and wide"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on controlling their research and decision-making process, rather than obsessing over unpredictab"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Clarifying what is within your control and letting go of what is not helps investors allocate energy efficiently and mai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Instead of trying to predict market movements, investors should prepare by saving consistently, thinking clearly, and st"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sound investing process compounds over time, and patience is required to allow results to emerge naturally."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial collapse is rarely caused by a single event; it results from a series of small, seemingly harmless mistakes th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mistaking motion for mastery and copying others' financial actions without understanding personal fit leads to hollow pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Automatically increasing expenses with rising income creates a fragile lifestyle that is difficult to scale back and inc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regular, honest awareness of one's financial position is essential to prevent gradual decline and build resilience again"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Your starting environment matters, but you can always improve your financial foundation through learning, curiosity, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong, deeply held values and a clear sense of 'enough' provide resilience and prevent being swayed by market fads or e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent, disciplined financial habits—like saving, risk awareness, and honest self-assessment—are the backbone of lon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on a few strong, well-understood income streams or investments rather than overextending into many weak ones, to a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable advantage stems from character and trustworthiness, not short-term popularity or attention."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resilience and adaptability are built by learning from failure, making setbacks essential for long-term success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent discipline, not fleeting motivation, is the foundation for compounding results and confidence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on mastery and depth, rather than chasing visible success, leads to enduring value and differentiation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Quality decisions are those that align your values and actions, even amid uncertainty and fear."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term trust, built through unwavering integrity, is a form of wealth that outlasts financial gains."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Personal and professional growth often requires embracing discomfort and uncertainty rather than waiting for perfect cla"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acknowledging the role of luck in outcomes fosters humility and encourages leaving room for the unexpected in decision-m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently avoiding errors, especially emotional and behavioral mistakes, is more important than trying to outsmart th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing capital preservation and survival over chasing high returns or outperforming others leads to long-term inve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing compounding to work without interruption from large losses is a powerful way to build wealth over time."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success comes from simply staying in the game and avoiding actions that could cause permanent loss of capital."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuable lessons about business and life often come from unexpected, informal sources rather than formal education or te"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Personal setbacks and pain provide clarity by stripping away distractions, revealing what truly matters and building res"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The passage of time teaches humility and acceptance, helping investors avoid overconfidence and attachment to transient "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seemingly minor, everyday actions can have a profound and lasting influence on others, underscoring the importance of in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In middle age, prioritize financial defense—resilience, liquidity, and risk management—over aggressive wealth accumulati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt a simple, understandable asset allocation you can stick with through market cycles, rather than chasing perfection"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Build margin of safety into savings, return expectations, debt, and expense assumptions by being conservative and expect"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize and accept your limits in financial knowledge and seek help when needed, as humility and self-awareness are ke"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that nobody can predict markets with certainty fosters humility and prevents overconfidence, which is essent"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize robust processes, diversification, and downside protection over trying to predict specific outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Build systems and portfolios that can withstand being wrong by preparing for a range of possible futures rather than bet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain curiosity and adaptability, focusing on learning and course-correction rather than seeking certainty."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Detaching your ego from investment decisions enables clearer judgment and reduces the risk of compounding errors due to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The willingness to admit mistakes and change your mind when facts change is essential for long-term investment success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on how you conduct yourself and make decisions, rather than obsessing over outcomes, leads to more sustainable "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Occasionally stepping back from active involvement tests whether your presence is truly indispensable and builds trust i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Respect should be earned through behavior and character, not automatically granted based on age or seniority."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mutual respect is essential; one-sided deference enables unhealthy dynamics and erodes personal boundaries."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Integrity and decency in interactions outweigh hierarchical status when judging character or leadership."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Awareness and conscious behavior are the true markers of virtue, not tradition or unexamined rules."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you cannot explain a business's model and how it makes money in simple terms, you should pause before investing furth"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent profitability and solid returns through both good and tough periods signal resilience and long-term wealth cr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing behind trustworthy, disciplined management with skin in the game is crucial for long-term success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses that can fund growth from internal profits rather than constant debt or equity dilution, as this prote"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently update your investment thesis as new evidence emerges, rather than clinging to initial convictions or react"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frame investment outcomes in probabilities rather than absolutes to maintain flexibility and reduce the pressure to be r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt humility by recognizing that updating beliefs is a sign of learning, not weakness, and avoid becoming attached to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguish between meaningful new information and mere noise to avoid overreacting to headlines or short-term events."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accepting uncertainty and imperfection in both life and investing fosters resilience and patience, which are essential f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the significance of ordinary, unremarkable moments helps investors appreciate the present and avoid chasing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing presence and mindfulness over the pursuit of perfect outcomes leads to better judgment and emotional balanc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining curiosity and humility, rather than seeking conclusive answers, supports ongoing learning and adaptability i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate how resources like time, energy, and attention are allocated, prioritizing investments that create sustainable "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess defensibility by identifying unique, hard-to-replicate qualities such as resilience or problem-solving, rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid emotional and mental overleverage by maintaining buffers and downtime, ensuring resilience against unexpected setb"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly audit alignment between stated values and actual actions, recognizing that persistent effort to close this gap"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Optionality allows investors to limit downside risk while retaining exposure to outsized upside, functioning as a margin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses and investors who embrace uncertainty and remain open to randomness are more likely to discover durable advan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding rigid attachment to a single idea or identity enables continuous learning and adaptation, expanding one's circl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Growth and creativity require slack and tolerance for chaos, rather than relentless optimization or clarity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguishing between possessing information and achieving true understanding is essential; surface-level data does not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment outcomes depend more on wise interpretation and judgment than on access to vast amounts of data."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The investor's edge lies in human discernment—sensing inconsistencies, cultural shifts, and management signals that mach"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "AI should be used as an assistant for routine tasks, but core investment thinking and judgment must remain human-driven "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing stocks as lottery tickets leads to reckless behavior and disappointment; real investing requires patience and un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should prioritize knowing what a company does, how it makes money, and whether its business is worth owning lo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investors focus on process and discipline rather than chasing quick wins or magical outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Bull markets breed overconfidence and narrative-driven investing, often leading to regret when fundamentals are ignored."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Just as portfolios are rebalanced when facts change, investors should periodically reassess whether their investment the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Clinging to outdated investments, careers, or identities incurs a real opportunity cost, as holding on to the wrong thin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True value is not always captured in spreadsheets; investors should consider qualitative factors like meaning, joy, and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "While core investment principles like patience and humility remain constant, their application must evolve with changing"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The emotional detachment that benefits investing can harm personal relationships if not consciously balanced."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expertise in investing does not automatically translate to wisdom or success in other areas of life."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True outperformance lies not just in market returns but in maintaining one's humanity and relationships while investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial returns are not the sole measure of wealth; the quality of one's life and relationships is equally, if not mor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are built on consistent, repeated behaviors and values that compound over generations, not on one-off"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The everyday actions and choices of individuals shape the culture and long-term quality of a business or society, reinfo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional richness or kindness cannot substitute for operational competence; sustainable value requires systems, account"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sense of personal ownership and responsibility, even in small acts, signals a culture that supports durable, high-qual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion—focusing on what causes failure or unhappiness and deliberately avoiding those pitfalls—yields more r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable value is built on genuine human connection, which technology and modernity can erode, weakening a franchise’s lo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Chasing external metrics of success without cultivating intrinsic meaning leads to exhaustion and disengagement, undermi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong inner life and sense of purpose provide a psychological margin of safety, buffering individuals and organizatio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating investments requires explicit consideration of opportunity cost, especially when capital could have performed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every investment decision carries unknowns and risks, and humility is essential as even experienced investors remain stu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regret should be reframed as a signal of growth and engagement, not as failure, and can transform into a teacher for fut"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should act intentionally but detach from outcomes, recognizing that wisdom often arrives late and that sufferi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual humility—admitting what you don't know—is foundational for clear thinking and protects against overconfiden"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking feedback and welcoming disagreement exposes blind spots and accelerates learning, especially in complex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing metacognition—reflecting on your own thinking—helps identify and correct cognitive biases before forming stro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a decision journal and revisiting outcomes builds calibrated confidence based on experience and reflection, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Major life or investing decisions should be driven by personal alignment and deliberate reasoning, not by the glamour of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing should be approached as a disciplined habit to grow existing wealth, not as a primary career or shortcut to ri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing minimalism and learning to live with less enhances financial resilience and provides a margin of safety durin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound decisions require both emotional conviction and rational analysis, ensuring that passion is balanced with practica"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize your own financial and emotional stability before helping others, as self-sacrifice beyond your means is unsu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only lend money you are fully prepared to never see again, reframing it as a gift to avoid future resentment or stress."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Setting boundaries in financial relationships is an act of self-respect, not selfishness, and prevents emotional burnout"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a loan is not repaid, view the experience as gaining valuable clarity about the relationship rather than focusing o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success depends more on temperament and emotional resilience than on intelligence or technical skil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The true test for investors is the ability to stick with sound decisions during periods of discomfort or market stress."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should anchor their actions in their own principles and reasons for investing, rather than reacting to externa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of doubt, mistakes, and discomfort are necessary friction that contribute to personal growth and improved invest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excessive focus on optimization and self-improvement can lead to burnout and disconnection, undermining long-term well-b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True and sustainable growth often follows self-acceptance, not relentless self-critique or perfectionism."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Not all progress is visible or measurable; meaningful development can occur quietly, without external validation or metr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rest, stillness, and self-kindness are essential components of durable growth and should not be mistaken for complacency"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment returns are earned by enduring psychological discomfort, uncertainty, and drawdowns, not by avoidin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatility should be viewed as an opportunity to acquire quality businesses at discounted prices, rather than as a risk "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a disciplined investment process and resisting impulsive actions during market turmoil is essential for long"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing market performance over multi-decade horizons helps investors contextualize crashes as minor events within a lon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable success requires embracing psychological transitions and not clinging to outdated self-concepts, as resisting ne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True value and fulfillment in the 'second half' come from integrating lessons and stripping away the unnecessary, not fr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Paying attention to unconscious signals—such as recurring interests or longings—can reveal authentic strengths and guide"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Redefining success from external validation to inner fulfillment leads to more resilient and meaningful outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring success in investing comes from discipline and consistency, not from chasing quick wins or the next big thing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True investment success is achieved by playing the game in a way that aligns with your own values and temperament, not b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Time is a non-renewable asset in both life and investing, so decisions should prioritize what truly matters and not be i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mastering the inner game—emotional discipline, patience, and self-alignment—is more decisive for long-term investment su"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize that individuals and organizations have their own intrinsic purpose and trajectory, independent of the investo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The investor's role is to offer stability and support, not to dictate direction or outcomes, trusting in the entity's ab"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempts to overly shape or control an investment can stifle its natural strengths and adaptability, potentially limitin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing room for mistakes and uncertainty is essential for genuine growth and resilience, both in people and in investm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accumulating and passing on excessive wealth can undermine the ambition and drive of heirs, leading to a loss of purpose"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leaving too much money to the next generation fosters dependency rather than teaching financial discipline and self-reli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money should be used intentionally to maximize meaningful life experiences rather than being hoarded for an uncertain fu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The optimal approach is to leave heirs with enough to avoid unnecessary struggle, but not so much that it removes their "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately pausing before reacting to market volatility or daily stressors interrupts impulsive, cortisol-driven decis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Training yourself to mentally lower the stakes of setbacks or market dips prevents overreaction and preserves emotional "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accepting imperfection in investments and life reduces stress and fosters progress over unattainable perfection."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on mastering your internal response to external events, rather than trying to control outcomes, is key to long-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Small, seemingly harmless financial habits can quietly erode wealth over time through negative compounding, so identifyi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on others for investment validation weakens self-confidence and leads to reactive, herd-driven decisions, underm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing expenses to rise with income (lifestyle inflation) prevents meaningful wealth accumulation, so conscious alloca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frequent trading incurs hidden costs and emotional mistakes that compound to reduce returns, making patient, long-term i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money's true value lies in the freedom and choices it provides, not in the pursuit of happiness or status."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success should be defined personally rather than by societal standards, as fulfillment is subjective and evolves over ti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of your relationships is a more enduring measure of wealth and life satisfaction than professional or financ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Personal and professional growth is most often triggered by embracing discomfort and challenges rather than avoiding the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets swing between extremes of fear and greed, so investors must mentally prepare for both rather than expect linear "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seeking certainty in markets leads to poor decisions; building mental strength to handle uncertainty is a core investing"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term perspective transforms short-term volatility into minor blips, making patience a powerful advantage."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuation matters for long-term returns, but short-term price moves are dominated by investor psychology, requiring pati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Establishing a strong financial foundation—emergency fund, debt repayment, and insurance—provides a margin of safety bef"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Automating investments through systematic plans reduces emotional decision-making and builds wealth consistently without"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing career growth increases earning power, enabling greater capital allocation to investments and compounding w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allocating the bulk of investments to well-managed mutual funds or index funds leverages proven quality and avoids the r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuations matter across all market segments; high prices increase risk and lower future return potential."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining balanced asset allocation is essential to buffer against volatility and concentration risk, especially after"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor temperament and the discipline to stick with a plan matter more than trying to time market cycles."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly reviewing investments with a clear, unbiased perspective helps avoid herd mentality and ensures alignment with"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An investor's emotional balance sheet—comprising patience, conviction, and rational thinking as assets, and fear, herd m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience means enduring discomfort and resisting knee-jerk reactions during downturns, recognizing that wealth grows qui"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True conviction is grounded in research and understanding, not stubbornness, enabling investors to hold firm during mark"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional resilience, built through experience and reflection, is the equity that keeps investors grounded and prevents "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing discounted cash flow (DCF) as a mindset, not just a technical model, shifts focus from short-term price movement"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important determinants of future cash flows are qualitative factors like business model, competitive advantage,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Because projections are inherently uncertain, always build in a margin of safety by buying below estimated intrinsic val"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market volatility should be seen as an opportunity, not risk, since true risk is the chance of permanent capital loss, n"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most critical challenge in investing is mastering your own mental and emotional responses, not market timing or stoc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Self-awareness about your emotional triggers and limits is essential to choosing the right investment strategy for yours"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Keeping an investing journal focused on your motivations and feelings helps reveal behavioral patterns and improves deci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The inner game of investing is a lifelong practice; you never fully conquer emotional impulses but can create space for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and accepting insecurity as a normal part of being human helps investors avoid overreacting to uncertainty a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on actions and habits within their control rather than obsessing over unpredictable market forces"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investing success is better measured by alignment with personal values than by external benchmarks or fleeting"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Comparing oneself to others leads to perpetual dissatisfaction; investors should focus on their own path and pace."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus their energy only on factors within their control and accept uncertainty as inevitable."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional equanimity in the face of uncontrollable events leads to better decision-making and resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wasting energy on factors outside your control is counterproductive and detracts from effective investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly asking 'what can I actually control here?' helps investors respond rationally during adversity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a business or trend cannot go on forever, it will eventually stop, so investors should be skeptical of extrapolating "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Anticipating and accepting change, rather than denying it, enables better preparation and resilience in investing and li"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most successful investors and businesses are not the strongest or smartest, but the most adaptable to changing condi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Playing the long game and not reacting in panic during downturns is crucial, as both booms and busts are temporary."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The pursuit of 'enough' wealth is an illusion, as the goalpost continually shifts and can lead to perpetual dissatisfact"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money should be viewed as a tool to enable freedom and purpose, not as the ultimate goal, to avoid the trap of obsession"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excessive wealth can create invisible walls and isolate individuals from meaningful relationships and the real world."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Embracing financial limitations and constraints can foster greater happiness and meaning than unlimited abundance."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reacting to short-term market movements leads to emotional decisions; patient investors who ignore noise and focus on lo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be based on the strength and competitive advantage of the underlying business, not on market"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Smart investors set target buy prices for quality businesses before market declines, avoiding reactive decision-making d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust investment process that works across market conditions is superior to relying on market predictions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring and learning from adversity is essential for long-term growth and resilience, both in life and investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facing fears directly is necessary to navigate uncertainty and discover underlying strengths, paralleling the investor's"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market and life disruptions are not exceptions but part of a natural cycle, requiring investors to accept and adapt rath"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing and personal growth demand ongoing learning, unlearning, and adaptation, not rigid adherence to past beliefs."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable value emerges from embracing the messy, iterative process of creation and self-discovery, rather than seeking pe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Clarity and wisdom are achieved not by accumulating more knowledge, but by removing distractions and unnecessary complex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding oneself and one’s purpose is a continuous, unfolding process, not a fixed destination, and durable success"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Lasting behavioral change, especially in children, is best achieved by modeling prudent actions rather than direct instr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in popular trends and instead focus on businesses with solid fundamentals, as crowd-following often lead"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Treat stocks as ownership in real businesses and understand their operations and profitability before investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain humility and recognize the limits of your knowledge to avoid costly mistakes, rather than succumbing to overcon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in personal skills, knowledge, and habits compounds over time and creates enduring value beyond financial retu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Skills compound in value similarly to money, providing increasing returns as they develop."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Improving communication skills creates leverage by opening up new opportunities, relationships, and income streams."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing self-investment over chasing trends leads to the creation of lasting, intrinsic value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The enduring edge in investing comes from cultivating character traits—such as independence, humility, and discipline—ra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should proactively clean up their decision environment—removing sources of temptation and noise—to avoid rash "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and honestly accepting whether you are a defensive or enterprising investor is crucial; misjudging your ap"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Admitting 'I don't know' when outside your expertise is a mark of true humility and protects against overconfidence and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The shorter your emotional recovery time between failure and refocusing on the next task, the more successful you will b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent, small daily improvements—compounding at even 1%—are a reliable path to mastery and long-term success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional balance by treating both success and failure as fleeting imposters is essential for sustained perf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Breaking large goals into manageable daily actions prevents overwhelm and enables steady progress toward excellence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring periods of inaction and resisting the urge to constantly tinker with investments is an active strategy that ena"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires controlling emotions like fear and greed during market fluctuations, rather than eliminati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A well-thought-out long-term investment plan serves as an anchor, helping investors stay focused on their goals and resi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Real investing wisdom develops only with time, experience, and patience, not from chasing quick results or frequent acti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing requires patience to wait for businesses to go through their inevitable down cycles before buying, as opportun"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses that gain market share without increasing capital employed, as this signals superior capital effic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses with high financial leverage and excessive price-to-earnings multiples to minimize the risk of catastro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment skill is built by accumulating mistakes across cycles, then systematically avoiding repeating them, focusing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize an inner scorecard—personal values and self-assessment—over external validation or popular opinion when judgi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires discipline and the courage to follow one’s own path, even when it is unconventional or unp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous learning, especially from feedback and interactions, is essential for growth as both an investor and educator"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simplicity and prudence are enduring principles that should guide investment decisions, regardless of changing trends or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reviewing past mistakes to extract lessons, rather than dwelling on them, builds resilience and improves future decision"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failure should be viewed as an opportunity for growth and learning, not as something to be ashamed of or avoided."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding risk out of fear of failure is more damaging than failing; taking well-thought-out risks is essential for progr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing, like life, is a long-term game where setbacks are inevitable; maintaining focus on the bigger picture is cruc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Overconfidence bias leads investors to overestimate their ability to outperform the market, resulting in excessive tradi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Believing you can consistently outsmart the market or pick winning stocks is often an illusion of control, not a true ed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors frequently overestimate their risk tolerance during bull markets, only realizing their true limits during down"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mindfulness about cognitive biases and diversification of investments are practical strategies to reduce the negative im"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain consistency and discipline by adhering to your long-term investment strategy, regardless of market highs or hyp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investing in companies with strong fundamentals and competitive positions rather than chasing hot stocks or m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly rebalance your portfolio and diversify across asset classes to manage risk, especially after significant marke"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resist the urge to time the market; instead, focus on staying invested and letting compounding work over the long term."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained success requires unwavering focus on core priorities and values, regardless of external turbulence or distract"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining integrity and staying true to one's chosen path is essential for long-term durability and trustworthiness."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous learning from mistakes is a critical component of personal and professional growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True freedom in decision-making lies in the discipline to refuse opportunities that compromise one's values or mission."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the significant role of luck in investing outcomes fosters humility and resilience, helping investors naviga"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing a disciplined investment process reduces reliance on short-term luck and mistakes, improving long-term perf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Luck can be reframed as the intersection of preparation and opportunity, emphasizing the value of hard work in increasin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivating gratitude and humility for one's circumstances, regardless of investment outcomes, is essential for long-ter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting an infinite investment horizon fundamentally alters decision-making, elevating focus from short-term competitio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A portfolio should consciously exclude investments where a plausible path to zero exists, such as excessive leverage, qu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional and informational distance from market noise and peer actions fosters clarity, patience, and origi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable family wealth legacy requires not only financial assets but also a narrative and context that connects generat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must take personal responsibility for their financial decisions rather than blaming external advisors or the s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The incentives of financial advisors and influencers are often misaligned with the best interests of investors, leading "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A simpler, less active investment approach—fewer stocks, funds, and trades—enables better reflection and decision-making"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should listen broadly but ultimately trust their own carefully considered judgment when acting on financial ad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selecting mentors or heroes who embody the values and principles you aspire to helps reinforce and internalize those tra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is not enough to admire successful investors from afar; their principles must be internalized and applied to your own"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying both the successes and failures of your heroes, especially how they handled adversity, provides a more robust f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Knowing the limits of your knowledge and operating within your circle of competence is more important than being the sma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sell a stock only if you realize you made a mistake in your analysis or if the underlying facts about the business deter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Replace a holding only when a significantly superior opportunity arises and you lack liquidity, ensuring the new investm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not sell stocks out of fear that markets are overheated or may crash; market timing anxiety should not drive exit dec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wealth is built by consistently holding high-quality businesses over decades, allowing compounding to work, and practici"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Limiting yourself to a fixed number of lifetime investment decisions forces careful research and high conviction, reduci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize a few high-quality investments with durable advantages and strong fundamentals over many mediocre ones."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Own only as many stocks as you can thoroughly understand and monitor, ensuring each receives sufficient attention."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversify adequately to mitigate risk, but select each investment based on merit rather than for diversification’s sake."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hedonic adaptation means that both positive and negative life events—including sudden wealth—tend to fade in impact, ret"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wealth acts as an amplifier of existing traits and intentions: it removes constraints, enabling both positive and negati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The pursuit of wealth inevitably requires tradeoffs, often sacrificing health, relationships, or emotional richness for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A purposeful approach to wealth—using it as a tool to enable meaningful pursuits—outperforms mindless accumulation, whic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The greatest threat to investment outcomes is often the investor's own behavior, not external market or economic events."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempting to time the market is a common behavioral mistake that typically leads to inferior long-term returns due to m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent long-term participation in the market is more effective for wealth creation than trying to predict and exploi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success is achieved through steady, disciplined strategies and endurance, not by seeking quick gains or react"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success is driven as much by the stocks you avoid as by those you own, requiring discipline to say "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Filtering out speculative tips and focusing on simple, high-quality businesses you understand reduces exposure to high-r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exercising patience, including holding cash when no good opportunities exist, provides flexibility and protects against "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Independent thinking, thorough research, and learning from past mistakes are vital to avoiding herd behavior and improvi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring and embracing life's storms is essential for personal growth and transformation, not just something to be avoid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acknowledging and accepting challenges, rather than denying or avoiding them, is the first step toward overcoming advers"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every challenge presents an opportunity to learn about oneself, strengths, and weaknesses, which can be leveraged for im"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Trusting the process and having faith in one's ability to weather adversity is crucial for building resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Comparing your investment returns to others distracts from your own goals and can lead to emotional, suboptimal decision"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Short-term portfolio performance is not a reliable indicator of long-term investment success and should not drive decisi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Anchoring to your original purchase price clouds judgment; investment decisions should be based on current business qual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional intelligence and discipline matter more for investment success than academic qualifications or high IQ."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Savings are valuable not just for future purchases but for the freedom they provide to make life choices without financi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing delayed gratification by saving fosters discipline and positions one for greater long-term rewards over fleet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a financial cushion provides security, reducing stress and enabling focus on higher pursuits like creativity"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mindful saving encourages intentional living by aligning spending with personal values and long-term goals, fostering a "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Discipline is the backbone of consistency, enabling investors to stick to their strategy and make regular, informed deci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is the ability to endure setbacks and delays, trusting the process and understanding that meaningful wealth cre"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining discipline and patience creates a powerful synergy, allowing investors to persist through periods without imme"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True discipline in investing involves focusing on the process and giving your best effort regardless of the outcome, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment strategies should be tailored to your own financial goals and risk tolerance, not dictated by prevailing mark"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep self-awareness—knowing your strengths, weaknesses, and what brings you fulfillment—is essential for making sound in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a long-term perspective and resisting short-term market fluctuations is key to building durable wealth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "External advice should be filtered through your own values and objectives rather than followed blindly."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are best judged by their ability to withstand unpredictable events, not by forecasting specific outco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should prioritize preparation for a range of possibilities rather than attempting to predict the future."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with resilient systems and adaptability are more likely to survive and thrive amid uncertainty."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term survival in investing depends on risk management and diversification, not on accurate predictions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Experiencing constraints and adversity early in life or business cultivates resilience and adaptability, which are criti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that maintain quality and integrity, even at the expense of short-term profits, build reputational moats and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term wealth creation is a function of sound investments, time, and patience; removing any of these elements undermi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A well-regulated, inclusive capital market that converts economic growth into returns for minority shareholders is a str"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The highest form of intelligence in investing is the ability to keep things simple, focusing on clear understanding rath"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success depends more on temperament and emotional control than on high intelligence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on having a sound process within their circle of competence and margin of safety, accepting that "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual humility—knowing the limits of your knowledge and staying within your circle of competence—is essential for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing pain and discomfort as inevitable and embracing them enables personal and investing growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Treating losses as lessons rather than failures builds resilience and improves future decision-making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding all discomfort, such as minor debt, can lead to missed opportunities in quality businesses."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Increasing your threshold for discomfort is crucial for long-term investing success and personal peace."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not be outcome-obsessed; enduring both good and bad outcomes is essential for long-term investing success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize survival by systematically avoiding areas of manipulation, hype, or potential trouble, even if it means missi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extending the investment horizon naturally filters for higher-quality, less-replaceable businesses with strong capital a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivate an individual investment style aligned with your personality and values, rather than copying others, to ensure"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A structured, step-by-step approach to stock picking is more valuable than chasing secret formulas, as the core principl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a behavioral framework to avoid cognitive biases is essential for developing the right investment mindset."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Widening your circle of competence by systematically analyzing industries and financial statements is key to identifying"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing whether a company's competitive moat is sustainable or fleeting is crucial for separating good businesses from"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A meaningful legacy is not defined by wealth alone, but by the values, character, and positive impact one leaves on othe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Beyond meeting basic needs, additional wealth yields diminishing returns in life satisfaction and fulfillment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial goals should be consciously aligned with personal values and aspirations to ensure lasting fulfillment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A legacy built on kindness, integrity, and empathy endures longer than one based solely on material wealth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing personal dislike or emotional bias toward a stock, sector, or individual can cloud judgment and lead to missed "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and acknowledging one's own biases is a critical first step in managing their negative impact on investment "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively seeking out opposing views helps balance biases and leads to more well-rounded decision making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on long-term goals and outcomes, rather than immediate emotional responses, helps mitigate the impact of bias i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money is best understood as a mirror reflecting our values, priorities, and ethics, not just as a medium of exchange."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth is measured by contentment and impact, not by the abundance of possessions or money itself."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The responsibility to use money ethically and responsibly lies with the individual, as money itself is neither good nor "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money should serve as a means to achieve goals and aspirations, not as the ultimate measure of success or happiness."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial models and projections are useful abstractions but cannot fully capture the real-world complexity and unpredic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even the best models require interpretation, introducing subjectivity and potential for error in investment decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying too heavily on quantitative precision or predictive power of models can lead to overconfidence and incorrect con"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires focusing on the underlying strength and fundamentals of a business, not just short-term fl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional attachment to admired brands or management can cloud rational analysis and lead to biased investment decisions"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mimicking admired investors without understanding their reasoning or the underlying business risks can result in costly "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment clubs and communities may reinforce collective liking bias, discouraging dissent and leading to suboptimal de"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spending excessive time researching a stock can foster emotional attachment, causing investors to rationalize poor decis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be wary of their natural tendency to see patterns in outcomes that may actually be driven by randomness"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hindsight bias can make past events seem more predictable than they were, leading to overconfidence and flawed judgments"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attributing investment or business success solely to skill ignores the significant role of luck and randomness."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the prevalence of randomness encourages humility in predictions and decision-making under uncertainty."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Incentive-caused bias can unconsciously or consciously distort judgment, leading people to act against better judgment o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable businesses design incentive systems that align employee and agent interests with long-term company goals, reduci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain skepticism toward advice when the adviser stands to benefit, and double-check or replace recommendations after "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Incentives are a pervasive force in all human systems, often underestimated in their power to shape behavior and outcome"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion—examining problems from the opposite angle—can reveal solutions that conventional approaches miss."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective decision-making requires collecting examples of misjudgment across professional boundaries, not just within on"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous curiosity and synthesizing knowledge from diverse sources builds a robust framework for understanding complex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing incentive-caused bias is crucial, as even ethical frameworks can be misused for unethical purposes when ince"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and recognizing cognitive biases is foundational for making more rational and well-informed investment dec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spotting patterns in human behavior, especially in decision-making, is crucial for evaluating business durability and in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing when multiple biases and errors combine amplifies risk and can lead to catastrophic outcomes in investing an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying practical, actionable strategies based on timeless mental models is more valuable than abstract theory for navi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Real knowledge is that which liberates us from mental limitations, anxieties, and desires, not just the accumulation of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous, multidisciplinary learning enhances decision-making and helps navigate life's challenges more effectively."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Material achievements and external validation are insufficient for true progress if not accompanied by inner spiritual g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding oneself and one's interconnectedness with the universe acts as a compass for navigating worldly pursuits a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most effective way to teach sound decision-making and values is by personal example, especially when those actions l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently striving to be rational and honorable, while meeting reasonable expectations of others, is foundational to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A life lived with purpose, strong relationships, and accumulated wisdom provides resilience against future challenges."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Helping others learn and grow is both a duty and a way to honor the wisdom received from mentors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success depends on analyzing business fundamentals like revenue growth, profitability, capital effi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Basing investment decisions on speculative returns or crowd behavior leads to unpredictable outcomes and emotional inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diligently studying company financials and understanding what can go wrong is essential for informed stock selection."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should ignore short-term price movements and focus on the long-term performance of the underlying business."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding your own values and life goals is crucial for determining the true role of money in your happiness and inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that people quickly adapt to increased wealth, investors should be wary of overestimating the long-term happ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Societal and cultural backgrounds significantly shape perceptions of wealth and happiness, so investors should factor th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Happiness is highly subjective and difficult to quantify, so investors should be cautious about relying on generalized s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively questioning 'what if I am wrong?' before making investment decisions adds an extra layer of margin of safety be"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Repeated success and overconfidence can blind investors to risks and alternative viewpoints, leading to poor decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The greatest financial risk stems from the investor's own overconfidence and self-assessment, not from the investment it"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires balancing the arrogance of acting against the market with the humility to accept possible "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing intelligence stems from mastering simple, fundamental principles and resisting the urge to complicate decision"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True investors prioritize business results and dividend returns over daily market price movements, using price fluctuati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A prudent investor insists on a substantial margin of safety, buying only when price is well below intrinsic value, base"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building the character required for intelligent investing is more complex and crucial than simply seeking wealth, demand"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept less-than-perfect knowledge and focus on bearing uncertainty, as exhaustive research rarely yiel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrate on a few essential business analysis questions rather than chasing exhaustive information, as more data ofte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investing in businesses that are simple to understand and operate, as complexity increases managerial and inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor companies with consistent earnings growth, prudent capital allocation, and strong cash generation, as these signal"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should acknowledge the inherent unpredictability of markets and focus on what they can control, rather than ov"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and avoiding the illusion of control helps prevent overconfidence, excessive trading, and underestimation of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mindfully performing actions with commitment while detaching from specific outcomes leads to greater peace and better de"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Embracing humility and self-awareness allows investors to act with clarity and adapt to what cannot be controlled."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempting to time the market is a fundamentally unreliable strategy because market fluctuations are unpredictable and s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Missing even a small number of the market's best days drastically reduces long-term returns, making consistent participa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term endurance in the market, rather than short-term outperformance, is the key to building durable wealth, as exem"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A steady, disciplined investment strategy focused on long-term goals is superior to chasing quick profits, which often l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of your closest relationships creates a synergistic effect that amplifies personal and professional growth, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Associating with people who embody the qualities you aspire to is a powerful lever for self-improvement and resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To attract high-quality partners or opportunities, focus first on becoming the kind of person who deserves them."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing time and thought into foundational life decisions, such as choosing a life partner, yields outsized returns co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wise investors develop a mindset that is immune to crowd opinions and market hype, enabling rational decision-making des"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learning from history and recognizing recurring patterns of bubbles and crashes helps investors avoid repeating past mis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on long-term investment goals rather than reacting to short-term market trends leads to more rational and less "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing emotional discipline and equanimity during market highs and lows prevents impulsive decisions driven by fear,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Just because a risk has not materialized for a long time does not mean it is absent; rare risks must be accounted for in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors often misjudge risk probabilities due to emotional biases, overestimating dramatic but rare risks and underest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Believing one has more control over outcomes than is realistic can foster overconfidence and riskier decisions; awarenes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A resilient investment approach involves accepting uncertainty, studying historical events to recognize warning signs, a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating investment success requires weighing the risks taken to achieve returns, not just the returns themselves."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the roles of luck and risk fosters humility, reminding investors that outcomes are not solely the result of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should remain adaptable and willing to change their minds when circumstances or facts change."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a long-term perspective helps investors withstand short-term setbacks and market volatility."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Perceptions of success and failure in investing are shaped more by the labels we attach to outcomes than by the outcomes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on the process of learning and adapting, rather than labeling each result as success or failure, fosters resili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing fear of failure to dictate actions is a major hurdle in investing, and overcoming this fear enables better deci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing setbacks as opportunities for growth rather than as definitive failures encourages persistence and improvement i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound investing and life decisions are shaped more by mindset and philosophical principles than by surface-level financi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing deeply on one idea at a time enables a clearer understanding of complex financial and life concepts."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An intentional, principle-driven approach to money leads to more fulfilling and sustainable financial outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining philosophical insights with practical financial wisdom yields deeper, more actionable investment understanding"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investing requires patience, a virtue increasingly rare in today's fast-paced financial environment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Choosing long-term investing is a contrarian approach, as most market participants pursue quick gains and lack the grit "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resisting the allure of instant gratification is essential for wealth creation and preservation over the long run."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The average lifespan of businesses and their competitive advantages is shrinking, making it harder to find durable franc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facing uncertainty is not about losing oneself but about evolving into something greater, so investors should see the un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that one cannot reverse time or undo past decisions encourages acceptance and forward-thinking, which is ess"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Taking calculated risks is necessary to unlock greater potential, suggesting that investors must sometimes embrace disco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing the unknown as a canvas of opportunities reframes uncertainty as a competitive advantage for those willing to ex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid blindly following the crowd and instead make decisions based on their own understanding and tempe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest with knowledge and a deep understanding of the businesses, not just by chasing trends."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A patient and long-term approach is essential for successful investing and avoiding emotional pitfalls."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should regularly reflect on their motivations to ensure choices align with their own values, not driven by fea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "View wealth as a bridge between present actions and future outcomes, requiring nurturing and long-term stewardship."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective wealth management requires balancing the freedom wealth provides with the responsibility to manage it prudentl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest with an eye toward the legacy and values you wish your wealth to uphold for future generations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt a long-term perspective in financial decisions, akin to nurturing children for their future well-being."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Separate the completion of research from the timing of investment action; do not act merely because you have finished yo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Act only when there is a clear confluence of favorable events—such as extreme mispricing or neglect—rather than on a sel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not let ego or sunk effort drive premature investment; preparation is groundwork, not justification for action."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivate patience to act only when intuition—shaped by preparation—aligns with market signals, as if 'the market whispe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Our perception of reality is filtered through our existing beliefs, experiences, and biases, so we must be aware of thes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively acknowledging and challenging our biases is essential for improving judgment and making better investment decis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous learning and openness to new perspectives are necessary to refine our understanding and avoid being trapped b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing empathy and resisting snap judgments helps investors see beyond superficial appearances and understand underl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Kindness, more than cleverness, builds trust and lasting relationships, which are essential for durable business franchi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cleverness may create opportunities, but it is kindness that sustains them and fosters long-term connections."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Choosing kindness, especially when difficult, is a mark of strong leadership and underpins a resilient organizational cu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Kindness creates a sense of belonging and connection, which can be a source of competitive advantage for businesses."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Allowing envy to influence investment decisions undermines clear-headed judgment and can lead to poor outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Separating genuine needs from desires driven by comparison helps investors avoid chasing superficial opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing only on the visible success of others without considering underlying struggles leads to incomplete and potentia"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is healthy to be inspired by others, but investors should avoid letting envy distort their own unique journey and dec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are best judged by their purposeful pursuits and vision, not by their accumulation of assets or mater"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on core strengths and shedding unnecessary distractions enables businesses to achieve greater clarity and long-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True enrichment and lasting impact come from pursuing purpose and knowledge, not from chasing wealth or success alone."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly reassessing priorities to focus on meaningful pursuits rather than material accumulation leads to more sustain"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resilience and a constructive attitude in the face of adversity are essential qualities for enduring and thriving in bot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Indulging in self-pity, regardless of circumstances, is counterproductive and should be actively avoided by investors se"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should learn from their mistakes and failures without dwelling on them, treating both success and failure as t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adversity and struggle are often prerequisites for achieving greatness, and enduring setbacks can lead to personal and p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing vulnerability not as a weakness but as a source of courage enables investors to endure uncertainty and transform"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of discomfort and exposure to the unknown are necessary for meaningful personal and investment growth, much like"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that investing alternates between boredom and terror helps investors prepare emotionally to avoid mistakes f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on playing their part well and let go of what they cannot control, trusting that positive outcome"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and accepting the limits of our control over the future is essential for sound investing temperament."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on refining their decision-making process rather than obsessing over uncontrollable outcomes like"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous learning, adaptation, and simplicity in approach empower investors to make a meaningful impact despite uncert"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Taking responsibility for what we can control, rather than blaming external factors, is a timeless lesson for investment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying 'via negativa' means improving quality by subtracting harmful or unnecessary elements, rather than adding more "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are often those that systematically remove sources of fragility, clutter, and distraction, making the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reducing unnecessary risks and costs creates a greater margin of safety and resilience in both personal and business con"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth and quality often emerge from simplicity and subtraction, not accumulation, fostering clarity and long-term "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Willingness to change one's mind in response to new evidence or experience is a sign of growth and adaptability, not wea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk should be defined as the potential for permanent loss of capital and missed opportunities, rather than short-term p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the significant role of luck alongside skill in investment outcomes fosters humility and process discipline."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing should be aligned with broader life goals and values, not just maximizing financial returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor temperament and self-awareness are more critical to long-term success than external market events like crashes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failing to distinguish between stock price fluctuations and intrinsic business value leads to poor investment decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A lack of patience and insufficient time horizon undermines the ability to realize investment returns through market cyc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on tips or social influence instead of personal research and understanding increases the risk of poor outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success depends on recognizing and managing emotional impulses like envy, greed, fear, and overconf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The illusion of knowledge, especially early in one's investing journey, leads to overconfidence and poor decisions; true"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Blindly following the herd in buying or selling often results in mistakes, as short-term market consensus is rarely corr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Overconcentration in a few investments increases risk; most investors benefit from diversification to avoid severe losse"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained investment success depends on maintaining equanimity—calmness and composure—especially during market extremes,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding destructive behaviors such as trading, market timing, high fees, inadequate diversification, and leverage is pa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accepting both positive and negative market cycles with evenness of mind helps investors remain rational and avoid unhap"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on steadfastly performing their duties without attachment to outcomes, as true discipline lies in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize simplicity and ignore market noise and unnecessary financial products to achieve peace and clarity in investi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and accepting 'enough' leads to financial freedom and reduces anxiety about wealth accumulation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on behavioral aspects like frugality, patience, and gratitude rather than chasing complex financial plans."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguish between real needs and manufactured desires by filtering out advertising-driven urges to upgrade or consume."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should let go of past mistakes and not allow previous errors or losses to cloud current judgment or decision-m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Holding onto bad investments due to loss aversion or regret aversion is a behavioral bias that impairs rational portfoli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investing requires focusing on future opportunities rather than being anchored by past outcomes or closed door"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even small bad positions can consume disproportionate mental energy and distract from better decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior outcomes come from understanding and following the right process, not just possessing the right tools."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True expertise is demonstrated by knowing precisely where and how to act, not by the amount of visible effort."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Experience and accumulated wisdom are what enable investors to make high-impact decisions with minimal action."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Disciplined adherence to a sound investment process is more important than reacting to every situation with new tools or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable business franchise values people—employees, managers, shareholders—as ends in themselves, not merely as means "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying the golden rule—treating others as you wish to be treated—is a foundational lens for evaluating management qual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that all stakeholders are part of an interconnected ecosystem leads to more sustainable and prosperous busin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A culture of empathy and respect for all stakeholders can serve as a durable moat, differentiating a business in competi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding does not deliver returns in a linear fashion; results are lumpy and back-ended, requiring patience through p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pursuing simplicity in investment process and personal finance reduces stress, improves decision-making, and avoids unne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be skeptical of investment opportunities promising unusually high returns, as they often conceal hidden risks or mis-sel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding capital for family members fosters their financial independence and dignity, rather than simply providing di"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing peace of mind and internal contentment over chasing every new opportunity is essential for long-term succes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a 'good enough' mindset helps resist the urge for endless optimization and supports sustainable decision-making"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Contentment can be practically approached by focusing on reducing desires rather than endlessly increasing possessions o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and avoiding the hedonic treadmill prevents futile pursuits and enhances lasting satisfaction."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The pursuit of career and wealth often incurs hidden personal costs, such as neglected relationships, which only become "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True riches in life extend beyond monetary success and include friendships and personal connections that provide emotion"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial ambition should not come at the expense of sacrificing meaningful personal bonds."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating long-term life balance is crucial, as the fulfillment from career achievements may feel hollow without strong"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Lasting happiness is better achieved by minimizing your wants rather than constantly increasing your possessions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Writing a clear investment rationale before buying or selling acts as a circuit breaker between emotion and action, impr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Owning a company for many years exponentially increases your understanding of both the business and its sector, compound"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The discipline to endure long periods of boring nothingness is essential to realize the exponential benefits of compound"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Humility is essential for long-term survival and success in investing, as arrogance quickly shortens an investor's shelf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing client interests and trust above all else is foundational; managing money is ultimately about managing clie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining an open mind and leveraging a network of quality peers helps avoid mistakes and enables adaptation to new in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing management conduct and organizational culture is more predictive of durable franchise quality than financial m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing decisions should be evaluated as probabilistic bets, not certainties."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A sound investment process can still yield poor results due to chance, so outcome alone doesn't validate the decision."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judging investment skill requires separating process quality from outcome, since luck can dominate results in the short "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A rare positive outcome from a low-probability bet should not be mistaken for a repeatable or prudent strategy."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying solely on pure logic and incremental thinking may limit one's ability to identify transformative opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Occasionally taking bold leaps, rather than incremental steps, is essential for achieving outsized results."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Trusting and listening to one's inner voice can guide decisions toward meaningful and potentially rewarding actions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Taking risks is not only necessary but can also make the journey enjoyable and fulfilling."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The primary purpose of building wealth is to achieve personal independence and control over one's time and choices."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wealth goals are inherently personal, with each individual defining independence and control differently."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial independence reduces some stresses but does not eliminate all sources of stress in life."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even partial financial independence can significantly improve long-term happiness."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Observers often underestimate the complexity and effort behind a polished outcome because they only see the final produc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mastery does not necessarily make challenging tasks easier; even experienced practitioners find core difficulties persis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key skill is converting gut feelings or tacit knowledge into clear, compelling communication."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Capturing and maintaining attention demands deliberate effort to make ideas both understandable and interesting."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors do not need to act on every opportunity; waiting for rare, high-quality setups is preferable to frequent actio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only act decisively when all key investment factors align, rather than forcing action in suboptimal conditions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investing requires tuning out others' judgments and focusing on one's own analysis and process."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional detachment from external validation or criticism is essential for maintaining discipline in investment decisio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound investment decisions require accepting that uncertainty and incomplete information are inherent, and resisting bot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Improving decision quality means actively seeking the outside view—using base rates and perspectives from others—to coun"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A disciplined, repeatable process (such as rubrics or checklists) reduces bias and noise, ensures consistent information"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To distinguish signal from noise, always ask 'what's the denominator?'—seek reference classes and context to avoid being"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a long-term investment horizon reduces unnecessary mental work and frees up cognitive resources for better deci"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring your environment—including relationships and capital base—is more effective than willpower alone in enabling"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses that quietly and persistently grow their economic footprint—even if not obviously the most profita"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a world of rapid change, anchor analysis on fundamental human behaviors and needs that persist over time to identify "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are built by consistently focusing on mindful execution of daily tasks rather than obsessing over end"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True fulfillment and resilience in business comes from finding contentment in ordinary, repeated processes rather than c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Developing the habit of always doing your best in every task, no matter how menial, is essential for long-term quality a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring greatness in business is achieved through persistent toil, sacrifice, and courage, not by reaching a single end"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Genuine passion for investing is essential; without it, one will be outcompeted and miserable in the long run."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An investor's style must align with their own personality, EQ, and IQ; adopting others' approaches leads to discomfort a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mindfulness enables investors to observe and analyze their emotions, reducing impulsive decisions and improving process "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Awareness of one's own myopic circles—biased by personal experience—requires deliberate multidisciplinary inquiry to avo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Approaching new domains with a beginner's mind enables deeper learning and more objective judgment, especially outside o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When evaluating outcomes, focus on environmental and behavioral factors over immutable traits like genetics, since envir"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Improving odds often comes from systematically avoiding known pitfalls rather than seeking optimal choices, applying inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable success requires prioritizing long-term benefits over instant gratification, recognizing that most people strugg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous learning and willingness to revisit foundational concepts is essential for sustained success in investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating investment performance should focus on adherence to sound process and rolling long-term outcomes, not short-t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor communication should emphasize potential downside and volatility upfront to foster realistic expectations and l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Anchoring investment decisions in simple, enduring first principles is more effective than chasing complex or novel stra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The manner in which wealth is accumulated—without sacrificing integrity or honor—is more important than simply maximizin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently modeling ethical and compassionate behavior is more influential than merely articulating values, both in in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively compounding goodwill by treating others kindly creates a durable competitive advantage and attracts higher-qual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Defining what is 'enough' for oneself and aligning financial goals to personal values leads to greater fulfillment than "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize evidence-based research and data-driven analysis to guide investment decisions, seeking truth amid complexity"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term wealth creation is more dependent on growing income than on cutting spending, as higher income correlates stro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Feeling rich is a relative and psychological construct; investors should define wealth based on their own circumstances "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on risk management and flexible spending to mitigate the impact of luck and adverse market outcom"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable microcap investments require a combination of growth potential and the ability to survive adverse conditions, no"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses with unique offerings (scarcity) and strong industry tailwinds, as these factors create pressure f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Alpha is most accessible in microcaps that are not only fundamentally strong but also remain undiscovered by the majorit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key to long-term outperformance is to keep losses small, enabling concentration in winners without catastrophic drawdo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When most investors are equally skilled, outperformance depends more on behavior and luck than on skill."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent effort increases exposure to valuable ideas, creating a reverse feedback loop where hard work enhances luck."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Luck and risk are fundamentally similar, but investors often treat them differently in analysis."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial markets teach valuable lessons, but the cost of learning is often high."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market cycles are primarily driven by liquidity, interest rates, and the prevailing narrative, which together shape inve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Valuation and mean-reverting parameters like profit margins and market cap to GDP should anchor cycle assessment, as per"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing is less about maximizing returns and more about systematically eliminating and mitigating various risks—busine"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As informational and analytical edges erode, the only enduring advantage is behavioral—maintaining discipline, patience,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality and values of your social network have a compounding influence on your own behavior and outcomes, so intenti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately participating in recurring gatherings or 'pilgrimages' to communities that embody your aspirational values "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent, incremental efforts—even if progress is uneven—compound over time and can eventually lead to significant, so"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing practices like networking, attending events, or seeking inspiration as practical tools—rather than abstract idea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing consistency and discipline in process over seeking rapid results is essential for long-term investment succ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on the investment process rather than obsessing over outcomes leads to more durable and reliable results."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Knowing your investment direction is necessary, but not losing sight of the journey and incremental improvement is what "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "There are no shortcuts in wealth creation; slow, steady compounding and avoiding major mistakes are more effective than "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should let go of past mistakes and not let sunk costs or regret dictate current decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Holding on to bad businesses to avoid admitting mistakes is a behavioral trap that impairs rational investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investors focus on future opportunities rather than ruminating on past errors or missed chances."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Carrying emotional baggage from past investments clouds judgment and hinders objective decision-making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Ensuring alignment between investment managers, clients, and intermediaries on investment philosophy reduces stress and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust investment process matters more than short-term outcomes, as even sound processes can yield unfavorable results"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding companies with questionable management and excessive leverage is foundational to long-term investing success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Equity investments should be anchored in the expectation of adequate cash flows relative to purchase price, resisting th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A favorable demographic window creates urgency for economic and business progress, but this advantage is time-bound and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The adaptability and ingenuity of individuals, rather than centralized systems, are core sources of durable competitive "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The internet democratizes access to knowledge, enabling talent from any location to upskill and compete, thus broadening"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A societal orientation toward celebrating prosperity and success supports long-term business growth and resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Direct experience in the stock market is essential for meaningful learning, beyond just reading or simulations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Begin with mutual funds if you lack time or skill to analyze individual stocks, to avoid losing the time advantage."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every rupee invested carries an opportunity cost, so capital should be allocated to its best possible use or manager."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest directly in stocks only if you truly understand what you are doing; otherwise, delegate to skilled managers."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on increasing income and savings, which are within their control, rather than trying to predict o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying good quality businesses and holding them long-term is a repeatable path to reasonable returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Disciplined, consistent investing is more important than trying to forecast or chase high returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be skeptical of anyone promising high returns, as returns are inherently unpredictable and not within investor control."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expressing genuine gratitude, such as through thank you notes, fosters a sense of significance and positive relationship"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Offering non-material gestures of appreciation can create lasting goodwill and emotional moats that are difficult for co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acts that allow recipients to engage on their own terms, like written notes, have enduring and compounding positive effe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simple, thoughtful actions can trigger outsized positive consequences in human behavior and organizational culture."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Meaningful progress in investing and life is achieved by persistently taking small, deliberate steps toward a clear goal"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investor focuses on their own inner scorecard—personal values and self-assessment—rather than external validat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently generating goodwill through small acts, like thank you notes, creates a compounding effect that opens oppor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building an investing approach on personal values and character development leads to more sustainable and fulfilling out"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A nation's geopolitical stability and peaceful orientation can serve as a durable competitive advantage for its business"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses operating in countries with non-expansionist, peace-oriented cultures face lower existential risks from globa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A country's demonstrated resilience through historical adversity can indicate a robust foundation for future economic pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of economic reform and dynamic progress create fertile ground for businesses to grow owner earnings and reinvest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are best understood through the lens of evolutionary cycles, recognizing that businesses must adapt a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept that change is inevitable and focus on how businesses navigate their journey, rather than resist"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The choices a business makes along its journey—such as strategic direction or capital allocation—are crucial in determin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Viewing business progress as an ongoing journey rather than a fixed destination encourages patience and resilience in in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to generate tangible economic value outweighs broad theoretical knowledge when judging business durability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core criterion for durable franchises is demonstrated competence in making money, not just expertise in unrelated fiel"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When evaluating businesses, prioritize those with proven ability to produce economic output over those with intellectual"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are often run by business operators rather than generalists, emphasizing specialized competence."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise is built on leaders whose principles outweigh their self-interest, as true conviction enables resili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Immediate apology after anger, regardless of being right, is essential because emotional reactions block truth-seeking a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facing fears directly reveals that perceived risks are often exaggerated, enabling investors to build the temperament ne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Harnessing the subconscious through visualization and focused repetition creates conviction and internal motivation, whi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investment opportunities are rare; when conviction, courage, and available capital align, investors should m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires focusing on future industry trends and business prospects, not past performance or sectors"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term wealth is best built by owning businesses that reliably compound earnings at high rates over decades, rather t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that can raise prices without losing demand possesses a rare and durable moat, making it a prime candidate fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Corporate governance standards in India are cyclical, improving in bull markets and deteriorating in bear markets, which"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managements that display humility and recognize the role of cycles in their success are more likely to create long-term "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be especially cautious with IPOs because the temperament and governance quality of new promoters are un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Contrarian investing works best when focusing on underperforming sectors, but requires rigorous debate and analysis to a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Every financial product must justify its inclusion by solving a specific need, not just because it is being sold or is p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you do not understand a financial product or investment, you should not invest in it, regardless of potential returns"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A balanced approach to money—neither shunning it nor being enslaved by it—enables responsible stewardship and personal g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset allocation should be approached like a balanced meal (thali), with each asset class serving a distinct purpose and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying failures yields more actionable insights than focusing solely on success stories, due to survivorship bias."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success depends more on discipline and emotional control than intelligence or technical skill."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A well-constructed, simple portfolio with a handful of positions is preferable to excessive complexity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Developing self-awareness and the ability to evaluate one's own skills is crucial for avoiding cognitive errors in inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Margin of safety is primarily derived from the quality and sustainability of the underlying business, not just from low "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise requires both a moat and sustained earnings growth; moats alone are insufficient for investor return"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with sustainable, promoter-controlled margins are preferred over those with margins dictated by market cycles"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should spend significant time contemplating and questioning which investment approaches fit their own competen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises focus on competing only in categories where they can establish clear market leadership and a strong r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attracting, developing, and retaining top talent through a meritocratic, learning-oriented, and open culture is a critic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that treat failure as a learning opportunity and actively encourage risk-taking and experimentation are mo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable businesses are built on transparent governance and a stakeholder mindset, where the interests of employees, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High-quality, lucrative investing is often boring and requires patience, much like test cricket, where consistency and d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "India has very few truly durable franchises with sustained high returns on capital and revenue growth, so investors must"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In low competitive intensity markets like India, well-run franchises can justify high valuations due to their ability to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using a granular, objective research framework for evaluating businesses—such as scoring succession planning and board c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating businesses on a spectrum from fragile to robust to antifragile reveals their structural strengths and weaknes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses where returns are driven by earnings and dividends, not by unpredictable changes in valuation mult"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term survival and resilience should take precedence over chasing near-term profitability or market share, even if i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The compounding of return on invested capital within a business, sustained over time, is the key driver of exponential v"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Writing is a tool for clarifying your own thinking, not just for communicating with others; the process itself reveals g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diverse, broad learning across disciplines yields better insights and more robust mental models than narrow specializati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favoring simple approaches and focusing on basic principles often outperforms complex strategies, which can distract fro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained happiness and financial well-being come when your expectations grow slower than your income or net worth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deliberately saying no to most opportunities and activities, focusing only on what excites or fits you, leads to a more "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors obsessively pursue topics that interest them to the end of the rabbit hole, preferring depth in a few"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A flexible investment approach blends Graham-style bargain hunting with holding high-quality compounders, adapting to ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining detachment from market hype and external validation by focusing on an internal scorecard helps investors avo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent hard work is more important than innate talent for building durable success, as effort sharpens abilities and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizational culture and leadership values are more effective than incentive structures in aligning interests and sust"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simplicity in financial products and communication should be prioritized, as complexity often introduces hidden risks an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should adopt index investing for its simplicity and cost efficiency, not as a binary alternative to active man"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize listening to your inner voice and intuition over following external advice or consensus, especially when maki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The inherent capital productivity of a business—its ability to generate high returns on invested capital—is the primary "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judge management quality and intentions by their long-term track record and financial 'footprints,' not by their narrati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Separate research from investment action; only act when intuition and conviction align with opportunity, not merely beca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing meditation cultivates equanimity, enabling investors to remain objective and grounded amid market noise and e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investments should resonate with one's true nature or 'dharma'; if a business doesn't align with your aptitude or temper"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Margin of safety is not just a financial buffer but a broader principle of resilience, applicable to business operations"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A disciplined decision-making process—target, plan, execute, review—combined with introspection and inversion (knowing w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Money should be viewed as a tool to achieve important life goals, not as an end in itself."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Saving and investing are essential practices to ensure future financial security and avoid wasteful spending."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The value of modern fiat money is determined by the strength and size of a country's economy, not by physical backing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Borrowing money is often not advisable, as it can compromise financial stability and future security."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Repeated success can breed hubris, leading investors to overestimate their abilities and ignore risks."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment quality should be assessed by the soundness of decisions, not just by favorable outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires balancing conviction in your thesis with humility about possible errors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using leverage can amplify hubris and risk; prudent investors remain wary of math that ignores alternate outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cultivating equanimity enables investors to maintain calm and composure during market volatility, avoiding emotional dec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept outcomes with peace after doing their best, rather than obsessing over results beyond their cont"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Detaching from praise, blame, success, and failure protects investors from emotional swings that can distort judgment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practicing focused attention amid chaos helps investors filter distractions and make deliberate, rational decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable success comes from embracing and learning from imperfections and setbacks, treating them as sources of strength "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judging quality requires focusing on intrinsic values and self-driven standards rather than external validation or socie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term fulfillment and peace are found by being present and finding meaning in daily, ordinary activities, not just i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resilience and sound judgment stem from accepting reality as it is, rather than resisting or ruminating over how things "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor bias inevitably seeps into valuation judgments, often through optimism about businesses we like."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most valuations, even carefully calculated ones, are wrong due to estimation errors, firm-specific uncertainty, and macr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only analyze businesses you can understand quickly; exclude everything outside your circle of competence to reduce error"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use the simplest valuation models with the fewest necessary inputs to minimize compounding errors and overfitting."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Despite rapid change, enduring investment principles remain relevant and should anchor decision-making."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term patience is essential for investors to benefit from market cycles and compounding."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently investing over time is more reliable than attempting to time market highs and lows."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regular, disciplined investing through cost averaging reduces risk and lowers average purchase cost across cycles."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fortunes are built by buying high-quality businesses at reasonable prices and holding them for the long term, resisting "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is the rarest but most rewarding trait for investors, as enduring ownership through volatility enables compound"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frequent selling to lock in small profits undermines the potential for extraordinary long-term returns from outstanding "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires the vision to identify great businesses, the courage to buy them, and the patience to hold"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is the rarest and most valuable trait for investors, enabling them to realize outsized returns by holding throu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be wary of survivorship bias and overconfidence, which can lead to unrealistic expectations and risky b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should only consider selling if the underlying business quality declines, not simply because the stock has app"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frugality and consistently saving a portion of income are the most reliable, controllable levers for achieving financial"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding expensive debt and leverage is essential to long-term survival and financial freedom, as negative compounding f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Letting investments compound uninterrupted over decades is the most powerful wealth-building force, and the main behavio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Defining 'enough'—the minimum financial resources required for independence—prevents endless accumulation, aligns spendi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must recognize and guard against deprival super reaction tendency, which can cause irrational decisions after "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The near-miss effect in auctions can lead investors to overbid and pay more than planned, driven by emotional reactions "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fear of missing out, triggered by rising prices, can push investors to buy at unjustified valuations, undermining discip"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong franchises can provoke intense customer backlash when core products are changed or withdrawn, revealing the depth"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Contrast bias can distort how investors evaluate businesses, making relative comparisons misleading and obscuring absolu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Gradual, low-contrast changes in industry or technology can erode a franchise's moat without management or investors not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Artificially worsening one year's financials to make subsequent years look better exploits contrast bias and can mislead"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Slow, incremental inflation can erode intrinsic value unnoticed, underscoring the need for vigilance in assessing real r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with products or services that resist the law of diminishing marginal utility—where each additional unit cons"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies with near-zero marginal costs for serving additional customers, such as software or network businesses, can sc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Platforms where each new user increases the value of the network for all participants defy typical diminishing utility, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adding more stocks to a portfolio reduces risk only up to a point, after which further diversification yields negligible"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises often reach a tipping point where accumulated advantages trigger nonlinear growth, analogous to criti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long periods of apparent stagnation may mask foundational progress; investors should recognize hidden growth before visi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that achieve critical mass via economies of scale can dramatically improve profitability as fixed costs are s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systems—including businesses—can exhibit nonlinear responses once a threshold is crossed, leading to sudden and outsized"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Generalizing from small samples leads to unreliable conclusions about business quality or durability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Always question the sample size behind performance statistics before accepting them as evidence of quality."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess fund managers and businesses based on long-term performance, ideally over a decade, to filter out statistical noi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be wary of compelling anecdotes or stories that distract from the statistical validity of business results."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The longer a company or product has survived, the higher the probability it will continue to endure, due to its proven r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long operational track record signals a business's ability to survive multiple cycles and competitors, indicating resi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Timelessness in design or business model suggests lasting value, as enduring ideas are less likely to be disrupted."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The Lindy Effect is a useful but non-binding rule of thumb for judging durability; exceptions exist, so it should inform"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Redundancy—maintaining extra resources or backups—serves as a practical margin of safety against unexpected failures in "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The inefficiency and cost of redundancy are justified by the protection it provides against catastrophic loss."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversifying across multiple quality stocks is a form of redundancy that limits downside risk, but excessive diversifica"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Observing redundancy in nature (e.g., multiple organs, offspring) reinforces its value as a robust design principle for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should recognize that frequent portfolio checking exploits variable reinforcement, leading to addictive and ir"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market volatility creates unpredictable rewards that reinforce compulsive investor actions, undermining rational decisio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid compulsive portfolio monitoring and only check prices after thorough business analysis."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding variable reinforcement helps investors resist addictive behaviors and maintain discipline in their investm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In investing, poor quality businesses tend to crowd out good ones in portfolios if not actively managed."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be ruthless in removing poor quality businesses from their portfolios to prevent compounding mistakes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound investment practices are often replaced by greed and envy-driven shortcuts during bull markets, leading to poor ou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investor realizes a stock purchase was a mistake, they should sell it immediately rather than delay."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of extreme performance—good or bad—are unlikely to persist, so investors should expect results to revert toward "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should seek to separate skill from luck by focusing on the underlying process rather than short-term outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating performance over a long period reduces the impact of randomness and provides a better proxy for managerial sk"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are run by management teams with a sound process and a long-term orientation, not those chasing short"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid making decisions based on unknowable or unimportant factors, as this simplifies the investment pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses with simple models that require fewer assumptions, as complexity increases risk and reduces clarity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrate on the few decisions or activities that drive the majority of results, rather than spreading attention acros"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Making fewer, higher-quality investment decisions leads to better outcomes than attempting to manage a large number of p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should recognize that interventions in complex systems often produce significant unintended consequences, whic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investment decisions require anticipating second-order effects and not just immediate outcomes, especially in "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Short-term forecasting in markets is unreliable due to the unpredictable and adaptive nature of complex systems."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Before acting, investors should invert the problem and consider the motives and information of the counterparty to avoid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid buying stocks on impulse by maintaining a researched watchlist, similar to resisting impulse purchases at supermar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Establish a watchlist with pre-calculated intrinsic values and margin of safety thresholds to only buy when price meets "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Always re-examine the fundamentals of a business before buying, even if it was previously researched and on your watchli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use systematic tools (like Google Sheets with live data) to maintain and update your watchlist, ensuring readiness and d"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Those who build enduring wealth accept that their quiet, modest lives will be misread by others, and refrain from perfor"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Enduring pain and exercising patience are the unavoidable price for significant investment returns; outsized gains often"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Effective investors declutter information overload by prioritizing and asking sharp, critical questions that reveal the "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Observing the groundedness and character of management—such as humility, respect for others, and authentic behavior—is a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus relentlessly on outcomes rather than personal excuses or narratives; only results matter in investing, not the eff"
+        }
+      ],
+      "written_slugs": [
+        "market-as-mirror-of-temperament",
+        "emotional-awareness-over-process-polishing",
+        "stupidity-as-betrayal-of-knowledge",
+        "self-honesty-as-foundation-for-investing",
+        "independence-over-wealth-performance",
+        "envy-as-financial-behavior-driver",
+        "surface-vs-substance-in-wealth",
+        "freedom-to-say-no-as-quality-test",
+        "focus-on-few-essential-questions",
+        "three-column-analysis-framework",
+        "honest-self-assessment-over-certainty",
+        "price-as-separate-and-critical-judgment",
+        "anchor-in-ordinary-life",
+        "protect-unscheduled-time",
+        "commit-to-fewer-options"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3264,
+        "after": 3280,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
