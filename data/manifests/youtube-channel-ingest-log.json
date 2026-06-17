@@ -4026,6 +4026,1857 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "Mohnish Pabrai",
+      "channel_slug": "mohnish-pabrai",
+      "author_slug": "mohnish-pabrai",
+      "tag": "yt-mohnish-pabrai-20260617T094129",
+      "at": "2026-06-17T09:41:29.513165+00:00",
+      "n_enumerated": 121,
+      "n_kept_after_filter": 121,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 121,
+        "from_cache": 0,
+        "apify_batch": 112,
+        "whisper_backlog": 9,
+        "errors": 0,
+        "apify_runs": 2
+      },
+      "n_transcribed": 112,
+      "n_candidates": 448,
+      "n_after_dedup": 446,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 431,
+      "n_quotes_stripped": 8,
+      "checker_drops": [
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven business models and adapting them is often more effective than pursuing original innovation, as demonstra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful entrepreneurs systematically minimize risk, often structuring ventures so downside approaches zero, contrary "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Iterative rapid prototyping and attentive listening to customers is essential, as founders are rarely smart enough to kn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relentless cost discipline creates a durable competitive advantage, since costs are always controllable and compound acr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses trading at a fraction of replacement cost, especially after restructuring, can offer capital-light returns ev"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Heavy portfolio concentration in a few outstanding businesses is a natural and acceptable result of successful investing"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When owning a truly great compounder, avoid selling unless the valuation becomes egregiously high, as the opportunity co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Opportunities often arise in industries or companies that are hated, unloved, or discarded, as these can be mispriced du"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The decision to hold a great business for the long term is more important than the decision to buy it, as outlier return"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selling a high-quality business solely because it appears overvalued is often a mistake, since future value creation is "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leverage is the single greatest reason for investment failure; avoiding debt preserves optionality and reduces existenti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important aspect of circle of competence is not its breadth but staying in its epicenter, focusing only on what"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When you own an exceptional business, you should not sell it just because it reaches or exceeds your estimate of intrins"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring moats are rare and usually emerge unintentionally; most businesses do not start with a moat, and investors shou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most investment opportunities should be quickly placed in the 'too hard pile' if they fall outside your circle of compet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most powerful driver of wealth is a long runway for compounding; starting early and holding for decades is more impo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a broad latticework of mental models gives investors an unfair advantage, especially when multiple models reinf"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the top holdings of admired investors narrows the universe to a manageable set, but only pursue those within you"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not sell great businesses with exceptional management merely because they appear fully priced; their future value is "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mistakes and value traps are inevitable; the key is to recognize and hold onto winners, as they will outweigh the losses"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most compelling investments are those that appear anomalous—where the numbers are so attractive they seem 'too good "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment thesis cannot be explained simply or requires complex modeling (e.g., Excel), it is an automatic pass; "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Opportunities often arise when a business exhibits high uncertainty but low risk; Wall Street confuses the two, creating"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Most investment ideas should be discarded into the 'too hard pile'—if you cannot confidently understand or handicap a si"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failures are more instructive than successes; investors should cherish and study their failures to improve decision-maki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a business’s future cash flows cannot be estimated with high conviction, it belongs in the 'too hard pile' and should"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The single most important skill for an investor is patience—being willing to hold quality businesses for long periods, e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a glaring bargain with a large value gap appears, investors should act decisively and in size, as such opportunitie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven models and ideas from successful investors and operators is a fundamental, repeatable approach to identif"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Once a business is identified as a true compounder with durable economics and management, the optimal strategy is to hol"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme portfolio concentration is a natural outcome of successful investing, as the best businesses inevitably grow to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with durable economics that consistently buy back shares at reasonable prices can turbocharge long-term owner"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investments where future cash flows are highly predictable and certain, as uncertainty in cash flows increase"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Value and growth investing are fundamentally the same; all intelligent investing discounts future cash flows and compare"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only within your circle of competence and avoid areas where you lack deep understanding, even if they are popular"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Smaller investors can exploit inefficiencies in overlooked market niches that are inaccessible to large funds, creating "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Industries with long gestation periods for new supply (e.g., office towers, shipping, mining) experience pronounced boom"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses at the bottom of the cost curve with strong product quality and conservative capital structures are more resi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience and comfort with uncertainty are essential investor traits, as high uncertainty combined with low risk "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Running a concentrated portfolio focused on highest conviction ideas, rather than diversifying for its own sake, optimiz"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience and simplicity in investment theses are essential; conviction comes from clear, simple reasoning that c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only invest in businesses where you can confidently estimate future cash flows or where the discount to liquidation valu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When a truly exceptional opportunity arises—such as a business trading at a fraction of liquidation value—concentrate he"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguishing between 'value' and 'growth' investing is misleading; all intelligent investing is value investing, defin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pabrai applies inversion to focus only on opportunities where input-output feedback loops are clear and measurable, avoi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "He seeks models with high social return on invested capital, rigorously comparing input costs to tangible, transformativ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pabrai advocates staying narrowly focused and saying no to most opportunities, believing that spreading resources thinly"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "He treats charitable ventures like businesses, systematically using feedback to adapt, improve, and scale only what work"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses with win-win models that benefit customers, employees, vendors, and shareholders, as these are rare and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply inversion by actively seeking reasons to reject an investment, focusing on what could be wrong with the business m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in businesses with win-lose or predatory models, even if they are highly profitable, as these can create"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Practice extreme selectivity by saying no to almost all opportunities, only considering investments that withstand rigor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Beginning to invest and learn about business at a young age creates a compounding advantage that is nearly impossible fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only buy stocks in businesses whose products and services you use and understand; avoid investments you cannot explain."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To improve as an investor, analyze in detail how a company makes money and what its true costs and profits are."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Developing knowledge in many fields and disciplines enhances investment judgment by providing a broader understanding of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations—business or philanthropic—require clear, objective feedback loops to enable continuous improvement"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term business sustainability depends on embedding core principles that benefit the broader ecosystem, not just maxi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations led by entrepreneurial owners tend to allocate capital more effectively and maintain mission focus, while "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrating resources on a small number of well-defined causes or programs increases the likelihood of outsized impact"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Entrepreneurs can de-risk startups by keeping their day job while building the business on the side, reducing pressure a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid the common pitfall of quitting your job to chase venture capital; instead, prioritize financial stability and orga"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor hiring people without sector-specific nonprofit experience to avoid entrenched, counterproductive thinking and ena"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Nonprofits should be run with the same capital allocation rigor as for-profit businesses, focusing on maximizing social "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core lens is to ask: 'If I buy the whole business at today's market cap, how long will it take to get my money back fr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing is about waiting patiently for rare, obvious opportunities and saying 'no' to nearly everything else—errors of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The three variables that drive wealth creation are starting capital, rate of return, and length of runway—starting early"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you own a true compounding machine, the optimal strategy is to hold it for as long as possible—even through periods o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Look for offering gaps and anomalies—situations where the market misprices businesses due to overlooked spreads or ineff"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize research in hated and unloved sectors, as these often contain mispriced assets thrown out with broader pessim"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Construct checklists based on past investment mistakes—both your own and those of great investors—to systematically avoi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrate on understanding individual businesses and management rather than macro trends, as macro overlays usually ad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When faced with hard-to-measure outcomes, invert the problem: select only causes where outcome measurement is straightfo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply the capital allocator's lens to philanthropy by comparing input-to-output ratios and prioritizing initiatives with"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify and leverage systemic inefficiencies or unintended government subsidies to amplify the impact of philanthropic "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As philanthropic efforts scale, the return on invested capital may decline, but the absolute societal impact can still i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises should be judged not only by standard intrinsic value calculations but also by an 'owner intrinsic va"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to identify and invest in great businesses is limited by the slow expansion of one's circle of competence, r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong focus on minimizing downside risk and loss aversion is essential; investors should prioritize avoiding permanen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The hallmark of a durable franchise is consistently high returns on equity achieved without the use of leverage, as debt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Having direct entrepreneurial experience provides a superior lens for evaluating businesses, as it builds intuition for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Both great entrepreneurs and value investors focus obsessively on minimizing downside risk, seeking low-risk, high-retur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that can consistently raise prices above inflation without losing volume demonstrates a powerful moat, often "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Being the lowest-cost producer in an industry provides a durable competitive advantage, enabling survival and success ev"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a regularly updated intrinsic value estimate acts as a guiding beacon, helping investors stay rational durin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting the mindset of a long-term owner—viewing investments as private businesses to be held indefinitely—enables bett"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Direct engagement with a business—such as visiting plants or meeting operators—yields deeper understanding and reduces t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Playing the long game with integrity, reliability, and trustworthiness compounds advantages over decades, even though th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Deep, hands-on experience with a business or industry is often required to expand one's circle of competence and recogni"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing success depends on patiently waiting for rare 'aha moments' where you have a clear edge, and then acting with "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Start investment analysis at the business level, ignoring macroeconomic or political noise, and seek businesses whose co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically investigate anomalies or things that 'don’t make sense,' as drilling down on these can reveal overlooked "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relentlessly pursuing and deeply understanding simple, powerful ideas can create enduring competitive advantages."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically cloning proven strategies and behaviors, rather than insisting on originality, gives investors and busine"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rapidly eliminating investment ideas for at least one solid reason reduces noise and risk, allowing focus on the best op"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a broad latticework of mental models and knowing how to combine them enables superior decision-making and patte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To achieve outsized investment returns, one must develop a differentiated view from the market, as consensus views are a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Efficiently allocate research time by quickly discarding most ideas—using harsh grading and staged time commitments—to f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Depth of understanding in a narrow set of businesses is preferable to shallow breadth, especially when starting out; beg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained investment success depends on being a continuous learning machine, adapting mental models and updating views a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's ability to quickly and decisively cut costs and operate lean, especially at scale, is a key indicator of fra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with high recurring revenues and strong execution discipline warrant premium multiples due to greater earning"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek out situations where the price-value delta is large and explainable by temporary or irrational factors, as these an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in sectors where dominant players with exceptional execution (e.g., Tesla or BYD in autos) make it struc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on finding a few great long-term compounders (potential hundred baggers) can compensate for a high error rate e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess management quality by studying their long-term track record and unscripted communications, not just current messa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reduce the overwhelming universe of possible investments by shamelessly cloning the best ideas of proven investors, then"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hold onto great businesses even when they appear overvalued, unless valuations become egregious, because intrinsic value"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematically searching through discarded or ignored opportunities can reveal overlooked value, much like Buffett's chi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using low-cost, local debt to finance investments in high-yielding assets amplifies returns and reduces risk."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investments in companies with decades-long operating histories, as their durability signals strong underlying"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrate on a few high-impact ideas that can meaningfully move portfolio results, rather than diluting focus across m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply a harsh filter to people and promoters: only include those who clearly impress you, as the cost of including a bad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "During market downturns, maintain composure by focusing on the intrinsic value of holdings rather than quoted market pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding leverage is crucial for resilience; it allows you to survive severe drawdowns without existential risk."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strive for alignment between your inner self and external actions, as greater alignment leads to higher effectiveness an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In distressed or unusually cheap markets, prioritize highest-quality businesses and management regardless of price, sinc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When holding a great business, avoid selling solely due to perceived overvaluation; give it 'a lot of rope' because most"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply Munger-style inversion to stress-test optimistic growth assumptions by comparing them to realistic benchmarks and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reduce the overwhelming global investment universe by focusing on the top holdings of admired investors, then filter fur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is better to focus deeply within a narrow circle of competence than to superficially expand into many areas; depth tr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess management by examining their historical actions and delivery versus promises, not by relying on their stated int"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even with a concentrated portfolio, mistakes and zeros are inevitable, but the asymmetry of returns means a few big winn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decision-making is most effective when entrusted to a single independent thinker rather than a consensus-driv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only act when market pricing or valuation is so extreme—either irrationally high or low—that it constitutes an obvious a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The first question when evaluating any business is whether it is within your circle of competence; ignore everything els"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly scan for anomalies using tools like Value Line screens and 13F filings, then investigate outliers for potentia"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Say no to nearly everything; only say yes after thorough work confirms a rare, obvious opportunity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven business models or investment approaches is a powerful mental model, but only works if pursued with fanat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding leverage increases a company's resilience during tough times, enabling it to play offense rather than defense."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrated portfolios focused on deeply understood businesses reduce risk compared to over-diversification into less f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True wealth creation comes from holding great businesses well beyond their perceived intrinsic value, as intrinsic value"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most impactful investments come from rare anomalies—extreme mispricings or overlooked situations—rather than from av"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek situations where risk is low but uncertainty is high, as markets often conflate the two and misprice assets accordi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor investment theses that can be distilled into a few simple sentences and avoid overreliance on complex Excel models"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain patience and readiness, as great opportunities appear unpredictably and require both vigilance and the willingn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important rule is to never interrupt compounding unnecessarily, as the power of exponential growth is only real"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only invest when you can explain the investment thesis in four sentences to a nine-year-old; if the thesis no longer hol"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on rare, high-conviction opportunities where the risk is low and the upside is obvious, even if most investments a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Minimize frictional costs, such as fees and taxes, because even small percentage differences compound to massive deltas "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding over long periods at even moderate rates produces extraordinary results, often underestimated due to our lin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The outcome of compounding depends on three variables: rate of return, length of time, and starting capital, all of whic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors often misjudge the power of compounding because they default to linear rather than exponential thinking."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The Rule of 72 is a practical tool to estimate how quickly an investment will double at a given rate of return."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt a founder mindset when evaluating whether to sell a compounder, tolerating moderate overvaluation because the down"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Give benefit of the doubt to gifted management teams in compounders, since unknown future bets and initiatives can mater"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain flexibility by using a 'Swiss army knife' approach—employing multiple investing strategies (compounders, net-ne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identify potential compounders by listing brands you personally use and probing why you choose them, leveraging firsthan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investment results often stem from a small number of high-impact decisions, not frequent activity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The key is not just buying great businesses, but holding them for extended periods to realize compounding benefits."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Compounding depends on starting capital, annualized return, and the length of the investment runway."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing quality investments over numerous mediocre ones leads to superior long-term outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize opportunities where the upside is large and the downside is minimal, ensuring that losses are survivable and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Always analyze and protect the downside before considering the upside in any investment or business decision."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Actively clone proven successful models and strategies, as most people irrationally avoid copying even when it is clearl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment requires complex modeling or Excel to justify, pass on it; the best opportunities should be obvious and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional long-term results come from making a few great decisions and then fiercely protecting and holding onto those"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The discipline to hold onto outstanding investments for long periods, resisting the urge to sell, is critical to capturi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrating capital in a small number of high-conviction ideas can drive outsized returns, even if the rest of the por"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The power of compounding is unlocked by optimizing three variables: initial capital, annualized rate of return, and the "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should adopt the mindset of a founder or long-term owner, holding high-quality businesses through volatility u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investment results often come from a small minority of holdings, so patience and the willingness to hold thr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When investing in challenging macro environments, focus on businesses whose economics are insulated from local currency "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In less familiar or higher-risk markets, only invest when you have trusted, deeply knowledgeable local partners who unde"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme concentration in a few best ideas, rather than broad diversification, can yield superior results in both investi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven models from successful investors or organizations is a rational shortcut to avoid reinventing the wheel a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven stock markets create exaggerated volatility, which value investors can exploit by buying at the lower end"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly reassessing intrinsic value and updating sell targets based on business developments helps maintain discipline"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining rationality is central to successful investing, and one must guard against emotional attachment to investmen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "You are not entitled to an opinion on an investment or issue unless you can state the arguments for the opposing side as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When you own a truly great business, you should almost never sell, except at extreme and egregious overvaluation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The law of large numbers makes it difficult for very large businesses to compound at high rates, so smaller companies ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the best ideas of proven investors within your circle of competence is a repeatable, underutilized path to super"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven public markets create frequent price distortions, enabling patient investors to buy quality businesses we"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize analyzing how an investment can lose money over how much it can make, using checklists and a focus on downsid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Concentrating on a few understandable opportunities and keeping the process simple is more effective than pursuing compl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Correctly forecasting a powerful macro trend does not guarantee investment success if the industry lacks durable competi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No matter how world-class or transformative a business is, paying an excessive price can lead to poor investment outcome"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment is too complex or uncertain to understand, it is best to avoid it and focus only on clear, 'no-brainer'"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The critical aspect of investing is not the size of your circle of competence, but knowing its boundaries and staying wi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When analyzing a business, distill the large data set down to the three or four key factors that drive most of the outco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment frameworks should be tailored to fit the investor's temperament, comfort level, and style, rather than forcin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on the micro—core business fundamentals—rather than attempting to predict macroeconomic or geopolitical outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Accept that predicting future business trajectories is inherently prone to a high error rate, and build this awareness i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should ignore macroeconomic noise and focus on understanding individual businesses within their circle of comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience is the most important skill for investors seeking long-term compounders, as wealth accrues to those who"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in investing does not require a large circle of competence, but demands strict adherence to staying within what "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding leverage is essential in auction-driven markets, as volatility and large drawdowns can be lethal to leveraged i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek out anomalies—situations where something about a business or its valuation does not make sense to the market, as th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judge management and businesses by their actual historical record, not by their projections or what they say they will d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest within your circle of competence and be willing to adapt your style as market conditions and your knowledge evolv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be extremely patient and selective, filtering through many opportunities to find the rare few that meet your high standa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Having direct experience running a business gives investors a significant edge in understanding the real drivers and mes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A flexible approach that combines deep value and compounder frameworks—adapting to market conditions and business qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven markets routinely overshoot and undershoot intrinsic value, so investors must tolerate price volatility a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid painting entire countries or markets with a broad brush; even in chaotic or risky environments, careful analysis c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional outcomes in investing come from identifying a few extraordinary businesses, buying them at reasonable valuat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continuous refinement of mental models and lifelong learning enhances pattern recognition, enabling faster and broader i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True owner alignment is achieved when management invests their own after-tax earnings into company stock, rather than re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Given the high error rate inherent in investing, separating signal from noise is crucial; when new data indicates a thes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior long-term results come from holding onto great businesses ('flowers') and not selling them prematurely, while a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept a high error rate and focus on ensuring that a few big winners are not sold, as a small number o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not pay excessive prices for great businesses; even the best companies can disappoint if bought at egregious valuatio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Err on the side of patience when evaluating whether to sell a concentrated position, as business cyclicality and noise c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best way to approach investing is to seek out anomalies—situations where the market price makes no sense compared to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be extremely reluctant to sell; only consider selling when a business is egregiously overvalued or its competitive posit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven markets like stocks are uniquely prone to irrational pricing, creating opportunities not present in other"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only act when you find investment opportunities that are truly astonishing in their disconnect between price and value; "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is the most important skill for investors, enabling long-term compounding from great businesses even if many ot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are identified by high returns on equity, long runways for reinvestment, and management with high int"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Macro factors like interest rates and central bank actions are noise; focus should be on finding businesses with clear g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judge management quality by their historical decisions and outcomes, not by their projections or statements about the fu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional long-term results come from concentrating on a few truly great businesses at the core of the portfolio and h"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A hallmark of a great business is durability, but investors must recognize that even the best franchises face constant t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must distinguish between normal business cyclicality and true secular decline, being patient through noise but"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best investments are anomalies that make no sense to the market, where valuation is so obviously compelling that com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the structural and operational principles of Buffett and Munger—such as extreme concentration, minimal fees, and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The default stance is to look for reasons to quickly disqualify an investment, focusing first on circle of competence an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience—resisting the urge to act frequently and allowing investments to compound over long periods—is the most"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven markets like equities produce far greater price volatility than negotiated transactions for productive as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should rationally weigh all relevant factors—including country risk, management quality, and business economic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you are a fractional owner of a truly great business, you should hold it for the long term and resist selling even wh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business with high reinvestment rates and creative, competent leadership is likely to compound value over decades, mak"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Very large market caps introduce uncertainty about long-term durability; it is often preferable to seek smaller, high-qu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on analyzing individual businesses rather than attempting to predict macroeconomic variables, as business-specific"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Public equity markets, being auction-driven, often produce irrational pricing that can be exploited by disciplined inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are characterized by their ability to withstand significant shocks, such as losing months of revenue,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No matter how great a business is, its valuation must be anchored to realistic future cash flows, avoiding heroic assump"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable competitive advantages are rare exceptions in capitalism, as most successful businesses attract competitors who "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term investment horizon is a significant edge, since most market participants focus on short-term results, underv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strictly staying within one's circle of competence is essential; passing on businesses outside it—even if they later suc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Overlaying multiple relevant mental models when analyzing a business increases accuracy and conviction, especially when "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopt the mindset of a business owner or founder, holding great businesses for the long term as long as their moat is wi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus exclusively on understanding the specific businesses you own and their long-term prospects, ignoring macroeconomic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid short selling due to its unfavorable risk-reward asymmetry, where losses can be unlimited and gains are capped, ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not attempt to optimize both investment returns and social impact simultaneously; focus on maximizing investment retu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment managers should avoid management fees and align compensation with performance to prevent asset gathering and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A concentrated portfolio managed by a single investor is preferable to large teams, as focus and deep understanding matt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying assets at a significant discount to intrinsic value lowers downside risk and increases upside, creating a 'free l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in growing businesses—even at a modest premium—outperforms buying undervalued but stagnant assets over time."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only allocate incremental capital to business expansion if projected returns exceed 15-20%—otherwise, consider alternati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversify by making small, experimental investments outside your core business to discover new high-return engines, acce"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Passive ownership in high-quality businesses with durable moats and capable management can be superior to direct control"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek investments and entrepreneurial bets where the downside is limited but the upside is multiples, focusing on 'heads "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marketing operates by core rules as exact as physics; ignoring them leads to predictable failure."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business must offer a compelling, truthful value proposition; anything less will fail to gain enduring market share."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven ideas and best practices from others is a powerful, underutilized path to durable advantage, as most comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Early and attentive listening to customer feedback is essential; most successful businesses pivot from their original id"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Constructing a checklist by systematically studying and categorizing the reasons for failed investments by great investo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be guided by changes in business fundamentals rather than fluctuations in stock prices, whic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating the durability of a business's moat requires humility about forecasting, so demand a large margin of safety t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than applying blanket ESG exclusions, analyze company-specific actions and context to understand the true impact "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining the mental models of cloning proven approaches and seeking asymmetric bets—where downside is limited and upsid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven public markets, due to their volatility and emotional participants, offer unique opportunities for mispri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "One should not force the expansion of their circle of competence; it will grow naturally with experience and reading, bu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When owning a truly great business, investors should resist the urge to trim winners and instead let concentrated positi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The interplay of compounding rate, runway length, and starting capital determines long-term wealth creation; maximizing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in businesses you deeply understand, and ignore everything outside your circle of competence, no matter how "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Auction-driven stock markets regularly misprice businesses, creating wide disparities between price and value that patie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience—waiting for rare, obvious anomalies and holding through volatility—is the primary edge for long-term ou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises often emerge in industries where a small number of rational players avoid destructive competition, cr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should focus on the long-term destination of a business rather than short-term earnings or quarterl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment requires complex Excel models to justify its merits, it is likely not a good investment; the math shoul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The microeconomic factors and quality of a business are more important than prevailing macroeconomic conditions when jud"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Aggressive share buybacks only create value if the underlying business is stable or growing; buybacks in a declining bus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Management should prioritize internal reinvestment at high returns, then buybacks if shares are undervalued, and only pa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The compounding effect of buybacks becomes extraordinary after retiring more than 80% of shares, but this requires decad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional long-term results require a CEO who is both a great operator and a gifted capital allocator, especially in k"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only analyze businesses within your circle of competence; ignore those outside, as you lack the necessary insight to jud"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use practical hacks to estimate intrinsic value, such as liquidation value or conservative thresholds, rather than relyi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise is evidenced by consistently high returns on equity with little leverage, confirmed both qualitative"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize management’s historical track record over their forecasts or optimism, as past actions are more reliable than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you are unsure whether something is within your circle of competence, it is not; only invest in what you deeply under"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When evaluating a business, actively look for reasons to stop researching and pass early, rather than reasons to continu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Start research by reading curated write-ups from trusted investors to quickly gain a condensed understanding before deep"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Read decades of shareholder letters to assess management's candor, business resilience, and how stated plans matched act"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises often feature maverick or fanatical leaders whose unconventional approaches create enduring competiti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A repeatable screen for long-term compounders is to seek businesses with sustainable models that aggressively repurchase"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The bar for selling great businesses should be extremely high; unless there is clear evidence of permanent secular decli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If a business’s value case cannot be made in your head and explained simply, without complex models or spreadsheets, it "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you own a truly great business with a long runway and improving economics, you should continue holding even when it a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most durable investment returns come from owning businesses with enduring moats and structural advantages, rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Ignore macroeconomic headlines and focus on business-specific factors that truly affect the long-term value and competit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Look for opportunities in markets or businesses that are temporarily hated or distressed, especially where structural ad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Innate temperament, such as a bias toward inactivity and aversion to trading, is more important than learned tactics for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business as if you were its operator—focusing on the two or three key variables that drive outcomes—yields "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Macro events are unpredictable and largely irrelevant to the long-term prospects of high-quality businesses; focus shoul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional value can be found in markets or situations where macro instability or local investor behavior causes severe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable businesses often begin by exploiting offering gaps—market inefficiencies or unmet needs—through nimble arbitrage"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Entrepreneurs should listen closely to customer feedback and be willing to pivot their business model based on real-worl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning successful business models is a powerful edge, as most people avoid copying due to ego, even when proven framewo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term business success depends on trust and transparency; eliminating even small lies builds enduring relationships "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To identify potential multibaggers, focus on businesses with (1) high returns on invested capital without heavy debt, (2"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In the pursuit of multibaggers, continue holding even if a business becomes overvalued, selling only if it becomes egreg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Ignore macroeconomic factors and focus on understanding the core business economics and runway, as great businesses can "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Build conviction by reducing the investment thesis to its simple, essential drivers—such that you can explain it to a ch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize understanding the microeconomics and key drivers of individual businesses over attempting to predict macroeco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses with long runways for growth and strong staying power, as these are more likely to deliver multi-decade"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results depend more on temperament and patience than on high intelligence; the ability to hold for t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use the portfolios and actions of proven investors as a filter and shortcut to identify potential investments, rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The core investing approach is to structure investments so the downside is limited and the upside is asymmetrically larg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on businesses with enduring and durable moats, as most companies will not survive or thrive for decades without th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Quickly discard businesses outside your circle of competence to concentrate research on those you truly understand."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A willingness to hold exceptional businesses for long periods and resist excessive activity is crucial for compounding r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For exceptional businesses with long growth runways and improving economics, it can be rational to hold even above calcu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should focus on the microeconomics and specifics of the business rather than trying to predict macr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematic use of checklists, especially based on past investment errors by oneself and others, helps surface overlooked"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the best ideas and frameworks from proven investors and operators is a rational shortcut to success, rather than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The first and most important filter for any investment is whether the business is within your circle of competence; if y"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the highest-conviction ideas of great investors is an efficient way to narrow the investment universe and improv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A large margin of safety in the purchase price can render macroeconomic risks, such as inflation, relatively inconsequen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with a proven ability to successfully spawn or acquire new ventures can transcend the typical lifecycle of co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Captive finance arms within industrial companies can be exceptional businesses due to their unique asset expertise, bran"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment research should focus on identifying anomalies—situations where market pricing makes no sense—rather than sta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets often conflate risk with uncertainty, but high uncertainty combined with low risk can yield outsized returns if "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A fundamentally strong business with a weak balance sheet can present a compelling opportunity if there are clear, actio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Stay well within the epicenter of your circle of competence, not even approaching the edges, and focus on businesses you"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Wait for investments where the value is so obvious that it feels like being hit with a two-by-four—absolute no-brainers "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prefer businesses that generate high returns on equity without leverage, as leverage reduces the probability of long-ter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use a detailed pre-investment checklist as a circuit breaker to counteract bias and ensure all major risks and failure p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you have to ask yourself whether a business is within your circle of competence, it is not."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Micro-level business specifics outweigh macro factors like geography or currency when judging long-term investment outco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Discounted cash flow based on owner’s earnings is the only valid method to value any business, though estimating future "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses where pricing is set by the dumbest competitor (e.g., insurance, airlines) are structurally unattractive, whi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that is the lowest-cost provider in its market can achieve a durable competitive advantage, as seen in indust"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying businesses with monopoly-like economics is straightforward, but finding them at prices that do not reflect t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Because some investments can deliver highly asymmetric returns, a high error rate is tolerable as long as the winners ar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the ideas of respected investors is a powerful way to narrow the research universe, but independent analysis is "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises with monopoly-like advantages rarely disclose their true sources of competitive advantage, often down"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The presence of a sustainable moat is more reliably detected in superior financial results than in management's public s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional capital allocation—deploying cash into high-return internal or external opportunities—is a key driver of end"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Identifying a company's true moat often requires extensive research, triangulation from external sources, and inference,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying solely on mechanical filters is inadequate because real-world businesses are messy and require deeper qualitativ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The highest quality businesses possess an internal engine that can repeatedly redeploy capital into high-return ventures"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Finding statistically cheap stocks is just the start; investors must then analyze whether the business is understandable"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that can thrive even with mediocre management likely possesses a strong, durable moat."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Hands-on experience operating a business provides unique, irreplaceable insights into what drives real-world business su"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating management should focus on their long-term track record and actions, not their charisma or salesmanship, as p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The key diligence questions for long-term investments are: what does the business look like in 10–30 years, is it gettin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If you truly understand a business, concentrated portfolios (as few as 4–10 carefully selected positions) are superior t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that share the benefits of scale with customers, rather than keeping all the profits, can create powerful, du"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should approach ownership as if they are the business promoter, holding as long as the business is improving a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Great capital allocation is a non-negotiable filter—no matter how cheap a business appears, poor capital allocation disq"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "You only need to be right a few times in your investing lifetime; extreme patience and waiting for no-brainer opportunit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The core principles of value investing, as articulated by Buffett, are akin to the laws of physics—universal and not sub"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A primary focus should be on ensuring the downside is solidly protected, as the upside will often take care of itself if"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful entrepreneurs are not risk-takers but instead do everything possible to minimize risk, and this mindset shoul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Margin of safety can derive from business quality—such as brand, culture, and ecosystem advantages—not just hard asset v"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The first and most important filter for any investment is whether it falls squarely within your circle of competence; if"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investments in businesses that are 'cinches'—where the odds of the franchise being destroyed are infinitesima"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek businesses so robust that management can metaphorically 'run them with their feet on the desk,' indicating operatio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess the long-term 'destination' of a business—what it could look like in 10 or 20 years—to judge whether its moat and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate businesses as if you are the founder or owner, stretching time horizons and focusing on long-term compounding r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable competitive advantage will manifest in long-term financial results, such as sustained revenue growth and robus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Limit investment consideration to businesses you deeply understand, as this enables accurate valuation and conviction."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses with significant leverage, as excessive debt is a leading cause of permanent capital loss."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with 'spawner DNA'—a persistent, proven ability to launch and scale new ventures—are uniquely positioned for "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A portfolio composed exclusively of 'apex spawners'—companies adept at multiple types of spawning and capital allocation"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Spawning DNA is most reliably persistent in founder-led companies, and transitions to professional management require ca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Authentic spawners demonstrate discipline by making small, incremental bets on new ventures, avoiding large, risky commi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not sell a great compounder merely because it appears optically overvalued; only sell when it becomes egregiously ove"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses with growing intrinsic value (growing pies), rather than focusing solely on buying discounted doll"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in businesses where you have a clear understanding and local knowledge, especially when venturing outside yo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Disregard most sell-side research, as it is short-term focused and rarely captures the true long-term value drivers of a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize businesses with very long runways and stability at reasonable prices over simply buying assets at a discount "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses with significant leverage, as excessive debt is the most common reason investments fail."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only consider investments within your circle of competence, and freely discard entire industries you do not understand w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor businesses with recurring revenue streams, as these provide resilience and a strong moat compared to transactional"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When evaluating an investment, first ask how you could lose money, not how you could make money."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leverage is the primary reason value investments fail; avoid leveraged businesses and financial institutions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even the best businesses can be poor investments if bought at excessive valuations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience and emotional calm are critical to long-term investment success; most gains come from waiting, not frequent act"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize identifying what can go wrong in an investment before considering the upside."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A high-quality business is not necessarily a good investment if its price already reflects all future growth."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The length of the compounding runway can offset the need for high annual returns; starting early is more important than "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For most investors, consistent long-term indexing with patience outperforms attempts to pick individual stocks."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven investment approaches and business models is a powerful mental model, allowing investors to benefit from "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with recurring revenue streams are inherently more attractive due to their predictability and customer sticki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses where the cost structure is highly uncertain or unknowable at the time of sale, as this introduces risk"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apply a harsh grading filter to business partners and counterparties, only engaging with those who demonstrate exception"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investments where the downside is well-protected, so that even if the upside is uncertain, losses are minimiz"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Staying strictly within your circle of competence and exercising patience is more important than having a broad or sophi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is extremely difficult to reliably identify businesses that will compound for decades, as capitalism’s competitive fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Learn from investment mistakes but avoid overanalyzing them to the point that it impedes future decision-making or creat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invert the search for investments by seeking the flimsiest reason to reject a stock as quickly as possible, rather than "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rely solely on your own research and judgment, avoiding teams, consultants, or expert networks, as independent thinking "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek investments where the value is so obvious and the margin of safety so large that complex models or discounted cash "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Use cloning of top investors' ideas as a starting point for research, but always independently verify the thesis and int"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A great business is not always a great investment if the price is too high; the distinction between business quality and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most attractive opportunities are often in businesses with hidden moats or misunderstood special situations, where t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional capital allocation by management can itself constitute a moat, especially when reinvestment returns are high"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning the proven methods and behaviors of successful investors and operators is a repeatable path to superior outcomes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in businesses you deeply understand and actively avoid areas where you repeatedly make mistakes, even if the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience—waiting for rare, high-quality opportunities and acting infrequently—creates a durable edge in investin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cloning proven methods and structures from successful investors is a powerful, underutilized source of edge, as most peo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A fee structure that aligns the manager’s incentives with investors, such as the Buffett partnership model, is fair and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managers should invest their own capital alongside their investors, sharing both gains and losses, to ensure genuine ali"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The investment environment has become more efficient and competitive, making it harder to achieve outsized returns using"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid paying managers for simply holding assets; compensation should be tied to performance, not asset "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment management is best pursued individually because each person's circle of competence is unique, making team-bas"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek out 'hidden PE of one' stocks—businesses that may not screen as cheap today but will deliver outsized returns based"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If an investment requires complex modeling or Excel to understand its value, pass on it; the math should be simple enoug"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Ignore macroeconomic noise and focus singularly on the business itself, as predicting broader economic trends is far mor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional long-term results often come from identifying simple, powerful ideas and pursuing them with intense focus an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The three key variables for wealth creation are starting capital, rate of compounding, and length of runway; maximizing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sticking strictly to one's circle of competence and exercising patience is essential; it's better to pass on opportuniti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid businesses that require leverage to generate returns; the best businesses generate ample cash without debt."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable wealth is built not by complex innovation but by obsessive, lifelong focus on simple compounding."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The compounding engine depends on three variables: starting capital, rate of compounding, and length of runway; maximizi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key competitive advantage in investing is purposeful inactivity; less portfolio activity generally leads to better res"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring an investment operation with zero management fees and no analyst team creates a moat competitors cannot cros"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior long-term investment results come from making a few, large, infrequent bets when the odds are overwhelmingly in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only pursue investments where the gap between price and intrinsic value is so large (e.g., 5x or 10x) that the opportuni"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Efficiently filter opportunities by quickly discarding anything outside your circle of competence or that cannot be unde"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is essential; most of the time you should do nothing, but when a clear opportunity arises, act decisively and w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with extremely wide and deep moats can survive and thrive even when run by incompetent management, making the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Some great franchises require both strong moats and competent management to realize their full potential; without skille"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets often confuse risk with uncertainty, undervaluing situations where risk is low but future outcomes are unclear, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and holding onto rare, truly great businesses for decades is often more rewarding than selling after a quick"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with deep moats, long runways, high ROE, and that can be run by an idiot are the most durable and should be h"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extreme patience is the most important skill for investors, as outsized returns often require waiting through years of i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing should be opportunistic, focusing on remarkable assets within one's circle of competence and waiting for attra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset bubbles are a recurring feature of markets, driven by cycles of investor psychology, and can be anticipated by stu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Correctly predicting industry growth or disruption does not guarantee investment success if entry valuations are excessi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid richly valued, popular stocks and instead focus on undervalued opportunities with a significant m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying inversion and maintaining independent thinking—especially by seeking reasons to reject investments—are critical"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Relentlessly pursuing extreme honesty and trustworthiness with customers, employees, and partners builds a compounding m"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Cloning proven ideas and models from others, rather than seeking novelty, provides a durable edge because most people ar"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Distilling investment theses and business models to their simplest essence is a sign of superior understanding and leads"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A truly optimized portfolio should be highly concentrated in one or two exceptional businesses with great managers, rath"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Making many small, low-downside bets is rational because the rare successes can be so asymmetric that they compensate fo"
+        }
+      ],
+      "written_slugs": [
+        "micro-trumps-macro",
+        "let-compounders-run",
+        "asymmetry-of-winners",
+        "business-fitness-over-size",
+        "take-simple-idea-seriously",
+        "concentrate-on-few-great-businesses",
+        "circle-of-competence-epicenter",
+        "low-risk-high-uncertainty-bets",
+        "take-simple-idea-seriously-8",
+        "20-punch-card-extreme-selectivity",
+        "do-not-cut-flowers-water-weeds",
+        "low-risk-high-uncertainty-arbitrage",
+        "take-simple-ideas-seriously",
+        "cascading-mental-models-lollapalooza",
+        "heads-i-win-tails-i-dont-lose-much"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3237,
+        "after": 3253,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
