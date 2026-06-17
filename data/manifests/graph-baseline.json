@@ -1,100 +1,138 @@
 {
-  "vault_root": "/Users/pw/invest/vault",
-  "total_notes": 2593,
-  "directed_edges": 3998,
-  "undirected_edges": 2005,
-  "dangling_links": 46,
-  "dangling_examples": {
-    "ATOMIC-NOTE-1": 12,
-    "ATOMIC-NOTE-2": 12,
-    "1989-shareholder-letter": 2,
-    "REPLACE-WITH-RAW-NOTE-SLUG": 2,
-    "ANOTHER-ATOMIC-NOTE": 2,
-    "example-atomic-on-brand-moat": 2,
-    "example-atomic-on-circle-of-competence-test": 2,
-    "raw-note-slug": 1,
-    "atomic-note": 1,
-    "Circle of Competence": 1,
-    "Charlie Munger": 1,
-    "raw-note": 1,
-    "1993-shareholder-letter": 1,
-    "ATOMIC-PRINCIPLE-SLUG": 1,
-    "ANOTHER-PRINCIPLE": 1,
-    "A-THIRD-PRINCIPLE": 1,
-    "REPLACE-WITH-THEME": 1,
-    "note": 1,
-    "atomic-note-about-moat-source": 1
-  },
-  "orphans": 17,
-  "near_orphans": 1826,
-  "connected_ge2": 684,
-  "top_hub": {
-    "id": "_index",
-    "degree": 14
-  },
-  "next_hub": {
-    "id": "CLAUDE",
-    "degree": 14
-  },
-  "frontmatter_wikilink_notes": 1914,
-  "modularity_method": "louvain (python-louvain, seed=42, weighted)",
-  "dimensions": [
-    {
-      "n": 1,
-      "name": "Link density",
-      "value": 1.5418,
-      "display": "1.542",
-      "grade": "C"
-    },
-    {
-      "n": 2,
-      "name": "Orphan %",
-      "value": 0.6556,
-      "display": "0.66%",
-      "grade": "A"
-    },
-    {
-      "n": 3,
-      "name": "Near-orphan %",
-      "value": 70.4204,
-      "display": "70.42%",
-      "grade": "F"
-    },
-    {
-      "n": 4,
-      "name": "Connected >=2 %",
-      "value": 26.3787,
-      "display": "26.38%",
-      "grade": "F"
-    },
-    {
-      "n": 5,
-      "name": "Top-hub edge-share",
-      "value": 0.6983,
-      "display": "0.70%",
-      "grade": "A"
-    },
-    {
-      "n": 6,
-      "name": "Top:next hub ratio",
-      "value": 1.0,
-      "display": "1.000",
-      "grade": "A"
-    },
-    {
-      "n": 7,
-      "name": "Modularity",
-      "value": 0.9946,
-      "display": "0.9946",
-      "grade": "F"
-    },
-    {
-      "n": 8,
-      "name": "Frontmatter-wikilink adoption",
-      "value": 73.8141,
-      "display": "73.81%",
-      "grade": "B"
-    }
+  "vault": "/Users/pw/invest/vault",
+  "total_notes": 8897,
+  "resolved_internal_edges": 102150,
+  "link_density": 11.4814,
+  "orphan_count": 6,
+  "orphan_pct": 0.07,
+  "near_orphan_count": 196,
+  "near_orphan_pct": 2.2,
+  "connected_2plus_count": 8587,
+  "connected_2plus_pct": 96.52,
+  "fm_wikilink_adoption_pct": 99.03,
+  "top_hub": "berkshire-hathaway",
+  "top_hub_edge_share_pct": 0.77,
+  "top_hub_next_ratio": 1.728,
+  "modularity": 0.4432,
+  "n_communities": 20,
+  "top_bridges": [
+    [
+      "temperament-and-patience",
+      0.0973
+    ],
+    [
+      "berkshire-hathaway",
+      0.0944
+    ],
+    [
+      "mental-models",
+      0.0683
+    ],
+    [
+      "intrinsic-value",
+      0.0558
+    ],
+    [
+      "capital-allocation",
+      0.0463
+    ],
+    [
+      "moats",
+      0.0429
+    ],
+    [
+      "circle-of-competence",
+      0.0428
+    ],
+    [
+      "quality-vs-price",
+      0.0399
+    ],
+    [
+      "margin-of-safety",
+      0.0353
+    ],
+    [
+      "coca-cola",
+      0.0329
+    ]
   ],
-  "overall_grade": "F"
+  "top_hubs_weighted": [
+    [
+      "berkshire-hathaway",
+      3455.0
+    ],
+    [
+      "coca-cola",
+      1999.0
+    ],
+    [
+      "geico",
+      1593.0
+    ],
+    [
+      "temperament-and-patience",
+      1584.635
+    ],
+    [
+      "see-s-candies",
+      1483.0
+    ],
+    [
+      "bill-gates",
+      1408.0
+    ],
+    [
+      "circle-of-competence",
+      1316.09
+    ],
+    [
+      "intrinsic-value",
+      1262.0
+    ],
+    [
+      "mental-models",
+      1212.0
+    ],
+    [
+      "apple",
+      1165.0
+    ]
+  ],
+  "hub_alias_total": 0,
+  "hub_alias_covered": 0,
+  "hub_alias_coverage_pct": 0.0,
+  "note_class_counts": {
+    "source": 3689,
+    "signal": 5208
+  },
+  "note_class_breakdown": {
+    "signal": {
+      "count": 5208,
+      "connected": 5208,
+      "orphans": 0,
+      "orphan_pct": 0.0
+    },
+    "source": {
+      "count": 3581,
+      "connected": 3575,
+      "orphans": 6,
+      "orphan_pct": 0.17
+    }
+  },
+  "type_counts": {
+    "_none": 8897
+  },
+  "overall_grade": "A",
+  "score": 100.0,
+  "per_dimension_grades": {
+    "link_density": "A",
+    "orphan_pct": "A",
+    "near_orphan_pct": "A",
+    "connected_2plus_pct": "A",
+    "top_hub_edge_share_pct": "A",
+    "top_hub_next_ratio": "A",
+    "modularity": "A",
+    "fm_wikilink_adoption_pct": "A"
+  }
 }

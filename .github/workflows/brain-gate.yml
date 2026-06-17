@@ -1,0 +1,152 @@
+# =============================================================================
+# brain-gate — SECRET-FREE regression tripwire for the Obsidian RAG "brain".
+# =============================================================================
+# This workflow is the CHEAP, KEY-LESS guard that runs on every PR. It rebuilds
+# the LanceDB index from tracked vault markdown and asserts two invariants that
+# need NO API keys whatsoever:
+#
+#   GATE 1  Graph health stays Grade A  (pure-Python obsidian-graph-audit)
+#   GATE 2  Generic Recall@10 stays >= 0.90  (plain LanceDBBackend: bge-small
+#           hybrid FTS+vector — NO Azure, NO OpenAI)
+#
+# IT IS NOT THE FULL BINDING GATE. The precise pre-merge gate
+# (data/scripts/eval_scoped_run.py --rerank → Recall 0.975 generic / 0.92 scoped)
+# uses metadata-scoped retrieval + a reranker, both of which call Azure
+# (31_vault_scoped.py → azure_llm.chat for scope-classification + azure_rerank).
+# That gate REQUIRES secrets, so it stays a LOCAL step the maintainer runs before
+# merge:
+#     set -a && source .env && set +a
+#     .venv/bin/python data/scripts/eval_scoped_run.py --rerank
+#
+# CI deliberately runs only the secret-free SUBSET. No Azure/OpenAI credentials
+# are referenced anywhere below, and none should ever be added — if a future
+# check needs a key, it belongs in the local gate, not here.
+#
+# CI FLOOR RATIONALE (0.90): the local UNSCOPED generic baseline measured by the
+# plain LanceDBBackend is ~0.95 (the 0.975 figure is the SCOPED+rerank number,
+# which CI cannot reproduce key-lessly). 0.90 leaves safe headroom for embedding
+# /lancedb minor-version drift on the runner while still tripping on any real
+# retrieval regression (a dropped note, a broken FTS index, a bad index build).
+# =============================================================================
+
+name: brain-gate
+
+on:
+  pull_request:
+    paths:
+      - 'vault/**'
+      - 'data/scripts/**'
+      - 'data/manifests/vault-gold*.jsonl'
+      - 'data/manifests/graph-baseline.json'
+      - 'requirements-ci.txt'
+      - '.github/workflows/brain-gate.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'vault/**'
+      - 'data/scripts/**'
+      - 'data/manifests/vault-gold*.jsonl'
+      - 'data/manifests/graph-baseline.json'
+      - 'requirements-ci.txt'
+      - '.github/workflows/brain-gate.yml'
+
+# Cancel an in-flight run when a PR gets a new push — the index rebuild is heavy.
+concurrency:
+  group: brain-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  brain-gate:
+    runs-on: ubuntu-latest
+    env:
+      # fastembed (fastembed/common/utils.py::define_cache_dir) honors this env
+      # var when cache_dir is None — which is how 26_build_lancedb_index.py and
+      # LanceDBBackend construct TextEmbedding. Point it at a stable, cacheable
+      # path so bge-small (~130MB ONNX) is downloaded once and restored on reruns.
+      FASTEMBED_CACHE_PATH: ${{ github.workspace }}/.cache/fastembed
+      VAULT: vault
+      LANCEDB: vault/.lancedb
+      RECALL_FLOOR: '0.90'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Cache fastembed model (bge-small)
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.FASTEMBED_CACHE_PATH }}
+          key: fastembed-bge-small-en-v1.5-${{ runner.os }}
+          restore-keys: |
+            fastembed-bge-small-en-v1.5-
+
+      - name: Install CI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+
+      - name: Build LanceDB index (bge-small, no API keys)
+        run: |
+          python data/scripts/26_build_lancedb_index.py \
+            --vault "$VAULT" --db "$LANCEDB"
+          echo "index-build: OK ($LANCEDB rebuilt from tracked $VAULT/**/*.md)"
+
+      # ---- GATE 1: graph health must stay Grade A --------------------------
+      # Two independent checks on one audit:
+      #   (a) --baseline → exit 1 if ANY dimension regresses vs the committed
+      #       Grade-A baseline (data/manifests/graph-baseline.json).
+      #   (b) explicit assert overall_grade == "A" from the JSON dump — catches
+      #       the absolute invariant (a baseline-only check passes when current
+      #       merely equals a non-A baseline; here the baseline IS Grade A and we
+      #       additionally hard-require A).
+      - name: 'GATE 1 — graph health (Grade A)'
+        run: |
+          obsidian-graph-audit \
+            --vault "$VAULT" \
+            --baseline data/manifests/graph-baseline.json \
+            --json-out graph-metrics.json
+          python - <<'PY'
+          import json, sys
+          m = json.load(open("graph-metrics.json"))
+          grade = m.get("overall_grade")
+          score = m.get("score")
+          print(f"GATE 1 graph: grade={grade} score={score} (require grade A)")
+          if grade != "A":
+              print(f"::error::graph regressed to grade {grade} (score {score}); must stay A")
+              sys.exit(1)
+          PY
+
+      # ---- GATE 2: generic Recall@10 (plain lancedb backend) ---------------
+      # `obsidian-brain-eval score` returns exit 1 when recall < --target, so the
+      # threshold gating is built in. --backend lancedb is the PURE bge-small
+      # hybrid path (NO Azure). It prints no "scope classify ... Azure calls"
+      # line (that line lives only in eval_scoped_run.py).
+      - name: 'GATE 2 — generic Recall@10 (>= floor, no Azure)'
+        run: |
+          obsidian-brain-eval score \
+            --vault "$VAULT" \
+            --gold data/manifests/vault-gold.jsonl \
+            --backend lancedb \
+            --db "$LANCEDB" \
+            --k 10 \
+            --target "$RECALL_FLOOR" \
+            --json-out recall-generic.json
+          python - <<'PY'
+          import json, os
+          r = json.load(open("recall-generic.json"))
+          floor = float(os.environ["RECALL_FLOOR"])
+          recall = r.get("recall_at_k", r.get("recall"))
+          n = r.get("n_questions", r.get("n"))
+          passed = r.get("pass")
+          print(f"GATE 2 recall: Recall@10={recall} n={n} floor={floor} pass={passed}")
+          PY
+          echo "brain-gate: BOTH gates passed (graph A + Recall@10 >= $RECALL_FLOOR, secret-free)"
