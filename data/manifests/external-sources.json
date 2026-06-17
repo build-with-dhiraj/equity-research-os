@@ -195,6 +195,65 @@
       "tos_status": "free academic PDFs on pages.stern.nyu.edu (Damodaran publishes all materials free for educational use). Text PDFs -> pdftotext (no Apify). Web-verified live 2026-06-17 (267,590 + 38,451 + 50,018 extracted chars). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
       "lens_note": "Distill reusable METHOD atomics — the DCF discipline that FIXES the 'five-year DCF truncates long-runway compounders' hole: two/three-stage DCF, how to set and EXTEND the length of the explicit high-growth window for durable compounders, fade/convergence of growth and ROIC toward stable state, reinvestment-driven growth (g = reinvestment rate x ROIC/ROE), terminal-value discipline (stable growth g cannot exceed the risk-free rate; the terminal-value trap that the TV dominates the answer), and sanity-checks (reverse-DCF / implied-growth back-out). Mechanical procedures runnable on any company, NOT opinions or price targets."
     },
+    "tren-griffin-moats": {
+      "author_slug": "tren-griffin-moats",
+      "display_name": "Tren Griffin — 25iq.com Moat & Competitive Advantage Essays",
+      "layer": "academic-canon",
+      "analyst_role": "moat",
+      "canon_weight": 0.65,
+      "capture": "web",
+      "web_urls": [
+        "https://25iq.com/2012/12/06/charlie-munger-on-moats-first-of-the-four-essential-filters/",
+        "https://25iq.com/2015/10/10/a-dozen-things-ive-learned-from-charlie-munger-about-moats/",
+        "https://25iq.com/2016/11/18/why-moats-are-essential-for-profitability-restaurant-edition/",
+        "https://25iq.com/2017/03/10/you-have-discovered-productmarket-fit-what-about-a-moat/",
+        "https://25iq.com/2016/03/24/two-powerful-mental-models-network-effects-and-critical-mass/",
+        "https://25iq.com/2016/10/22/a-dozen-things-ive-learned-about-multi-sided-markets-platforms/"
+      ],
+      "web_titles": {
+        "https://25iq.com/2012/12/06/charlie-munger-on-moats-first-of-the-four-essential-filters/": "Charlie Munger on Moats (First of the Four Essential Filters) — 25iq (Tren Griffin, 2012)",
+        "https://25iq.com/2015/10/10/a-dozen-things-ive-learned-from-charlie-munger-about-moats/": "A Dozen Things I've Learned from Charlie Munger about Moats — 25iq (Tren Griffin, 2015)",
+        "https://25iq.com/2016/11/18/why-moats-are-essential-for-profitability-restaurant-edition/": "Why Moats are Essential for Profitability (Restaurant Edition) — 25iq (Tren Griffin, 2016)",
+        "https://25iq.com/2017/03/10/you-have-discovered-productmarket-fit-what-about-a-moat/": "You have Discovered Product/Market Fit. What about a Moat? — 25iq (Tren Griffin, 2017)",
+        "https://25iq.com/2016/03/24/two-powerful-mental-models-network-effects-and-critical-mass/": "Two Powerful Mental Models: Network Effects and Critical Mass — 25iq (Tren Griffin, 2016)",
+        "https://25iq.com/2016/10/22/a-dozen-things-ive-learned-about-multi-sided-markets-platforms/": "A Dozen Things I've Learned about Multi-sided Markets (Platforms) — 25iq (Tren Griffin, 2016)"
+      },
+      "source_origin": "Tren Griffin, 25iq.com — curated set of 6 high-signal essays on moat taxonomy (Munger's four filters, network effects, scale economies, branding, regulatory moats, platform dynamics). All free, no login/paywall. Web-verified live 2026-06-17.",
+      "tos_status": "public web (no login/paywall); fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
+      "lens_note": "Distill the MOAT TAXONOMY atomics — reusable analyst procedures for identifying, testing, and sizing competitive advantage: (1) Munger's five moat sources (supply-side scale, demand-side scale/network effects, brand/IP, regulation, switching costs) and how to screen for their presence; (2) network-effect mechanics — the critical-mass threshold, demand-side vs supply-side scale, nonlinear value compounding, and why software network effects outcompete physical ones; (3) moat durability tests — what erodes each type (tech disruption vs brand decay vs regulatory change); (4) platform-specific moats — multi-sided market dynamics, chicken-and-egg bootstrapping, and why cross-side network effects are stickier than same-side; (5) moat vs product/market fit distinction — PMF is a necessary but not sufficient condition for sustained ROIC above cost of capital. These are REUSABLE ANALYST PROCEDURES, not stock-specific opinions."
+    },
+    "pat-dorsey-moats": {
+      "author_slug": "pat-dorsey-moats",
+      "display_name": "Pat Dorsey — The Little Book that Builds Wealth (Talks at Google)",
+      "layer": "academic-canon",
+      "analyst_role": "moat",
+      "canon_weight": 0.65,
+      "capture": "youtube",
+      "youtube_video_ids": ["YFS5JBgz1Xc"],
+      "youtube_titles": {
+        "YFS5JBgz1Xc": "The Little Book that Builds Wealth | Pat Dorsey | Talks at Google (2015) — four moat sources, durability tests, moat creation vs destruction, valuation integration"
+      },
+      "source_origin": "Pat Dorsey, 'The Little Book that Builds Wealth' — Talks at Google (YouTube, free, 2015, video ID YFS5JBgz1Xc). Dorsey spent 15 years as Morningstar's Director of Equity Research rating 2,000+ companies on economic moats. Web-verified live 2026-06-17.",
+      "tos_status": "YouTube public video (Talks at Google official channel, free, captioned, no paywall). Fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
+      "lens_note": "Distill the DORSEY MOAT METHOD atomics — the Morningstar framework for identifying structural competitive advantage: (1) the four moat sources Dorsey identifies (intangible assets/brand/patents, switching costs, network effects, cost advantages) and the structural test for each — does the source generate ROIC sustainably above the cost of capital?; (2) the moat-durability test — not whether a firm IS profitable today but whether it can STAY profitable a decade hence (disruption risk, customer concentration, input-cost exposure); (3) management's role in moat creation vs destruction — great managers expand moats but cannot create them from scratch; (4) moat + valuation integration — a wide moat at a fair price beats a narrow moat at a cheap price over a 10-year hold; (5) the moat trend test — is the moat widening (pricing power rising, market-share durable) or narrowing (margin compression, churn)? These are REUSABLE ANALYST PROCEDURES, NOT opinions or stock picks."
+    },
+    "mauboussin-moat": {
+      "author_slug": "mauboussin-moat",
+      "display_name": "Michael Mauboussin & Dan Callahan — Measuring the Moat (Credit Suisse / CSFB, 2016)",
+      "layer": "academic-canon",
+      "analyst_role": "moat",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://sorfis.com/wp-content/uploads/2021/09/Measuring-the-Moat-Mauboussin-November-2016-update.pdf"
+      ],
+      "pdf_titles": {
+        "https://sorfis.com/wp-content/uploads/2021/09/Measuring-the-Moat-Mauboussin-November-2016-update.pdf": "Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation (Mauboussin & Callahan, Credit Suisse Global Financial Strategies, November 2016)"
+      },
+      "source_origin": "Michael J. Mauboussin & Dan Callahan, 'Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation', Credit Suisse Global Financial Strategies, November 1 2016. Confirmed via pdftotext (CSFB author emails present, Buffett opening quote, systematic framework for moat sizing). Free redistribution widely cited in academic and practitioner contexts.",
+      "tos_status": "free PDF widely circulated by Credit Suisse for practitioner education; hosted on sorfis.com and multiple academic/practitioner repositories. Text PDF -> pdftotext (no Apify). Web-verified live 2026-06-17. Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill the MAUBOUSSIN MOAT-MEASUREMENT METHOD atomics — the most rigorous quantitative framework for sizing and testing moat durability: (1) industry-level analysis — Porter Five Forces as the baseline, but Mauboussin maps these to ROIC drivers: which structural features allow industry ROIC to exceed WACC persistently?; (2) firm-level competitive position — competitive advantage sources (process, product/brand, network, enabling technology, regulatory) mapped to ROIC components (asset turn, operating margin, leverage); (3) sustainability/durability test — how long can ROIC exceed WACC? Regression-to-mean measurement via fade-rate analysis (empirical base rates on moat longevity by industry); (4) the CAP (Competitive Advantage Period) concept — explicit modeling of how many years of excess ROIC drive intrinsic value; (5) firm interaction — how incumbent moats respond to new entrants; the competitive lifecycle. These are REUSABLE ANALYST PROCEDURES for scoring moat magnitude (wide / narrow / none) on any company, NOT opinions or buy-calls."
+    },
     "thorndike-outsiders": {
       "author_slug": "thorndike-outsiders",
       "display_name": "William Thorndike — The Outsiders: Eight Unconventional CEOs and Their Radically Rational Blueprint for Success",

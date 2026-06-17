@@ -2681,6 +2681,266 @@
         ]
       },
       "result": "committed"
+    },
+    {
+      "source_id": "thorndike-outsiders",
+      "tag": "thorndike-outsiders-20260617T034154",
+      "n_accepted": 6,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/canon/thorndike-outsiders/atomic/per-share-value-optimization.md",
+        "vault/canon/thorndike-outsiders/atomic/opportunistic-buybacks-vs-programmatic.md",
+        "vault/canon/thorndike-outsiders/atomic/centralized-capital-decentralized-ops.md",
+        "vault/canon/thorndike-outsiders/atomic/cash-flow-over-earnings-metric.md",
+        "vault/canon/thorndike-outsiders/atomic/leverage-matched-to-predictability.md",
+        "vault/canon/thorndike-outsiders/atomic/contrarian-analytical-discipline.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-17T03:42:36.839108+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 0,
+        "perspectives_paths": [],
+        "top_path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+        "all_paths": [
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md"
+        ]
+      },
+      "result": "committed",
+      "commit": "065a759"
+    },
+    {
+      "source_id": "tren-griffin-moats",
+      "tag": "tren-griffin-moats-20260617T035248",
+      "n_accepted": 14,
+      "n_rejected": 10,
+      "rejected": [
+        {
+          "reason": "over-cap",
+          "claim": "Assess the durability of a company's moat by analyzing the likelihood and speed of competitive erosion, considering industry complexity, ada"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Distinguish between innovation and moat by testing whether the innovation leads to sustained economic profits, rather than merely benefiting"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluate the strength of network effects by analyzing whether the value to each user increases as more users join, considering both direct a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Determine if a platform has reached critical mass by assessing whether user adoption is self-reinforcing and sufficient to trigger a market "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assess network effects not solely by participant count but by the strength of connections and affinity between users, as weakly linked netwo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Map a company's competitive advantage by distinguishing and measuring both demand-side (network effects) and supply-side economies of scale,"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assess whether the platform's value to each user increases as more users join, indicating positive network effects that serve as a durable b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Test if the platform solves a hard coordination problem between market sides that cannot easily find each other without the platform, as thi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluate whether the business has overcome the 'chicken and egg' problem by achieving critical mass on all sides of the platform, as failure"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Verify that the platform has clearly defined profit pools and does not rely solely on loss leaders, ensuring the sustainability of its compe"
+        }
+      ],
+      "written": [
+        "vault/canon/tren-griffin-moats/atomic/quantitative-moat-test-roic-wacc-spread.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-taxonomy-five-sources.md",
+        "vault/canon/tren-griffin-moats/atomic/pricing-power-test.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-durability-analysis.md",
+        "vault/canon/tren-griffin-moats/atomic/quantitative-moat-test-roc-vs-cost-of-capital.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-element-taxonomy-analysis.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-durability-inversion-check.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-strength-spectrum-classification.md",
+        "vault/canon/tren-griffin-moats/atomic/pricing-power-test-8.md",
+        "vault/canon/tren-griffin-moats/atomic/barriers-to-entry-analysis.md",
+        "vault/canon/tren-griffin-moats/atomic/quantitative-moat-test.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-source-identification.md",
+        "vault/canon/tren-griffin-moats/atomic/quantitative-moat-test-roic.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-taxonomy-four-factors.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-17T03:54:01.233061+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 0,
+        "perspectives_paths": [],
+        "top_path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+        "all_paths": [
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md"
+        ]
+      },
+      "result": "committed"
     }
   ]
 }
