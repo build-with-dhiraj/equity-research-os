@@ -2,6 +2,7 @@
 **/__pycache__/
 *.pyc
 vault/.lancedb/
+vault/.lancedb.snapshot-*/
 data/state/
 data/apify_runs/
 data/scratch/

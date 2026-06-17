@@ -1,0 +1,616 @@
+{
+  "runs": [
+    {
+      "label": "Solidarity / Manish Gupta",
+      "channel_slug": "conversationswithsolidarity",
+      "author_slug": "manish-gupta",
+      "tag": "yt-conversationswithsolidarity-20260617T064441",
+      "at": "2026-06-17T06:44:41.101114+00:00",
+      "n_enumerated": 4,
+      "n_kept_after_filter": 4,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 4,
+        "from_cache": 4,
+        "newly_captured": 0,
+        "captionless": 0,
+        "errors": 0
+      },
+      "n_transcribed": 4,
+      "n_candidates": 16,
+      "n_after_dedup": 16,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 1,
+      "n_quotes_stripped": 9,
+      "checker_drops": [
+        {
+          "reason": "over-cap",
+          "claim": "Long-term client trust and defensible moats arise from compounding technical capabilities and consistent performance wit"
+        }
+      ],
+      "written_slugs": [
+        "world-class-infrastructure-as-non-negotiable",
+        "scalability-and-operating-leverage-as-key-to-margin-expansion",
+        "long-term-partnerships-over-opportunistic-pricing",
+        "technology-and-process-learning-as-barrier-to-entry",
+        "margin-driven-segment-selection",
+        "capacity-as-growth-limiter",
+        "selective-niche-expansion",
+        "r-and-d-as-core-moat",
+        "narrative-over-numbers-for-differentiation",
+        "gross-margin-as-technology-barometer",
+        "long-term-capex-and-roc-cycles",
+        "managements-that-ignore-stock-price-for-long-term-value",
+        "ownership-mindset-promoter-alignment",
+        "wide-pyramid-base-sustainable-growth",
+        "plan-a-b-c-risk-management"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3157,
+        "after": 3173,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/charlie-munger/atomic/demand-margin-of-safety-in-valuations.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
+    },
+    {
+      "label": "Fundsmith / Terry Smith",
+      "channel_slug": "fundsmith-llp-uk",
+      "author_slug": "terry-smith",
+      "tag": "yt-fundsmith-llp-uk-20260617T065655",
+      "at": "2026-06-17T06:56:55.233286+00:00",
+      "n_enumerated": 27,
+      "n_kept_after_filter": 27,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 27,
+        "from_cache": 27,
+        "newly_captured": 0,
+        "captionless": 1,
+        "errors": 0
+      },
+      "n_transcribed": 26,
+      "n_candidates": 104,
+      "n_after_dedup": 104,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 89,
+      "n_quotes_stripped": 38,
+      "checker_drops": [
+        {
+          "reason": "fabricated-or-overlong-quote",
+          "claim": "Occasionally, when a high-quality business trades at an attractive price, aggressively increase exposure to capitalize o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Periods of intense capital expenditure and speculative enthusiasm—especially when profitability is unproven—often end po"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises must be resilient to shifts in consumer behavior, such as those driven by new health trends or regula"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Analyzing large-scale consumer spending data provides actionable insights into changing demand patterns for products and"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When new products or societal trends emerge, they can rapidly substitute for legacy consumption habits, impacting incumb"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses benefiting from favorable regulatory changes and generational preferences may gain or lose competitive advant"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Resist chasing popular trends and only invest in companies that meet disciplined criteria for valuation, strategy, and e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business must demonstrate clear long-term valuation and earnings visibility to qualify for investment, regardless of h"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor companies with multiple durable revenue streams over those reliant on a single trend or product."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid companies whose fortunes are tied to a single, uncertain theme, as their downside risk is amplified if the theme f"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Owning defensive businesses provides relative protection during economic downturns."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to predict macroeconomic downturns is not a core competency and should not drive investment decisions."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Widespread investor worry often signals that a downturn is less imminent, as crises tend to occur when complacency is hi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market risks are highest when investors are complacent and least concerned about potential problems."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "AI adoption can enhance a company's competitive advantage by reducing operational costs and increasing efficiency."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Companies directly exposed to AI infrastructure benefit from secular growth trends, strengthening their long-term prospe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Despite technological advances, rigorous human analysis remains irreplaceable for assessing business durability."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating how a business will withstand technological shifts is essential to judging its long-term quality."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The durability of intangibles, such as brands, is a key factor in assessing a company's long-term value and return poten"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The intrinsic value of an asset depends critically on its expected lifetime, not just its annual returns."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Examining the historical longevity of a brand helps judge the strength and sustainability of its competitive moat."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High returns from intangibles are only valuable if those returns can be sustained over a long period."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A single analyst conducts deep research to understand a company's profit generation and competitive dynamics before cons"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Only companies thoroughly vetted and believed to be among the best are added to a curated investable universe for potent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A key criterion is assessing how long a company can sustain strong returns on invested capital and growth."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment is only made when a vetted company reaches an attractive valuation, regardless of its quality."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Accessing a global universe allows selection of the best companies regardless of geography, avoiding regional constraint"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize investing only in high-quality companies, defined by strong margins, high returns on invested capital, and so"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Limiting investments to a single region introduces unnecessary risk; diversification across geographies enhances safety."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Use quantitative metrics like high margins and ROIC as filters to identify durable, high-quality franchises."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The ability of an asset to internally compound returns is a core criterion for long-term investment selection."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Equities are uniquely positioned among asset classes to compound value through retained and reinvested earnings, unlike "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A company's ability to retain and reinvest a significant portion of its profits at high returns on capital is a key driv"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior long-term returns are more likely achieved by holding businesses that compound internally than by frequently se"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Repurchasing shares at a discount to net asset value incrementally increases value for remaining shareholders."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A closed-end fund structure allows investors to ride through market volatility and focus on long-term growth."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investing in high-quality, growth-oriented companies at attractive valuations is central to long-term outperformance."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For small and mid-cap companies, the strength and size of their domestic market is a key factor in their growth potentia"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "If a portfolio consists of companies that are significantly better than average and valued reasonably, the optimal actio"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Changing portfolio holdings introduces costs and uncertainty about improving quality or valuation, so changes should be "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The stock market rewards patient investors over active traders, echoing Buffett's view that money moves from the active "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Owning high-quality businesses is the most important factor for long-term investment success."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith avoids businesses that require heavy capital expenditure, such as building factories and developing new models"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Highly cyclical businesses, where demand can abruptly stop, are unattractive because they lack resilience during downtur"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith prefers companies whose products are consumed and repurchased regularly, ensuring steady demand even in downtu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Automobile companies consistently destroy shareholder value, regardless of their brand or market position."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize businesses with long operating histories, high returns on capital, strong profit margins, and robust cash gen"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Distinguish between accounting profits and actual cash generation, favoring companies that reliably convert profits into"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Seek companies with clear, sustainable pathways to long-term growth, selling products or services with persistent demand"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Once a portfolio of outstanding companies is assembled, minimize portfolio changes to avoid unnecessary costs and errors"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize avoiding obvious mistakes and poor investments over seeking brilliance, as not doing 'stupid stuff' is founda"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Deliberately exclude structurally weak or risky sectors (e.g., airlines, highly leveraged firms, speculative startups) t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "With a concentrated portfolio, the cost of owning even a few bad businesses is amplified, making selectivity and quality"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize investing in companies with high returns on invested capital and strong free cash flow, as these signal durab"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favor companies that are not only high quality but also demonstrate consistent growth, reinforcing their competitive adv"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid overpaying for even the best businesses, since price discipline is essential to investment success."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Hold quality businesses for the long term to allow compounding to work, rather than frequent trading."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize investing in small companies with strong competitive advantages and high growth potential that can compound i"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintain a concentrated portfolio of high-conviction holdings rather than diversifying across many names, enabling deep "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Judge business quality by high returns on invested capital, strong operating margins, and efficient cash conversion, see"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even for great companies, avoid overpaying by exercising valuation discipline and patience, waiting for opportunities su"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Enduring investment success comes from analyzing the fundamental economics, management quality, and competitive advantag"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A durable franchise is characterized by persistently high returns on capital, strong gross and operating margins, and ro"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even for the highest quality businesses, valuation matters; paying too much for growth or popularity can undermine long-"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The best course is often to hold through temporary setbacks in high-quality businesses, only acting when there is a clea"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Return on invested capital is used as a primary shorthand measure of business quality and is tracked over time to assess"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When screens fail to surface new high-quality companies, expanding the search to all candidates within market cap range "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Small-cap portfolios require greater nimbleness and higher turnover than large-cap portfolios due to increased volatilit"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Lack of management transparency and alignment is a clear disqualifier for continued capital allocation, regardless of pr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith seeks companies that generate high returns on invested capital, preferably in cash, and can reinvest at simila"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "They systematically exclude sectors dependent on commodity prices or leverage, such as banks, real estate, and utilities"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith's sell discipline is triggered primarily by fundamental deterioration or management's poor capital allocation,"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "They look to buy high-quality businesses during temporary operational setbacks or market dislocations, believing these m"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith judges business quality primarily by consistently high return on capital employed, viewing it as the preferred"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A key lens is the ability of a business to convert accounting profits into actual cash, favoring companies with strong c"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Fundsmith will exit a position if management demonstrates poor capital allocation, such as pursuing expensive acquisitio"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The default stance is to do nothing, minimizing portfolio tinkering to reduce errors and costs, with an ideal holding pe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are identified by their ability to sustain high returns on capital employed and convert the majority "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses that are capital-light and rely on intangible assets like brands, patents, and customer relationships are mor"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Cyclical and commodity-based industries are systematically excluded due to their inability to guarantee sustained return"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A disciplined approach of minimal portfolio turnover—'buy good companies, don’t overpay, and do nothing'—supports long-t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A key measure of business quality is a consistently high return on capital employed, which signals a durable competitive"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even for high-quality businesses, it is essential not to overpay, seeking a reasonable valuation relative to their super"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio size and holdings are determined by a bottom-up process focused on quality, value, and growth, not by arbitrar"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "After buying good businesses at fair prices, the optimal strategy is to minimize trading and let compounding work, keepi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Owning a concentrated portfolio of 20-25 stocks enables deeper understanding and better investment decisions than holdin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term inactivity and low portfolio turnover are key advantages, as frequent trading erodes returns through hidden co"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Focus on companies with long track records, high returns on capital, strong cash conversion, and repeat-purchase product"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exclude sectors and markets with opaque accounting, high risk, or poor economic freedom, such as banks in emerging marke"
+        }
+      ],
+      "written_slugs": [
+        "stick-to-your-discipline",
+        "avoid-style-drift",
+        "understanding-vs-luck",
+        "long-term-analysis-focus",
+        "capital-spending-return-threshold",
+        "dominant-position-pricing-power",
+        "winner-uncertainty-in-new-markets",
+        "incremental-cash-flow-vs-cannibalization",
+        "assess-alternatives-realistically",
+        "convertibility-as-barrier",
+        "scale-matters-in-durability",
+        "geopolitical-tensions-as-catalyst",
+        "predictable-returns-and-growth",
+        "avoid-legal-moats-and-innovation-risk",
+        "valuation-discipline-relative-to-quality"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3173,
+        "after": 3189,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written-no-commit"
+    }
+  ]
+}
