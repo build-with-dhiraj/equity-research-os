@@ -29,6 +29,23 @@
       "source_origin": "Substack: gauravtambade (India concentrated-quality single-stock theses; capital-cycle / qualification-gate lens)",
       "tos_status": "captured-already (no scrape; fair-use distillation of reasoning lens, short quotes only)",
       "lens_note": "Distill HOW he reasons (re-rating of mis-categorised platforms, qualification-gated industries, lollapalooza of stacked tailwinds), NOT a re-list of his picks."
+    },
+    "li-lu": {
+      "author_slug": "li-lu",
+      "display_name": "Li Lu",
+      "layer": "external-investor",
+      "analyst_role": null,
+      "canon_weight": 0.85,
+      "capture": "youtube",
+      "youtube_video_ids": ["NLHAvV9i5-4", "O5xkgJaDwg0"],
+      "youtube_titles": {
+        "NLHAvV9i5-4": "Li Lu — Invest like a Journalist (Columbia Business School lecture, 2006)",
+        "O5xkgJaDwg0": "Li Lu — Columbia Business School value-investing lecture (2006, Greenwald's class)"
+      },
+      "transcript_fallback_url": "https://brianlangis.wordpress.com/wp-content/uploads/2018/03/li-lu_s-lecture-at-columbia-2010.pdf",
+      "source_origin": "Li Lu — Columbia Business School lectures",
+      "tos_status": "youtube transcript via supreme_coder/youtube-transcript-scraper (named video IDs only, <=4, ~$0.002); free 2010 transcript PDF fallback if captionless. Fair-use distillation of transferable principles only, short quotes.",
+      "lens_note": "Distill Li Lu's TRANSFERABLE PRINCIPLES (circle of competence, intrinsic value + margin of safety, the 'capacity to suffer'/long-horizon temperament, why a few great ideas suffice, value-investing-in-emerging-markets discipline) — NOT stock picks."
     }
   }
 }

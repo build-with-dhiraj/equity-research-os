@@ -179,13 +179,148 @@ def capture_raw(src: dict) -> list[tuple[str, str, Path]]:
             "blog URL (Bakshi 'Fundoo Professor', Anand Sridharan) -> clean "
             "markdown -> distill. Verify the live URL via idea-researcher first.")
     if method == "youtube":
-        raise NotImplementedError(
-            "TODO(phase1-scrape): youtube path. Reuse the proven "
-            "jove-youtube-feed-pipeline Apify path (yt-dlp enumerate + free "
-            "pre-flight gate + supreme_coder/youtube-transcript-scraper) for Li Lu "
-            "Columbia lectures -> transcript -> distill. Batch upserts, watch the "
-            "fragment-count canary.")
+        return capture_youtube(src)
     raise ValueError(f"unknown capture method {method!r} for source")
+
+
+# ---- YouTube / Apify capture (Li Lu Columbia lectures) ----
+# Reuses the PROVEN repo-native Apify path in apify_common.run_chain_for_task
+# (the validated `supreme_coder/youtube-transcript-scraper` actor via the
+# `youtube_caption` chain in data/config/apify-actor-registry.json), exactly as
+# the jove-youtube-feed-pipeline skill prescribes — but capturing ONLY the
+# explicit Li Lu video IDs declared in the manifest (NEVER enumerating a channel;
+# capped at <=4 videos -> ~$0.002, negligible on the FREE plan).
+#
+# Idempotent: each video's transcript is cached under
+# data/apify_runs/_external_captures/<source>/<video_id>.json; a re-run reuses
+# the cache and never re-spends. If a lecture is captionless (the actor returns
+# no transcript for it), we FALL BACK to the manifest's free TRANSCRIPT (PDF via
+# pdftotext, or HTML via defuddle) so the lecture content is captured either way.
+
+_YT_CAPTURE_DIR = REPO_ROOT / "data/apify_runs/_external_captures"
+
+
+def _yt_video_ids(src: dict) -> list[str]:
+    ids: list[str] = list(src.get("youtube_video_ids") or [])
+    for u in src.get("youtube_urls") or []:
+        m = re.search(r"(?:v=|youtu\.be/)([A-Za-z0-9_-]{11})", u)
+        if m:
+            ids.append(m.group(1))
+    # de-dupe preserving order, hard-cap at 4 (this is a tiny, named-ID capture)
+    seen, out = set(), []
+    for v in ids:
+        if v and v not in seen:
+            seen.add(v)
+            out.append(v)
+    return out[:4]
+
+
+def _fetch_transcript_fallback(url: str) -> str:
+    """Captionless lecture -> pull the free text transcript instead.
+
+    PDF (e.g. brianlangis.wordpress.com Li Lu 2010 PDF) -> pdftotext; HTML ->
+    defuddle. Returns plain text (empty string on any failure)."""
+    import tempfile
+    import urllib.request
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            ctype = resp.headers.get("Content-Type", "")
+            blob = resp.read()
+    except Exception as e:  # noqa: BLE001
+        print(f"   [fallback] fetch failed for {url}: {e}", file=sys.stderr)
+        return ""
+    is_pdf = url.lower().endswith(".pdf") or "application/pdf" in ctype
+    with tempfile.NamedTemporaryFile(
+            suffix=".pdf" if is_pdf else ".html", delete=False) as tf:
+        tf.write(blob)
+        tmp = tf.name
+    try:
+        if is_pdf:
+            r = subprocess.run(["pdftotext", "-q", tmp, "-"],
+                               capture_output=True, text=True, timeout=120)
+        else:
+            r = subprocess.run(["defuddle", "parse", tmp, "--md"],
+                               capture_output=True, text=True, timeout=120)
+        return (r.stdout or "").strip()
+    except Exception as e:  # noqa: BLE001
+        print(f"   [fallback] extract failed for {url}: {e}", file=sys.stderr)
+        return ""
+    finally:
+        try:
+            Path(tmp).unlink()
+        except OSError:
+            pass
+
+
+def capture_youtube(src: dict) -> list[tuple[str, str, Path]]:
+    """Capture transcripts for the manifest's explicit Li Lu video IDs.
+
+    Apify per video (cached/idempotent) -> if captionless, fall back to the free
+    text transcript URL. Returns (raw_text, title, cache_path) units to distill.
+    """
+    sys.path.insert(0, str(SCRIPT_DIR))
+    import apify_common as ac  # noqa: E402
+
+    source_id = src.get("author_slug") or "external"
+    cache_dir = _YT_CAPTURE_DIR / source_id
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
+    vids = _yt_video_ids(src)
+    if not vids:
+        raise ValueError("youtube capture: no youtube_video_ids/urls in manifest")
+    titles = src.get("youtube_titles") or {}
+    fallback_url = src.get("transcript_fallback_url")
+
+    token = ac.load_token()  # reads APIFY_TOKEN; exits loud if missing
+    units: list[tuple[str, str, Path]] = []
+    captioned, fellback = [], []
+    for vid in vids:
+        cache = cache_dir / f"{vid}.json"
+        title = titles.get(vid, f"Li Lu — Columbia lecture ({vid})")
+        if cache.exists():  # idempotent: reuse, never re-spend
+            d = json.loads(cache.read_text())
+            text = d.get("text", "")
+            print(f"   [youtube] {vid}: cached ({len(text)} chars, "
+                  f"source={d.get('captured_via')})")
+            if text.strip():
+                units.append((text, d.get("title", title), cache))
+            continue
+        url = f"https://www.youtube.com/watch?v={vid}"
+        text, actor, run_id, _segs = ac.run_chain_for_task(
+            token, "youtube_caption", url)
+        if text and text.strip():
+            captioned.append(vid)
+            cache.write_text(json.dumps(
+                {"video_id": vid, "title": title, "url": url,
+                 "captured_via": f"apify:{actor}", "apify_run_id": run_id,
+                 "text": text}, ensure_ascii=False))
+            print(f"   [youtube] {vid}: Apify {actor} -> {len(text)} chars")
+            units.append((text, title, cache))
+        else:
+            print(f"   [youtube] {vid}: CAPTIONLESS (actor returned no transcript)")
+            fellback.append(vid)
+
+    # If NOTHING captioned came back and we have a free-transcript fallback, use it
+    # once (captures the lecture content either way, per the plan).
+    if not units and fallback_url:
+        print(f"   [youtube] falling back to free transcript: {fallback_url}")
+        text = _fetch_transcript_fallback(fallback_url)
+        if text.strip():
+            cache = cache_dir / "transcript-fallback.json"
+            cache.write_text(json.dumps(
+                {"url": fallback_url, "captured_via": "transcript-fallback",
+                 "title": "Li Lu — Columbia lecture (free transcript)",
+                 "text": text}, ensure_ascii=False))
+            units.append((text, "Li Lu — Columbia lecture (free transcript)",
+                          cache))
+    print(f"   [youtube] captioned={captioned} captionless={fellback} "
+          f"units={len(units)}")
+    if not units:
+        raise RuntimeError(
+            "youtube capture produced no transcript (all captionless and no "
+            "working transcript_fallback_url) — STOP, do not write empty atomics.")
+    return units
 
 
 # ---------------------------------------------------------------------------
