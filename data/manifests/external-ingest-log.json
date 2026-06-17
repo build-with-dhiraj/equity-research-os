@@ -45,6 +45,139 @@
       ],
       "result": "committed",
       "at": "2026-06-17T01:32:02.051761+00:00"
+    },
+    {
+      "source_id": "vaibhav-tambade",
+      "tag": "vaibhav-tambade-20260617T012939",
+      "n_accepted": 12,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/perspectives/vaibhav-tambade/atomic/asset-light-compounder-in-multi-cycle-value-chain.md",
+        "vault/perspectives/vaibhav-tambade/atomic/decline-to-pick-without-stock-specific-durability.md",
+        "vault/perspectives/vaibhav-tambade/atomic/discipline-against-macro-or-sector-only-stock-picks.md",
+        "vault/perspectives/vaibhav-tambade/atomic/fortress-balance-sheet-platform-mispriced-on-mix-shift.md",
+        "vault/perspectives/vaibhav-tambade/atomic/high-roce-niche-specialist-in-secular-tailwind.md",
+        "vault/perspectives/vaibhav-tambade/atomic/indispensable-intermediary-with-network-effects.md",
+        "vault/perspectives/vaibhav-tambade/atomic/moated-market-leader-with-downside-protection.md",
+        "vault/perspectives/vaibhav-tambade/atomic/monopoly-certification-with-software-margins.md",
+        "vault/perspectives/vaibhav-tambade/atomic/platform-monopolist-with-switching-costs-and-ai-leverage.md",
+        "vault/perspectives/vaibhav-tambade/atomic/regulated-duopoly-toll-booth-with-spawner-optionalities.md",
+        "vault/perspectives/vaibhav-tambade/atomic/risk-framing-as-bear-case-inversion.md",
+        "vault/perspectives/vaibhav-tambade/atomic/valuation-frameworks-not-sufficient-for-stock-picks.md"
+      ],
+      "result": "committed",
+      "at": "2026-06-17T01:32:02.051761+00:00",
+      "commit": "87ca7c7"
+    },
+    {
+      "source_id": "gaurav-tambade",
+      "tag": "gaurav-tambade-20260617T013210",
+      "n_accepted": 10,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/perspectives/gaurav-tambade/atomic/asset-light-model-as-moat.md",
+        "vault/perspectives/gaurav-tambade/atomic/regulatory-mandate-as-growth-optional.md",
+        "vault/perspectives/gaurav-tambade/atomic/network-effects-and-customer-float.md",
+        "vault/perspectives/gaurav-tambade/atomic/qualification-barriers-lengthen-advantage.md",
+        "vault/perspectives/gaurav-tambade/atomic/category-creation-flywheel.md",
+        "vault/perspectives/gaurav-tambade/atomic/cyclical-risk-and-revenue-concentration.md",
+        "vault/perspectives/gaurav-tambade/atomic/execution-and-policy-risk.md",
+        "vault/perspectives/gaurav-tambade/atomic/picks-and-shovels-compounder.md",
+        "vault/perspectives/gaurav-tambade/atomic/discipline-in-stock-selection.md",
+        "vault/perspectives/gaurav-tambade/atomic/capital-cycle-and-qualification-gate.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/charlie-munger/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-17T01:32:50.326485+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 0,
+        "perspectives_paths": [],
+        "top_path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+        "all_paths": [
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md"
+        ]
+      },
+      "result": "committed"
     }
   ]
 }
