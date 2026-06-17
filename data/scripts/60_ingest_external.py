@@ -762,11 +762,27 @@ def check_atomics(candidates: list[dict], *, author_display: str,
     raw = chat(
         [{"role": "system", "content": sys_prompt},
          {"role": "user", "content": prompt}],
-        temperature=0.0, max_tokens=4000, context="external-checker")
+        temperature=0.0, max_tokens=8000, context="external-checker")
     raw = raw.strip()
     if raw.startswith("```"):
         raw = raw.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
-    verdicts = {v["i"]: v for v in json.loads(raw) if isinstance(v, dict) and "i" in v}
+    # Robust parse: a large candidate set can overflow max_tokens and truncate the
+    # JSON array mid-stream (or the LLM can emit one malformed object). Don't let
+    # that crash the whole channel — salvage every complete flat verdict object;
+    # any candidate whose object got cut off falls through to the conservative
+    # reject path below (verdicts.get(i) is None -> rejected).
+    try:
+        _parsed = json.loads(raw)
+    except json.JSONDecodeError:
+        _parsed = []
+        for _m in re.finditer(r"\{[^{}]*\}", raw):
+            try:
+                _parsed.append(json.loads(_m.group(0)))
+            except json.JSONDecodeError:
+                continue
+        print(f"   [checker] WARN: response not valid JSON; salvaged "
+              f"{len(_parsed)} verdict object(s) from {len(raw)} chars")
+    verdicts = {v["i"]: v for v in _parsed if isinstance(v, dict) and "i" in v}
 
     accepted: list[dict] = []
     for i, c in enumerate(pre_ok):
