@@ -751,7 +751,7 @@ def ingest_channel(entry: dict, *, api_key: str, apify_token: str,
     print(f"[transcribe] requested={cap_stats['requested']} "
           f"cached={cap_stats['from_cache']} "
           f"apify_batch={cap_stats['apify_batch']} "
-          f"whisper_local={cap_stats['whisper_local']} "
+          f"whisper_backlog={cap_stats.get('whisper_backlog', 0)} "
           f"errors={cap_stats['errors']} "
           f"(apify_runs={cap_stats['apify_runs']})")
     result["transcription"] = cap_stats
