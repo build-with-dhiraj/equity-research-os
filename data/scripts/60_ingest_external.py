@@ -655,28 +655,53 @@ def capture_youtube(src: dict) -> list[tuple[str, str, Path]]:
 # STAGE 2 — distill (Azure GPT-4.1)  [maker]
 # ---------------------------------------------------------------------------
 
+_DISTILL_WORKERS = 8  # concurrent Azure distill calls (I/O-bound; ~6-8x on big channels)
+
+
 def distill_units(units, *, source_layer: str, source_origin: str,
                   author_display: str, analyst_role: str | None,
                   max_per_source: int) -> list[dict]:
-    """Run distill_external_principle over each captured unit; flatten + cap."""
-    out: list[dict] = []
+    """Run distill_external_principle over each captured unit (PARALLEL Azure calls);
+    flatten + cap.
+
+    Distill calls are independent and network-bound (Azure), so we fan them out over a
+    small thread pool — a ~6-8x speedup on large channels (hundreds of transcripts) vs
+    the old serial loop. `ex.map` preserves input order so the downstream cap stays
+    deterministic; a unit whose distill errors is skipped (logged) rather than crashing
+    the channel. The per-call 300s timeout + retry/backoff in azure_llm.chat still
+    applies to each call, and the maker!=checker + canary gates downstream are unchanged.
+    """
+    from concurrent.futures import ThreadPoolExecutor
     # ask for a generous batch per unit; the checker + cap trim it down.
     per_unit = max(4, (max_per_source + len(units) - 1) // max(1, len(units)))
     per_unit = min(per_unit, 12)
-    for raw_text, title, _path in units:
-        items = distill_external_principle(
-            raw_text,
-            source_layer=source_layer,
-            source_origin=source_origin,
-            author=author_display,
-            source_title=title,
-            analyst_role=analyst_role,
-            max_principles=per_unit,
-            context=str(_path),
-        )
+
+    def _distill_one(unit) -> list[dict]:
+        raw_text, title, _path = unit
+        try:
+            items = distill_external_principle(
+                raw_text,
+                source_layer=source_layer,
+                source_origin=source_origin,
+                author=author_display,
+                source_title=title,
+                analyst_role=analyst_role,
+                max_principles=per_unit,
+                context=str(_path),
+            )
+        except Exception as e:  # noqa: BLE001 — one bad unit must not kill the channel
+            print(f"   [distill] WARN: unit '{str(title)[:50]}' failed "
+                  f"({str(e)[:80]}); skipped")
+            return []
         for it in items:
             it["_source_title"] = title
-            out.append(it)
+        return items
+
+    out: list[dict] = []
+    workers = min(_DISTILL_WORKERS, max(1, len(units)))
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for items in ex.map(_distill_one, units):  # map preserves input order
+            out.extend(items)
     return out
 
 
