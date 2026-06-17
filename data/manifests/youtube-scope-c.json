@@ -1,0 +1,180 @@
+[
+ {
+  "label": "Motilal Oswal WCS / Raamdeo Agrawal",
+  "channelId": "UCk8EZaxKvAi1a5AEe4Hobmg",
+  "channelTitle": "Motilal Oswal Financial Services",
+  "videoCount": 5547,
+  "uploadsPlaylistId": "UUk8EZaxKvAi1a5AEe4Hobmg",
+  "layer": "external-investor",
+  "region": "india",
+  "filter": "longform",
+  "status": "resolved",
+  "note": "Official MOFSL channel (@mofsl, 525k subs). Description: 'founded in 1987 by Raamdeo Agrawal and Motilal Oswal'. Hosts the annual Wealth Creation Study / lectures. Disambiguated from the KNOWN-BAD 'Breakout with Motilal Oswal' (@breakoutwithmo) and the separate AMC channel (@motilaloswalamc)."
+ },
+ {
+  "label": "PPFAS Mutual Fund / Rajeev Thakkar",
+  "channelId": "UCmDkUXGj6xVXl4169HqeS1w",
+  "channelTitle": "PPFAS",
+  "videoCount": 560,
+  "uploadsPlaylistId": "UUmDkUXGj6xVXl4169HqeS1w",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Official Parag Parikh Financial Advisory Services channel (@ppfasltd, 112k subs). Recent titles reference Parag Parikh Flexi Cap / Liquid Fund. Hosts unitholders'-meet Q&As with Rajeev Thakkar."
+ },
+ {
+  "label": "Marcellus / Saurabh Mukherjea",
+  "channelId": "UCjK6_t5lCGl_cX7x7ToBfDQ",
+  "channelTitle": "Marcellus Investment Managers",
+  "videoCount": 425,
+  "uploadsPlaylistId": "UUjK6_t5lCGl_cX7x7ToBfDQ",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Official Marcellus channel (@investwithmarcellus, 90.4k subs). Description: 'official YouTube channel of Marcellus Investment Manager'. Recent titles feature Saurabh Mukherjea firesides. Disambiguated from unrelated 'Marcellus TheSinger'."
+ },
+ {
+  "label": "ValueQuest / Ravi Dharamshi",
+  "channelId": "UCZkG_AOkOU0oOmbistyuFHw",
+  "channelTitle": "ValueQuest",
+  "videoCount": 109,
+  "uploadsPlaylistId": "UUZkG_AOkOU0oOmbistyuFHw",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Official ValueQuest Investment Advisors channel (@valuequest, 6.55k subs). Description: 'ValueQuest Investment Advisors ... PMS, AIF and private equity'. Recent titles feature Ravi Dharamshi (CNBC-TV18, NDTV Profit, Vantage PE day). Disambiguated from 3 unrelated 'ValueQuest' channels (shopping reviews, German GmbH, etc.)."
+ },
+ {
+  "label": "Stallion Asset / Amit Jeswani",
+  "channelId": "UCyNQ6xa2KQA71TnPj7KWfFQ",
+  "channelTitle": "Stallion Asset",
+  "videoCount": 71,
+  "uploadsPlaylistId": "UUyNQ6xa2KQA71TnPj7KWfFQ",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Official Stallion Asset channel (@stallionasset, 10.3k subs, SEBI PMS INP000006129). Recent titles are explicitly 'Stallion Asset Founder Amit Jeswani on CNBC TV 18'."
+ },
+ {
+  "label": "WhiteOak Capital / Prashant Khemka",
+  "channelId": "UCLyiq2guhV3_3alg7ifUkBg",
+  "channelTitle": "WhiteOak Capital",
+  "videoCount": 267,
+  "uploadsPlaylistId": "UULyiq2guhV3_3alg7ifUkBg",
+  "layer": "external-investor",
+  "region": "india",
+  "filter": "longform",
+  "status": "resolved",
+  "note": "Official WhiteOak Capital channel (@whiteoakcapital, 5.16k subs). Description: 'WhiteOak Capital Group ... investment management and advisory'. Founded by Prashant Khemka. Note: recent uploads are heavily AMC/marketing creatives, not all founder talks."
+ },
+ {
+  "label": "SageOne / Samit Vartak",
+  "channelId": "",
+  "channelTitle": "",
+  "videoCount": 0,
+  "uploadsPlaylistId": "",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "no-official-channel",
+  "note": "No real SageOne Investment Managers channel exists. Channel-type search for 'SageOne Investment Managers' returned only the KNOWN-BAD 'Relentless Forex' (@azamkhan-pq3vq, forex spam) plus unrelated 'AlphaLogix Ltd.' Confirmed no SageOne / Samit Vartak owned channel. Fall back to per-person curated clips (Samit Vartak appears as guest on third-party channels)."
+ },
+ {
+  "label": "Solidarity / Manish Gupta",
+  "channelId": "UC_xMGz8_oZEElzLrGRSvooA",
+  "channelTitle": "ConversationswithSolidarity",
+  "videoCount": 4,
+  "uploadsPlaylistId": "UU_xMGz8_oZEElzLrGRSvooA",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Correct Solidarity channel. Description: 'Solidarity Advisors Pvt Ltd was founded by Mr Manish Gupta. We are a boutique asset manager managing over INR 1900 Crore'. Recent titles are 'Solidarity Advisors interviews ...'. The prior 'Annual Investment Meeting' (@annualinvestmentmeeting, AIM Congress global foundation) was WRONG and is rejected. Caveat: only 4 uploads exist on this official channel."
+ },
+ {
+  "label": "2Point2 Capital",
+  "channelId": "",
+  "channelTitle": "",
+  "videoCount": 0,
+  "uploadsPlaylistId": "",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "no-official-channel",
+  "note": "No official 2Point2 Capital YouTube channel. Channel-type search returns empty; forHandle '2point2capital'/'2Point2Capital' resolve to nothing; no self-owned '2Point2' channel appears in video search. Their content surfaces only on third-party channels (CNBC-TV18, ET Prime, PMS AIF Bazaar, Indian Investing Conclave). Fall back to per-person curated clips."
+ },
+ {
+  "label": "SOIC",
+  "channelId": "UCB7GnQlJPIL6rBBqEoX87vA",
+  "channelTitle": "SOIC",
+  "videoCount": 556,
+  "uploadsPlaylistId": "UUB7GnQlJPIL6rBBqEoX87vA",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Official SOIC channel (@soicfinance, 507k subs). Description: 'School of Intrinsic Compounding -SOIC, ... India who wish to learn how to invest'. Indian equity-research hub. Disambiguated from the separate satellite channels 'SOIC Clips' (@soicclips) and 'StockScans' (same house) and from giant unrelated channels (Vsauce, Sonic Gang) that the bare 'SOIC' query surfaced."
+ },
+ {
+  "label": "Safal Niveshak / Vishal Khandelwal",
+  "channelId": "UCDpRrAXMYlxFz3a5-z8pE7w",
+  "channelTitle": "Vishal Khandelwal",
+  "videoCount": 256,
+  "uploadsPlaylistId": "UUDpRrAXMYlxFz3a5-z8pE7w",
+  "layer": "external-investor",
+  "region": "india",
+  "status": "resolved",
+  "note": "Primary = Vishal Khandelwal's own channel (@khandelwal.vishal, 74.1k subs, 256 vids), description 'my home on YouTube', recent value-investing titles (incl. Charlie Munger). This is the larger/active one. A second, smaller 'Vishal Khandelwal' (@safalniveshak, 14.1k subs, 25 vids) carries the 'Safal Niveshak' brand + 'The One Percent Show' branding; if both are wanted, that secondary channelId is UCcXACV7kOf0zMGIGZx0NSeg. Chose the @khandelwal.vishal channel as the canonical primary."
+ },
+ {
+  "label": "Aswath Damodaran",
+  "channelId": "UCLvnJL8htRR1T9cbSccaoVw",
+  "channelTitle": "Aswath Damodaran",
+  "videoCount": 1406,
+  "uploadsPlaylistId": "UULvnJL8htRR1T9cbSccaoVw",
+  "layer": "external-investor",
+  "region": "global",
+  "status": "resolved",
+  "note": "Official channel (@aswathdamodaranonvaluation, 963k subs). Description: 'I teach corporate finance, valuation and investment philosophies at the Stern School of Business at New York University'. Recent titles (SpaceX valuation, Tim Cook legacy) confirm. Disambiguated from copycat 'Damodaran_StockAnalyst' / 'Damodaran-Analyst Stock'."
+ },
+ {
+  "label": "Mohnish Pabrai",
+  "channelId": "UCw-OcYmKtk7ut-Ay7hIBaWg",
+  "channelTitle": "Mohnish Pabrai",
+  "videoCount": 121,
+  "uploadsPlaylistId": "UUw-OcYmKtk7ut-Ay7hIBaWg",
+  "layer": "external-investor",
+  "region": "global",
+  "status": "resolved",
+  "note": "Official channel (@mohnishpabrai, 164k subs). Description references ChaiWithPabrai.com and dakshana.org. Recent titles are Mohnish Pabrai lectures/interviews. Disambiguated from 'Dakshana Foundation', 'Pabrai Wagons ETF', and fan channel 'Mohnish Pabrai Lessons'."
+ },
+ {
+  "label": "Guy Spier",
+  "channelId": "UCPKvc8JeWXDJz08n0DfF1Xg",
+  "channelTitle": "Guy Spier",
+  "videoCount": 154,
+  "uploadsPlaylistId": "UUPKvc8JeWXDJz08n0DfF1Xg",
+  "layer": "external-investor",
+  "region": "global",
+  "status": "resolved",
+  "note": "Guy Spier (Aquamarine) channel (@gspier12, 26.2k subs, 154 vids) — the larger active one; recent titles are VALUExBRK 2026, Mohnish Pabrai / Charlie Munger content, his own clinical-trial vlog (consistent with Guy Spier personally). A second self-described 'personal channel / sandbox' (@gspier, 1.74k subs, 81 vids) also exists, id UCPMUN-eRlsSQuupLKl68NUQ. Chose @gspier12 as canonical. Disambiguated from aggregator 'YAPSS'."
+ },
+ {
+  "label": "Fundsmith / Terry Smith",
+  "channelId": "UCEW0yRVs0CbqT9CrP8i3mSQ",
+  "channelTitle": "Fundsmith LLP UK",
+  "videoCount": 27,
+  "uploadsPlaylistId": "UUEW0yRVs0CbqT9CrP8i3mSQ",
+  "layer": "external-investor",
+  "region": "global",
+  "status": "resolved",
+  "note": "Official Fundsmith channel (@fundsmith, 13.5k subs). Description: 'investment management firm established in 2010 by Terry Smith'. Recent titles are Terry Smith clips. Hosts free annual shareholder meetings. Low public videoCount (27) because long AGM videos are periodically re-organised; uploads playlist still captures all currently-listed."
+ },
+ {
+  "label": "Howard Marks",
+  "channelId": "UCfzbRPUn_YvJCl6npbZKXJA",
+  "channelTitle": "Oaktree Capital",
+  "videoCount": 285,
+  "uploadsPlaylistId": "UUfzbRPUn_YvJCl6npbZKXJA",
+  "layer": "external-investor",
+  "region": "global",
+  "status": "resolved",
+  "note": "Official Oaktree Capital channel (@oaktreecapital, 77k subs). Description: 'Oaktree's official YouTube Channel ... global investment managers specializing in alternative...'. Recent titles include 'Howard Marks: TBPN (2026)' and Oaktree Conference outlooks. Hosts Howard Marks memos/talks. Disambiguated from unrelated 'OaktreeFundingCorp.', 'OakTree Premium Finance', and a tiny imposter 'Oaktree Capital' (1 sub)."
+ }
+]

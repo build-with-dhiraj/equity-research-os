@@ -4447,6 +4447,318 @@
       "run_id": "zrpQLfbQPm9OOuPMt",
       "status": "SUCCEEDED",
       "logged_at": "2026-06-17T01:53:13.212648+00:00"
+    },
+    {
+      "task": "web_page",
+      "source_url": "https://25iq.com/2014/02/22/a-dozen-things-ive-learned-from-charlie-munger-about-mental-models-and-worldly-wisdom/",
+      "actor": "apify/rag-web-browser",
+      "run_id": "ZJoj4k8r4rqjLuW4m",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T03:21:44.631912+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=D6h5bvxnBKk",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "EqoXShYFsaewazVFl",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T03:40:41.182889+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=YFS5JBgz1Xc",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "9QeEHeMJslaoPjGyH",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T03:55:37.351458+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=uYNsSeYjkp4",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "coDhXceuZszG61azF",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T04:21:10.772653+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=iG1uuEjywbs",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "GqVGdLBurOJKCXfvw",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T05:34:31.526266+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=H2nAbr9aFk0",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "kzNmFOdjuVZzwhztg",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T05:34:53.594874+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=kpab4veU-Ak",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "r6CTtOahXCQpT2Yqw",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:43:05.057694+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=6kjbn4lqQsA",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "0FjdC0fIu4yXBxKxO",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:43:21.112799+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=MaWtOm8jdSw",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "aHPdCb2RyABmcZr2r",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:43:42.992607+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=ynvn5tOfB-s",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "xFnXnTaiwl2qcxQxe",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:43:58.706423+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=oyoCJEblsaM",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "q2UiMXLUpSfYkQ1fn",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:46:12.491099+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=U1N69f6TDC4",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "c4O9jq1mQ5rh0zKkt",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:46:27.531231+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=wLPTA0RrtdQ",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "hKsSx3n9oEKWNNDP8",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:46:42.594635+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=W8vYeazBox4",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "LTjfNh08vF8kkN6Xg",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:47:04.475729+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=UYgfsBsgkoM",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "9XN8KDAblfxyfZrvB",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:47:19.789057+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=9NuatuIQx44",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "WCIEFo6GPEGdjdTjN",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:47:40.751793+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=W_YdjOuMFdM",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "UDrGhB3xKgP6gvGiP",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:47:55.668623+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=W6GINF3gL5k",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "vPt9eDivupqFtNOKo",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:48:10.753641+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=hh3_eZYORvA",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "OExEzXAaRaRyI2P9Z",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:48:26.173526+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=_XmiaDA5eZc",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "Pr9d9asLi2SVpcgmr",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:48:41.418824+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=zsmHZPzwi70",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "eBaSyXALUQp8xr0r3",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:48:56.593690+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=QkBNC3NGRMw",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "8f56gqWahROI3Klv8",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:49:11.505865+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=8_X8xxH00m8",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "nPQmbSIL04PsTsuM3",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:49:26.784626+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=f1lj9GeutRk",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "EMUgcaGZTqTmBMLXd",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:49:42.258803+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=oAqZciN8PyE",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "YGOvbClDSpU80erA0",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:49:57.261852+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=_rJj2rjjCqU",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "yNjHJCVNC0U5eaoeZ",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:50:24.307019+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=IoHR1XMFZzw",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "Zaymk5rTFzNUifkVj",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:50:40.698220+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=6t51q1vxkq8",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "jz22pCVTEs3HJbnu3",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:51:13.537420+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=klMbdF2d3J4",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "ARV6WOiUOzKKckNgh",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:51:29.303397+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=NaFU5F8hI6E",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "XNMAxv6JD3gBogUkP",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:51:45.161629+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=dKCalbTR-yA",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "OvFOE5eng7CTMp7ng",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:51:54.588071+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=06gUb9y0Urc",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "G2kY48HgaE8aFiMad",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:52:10.411941+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=m9kfU1_nTfA",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "2lUSqHvv9D3KNFheO",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:52:26.148817+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=CAkktkXIJRE",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "aYPNfFDaUyfGiEMSy",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:52:47.640737+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=qUDdpogJkaY",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "5U8t4c6D8LTYyW8Fr",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:53:03.487857+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=fVhJLHREk9E",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "DIHo0lllBQ7fdREM8",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:53:24.562999+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=fVhJLHREk9E",
+      "actor": "starvibe/youtube-video-transcript",
+      "status": "error",
+      "error": "HTTP 400 POST /acts/starvibe~youtube-video-transcript/runs: {\n  \"error\": {\n    \"type\": \"invalid-input\",\n    \"message\": \"Input is not valid: Property input.videoUrls is not allowed.\"\n  }\n}",
+      "logged_at": "2026-06-17T06:53:25.507354+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=fVhJLHREk9E",
+      "actor": "karamelo/youtube-transcripts",
+      "run_id": "CZCelUlQLQWSibRWr",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:53:41.003914+00:00"
+    },
+    {
+      "task": "youtube_caption",
+      "source_url": "https://www.youtube.com/watch?v=Un9e5T0pxNI",
+      "actor": "supreme_coder/youtube-transcript-scraper",
+      "run_id": "pneOoLydplDOpZY4i",
+      "status": "SUCCEEDED",
+      "logged_at": "2026-06-17T06:53:56.680368+00:00"
     }
   ]
 }
