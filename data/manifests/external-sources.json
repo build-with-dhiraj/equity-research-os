@@ -1,5 +1,5 @@
 {
-  "_doc": "Per-source registry for 60_ingest_external.py (the reusable external-canon orchestrator). Each source declares its capture method, vault layer, optional analyst_role, canon_weight (per-layer down-weight hint), and ToS status. Only the 'captured' capture method has a WORKING path in Phase 1 (distill-from-already-held content, zero scraping). The pdf/defuddle/youtube methods are stubbed with TODOs — they route to the proven repo-native / JoVE-Apify tooling when implemented (Phase 1 scrape sources: Nomad, Motilal WCS, Li Lu).",
+  "_doc": "Per-source registry for 60_ingest_external.py (the reusable external-canon orchestrator). Each source declares its capture method, vault layer, optional analyst_role, canon_weight (per-layer down-weight hint), and ToS status. WORKING capture paths in Phase 1: 'captured' (distill-from-already-held content, zero scraping — Tambades), 'youtube' (named video IDs via the proven Apify youtube_caption chain, with free-transcript fallback — Li Lu), and 'pdf' (download free text PDF -> local pdftotext -> idempotent cache under data/apify_runs/_external_captures/<author_slug>/<sha10>.txt — Nomad letters, Motilal WCS; scanned/image PDFs STOP loud pointing at the parseforge Apify OCR fallback). The 'defuddle' (blog) path remains a stub for a later phase. To add a PDF source: capture=pdf, pdf_urls=[...], optional pdf_titles={url:title}, author_slug.",
   "_canon_weight_policy": "perspectives layer 0.7, canon layer 0.5 (matches 32_consult_brain._LAYER_WEIGHTS). The model never decides this; the orchestrator stamps it from the source's layer.",
   "sources": {
     "vaibhav-tambade": {
@@ -46,6 +46,42 @@
       "source_origin": "Li Lu — Columbia Business School lectures",
       "tos_status": "youtube transcript via supreme_coder/youtube-transcript-scraper (named video IDs only, <=4, ~$0.002); free 2010 transcript PDF fallback if captionless. Fair-use distillation of transferable principles only, short quotes.",
       "lens_note": "Distill Li Lu's TRANSFERABLE PRINCIPLES (circle of competence, intrinsic value + margin of safety, the 'capacity to suffer'/long-horizon temperament, why a few great ideas suffice, value-investing-in-emerging-markets discipline) — NOT stock picks."
+    },
+    "nomad-sleep": {
+      "author_slug": "nomad-sleep",
+      "display_name": "Nick Sleep & Qais Zakaria (Nomad Investment Partnership)",
+      "layer": "external-investor",
+      "analyst_role": null,
+      "canon_weight": 0.85,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://igyfoundation.org.uk/wp-content/uploads/2021/03/Full_Collection_Nomad_Letters_.pdf"
+      ],
+      "pdf_titles": {
+        "https://igyfoundation.org.uk/wp-content/uploads/2021/03/Full_Collection_Nomad_Letters_.pdf": "The Full Collection of the Nomad Investment Partnership Letters to Partners, 2001-2014"
+      },
+      "source_origin": "Nomad Investment Partnership Letters 2001-2014",
+      "tos_status": "free archive — IGY Foundation full-collection PDF (compiled & released by Sleep & Zakaria, Spring 2021). Text PDF -> pdftotext (no Apify). Fair-use distillation of the LENS only, short quotes.",
+      "lens_note": "Distill the LENS, not a letter-by-letter summary and NOT stock tips: 'scale economics shared', destination/terminal-value thinking, the Costco/Amazon-style compounding insight, ultra-low-turnover hold-forever temperament, and buying mispriced expectations."
+    },
+    "motilal-wcs": {
+      "author_slug": "motilal-wcs",
+      "display_name": "Motilal Oswal Wealth Creation Study (Raamdeo Agrawal, QGLP)",
+      "layer": "external-investor",
+      "analyst_role": null,
+      "canon_weight": 0.85,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://www.motilaloswalwcs.com/content/dam/motilal-mf/wcs-pdf-image/pdf-wcs-eries-page/Wealth-Creation-Study-25-2020.pdf",
+        "https://www.motilaloswal.com/content/dam/mofsl-website-adobe/investor-relations/wealth-creation/wc30.pdf"
+      ],
+      "pdf_titles": {
+        "https://www.motilaloswalwcs.com/content/dam/motilal-mf/wcs-pdf-image/pdf-wcs-eries-page/Wealth-Creation-Study-25-2020.pdf": "25th Annual Wealth Creation Study (2020) — The QGLP Checklist: 25 questions, 25 frameworks",
+        "https://www.motilaloswal.com/content/dam/mofsl-website-adobe/investor-relations/wealth-creation/wc30.pdf": "30th Annual Wealth Creation Study (2025)"
+      },
+      "source_origin": "Motilal Oswal Annual Wealth Creation Study",
+      "tos_status": "free official PDFs from motilaloswal.com / motilaloswalwcs.com (the QGLP-defining 25th edition + the most-recent 30th). Text PDFs -> pdftotext (no Apify). Fair-use distillation of the QGLP LENS only, short quotes.",
+      "lens_note": "Distill the LENS (India-context): the QGLP framework (Quality of business + management, Growth, Longevity of competitive advantage, Price/valuation), India wealth-creation patterns, 'buy right, sit tight', and the value-migration / pricing-power findings. NOT a buy list."
     }
   }
 }
