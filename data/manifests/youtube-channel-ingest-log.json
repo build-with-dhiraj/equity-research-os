@@ -3115,6 +3115,917 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "WhiteOak Capital / Prashant Khemka",
+      "channel_slug": "whiteoak-capital",
+      "author_slug": "prashant-khemka",
+      "tag": "yt-whiteoak-capital-20260617T093143",
+      "at": "2026-06-17T09:31:43.160305+00:00",
+      "n_enumerated": 267,
+      "n_kept_after_filter": 69,
+      "n_dropped_by_filter": 198,
+      "transcription": {
+        "requested": 69,
+        "from_cache": 0,
+        "apify_batch": 53,
+        "whisper_backlog": 16,
+        "errors": 0,
+        "apify_runs": 1
+      },
+      "n_transcribed": 53,
+      "n_candidates": 212,
+      "n_after_dedup": 211,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 196,
+      "n_quotes_stripped": 106,
+      "checker_drops": [
+        {
+          "reason": "over-cap",
+          "claim": "Continuous category expansion and a culture of rapid experimentation are essential for sustaining growth and margin impr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business with strong governance is a prerequisite for long-term outperformance, and portfolios are constructed to over"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Alpha generation is primarily attributed to stock selection within sectors and market caps, rather than attempting to ti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance comes from maintaining a high strike rate of successful investments and ensuring that winners "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "For new-age or high-growth business models, focus on the ability to generate healthy cash flows at scale and asset-light"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained portfolio outperformance is best achieved by systematically avoiding companies with poor governance, even if t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating managers and strategies over full market cycles, rather than short-term periods, is essential to avoid chasin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Gradually reducing extreme underweights in benchmark segments, even those with governance concerns, can be necessary to "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A large, well-resourced research team enables effective management of a highly diversified portfolio, allowing for great"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A business's governance quality is a primary filter; poor governance disqualifies even if recent returns are strong."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintain deliberate underweight exposure to sectors with governance or alignment concerns, but adjust gradually to mitig"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A well-resourced research team enables broad portfolio diversification without sacrificing alpha, contrary to the concen"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Alpha generated during down markets is far more valuable over time than alpha generated in up markets, due to the compou"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating a manager's skill requires looking at the overall portfolio and long-term strike rate, not fixating on indivi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The frequency of mistakes is less important than their magnitude; small losses on mistakes can be offset by large gains "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Do not extrapolate recent outperformance in hot market segments (e.g., small/mid caps or PSUs) into the future, as cycle"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Alpha generated during down markets compounds to a much greater long-term advantage than similar alpha in up markets, ma"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should avoid extrapolating recent market trends or short-term performance into the future, as cycles often rev"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating a manager’s skill requires analyzing the portfolio as a whole rather than fixating on individual winners or l"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "When segment or stock valuations run ahead of underlying fundamentals, prudent managers trim exposure selectively to man"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Staying invested for a long period is far more important than trying to time entry or exit points, as the difference in "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Delaying or pausing systematic investments forfeits the compounding benefit on missed contributions, leading to lower ov"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The frequency (daily, weekly, monthly) and specific date of systematic investments have an immaterial impact on long-ter"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The probability of negative or subpar returns from systematic investing approaches zero as the investment horizon extend"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Scalable growth opportunities are often found in large, underpenetrated markets where structural advantages (like talent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Great businesses are identified by superior return on incremental capital, scalable long-term opportunities, and strong "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Integrated business models that provide end-to-end services under one roof create durable competitive advantages in outs"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong regulatory compliance and respect for intellectual property are critical qualifiers for long-term partnerships an"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Mutual funds maintain greater benchmark awareness and risk mitigation, resulting in more consistent outcomes and narrowe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Government ownership and management selection create structural uncertainty in terminal value, making such companies les"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Chasing market segments based on recent outperformance is unreliable and does not consistently generate alpha; instead, "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are identified by their ability to deliver sustainable high ROIC and gain market share, especially wh"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize companies with strong governance, as poor governance is a persistent source of risk and underperformance, eve"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Performance should be assessed from 'like point to like point' in the cycle, accounting for the portfolio's specific fac"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained alpha is best generated through skillful stock selection across sectors and market caps, not by concentrated b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises exhibit a triad: superior return on incremental capital, scalable long-term opportunity, and strong e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritizing allocation to well-governed companies is a dominant factor in portfolio construction, as governance quality"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Performance should be evaluated from 'like point to like point' in the cycle, meaning periods with similar exposures to "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent alpha from diversified stock selection across sectors and market caps is evidence of skill, whereas concentra"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Allocating to industrials can act as a partial hedge against cyclical outperformance of government-owned, commodity, or "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Markets in democracies trade at a substantial premium due to superior protection of property rights and enforceability o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong corporate governance is a primary filter for sector and company selection, with sectors like real estate often ex"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment returns depend on both fundamental business analysis and the valuation at entry; neither can be ignored."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Discounted Cash Flow is the most fundamental valuation method, applicable even to tech and IT companies despite disrupti"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A granular distribution of performance across many holdings indicates skill rather than luck, making future outperforman"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a large number of holdings expands the investable universe, allowing access to more alpha opportunities, esp"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Only teams with deep research resources and high-caliber analysts can safely harness alpha from small and mid-cap stocks"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio metrics like number of holdings or turnover should be treated as byproducts of the investment process, not as "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even small position sizes can cumulatively drive meaningful portfolio alpha, as consistent smaller gains add up over tim"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Expected equity market returns should be anchored to nominal GDP growth plus dividend yield over long cycles, not short-"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Staggering investments over time acts as a form of insurance against market timing risk, especially when deploying large"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying and investing in category winners is key to capturing long-term consumption growth, regardless of short-term"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A portfolio with granular, well-distributed contributors and detractors is more likely to reflect repeatable skill rathe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A larger number of holdings expands the investable universe and provides greater flexibility to generate alpha, especial"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Only well-resourced teams can effectively research and manage a broad portfolio; for smaller teams, concentration is a p"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Turnover and number of holdings are byproducts of the investment process and should not be treated as goals; focusing on"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stock selection skill is more valuable and repeatable than sector or market cap allocation, as allocation effects tend t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Performance should be measured from like-to-like points in a market cycle, not over arbitrary three- or five-year period"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Favoring well-governed companies and underweighting poorly governed or government-owned sectors is expected to generate "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even the best long-term performers experience periods of underperformance, so it is unrealistic to expect consistent out"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance is best achieved by focusing on stock selection skill rather than relying on sector or market "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Even the best-performing strategies and franchises will experience periods of underperformance, so judging quality requi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio construction should overweight segments with higher alpha potential (e.g., mid/small caps, well-governed compa"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Performance should be measured from like point to like point in a market cycle, not over arbitrary periods, to fairly as"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions based on macroeconomic events or worries are futile and increase risk of substantial losses; durabl"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Perceived market uncertainty is a constant; investors should recognize that uncertainty always feels elevated in the pre"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term equity returns are anchored to nominal GDP growth plus dividend yield, not short-term price movements or macro"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Bottom-up analysis focused on company-specific fundamentals is superior to macro-driven approaches for identifying durab"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing business value should be grounded in cash flow analysis rather than earnings or accounting profits."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Great businesses are identified by their ability to generate superior returns on incremental capital and to scale effici"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Effective management is essential, both in execution and governance, to realize a business’s growth and cash flow potent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Staying fully invested and not attempting to time the market is key to long-term compounding, as market timing is seen a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance is best achieved through superior stock selection rather than making aggressive sector or mark"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A portfolio with a broad base of contributors and no single large detractor suggests skillful risk management and is les"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In consumer discretionary, disciplined growth with robust backend infrastructure is critical; rapid expansion without it"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A durable franchise in consumer discretionary is marked by 'remarkability'—the ability to consistently delight customers"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investing in a sector simply because it is a strong theme or experiencing rapid growth does not guarantee durable value "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a larger, unconstrained portfolio enables access to a broader opportunity set, including smaller-cap compani"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are best identified through company-specific analysis rather than top-down sectoral calls, as sector-"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A durable franchise leverages technology as a differentiator to distance itself from competition, not merely as a cost e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance is primarily attributed to stock selection rather than sector or market cap allocation."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A well-distributed set of contributors and detractors in a portfolio indicates skill and effective risk management, redu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Persistent underweighting or exclusion of sectors like utilities, commodities, and PSUs is based on a belief that these "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attribution analysis and performance evaluation are meaningful only over multi-year periods, as short-term results are o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term value in consumer discretionary sectors accrues disproportionately to companies that actively develop and shap"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sustained success in consumer discretionary businesses requires disciplined growth, balancing expansion with backend cap"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A key marker of a durable consumer discretionary franchise is 'remarkability'—the ability to delight customers so much t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In consumer discretionary, enduring greatness is achieved by delivering either exceptional value or exceptional experien"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable wealth management franchises prioritize customer-centricity and leverage technology for mass personalization, en"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term outperformance depends on remaining invested and diversified, as missing brief periods of strong returns can d"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A robust equity portfolio for Indian investors should combine domestic equities, complementary emerging markets, and glo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A supportive, innovation-friendly regulatory environment is foundational for durable wealth management businesses, enabl"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing a country's or company's resilience to global macro shocks involves comparing its direct and second-order expo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong relative performance is a primary driver of capital inflows, regardless of macro narratives or fund structure cha"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market risk is objectively gauged using the VIX index; higher VIX signals elevated risk but not necessarily greater down"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation multiples must be interpreted in the context of prevailing interest rates; lower rates justify higher multiple"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Mid-cap market leaders often operate in underpenetrated industries, so their small size reflects sector immaturity rathe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Policy tailwinds like PLI schemes, GST-driven formalization, and rising per capita income disproportionately benefit mid"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A bottom-up approach focusing on industry trends and penetration data helps surface mid-cap leaders poised for outsized "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Professional managers must be price-conscious and willing to take profits in market leaders when valuations discount mul"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Simplicity and reduction of choice overload are key drivers for the adoption of passive funds, especially among digital-"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "In mature markets like the US, alpha has shifted from public mutual funds to private alternatives, as public markets bec"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "High sectoral and company diversity in a market, as seen in India, expands the opportunity set for active managers to ge"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment products and strategies should be selected based on individual goals and relevance, not on prevailing market "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should be grounded in empirical evidence rather than prevailing media narratives or investor hyster"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Greater alpha can be generated in inefficient market segments like mid/small caps and new listings, provided rigorous re"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoiding poorly governed companies is essential because their unpredictability undermines the reliability of cash flow-b"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Portfolio construction requires balancing the trade-off between maximizing alpha potential and maintaining consistency, "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stock selection is the primary, skill-driven source of alpha, more important than sector or market cap allocation."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent avoidance of government-owned, energy, utilities, and commodity sectors is a deliberate risk factor, accepted"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Significant alpha drawdowns are expected periodically, especially when underweighted sectors outperform, and do not inva"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a broad portfolio across market caps enables early ownership of emerging winners, rather than waiting for th"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to time allocations between large, mid, and small caps based on macro conditions is unreliable; maintaining a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior fund performance depends more on disciplined portfolio construction than on individual stock selection, as macr"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A stable allocation to small and mid caps, rather than extreme swings, increases the likelihood of generating consistent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investors should prefer funds with a demonstrated performance history before allocating significant capital, even if the"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Macro headwinds (like recession fears) do not always translate directly into micro-level demand destruction for technolo"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should be driven by bottom-up analysis of individual companies' execution, management quality, and "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Anchoring to historical valuation multiples (like 5- or 10-year averages) is misleading when the structural role of tech"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation multiples should reflect differences in execution quality, management transitions, and capability specializati"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Macro factors are treated primarily as sources of risk, not as sources of alpha or return generation."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Companies and countries with strong governance and democratic institutions consistently trade at valuation premiums due "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions are driven by bottom-up security analysis rather than sectoral or macro forecasts."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Cross-market and cross-sector investing experience enhances judgment and helps avoid mistakes when evaluating new opport"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sectors with poor governance, heavy regulation, or whose fortunes are driven by unpredictable macro variables are system"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Alpha is primarily generated through stock selection within well-understood, high-quality businesses, rather than throug"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation discipline is maintained by using a first-principles, cash-flow-based DCF approach (opco-finco framework), as "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Macro variables such as interest rates, oil prices, or GDP growth are not used in investment decisions, as there is no e"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses with poor governance are systematically avoided, as controlling shareholders may siphon off cash flows, makin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Macro variables are treated as sources of risk, not as avenues for alpha generation, since their outcomes are unpredicta"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Alpha is pursued primarily through rigorous stock selection rather than sector rotation or top-down market timing, toler"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation relies on a first-principles, cash-flow-based DCF approach, splitting company value into 'opco' (excess return"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "It is extremely difficult to identify where you are in a business cycle in real time; most insights are only clear in hi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Businesses should be selected based on individual fundamentals rather than attempts to time macroeconomic cycles."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a well-balanced portfolio across cyclical and counter-cyclical sectors helps neutralize the impact of unpred"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Staying invested over a long time horizon is superior to trying to time entry and exit points in the market."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to predict or time short-term market movements is futile and akin to flipping a coin; focus should be on long"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A portfolio with a larger number of holdings, supported by a decentralized and well-resourced team, enhances both alpha "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Risk should be managed relative to the benchmark, focusing on avoiding systematic or stylistic biases that could lead to"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Building a deep, decentralized investment team with sectoral expertise and cross-pollination is essential for sustaining"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "WhiteOak Capital prioritizes stock selection based on business quality and attractive valuations, consciously avoiding t"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A balanced portfolio construction, with broad sector and company representation, mitigates systematic and stylistic risk"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are identified by their ability to generate superior returns on incremental capital, scalable opportu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Strong corporate governance and property rights at both company and country levels justify valuation premiums, as they p"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to time the market is not just difficult but impossible, akin to flipping a coin, and no amount of expertise "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Stock selection is a domain where skill and expertise can be developed and applied, unlike market timing, which is gover"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Long-term investor returns are determined by time spent invested in the market, not by attempts to time entry and exit."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The opportunity cost of staying out of the market to time it is so high that even occasional success at timing cannot co"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are distinguished by the sustainability of their profits, not just short-term growth or margin spikes"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Sectors with poor governance, unsustainable cash flows, or weak business models are systematically avoided, regardless o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Evaluating businesses on cash flow multiples, especially excess ROIC cash flow, provides a more reliable assessment of v"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A sector-agnostic approach is maintained, but only sectors and companies with scalable, high-quality, and sustainable bu"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market fluctuations are inevitable; investors should use them to their advantage rather than react emotionally or be pen"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investing should be approached as a long-term endeavor, emphasizing survival and lasting through cycles rather than seek"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Diversifying across asset classes with low correlation improves portfolio resilience and provides comfort during market "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Minimizing frequent portfolio activity and resisting the urge to constantly monitor prices leads to better long-term ris"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Emerging markets like India are structurally more inefficient, offering skilled managers greater alpha opportunities tha"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Durable franchises are often those gaining market share from unorganized or weaker players, especially during periods of"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent alpha is best generated through stock selection skill rather than sector allocation, especially in inefficien"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Poor corporate governance, especially in PSUs, is a disqualifier for inclusion due to misalignment with minority shareho"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent alpha generation is best achieved through skillful stock selection rather than sector allocation, as stock pi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Avoid investing in sectors where you lack an informational or analytical edge, especially those dominated by external ma"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a diversified and balanced portfolio across defensives and cyclicals mitigates risk from market cycles and s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Exclude companies with poor corporate governance from the investable universe, even if they are index constituents, as a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Market valuation multiples must be interpreted in the context of prevailing global bond yields and relative asset class "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Discounted cash flow (DCF) analysis, not P/E multiples, is the appropriate method for valuing both traditional and new-a"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should prioritize the present value of long-term future cash flows over short-term earnings fluctua"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a broadly diversified, bottom-up stock selection process minimizes the risk of sector or thematic concentrat"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Traditional accounting fails to capitalize investments in technology, customer acquisition, and brand-building, which ar"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The intrinsic value of a business is the present value of its future cash flows, not its current profitability, especial"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assessing the sustainability and trajectory of unit economics (e.g., contribution margin per order) is crucial to judgin"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Identifying dominant companies in large, fast-growing markets with positive unit economics and credible management is ke"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining flexibility to own a larger number of names enables access to more opportunities and maximizes returns, espe"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuation should be based on the present value of future cash flows rather than distorted metrics like PE multiples, whi"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Capital should be redeployed from positions where valuations become stretched to alternatives offering higher upside, ra"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investments in ESG and EHS are necessary for building sustainable businesses; companies treating these as optional shoul"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Prioritize analysis of unit economics and long-term cash flow potential over near-term accounting losses when evaluating"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Assess the structural profitability and competitive durability of a consumer internet business by analyzing the ratio of"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Recognize that traditional accounting frameworks often understate the value of intangible assets like brand, network eff"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Segment the consumer internet market and tailor analysis to the unique characteristics, competitive advantages, and adop"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "WhiteOak Capital judges business quality by its ability to deliver superior returns on incremental capital, emphasizing "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "They reject PE multiples as distorted and misleading, preferring a cash flow-based approach using their opco-finco frame"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "WhiteOak maintains a balanced and diversified portfolio across sectors and market caps, believing this approach is optim"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "They disregard macroeconomic forecasts as a basis for investment, focusing instead on stock selection and business funda"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to predict investment returns based on macroeconomic events is futile and distracts from effective bottom-up "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should be driven by bottom-up analysis of individual businesses, not by top-down macroeconomic view"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Valuing businesses should be based on the present value of future cash flows (DCF), not on accounting multiples like P/E"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Maintaining a diversified portfolio allows access to a broader opportunity set, especially in markets with many investab"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Position sizes are actively managed based on the relative upside; as upside shrinks, positions are trimmed, regardless o"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "A durable franchise is judged by superior returns on incremental capital, scalability of growth prospects, and managemen"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Management execution is assessed probabilistically; mistakes are inevitable, but avoiding all risk means missing out on "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Discount rates for valuing future cash flows should reflect prevailing market rates and risk premiums, not historical no"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Attempting to predict investment returns based on macroeconomic events or worries is futile, as such factors are already"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Investment decisions should be driven by bottom-up analysis of individual businesses at attractive valuations, not by to"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The market is a discounting mechanism that reflects the present value of aggregate perpetual cash flows, so short-term s"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Consistent outperformance is best achieved through superior stock selection rather than sector or macro allocation, whic"
+        }
+      ],
+      "written_slugs": [
+        "bottom-up-stock-selection",
+        "risk-adjusted-valuation-framework",
+        "structural-vs-cyclical-opportunity",
+        "wide-and-deep-research-universe",
+        "governance-quality-as-performance-driver",
+        "stock-selection-over-sector-timing",
+        "relative-comparisons-require-context",
+        "durable-advantage-through-operational-excellence",
+        "governance-as-core-quality-filter",
+        "stock-selection-alpha-vs-market-cap-bets",
+        "strike-rate-as-skill-metric",
+        "apples-to-apples-peer-comparison",
+        "operational-excellence-and-tech-stack-as-moat",
+        "hyperlocal-assortment-drives-affinity-and-retention",
+        "asset-light-models-enable-high-roc-at-scale"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3221,
+        "after": 3237,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/intrinsic-value-estimation-is-imprecise.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
