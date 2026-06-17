@@ -169,9 +169,8 @@ def report_channel(label: str, entry: dict | None, rc: int) -> None:
         f"canary={'PASS' if entry.get('canary_passed') else 'FAIL'} "
         f"written={entry.get('n_written')} (exit={rc})")
     log(f"      tiers: requested={tx.get('requested')} cache={tx.get('from_cache')} "
-        f"apify_batch={tx.get('apify_batch')} whisper_local={tx.get('whisper_local')} "
-        f"errors={tx.get('errors')} apify_runs={tx.get('apify_runs')} "
-        f"captionless={tx.get('captionless')}")
+        f"apify_batch={tx.get('apify_batch')} whisper_backlog={tx.get('whisper_backlog')} "
+        f"errors={tx.get('errors')} apify_runs={tx.get('apify_runs')}")
     log(f"      enum={entry.get('n_enumerated')} kept={entry.get('n_kept_after_filter')} "
         f"transcribed={entry.get('n_transcribed')} "
         f"accepted={entry.get('n_checker_accepted')} "

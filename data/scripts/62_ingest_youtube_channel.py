@@ -196,9 +196,20 @@ _LONGFORM_TITLE_RE = re.compile(
 _LONGFORM_MIN_SECONDS = 20 * 60
 
 
-def filter_videos(videos: list[dict], rule: str | None) -> tuple[list[dict], list[dict]]:
-    """Return (kept, dropped). rule == 'longform' applies the noise filter; any
-    other value (incl. None) is the default keep-ALL behaviour."""
+def filter_videos(videos: list[dict], rule: str | None,
+                  allow_ids: list[str] | None = None) -> tuple[list[dict], list[dict]]:
+    """Return (kept, dropped).
+    rule == 'curated'  -> keep ONLY videoIds present in allow_ids (hand-picked
+                          allowlist; used for noisy high-volume channels like
+                          Damodaran where wholesale would over-weight one voice).
+    rule == 'longform' -> noise filter (>= _LONGFORM_MIN_SECONDS or title match).
+    any other value (incl. None) -> default keep-ALL behaviour."""
+    if rule == "curated":
+        allow = set(allow_ids or [])
+        kept, dropped = [], []
+        for v in videos:
+            (kept if v.get("videoId") in allow else dropped).append(v)
+        return kept, dropped
     if rule != "longform":
         return list(videos), []
     kept, dropped = [], []
@@ -415,6 +426,42 @@ def _whisper_transcribe_video(vid: str) -> tuple[str, str, float]:
     return text.strip(), language, secs
 
 
+WHISPER_BACKLOG_PATH = REPO_ROOT / "data/manifests/whisper-backlog.json"
+
+
+def _append_whisper_backlog(channel_slug: str, videos: list[dict]) -> int:
+    """Append captionless videos to the deferred Whisper backlog, dedup by
+    video_id across the whole file. Returns the count of NEWLY added records.
+    These are transcribed later by a Fast-Whisper batch pass — never dropped."""
+    try:
+        existing = json.loads(WHISPER_BACKLOG_PATH.read_text()) \
+            if WHISPER_BACKLOG_PATH.exists() else []
+    except Exception:  # noqa: BLE001 — corrupt/empty file -> start fresh
+        existing = []
+    seen = {r.get("video_id") for r in existing}
+    added = 0
+    for v in videos:
+        vid = v.get("videoId")
+        if not vid or vid in seen:
+            continue
+        existing.append({
+            "video_id": vid,
+            "channel_slug": channel_slug,
+            "title": v.get("title") or vid,
+            "url": f"https://www.youtube.com/watch?v={vid}",
+            "duration_iso": v.get("duration_iso"),
+            "published_at": v.get("publishedAt"),
+            "enqueued_at": datetime.now(timezone.utc).isoformat(),
+            "status": "pending-whisper",
+        })
+        seen.add(vid)
+        added += 1
+    WHISPER_BACKLOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    WHISPER_BACKLOG_PATH.write_text(
+        json.dumps(existing, ensure_ascii=False, indent=1))
+    return added
+
+
 def capture_channel_transcripts(
     videos: list[dict], channel_slug: str, token: str, *, smoke_cap: int | None,
 ) -> tuple[list[tuple[str, str, Path]], dict]:
@@ -436,7 +483,7 @@ def capture_channel_transcripts(
     todo = videos if smoke_cap is None else videos[:smoke_cap]
     units: list[tuple[str, str, Path]] = []
     stats = {"requested": len(todo), "from_cache": 0, "apify_batch": 0,
-             "whisper_local": 0, "errors": 0, "apify_runs": 0}
+             "whisper_backlog": 0, "errors": 0, "apify_runs": 0}
     by_vid = {v["videoId"]: v for v in todo}
 
     def _cache_path(vid: str) -> Path:
@@ -495,53 +542,29 @@ def capture_channel_transcripts(
         else:
             captionless.append(vid)
 
-    # ---- Tier 2: local Whisper for the captionless remainder (NEVER drop) ------
+    # ---- Tier 2: captionless -> Whisper BACKLOG (deferred, never dropped) ------
+    # Simplified pipeline: Apify transcribes captioned videos NOW; captionless
+    # videos are NOT transcribed inline (local Whisper was the run's bottleneck).
+    # Each captionless video is appended to data/manifests/whisper-backlog.json for
+    # a later Fast-Whisper batch pass, and a stub is cached so a re-run never
+    # re-spends Apify on it. NOTHING is dropped — only deferred. The _whisper_backend
+    # / _whisper_transcribe_video helpers remain for that future backlog processor.
     if captionless:
-        print(f"   [whisper] {len(captionless)} captionless video(s) "
-              f"-> local faster-whisper fallback")
-    for vid in captionless:
-        v = by_vid[vid]
-        title = v.get("title") or vid
-        try:
-            text, language, secs = _whisper_transcribe_video(vid)
-        except Exception as e:  # noqa: BLE001 — yt-dlp/download failure = real error
+        added = _append_whisper_backlog(
+            channel_slug, [by_vid[v] for v in captionless])
+        for vid in captionless:
+            v = by_vid[vid]
             _write_cache(vid, {
-                "video_id": vid, "title": title,
+                "video_id": vid, "title": v.get("title") or vid,
                 "url": f"https://www.youtube.com/watch?v={vid}",
-                "captured_via": "yt-dlp-error", "text": "",
-                "error": str(e)[:300],
+                "published_at": v.get("publishedAt"),
+                "duration_iso": v.get("duration_iso"),
+                "captured_via": "whisper-backlog", "text": "",
                 "captured_at": datetime.now(timezone.utc).isoformat(),
             })
-            stats["errors"] += 1
-            print(f"   [yt] {vid}: yt-dlp ERROR ({str(e)[:80]})", file=sys.stderr)
-            continue
-        if not text.strip():
-            # whisper ran but produced nothing (silent/music-only): still not a
-            # drop — record it transparently as an empty whisper result.
-            _write_cache(vid, {
-                "video_id": vid, "title": title,
-                "url": f"https://www.youtube.com/watch?v={vid}",
-                "captured_via": "whisper-local", "language": language,
-                "audio_seconds": round(secs, 1), "text": "",
-                "captured_at": datetime.now(timezone.utc).isoformat(),
-            })
-            stats["whisper_local"] += 1
-            print(f"   [yt] {vid}: whisper EMPTY ({secs:.0f}s audio, lang={language})")
-            continue
-        cache = _write_cache(vid, {
-            "video_id": vid, "title": title,
-            "url": f"https://www.youtube.com/watch?v={vid}",
-            "published_at": v.get("publishedAt"),
-            "duration_iso": v.get("duration_iso"),
-            "captured_via": "whisper-local", "language": language,
-            "audio_seconds": round(secs, 1),
-            "captured_at": datetime.now(timezone.utc).isoformat(),
-            "text": text,
-        })
-        stats["whisper_local"] += 1
-        _emit_unit(text, title, cache)
-        print(f"   [yt] {vid}: whisper-local -> {len(text)} chars "
-              f"({secs:.0f}s audio, lang={language})  ({title[:44]})")
+        stats["whisper_backlog"] += len(captionless)
+        print(f"   [backlog] {len(captionless)} captionless -> "
+              f"whisper-backlog.json ({added} new) — deferred, not dropped")
 
     return units, stats
 
@@ -709,7 +732,7 @@ def ingest_channel(entry: dict, *, api_key: str, apify_token: str,
     result["n_enumerated"] = len(videos)
 
     # STAGE 2 — filter
-    kept, dropped = filter_videos(videos, rule)
+    kept, dropped = filter_videos(videos, rule, entry.get("video_ids"))
     print(f"[filter:{rule or 'keep-all'}] kept={len(kept)} dropped={len(dropped)}")
     result["n_kept_after_filter"] = len(kept)
     result["n_dropped_by_filter"] = len(dropped)
