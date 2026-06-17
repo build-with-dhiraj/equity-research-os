@@ -19,3 +19,12 @@ backups/
 **/token*.json
 node_modules/
 .DS_Store
+
+# Ephemeral run-control markers (regenerated every Scope-C / ingest run)
+data/manifests/*.pid
+data/manifests/scope-c-run.DONE
+data/manifests/scope-c-run.FAILED
+# Empty working stub (not a committed manifest)
+data/manifests/youtube-india-candidates.json
+# Obsidian per-session UI layout — pure churn (graph.json view-config stays tracked)
+vault/.obsidian/workspace.json
