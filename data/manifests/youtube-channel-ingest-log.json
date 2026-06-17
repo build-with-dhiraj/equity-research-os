@@ -12018,6 +12018,3941 @@
         "n_perspectives_returned": 1
       },
       "result": "written"
+    },
+    {
+      "label": "Howard Marks",
+      "channel_slug": "oaktree-capital",
+      "author_slug": "howard-marks",
+      "tag": "yt-oaktree-capital-20260617T103454",
+      "at": "2026-06-17T10:34:54.334672+00:00",
+      "n_enumerated": 285,
+      "n_kept_after_filter": 285,
+      "n_dropped_by_filter": 0,
+      "transcription": {
+        "requested": 285,
+        "from_cache": 0,
+        "apify_batch": 244,
+        "whisper_backlog": 41,
+        "errors": 0,
+        "apify_runs": 3
+      },
+      "n_transcribed": 244,
+      "n_candidates": 975,
+      "n_after_dedup": 967,
+      "n_checker_accepted": 15,
+      "n_checker_rejected": 952,
+      "n_quotes_stripped": 9,
+      "checker_drops": [
+        {
+          "reason": "not-a-principle",
+          "claim": "Selecting reading material that aligns with one's professional expertise deepens understanding and sharpens investment j"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exposure to narratives and biographies from varied fields provides transferable mental models for analyzing business cha"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying historical disruptions and revolutions helps invert current assumptions and anticipate non-linear risks in mark"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Engaging with stories of perseverance and long-term effort reinforces the value of patience and emotional resilience in "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Bubbles are driven not by technological or financial developments themselves, but by excessive optimism and investor psy"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Technological bubbles that fund infrastructure for transformative progress ('inflection bubbles') can create lasting val"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The newness and unpredictability of transformative technologies make it difficult to assess winners, intrinsic value, an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Equity is the appropriate instrument for highly uncertain, winner-take-all technological revolutions, while debt can mag"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Credit spreads serve as a real-time measure of risk in the market, and their tightness must be evaluated relative to und"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rapid capital inflows can pressure investors to deploy funds hastily, often leading to lower underwriting standards and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing where we are in the market cycle—such as anticipating slowdowns or recessions—should guide investment select"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Isolated incidents of fraud should not be generalized as systemic risk, but they can signal the need for heightened dili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The convergence of public and private credit markets broadens the opportunity set for both investors and borrowers, enab"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective portfolio construction should focus on desired outcomes—such as yield, liquidity, and volatility management—ra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adding non-core and esoteric credit assets (e.g., asset-backed finance, sectoral niches) enhances diversification and ca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managers with the ability to underwrite and allocate across the full spectrum of credit markets—liquid, private, corpora"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong, values-driven organizational culture that prioritizes community and mutual support can be a durable competitiv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that foster long-term relationships with stakeholders and communities are more resilient and trustworthy."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When employees are aligned with a mission beyond profit, engagement and collective effort are amplified, strengthening t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active philanthropic involvement signals responsible stewardship and can reinforce a firm's reputation and stakeholder l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Defaults and occasional frauds are an inevitable and normal part of investing in subinvestment grade or riskier markets,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor attitudes toward risk fluctuate cyclically, with good times breeding complacency and lower standards, and bad t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior credit analysis relies on assembling a mosaic of inferences and probabilities rather than waiting for a single "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The biggest payoff in detecting credit defects comes from being early, as waiting until consensus forms means the price "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managers with experience navigating multiple credit cycles are better equipped to handle downturns and underperforming c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In highly competitive markets with rising leverage and tightening spreads, prudent capital deployment and selectivity ar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigorous upfront due diligence, especially on off-balance sheet exposures, is a key defense against portfolio losses and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a strong, scaled portfolio is fundamental to generating alpha and withstanding market downturns in private cred"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment risk should be borne explicitly and intelligently, balancing financial capacity and willingness to accept ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing investment skill requires evaluating performance over a full market cycle, not just short-term periods, to dis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatility should not be confused with investment risk; the primary concern should be the risk of permanent loss, not pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Short-term performance should be judged relative to peers or benchmarks, but long-term success is defined by meeting abs"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology, not just financial metrics, is the primary driver of market extremes and bubbles."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing requires being contrarian at market extremes—buying when others are fearful and selling when others a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual humility—recognizing the limits of one's knowledge and the role of luck—is essential for sound investment d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judging investment quality requires focusing on the decision-making process, not just outcomes, due to the influence of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results often require being contrarian at market extremes—buying when others are fearful and selling"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to recognize, understand, and manage risk is what separates excellent investors from the rest, not simply ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual humility—admitting what you don't know and recognizing the role of luck—is essential for sound investment d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To outperform, investors must think differently and better than the crowd, not just follow consensus or extrapolate past"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intrinsic value is inherently subjective and must be grounded in a company's current and potential future earning power,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior long-term investment returns depend on accurately appraising fundamentals and paying an appropriate price, as p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology, not fundamentals, often dominates short-term price movements, so patience and awareness of prevaili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies with faster growth, less cyclicality, high free cash flow, and strong competitive moats may warrant above-aver"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempts to override fundamental economic laws, such as supply and demand, inevitably produce unintended negative conseq"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Heavy-handed government interventions—like price controls or tariffs—distort incentives, reduce resource mobility, and o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Free markets do not yield perfect solutions for all, but they reliably produce the best attainable outcomes for overall "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than distorting markets, governments should address undesirable side effects (e.g., job loss) with targeted safet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active community engagement and support for local causes can strengthen a firm's cultural moat, fostering loyalty and co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A tight-knit employee community enhances organizational durability by amplifying positive energy and teamwork."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Purpose-driven initiatives, such as charity events, contribute intangible value to a franchise beyond financial metrics."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Shared experiences outside traditional work settings, like charity events, are effective methods for building team cohes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require prioritizing risk control above all else; avoiding losers is foundational, even as s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acknowledging the limits of knowledge and the prevalence of randomness is essential; excessive certainty is dangerous an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional results often require contrarian positions, especially at market extremes; understanding cycles and consensu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be structured as bets, weighing probabilities and payoffs; intelligent risk bearing means on"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results depend not on buying high-quality assets, but on paying the right price relative to intrinsi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acknowledging uncertainty and practicing intellectual humility is essential for avoiding costly errors and adapting to u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should construct portfolios that are resilient across a range of possible futures, rather than betting on a si"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success comes from identifying and deeply understanding the few critical factors that determine a business’s outcome, ra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Short-term market movements are overwhelmingly driven by investor psychology rather than fundamentals, so durable franch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should own businesses based on strong and improving fundamentals, not because of price momentum or fear of mis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term fundamental investors should disregard short-term events, performance, trading, hyperactivity, and volatility,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid commenting or investing outside their circle of competence, focusing only on areas where they hav"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise is built on a consistent culture of trust, respect, and humility that persists through market cycles"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring value is rooted in a founding philosophy and ideals that remain steady regardless of external changes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intentional hiring of people aligned with core values is essential for long-term organizational strength."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durability is achieved by consistently doing the little things right and making sound decisions over time, not by follow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must accept that certainty is unattainable, especially during upheavals, and make decisions based on logical r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises must be evaluated with attention to second and third order consequences, as economic actions often tr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses thrive when they leverage comparative advantage and accept trade-offs, rather than attempting to override nat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Choosing not to act is itself a decision and should be critically examined with the same rigor as active investment choi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A deeply embedded culture of engagement within an organization strengthens its long-term durability and competitive adva"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active involvement in community initiatives signals a franchise's commitment to broader stakeholder value, reinforcing i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong interpersonal bonds among employees foster resilience and adaptability, supporting the franchise's long-term succ"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term orientation in organizational programs reflects patience and commitment, traits essential for compounding in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market movements are primarily driven by investor psychology, which creates cycles of anxiety and volatility."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatile markets provide opportunities to price risk more accurately, as many participants freeze and fewer are willing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In environments with abundant capital, disciplined asset selection and backing the right businesses with the right partn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Higher interest rates reduce free cash flow and terminal values, leading to lower company valuations and requiring CEOs "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should seek involvement in markets experiencing rapid advancement to capture emerging opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Missing out on transformative market developments can lead to significant regret, underscoring the importance of timely "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors benefit from aligning their activities with regions demonstrating substantial progress and innovation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining an active presence in rapidly evolving markets is a practical approach to capturing durable franchise opport"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The adequacy of a credit investment should be judged by whether its yield spread is sufficient to offset expected credit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The contractual nature of bond returns means that, if held to maturity and the issuer performs, interim price declines a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A key risk in private credit is that rapid capital deployment can lead managers to relax credit standards and reduce mar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active credit managers who can reduce defaults and loss severity through superior credit discernment can make even histo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market bubbles are best understood through investor psychology and emotional excess, not just price charts or financial "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The belief that 'there is no price too high' for a great company is a major warning sign, as it suspends critical valuat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assuming a current market leader will remain dominant indefinitely is risky, as industry leadership is historically diff"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investing requires the discipline to act idiosyncratically—often uncomfortably—by avoiding popular manias an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks values programs where the impact on recipients is directly observable, reinforcing confidence in the initiative's "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes the importance of 'paying forward' as a foundational principle for sustainable, positive franchise cult"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks sees active community engagement and volunteerism as strengthening a franchise's moat by fostering loyalty and goo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks believes small, incremental contributions collectively create outsized positive effects, supporting durable franch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on avoiding defaults and losses is more important than trying to pick the biggest winners; if you avoid the los"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should generally stick to their established normal risk posture, only shifting more aggressive or defensive wh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In credit investing, the power of income (yield) is the main driver of returns, especially when price appreciation is un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Trying to tactically time market entry based on spread movements is nearly impossible to do with consistency; staying ne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Bubbles are best identified by psychological extremeness—irrational exuberance, fear of missing out, and the belief that"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The return on an investment is significantly a function of the price paid for it, regardless of the underlying asset's q"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The perception of 'newness'—whether in technology, business models, or products—often suspends historical valuation anch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assuming today’s dominant companies will remain leaders for decades is risky, as history shows that persistence at the t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective CLO equity investment requires prioritizing credit loss avoidance through deep credit expertise and seasoned p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structuring expertise enables investors to optimize CLO debt terms, reset structures, and extract value, providing a com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The liquidity and active management of CLO loan portfolios allow for dynamic repositioning and credit quality maintenanc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "CLO equity returns are driven by the arbitrage between asset yields and liability costs, making them less sensitive to r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks looks for fundamentally sound businesses whose financial distress is due to balance sheet issues, not operational "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks avoids investing in companies suffering from industry-wide distress, preferring idiosyncratic challenges over stru"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes hands-on operational improvement post-investment, leveraging internal teams to address specific problem"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks seeks investments where downside risk is minimized, aiming for value through special situations and active ownersh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a 'scientist mindset'—being open to rethinking and changing your mind based on new information—prevents overcon"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on what truly matters and shedding distractions increases effectiveness and helps allocate resources to the hig"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Breaking down change management into simple, actionable components enables individuals and organizations to implement an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The manner in which actions are executed is as important as the actions themselves in driving positive, durable outcomes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Given the unpredictability of macroeconomic factors, investors should prioritize diligent underwriting and robust downsi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High income assets often present more credit risk, so selecting for yield alone is insufficient without matching it to r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In sectors with complex or esoteric assets, such as life sciences, specialist direct lenders with domain expertise are b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods when assets are broadly considered uninvestable due to uncertainty or negative sentiment can create opportunitie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When banks retrench from lending due to regulation, liquidity, or risk aversion, inefficiencies and uncrowded opportunit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attaching to pools of contractual cash flows in asset-backed finance provides diversification and reduces correlation to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining flexibility and applying a relative value lens—rather than rigid sector allocations or originator commitment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In asset-backed finance, the core underwriting question is 'will they pay?' rather than 'what will it be worth?', creati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Heightened regulatory capital requirements and risk-weighted asset calculations create structural barriers, favoring exp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset-backed finance is not a homogeneous asset class; only managers who appreciate its complexity and conduct thorough "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should always be conscious of where we are in the market cycle but avoid making bets based on macroeconomic pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Loans originated through personal interaction and used for essential spending perform significantly better than those or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The fundamental distinction between ownership assets and debt assets is essential for asset allocation, as they differ e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selecting a targeted risk posture—balancing aggressiveness and defensiveness—should be the primary decision in portfolio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The goal in investing should be optimization—achieving the best relationship between return and risk—not maximization of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets are not fully efficient, so skillful selection among assets, strategies, and managers can yield superior risk-ad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that aggressive capitalization and unhedged floating-rate debt expose companies to severe shocks during"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks looks for pockets of disruption and distress at the industry level, believing that strong franchises can emerge or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks advises credit investors to ensure they are sizable and flexible within capital structures, able to provide follow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks treats lax credit documents and frequent liability management exercises as red flags, requiring deep diligence and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active engagement with local communities can strengthen a franchise's moat by fostering goodwill and loyalty."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations with clear, socially beneficial missions often create intrinsic value beyond financial metrics."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High employee enthusiasm and participation in company initiatives can signal a quality culture that supports durable fra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Bringing together diverse aspects of employees' lives through company events can create synergistic effects that reinfor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A bifurcated credit market requires investors to distinguish between fundamentally strong borrowers and those with deple"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In an environment with widespread covenant-light debt and liability management exercises, investors must possess legal e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Mezzanine financing becomes increasingly attractive when senior debt is expensive and liquidity is tight, offering fixed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Corporate governance improvements and shareholder-friendly reforms in emerging markets can drive valuation re-ratings, e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises must operate in accordance with economic reality; ignoring fundamental laws like supply and demand le"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong incentives are essential for high productivity and capital allocation; systems that dampen incentives through exc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business requires considering not just first-order regulatory impacts but also the second-order, often coun"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Franchises that thrive are those whose managements pragmatically adapt to economic realities—favoring market-driven solu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A disciplined approach to pricing risk is essential, especially during periods of excess capital and market dislocation,"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of market dislocation present unique opportunities to invest at more attractive risk-adjusted returns, requiring"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigorous asset selection is paramount, favoring larger businesses with substantial equity checks and lower leverage, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Navigating jurisdictional and structural complexity in fragmented markets creates barriers to entry and opens up differe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk fundamentally stems from our ignorance about the range and likelihood of future outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The world often appears more logical and predictable than it truly is, concealing hidden risks beneath a veneer of regul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most consequential events for investors often occur in the extreme, unlikely tails of the probability distribution, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A robust risk assessment requires humility about the limits of our knowledge, especially regarding unforeseen or undefin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors handle risk through accurate, subjective judgment rather than simply accepting risk or expecting rewa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The core challenge is to limit uncertainty while still preserving substantial upside potential."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Outstanding investors develop a superior sense for the probability distribution of future outcomes and the adequacy of r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing is characterized by achieving asymmetry: participating in gains while avoiding many losses."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors rely on subjective, qualitative judgment to assess risk, rather than precise but irrelevant quantitat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk management should be a constant, ongoing process rather than something switched on or off in response to market con"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The goal is to control and intelligently bear risk for profit, not to avoid risk entirely, since risk avoidance leads to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior portfolios are constructed to achieve good returns if things go as expected and to resist declines if they do n"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "An investor's true skill is revealed not by returns alone, but by the amount of risk taken to achieve those returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing is characterized by achieving better gains in good times while limiting losses in bad times—what Mark"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Matching the market in up cycles and losing less in down cycles is a meaningful achievement, even if it doesn't beat the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Simply being more aggressive or more defensive than the market, without discernment or selection skill, does not add val"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk in investing is not singular but comes in many forms, requiring a broad and nuanced assessment beyond just the poss"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Missing opportunities or not taking enough risk is itself a significant form of investment risk that must be considered."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Being forced to sell at market lows due to loss of nerve is a critical risk, often more damaging than buying at market h"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining composure and holding investments through downturns is essential, as recoveries typically surpass previous h"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk often behaves in ways opposite to common intuition; perceived safety can increase actual risk, while perceived risk"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The true level of risk in any activity or investment is shaped not just by its inherent qualities but by how participant"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is often concealed and only revealed under stress or adverse events, making it easy to underestimate until losses o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rare occurrence of loss can mislead investors into believing an investment is safer than it truly is, masking underlying"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is not determined by the inherent quality of an asset but by the price paid for it."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even the highest quality assets can become risky investments if their prices are bid up too high."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Low quality assets can be safe investments if purchased at a sufficiently low price."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success comes from buying things well, not just buying good things."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is best understood as the presence of multiple possible outcomes, only one of which will actually occur."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The future should be viewed as a probability distribution—a range of possible outcomes with varying likelihoods—not as a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even with precise knowledge of probabilities, uncertainty remains because only one outcome will occur in reality."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying solely on expected value can be dangerous if some outcomes, however unlikely, are catastrophic and unacceptable."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk should be defined as the probability of permanent loss, not as volatility, because volatility is only a symptom and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The riskiness of an investment is determined more by the price paid than by the quality of the asset; high-quality asset"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors focus on managing and controlling risk, not avoiding it, by seeking asymmetry—participating in gains "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk cannot be precisely quantified in advance or even in hindsight; it is best assessed through subjective judgment by "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks judges risk as the probability of loss, not volatility, emphasizing that durable franchises should be evaluated fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks asserts that risk cannot be precisely quantified before an investment, so durable franchises must be assessed with"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks cautions that investment outcomes do not reveal the true risk taken, so durable franchises should not be judged so"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks looks for compensation only when there is a real possibility of loss, suggesting that durable franchises should of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Higher perceived risk requires higher expected returns to attract investors, but this does not guarantee those returns w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The relationship between risk and return is not reliably linear; greater risk increases the range of possible outcomes, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should distinguish between expected returns (used to entice risk-taking) and actual returns (which may fall sh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is best understood as the potential for outcomes to be worse than expected, not simply as volatility or higher retu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In markets with significant dispersion and economic fractures, investors must be highly selective, focusing on companies"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A healthy, flexible balance sheet is a key filter for investability, as it enables companies to refinance and extend mat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Default risk must be assessed in the context of when and how a company's capital structure was set, especially if prior "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Issuers should opportunistically access capital markets when liquidity is high and spreads are favorable, rather than wa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Since so much in investing is outside your control, focus relentlessly on producing the highest quality output you can, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize writing and reasoning from lasting, principle-based perspectives rather than reacting to short-term events or"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable insight comes from reconciling apparently opposing or incongruent ideas—especially where theory and practice div"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to distill complex, sophisticated concepts into clear, accessible language is a competitive advantage that b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should optimize for endurance and survivability rather than maximizing short-term returns, as compounding over"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining high leverage with highly volatile assets creates a fragile capital structure that cannot withstand adverse co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology is highly cyclical, with periods of optimism leading to increased risk-taking and leverage, followed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires intelligent risk management and the willingness to endure some losses, rather than attempt"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market prices often diverge wildly from intrinsic value due to swings in investor sentiment, not changes in fundamentals"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatile psychology, not rational analysis, is the main cause of extreme market highs and lows."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should form their own views of value based on company fundamentals, not daily market prices."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors capitalize on Mr. Market's emotional overreactions by buying when prices are low and selling when pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Interest rates act as the underlying climate for investing, shaping profitability, asset values, and risk across all bus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prolonged easy money and declining rates can mask underlying business fragility and inflate perceived investor skill."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Persisting with past strategies in a fundamentally changed environment is folly; investors must adapt to new realities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "With higher yields and lower uncertainty, credit instruments may now offer more attractive risk-adjusted returns than eq"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must recognize when the investment environment has fundamentally changed, as past conditions like ultra-low in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "During periods of market enthusiasm and hype, especially in emerging technologies, prudent investors acknowledge their l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Human nature tends to normalize recent favorable conditions, but investors should invert this tendency and accept that m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustainable growth and investment outcomes are better served by measured, moderate policy actions rather than repeated a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In complex market environments, disciplined credit underwriting is essential to earning attractive risk-adjusted returns"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should remain patient and cautious when economic and market signals are conflicting, rather than prematurely a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When loan supply is constrained, managers may be tempted to lower credit standards, but this increases risk and should b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must carefully scrutinize structured credit risk transfers, as these instruments shift risk but do not elimina"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Taking risk in investing is analogous to making a real sacrifice in chess: you knowingly accept potential loss for the c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment returns often require adopting uncomfortably idiosyncratic, contrarian positions, departing from con"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of an investment decision should be judged by the soundness of the reasoning and process, not by the outcome"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A willingness to live with some losses is essential for investment success; striving for certainty or perfection leads t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Intellectual humility—recognizing one's fallibility and willingness to be proven wrong—is essential for investors to avo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid expressing certainty about future outcomes in fields influenced by psychology and randomness, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market prices are more volatile and less predictable than underlying economic or company fundamentals due to the dominan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Past investment success does not guarantee expertise in forecasting or other domains; luck and environment often play a "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require risk to be actively controlled, not avoided, and risk management is the responsibili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investing demands contrarian thinking, especially at market extremes, and the ability to take positions agai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be made with humility about the limits of knowledge, recognizing randomness and the need for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in investing comes from deep specialization and knowing more than others about a few areas, rather than being a "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leverage amplifies both positive and negative outcomes, so its use must be balanced against the risk of ruin, not just t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with little or no debt and ample cash are more likely to endure extreme volatility and survive across generat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The prudence of leverage depends on the stability and riskiness of the underlying assets; riskier assets warrant less le"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology cyclically swings between overconfidence and fear, leading to excessive leverage in good times and f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In unusually uncertain environments, investors should acknowledge unpredictability, remain cautious, and avoid overconfi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When yields are attractive, investors need not rely on further spread compression to achieve compelling returns; context"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience and risk control are rewarded in credit investing, especially when yields are high and dislocations are likely;"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term trends in interest rates are more significant for investment outcomes than short-term rate changes or central "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment returns require bearing risk; avoiding risk leads to return avoidance."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Taking risk is necessary, but it must be done skillfully, intelligently, and with emotion under control."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success requires willingness to live with some losses; refusal to take risk is unlikely to achieve desired ou"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success depends on the ratio of winners to losers and the magnitude of gains versus losses, not on avoiding al"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When markets have already priced in optimistic expectations, downside surprises become more likely than upside shocks."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rescue financings offer superior risk-reward due to enhanced collateral, stronger creditor protections, and higher yield"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset-backed finance is attractive because its diverse collateral and contractual cash flows reduce idiosyncratic risk a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best opportunities often lie in assets that are widely disliked and underperforming, especially when fundamentals ar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of an investment decision should be judged by the soundness of the process and reasoning, not by the outcome"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing is not about picking the best company but about assessing whether the odds (price versus value) are i"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective investors accept that outcomes are uncertain and make decisions by estimating probabilities, not seeking certa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should size their bets according to the magnitude of their edge and the asymmetry of potential outcomes, betti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investment franchise prioritizes responsibility to clients and stakeholders above pursuing new opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Integrity at both the individual and organizational level is foundational for long-term success and trust in investment "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on avoiding significant losses is a more reliable path to durable results than seeking only winners."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions must be tailored to specific circumstances and goals; there are no universally 'good' investments."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The primary criterion for lending or investing is the quality, track record, and competence of the manager running the f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Capital should be used to create genuine additional value for shareholders and companies, not merely for financial engin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A thorough, granular analysis of each portfolio company's capital structure, performance, and liquidity is essential bef"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term partnership and trust are foundational; repeat business with reliable partners is prioritized over opportunist"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be macro aware—understanding the prevailing economic environment and market expectations—but should not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of widespread market optimism, especially when 'Goldilocks' scenarios are priced in, require heightened vigilanc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In uncertain or shifting macro environments, prioritizing security selection and bottom-up company analysis is more effe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must remain intellectually nimble and willing to change their views as new facts emerge, rather than anchoring"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Interest rates are the dominant environmental variable for investing, shaping valuation, risk-taking, and capital alloca"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Poor capital allocation decisions—malinvestments—are often only exposed as errors during periods of economic or financia"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying financial history provides repeatable patterns and psychological insights that are more reliable for judging ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Frequent or activist central bank intervention distorts market signals and encourages excessive risk-taking, so policy a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assuming ideal macroeconomic scenarios ('Goldilocks thinking') is dangerous because it creates high expectations and lea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Longstanding market tailwinds like low interest rates, globalization, and deregulation are cyclical and their reversal e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Constructing portfolios with sufficient shock absorbers prepares investors to withstand adverse scenarios and capitalize"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In credit investing, the quality of issuers and the sustainability of capital structures become paramount when supportiv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of easy money and low interest rates can make mediocre businesses and investors appear more capable than they tr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Low interest rates encourage risk-taking and speculation, leading investors to lower their standards and accept inadequa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Interest rates set by market forces, rather than central bank intervention, lead to more efficient capital allocation an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment and credit cycles are best understood as a sequence of excesses followed by corrections, where each phase is "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should rigorously question what is considered 'normal' in markets, especially when current conditions differ f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success requires openness to changing one's mind and strategy as the environment evolves, rather than rigidly"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is more profitable to acknowledge uncertainty about the future than to act on strong macroeconomic predictions, as ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods lacking clear market extremes, investors should concentrate on the merits of individual investments rather th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should rigorously question what is considered 'normal' in markets, especially after long periods of unusual co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When markets are neither extremely overvalued nor undervalued—the 'zone of reasonableness'—it is prudent to avoid aggres"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is more profitable to acknowledge the inherent uncertainty of the future than to act on strong, unshakable conviction"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on macroeconomic forecasts, even one's own, is not a sound basis for investment decisions due to the inherent un"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment strategies that succeeded in prior low-rate environments may not perform well in a new regime with higher, mo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In volatile or dislocated markets, investors should emphasize bottom-up analysis of issuer fundamentals rather than top-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in leveraged credit markets increasingly depends on investor flexibility, dynamism, and skill to navigate evolvi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods of rising rates and economic stress, superior credit analysis and avoiding weak credits is more important tha"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Averages can mask growing tail risks; investors must focus on the expanding segment of weak credits rather than relying "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dislocated markets with rising rates create a 'credit pickers market' where careful underwriting and selection of qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excessive leverage and maturity mismatches, encouraged by low borrowing costs, are primary sources of financial fragilit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Judging business durability requires forward-looking analysis, not reliance on recent benign conditions, as the effects "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Excessive leverage and borrowing short to invest long are structural risks that disqualify businesses from being conside"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods of normalized risk, durable franchises are revealed by rigorous credit analysis and underwriting, not by risk"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating franchise durability requires focusing on the growing tail of weak credits, not just market averages, as stre"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that actively engages in community support and charitable activities demonstrates values alignment and long-t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong internal team cohesion, fostered through shared experiences and inclusive events, can enhance a firm's resilience"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Involving staff at all levels, including interns and families, in company initiatives builds a robust, inclusive culture"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business should include its non-financial contributions to society, as these can indicate sustainable value"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should not attribute success during periods of easy money and rising asset prices to skill, as favorable macro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A fundamental change in the investment environment, such as a shift from declining to stable or rising interest rates, r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When contractual returns on credit instruments approach or exceed historical equity returns with less uncertainty, alloc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors often underestimate risk and overestimate the persistence of favorable conditions due to limited experience wi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a higher-for-longer interest rate environment, durable franchises are best judged by rigorous credit analysis rather "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should prioritize strong fundamentals and growth outlooks independent of government spending, treating policy-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises require investors to look beyond headline numbers and economic noise to identify underlying vulnerabi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to dynamically allocate between asset classes is crucial for capturing attractive yields and strategically a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistently avoiding major losses is more important for long-term outperformance than seeking top returns in any single"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing requires the intelligent bearing of risk for profit, not the avoidance of all risk."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must honestly assess their own skill and only pursue aggressive strategies if they have the ability to execute"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investors generate alpha by creating portfolios with asymmetrical return distributions—more upside than down"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emphasizing risk control—understanding, analyzing, and being well-compensated for risks taken—is superior to risk avoida"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The foundation for above-average long-term performance is the absence of disasters; if you avoid major losers, the winne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing is not about maximizing winners or minimizing losers alone, but about achieving a favorable balance b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True investing skill (alpha) is the ability to create asymmetry—capturing more upside than downside—by altering the prob"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize lending to companies with strong fundamentals and conservative leverage, as high quality and low leverage pro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Do not rely solely on short-term, backward-looking indicators; instead, anticipate medium- and long-term risks that may "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of market dislocation and pessimism often create the best opportunities to acquire high-quality assets at attrac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess whether capital structures are appropriately matched to the current rate environment, favoring businesses that ha"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize bottom-up, fundamental analysis of individual companies over broad macroeconomic narratives, as on-the-ground"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods of heightened uncertainty and shifting regimes, investors should avoid complacency and reassess risk assumpti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emphasize real downside protection and rigorous due diligence, especially in credit investing, to ensure resilience agai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Target opportunities where the potential return is outsized relative to risk, focusing on high-quality companies with st"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that companies with conservative balance sheets and lower leverage are more resilient and attractive in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of market dislocation create outsized opportunities to acquire high-quality assets at discounted prices, which c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks cautions against relying solely on short-term, backward-looking indicators, advocating for vigilance regarding fun"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigorous due diligence must account for sector-specific vulnerabilities and jurisdictional differences, as political, le"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Natural curiosity and eagerness to learn are prioritized over pre-existing technical expertise when evaluating potential"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Humility combined with a willingness to ask questions and seek more responsibility is viewed as essential for long-term "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A collaborative environment where experienced investors actively mentor juniors is seen as a key driver of professional "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Motivation, dedication, and a positive attitude are valued more highly than knowing all the answers when judging potenti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The greatest opportunities arise when prevailing investor psychology is at extremes, requiring contrarian action rather "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pattern recognition in markets is developed through long-term experience and exposure to cycles, not just book learning."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid making frequent macro calls, instead acting only when markets reach compelling extremes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be based on neutral macro assumptions and a generous margin of safety, never relying on opti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment strategies that succeeded in one market environment may not work in a fundamentally changed environment; inve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As markets mature and become more efficient, persistent opportunities for excess return with low risk diminish, so inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology is slow to change; optimism persists until severely challenged, which means markets can remain buoya"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In credit, avoiding defaults is paramount, and this requires forward-looking analysis of refinancing risk, capital struc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment strategies must adapt to changing macro environments; what worked in a low-rate era may not work when rates a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market inefficiency is now mostly cyclical, not secular; durable franchises are harder to find, but temporary dislocatio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor optimism is persistent and slow to change, so markets often price in positive expectations, creating room for d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When markets embody optimism, risk control becomes paramount; arrange portfolios so surprises are more likely on the ups"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing risk control and avoiding losers is the primary job of an investor, allowing winners to take care of themse"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In uncertain environments, a bottoms-up, credit-by-credit analysis is superior to relying on macro or beta-driven approa"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "ESG factors are not just moral obligations but fundamental risks that can impact the terminal value and creditworthiness"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Larger businesses with diversified customers and suppliers are more resilient to economic volatility and liquidity shock"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A fundamental change in the investment environment, such as the end of easy money, demands investors adapt their expecta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor optimism often persists even after contrary evidence emerges, causing market trends to take longer to materiali"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a normalized interest rate environment with greater performance dispersion, skill in bottom-up fundamental analysis a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors who rely on rigorous credit analysis rather than expecting central bank intervention ('Fed put') are more like"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus investment efforts on markets or asset classes where inefficiencies persist, as these offer opportunities for acti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Conducting thorough, bottom-up fundamental research and building proprietary models enables identification of mispriced "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate both the upside potential and the risks of investments to ensure only the best ideas are included in the portfo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diligence, patience, and emotional discipline are essential traits for generating superior long-term investment returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active engagement and investment in local communities is viewed as a positive signal for franchise durability, reflectin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Encouraging employees to participate in community programs is interpreted as evidence of a strong corporate culture, whi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that align their operations with pressing social needs can deepen their competitive advantage by fostering go"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leveraging volunteerism to add capacity and effect change is seen as a synergistic approach that amplifies positive outc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of optimism and easy money encourage risky lending and weak underwriting, which later leads to outsized losses w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A mismatch between the duration or liquidity of assets and liabilities is a recurring cause of financial distress, espec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only investment managers with experience, discipline, and a track record across multiple cycles can reliably distinguish"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology swings from extreme optimism to pessimism, often underestimating risk in good times and overestimati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of widespread optimism and easy money encourage lenders and investors to relax standards, leading to poor underw"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A mismatch between short-term liabilities and long-term illiquid assets exposes businesses to liquidity crunches and sol"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Only managers and platforms with disciplined, cycle-tested frameworks can reliably identify durable opportunities and av"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology swings from flawless optimism to hopeless pessimism, creating mispricings and opportunities for thos"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core risk in financial institutions is the mismatch between short-term liabilities and long-term assets, which can qui"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A bank's durability depends less on asset quality alone and more on maintaining depositor trust and sufficient liquidity"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses with complex, opaque financials and reliance on trust—like banks—are harder to evaluate and often disqualifie"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regulatory cycles and government backstops can create moral hazard, incentivizing risk-taking by management and investor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are best judged through second-level thinking, which goes beyond surface-level market chatter to unco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating businesses on a relative value basis—comparing risk, reward, and opportunity across asset classes—is crucial "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term investment focus is essential for judging the quality and durability of franchises, rather than reacting to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying a global perspective expands the circle of competence and enables more robust evaluation of franchise durabilit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing depends not on buying good assets, but on buying assets at prices below their intrinsic value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Opportunities and dangers arise when investor psychology and valuations reach extreme optimism or pessimism."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Studying past market cycles and recognizing recurring patterns of excess helps investors avoid repeating mistakes driven"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on macroeconomic forecasts is less effective than observing current market behavior and valuations to assess ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluate the collateral manager's long-term performance and expertise in managing credit and loans within structured pro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess the quality and risk profile of the underlying loan portfolio, including metrics like weighted average rating fac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Analyze the CLO structure, including enhancement levels, tranching, and coverage tests, to understand risk mitigation an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Review the CLO documentation and offering memorandum to understand operational rules, limitations, and governance."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rapid market growth and broader investor acceptance can signal increased durability and quality in a financial product o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining conservative structural features, such as enhanced subordination, provides greater protection against defaul"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Incremental regulation, when perceived as healthy, can reinforce the stability and credibility of a market or business m"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A broadening investor base, especially with sophisticated participants, is a sign of increasing market maturity and fran"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rating sensitivity among CLO managers can lead to herd behavior, causing crowded trades and increased market volatility."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Junior CLO investors face magnified exposure to underlying loan risks, resulting in less protection and potentially grea"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Senior CLO investors must manage illiquidity risk, as their investment may be repaid quickly or extended for years, comp"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective CLO investing requires careful management of credit and industry risks in below investment grade portfolios to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Term financing structures, like CLOs, provide market stability by eliminating forced selling and margin calls during vol"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market volatility creates reinvestment opportunities for patient managers who can buy quality assets at lower prices wit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Distinguishing between asset types and underlying borrower quality is essential; CLOs are fundamentally different from p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empirical loss data during stress periods should inform risk assessment; CLOs showed minimal losses even in extreme mark"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversification across industries and sectors in CLO portfolios reduces risk and enhances resilience to sector-specific "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active management by CLO managers enables dynamic responses to changing credit conditions, helping to preserve investor "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "CLOs employ structural features and rules, such as interest coverage tests, to protect debt investors during periods of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When defaults or downgrades rise, CLO structures divert cash flow from equity to debt tranches to prioritize capital pre"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Different investor types self-select CLO tranches based on their risk tolerance and required margin of safety."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors align their capital allocation with the tranche of the capital structure that matches their quality and yield "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Conservative investors prioritize higher-rated CLO tranches as a proxy for safety and preservation of capital."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Aggressive investors accept higher risk in pursuit of higher yields, especially in junior or equity CLO tranches."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A diverse pool of loans reduces risk in CLO structures by spreading exposure across many borrowers."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The waterfall payment structure prioritizes senior tranches, ensuring they are paid before junior tranches, which affect"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "CLOs enable lenders to use term leverage, borrowing at lower risk tranches to amplify potential returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Senior loans, sitting atop the capital structure, are prioritized in bankruptcy recoveries, offering greater protection "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating the structural protections—such as tranche subordination, coverage tests, and rules governing cash flow—is es"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The track record and expertise of the CLO collateral manager are critical, as consistent, prudent loan selection and ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A highly diversified underlying loan portfolio across industries and issuers is a key defense against concentrated losse"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superficial similarities to past failed structures (e.g., CDOs) should not override analysis of the actual underlying as"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks judges durable franchises by their ability to withstand and adapt to 'sea changes'—major shifts in macroeconomic c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks views prolonged low interest rates as distorting risk-taking, making it too easy for low-quality businesses to sur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks inverts the typical asset allocation logic: when safer assets offer adequate returns, investors need not stretch f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that investor psychology and prevailing optimism or pessimism heavily influence the valuation and perfo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing is not about buying high-quality assets, but about buying assets well—at prices that compensate for t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk should be evaluated and borne intelligently, always in relation to the prospective return, not avoided outright."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Interest rates have a profound, multifaceted impact on asset values, profitability, and investor behavior, making them a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term outcomes matter far more than short-term events, which are unpredictable and largely irrelevant to durable inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should focus on knowable, company-specific factors rather than attempting to forecast macroeconomic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional discipline and resisting the urge to react to market swings or consensus expectations enables inve"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market psychology swings excessively between optimism and pessimism, so recognizing and positioning against these extrem"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best investments often begin in periods of discomfort and uncertainty, requiring both capital and the courage to act"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active engagement in community support initiatives can signal a company's long-term orientation and strengthen intangibl"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Aligning corporate mission with meaningful social impact fosters a strong internal culture, which can enhance organizati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High employee participation in philanthropic efforts reflects authentic values alignment, which may correlate with susta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Providing enduring support to stakeholders builds loyalty and trust, reinforcing the company's moat against competitors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks judges durable franchises by their ability to intelligently bear risk relative to return, rather than simply avoid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term macro tailwinds, such as declining interest rates, can artificially boost asset values and mask underlying bus"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that strategies successful in one macro environment may underperform in another, requiring investors to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of optimism and easy money tend to reduce risk aversion and discipline, making it harder to identify true qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing requires focusing on long-term business fundamentals rather than reacting to short-term market events"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Volatility is a temporary fluctuation and not synonymous with risk; true risk is the probability of permanent capital lo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managers and strategies should be judged by their ability to deliver asymmetric outcomes—doing better in good times than"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus only on information that is both important and knowable, avoiding time spent on forecasting unkno"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior returns often come from buying when market psychology has swung to extreme pessimism, causing assets to be sold"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "There is no repeatable algorithm or formula for superior investment performance; success relies on perception, experienc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term orientation and the patience to hold investments for many years are essential for achieving above-average re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For credit investments, enforceable rule of law is essential to protect creditor rights and maximize recovery in adverse"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active community engagement and support for social causes can signal a durable franchise by fostering loyalty and positi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Internal initiatives like employee resource groups focused on accessibility can strengthen organizational culture and wi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Facilitating in-person connections among stakeholders enhances resilience and cohesion, supporting long-term franchise d"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that prioritizes doing right by its community demonstrates quality beyond financial metrics, which can be a f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained risk aversion is essential to keep markets safe and sane; when it evaporates, unwise deals proliferate and ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology oscillates between excessive optimism and excessive pessimism, so durable investors must act counter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leverage never improves the quality of an investment; it only magnifies both gains and losses, making survival in downtu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound underwriting requires assumptions grounded in long-term historical data, not just recent favorable trends, to avoi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reduced price volatility in private credit does not equate to lower fundamental risk, as underlying business risks remai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The ability to conduct deep, forensic due diligence in non-sponsor lending can provide superior risk control compared to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Increasing leverage does not inherently improve investment quality and often amplifies risk, especially during market di"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment durability is determined by the ability to survive adverse conditions, not by average outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors rarely know what stage of the market cycle they are in, so humility and caution are essential."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Value and growth are not mutually exclusive; investors should look past labels and focus on underlying fundamentals."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Since market bottoms are unknowable, investors should buy incrementally as prices decline rather than trying to time the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For high-growth companies without profits, investors must distinguish between voluntary reinvestment and a business mode"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on macro forecasts is a mistake because most forecasts are either extrapolations that are already priced in or p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Admitting 'I don't know' about the future is more honest and safer than acting with false certainty, which leads to larg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors avoid consensus thinking by understanding where the market stands in the cycle and questioning whethe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should spend their time studying companies, industries, and securities—especially in less efficient markets—ra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment performance is best pursued through a primary focus on risk control rather than maximizing returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adhering to the highest ethical standards is essential and non-negotiable in all investment activities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Thinking differently from the herd is a core approach to identifying superior investment opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions must account for their broader impact on stakeholders' lives, reflecting a sense of responsibility "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Macro forecasts are rarely reliable or additive to investment results due to the inherent complexity, unpredictability, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results are more likely achieved by focusing on knowable micro-level factors—companies, industries, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on a chain of conditional forecasts (single-scenario thinking) compounds error risk, making investment outcomes "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors and forecasters are prone to self-justification and confirmation bias, leading them to overvalue forecasts and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should rely on nuanced judgment rather than simplistic buy/sell decisions, especially when assessing risk and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should conceptualize their risk posture as a dynamic balance between offense and defense, tailored to their re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempting to time the market is extremely difficult and often leads to missing recoveries; staying invested is generall"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term participation in markets yields better results than trying to optimize entry and exit points; the main job of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require thinking differently and more deeply than the consensus, not just acting on widely k"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing whether information or expectations are already reflected in a security's price is essential to identifying op"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Achieving superior returns requires the willingness to take positions that are both different from the consensus and pot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sticking to a sound investment philosophy over the long run yields better results than frequently changing strategies ba"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "True contrarianism is not merely doing the opposite of the crowd, but understanding why consensus exists, what might be "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Achieving above-average investment results demands both unconventional behavior and superior judgment, as simply followi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Outperformance depends on thinking that is not only different but better than the consensus, requiring deeper analysis, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term investment success is more likely when investors ignore short-term macro forecasts and market timing, instead "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fundamental analysis of a business's cash flows and creditworthiness should take precedence over attempting to forecast "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest with a hold-to-maturity mentality, ensuring comfort with holding through varied market and economic conditions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Thorough credit analysis is indispensable, especially in environments where central bank intervention cannot be relied u"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sensitize and stress-test company cash flows for inflation and profitability shocks to assess their ability to withstand"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversity of minds, thought, and experience strengthens businesses by enhancing problem-solving and adaptability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strategic collaboration among firms and institutions can create scalable, lasting impact beyond what competition alone a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing early in talent development, especially through education and mentorship, yields long-term returns for both fi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and adapting to the evolving nature of finance is essential for identifying and capturing new opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors maintain open-mindedness and flexibility, adapting their approach as the environment, available infor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a world where quantitative data is widely available, an investor’s edge comes from deep, qualitative understanding of"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rote application of formulas or reliance on easily available quantitative metrics is unlikely to yield superior results;"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Owning and holding rare long-term compounders demands conviction, emotional discipline, and the ability to resist reacti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain a slightly defensive investment posture when macroeconomic risks like rising rates, inflation, or geopolitical "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognize that structural shifts—such as the pendulum swinging from globalization to onshoring—can alter the sources of "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Weigh the tradeoff between lower costs from global sourcing and greater supply chain security from onshoring, as higher "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expect that monetary tightening and rising interest rates typically lead to slower business activity and lower asset pri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment cycles do not repeat exactly, but recurring psychological and market patterns provide valuable signals if rec"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology swings between euphoria and despair, causing markets to overshoot both on the upside and downside, s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Technological or business innovation often contains real value, but overpaying based on excessive optimism about the fut"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "There is no formula for translating qualitative judgments about a company's future into a precise valuation; superior in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology, not fundamentals, is the primary driver of market cycles, with optimism and pessimism causing exces"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rationales claiming 'this time it's different' are dangerous, as history shows that new innovations or narratives often "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk aversion and caution are essential for market stability; when optimism overrides these traits, discipline and disce"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sectors or stocks that lead bull markets often suffer the greatest declines in subsequent corrections, so outsized gains"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No single performance metric, such as IRR or multiple of capital, is sufficient to assess whether a fund manager did a g"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The true measure of investment success is the dollar profit generated for investors, not the percentage return or IRR, w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Financial innovations should be evaluated with second-level thinking, asking 'what's the catch' and considering their be"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment structures and innovations must be stress-tested for survivability in bad times, since weaknesses and unantic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market and investor psychology swings like a pendulum between extremes, rarely staying at the rational midpoint, so dura"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The volatility of market prices far exceeds the volatility of underlying business value, so investors should focus on in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Reliable investment opportunities arise only when market swings reach irrational extremes, not during minor deviations f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Business and investment decisions are inherently about tradeoffs, and there are no permanent solutions—what is prioritiz"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology and attitudes swing like a pendulum between extremes, rarely staying at the balanced center, making "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises must be evaluated for their exposure to tradeoffs inherent in globalization, as reliance on cheapest "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When judging quality, prioritize the dependability and security of supply chains over mere cost minimization, as the pen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No sourcing or regulatory strategy remains optimal forever; investors should expect cyclical shifts and avoid assuming p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Vigilantly monitor central bank policy and inflation data, as macroeconomic shifts can rapidly alter asset values and ri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess where we are in the economic and credit cycle to identify relative value and avoid being too early or late in ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rely on disciplined, bottom-up analysis of companies and industries across cycles to uncover opportunities and mitigate "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor assets with structures resilient to rising rates and volatility, such as floating-rate or short-duration instrumen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selling decisions should be based on changes in intrinsic value or the probability that the investment thesis will preva"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors often make behavioral mistakes by selling assets just because they are up or down, driven by psychological pre"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Portfolio decisions should be made on a comparative basis, weighing opportunity costs and the relative potential of curr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term compounding and staying invested is more important than attempting to time the market, as most investors lack "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important driver of investment success is staying invested to benefit from long-term compounding, rather than f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selling decisions should be based on rigorous, relative assessment of future return prospects versus available alternati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selling solely because an asset has appreciated or declined is a behavioral mistake that often leads to suboptimal outco"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Attempting to sell for short-term market timing introduces multiple ways to be wrong and is rarely profitable, so focus "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In an era of accelerating technological and business change, traditional moats and assumptions of business stability are"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be skeptical of paying high multiples for companies presumed to be 'forever' winners, as even dominant "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In the modern economy, it is difficult to find any company or industry immune to disruption, so investors must assume ch"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assumptions that tomorrow will resemble yesterday are increasingly dangerous; investments premised on static conditions "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In periods of ample liquidity, investors must not overlook underlying leverage, as liquidity obtained through borrowing "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Low default rates and accommodative policy environments breed investor complacency, which historically precedes increase"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The primary concern in credit investing should be whether a company can generate sufficient free cash flow to cover its "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must actively price in interest rate risk, especially in investment grade credit with historically long durati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The market reflects popularity and sentiment in the short term, but eventually aligns prices with intrinsic value in the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To outperform, investors must think and act differently from the consensus, as following consensus guarantees average re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market prices are set by the collective knowledge and emotional swings of participants, not by superior insight or ratio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Macro factors can dominate in the short run, but since they are not knowable, investors should focus on fundamentals for"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology, not just fundamentals, is the primary driver of market cycles and asset mispricings."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Skepticism toward facile market explanations and consensus narratives is essential, as most post-hoc rationalizations la"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining emotional self-control and resisting herd-driven optimism or pessimism is a critical edge in investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior results often come from acting contrarily to prevailing sentiment—buying when pessimism is high and optimism is"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be guarded about their ability to forecast the future, as overconfidence in predictions is more dangero"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable investment approach prioritizes obsessing over potential losses and risk avoidance rather than focusing primar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Skepticism toward market consensus and herd behavior is essential, as the market often overreacts and misprices assets, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience and willingness to hold cash when opportunities are unattractive is a virtue, even if it means underperforming "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assessing the durability of a franchise requires skepticism about reported EBITDA and cash flow, especially when recent "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Calling higher-leverage tranches 'senior debt' does not reduce risk; investors must recognize when senior lenders are ac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises benefit from investors who maintain flexibility to move across capital structures and between liquid "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Using public market pricing and dynamics as a gut check for private deal quality helps avoid overpaying for illiquid, sm"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For information to be actionable in investing, it must be both important and knowable; macroeconomic forecasts often fai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting an agnostic stance toward macro forecasts is wiser than acting on uncertain predictions, as self-delusion about"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results are more reliably achieved through bottom-up analysis of individual securities than by betti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Since the future is inherently uncertain, investors should focus on preparing portfolios for a range of outcomes rather "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even when markets broadly recover, investors should dig deeper to find pockets of relative value rather than assume ever"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In stressed environments, focus on high-quality issuers with inelastic demand profiles that can cash flow through debt s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The biggest risk in performing credit is being lulled into complacency by strong markets and stimulus, ignoring that mar"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Favor investments like convertibles that offer convexity or asymmetric upside, as they provide more ways to win compared"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should accept that the future is inherently uncertain and build portfolios that are flexible enough to succeed"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than trying to predict the future, investors should focus on objectively assessing current market conditions and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sound investment decisions require thinking in terms of probabilities and distributions of outcomes, not certainties, an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When market participants are universally optimistic or pessimistic, prudent investors should act contrarily—exercising c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business's intrinsic value must be anchored in its fundamental cash flow generating capabilities; assets without cash "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High valuation multiples (e.g., P/E, price-to-book) should not automatically disqualify a business from consideration if"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In efficient markets, an investor's edge must come from deeper qualitative insight or superior understanding of future p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Moats are not permanent; technological disruption can erode previously strong competitive advantages, so investors must "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize investments that offer downside protection while retaining upside potential, especially in volatile or uncert"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintain diversification across regions, sectors, and individual names to avoid concentration risk and balance portfolio"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek companies with a deleveraging profile and strong free cash flow that sustains the business and reduces leverage, ev"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rely on a well-defined investment process to avoid emotional decision-making and remain fully invested during market dis"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Achieving superior investment results requires the willingness to act differently from the crowd, accepting discomfort a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The goal should be intelligent risk control, not total risk avoidance, since avoiding all risk guarantees mediocrity and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing seeks asymmetric opportunities where the potential gain outweighs the potential loss, rather than aim"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must honestly assess whether their temperament and circumstances allow them to withstand being different and l"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require 'second-level thinking'—seeing things differently and better than the consensus, not"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Unconventional or contrarian investing only works when grounded in solid logic and thoughtful principles, not for its ow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Over-diversification can dilute skill and edge; when you have high conviction in a manager or strategy with controlled r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Institutional structures—committees, risk aversion, and agency issues—tend to suppress unconventional thinking and thus "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in high-growth or high-tech companies safely and dependably requires deep expertise and should not be attempte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Value investing is fundamentally about getting good value for your money, not just buying low-valuation or predictable b"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is very hard to find alpha in traditional asset classes like stocks and bonds because markets have become extremely e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should acknowledge the limits of their knowledge and avoid making decisions or pronouncements outside their ex"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In asset management, capital is a commodity, so the true differentiation and durable advantage comes from managing relat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Credit investors must adopt an ownership mindset, rigorously evaluating risk as if they will own it for years, not just "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on avoiding losers is more important than picking winners; the winners will take care of themselves if downside"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Patience is essential in distressed investing, as cycles and market inefficiencies eventually resolve, rewarding those w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Relying on macroeconomic forecasting is unreliable and rarely profitable, so investment decisions should not be based on"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Asset valuations must be judged in the context of prevailing interest rates and economic conditions, not just historical"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When prospective returns are low and risk compensation is slim, portfolios should maintain a normal stance with a modest"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of market volatility create rare windows for bold, decisive capital deployment, but these windows are increasing"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Managing duration risk is critical, especially when interest rates are likely to rise, favoring floating-rate and low-du"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Broad index exposure in credit or emerging markets often fails to deliver adequate risk-adjusted returns; targeted, bott"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structured credit instruments like CLOs offer superior risk-adjusted returns due to diversification and structural prote"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success depends more on the price paid than the inherent quality of the asset."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid rigid adherence to value or growth labels and instead maintain an open mind to all opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In highly efficient markets, qualitative judgment about people, products, and future prospects is more likely to yield a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investing requires adapting to exponential change and recognizing that past rules may not apply to asset-ligh"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigid distinctions between growth and value investing are artificial and counterproductive; investors should remain open"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Absolute valuation multiples (like P/E) are not sufficient; high multiples may be justified by quality and growth, while"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding where we are in the market cycle is crucial; investors should increase caution as optimism and risk-taking"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When others are behaving aggressively to chase returns in a low-return world, investors should respond with greater prud"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in businesses or assets you truly understand; avoid those outside your circle of competence to minimize risk"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize avoiding losses over seeking maximum gains, as minimizing downside risk allows winners to take care of themse"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assess the quality of management and governance practices as key factors in determining a company's long-term durability"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid getting swept up in price momentum or excitement, as overpaying for assets increases risk and reduces future retur"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must balance the quality of a business against its price, rather than relying solely on numerical metrics like"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing cannot be reduced to simple formulas or rules based on single numbers, as these often overlook underlying busi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A low price does not necessarily indicate value; sometimes low prices reflect poor business quality and are all those co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should avoid using borrowed money, as it impairs clear thinking and emotional stability during market downturn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results increasingly depend on qualitative judgments about future prospects and business dynamics, n"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Successful investors must pair skepticism with deep curiosity and openness to new ideas, especially when evaluating inno"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is critical to let exceptional compounding businesses run, resisting premature selling, as most investment success co"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Value investing should not be restricted to low valuation metrics; true value can exist in high-growth, intangible-drive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises must prioritize risk control, ensuring that risks are well-compensated and limited in quantity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in areas where you possess deep expertise and specialization, avoiding ventures outside your circle of compe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should not rely on macro forecasts or market timing, but rather on fundamental analysis and patienc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining selectivity and agility by constraining asset growth is essential to preserve performance and avoid dilution"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A risk-controlled approach is essential for investing in risk asset categories to produce steady returns and avoid catas"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should seek asymmetric opportunities where upside materially outweighs downside, rather than relying on levera"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment specialization should match the investor's temperament and strengths, as credit investing suits cautious, ana"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are often found by seeking market inefficiencies caused by ignorance or bias, especially in less crow"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The primary focus in credit investing should be avoiding losers, as successful investments will naturally deliver return"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business must have a meaningful cushion for error—ample free cash flow, flexible cost structure, and access to liquidi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rigorous credit analysis should precede any consideration of yield or price, ensuring only fundamentally sound credits a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Opportunities often arise in sectors shunned by the market, where specialized expertise allows for structuring downside-"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing risk control and downside protection enables a portfolio to withstand any point in the market cycle."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combining backward-looking data with real-time, on-the-ground research improves the ability to anticipate future trends."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on product types with rising demand and avoiding those in decline is essential, especially as market changes ac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding markets and product types where capital flows have driven prices above intrinsic value preserves investment qua"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent, slightly above-average performance year after year—with protection against poor results in tough times—outpe"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The best foundation for superior long-term performance is minimizing losses and avoiding disastrous years, letting winne"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seeking top-decile performance by making bold, idiosyncratic bets exposes investors to the risk of being far below avera"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment selection should emphasize discipline and protection—such as buying only where asset values cover cost price "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Persistently low interest rates compress prospective returns across asset classes, making it difficult for investors to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When uncertainty is high and asset prices are not low, a defensive posture is warranted because the odds are not on the "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should not be driven by macroeconomic forecasts, as most investors lack the ability to consistently"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No matter how strong a company’s franchise, investors must remain price conscious, as even great businesses can be poor "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors must think differently and better than the consensus, developing variant perceptions to achieve above"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Controlling emotions and acting contrarily during market extremes is essential to capitalize on mispricings caused by hu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustaining insolvent businesses through artificial liquidity undermines capitalism's creative destruction, leading to re"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing requires balancing conviction in one's thesis with humility to learn from the market, relying on judg"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The foremost investment priority is controlling risk, with a focus on avoiding loss rather than maximizing return."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid making investment decisions based on macroeconomic forecasts or attempts to time the market."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment decisions should be grounded in bottom-up fundamental analysis rather than reacting to market volatility or e"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Continue investing but with heightened caution, especially when markets appear expensive and risks are elevated."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment performance is only meaningful when achieved with risk under control."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise maintains its mission of delivering value to clients regardless of external disruptions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term quality businesses actively support their communities, reinforcing stakeholder trust during crises."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Resilient organizations adapt operations to maintain continuity and service in the face of adversity."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A large margin of safety is non-negotiable, implemented consistently across all market cycles, and is prioritized over c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises are identified by robust balance sheets, high-quality businesses, and strong cash flow generation, es"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Preference is given to companies with FX-neutrality (e.g., exporters or those indexing revenues) and inelastic demand pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Capital is flexibly allocated to regions or assets where dislocation and deleveraging create the most attractive risk-ad"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that investors cannot reliably predict market shocks but can prepare for them by maintaining prudent po"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a defensive portfolio stance during bull markets may sacrifice some upside but provides critical downside pr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks looks for companies able to withstand temporary shocks, avoiding those with liquidity constraints or high leverage"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks prefers markets that are less efficient and technically dislocated, as these offer opportunities to acquire qualit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining risk under control is central to achieving attractive returns and current income."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing within areas of deep expertise, such as below investment grade credit, increases the likelihood of identifying"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Dynamic reallocation across strategies enables emphasis on the most attractive risk-adjusted opportunities and avoidance"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leveraging collective expertise and information flow across a large team enhances decision quality and competitive advan"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results come from buying assets well, not just buying high-quality assets."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To outperform, investors must think differently and better than the consensus, not just act on widely known facts."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market cycles are primarily driven by fluctuations in investor psychology and attitudes toward risk, not just fundamenta"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The sufficiency of expected return to compensate for risk is the core criterion for any investment, regardless of asset "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empathy for others' challenges and gratitude for one's own position are foundational to sound judgment and decision-maki"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Making a positive impact, even if small, is valuable and aligns with a long-term, patient approach to outcomes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the strength and importance of support systems is crucial when evaluating resilience in any context."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining humility and acknowledging uncertainty helps manage risk and expectations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing skill is demonstrated by making intelligent decisions under uncertainty, not by certainty of outcome."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in investing depends not on buying good assets, but on buying them at the right price."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must assess when the odds are in their favor and adjust their commitment accordingly."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the roles of hidden information and luck is essential to sound investment judgment."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing downside protection and principal preservation is essential when evaluating investment opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Systematic stress testing of investments is used to assess resilience under adverse scenarios before committing capital."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Surveying a broad opportunity set enables relative value judgments to direct capital toward less discovered or mispriced"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regular, team-based portfolio reviews and risk scoring help identify and address emerging risks early."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing risk control above all else is essential for long-term investment success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on avoiding significant losses allows the winners in a portfolio to drive returns naturally."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adjusting asset allocation dynamically across market cycles helps capture the best available opportunities."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Diversification enables investors to achieve similar returns with less risk, enhancing portfolio resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable organization should demonstrate genuine integration with and commitment to its local community, reflecting val"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong team bonding and shared meaningful experiences are foundational to organizational resilience and long-term succes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Cumulative small, positive actions by many can compound to create significant societal impact."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that embed meaningful, values-driven initiatives can differentiate themselves and build intangible competi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regulatory constraints on leverage in real estate create a margin of safety by reducing systemic risk compared to corpor"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on markets with healthy supply-demand dynamics is key to identifying durable real estate franchises."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Comfort with value-add business plans stems from deep familiarity, favoring assets where operational improvements can dr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Apparent fundraising booms in real estate debt should be contextualized against private equity trends to avoid overestim"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The true quality and durability of investment decisions are only revealed during adverse market conditions, not during p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong track record built during favorable market cycles does not reliably indicate how a manager or strategy will per"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment success is a function of aggressiveness, timing, and skill; in strong markets, aggressiveness and timing can "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Loose lending terms and lack of covenants do not reduce risk but merely postpone the realization of defaults, potentiall"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing downside protection and avoiding losers is fundamental to achieving durable returns in credit investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Invest only in areas where you have proven expertise and deep understanding, focusing on creditworthy companies."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A collaborative, multi-analyst approach enhances risk assessment by leveraging diverse perspectives and expertise."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining a consistent investment approach that does not bend to market environments is key to long-term success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A franchise with deeply engaged employees who participate in community initiatives is likely to foster a strong, durable"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active support for local communities by a business can reinforce its brand and stakeholder loyalty, contributing to its "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When employees feel their personal values are recognized and aligned with corporate actions, it enhances organizational "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empowering employees to contribute personally to community causes amplifies the positive impact and creates synergistic "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Skepticism toward unproven economic theories is warranted, as they often fail to account for unforeseen developments and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Claims that 'this time it's different' should be treated with caution, as economic and market cycles tend to repeat unde"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong consensus among experts against a new theory is a warning sign, suggesting the need for extra diligence before "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Economic models that promise perpetual positive outcomes without risk should be distrusted, as real-world systems are in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should base portfolio aggressiveness or defensiveness on understanding the current stage of the market cycle, "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important intermediate-term decision is whether to play offense or defense, depending on how late the cycle is."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When bargains are scarce, focus on finding the least overvalued assets rather than expecting true discounts to intrinsic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is possible to remain fully invested while maintaining an unusually high level of caution, especially when the enviro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and applying historical patterns is essential for interpreting current market events and avoiding repeated"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The quality of an asset is less important than the price you pay for it; any asset can be a good or bad investment depen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology drives market cycles, and understanding emotional extremes is critical to superior investment decisi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investing is defined by achieving good returns with risk under control, not by maximizing returns regardless"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active engagement with the community strengthens organizational culture and can serve as a durable moat."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in youth development is a strategic allocation of capital that can yield long-term benefits for both society a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A franchise's durability is enhanced when its mission authentically aligns with its internal culture."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empowering individuals within and outside the organization creates positive compounding effects that support sustainable"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Elevated investor psychology and widespread optimism often signal imprudent behavior and increased market risk, requirin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Securities and lending markets function as auctions where the winner may be the one accepting the least return and safet"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Being early in anticipating market downturns is often indistinguishable from being wrong, so investors must act on convi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and respecting market cycles is essential, as cycles persist and recognizing their patterns helps inform p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investors distinguish themselves by achieving returns with risk under control, not just by making money in risi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding where we are in the market cycle is more useful than trying to predict when turns will happen."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on assessing the probability distribution of outcomes rather than seeking certainty about the fut"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fluctuations in collective attitudes toward risk, driven by emotion and human nature, are a primary force behind market "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fostering shared experiences and purpose among employees enhances organizational culture, which supports franchise durab"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Employee participation in values-driven programs reflects alignment between staff and corporate mission, reinforcing the"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The mark of a great investor is the ability to make money in good years and not give it back in bad years by keeping ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding where we are in the market cycle is essential for judging risk and adjusting investment aggressiveness or "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior results require emotional restraint and contrarian thinking, acting opposite to prevailing market sentiment at "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The most important portfolio decision is whether to emphasize offense (aggressiveness) or defense (caution), based on cu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable organization is built on an inclusive culture where all individuals feel comfortable being their true selves."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success is supported when a firm's internal values align with its external actions and community engagement."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active participation in community initiatives strengthens organizational resilience and reputation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A supportive environment increases motivation and collective commitment among team members."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing recurring patterns in market cycles, while understanding that details differ, is essential for anticipating "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus less on forecasting the future and more on assessing current market positioning relative to fair "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investing requires balancing the twin risks of losing money and missing opportunities, rather than eliminating "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Achieving superior investment results demands disciplined contrarian behavior, often requiring uncomfortable, idiosyncra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Adopting a cautious stance when uncertainties are unusually high is preferable to waiting for clarity that may come too "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When prospective returns are low and asset prices are high, investors should be especially wary of overpaying relative t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In environments where few assets are attractively priced, the best approach is to seek those that are less overpriced th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the prevalence of pro-risk behavior and the inevitability of market cycles is essential for prudent investin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology oscillates between extremes of optimism and pessimism, rarely staying at a reasonable midpoint."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In good times, investors tend to interpret all news positively and ignore negatives, while in bad times the reverse occu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "While real-world fundamentals fluctuate moderately, market sentiment often exaggerates these into extremes of flawless o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets spend little time at fair or reasonable valuations, instead moving quickly between extremes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A deep understanding, recognition, and control of risk is the most important factor in investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The relationship between risk and return is not a simple upward-sloping line but involves a range of possible outcomes t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assuming that taking more risk will reliably produce higher returns is a misleading and dangerous oversimplification."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "As risk increases, not only does expected return rise, but the range of possible outcomes—including worse downside scena"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Margin of safety is best achieved by making conservative assumptions about a business's future and still finding a gener"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing and understanding cycles is crucial, but expecting them to be regular or predictable in timing is a mistake."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emotional control is essential for acting contrary to the crowd, buying when others are fearful and selling when others "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No matter how promising a business or trend, separating price from value leads to bubbles and poor outcomes; price alway"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding cycles is crucial because they significantly influence both investor psychology and the opportunities avai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prevailing macroeconomic conditions, such as low interest rates, can artificially inflate leverage and distort the true "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High levels of outstanding debt signal late-cycle risk and increase the vulnerability of businesses to downturns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "There is not a single cycle but many overlapping cycles, and understanding their interactions is key to sound investment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Market cycles are primarily driven by investor psychology, which tends to swing to excess and creates opportunities and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods when the credit window closes create rare opportunities for disciplined investors to provide capital or acquire "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining underwriting discipline and caution during late-stage bull markets is crucial, as relaxing standards leads t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Since cycles cannot be predicted with certainty, investors should build flexibility and caution into their strategies to"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional investors rely on creativity, taste, and judgment to assess qualitative attributes that quantitative methods"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Computers excel at objective analysis but struggle to replicate the nuanced insight and subjective evaluation that drive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment returns will continue to depend on human insight and the ability to perceive opportunities others ov"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "If intelligent machines dominate investing, portfolios may become indistinguishable, reducing opportunities for differen"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Achieving exceptional investment results requires acting differently from the crowd, not simply following consensus."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Exceptional performance is often achieved by ordinary people who commit to extraordinary effort and discipline."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Long-term success and durability are underpinned by sacrifice, dedication, and a willingness to go beyond basic expectat"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Supporting the broader community and mission-critical stakeholders strengthens organizational resilience and aligns inte"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment outcomes require opportunities where risk is actively managed and kept under control."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding defaults is the most reliable path to superior performance in credit investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on best-of-breed companies with strong cash flows and enough cushion to withstand unexpected shocks."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Applying a systematic, multi-factor credit scoring matrix enables consistent evaluation across industries and improves r"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the difficulty in precisely timing the credit cycle is essential for prudent investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Extended periods of market strength warrant increased caution, as cycles can persist longer than expected."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should be wary of repeatedly misjudging where they are in the cycle, as this can lead to premature or delayed "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Short-term market fluctuations do not necessarily indicate a change in the broader cycle, so investors should avoid over"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than attempting to predict macroeconomic cycles, focus on being prepared for their inevitable arrival."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Keep capital available and flexible to deploy opportunistically when market dislocations create attractive entry points."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid investing in sectors facing secular decline or disruption, as their future trajectory is too uncertain to underwri"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rely on bottom-up analysis of individual companies, focusing on their day-to-day fundamentals rather than macro or polit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors must accept and adapt to the prevailing investment environment rather than wishing for different conditions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In a low-return, high-uncertainty environment, prudent investors should continue investing but with heightened caution."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When others are taking on more risk, it is essential to increase one's own prudence and discipline."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When most assets are expensive, focus on finding those that are less overpriced rather than strictly underpriced."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations foster loyalty and engagement by aligning corporate giving with employees' personal values and cau"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Amplifying employee contributions—both monetary and time—creates outsized positive effects for communities and reinforce"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's active support for community involvement strengthens its internal culture, which can serve as a competitive "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Empowering employees to choose their own causes leverages their unique knowledge and passions, increasing the authentici"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "No investment idea is good or bad without reference to price; the relationship between price and intrinsic value is dete"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When asset prices are high, prospective returns are low, and risks are elevated, investors should adopt a more defensive"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investment outlooks should be formed by gradually accumulating evidence and anecdotes until a coherent narrative emerges"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Defensive stocks or quality franchises can become risky investments if their prices rise far above intrinsic value, rega"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active, authentic community engagement by a business signals a durable franchise by fostering loyalty and shared values."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that cultivate shared values among employees and stakeholders build internal cohesion, which supports long"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "High levels of employee engagement in meaningful activities reflect a quality culture that can underpin a business’s com"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Philanthropic initiatives that benefit both the community and the organization create reinforcing cycles of goodwill and"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is prudent to adopt a cautious stance when market uncertainties are unusually high in number, scale, and difficulty t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "It is better to become cautious too early than to wait until after a market correction has begun."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding where we are in the market cycle is essential for adjusting investment behavior; acting consistently throu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investing in areas others avoid or fail to see the wisdom of increases the chance of finding bargains, but also carries "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Controlling risk is the foremost investment principle; never lose money and always remember that rule."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a culture of integrity, broad ownership, and putting clients first creates organizational durability and attrac"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in investing requires being contrarian and right, not just contrarian."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The key to making money is positioning so that unexpected outcomes benefit you."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A good investment idea is only valid after considering price; buying well matters more than buying good things."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should knowingly accept risk only when the promised return sufficiently compensates for it."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focusing on avoiding investments with high risk of permanent loss is the most effective way to ensure portfolio success."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selecting trustworthy and capable partners is a more reliable risk mitigation strategy than relying solely on contractua"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk and return should be balanced; accepting lower returns is preferable to increasing risk when market conditions are "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active involvement and close monitoring of portfolio companies, such as board observer seats, enables early detection an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize individual company analysis over broad industry selection, remaining industry-agnostic unless specific risk f"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoid companies exposed to unpredictable secular trends, as these risks are difficult to anticipate and structure around"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "For inherently illiquid investments, focus on investment quality and proactive monitoring rather than market liquidity c"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Emphasize proactive monitoring and issue remediation over frequent trading to manage risk in long-term holdings."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize risk control above return maximization, especially in hybrid investments like mezzanine debt."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Focus on stable, cash coupon income as the primary source of return in mezzanine investing, limiting equity exposure."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Limit equity participation to a small portion of the investment to avoid excessive risk and maintain discipline."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "View risk management as a mindset and philosophy, not merely a set of mechanical processes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritizing the avoidance of significant losses is the most reliable way to achieve durable investment results, as winn"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining consistent risk standards and accepting lower returns in unfavorable markets is preferable to increasing ris"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Choosing trustworthy counterparties is a more effective risk mitigation strategy than relying solely on contractual prot"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active oversight, including board participation and frequent financial review, enables early detection and remediation o"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior investment results require thinking differently and better than the consensus, not just being right."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying high-quality assets is not enough; success depends on paying less than their intrinsic value to ensure both upsid"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should focus on understanding companies and industries deeply, rather than attempting to predict macroeconomic"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Acting countercyclically and contrarian—buying when others are fearful and selling when others are euphoric—is essential"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The defensiveness or aggressiveness of an asset depends on its price, not its category; quality assets can become risky "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should specialize within their circle of competence and avoid areas where they lack expertise, as venturing be"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Maintaining unemotionality and analytical discipline is a major advantage, as markets are driven by emotion and most inv"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Contrarian investing is valuable only when grounded in a strong knowledge base; being contrarian without insight is unwi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating investments requires focusing not just on returns, but on the amount of risk taken to achieve those returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core practice is to deeply understand and actively manage risk, not merely accept it as an abstract concept."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building a culture that encourages diverse opinions and consensus helps refine risk assessment and investment decisions."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Perceptions and experiences of risk change over time, requiring continuous reassessment of strategies."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Expert opinions about the future often resemble coin tosses in accuracy, so investors should treat forecasts with skepti"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Even if experts are slightly more accurate than average, transaction costs can negate any value added, so net results ma"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "What investors know for certain can be more dangerous than what they don't know, so questioning certainty is crucial."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Publicly tracking expert predictions exposes their limitations and helps investors calibrate trust in expert advice."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize deep analysis of company-specific situations over macro predictions to identify and exploit unique investment"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Construct investments with explicit downside protection, recognizing that predicting the future is impossible."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "View market volatility not as a risk to avoid but as a source of potential opportunity for disciplined investors."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success depends on specialized sourcing, strong investment theses, and intensive, skilled management rather than broad s"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In uncertain or unprecedented market environments, investors should remain fully invested but emphasize caution in every"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should look through interim price fluctuations and focus on the ultimate return if the underlying credit is so"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Superior long-term results in credit markets depend on skilled, active credit selection rather than passive exposure."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Be wary of investment vehicles, such as ETFs, that claim to offer more liquidity than the underlying assets, especially "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active engagement with local communities signals a durable franchise's commitment to quality beyond financial metrics."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Fostering cross-departmental cohesion strengthens organizational culture, which can reinforce competitive moats."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A franchise's mission-driven impact on its environment and community contributes to its intrinsic value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Visible, tangible improvements resulting from company initiatives validate the quality of its operations."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A collaborative, purpose-driven employee culture is a positive indicator of organizational resilience and long-term fran"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Alignment between a franchise's mission and meaningful social impact enhances intrinsic value beyond financial metrics."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Visible, tangible improvements to the operating environment signal commitment to quality and can differentiate a franchi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises must be evaluated based on economic reality and the true costs and consequences of choices, not polit"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investors should filter out political noise and focus on the economic root causes underlying political developments when"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and accounting for the consequences of choices is essential to judging the durability and value of a franc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The absence of quality in public discourse can signal deeper issues in societal and business quality, warranting careful"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A durable franchise should demonstrate genuine engagement with its community, reflecting values beyond financial returns"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Strong internal culture and teamwork contribute to a company's long-term resilience and competitive advantage."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies that pursue meaningful impact beyond profit can build lasting value and stakeholder trust."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective organizations regularly assess and discard non-productive assets to focus resources on what can be renewed or "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Prioritize downside protection and risk mitigation above maximizing returns, aiming to avoid losses rather than chase th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Structure investments to achieve asymmetric risk/reward, ensuring protection in adverse scenarios while retaining upside"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Combine investment, industry, and operational expertise to diagnose issues and drive value creation, especially in distr"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Seek control or significant influence in distressed investments to ensure the ability to implement operational and gover"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that durable franchises must be judged by economic realities, not political promises or wishful thinkin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks uses inversion to highlight that a business's competitive advantage is often dictated by its cost structure relati"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks stresses that evaluating a franchise requires understanding the trade-offs between stakeholder interests, such as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks asserts that investors should rely on economic common sense, recognizing that it is often overlooked in favor of n"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Success in building durable franchises often depends on demographic luck—being in the right place at the right time when"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A core principle for franchise durability is systematically focusing on how you could lose money, institutionalizing pro"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations depersonalize investment decisions by requiring collective, written risk analysis and group debate"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustaining quality and adaptability in a growing franchise requires a horizontal, transparent culture where information "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying distressed debt provides a margin of safety by enabling entry at a discount to intrinsic value, creating potentia"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enhancing portfolio companies through active management increases owner earnings and unlocks value for eventual sale at "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A straightforward value proposition can require complex execution, demanding specialized competence and disciplined proc"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Selling improved assets to regular buyers at premium multiples leverages the moat created by operational turnaround and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing the early stages of a distressed debt cycle allows patient investors to deploy capital when opportunities be"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A shift from sector-specific distress to broader market sectors signals a change in the opportunity set, requiring inves"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When bad news causes debt prices to gap down, it can create margin-of-safety opportunities for value-focused investors w"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Consistent capital deployment during the early phases of market dislocation can position investors advantageously for th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets frequently misprice assets due to emotional extremes, not analytical errors, creating opportunities for discipli"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The only intelligent form of investing is to determine what something is worth and buy it at or below that price."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Assets become more attractive when priced without much optimism, as investor psychology swings from flawless to hopeless"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Periods of economic or market transition produce uncertainty and weakness, requiring patience and caution to identify du"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Investor psychology swings between extreme optimism and pessimism, rarely staying at a rational midpoint, which distorts"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "In good times, investors downplay negatives and overvalue positives, while in bad times, the reverse occurs, leading to "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding and diagnosing the psychological drivers behind market behavior is essential for rational investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks prioritizes risk control above maximizing returns, emphasizing survival and avoiding catastrophic losses as the fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks advocates a defensive approach: focus on avoiding losers rather than aggressively seeking winners, as consistent a"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks stresses that investment success depends not on buying high-quality assets, but on paying less than intrinsic valu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks rejects reliance on macro forecasts, urging humility and awareness of randomness, and cautions that outcomes often"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "To achieve exceptional investment results, one must be willing to think and act differently from the consensus, acceptin"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A large margin of safety is crucial, but the durability and growth potential of the business can justify a lower margin "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Highly concentrated portfolios can deliver outsized returns but require the temperament to endure significant drawdowns "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Markets remain inefficient and emotional, creating opportunities for disciplined investors who can value businesses inde"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable franchises require leaders who acknowledge uncertainty, avoid false certainty, and cultivate variant perceptions"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Outperformance depends on second-level thinking: not just following consensus, but critically assessing whether prevaili"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Leadership and durable business franchises are defined by the willingness to make hard decisions, especially saying no t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A lasting franchise must stand for something beyond financial success, articulating a clear purpose and creed that unite"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Failing to recognize the cyclical nature of markets and to learn from history leads investors to repeat costly mistakes."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is not determined by the quality of the asset but by the price paid relative to its value and the prevailing sentim"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Admitting the limits of your knowledge and focusing on the knowable is essential; overconfidence in forecasting the futu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Rather than predicting the future, investors should assess current market conditions and participant behavior to guide p"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Recognizing that economic, business, and market cycles are inevitable is essential for judging franchise durability, as "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Avoiding emotional reactions to market cycles is crucial; emotional investors tend to buy high and sell low, undermining"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Effective risk control, rather than attempting to predict cycles, is key to preserving franchise value; knowing where yo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Buying good quality, cash-generating assets at reasonable prices and holding them through cycles is a reliable method fo"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks emphasizes that risk should not be confused with return; higher risk does not guarantee higher returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Risk is best understood as a range of possible outcomes, not a single expected value."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Understanding, recognizing, and controlling risk is the most important aspect of investing."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks warns against the common misinterpretation that taking more risk automatically leads to higher returns."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A business that directly impacts and supports its community is more likely to build lasting relationships and resilience"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "When employees are given opportunities to contribute beyond their usual roles, it amplifies organizational cohesion and "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Direct, hands-on collaboration fosters deeper understanding and pride in the work, which can signal a quality-focused cu"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Businesses that align their actions with their stated values, such as community support, reinforce their intrinsic worth"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Sustained community engagement strengthens internal culture and external relationships, reinforcing organizational resil"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Participating in challenging, shared experiences fosters camaraderie and a sense of accomplishment among team members."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Regularly giving back to the community is a core organizational value that can serve as a durable anchor for company ide"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A long-term commitment to values-driven initiatives can differentiate an organization and contribute to its enduring fra"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A strong, collaborative internal culture and team cohesion are indicators of organizational durability and resilience."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active, authentic community involvement enhances a firm's reputation, which can serve as a subtle but durable moat."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations that encourage taking on challenges and personal growth foster the temperament needed for long-term succes"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Building relationships across departments improves information flow and decision quality, supporting superior capital al"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks values environments where teamwork and cross-group collaboration are required to solve complex problems, seeing th"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Active participation in community initiatives is viewed as a sign of a franchise's long-term resilience and reputation."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks looks for organizations that prioritize thoroughness and safety checks, interpreting this as a margin-of-safety in"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Marks believes that genuine enthusiasm and enjoyment in fulfilling a mission is a positive indicator of organizational t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A company's active engagement with its community signals a strong, values-driven culture that can contribute to durable "
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Organizations where employees genuinely value and enjoy working together tend to foster environments that support long-t"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Evaluating a business should include assessing its commitment to values beyond profit, as this can enhance reputation an"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "The tone set by leadership in valuing community and environment permeates the organization and can be a marker of sustai"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Durable organizations foster team cohesion and shared experiences, which strengthens culture and long-term performance."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Celebrating milestones and collective achievements reinforces motivation and resilience within a business."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Enduring and overcoming challenges together builds organizational stamina and adaptability."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "A positive, well-organized culture acts as a moat, attracting and retaining talent."
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Companies that align their values with those of their employees and customers foster loyalty and reinforce their franchi"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Encouraging employee participation in meaningful, non-business activities can deepen organizational culture and long-ter"
+        },
+        {
+          "reason": "not-a-principle",
+          "claim": "Pursuing initiatives with social impact, rather than focusing solely on profit, can generate compounding goodwill and st"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Controlling emotion—especially fear, greed, and FOMO—is essential for durable investing; superior results require buying"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "AI excels at synthesizing and extrapolating from historical patterns, but its ability to handle truly novel, unprecedent"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Superior investing requires subjective judgment, taste, and intuition—especially in qualitative areas like management as"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The unprecedented speed of AI adoption creates both outsized opportunities and risks, making moderate, prudent exposure "
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Since quantitative information is universally available and AI can process it better than most, investment edge must com"
+        }
+      ],
+      "written_slugs": [
+        "market-cycle-psychology-intrinsic-value",
+        "contrarianism-at-extremes",
+        "risk-perception-and-cycle",
+        "black-swan-improbable-disaster-management",
+        "beware-of-untested-innovation-and-fad-driven-bubbles",
+        "risk-is-not-volatility",
+        "discipline-in-capital-allocation-during-fads",
+        "margin-of-safety-in-lending-requires-high-standards-and-due-diligence",
+        "buying-assets-below-intrinsic-value",
+        "avoiding-popular-assets",
+        "market-cycles-driven-by-human-nature",
+        "management-and-culture-as-value-drivers",
+        "seek-mispricings-from-mistakes",
+        "avoid-popular-assets-overloved-sectors",
+        "prioritize-management-and-culture"
+      ],
+      "n_written": 15,
+      "items_delta": {
+        "before": 3280,
+        "after": 3296,
+        "delta": 16
+      },
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "canary_passed": true,
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives_returned": 1
+      },
+      "result": "written"
     }
   ]
 }
