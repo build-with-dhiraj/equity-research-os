@@ -11,8 +11,10 @@ source_layer: academic-canon
 source_origin: "Aswath Damodaran, 'Valuing Financial Service Firms' (NYU Stern, free, April 2009)"
 analyst_role: banks
 canon_weight: 0.65
+applies_to_filter: ["owner-earnings", "margin-of-safety"]
+applies_to_model: ["bank", "insurance"]
 ---
 
-# Compare loan loss provisions across peer banks to identify aggressive versus conservative accounting and its impact on reported earnings quality.
+# Compare loan loss provisions across banks to detect earnings smoothing or aggressive provisioning, which can distort reported profitability and risk.
 
 Source: [[damodaran-banks-source]]
