@@ -1,0 +1,39 @@
+# requirements-ci.txt — MINIMAL, CI-only dependency closure for the secret-free
+# "brain-gate" workflow (.github/workflows/brain-gate.yml). NOT the full project
+# environment: this pins only what the three gate steps import —
+#   (1) build the LanceDB index  (data/scripts/26_build_lancedb_index.py)
+#   (2) pure-Python graph audit   (obsidian-graph-audit)
+#   (3) plain-hybrid Recall@10    (obsidian-brain-eval score --backend lancedb)
+#
+# DELIBERATELY ABSENT: openai / azure / any LLM client. The plain LanceDBBackend
+# (pure bge-small hybrid FTS+vector) and the graph auditor need ZERO API keys.
+# The full scoped+rerank binding gate (eval_scoped_run.py --rerank, which calls
+# Azure via 31_vault_scoped.py) stays a LOCAL pre-merge step and is NOT wired here.
+#
+# Versions are pinned to the live project venv (uv-managed) so CI behaves
+# identically to local. Regenerate after a dep bump with:
+#   .venv/bin/python -m pip freeze | grep -iE '<pkg>=='
+# -----------------------------------------------------------------------------
+
+# --- the two brain tools (NOT on PyPI; installed from their public GitHub repos).
+# Pinned to immutable commit SHAs on origin/main. These SHAs are ENGINE-IDENTICAL
+# (zero .py diff) to the locally-installed builds that produce the Grade-A / ~0.95
+# local numbers — verified 2026-06-17. Pinning a SHA (not @main) keeps CI runs
+# reproducible even if the upstream default branch moves.
+obsidian-graph-auditor @ git+https://github.com/build-with-dhiraj/obsidian-graph-auditor.git@8beb7ca1ff3d97e89effc202c54bd9aa7a1ef351
+obsidian-brain-eval @ git+https://github.com/build-with-dhiraj/obsidian-brain-eval.git@ffb324540ae97803d4dc3a59a0e3566e01384f16
+
+# --- retrieval / index-build stack (LanceDBBackend + 26_build_lancedb_index.py).
+# obsidian-brain-eval[lancedb] only requires lancedb>=0.6 + fastembed>=0.3; we pin
+# the exact heavy deps so the wheel set is deterministic across runs.
+lancedb==0.33.0
+fastembed==0.8.0
+pyarrow==24.0.0          # build script writes the Arrow table (import pyarrow as pa)
+numpy==2.4.6             # vector math in the merge/score path
+
+# --- graph auditor deps (declared by obsidian-graph-auditor; pinned for determinism)
+networkx==3.6.1
+python-louvain==0.16     # provides the `community` module used for Louvain modularity
+
+# --- shared
+PyYAML==6.0.3            # frontmatter parsing in both the build script and backends
