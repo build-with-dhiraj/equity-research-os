@@ -212,72 +212,276 @@ def filter_videos(videos: list[dict], rule: str | None) -> tuple[list[dict], lis
 
 
 # ---------------------------------------------------------------------------
-# STAGE 3 — transcribe BROAD (Apify youtube_caption chain, idempotent registry)
+# STAGE 3 — transcribe BROAD (two tiers, idempotent registry, NEVER drops)
 # ---------------------------------------------------------------------------
+# At ~4,300 videos the old one-video-per-Apify-run path is both too slow and too
+# expensive, and silently DROPPED captionless videos. This stage fixes both:
+#   Tier 1  Apify BATCH — chunk uncached IDs into runs of ~CHUNK URLs each, one
+#           actor run per chunk (proven ~1 run/chunk, not 1/video).
+#   Tier 2  local Whisper — yt-dlp pulls the audio, faster-whisper transcribes it
+#           (FREE, offline). NOTHING is ever dropped: a kept video with no caption
+#           falls through to Whisper. A video is only a real error if yt-dlp itself
+#           fails (deleted / private / age-gated / no audio).
+# The per-video JSON cache shape is unchanged (downstream stages untouched); only
+# `captured_via` gains "whisper-local" and a "language" field on the Whisper path.
+
+YT_TRANSCRIPT_ACTOR = "supreme_coder/youtube-transcript-scraper"
+_APIFY_CHUNK = 120          # URLs per Apify batch run (within the 100-150 band)
+_WHISPER_MODEL = "small"    # faster-whisper size; CPU/int8 baseline (see _whisper_backend)
+YT_DLP_BIN = "/opt/homebrew/bin/yt-dlp"
+
+
+def _video_id_from_item(item: dict) -> str:
+    """Map an Apify dataset item back to its YouTube videoId.
+
+    Mirrors the gold reference (_video_id_from_item): prefer an explicit videoId
+    (top-level or under videoDetails), else parse it out of inputUrl/url.
+    """
+    details = item.get("videoDetails")
+    if isinstance(details, dict) and details.get("videoId"):
+        return str(details["videoId"])
+    for key in ("videoId", "inputUrl", "url"):
+        val = item.get(key)
+        if not val:
+            continue
+        m = re.search(r"(?:v=|youtu\.be/|/watch\?.*v=)([A-Za-z0-9_-]{11})", str(val))
+        if m:
+            return m.group(1)
+        m = re.fullmatch(r"[A-Za-z0-9_-]{11}", str(val).strip())
+        if m:
+            return str(val).strip()
+    return ""
+
+
+def _apify_batch_transcripts(
+    token: str, video_ids: list[str],
+) -> tuple[dict[str, str], int]:
+    """Tier 1: transcribe a LIST of video ids in batched Apify runs.
+
+    Chunks ``video_ids`` into runs of ~_APIFY_CHUNK URLs; each chunk is ONE actor
+    run (start_actor_run -> wait_for_run -> fetch_dataset_items). Returns
+    ({video_id: transcript_text} for videos that came back captioned, n_runs).
+    Videos the actor returns nothing for are simply absent — Tier 2 handles them.
+    """
+    by_id: dict[str, str] = {}
+    n_runs = 0
+    for i in range(0, len(video_ids), _APIFY_CHUNK):
+        chunk = video_ids[i:i + _APIFY_CHUNK]
+        actor_input = {
+            "urls": [{"url": f"https://www.youtube.com/watch?v={v}"} for v in chunk],
+            "outputFormat": "json",
+            "languages": ["en"],
+        }
+        run = ac.start_actor_run(token, YT_TRANSCRIPT_ACTOR, actor_input)
+        n_runs += 1
+        run_data = run.get("data", run)
+        run_id = run_data.get("id")
+        print(f"   [apify] run {n_runs}: {len(chunk)} urls -> run_id={run_id}")
+        done = ac.wait_for_run(token, run_id)
+        if done.get("status") != "SUCCEEDED":
+            print(f"   [apify] run {run_id} status={done.get('status')} "
+                  f"(chunk falls through to Whisper)", file=sys.stderr)
+            continue
+        items = ac.fetch_dataset_items(token, done.get("defaultDatasetId"))
+        for item in items:
+            vid = _video_id_from_item(item)
+            if not vid:
+                continue
+            text, _segs = ac.extract_text_from_item(
+                item, ["transcript", "captions", "text", "markdown"])
+            if text and text.strip():
+                by_id[vid] = text.strip()
+        print(f"   [apify] run {n_runs}: {len(items)} items -> "
+              f"{sum(1 for v in chunk if v in by_id)}/{len(chunk)} captioned")
+    return by_id, n_runs
+
+
+# Lazily-loaded faster-whisper backend (model loaded ONCE, reused across videos).
+_WHISPER_STATE: dict[str, object] = {}
+
+
+def _whisper_backend():
+    """Return a singleton object exposing .transcribe(Path) -> (text, language, secs).
+
+    Replicates the gold reference's FasterWhisperBackend minimally (no cross-repo
+    import): loads ``faster_whisper`` ONCE on first call. Apple-Silicon-safe
+    device/compute (cpu + int8); mlx-whisper is NOT a hard dependency here.
+    """
+    be = _WHISPER_STATE.get("backend")
+    if be is not None:
+        return be
+    from faster_whisper import WhisperModel  # type: ignore[import]
+    print(f"   [whisper] loading faster-whisper model={_WHISPER_MODEL} (cpu/int8) ...")
+    t0 = datetime.now(timezone.utc)
+    model = WhisperModel(_WHISPER_MODEL, device="cpu", compute_type="int8")
+    print(f"   [whisper] model loaded in "
+          f"{(datetime.now(timezone.utc) - t0).total_seconds():.1f}s")
+
+    class _Backend:
+        def transcribe(self, audio_path: Path):
+            segs, info = model.transcribe(
+                str(audio_path), beam_size=5, vad_filter=True,
+                vad_parameters={"min_silence_duration_ms": 500})
+            text = " ".join(s.text.strip() for s in segs)
+            return text, info.language, float(info.duration)
+
+    be = _Backend()
+    _WHISPER_STATE["backend"] = be
+    return be
+
+
+def _whisper_transcribe_video(vid: str) -> tuple[str, str, float]:
+    """Tier 2 core: yt-dlp audio (mp3) -> faster-whisper -> (text, language, secs).
+
+    Raises on a yt-dlp / download failure (the ONLY true error case) so the caller
+    can record it as an error rather than silently dropping the video.
+    """
+    import subprocess
+    import tempfile
+
+    url = f"https://www.youtube.com/watch?v={vid}"
+    with tempfile.TemporaryDirectory(prefix="yt_whisper_") as tmp:
+        out_tmpl = str(Path(tmp) / f"{vid}.%(ext)s")
+        cmd = [YT_DLP_BIN, "-x", "--audio-format", "mp3",
+               "-o", out_tmpl, "--no-playlist", "--quiet",
+               "--retries", "3", url]
+        proc = subprocess.run(cmd, capture_output=True, text=True)
+        audio = Path(tmp) / f"{vid}.mp3"
+        if proc.returncode != 0 or not audio.exists():
+            err = (proc.stderr or proc.stdout or "yt-dlp failed").strip().splitlines()
+            raise RuntimeError(err[-1] if err else "yt-dlp produced no audio")
+        be = _whisper_backend()
+        text, language, secs = be.transcribe(audio)
+    return text.strip(), language, secs
+
 
 def capture_channel_transcripts(
     videos: list[dict], channel_slug: str, token: str, *, smoke_cap: int | None,
 ) -> tuple[list[tuple[str, str, Path]], dict]:
-    """Apify-transcribe each kept video; cache per-video under the channel registry.
+    """Two-tier transcribe; cache per-video under the channel registry. NEVER drops.
 
-    Idempotent: a video whose <videoId>.json already exists is replayed from disk
-    and never re-spends Apify. Captionless videos are recorded (empty text) and
-    skipped — we still cache a stub so a re-run doesn't retry them. Returns
-    (units, stats) where units = [(transcript_text, title, cache_path)] for the
-    distiller and stats summarises captured/cached/captionless counts.
+    Idempotent: a video whose <videoId>.json already exists (Apify- OR
+    Whisper-sourced) is replayed from disk and never re-spends Apify or re-runs
+    Whisper. Uncached kept videos go through Tier 1 (one Apify BATCH run per ~120
+    URLs); whatever comes back captionless falls through to Tier 2 (local
+    faster-whisper over yt-dlp audio). A video is only a true error if yt-dlp
+    itself fails — those are cached as a "yt-dlp-error" stub (counted, retryable on
+    a later run only if the stub is deleted) and NOT emitted as a unit. Returns
+    (units, stats) where units = [(transcript_text, title, cache_path)] and stats
+    reports the tier breakdown + Apify-run count.
     """
     cache_dir = CAPTURE_ROOT / channel_slug
     cache_dir.mkdir(parents=True, exist_ok=True)
 
     todo = videos if smoke_cap is None else videos[:smoke_cap]
     units: list[tuple[str, str, Path]] = []
-    stats = {"requested": len(todo), "from_cache": 0, "newly_captured": 0,
-             "captionless": 0, "errors": 0}
+    stats = {"requested": len(todo), "from_cache": 0, "apify_batch": 0,
+             "whisper_local": 0, "errors": 0, "apify_runs": 0}
+    by_vid = {v["videoId"]: v for v in todo}
 
-    for v in todo:
-        vid = v["videoId"]
+    def _cache_path(vid: str) -> Path:
+        return cache_dir / f"{vid}.json"
+
+    def _emit_unit(text: str, title: str, cache: Path) -> None:
+        units.append((text, title, cache))
+
+    def _write_cache(vid: str, payload: dict) -> Path:
+        cache = _cache_path(vid)
+        cache.write_text(json.dumps(payload, ensure_ascii=False))
+        return cache
+
+    # ---- pass 0: replay cache (free), collect the uncached remainder ----------
+    uncached: list[str] = []
+    for vid, v in by_vid.items():
+        cache = _cache_path(vid)
+        if not cache.exists():
+            uncached.append(vid)
+            continue
+        d = json.loads(cache.read_text())
+        text = d.get("text", "")
+        stats["from_cache"] += 1
+        if text.strip():
+            _emit_unit(text, d.get("title", v.get("title") or vid), cache)
+        # a cached error-stub (empty text) is intentionally not re-emitted;
+        # delete the stub to force a retry on a future run.
+
+    print(f"   [capture] {stats['from_cache']} from cache, "
+          f"{len(uncached)} to fetch")
+    if not uncached:
+        return units, stats
+
+    # ---- Tier 1: Apify batch over the uncached remainder ----------------------
+    apify_by_id, n_runs = _apify_batch_transcripts(token, uncached)
+    stats["apify_runs"] = n_runs
+
+    captionless: list[str] = []
+    for vid in uncached:
+        v = by_vid[vid]
         title = v.get("title") or vid
-        cache = cache_dir / f"{vid}.json"
-        if cache.exists():  # idempotent replay
-            d = json.loads(cache.read_text())
-            text = d.get("text", "")
-            stats["from_cache"] += 1
-            if text.strip():
-                units.append((text, d.get("title", title), cache))
-            else:
-                stats["captionless"] += 1
-            continue
-
-        url = f"https://www.youtube.com/watch?v={vid}"
-        try:
-            text, actor, run_id, _segs = ac.run_chain_for_task(
-                token, "youtube_caption", url)
-        except Exception as e:  # noqa: BLE001
-            print(f"   [yt] {vid}: Apify error: {e}", file=sys.stderr)
-            stats["errors"] += 1
-            continue
-
+        text = apify_by_id.get(vid, "")
         if text and text.strip():
-            cache.write_text(json.dumps({
-                "video_id": vid, "title": title, "url": url,
+            cache = _write_cache(vid, {
+                "video_id": vid, "title": title,
+                "url": f"https://www.youtube.com/watch?v={vid}",
                 "published_at": v.get("publishedAt"),
                 "duration_iso": v.get("duration_iso"),
-                "captured_via": f"apify:{actor}", "apify_run_id": run_id,
+                "captured_via": f"apify:{YT_TRANSCRIPT_ACTOR}",
                 "captured_at": datetime.now(timezone.utc).isoformat(),
                 "text": text,
-            }, ensure_ascii=False))
-            stats["newly_captured"] += 1
-            print(f"   [yt] {vid}: {actor} -> {len(text)} chars  ({title[:54]})")
-            units.append((text, title, cache))
+            })
+            stats["apify_batch"] += 1
+            _emit_unit(text, title, cache)
+            print(f"   [yt] {vid}: apify -> {len(text)} chars  ({title[:50]})")
         else:
-            # cache a captionless stub so re-runs don't retry it
-            cache.write_text(json.dumps({
-                "video_id": vid, "title": title, "url": url,
-                "captured_via": "captionless", "text": "",
+            captionless.append(vid)
+
+    # ---- Tier 2: local Whisper for the captionless remainder (NEVER drop) ------
+    if captionless:
+        print(f"   [whisper] {len(captionless)} captionless video(s) "
+              f"-> local faster-whisper fallback")
+    for vid in captionless:
+        v = by_vid[vid]
+        title = v.get("title") or vid
+        try:
+            text, language, secs = _whisper_transcribe_video(vid)
+        except Exception as e:  # noqa: BLE001 — yt-dlp/download failure = real error
+            _write_cache(vid, {
+                "video_id": vid, "title": title,
+                "url": f"https://www.youtube.com/watch?v={vid}",
+                "captured_via": "yt-dlp-error", "text": "",
+                "error": str(e)[:300],
                 "captured_at": datetime.now(timezone.utc).isoformat(),
-            }, ensure_ascii=False))
-            stats["captionless"] += 1
-            print(f"   [yt] {vid}: CAPTIONLESS (no transcript)  ({title[:54]})")
+            })
+            stats["errors"] += 1
+            print(f"   [yt] {vid}: yt-dlp ERROR ({str(e)[:80]})", file=sys.stderr)
+            continue
+        if not text.strip():
+            # whisper ran but produced nothing (silent/music-only): still not a
+            # drop — record it transparently as an empty whisper result.
+            _write_cache(vid, {
+                "video_id": vid, "title": title,
+                "url": f"https://www.youtube.com/watch?v={vid}",
+                "captured_via": "whisper-local", "language": language,
+                "audio_seconds": round(secs, 1), "text": "",
+                "captured_at": datetime.now(timezone.utc).isoformat(),
+            })
+            stats["whisper_local"] += 1
+            print(f"   [yt] {vid}: whisper EMPTY ({secs:.0f}s audio, lang={language})")
+            continue
+        cache = _write_cache(vid, {
+            "video_id": vid, "title": title,
+            "url": f"https://www.youtube.com/watch?v={vid}",
+            "published_at": v.get("publishedAt"),
+            "duration_iso": v.get("duration_iso"),
+            "captured_via": "whisper-local", "language": language,
+            "audio_seconds": round(secs, 1),
+            "captured_at": datetime.now(timezone.utc).isoformat(),
+            "text": text,
+        })
+        stats["whisper_local"] += 1
+        _emit_unit(text, title, cache)
+        print(f"   [yt] {vid}: whisper-local -> {len(text)} chars "
+              f"({secs:.0f}s audio, lang={language})  ({title[:44]})")
 
     return units, stats
 
@@ -462,8 +666,11 @@ def ingest_channel(entry: dict, *, api_key: str, apify_token: str,
     units, cap_stats = capture_channel_transcripts(
         kept, channel_slug, apify_token, smoke_cap=smoke_cap)
     print(f"[transcribe] requested={cap_stats['requested']} "
-          f"new={cap_stats['newly_captured']} cached={cap_stats['from_cache']} "
-          f"captionless={cap_stats['captionless']} errors={cap_stats['errors']}")
+          f"cached={cap_stats['from_cache']} "
+          f"apify_batch={cap_stats['apify_batch']} "
+          f"whisper_local={cap_stats['whisper_local']} "
+          f"errors={cap_stats['errors']} "
+          f"(apify_runs={cap_stats['apify_runs']})")
     result["transcription"] = cap_stats
     result["n_transcribed"] = len(units)
 
