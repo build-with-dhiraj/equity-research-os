@@ -61,13 +61,25 @@ RRF_C = 60  # standard RRF constant for merging the per-question rankings
 # ---------------------------------------------------------------------------
 
 STEP_FILTERS: dict[str, list[str]] = {
-    "circle":           ["circle"],                                  # Stage 0 understanding gate
-    "conviction":       ["moat", "management", "owner-earnings"],    # Stage 3 quality-gated conviction
-    "intrinsic-value":  ["owner-earnings", "margin-of-safety"],      # Stage 3 conservative IV range
-    "margin-of-safety": ["margin-of-safety", "opportunity-cost"],    # Stage 3 MoS scaling
-    "opportunity-cost": ["opportunity-cost"],                        # Stage 3 hurdle vs best idea
-    "verdict":          ["moat", "circle", "opportunity-cost"],      # Stage 3 reformed 5-tier verdict
-    "inversion":        ["moat", "management", "margin-of-safety"],  # Stage 4 disconfirming gate
+    "circle":             ["circle"],                                  # Stage 0 understanding gate
+    "conviction":         ["moat", "management", "owner-earnings"],    # Stage 3 quality-gated conviction
+    "intrinsic-value":    ["owner-earnings", "margin-of-safety"],      # Stage 3 conservative IV range
+    "margin-of-safety":   ["margin-of-safety", "opportunity-cost"],    # Stage 3 MoS scaling
+    "opportunity-cost":   ["opportunity-cost"],                        # Stage 3 hurdle vs best idea
+    "verdict":            ["moat", "circle", "opportunity-cost"],      # Stage 3 reformed 5-tier verdict
+    "inversion":          ["moat", "management", "margin-of-safety"],  # Stage 4 disconfirming gate
+    # Two desk-aligned steps (mirror conviction/intrinsic-value shape). Each
+    # associates an analyst_role so a desk-aware --role/--corpus blended call
+    # surfaces the matching desk atomics alongside the binding principles.
+    "capital-allocation": ["owner-earnings", "management"],           # reinvestment runway / ROCE vs WACC / buyback discipline
+    "sizing":             ["margin-of-safety", "opportunity-cost"],   # position sizing / Kelly / catastrophic-loss caps
+}
+
+# Each step's natural analyst_role (used by callers that want a role-aware blend;
+# the two desk steps map to their desk role, the rest carry no role association).
+STEP_ROLE: dict[str, str] = {
+    "capital-allocation": "capital-allocation",
+    "sizing":             "sizing",
 }
 STEP_ALIASES = {
     "understanding": "circle",
@@ -167,6 +179,22 @@ def build_questions(company: str, model: str, step: str) -> list[str]:
             f"What disconfirming evidence should I actively seek before allowing "
             f"myself high conviction in {company}?",
         ],
+        "capital-allocation": [
+            f"How well does {phrase} like {company} reinvest retained earnings — "
+            "is there a long runway to deploy capital at high incremental returns?",
+            "How do I judge whether incremental return on capital exceeds the cost "
+            "of capital, so that reinvestment actually creates value per share?",
+            f"How disciplined is the capital allocation of {company} across buybacks, "
+            "dividends and M&A — and when is returning cash better than reinvesting?",
+        ],
+        "sizing": [
+            f"How large a position should {company} be — how do I size by conviction "
+            "without betting the farm on any single idea?",
+            "What do Kelly and half-Kelly thinking say about bet size, and why size "
+            "well below the full-Kelly fraction to survive being wrong?",
+            "How do I cap exposure to limit catastrophic, permanent loss — position "
+            "ceilings, correlation, and the risk of ruin?",
+        ],
     }
     return Q[step]
 
@@ -208,17 +236,25 @@ _BINDING_RE = r"^vault/(mentors/[^/]+/(atomic|raw)/|_synthesis/)"
 #   canon/        = academic/technical METHODS  (a tool, lowest weight)
 _PERSPECTIVES_RE = r"^vault/perspectives/[^/]+/(atomic|raw)/"
 _CANON_RE = r"^vault/canon/[^/]+/(atomic|raw)/"
+# Desk-synthesis layer (CIO-aligned atomics distilled from grilling exercises):
+#   desk/<role>/atomic/ — each note carries analyst_role + source_layer:
+#   desk-synthesis. ADMITTED ONLY in `blended` (never binding/perspectives/canon),
+#   and weighted 0.9 below — above perspectives (0.85), below binding (1.0).
+_DESK_RE = r"^vault/desk/[^/]+/atomic/"
 
 # Back-compat alias: the binding pattern as a compiled regex. Several call sites
 # (and 33_brain_server's _blend_atomic_floor) reference cb._ALLOWED expecting the
 # binding matcher, so we keep the name pointing at the binding scope.
 _ALLOWED = re.compile(_BINDING_RE)
 
+# NOTE: binding/perspectives/canon are UNCHANGED — desk/ is added to `blended`
+# ONLY, so `--corpus binding` (the pipeline's no-flag call) stays byte-identical.
 _CORPUS_PATTERNS: dict[str, re.Pattern] = {
     "binding":      _ALLOWED,
     "perspectives": re.compile(_PERSPECTIVES_RE),
     "canon":        re.compile(_CANON_RE),
-    "blended":      re.compile("|".join((_BINDING_RE, _PERSPECTIVES_RE, _CANON_RE))),
+    "blended":      re.compile(
+        "|".join((_BINDING_RE, _PERSPECTIVES_RE, _CANON_RE, _DESK_RE))),
 }
 CORPORA = ["binding", "perspectives", "canon", "blended"]
 
@@ -244,6 +280,7 @@ def _allowed_for(corpus: str) -> re.Pattern:
 # an external note. For --corpus binding this is a no-op (only binding eligible).
 _LAYER_WEIGHTS: tuple[tuple[re.Pattern, float], ...] = (
     (re.compile(r"^vault/(mentors/|_synthesis/)"), 1.0),
+    (re.compile(r"^vault/desk/"),                  0.9),
     (re.compile(r"^vault/perspectives/"),          0.85),
     (re.compile(r"^vault/canon/"),                 0.65),
 )
@@ -255,6 +292,36 @@ def _layer_weight(vault_path: str) -> float:
         if pat.match(vault_path):
             return w
     return 1.0
+
+
+# Layers that legitimately STAMP analyst_role on their notes (canon + desk). Only
+# these layers are subject to a hard role match; binding (mentors/_synthesis) and
+# perspectives notes carry analyst_role: null, so a role filter that hard-matched
+# them would (silently) suppress those entire layers — the over-filter bug.
+_ROLE_TAGGED_RE = re.compile(r"^vault/(canon|desk)/")
+
+
+def _role_admits(vault_path: str, analyst_role, role: str | None) -> bool:
+    """Inclusive --role filter (NOT a hard canon/desk-only gate).
+
+    A note is admitted for role `role` when EITHER:
+      * its analyst_role == role (the role-relevant material we want to narrow to);
+      * OR it sits in a layer that legitimately carries no role tag
+        (binding/perspectives) — those are admitted on query relevance alone, so
+        the role filter NARROWS without excluding an entire layer.
+
+    role=None/"" -> always admit (no role filter). For a role-tagged layer
+    (canon/desk) a None/mismatched analyst_role is NOT admitted, so the filter
+    still does real narrowing inside the layers that actually carry roles.
+    """
+    role = (role or "").strip() or None
+    if role is None:
+        return True
+    if analyst_role == role:
+        return True
+    # Untagged layers (binding/perspectives) are kept on relevance; only the
+    # role-tagged layers (canon/desk) require an exact analyst_role match.
+    return not _ROLE_TAGGED_RE.match(vault_path)
 
 
 _H1 = re.compile(r"^#\s+(.+?)\s*$", re.MULTILINE)
