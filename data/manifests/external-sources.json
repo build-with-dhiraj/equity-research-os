@@ -274,6 +274,42 @@
       "source_origin": "William Thorndike, 'The Outsiders' — Talks at Google (YouTube, free, 2015, video ID D6h5bvxnBKk) + Quartr Insights free framework article. Web-verified live 2026-06-17. YouTube: free public video (captioned). Quartr: free public article (no paywall).",
       "tos_status": "YouTube public video (Talks at Google official channel, free, captioned, no paywall). Quartr public article (no login/paywall). Fair-use distillation of transferable METHOD principles only, short quotes (<=25 words).",
       "lens_note": "Distill the THORNDIKE CAPITAL-ALLOCATION METHOD atomics — the framework that is NOT already in the binding Buffett/Munger vault: (1) per-share value as the single CEO scoreboard metric (not EPS growth, not revenue, not organizational size — VALUE PER SHARE); (2) the five-instrument capital-allocation toolkit (reinvest in operations, acquire, pay dividends, repay debt, buy back shares) and the discipline of ranking them by relative return — buybacks when below intrinsic value, acquisitions when cheap, never dividends as default; (3) the centralized-capital + decentralized-operations architecture (CEO controls money, operators control execution — NOT vice versa); (4) cash-flow-per-share as the operating metric, not reported earnings (outsider CEOs ignored GAAP EPS and optimized owner FCF); (5) the opportunistic-buyback method: repurchase aggressively when price is below intrinsic value (Singleton 90% float retired), stop cold when overvalued; (6) the institutional-imperative inversion: reject peer-group benchmarking and analyst-consensus management — treat capital purely as investors do. These are REUSABLE ANALYST PROCEDURES for evaluating whether management is a capital-allocation machine or a capital-destruction bureaucracy. NOT opinions, NOT buy-calls, NOT Buffett letter content already in binding."
+    },
+    "mauboussin-sizing": {
+      "author_slug": "mauboussin-sizing",
+      "display_name": "Michael Mauboussin — Size Matters: The Kelly Criterion and the Importance of Money Management (Legg Mason, 2006)",
+      "layer": "academic-canon",
+      "analyst_role": "behavioral",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "http://www.pmjar.com/wp-content/uploads/2013/05/Size-Matters-Mauboussin.pdf"
+      ],
+      "pdf_titles": {
+        "http://www.pmjar.com/wp-content/uploads/2013/05/Size-Matters-Mauboussin.pdf": "Size Matters: The Kelly Criterion and the Importance of Money Management (Michael J. Mauboussin, Legg Mason Capital Management, February 1 2006)"
+      },
+      "source_origin": "Michael J. Mauboussin, 'Size Matters: The Kelly Criterion and the Importance of Money Management', Legg Mason Capital Management, February 1 2006. Freely redistributed by pmjar.com and multiple practitioner repositories. Web-verified live 2026-06-17 (38,439 chars extracted via pdftotext).",
+      "tos_status": "Free practitioner white paper (LMCM research note, widely redistributed in the public domain for educational purposes). Text PDF -> pdftotext (no Apify). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill the MAUBOUSSIN POSITION-SIZING METHOD atomics for the behavioral/sizing role: (1) the Kelly criterion formula (f* = edge / odds) as the mathematically correct solution to 'how much to bet when you have an edge' — distinct from mean/variance portfolio theory which cannot answer 'what fraction maximizes long-run wealth'; (2) the Kelly insight that both under-betting (leaving edge unexploited) and over-betting (ruin risk) destroy wealth — optimal bet is the geometric-mean-maximizing fraction; (3) the mean/variance limitation — Markowitz efficient frontier maximizes Sharpe ratio for a given risk tolerance but cannot answer 'which strategy gives the most money at period end'; (4) the concentration implication — an investor with a genuine edge should concentrate (Keynes: 'a substantial stake where information is adequate > small gamble across 100 unknowns'); (5) the practical fractional-Kelly heuristic — bet a fraction (e.g. half-Kelly) to reduce variance while preserving most of the geometric growth benefit; (6) the opportunity-cost constraint — Kelly fraction for any one bet must be solved jointly across all current and candidate positions (the more simultaneous opportunities, the smaller each individual Kelly fraction); (7) the over-diversification cost — 35% of US mutual funds hold 100+ positions with 94% correlation to S&P 500, destroying the geometric-growth advantage of having an edge. These are REUSABLE ANALYST PROCEDURES, NOT stock opinions."
+    },
+    "thorp-kelly": {
+      "author_slug": "thorp-kelly",
+      "display_name": "Edward O. Thorp — The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market (2006) + Understanding The Kelly Criterion (2008)",
+      "layer": "academic-canon",
+      "analyst_role": "behavioral",
+      "canon_weight": 0.65,
+      "capture": "pdf",
+      "pdf_urls": [
+        "https://gwern.net/doc/statistics/decision/2006-thorp.pdf",
+        "https://rybn.org/halloffame/PDFS/2008_Understanding_Kelly_New.pdf"
+      ],
+      "pdf_titles": {
+        "https://gwern.net/doc/statistics/decision/2006-thorp.pdf": "The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market (Edward O. Thorp, Handbook of Asset and Liability Management Vol.1, Elsevier 2006 — presented at 10th Int. Conference on Gambling and Risk Taking, Montreal 1997)",
+        "https://rybn.org/halloffame/PDFS/2008_Understanding_Kelly_New.pdf": "Understanding The Kelly Criterion (Edward O. Thorp, Wilmott Magazine, May & September 2008 — reprinted revised from two columns)"
+      },
+      "source_origin": "Edward O. Thorp, 'The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market' (Handbook of Asset and Liability Management, Elsevier 2006; gwern.net mirror). And 'Understanding The Kelly Criterion' (Wilmott Magazine, May/September 2008; rybn.org). Thorp is the pioneer who applied Kelly to practical investing from 1966 onward. Both freely available. Web-verified live 2026-06-17 (98,346 + 42,643 chars extracted via pdftotext).",
+      "tos_status": "Free academic/practitioner papers: 2006 paper presented at a public conference and widely mirrored (gwern.net); 2008 Wilmott column reprinted on educational sites (rybn.org). Text PDFs -> pdftotext (no Apify). Fair-use distillation of reusable METHODS only, short quotes (<=25 words).",
+      "lens_note": "Distill the THORP KELLY-SIZING METHOD atomics for the behavioral/sizing role: (1) the Kelly criterion definition — bet/invest to maximize the expected growth rate of capital = maximize E[log(wealth)] after each bet/period; this is the log-utility growth-optimal strategy; (2) the coin-toss derivation — for a two-outcome bet with win prob p and payoff odds b, f* = (pb - q)/b where q=1-p; generalizes to multiasset via vector optimization; (3) the stock-market Kelly — for a continuous lognormal security with drift m, variance s^2, risk-free rate r, f* = (m - r)/s^2; for a portfolio of n securities, solve the nonlinear program max E[log(1 + f·x)] subject to 1+f·x > 0; (4) fractional Kelly — betting c·f* (0 < c < 1) preserves the positive-expectation growth property, reduces variance/drawdown substantially, is robust to parameter mis-estimation (the under-estimation of s or over-estimation of edge moves f* well above true optimum; halving reduces this error); (5) the opportunity-cost principle — Kelly fraction for each investment must account for the entire portfolio jointly; n independent equal-opportunity bets each get f*/n; (6) the ruin-avoidance property — Kelly (and any fractional Kelly < 1) never bets everything; total loss requires infinite losses; this is the key safety difference from fixed-dollar betting; (7) Thorp's empirical experience — 30 years of Kelly-sized positions in hedge funds produced sustained above-market growth without catastrophic drawdowns; (8) the 'almost real world' constraints — transaction costs, illiquidity, parameter uncertainty, and correlated positions all reduce the practical Kelly fraction below the theoretical maximum; (9) Kelly vs Samuelson/Markowitz — Kelly maximizes long-run wealth probability; mean-variance maximizes short-run Sharpe; they agree only in the limit of small bets. These are REUSABLE ANALYST PROCEDURES, NOT stock opinions."
     }
   }
 }
