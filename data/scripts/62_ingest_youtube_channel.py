@@ -227,7 +227,11 @@ def filter_videos(videos: list[dict], rule: str | None) -> tuple[list[dict], lis
 
 YT_TRANSCRIPT_ACTOR = "supreme_coder/youtube-transcript-scraper"
 _APIFY_CHUNK = 120          # URLs per Apify batch run (within the 100-150 band)
-_WHISPER_MODEL = "small"    # faster-whisper size; CPU/int8 baseline (see _whisper_backend)
+# Whisper backend (see _whisper_backend): PREFER mlx-whisper large-v3 on Apple
+# Silicon (Metal-accelerated, most accurate for Indian-accented founder English);
+# fall back to faster-whisper "medium" (CPU/int8) when mlx-whisper is unavailable.
+_MLX_WHISPER_REPO = "mlx-community/whisper-large-v3-mlx"   # Tier-2 preferred (Metal)
+_WHISPER_MODEL = "medium"   # faster-whisper CPU/int8 fallback size
 YT_DLP_BIN = "/opt/homebrew/bin/yt-dlp"
 
 
@@ -300,16 +304,70 @@ def _apify_batch_transcripts(
 _WHISPER_STATE: dict[str, object] = {}
 
 
+def _audio_seconds_probe(audio_path: Path) -> float:
+    """Best-effort audio duration via ffprobe (mp3 has no wav header). 0.0 on any
+    failure — only used to populate the reported realtime factor, never gates."""
+    import subprocess
+    for ffprobe in ("/opt/homebrew/bin/ffprobe", "ffprobe"):
+        try:
+            out = subprocess.run(
+                [ffprobe, "-v", "error", "-show_entries", "format=duration",
+                 "-of", "default=noprint_wrappers=1:nokey=1", str(audio_path)],
+                capture_output=True, text=True, timeout=30)
+            if out.returncode == 0 and out.stdout.strip():
+                return float(out.stdout.strip())
+        except Exception:
+            continue
+    return 0.0
+
+
 def _whisper_backend():
     """Return a singleton object exposing .transcribe(Path) -> (text, language, secs).
 
-    Replicates the gold reference's FasterWhisperBackend minimally (no cross-repo
-    import): loads ``faster_whisper`` ONCE on first call. Apple-Silicon-safe
-    device/compute (cpu + int8); mlx-whisper is NOT a hard dependency here.
+    PREFERS mlx-whisper (``large-v3`` on Apple Silicon, Metal-accelerated — most
+    accurate for Indian-accented founder English) and loads the model ONCE on first
+    call, reusing it across all videos. If mlx-whisper is not importable on this
+    machine, falls back to faster-whisper (``_WHISPER_MODEL``, cpu/int8). The return
+    contract is identical for both paths: ``(text, language, secs)`` where ``secs``
+    is the audio duration in seconds.
     """
     be = _WHISPER_STATE.get("backend")
     if be is not None:
         return be
+
+    # ---- Tier-2a: mlx-whisper (preferred on Apple Silicon) --------------------
+    try:
+        import mlx_whisper  # type: ignore[import]
+    except Exception as exc:  # noqa: BLE001 — any import failure -> faster-whisper
+        mlx_whisper = None
+        print(f"   [whisper] mlx-whisper unavailable ({str(exc)[:80]}); "
+              f"falling back to faster-whisper", file=sys.stderr)
+
+    if mlx_whisper is not None:
+        repo = _MLX_WHISPER_REPO
+        print(f"   [whisper] using mlx-whisper repo={repo} (Metal; "
+              f"loads/caches on first transcribe) ...")
+
+        class _MlxBackend:
+            backend_name = "mlx-whisper"
+
+            def transcribe(self, audio_path: Path):
+                # mlx_whisper.transcribe -> {text, segments:[{start,end,text}], language}
+                res = mlx_whisper.transcribe(
+                    str(audio_path), path_or_hf_repo=repo)
+                text = (res.get("text") or "").strip()
+                language = res.get("language", "unknown")
+                segs = res.get("segments") or []
+                secs = max((float(s.get("end", 0.0)) for s in segs), default=0.0)
+                if secs <= 0.0:
+                    secs = _audio_seconds_probe(audio_path)
+                return text, language, float(secs)
+
+        be = _MlxBackend()
+        _WHISPER_STATE["backend"] = be
+        return be
+
+    # ---- Tier-2b: faster-whisper fallback (CPU/int8) --------------------------
     from faster_whisper import WhisperModel  # type: ignore[import]
     print(f"   [whisper] loading faster-whisper model={_WHISPER_MODEL} (cpu/int8) ...")
     t0 = datetime.now(timezone.utc)
@@ -318,6 +376,8 @@ def _whisper_backend():
           f"{(datetime.now(timezone.utc) - t0).total_seconds():.1f}s")
 
     class _Backend:
+        backend_name = "faster-whisper"
+
         def transcribe(self, audio_path: Path):
             segs, info = model.transcribe(
                 str(audio_path), beam_size=5, vad_filter=True,
