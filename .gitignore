@@ -28,3 +28,7 @@ data/manifests/scope-c-run.FAILED
 data/manifests/youtube-india-candidates.json
 # Obsidian per-session UI layout — pure churn (graph.json view-config stays tracked)
 vault/.obsidian/workspace.json
+
+# Local sheet/grid backups (large revert points) + ephemeral brain-consult dumps
+extracted/dengine/backup_*/
+extracted/grilling/
