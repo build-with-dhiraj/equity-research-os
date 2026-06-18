@@ -272,3 +272,133 @@ The brain consults (conviction step, margin-of-safety step, intrinsic-value step
 > [!quote] Buffett vs Munger framing
 > **Buffett** would note the extraordinary FCF conversion (107-125% FCF/NI) and the dividend discipline (98% payout) — "management that treats shareholders as owners, not pigeons" — and would then ask the hardest question: "Can I see this business clearly in 10 years?" For the ER&D and software segments, maybe. For the ITBS segment in an AI world, honestly no.
 > **Munger** would invert immediately: "What is the most dangerous thing here?" Answer: 64% of revenue in a labour-arbitrage model facing AI substitution, at a price that assumes the base case. He would not touch it until the margin of safety is real and the AI question is answered by the business's own P&L over 2-3 years. "Invert, always invert" — and the inversion here is: what does HCLTech look like if AI cuts ITBS headcount demand by 30% over 5 years? The FCF/NI passes; the IV does not.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+### Forensic gate (re-screen)
+
+```
+GOVERNANCE-RISK VERDICT: CLEAN — CONFIRMED (no change)
+Dimensions assessed: 9/9
+Flags: NONE
+Hard-fails: NONE
+New finding since onboarding: Promoter Vama Sundari Investments (holding vehicle, 44.21%)
+  bought 75 lakh shares at Rs 900 on June 5, 2026 — net insider accumulation (not selling).
+  This is the strongest possible alignment signal: promoters buying at Rs 900 vs zero pledge
+  confirms the governance read.
+SEBI Reg 31(4) FY26 declaration filed: zero encumbrance confirmed as of March 31, 2026.
+No SEBI enforcement action found as of June 2026.
+Conviction cap: NONE
+Canon cited: [[forensic-footnote-mining-for-hidden-assets-and-liabilities]],
+  [[related-party-loan-and-pledge-chain-analysis]], [[insider-trading-pattern-detection]]
+```
+
+### Moat-tier
+
+**Taxonomy:** Three distinct moat dynamics:
+- **ER&D (23% rev):** Process-power moat — chip-to-cloud depth, silicon validation expertise, automotive software know-how requiring 5-10 years to replicate. Passes 3/4 pricing-power questions. Moat source: Process power + intangibles. **Tier: Narrow, approaching Wide in sub-domain.**
+- **HCLSoftware (13% rev):** Switching-cost moat — IBM-heritage enterprise software (BigFix, Domino, Appscan) with deep installed-base stickiness. Passes 2-3/4 pricing-power questions; SaaS transition pressure eroding at edges. **Tier: Narrow.**
+- **ITBS (64% rev):** Switching costs from long-term contracts only. Fails all four pricing-power questions — labour-arbitrage billing is a commodity. AI-native delivery (agentic coding, autonomous infra) is compressing the productivity rationale. **Tier: Contestable, Eroding.**
+
+**Blended moat verdict:** The 64% revenue weight of the weakest segment defines the aggregate.
+- Moat tier: **Narrow**
+- Durability: **Eroding** (ITBS margins declining: 17.2% FY26 vs 18.3% FY25; FY27 guided 17.5-18.5% with two client ramp-downs)
+- Pricing power: Moderate in ER&D, Weak in ITBS
+- Forever eligible: **No** — ITBS contestability + AI substitution risk plausible within 10 years
+- Conviction ceiling from moat alone: max 3, capped to 2 by FCF/moat gate combination
+
+Binding anchors: [[seek-moats-and-owner-minded-management]] · [[prioritize-quality-and-moats]] · [[adapt-to-change-and-question-assumptions]] · [[be-alert-to-major-industry-changes]]
+
+### Capital allocation (Outsiders scorecard)
+
+| Axis | Score | Evidence |
+|---|---|---|
+| 1. Per-share value as scoreboard | 1/2 | Dividend per-share language; no explicit owner-earnings-per-share tracking in investor communications |
+| 2. FCF over GAAP | 2/2 | FCF/NI 107-125% is investor-communication centrepiece; management foregrounds cash conversion |
+| 3. Value-accretive deployment | 1/2 | Capital-light high-ROC (partial credit); IBM software acquisition ($1.8B 2019) was bold; no company buyback programme; dividend is programmatic not opportunistic |
+| 4. Centralised capital + decentralised ops | 2/2 | Capital decisions at group level (CVK/board); segment heads run P&L operations independently |
+| 5. Leverage + contrarian discipline | 2/2 | Net cash Rs 33,288 Cr; zero net debt; 2019 IBM software deal was non-consensus contrarian; FY27 guidance issued with macro honesty vs cheerleading |
+| 6. Reinvestment runway × incremental ROIC | 0/2 | 97.6% payout leaves zero retained-earnings for compounding. Business is architecturally a high-yield distribution machine. Incremental ROIC is high but runway = 0 by design |
+| **Total** | **8/12** | **Strong allocator** |
+
+Grade: **Strong (8/12).** Conviction feed: supports 4-5 if moat present — but moat is Narrow/Eroding, so conviction stays at 2. Axis 6 = 0 is structural, not a management failure; HCLTech genuinely has limited high-ROIC reinvestment opportunities at the margin.
+
+Canon cited: [[capital-allocation-matters]] · [[seek-companies-with-strong-capital-return]] · [[systematic-capital-allocation]] · [[value-of-owner-aligned-capital-allocation]] · [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]] · [[focus-on-long-term-business-value]]
+
+Allocation kill criterion: Management deploys retained capital into dilutive M&A (serial software acquisitions without ARR recovery) OR the programmatic dividend is cut in response to margin pressure — either would signal the capital-return discipline is not durable.
+
+### Valuation cross-check
+
+**Method:** Owner-earnings DCF, 5-year explicit period (false-precision gate triggered — long-runway extension not warranted for a Narrow/Eroding moat). Ke 12.5%, terminal g 4.0%.
+
+**False-precision gate (STEP -1):** At Rs 1,167 the buy case ONLY survives in the base/optimistic scenario. The conservative case (Rs 1,100) is already BELOW the current price. This is not a business where value is "obvious without a 15-year projection" — [[stability-required-for-intrinsic-value-estimation]] is the binding constraint. The IV range is correct; the problem is the price, not the model.
+
+| Scenario | CC CAGR (5Y) | EBIT margin | IV |
+|---|---|---|---|
+| Bear | 2% (guidance mid) | 17.0% | Rs 1,100 |
+| Base | 5% (ER&D + AI uptick) | 17.5% | Rs 1,400 |
+| Bull | 9% (AI deal surge, ARR recovery) | 19.0% | Rs 1,750 |
+
+**Reverse-DCF check:** Current price Rs 1,167 implies 5-6% CC growth in perpetuity. FY27 guidance is 1-4%. The stock is priced for the optimistic scenario despite the guidance miss. MoS to base: **−17%** (stock is 17% above the conservative floor; 16.6% upside to base IV). Buy-below for conv-2 (requires 40% MoS): **Rs 840** (strict gate) to Rs 950-1,050 (pragmatic watch price, corroborated by promoter buy at Rs 900).
+
+IV range vs dossier: **Confirms** — tighter analysis converges on the same Rs 1,100/1,400/1,750 range. No revision.
+
+Canon cited: [[stability-required-for-intrinsic-value-estimation]] · [[use-long-term-averages-and-conservative-estimates]] · [[demand-margin-of-safety-in-valuations]] · [[intrinsic-value-over-formulas]] · [[discount-future-cash-flows-to-present-value]]
+
+### Sizing
+
+Conv-2 at Rs 1,167 with no MoS to base IV: **no position justified.**
+
+[[kelly-proposes-catastrophic-loss-test-disposes]]: the AI-native delivery scenario (ITBS headcount demand down 25-35% in 5 years) drives IV to Rs 700-800, implying 35-40% downside. The catastrophic loss is plausible — not a remote tail — and no MoS cushion exists at the current price to absorb it.
+
+[[india-liquidity-haircut-on-kelly-size]]: HCLTECH is large-cap and liquid (no haircut needed on this dimension), but the MoS failure already kills the Kelly case.
+
+[[sizing-is-where-temperament-is-priced]]: promoter buying at Rs 900 on June 5 is a positive signal but does not justify buying at Rs 1,167 — the promoter's own revealed price preference (Rs 900) is 23% below current market. Follow the promoter's implied signal to the watch price, not the current price.
+
+[[hold-concentrated-positions-in-high-confidence-investments]]: high conviction (conv 4+) is required for a meaningful position. Conv-2 = sub-1% weight even at the right price. At current price: 0%.
+
+### Decision-journal and inversion
+
+**Sentiment-cycle locus:** NEGLECT-to-MILD FEAR. Stock down ~35% from 52-wk high Rs 1,780. Market reaction to FY27 guidance miss was -9% in a single session. IT services sector broadly under negative sentiment (AI substitution narrative). Not euphoria — but not deep neglect either. The stock at Rs 1,167 is above the conservative IV floor (Rs 1,100).
+
+**Strongest case the thesis is WRONG:**
+AI-native delivery (Cursor Enterprise, GitHub Copilot Enterprise, agentic infra ops) structurally compresses ITBS headcount demand 25-35% within 5 years. HCLTech cannot retrain ~200,000 ITBS employees into ER&D or software roles at the required rate. EBIT margin falls to 13-14% (two consecutive years below 15% = kill criterion). FCF/NI inverts below 0.85 as restructuring accruals build. Conservative IV falls to Rs 700-800. At Rs 1,167 entry the stock would be a value trap — 33-40% permanent capital loss with no MoS to buffer it.
+
+**What would change the mind:**
+1. Price reaches Rs 950-1,050 (30%+ MoS to base IV Rs 1,400), providing the MoS the thesis currently lacks AND aligning with the promoter's own revealed entry level.
+2. Two consecutive years of FY results (FY27 + FY28) showing: EBIT margin re-expansion to 18%+ (AI is NET POSITIVE for margin, not headcount-substitution negative), ER&D accelerating to 12%+ CC growth, and HCLSoftware ARR returning to positive growth — resolving the AI substitution uncertainty and justifying re-evaluation at conviction 3.
+3. A credible, disclosed AI-augmented productivity model where HCLTech demonstrably converts AI efficiency into higher billing rates (not just cost-out) — this would change the ITBS moat characterisation.
+
+[[invert-and-seek-failure-first]] · [[be-alert-to-major-industry-changes]] · [[adapt-to-change-and-question-assumptions]] · [[incentive-caused-bias-distorts-judgment]]
+
+### Key new findings (June 2026 desk pass)
+
+Four findings absent from the original onboarding dossier:
+
+1. **Promoter accumulation at Rs 900 (June 5, 2026):** Vama Sundari Investments bought 75 lakh shares at Rs 900 — net insider accumulation with zero selling. This is the strongest insider-alignment data point post-dossier, and it provides external validation that the Rs 950-1,050 watch price is the promoter's own implied fair entry level. Reinforces the watch price; does not justify the current price of Rs 1,167.
+
+2. **Two confirmed client ramp-downs in FY27:** Disclosed specifically in the FY27 earnings call (not just macro uncertainty), quantifying near-term revenue risk more concretely than the original dossier captured. Consistent with but incrementally more negative than the dossier's general "ITBS headwinds" characterisation.
+
+3. **Outsiders Axis 6 = 0 structurally:** The 97.6% payout ratio by design precludes per-share value compounding via retained earnings, confirming HCLTECH is architecturally a high-yield income stock, not a quality compounder in the Munger sense. The original dossier noted this; the scorecard makes it formally explicit and permanently on-record.
+
+4. **Reverse-DCF confirms optimistic-scenario pricing:** Current price Rs 1,167 implies 5-6% CC growth in perpetuity. FY27 guidance is 1-4%. The market remains priced for the optimistic scenario despite the guidance miss — no mean-reversion to conservative IV has occurred.
+
+### Desk verdict
+
+**WATCH — conviction 2/5. Grade CONFIRMED. No change.**
+
+The six-lens desk pass finds no new evidence sufficient to alter the conviction, verdict, or IV range established at onboarding. The forensic gate re-confirms CLEAN, now reinforced by promoter accumulation at Rs 900 (a positive governance development not in the original dossier). The capital-allocation scorecard produces a Strong (8/12) grade confirming management discipline while making explicit the structural absence of a reinvestment flywheel (Axis 6 = 0). The moat re-assessment refines the characterisation to Narrow/Eroding — consistent with the partial-moat reading in the dossier.
+
+The primary new intelligence: the promoter's revealed price preference (Rs 900 purchase on June 5, 2026) provides external validation of the dossier's Rs 950-1,050 watch price. Two confirmed client ramp-downs in FY27 add near-term revenue caution. The reverse-DCF confirms the current price implies optimistic-scenario growth that FY27 guidance does not support.
+
+**Price to watch:** Rs 950-1,050. **Never FOREVER at this price and moat-certainty level.**
+
+Web sources used (June 2026 desk pass):
+- Promoter buy 75L shares at Rs 900 — MoneyWorks4Me, June 2026
+- SEBI Reg 31(4) zero-encumbrance declaration FY26 — ScanX / SEBI filings
+- Q4 FY26 results confirmation — Univest, Whalesbook, ScanX, Yahoo Finance, Upstox
+- FY27 guidance 1-4% CC, EBIT 17.5-18.5% — HCLTech earnings call / Upstox analyst coverage
+- ER&D +9.8% CC, AI $620M, HCLSoftware ARR $1.05B (-0.5%) — HCLTech press release, Yahoo Finance, CIO&Leader
+- Current price Rs 1,166.80 (Jun 17, 2026) — 5paisa / Kotak Neo live feed
