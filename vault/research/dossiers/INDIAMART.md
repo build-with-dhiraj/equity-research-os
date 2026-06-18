@@ -164,3 +164,16 @@ COMPOUND, not FOREVER, on moat-durability grounds.
 | Sell / IV-high (₹) | 3,040 |
 | Forward IRR | ~13–15% (beats ~10% Nifty) |
 | Data quality | GOOD |
+
+---
+
+## Re-grill 2026-06-18 (earnings-quality + moat watch)
+
+> [!note] Forensic CLEAN — grade confirmed, not changed
+> Dated re-grill. Forensic verdict = **CLEAN**; grade **unchanged**: COMPOUND, conviction 4, buy-below ₹2,125, in buy-zone. The screen *confirmed* the prior grade rather than altering it.
+
+**The scary Q4 FY26 print is a treasury mark, not operating decay.** The alarming **Q4 FY26 −72% PAT** headline is overwhelmingly a **non-cash treasury MTM swing** (other income +₹108.8 Cr → −₹33.9 Cr), **NOT operating deterioration.** Underneath: **revenue +14%, operating EBITDA +2%**, collections +10%, deferred/unearned revenue +17% to ₹1,965 Cr, and **OCF runs ahead of PAT (FCF/PAT ~1.45).** Auditor **B S R clean opinion** (no resignation/qualification), promoter ~49.1% stable with negligible pledging. The widely-cited **"SEBI POPA" is a buyback announcement, not an insider-trading settlement.** Earnings quality is intact — the doom narrative is an availability/overconfidence trap that conflates a cyclical treasury mark with a structural signal.
+
+**The live moat watch = Silver-tier structural churn.** The single real flag is **historic-high Silver-tier churn ~4–7% per month** (up from the prior 2–3%), which analysts call **STRUCTURAL** — with **net −1,200 paying suppliers in Q4** and management having **SUSPENDED net-add guidance.** High-tier retention is intact (Gold 1–1.5%/mo, Platinum <1%/mo, stable), so this is a **moat-contestability flag at the low-value tier**, not a forensic one. Munger [[moats-are-hard-to-maintain]]: classifieds/lead-gen network effects are contestable (Amazon Business / Udaan / JioMart B2B / AI-native buyer-supplier matching over a decade). This **caps the name at COMPOUND, not FOREVER** — it does not justify dropping conviction to 3 given clean governance, intact high-tier retention, and pristine returns (ROCE ~27% ≫ 12%, FCF strong, not a bank).
+
+**Verdict unchanged: COMPOUND, conviction 4, forensic CLEAN.** IV frame unchanged (₹2,080 / 2,500 / 3,040). At live ~₹2,090, MoS ≈ 16.4% vs 15% required for conv-4 → clears (marginally); buy-below ₹2,125, so live sits just inside the buy-zone. **Honesty:** MoS is thin (one weak-margin quarter flips it to no-MoS), and the Silver structural churn is the single live watch item. Cites: [[moats-are-hard-to-maintain]] · [[use-checklists-and-seek-disconfirming-evidence]] · [[incentive-caused-bias-distorts-judgment]] · [[seek-moats-and-owner-minded-management]].
