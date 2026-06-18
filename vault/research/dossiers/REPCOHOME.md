@@ -229,3 +229,154 @@ If all three conditions are met, REPCOHOME becomes a genuine WATCH→BUY candida
 - **Overconfidence trap:** the CBI closure and nil-pledge are genuinely good news that remove the AVOID tail — but disconfirming-evidence discipline says cheaper governance ≠ a moat. The cheapness is real; the franchise quality is not.
 
 **Verdict unchanged: WATCH, conviction 2, forensic CAUTION.** At live ₹389.65 vs base IV ₹740, MoS = **47.3%** — clears the conv-2 required 40% bar — **buy-below ₹444, still 🟢 buy-zone.** A real-MoS deep-value WATCH investable only in small size, with genuine **value-trap risk** — NOT a wonderful business and NOT a FOREVER hold. Cites: [[skin-in-the-game-mortgage-lending]] · [[prioritize-corporate-culture-and-morality]] · [[culture-controls-risk]] · [[complexity-increases-risk-of-error-and-fraud]] · [[imperfect-information-is-inherent-in-financials]].
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+> [!info] Desk pass summary
+> Five desk lenses applied for the first time (forensic re-check, moat taxonomy, capital-allocation Outsiders scorecard, sizing, decision-journal/inversion). Brain consults: capital-allocation, sizing, inversion (blended), verdict (binding). Web-verified: Q4 FY26 finals, board composition, promoter pledge, current price. **Grade unchanged: WATCH, conv 2, forensic CAUTION, buy-below ₹444, MoS 47.4% — BUY ZONE.**
+
+---
+
+### Forensic gate (re-check, 9 dimensions)
+
+**CAUTION confirmed — no new hard-fails.**
+
+| Dim | Area | Verdict | Evidence |
+|-----|------|---------|----------|
+| 1 | OCF/PAT divergence | CLEAR | HFC mortgage cash flows track PAT; no accrual gap on secured loan book |
+| 2 | Cash/bank fabrication | CLEAR | NHB-regulated; no auditor qualification on bank confirmations |
+| 3 | RPT / related-party loans | CLEAR | Promoter lends TO listco (secured, 8.75%, declining ₹1,026 cr → ₹659 cr); no circular flow |
+| 4 | Promoter pledge | CLEAR | Zero pledge confirmed under SEBI SAST Reg 31(4) Apr-2026; but governance character FLAG retained (2022 board-interference history; board refreshed 2025/26 with 5 IDs confirmed — reduced severity, structural overhang persists) |
+| 5 | Auditor independence | CLEAR | No resignation, no qualification, no NFRA action; RBI fine Rs 70,000 trivial |
+| 6 | Provisioning / accounting | FLAG | Q4 FY26 effective tax rate 12.94% vs 25.42% prior year boosted PAT ~₹21 cr; normalised PAT ~₹410-420 cr; not fraud, reduces earnings quality confidence |
+| 7 | ALM | CLEAR | CRAR 35.38%, NHB regulated, primarily NCD/term funding, no CP default |
+| 7b | NPA / evergreening | CLEAR | GNPA declining 3.26% → 2.55%, PCR improving, no RBI AQR divergence |
+| 8 | Group complexity | CLEAR | Standalone HFC + one subsidiary (Repco Micro Finance); no IL&FS-style opacity |
+| 9 | Insider trading | CLEAR | No SEBI enforcement; zero promoter pledge |
+
+Flags: D4 (governance character, reduced severity), D6 (tax-rate anomaly). Hard-fails: NONE.
+Conviction cap: 2 (CAUTION — D4 structural promoter-overhang + D6 earnings quality).
+Cites: [[prioritize-corporate-culture-and-morality]] · [[culture-controls-risk]] · [[greater-due-diligence-required-for-financials]] · [[imperfect-information-is-inherent-in-financials]]
+
+---
+
+### Moat-tier (formal taxonomy)
+
+**Tier: NARROW. Durability: STABLE (Stable/Eroding boundary).**
+
+**Source of advantage:** Process power — 25+ years of field-visit cash-flow underwriting methodology for self-employed/informal-income borrowers without audited P&Ls. Secondarily, a soft relationship network in South India branch geographies (weak switching cost).
+
+**Pricing-power test (4 questions):**
+1. Lending rates ~11-13% vs bank home-loan benchmark 8.5-9% — YES (yield premium maintained)
+2. Net loan book growth 9.6% despite disbursements +26% (high prepayments from legacy portfolio seeking cheaper refinance) — PARTIAL (volume is not locked in)
+3. Moderate switching cost: relationship and credit history matter for informal borrowers — PARTIAL
+4. NII +6.4% YoY while disbursements +26% — NIM compression signal present — PARTIAL
+
+Score: 2 full YES, 2 partial — Moderate/weak pricing power. NARROW, not Wide.
+
+**ROIC-vs-WACC financial signature:** ROE 12.7% vs Ke ~11.0% = ~1.7pp spread. This is the narrowest possible positive spread. A durable Wide moat should show persistent 5-10pp spread; RHFL's 1.7pp spread confirms the moat is real but thin.
+
+**Contestability:** Aavas, Aptus, Home First Finance, Shriram Housing are all actively replicating the process methodology in the same geographies. No structural barrier (regulation, licence, network density) that a well-funded rival cannot replicate in 5-7 years.
+
+**Inversion risk:** NIM compression to 4.5-5.0% as better-documented self-employed borrowers graduate to bank home loans; RHFL retains only the highest-risk informal tail, GNPA spikes, and the process edge becomes a credit-quality liability rather than an advantage.
+
+**Forever-eligible: NO** (ROIC spread too thin; competitors converging; no structural moat; governance overhang).
+Cites: [[discipline-in-lending-creates-extraordinary-returns]] · [[underappreciated-moats-in-commodity-businesses]] · [[avoid-fads-and-bad-loans-in-banking]] · [[skin-in-the-game-mortgage-lending]]
+
+---
+
+### Capital allocation (Outsiders 6-axis scorecard)
+
+**Total: 5/12 — Weak allocator. Conviction feed: independently caps conviction at 2.**
+
+| Axis | Score | Evidence |
+|------|-------|----------|
+| 1. Per-share value as scoreboard | 0/2 | MD communicates in AUM/disbursement targets, not per-share IV; no evidence of per-share owner-earnings tracking |
+| 2. FCF over GAAP | 1/2 | NIM and credit-cost discussion present; Q4 FY26 tax anomaly not proactively flagged; still leads with PAT headline |
+| 3. Value-accretive deployment | 1/2 | No buybacks; CRAR 35.38% (~20pp excess capital) retained earning 12.7% ROE barely above Ke — not true opportunistic deployment; **Factual correction: the dossier stated "Rs 75/share dividend" — this was a misreading of "75% dividend on face value (Rs 10)." Actual total dividend is ₹7.50/share (₹4.50 interim + ₹3 final), a 1.9% yield on current price, symbolic not structural** |
+| 4. Centralised capital / decentralised ops | 1/2 | HFC credit policy centralised at MD level; branch ops decentralised; cooperative-bank promoter nominees introduce governance noise in capital decisions |
+| 5. Leverage matched to FCF predictability | 1/2 | Conservative leverage real (CRAR 35.38%); but unclear whether analytical contrarianism or NHB/promoter-driven risk aversion; no documented contrarian capital deployment |
+| 6. Reinvestment runway × incremental ROCE | 1/2 | India self-employed affordable housing TAM is genuinely large; incremental ROCE only ~12.7% — the engine runs but does not compound per-share value at an attractive rate |
+
+**Implication:** The Weak allocation grade is a NEW finding from this desk pass. It provides a second, non-governance reason for the conviction-2 cap that reinforces rather than supplements the forensic CAUTION. Even if governance were CLEAN, Weak allocation would still cap conviction below 3.
+Cites: [[capital-allocation-matters]] · [[seek-companies-with-strong-capital-return]] · [[discipline-in-lending-creates-extraordinary-returns]] · [[align-incentives-with-downside-risk]]
+
+---
+
+### Valuation cross-check
+
+**Method:** Justified P/B (bank model). No change to dossier IV range.
+
+| Scenario | ROE | g | Justified P/B | IV/share | MoS at ₹392 |
+|----------|-----|---|---------------|----------|-------------|
+| Low (governance haircut 0.9×) | 11.0% | 7% | 0.90× BV | ₹559 | 30% |
+| Base (normalised ROE, haircut) | 12.3% | 7% | 1.20× BV | ₹745 | 47% |
+| High (ROE improves, re-rating) | 14.0% | 9% | capped | ₹925 | 136% upside |
+
+Current price ₹392 (NSE Jun-2026), 52-wk range ₹333.60–₹464.45. P/B 0.63×. Market cap ~₹2,430 cr.
+MoS to base: **~47%** — clears conv-2 ≥40% bar. Stock remains in BUY ZONE (buy-below ₹444).
+Vs dossier IV: **confirms** — no material change. The Rs 555/740/925 range is well-calibrated.
+
+---
+
+### Sizing
+
+**Recommended: 2–3% of portfolio. Hard ceiling: 6% (conv-2 cap).**
+
+Calculation: upside b = (925/392)−1 = 136%; edge over 10% Nifty hurdle ≈ 15% (base-case IRR ~25% annualised over 3yr); f* = 15%/136% ≈ 11%; apply 0.33× (conviction ≤3) → 3.6%; India liquidity haircut 0.5× (thin float ~₹10-15 cr ADV, lower-circuit risk) → ~1.8%.
+
+**Catastrophic-loss test:** Value-trap scenario (ROE drifts to 10.5%) → justified P/B ~0.875× BV → stock ~₹543. This is +39% from current — not permanent loss of capital but a 3-5yr dead-money outcome. True catastrophic loss requires book value erosion (GNPA spiking, provisioning eating equity) — possible but not the base case. Half-Kelly with liquidity haircut lands at 1.8-2%.
+
+**Action:** Start at 1.5-2% tracking position. Add to 3% only on thesis confirmation: ROE sustaining above 13% for 2 consecutive quarters + NIM holding ≥5.0%. Never exceed 6% conv-2 ceiling regardless of price decline — value-trap risk makes blind averaging down dangerous. Hold through a 25-30% drawdown to ₹275-290 before reassessing (that level approaches 0.45× BV — a genuine stress-test of book value integrity).
+Cites: [[leverage-increases-risk-and-expected-returns]] · [[greater-due-diligence-required-for-financials]] · [[imperfect-information-is-inherent-in-financials]] · [[understand-statistics-behind-ratings]]
+
+---
+
+### Decision-journal & inversion
+
+**Sentiment-cycle locus: NEGLECT.** Down ~8% over 12 months, no mainstream coverage, P/B 0.63× on secured mortgage collateral. Buying in neglect is the correct Buffett/Munger temperament condition — this is not a momentum or euphoria chase. Risk: neglect may be deserved (value-trap) rather than transient.
+
+**Probability statement:** "I believe there is ~40% probability RHFL sustains its self-employed niche moat and grows owner-earnings at ≥12% for ≥5 years, sufficient to justify the current price with 47% MoS. There is ~35% probability the business drifts into value-trap territory (ROE 10-11%, NIM sub-5%) over 3 years. There is ~25% probability of a positive re-rating (ROE >14%, governance clean-bill) that captures the full base-case IV."
+
+**Strongest case thesis is WRONG (inversion):**
+
+1. **Value-trap confirmed:** ROE drifts from 12.7% to 10.5% as NIM compresses below 5% (bank competition refinances prime self-employed borrowers at 8.5%; RHFL retains only the highest-risk informal tail). Justified P/B collapses to 0.875× BV = ₹543 — the '37% discount to book' evaporates. The business earns below its cost of equity; the price is correct, not cheap. This is the primary failure mode and it is plausible within 3 years given NII growth of only 6.4% YoY in FY26.
+
+2. **South India concentration tail:** Tamil Nadu ~60% of book means a single political/credit-culture/natural shock (MSME distress, political loan-waiver, cyclone) hits 60% of the book simultaneously. GNPA spikes above 4% → accelerated provisioning erodes book value → the BV-floor thesis is undermined. Fat tail not captured in FY26 trends.
+
+3. **Structural promoter misalignment persists:** The cooperative-bank promoter (37.1%) has objectives not identical to minority shareholders' ROE maximisation. The 2022 board-interference was structural, not random. A repeat (blocking a strategic capital raise, directing lending to Repco Bank associates) could create permanent value destruction.
+
+**Kill-criteria (updated — immutable):**
+- NIM below 5.0% for two consecutive quarters (NIM compression → moat eroding)
+- GNPA above 3.0% sequential for two quarters (underwriting edge deteriorating)
+- Loan-book growth below 12% pa for two consecutive years with no credible recovery plan
+- Any governance event involving current MD T. Karunakaran or Repco Bank board nominees
+- RBI/NHB enforcement action >₹1 cr (material, not token)
+- ROE below 11% (Ke) for two consecutive years → value-destruction confirmed
+
+**And-then-what chain (bull case):** Disbursements grow 20%+ pa → and then what? Loan book accelerates → and then what? Prepayment pressure from bank competition persists, keeping net book growth below disbursement growth → and then what? NIM compresses as the remaining portfolio reprices at renewal → and then what? ROE improvement is diluted; re-rating thesis requires ROE to actually reach 14%, which requires the chain to break (prepayment slows) → requires interest rates to rise broadly, which makes mortgage demand fall. The bull case has an internal tension the second-order chain exposes.
+
+Cites: [[skin-in-the-game-mortgage-lending]] · [[prioritize-corporate-culture-and-morality]] · [[culture-controls-risk]] · [[imperfect-information-is-inherent-in-financials]] · [[align-incentives-with-downside-risk]] · [[limit-leverage-and-complexity-in-banking]]
+
+---
+
+### Desk verdict
+
+**WATCH — conviction 2/5, forensic CAUTION, buy-below ₹444, MoS ~47%, IN BUY ZONE.**
+
+All five desk lenses applied for the first time confirm the existing grade. No lens produced a finding that would justify lifting or lowering conviction. The key new analytical output is the **capital-allocation Weak grade (5/12)** — it provides a second, independent, non-governance reason for the conviction-2 cap. Even if the cooperative-bank promoter overhang were fully resolved tomorrow, the Weak capital allocation (no per-share-value discipline, no buybacks, 12.7% ROE barely above Ke, symbolic dividend) would still argue against conviction above 2.
+
+The business is genuinely cheap (0.63× BV, ~47% MoS to base IV), genuinely real (secured mortgage collateral, improving GNPA, 26% disbursement growth), and genuinely neglected. It is NOT wonderful. A wonderful business at this price would be FOREVER/COMPOUND. A mediocre business at this price is WATCH with small-size exposure — which is exactly what the grade encodes. Position size 2-3% of portfolio. The value-trap risk is the primary ongoing watch item.
+
+**One factual correction from this desk pass:** the dossier stated "Rs 75/share dividend." This was a misreading of "75% dividend on face value (Rs 10)." Actual total dividend is Rs 7.50/share (Rs 4.50 interim + Rs 3 final). The thesis is unaffected; the dividend is symbolic at current price.
+
+**Board refresh noted:** As of 2025/26, the board now has 5 confirmed independent directors (including R Subramaniyakumar and V Nadanasabapathy; C Thangaraju as chairman; T Karunakaran as MD). This reduces the severity of the 2022 board-interference FLAG but does not eliminate the structural cooperative-bank promoter overhang.
+
+**Web sources verified (this pass):**
+- Q4 FY26 results: MarketsMojo, ScanX, ConstructionWorld, GuruFocus/Investing.com (May 2026)
+- Board composition: repcohome.com/corporate-governance, MarketScreener India (Jun 2026)
+- Promoter pledge: Trendlyne, MatrixBCG (confirmed zero pledge, Jun 2026)
+- Current price: Groww, NSE India — Rs 388.55 (Jun-17-2026), 52-wk ₹333.60–₹464.45
+- Dividend: ScanX, WhalesBook — Rs 7.50/share total (corrects dossier misread)

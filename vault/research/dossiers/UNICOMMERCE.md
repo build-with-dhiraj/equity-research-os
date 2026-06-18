@@ -48,6 +48,7 @@ kill_criteria:
   - "AI-native disruption (strong form): agentic AI makes bespoke integrations near-free to build and maintain, collapsing the integration-breadth + institutional-knowledge moat that is the core defense."
   - "Realization-per-transaction decline turns out to be genuine pricing pressure, not mix-shift — i.e. revenue/transaction keeps falling AND cross-sell (currently 8-10%) fails to convert, so the LTV story never shows up in owner earnings."
   - "Owner-earnings quality breaks: the gap between 'adjusted EBITDA' (ESOP added back) and real cash flow widens, or capital allocation drifts into empire-building M&A beyond the disciplined Shipway 'sensor' logic."
+forensic_verdict: CLEAN
 created: 2026-06-13
 ---
 
@@ -179,3 +180,104 @@ Unicommerce is a genuinely wonderful business: a profitable, debt-free, net-cash
 
 > [!quote] Munger vs Buffett framing
 > **Buffett** leads with the moat-and-owner-earnings test: a >100%-NRR, negative-working-capital, FCF>PAT SaaS franchise with anti-dilution founders is exactly [[seek-enduring-moats]] + [[owner-earnings-focus]] — "a wonderful business," and after a 42% fall, now at a fair price. **Munger** immediately inverts: "It's a wonderful business *renting* its position on Amazon's and Flipkart's land — the CEO himself told you the toll-booth empties if the road moves to FBM" ([[moats-are-constantly-under-threat]]), and he'd refuse to be charmed by Neel's beautiful prose ([[beware-pavlovian-association-bias]]). Both would own it cheaper than ₹125; Munger is the one who insists it ranks *behind* IGI until the FBM and cross-sell data come in.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+### Forensic Gate
+
+**Verdict: CLEAN** — 0 HARD-FAILs, 2 FLAGs, no flags in critical dimensions 2/3/4.
+
+| Dim | Topic | Finding |
+|---|---|---|
+| 1 | Cash-flow vs PAT | CLEAR — FCF ₹44.9cr > PAT ₹20.5cr in FY26; gold signature of clean accruals |
+| 2 | Fabricated cash | FLAG — dossier stated ₹578cr cash (IPO-era balance); FY26 actual cash ≈₹81cr; net cash likely flat-to-negative vs the +₹483cr the dossier assumed; staleness, not fabrication. Note: the IV model only added ~₹48cr net cash (not the full ₹483cr), so the effective swing on IV is ₹62cr / ₹5.5/share — material but not thesis-breaking |
+| 3 | Related-party loans | CLEAR — AceVector Sep-2025 preferential allotment (14.4L shares, ₹138.87, ₹20cr) flows INTO the company; no circular RPT; disclosed and SEBI-compliant |
+| 4 | Promoter pledge | CLEAR — no pledge surfaced in any disclosure or search; AceVector 25.9% direct holding, no debt-funded pledge signals |
+| 5 | Auditor | CLEAR — no resignation, no SEBI/NFRA action, no qualified opinion surfaced |
+| 6 | Accounting policies | FLAG — ESOP add-back in "adjusted EBITDA" is persistent and promotional; disclosed but aggressive; judged on FCF (which absorbs it) not adjusted EBITDA |
+| 7 | ALM | N/A — SaaS, not NBFC/lender |
+| 8 | Group complexity | CLEAR — two-layer structure (AceVector → Unicommerce → Shipway); no opacity |
+| 9 | Insider trading | CLEAR — promoter is a net buyer (preferential at ₹138.87 vs market ₹90); Chairman Kohli resignation (Jul 4 2026) is a governance event to monitor; K Ullas Kamath re-designated as Non-Executive Chairman |
+
+Conviction cap from forensic gate: **NONE** (CLEAN). Binding anchors returned: [[judge-management-by-capital-allocation-and-owner-treatment]], [[focus-on-owner-earnings-not-accounting-profits]], [[owner-earnings-focus]] — no integrity flag from the Munger/Buffett vault.
+
+### Moat-Tier
+
+**Narrow | Stable**
+
+Primary source: **Switching costs** (ripping out Uniware = rebuilding 200+ integrations, migrating multi-year data, retraining ops; NRR consistently >100% with zero competitive churn). Secondary: **Intangibles/integration-knot** (285+ pre-built integrations representing years of exception-handling institutional knowledge; not just better software — competitors must replicate the operational history). Nascent: **Data network effects** (1B+ transactions → ShipSense, UniReco); real but early-stage, not yet the primary moat source.
+
+Pricing-power test: Three YES, one partial (revenue/transaction declined ₹1.30→₹1.08 — management ascribes to mix-shift but it is a live pricing-power concern). Moderate pricing power → **Narrow** (not Wide) moat on the strict test.
+
+Durability: NRR >100%, no competitive churn, and switching costs are deepening as the integration count grows. BUT the CEO himself has named FBM migration as a structural risk that directly shrinks the event stream. ONDC commoditization and AI-native disruption are CEO-acknowledged plausible 10-year scenarios. A Wide moat requires a failure mode implausible within 10 years; all three threats here are within 10 years. → **Stable** (not Eroding — the moat holds today and NRR confirms it — but not Widening, because the contingent-architecture risk is live). Cites [[moats-are-hard-to-maintain]], [[moats-are-constantly-under-threat]].
+
+Conviction ceiling from moat: **3** (Narrow/Stable → "supports conv 3, COMPOUND" per the taxonomy).
+
+### Capital Allocation
+
+**Score: 9/12 — Strong allocator**
+
+| Axis | Score | Evidence |
+|---|---|---|
+| 1. Per-share value | 1 | FCF-per-share awareness present; ESOP add-back marketing and AceVector preferential at 54% premium muddy per-share discipline — partial |
+| 2. FCF over GAAP | 2 | FCF ₹44.9cr > PAT ₹20.5cr FY26; management knows the FCF story even if IR deck leads with adjusted EBITDA |
+| 3. Value-accretive deploy | 1 | Shipway acquisition disciplined (defensive, on-moat, PAT-positive); capital-light economics earn partial credit; no buybacks; passive cash deployment caps at 1 |
+| 4. Centralized capital | 1 | CEO Makhija is the operator; Bahl/Bansal are board architects; adequate centralization, not Outsider-class lean HQ |
+| 5. Leverage/contrarian | 2 | Net cash, no financial risk; does not chase peer-benchmark growth capex; contrarian in restraint |
+| 6. Reinvestment runway × ROIC | 2 | ~31% revenue CAGR; Indian e-commerce penetration early; FCF ₹21cr→₹45cr on minimal incremental capital implies high incremental ROCE; long runway real |
+
+**Conviction feed: "supports conv 4-5 if moat present"** — but moat is Narrow (not Wide), so the moat ceiling binds at conv 3. Allocation strength does not lift the ceiling; it confirms that management will not destroy value if given capital. Cites [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]], [[capital-allocation-matters]], [[return-on-incremental-capital-is-key]], [[reinvestment-runway-as-the-sixth-allocation-axis]], [[capital-discipline-drives-earnings-growth]].
+
+### Valuation Cross-Check
+
+**Method:** 10-yr DCF on FCF, 12% discount rate; three scenarios. Net-cash add-on corrected for FY26 actual cash (~₹81cr) vs dossier's IPO-era ₹578cr — net cash is approximately flat-to-slightly negative (₹81cr cash vs ₹95cr debt ≈ −₹14cr). The IV model used ~₹48cr as the net-cash add-on; actual FY26 net cash is −₹14cr; swing is ₹62cr / ₹5.52/share — trimming IV-base by ₹5-6/share.
+
+| Scenario | FCF growth | IV/share | vs ₹90 | IRR |
+|---|---|---|---|---|
+| Low (FBM bites) | 14%→6% | ₹103 | +14% | 7.8% |
+| **Base** (moat holds) | 22%→9% | **~₹170** | +89% | ~15.0% |
+| High (China-convergence) | 32%→14% | ₹365 | +306% | 25.6% |
+
+Versus dossier: **tighter** — base IV reduced ₹176→~₹170 by cash correction; MoS 47% vs original 49%; immaterial difference, thesis intact. The FCF-DCF scenarios themselves are unchanged. MoS to revised base 47% > required 25% for conv-3. Base-case IRR ~15% clears the ~9-10% Nifty hurdle. Low-case IRR 7.8% still fails the hurdle — the buy case remains scenario-dependent, not a fat-pitch value entry.
+
+Buy-below (25% MoS to revised base ₹170): **~₹128** (vs dossier's ₹132 — current price ₹90 is already 30% below revised buy-below). Sell target: ₹365 (unchanged, IV high).
+
+### Sizing
+
+Conviction 3, Narrow/Stable moat, live structural threats, explicit 2-quarter management headwind guidance. Brain returned [[kelly-proposes-catastrophic-loss-test-disposes]], [[never-risk-catastrophic-loss]], [[india-liquidity-haircut-on-kelly-size]], [[sizing-is-where-temperament-is-priced]], [[position-sizing-discipline]].
+
+Catastrophic-loss test: low-case IV ₹103 > current price ₹90; permanent capital loss is not the primary risk. Opportunity-cost risk (7.8% low-case IRR < Nifty hurdle) is the real sizing constraint. Munger hard cap: 25% ceiling. India small-cap liquidity haircut applies (~₹1,003cr mcap; block trades move the price). **Appropriate size: 4-7% of portfolio.** Sizing discipline: build in tranches — first tranche at current price (MoS 47%, already meets the bar); second tranche only after H2 FY27 confirms FCF recovery from the investment cycle. [[never-risk-catastrophic-loss]] applied conservatively given live threats acknowledged by the CEO.
+
+### Decision-Journal & Inversion
+
+Brain returned [[actively-seek-disconfirming-evidence]], [[invert-and-seek-failure-first]], [[moats-are-hard-to-maintain]], [[moats-are-constantly-under-threat]], [[beware-pavlovian-association-bias]], [[first-conclusion-bias-and-inconsistency-avoidance]].
+
+**Sentiment locus: NEGLECT** — 42% from 52-week high, near 52-week low, 2 quarters of negative management guidance. The market has priced in near-term pain; the question is whether the structural long-run thesis survives.
+
+**Strongest case the thesis is WRONG (inversion):**
+
+1. *Investment cycle fails to convert.* Management has guided for 2 more quarters of EBITDA/PAT compression from accelerated spending on sales/marketing, AI, and senior leadership. If H2 FY27 does NOT show FCF recovery to ₹50cr+, the growth story becomes a "cost inflation" story. The low-case IRR (7.8%) was always the silent risk; an investment cycle that doesn't pay back makes it the base case.
+
+2. *Revenue/transaction is genuine pricing erosion, not mix-shift.* The ₹1.30→₹1.08 decline in revenue/transaction is the most watched number. If it continues below ₹1.00 while cross-sell penetration stays at 8-10% (not rising), the LTV thesis that underpins the "mid-teens FCF growth forever" assumption collapses. The moat's economic expression (pricing power) fails the test it already barely passes.
+
+3. *AceVector preferential allotment at ₹138.87 (54% above market) is a yellow flag.* Either founders are extremely confident the stock is cheap at ₹90 (a bullish signal) OR the preferential was a related-party mechanism to inject ₹20cr at an inflated price that validates existing valuation while the public market disagrees. A multi-year ESOP scheme (FY26-30) adds ongoing dilution not in the original model. Watch: total ESOP shares issued per year as % of total shares — if >2%/yr, owner earnings are being meaningfully taxed.
+
+4. *FBM trend is the ultimate kill signal.* The CEO named it; it's the one kill criterion that is binary. Watch for any disclosure of FBM share of platform GMV. If FBM exceeds 30% of volumes with a rising trend, the event-stream thesis is broken. [[moats-are-constantly-under-threat]].
+
+**What would change the mind:**
+- UPGRADE trigger: FCF recovers to ₹50cr+ in H2 FY27 + revenue/transaction stabilizes + cross-sell penetration breaks 15% → conviction could rise to 4 if moat evidence also strengthens.
+- DOWNGRADE trigger: FBM share disclosed rising materially; revenue/transaction falls below ₹0.90; ESOP dilution >3%/yr without FCF offset → AVOID.
+
+Guard against [[beware-pavlovian-association-bias]] — the elegant "Intel Inside" narrative and Neel Chhabra's luminous prose remain seductive; the Q4 FY26 data is the disconfirming evidence to weight, not to explain away.
+
+### Key New Findings (vs Onboarding Dossier)
+
+Q4 FY26 revealed the first material operating stress: operating margin collapsed to 13.4% (seven-quarter low) with management explicitly guiding for EBITDA and PAT compression over the next two quarters due to an accelerated investment push in sales/marketing, AI development, and senior leadership. AceVector's September 2025 preferential allotment (14.4L shares at ₹138.87, ₹20cr) broke the "zero primary capital raised" thesis and initiated a multi-year ESOP scheme (FY26-30), adding a new dilution vector not modelled in the original dossier. The dossier's ₹578cr cash figure reflects the IPO-era balance; FY26 actual cash is approximately ₹81cr, making net cash approximately flat-to-negative rather than the ₹483cr surplus the dossier assumed — this trims IV-base by ~₹6/share but does not break the thesis. No forensic red flags were found: promoters are net buyers (not sellers), no pledges surfaced, group structure is simple and two-layer.
+
+### Desk Verdict
+
+**CONFIRMS existing grade: WATCH, conviction 3/5, verdict COMPOUND.**
+
+The desk pass added what the onboarding missed: a formal forensic CLEAN (no promoter pledges, no SEBI issues, no circular RPT flows), a taxonomised Narrow/Stable moat (consistent with conviction 3), a Strong capital-allocation score (9/12 Outsiders), a corrected IV-base of ~₹170 (cash figure staleness trimmed ₹6/share, not material), and a formal sizing note (4-7%, tranche discipline). The most important new finding is the Q4 FY26 margin compression and explicit 2-quarter downside guidance — this validates the WATCH status (do not rush) but does not break the thesis. The AceVector preferential at 54% premium to market is unusual and requires monitoring for dilution impact. The business remains a genuinely wonderful Narrow-moat, FCF-generative, net-cash, anti-dilution (mostly) vertical-SaaS monopoly — but the structural threats (FBM/ONDC/AI) are live and CEO-acknowledged, and the investment cycle must prove itself in H2 FY27 before BUY status is warranted. The price at ₹90 already clears the 25% MoS bar (47% to revised ₹170 base); the gating constraint is not price but evidence of FCF resilience through the investment quarter. [[actively-seek-disconfirming-evidence]] is the binding discipline here.

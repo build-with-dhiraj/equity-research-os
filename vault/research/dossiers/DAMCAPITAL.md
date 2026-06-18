@@ -38,6 +38,7 @@ kill_criteria:
   - "Reputation / mandate-integrity event: a mis-priced or mis-marketed marquee IPO, a regulatory censure, or a 'Left Lead' deal that blows up would erode the trust that is the entire asset. For a promoter-driven bank, lost issuer trust is not a fine — it is the business."
   - "The cycle does not turn (the bet fails on its own terms): if the IPO/QIP/M&A cycle stays risk-off for 'quarters or years' (author's own words), normalized ~Rs 200cr PAT never arrives, trailing PAT stays depressed, and the ~15x multiple de-rates further off a low base. The thesis is a cycle-timing bet; this is the inversion of it."
   - "Structural fee compression: JM Financial, Kotak, Axis Capital, Motilal, IIFL, Nuvama and bulge-bracket banks competing the IB fee pool away (shared mandates, price war) so that even a buoyant cycle delivers thinner economics than the FY24-25 boom implied."
+forensic_verdict: CLEAN
 created: 2026-06-16
 ---
 
@@ -153,3 +154,140 @@ DAM Capital is a genuinely good business with a credible owner-operator (Filter 
 
 > [!quote] Munger vs Buffett framing
 > **Buffett** would admire the jockey and the model — an owner-operator who bought his own franchise, asset-light, debt-free, high returns at peak ([[judge-management-by-capital-allocation-and-owner-treatment]]) — and then stop at the price: ~15x on peak-cycle earnings is no margin of safety in a business this lumpy ([[insist-on-margin-of-safety-in-price]]). **Munger** would invert hardest on the moat and the bet: "It's a *people* business — the moat walks out of the building every evening" ([[moats-are-constantly-under-threat]]) — and on the timing he would simply quote the analyst back to himself: nobody can forecast the cycle, so [[wait-for-opportunity]] and [[accept-uncertainty-and-avoid-overconfidence]]. Both land on the same place the author did: a fine business, wrong part of the cycle, watch — don't buy yet.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+### Forensic gate
+
+**GOVERNANCE-RISK VERDICT: CLEAN**
+
+Dimensions assessed: 9/9 | Hard-fails: NONE | Flags: D1 (minor), D5 (minor)
+
+**D1 — Cash/PAT divergence:** OCF/PAT runs 0.33-0.43 across FY25-FY26, which looks like a persistent flag on the surface. However, this is structurally explained by broking settlement working-capital swings — the FY23 +679cr / FY24 -599cr OCF oscillation is a clearing-member float artifact, not accrual manipulation. Normalized FCF (Rs 31-34cr on Rs 72-104cr PAT) reflects timing rather than earnings inflation. Minor FLAG, no cap.
+
+**D2 — Cash fabrication:** CLEAR. Near-zero debt, no anomalous interest-income mismatch, no auditor qualification on bank confirmations.
+
+**D3 — Related-party:** CLEAR. The pure-OFS IPO structure (December 2024, no fresh issue) is the cleanest possible governance signal — zero fund diversion via dilution. Boombucket Advisors (promoter entity) exists; no material unsecured RPTs disclosed in filings.
+
+**D4 — Promoter pledge:** CLEAR. Promoter holding at 40.00% (March 2026 SHP), zero pledges. Dharmesh Mehta filed Regulation 31(4) disclosure in May 2026 — standard annual shareholding compliance, not a distress signal.
+
+**D5 — Auditor / SEBI:** Minor FLAG. SEBI issued an administrative warning letter for institutional broking operations (inspection period February–August 2024, pre-listing). This is an administrative caution, not a formal enforcement order or fraud finding. No auditor resignation, no qualified opinion in FY26. The warning is on record and warrants monitoring for escalation; it does not trigger a CAUTION verdict.
+
+**D6-D9 — Accounting policies, ALM, NPA, Insider:** All CLEAR. No R&D capitalization, no loan book (ALM/NPA dimensions N/A for a fee-only business), no insider-trading enforcement.
+
+**New signal — institutional exit:** MF holdings dropped from 2.75% (December 2025) to 1.09% (March 2026) in a single quarter. This is a channel-check signal worth monitoring (per [[culture-controls-risk]] and [[greater-due-diligence-required-for-financials]]); it is not a forensic flag but it is the kind of counterparty behaviour Munger's triangulation principle watches for. If MF holdings continue declining below 0.5%, this warrants a re-screen.
+
+Conviction cap: NONE. Pipeline effect: no cap. Cites: [[prioritize-corporate-culture-and-morality]], [[culture-controls-risk]], [[greater-due-diligence-required-for-financials]], [[imperfect-information-is-inherent-in-financials]], [[complexity-increases-risk-of-error-and-fraud]].
+
+---
+
+### Moat-tier
+
+**Tier: Narrow | Durability: Stable | Forever eligible: NO**
+
+- **Sources active:** Intangibles (trust/track-record/"Left Lead" deal positioning, promoter-to-promoter relationship capital) + weak switching costs (issuer stickiness to proven left-lead bankers).
+- **Pricing-power test (4 questions):** (1) Fees are market-set in a competitive mandate environment — PARTIAL YES (DAM commands fee parity, not a premium); (2) Volume held — 10% market share in IPOs by number in FY26 *during a trough cycle* is meaningful evidence the franchise survived compression; (3) Switching cost for an issuer to replace DAM as left-lead is moderate (relationship + execution track-record), not high; (4) Gross margins are cycle-volatile, not stable expanding — NO. Score: 2.5/4 → moderate pricing power. Moat is real but not wide.
+- **Durability:** The ROIC-vs-WACC spread confirms the moat is genuine — ROE 28-43% across the cycle vs Ke ~15%, persistently above cost of capital even at trough. Market share (10% IPO by number in FY26) is stable despite the downturn. Mehta reappointed through June 2031 removes the near-term key-man trigger. MD reappointment = Stable, not Eroding.
+- **Contestability:** A well-funded bulge-bracket (Kotak, Axis, JM Financial) can replicate the trust/relationships over 5-7 years by hiring DAM's senior bankers. This keeps the moat at Narrow rather than Wide — the barrier is real but not structural in the way a regulated toll-booth or network effect is.
+- **Inversion risk:** Key-man departure remains the single moat-destruction scenario within a plausible 10-year window. DAM's moat walks out the building every evening with Dharmesh Mehta. No named succession plan is public knowledge.
+- **Forever eligible:** NO. Contestable by a well-funded rival within 10 years if key-man exits. Cites: [[underappreciated-moats-in-commodity-businesses]], [[avoid-fads-and-bad-loans-in-banking]], [[discipline-in-lending-creates-extraordinary-returns]].
+
+---
+
+### Capital allocation
+
+**Outsiders scorecard: 9/12 — Strong allocator**
+
+```
+capital_allocation_scorecard:
+  per_share_value:        1 — Pure-OFS IPO respected per-share value; MD reappointed 5yr
+                              but investor comms is PAT-anchored, not per-share IV
+  fcf_over_gaap:          1 — Asset-light model aligns FCF and PAT at normalized cycle;
+                              broking WC noise acknowledged but not ring-fenced in comms
+  value_accretive_deploy: 2 — Capital-light, high-ROC path (Score-2 via Axis-3 Path ii);
+                              Re.1 final dividend FY26; near-zero capex is the design
+  centralized_capital:    2 — Mehta is the sole capital-allocation authority in a lean HQ
+  leverage_contrarian:    2 — Debt-free (Rs 3.3cr) in a volatile cyclical = textbook match
+  reinvestment_runway:    1 — High incremental ROIC but structurally narrow fee-business
+                              runway; cannot meaningfully redeploy capital at scale
+  total:                  9/12
+  grade:                  Strong allocator
+  conviction_feed:        supports 4-5 if moat present; with Narrow moat, lifts to the
+                          top of conviction-3 territory, not conviction-4
+  cites_principles:       seek-companies-with-strong-capital-return, capital-allocation-matters,
+                          align-incentives-with-downside-risk, prioritize-corporate-culture-and-morality
+  allocation_kill_criteria: Mehta deploys the growing retained cash pile into a low-ROC
+                             acquisition or empire-building M&A, destroying the capital-light model
+```
+
+---
+
+### Valuation cross-check
+
+**Method: Justified P/B (excess-return model) — fee-based merchant bank adaptation**
+
+The bank-valuation skill's justified P/B formula applied to a fee firm (no loan book, no deposit liability; formula used as an equity-return cross-check only):
+
+`Justified P/B = (ROE − g) / (Ke − g)`
+
+| Scenario | ROE | Ke | g | Justified P/B | Implied IV/share |
+|---|---|---|---|---|---|
+| Normalized mid-cycle | 28% | 15% | 7% | 2.6× | ~Rs 125 |
+| Buoyant cycle | 40% | 15% | 7% | 4.1× | ~Rs 197 |
+| Boom (FY25 peak) | 43% | 15% | 7% | 4.5× | ~Rs 216 |
+
+Book value ~Rs 48/share (implied from current P/B 3.22× at Rs 156.9). Current price P/B of 3.3× exceeds the normalized-cycle justified P/B of 2.6×, confirming the stock is not cheap on normalized fundamentals even at current price.
+
+**Cross-check verdict:** Existing IV range (Rs 126 low / Rs 182 base / Rs 278 high) is confirmed without revision. The base IV of Rs 182 is slightly generous on the ROE assumption (implies ~35% mid-cycle ROE vs the more conservative 28% used here), but within reasonable judgment range. The low IV of Rs 126 aligns tightly with the normalized-cycle justified P/B. The high IV of Rs 278 requires sustained boom ROE with multiple expansion — the market already priced this at the 52-week high of Rs 286. No IV revision warranted.
+
+Current price: Rs 156.9 (June 18, 2026). MoS to base IV: ~13.8% (below required 25% for conviction 3). MoS to low IV: −25% (stock is above conservative IV). Confirms: WATCH, buy-below Rs 137. Cites: [[leverage-increases-risk-and-expected-returns]], [[limit-leverage-and-complexity-in-banking]].
+
+---
+
+### Sizing
+
+**Not a current BUY. Entry-conditional sizing only.**
+
+At current price Rs 156.9: MoS = 13.8% (below required 25%), IRR = ~2-3% (far below ~10% Nifty hurdle). Max size = 0%. No position.
+
+**If triggered at or below Rs 137:**
+- Upside to IV high (Rs 278): b = ~103%
+- Base-case IRR: ~9-10% (just clears the hurdle on the base-IV scenario; requires the cycle to turn)
+- Kelly edge: ~0-1% above hurdle → f* ≈ near-zero by formula
+- Conviction-3 modifier: c = 0.33 → half-half-Kelly starting size ≈ 1-3%
+- India illiquidity haircut: applies (post-IPO, thin float, ADV ~Rs 5-10cr, circuit-filter exit risk)
+- Catastrophic-loss scenario: key-man departure + 3-year cycle freeze → near-total thesis impairment. Downside is not bounded → Kelly proposes, catastrophic-loss test disposes.
+
+**Practical sizing: 1-3% starter position at trigger (Rs 137 or below), build to max 6-8% only on confirmed cycle upturn (2+ quarters of IPO/QIP pipeline recovery plus Q1/Q2 FY27 quarterly PAT recovering above Rs 25cr). Never approach the theoretical 12% conviction-3 ceiling given key-man tail risk and cycle uncertainty.**
+
+---
+
+### Decision-journal & inversion
+
+**Sentiment-cycle locus: NEGLECT/PESSIMISM** — stock -38.6% in 1 year, -46% from 52-week high (Rs 286), retail IPO buyers underwater from Rs 445, MF holdings dropped 60% in one quarter, Q4 FY26 PAT Rs 0.25cr. This is the late-distress/neglect zone, which is the one honest bull argument for a contrarian entry — but the entry price still has to clear the MoS bar.
+
+**Strongest bear case (steelman):** The cycle-recovery thesis has already been disproved once. FY26 PAT fell 30% YoY to Rs 72.7cr; Q4 FY26 PAT collapsed to Rs 0.25cr — the lowest quarterly print since FY23. The institutional investors who know DAM Capital best (mutual funds) are not averaging down; they're cutting from 2.75% to 1.09% in a single quarter — a 60% reduction. The originating analyst (Ankit Kanodia, SEBI RIA) has watched this name "for a long time" and still has "No holding, no recommendation." The SEBI administrative warning on broking operations (the stable, recurring revenue segment) is the regulatory equivalent of a yellow card before a red. And the entire bull case rests on a single person: if Dharmesh Mehta exits (he is post-MBO-wealthy, in his 50s, with no disclosed succession), the moat leaves with him and the Rs 137 buy-below becomes the Rs 100 floor — or lower.
+
+**What would change mind to BUY:** (1) Price at or below Rs 137; (2) confirmed cycle upturn via 2-3 months of sustained IPO/QIP pipeline activity; (3) Q1 or Q2 FY27 PAT recovering above Rs 25cr per quarter; (4) JM Financial anti-thesis resolved (DAM's mandate mix confirmed superior). ALL four preferred before buying, not any one alone.
+
+**What would change mind to AVOID:** (1) Mehta departure/health event or named succession failure; (2) marquee IPO failure with DAM as left-lead; (3) SEBI administrative warning escalating to formal enforcement order; (4) MF holdings continuing to decline below 0.5%; (5) Q1 FY27 PAT below Rs 1cr (multi-year cycle freeze confirmed).
+
+Cites: [[align-incentives-with-downside-risk]], [[culture-controls-risk]], [[skin-in-the-game-mortgage-lending]].
+
+---
+
+### Desk verdict
+
+**WATCH — conviction 3/5. Grade UNCHANGED. Buy-below Rs 137. Forensic: CLEAN.**
+
+The six-lens desk pass produces no finding that changes the conviction, verdict, margin-of-safety threshold, or forensic status from the original onboarding. What it adds is structure, not surprise:
+
+The forensic gate is **CLEAN** (0 hard-fails; the two minor flags are structural and pre-listing respectively). The moat is **Narrow + Stable** — more precisely calibrated than the original filter-2 PARTIAL, but landing in exactly the same conviction-ceiling territory. The capital-allocation score is **9/12 Strong**, confirming the filter-4 PASS with a quantified number. The bank-valuation justified P/B cross-check **confirms the IV range without revision**. The sizing verdict — **1-3% entry at trigger, build to 6-8% max** — is conservative for the right reason: the catastrophic-loss scenario (key-man exit + cycle freeze) is not bounded.
+
+The one genuinely new material finding is the **MF institutional exit signal** (2.75% → 1.09% in Q4 FY26) combined with the Q4 FY26 PAT collapse to Rs 0.25cr. Together, these reinforce the WATCH discipline rather than softening it. The cycle-recovery bet failed once already in FY26. The smart institutional money is de-risking, not accumulating.
+
+At Rs 156.9 (June 18, 2026), the MoS to base IV is ~13.8% — lower than the 15.7% in the original dossier (price has ticked up while no IV revision is warranted). The buy-below of Rs 137 is the right anchor. The thesis is intact; the price is wrong.
+
+**Watch it; revisit below Rs 137 on a confirmed cycle turn.**

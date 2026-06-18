@@ -31,6 +31,7 @@ kill_criteria:
   - "Gross-margin compression from the ~70% raw-material super-cycle proves structural, not transient — the Q4-FY26 concall confirms RM cost cannot be passed on directly, only gradually over quarters; if GM does not recover as RM normalises the margin-moat thesis is broken."
   - "Cell-culture / bioprocess revenue (the TAM-doubling catalyst) slips beyond FY29-30 or arrives at lower margin than guided — the entire forward IV rests on this; the concall already pushed first meaningful revenue to FY28-29."
   - "ROCE/ROIC fails to climb back above the cost of capital (~12-13%) within the utilisation ramp — if the ₹700 Cr asset base never earns an adequate return, the capex was value-destructive, not a J-curve."
+forensic_verdict: CLEAN
 created: 2026-06-13
 ---
 
@@ -162,3 +163,144 @@ Tarsons is the rare combination of a *real* moat (Filters 1, 2, 4 pass; the pick
 
 > [!quote] Munger vs Buffett framing
 > **Buffett** would respect the franchise — a moated picks-and-shovels supplier earning 44% of industry profit on 13% of revenue is a [[seek-enduring-moats]] business — but would refuse the price: "a wonderful business, but I'm paying for a recovery I can't yet see in the cash" ([[wonderful-businesses-at-fair-prices]]). **Munger** would go straight to the inversion: the bull's own thesis-break (debt rising) is *already happening*, the lead writer made an accounting error in his headline argument, and the most-informed comment in the thread is bearish on timing — [[beware-inconsistency-avoidance]] says don't fall for the clean J-curve story when the disconfirming evidence is sitting in the comments. Both would WATCH, not buy, and both would point at IGI as the better rupee today.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+### Forensic gate
+
+**Verdict: CLEAN.** Nine dimensions assessed (Dim 7 / ALM N/A — manufacturing company).
+
+| Dim | Description | Result | Evidence |
+|-----|-------------|--------|----------|
+| 1 | OCF/PAT divergence | CLEAR | OCF/PAT 131% cumulative FY20-25; FY26 OCF ₹118 Cr vs PAT ₹14.3 Cr (~8x) — cash exceeds earnings, the opposite of inflation |
+| 2 | Fabricated cash | CLEAR | No auditor qualification on bank confirmations; no implausible yield on reported cash |
+| 3 | Related-party loan chains | CLEAR | No material RPT; EUR 300k Singapore subsidiary investment disclosed and immaterial |
+| 4 | Promoter pledging | CLEAR | 0% pledge as of Feb-2026 SHP; 47.3% promoter holding intact |
+| 5 | Auditor independence | CLEAR | No resignation, no going-concern doubt, no NFRA action; new independent director (Vinesh Kriplani) appointed Feb-2026 via postal ballot, 99.99% shareholder approval |
+| 6 | Provisioning / accounting policy | CLEAR | Depreciation rising legitimately (WDV on newly commissioned Panchla/Amta assets); no silent policy changes |
+| 7 | ALM mismatch | N/A | Manufacturing company |
+| 8 | Group complexity | CLEAR | Two subsidiaries (Nerbe GmbH Hamburg, Singapore JV); simple consolidated structure |
+| 9 | Insider trading | CLEAR | No SEBI insider-trading action; no pattern of coordinated KMP selling |
+
+Rising debt (₹393 Cr) is a business-risk concern, fully disclosed and purposeful — not a forensic flag. **0 HARD-FAILs, 0 FLAGS in dims 2/3/4. No conviction cap from this gate.**
+
+---
+
+### Moat-tier
+
+**Narrow moat, Stable durability.** Confirmed by the desk taxonomy; no change to the existing filter-2 pass.
+
+**Active moat sources:** Switching costs (lab requalification takes months-to-years; customers bear real economic pain to change supplier) + Intangibles/brand (40+ year Sehgal franchise, Avantor relationship since 2009, ISO 9001 + 13485 certified, India's first robotic touchless clean room) + nascent Cost advantage (import-substitution at scale vs MNC shippers adding freight/logistics premium).
+
+**Pricing-power test (4 questions):**
+1. Raised prices above RM cost inflation over 5 years — Partial: prices raised gradually but ~70% RM spike cannot be fully passed on (confirmed Q4 FY26 concall). Partial YES.
+2. Volumes held through price rises — YES: revenue ₹281→₹423 Cr through the pain.
+3. Switching cost is real — YES: lab requalification is months-to-years.
+4. Gross margins stable/expanding — NO: margins compressed from ~51% to ~28% EBITDA, though partly trough-induced. FAIL.
+
+Result: 2-3 of 4 YES = **Moderate pricing power under current stress.** Moat is real but being tested at the commodity end.
+
+**ROIC-vs-WACC:** ROIC ~4.3% vs WACC ~13% = deeply negative spread at trough. Pre-capex ROCE was 35-40% — the financial signature of the moat was real; it is temporarily buried, not permanently absent. Conviction ceiling from moat: **maximum 3** (Narrow + Stable). FCF and ROIC gates bind the actual conviction at 2.
+
+**Bifurcated moat risk:** Commodity end (beakers/tubes) — Chinese + local competitors (Abdos 2.5x, Accumax) pressing. Value-added end (PCR, cryo, bioprocess) — switching costs and clean-room validation hold. The moat is structurally narrower than the aggregate market-share statistic implies.
+
+**Inversion risk:** Chinese plastics manufacturers achieving ISO 13485 certification at scale in value-added labware and winning Indian pharma accounts at 20-30% price discount — the single most plausible moat-destruction scenario within 5-10 years. Until this occurs, moat is Stable.
+
+Cites: [[seek-enduring-moats]] · [[advantages-of-scale-and-moats]] · [[moats-are-hard-to-maintain]] · [[moats-are-constantly-under-threat]]
+
+---
+
+### Capital allocation
+
+**Score: 7/12 — Adequate/mixed. Conviction feed: neutral.**
+
+| Axis | Score | Evidence |
+|------|-------|----------|
+| 1 Per-share value scoreboard | 1/2 | J-curve framing shows awareness; investor comms anchor to revenue/EBITDA rather than per-share owner-earnings |
+| 2 FCF over GAAP | 1/2 | CFO/PAT cited in presentations; capex explicitly laid out; PAT remains the headline metric in releases |
+| 3 Value-accretive deployment | 1/2 | Deliberate long-term capex cycle (₹700 Cr) rational in intent; NO buybacks during the ~80% drawdown from peak — a missed opportunistic per-share-value moment |
+| 4 Centralized capital, decentralized ops | 2/2 | Sehgal family retains capital authority; lean HQ; operating decisions delegated |
+| 5 Leverage matched to predictability | 1/2 | Debt ₹0→₹393 Cr taken on during simultaneous earnings compression from RM super-cycle; leverage above cycle-adjusted FCF predictability; debt repayment guided as #1 priority but no demonstrated deleveraging yet |
+| 6 Reinvestment runway × incremental ROCE | 1/2 | Pre-capex ROCE 35-40% confirms historically strong engine; bioprocess/Nerbe runway is real; realised incremental ROCE on ₹700 Cr deployed currently ~4% — scored on evidence, not TAM narrative |
+
+**Total: 7/12 = Adequate.** Does not lift conviction above the FCF/ROIC gates. Does not cap conviction below the existing conv-2 floor. A 'neutral' feed.
+
+**Allocation kill criterion:** If incremental ROCE on the new ₹700 Cr asset base fails to recover above 12% (cost of capital) within FY29, the capex cycle was value-destructive and the capital-allocation thesis permanently breaks.
+
+Cites: [[capital-allocation-matters]] · [[return-on-incremental-capital-is-key]] · [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]] · [[reinvestment-runway-as-the-sixth-allocation-axis]] · [[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]
+
+---
+
+### Valuation cross-check
+
+**Method:** Forward normalized EV/EBITDA on three recovery scenarios, PV at 13-14% required return, net of net-debt, per existing dossier methodology (confirming, not rebuilding).
+
+| Scenario | PV today | vs current ₹268 | MoS |
+|----------|----------|-----------------|-----|
+| LOW (₹109) | ₹109 | -59% | N/A |
+| BASE (₹221) | ₹221 | -17% | -21% to base (NEGATIVE) |
+| HIGH (₹413) | ₹413 | +54% | — |
+
+**Current price ₹268 (Jun-18-2026, per Investing.com)** has risen ~30% from the dossier date (₹205.35, Jun-13-2026) — likely post-Q4 results momentum buying. This WIDENS the gap: MoS is now -21% vs -7% at onboarding. The stock is now materially ABOVE base IV.
+
+**Q4 FY26 actuals vs IV assumptions:** Record quarterly revenue (₹423 Cr FY26, +8% YoY) is consistent with the dossier's recovery trajectory. EBITDA margin 28.21% (compressed from 32.77%) and OCF ₹118 Cr (+21.5% YoY) are the only positively surprising datapoints. PAT ₹14.3 Cr FY26 (-52% YoY) and export revenue -13.4% confirm the dossier's pain thesis. Cell culture: Q4 concall says 'significant momentum towards end of FY27 / into FY28' — marginally better language but not a confirmed pull-forward; BASE scenario timeline (₹221 / FY29) is unchanged.
+
+**Verdict: IV range confirmed at LOW ₹109 / BASE ₹221 / HIGH ₹413. No revision warranted.** The current price has moved further from fair value since the original dossier.
+
+Cites: [[intrinsic-value-is-discounted-future-cash]] · [[demand-margin-of-safety-in-valuations]] · [[use-long-term-averages-and-conservative-estimates]]
+
+---
+
+### Sizing
+
+**Max size = 0% at current price ₹268.** MoS is -21%; required MoS for conv-2 is 40%. No position warranted. This is a WATCH, not a BUY.
+
+**At buy-below ₹133 (hypothetical sizing):**
+- Edge: IRR from ₹133 to BASE ₹328 over ~3yr ≈ 35%/yr minus 10% Nifty hurdle = 25% edge
+- Upside: b = (₹413/₹133 − 1) = 2.1x
+- Simple Kelly: f* = 25%/210% ≈ 12%
+- Half-Kelly: 6% — at the conv-2 ceiling (6%), capped
+- India liquidity haircut (thin float, circuit-filter risk): ×0.70 → ~4%
+- Correlation adjustment (IGI also India / life-sciences adjacent): ×0.85 → **~3-4%**
+- Catastrophic-loss test: at ₹133 and LOW-IV ₹109 the downside is -18%; survivable at 3-4% weight. Gate passes.
+- **Max size at buy-below: 3-4% of portfolio. Starting size: 1-2%, building on 2+ consecutive quarters of confirmed debt reduction.**
+
+Cites: [[kelly-proposes-catastrophic-loss-test-disposes]] · [[position-sizing-discipline]] · [[india-liquidity-haircut-on-kelly-size]] · [[risk-not-uncertainty-sizing-arbiter]] · [[sizing-is-where-temperament-is-priced]] · [[fractional-kelly-for-margin-of-safety]] · [[partial-kelly-for-volatility-control]]
+
+---
+
+### Decision-journal & inversion
+
+**Sentiment-cycle locus: Emerging enthusiasm / recovery-trade crowding in.** Price +30% in 5 days post-Q4 results; stock is +63% above the buy-below. Neither neglect (which was the correct entry) nor full euphoria. Wrong moment — [[actively-seek-disconfirming-evidence]] applies.
+
+**Inversion — strongest case the WATCH thesis is WRONG:**
+The OCF improvement (+21.5% YoY to ₹118 Cr) may be the trough-confirmation that informed buyers are acting on. If polypropylene prices normalize in H2 CY26, EBITDA margins could recover to 35%+ by FY27 rather than FY29; PAT margins would then recover faster via WDV depreciation declining for older assets; the true base IV might be ₹350-400 (a FY27-28 recovery at a slightly higher multiple), making ₹268 look like fair-value today, not overvalued. The counter: this requires trusting a management recovery timeline that has already been deferred twice; PAT -52% YoY and EBITDA margin 28% (below historical 35-40%) are still deteriorating on the earnings-per-share line; OCF improvement is the only unambiguous positive and alone is insufficient to buy at 2x the buy-below.
+
+**What would change mind to BUY:**
+1. Debt clearly trending down for 2+ consecutive quarters (Q1/Q2 FY27 prints confirming deleveraging has begun), AND
+2. Price at or near ₹133 buy-below (40% MoS to base IV), OR
+3. Cell culture revenues confirmed with actual customer qualification data and a non-guidance-based pipeline update, AND price below ₹155 (accommodating a somewhat higher base IV)
+
+**And-then-what chain (the RM normalization bull case):**
+RM prices fall → EBITDA margins recover to 35%+ → PAT recovers → debt repayment accelerates → and then what? → Cell culture capacity sitting idle until H2 FY27 → new depreciation charge peaks at ₹105-110 Cr in FY27 (confirmed concall) suppressing PAT even as EBITDA recovers → the P&L inflection is delayed by another year beyond what RM normalization alone delivers. The chain does not produce a clean near-term earnings recovery.
+
+**Kill criteria (permanent watchlist removal):**
+1. Debt rises or stays flat through Q2-FY27 — the writer's own thesis-break trigger has fired for the second time; deleveraging will not happen on the guided timeline
+2. Chinese labware manufacturers achieve ISO 13485 certification at scale in value-added (PCR/cryo) segments and begin winning Indian pharma accounts at 20%+ price discount — moat is structurally breached, not just commodity-end pressure
+3. Cell culture / bioprocess segment generates less than ₹25 Cr revenue by FY30 — the entire forward IV thesis has permanently failed
+
+**Probability statement:** ~55% probability the business sustains its Narrow moat and returns to 20%+ ROCE by FY29. ~25% probability recovery is faster (FY27-28, RM normalization, cell culture pulls forward). ~20% probability that competitive pressure or the RM super-cycle proves structural, ROCE stays below 12%, and the LOW-IV ₹109 materializes. At current ₹268, expected value does not clear the 10% Nifty hurdle with sufficient confidence to act.
+
+Cites: [[actively-seek-disconfirming-evidence]] · [[inversion-and-avoiding-stupidity]] · [[moats-are-hard-to-maintain]]
+
+---
+
+### Desk verdict
+
+**CONFIRMED: WATCH (buy-below ~₹133) — conviction 2/5 — forensic CLEAN.**
+
+No change to grade, conviction, verdict, buy-below, or sell-target. The desk pass adds three things the original onboarding was missing: (1) a formal CLEAN forensic verdict — governance is a genuine positive; (2) a Narrow + Stable moat classification with the bifurcated-moat (commodity tail vs value-added head) risk explicitly named; and (3) a 3-4% maximum position size (at buy-below only) grounded in half-Kelly + India liquidity haircut.
+
+The current price ₹268 (Jun-18-2026) is ~30% above the ₹205 dossier price and ~101% above the buy-below of ₹133, meaning the opportunity has **worsened** since onboarding. The stock has moved away from, not toward, the entry point. Q4 FY26 results confirm the trough narrative without providing a visible inflection. Track debt trajectory in Q1 FY27 (Aug-2026) and Q2 FY27 (Nov-2026) — those two prints are the binary gate. Until then: WATCH, no position, no action.
