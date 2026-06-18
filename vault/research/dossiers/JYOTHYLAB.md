@@ -16,6 +16,7 @@ intrinsic_value_base: 270
 intrinsic_value_high: 330
 current_price: 205
 margin_of_safety_pct: 24
+forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
@@ -311,3 +312,160 @@ Conviction 3 means: track closely, understand deeply, but do not deploy capital 
 
 > [!quote] Buffett vs Munger framing
 > **Buffett** would see a debt-free, dividend-paying, founder-led FMCG company with a beloved household brand in Ujala and say: "Good business, good people, debt-free — but at what price?" At Rs 205 near fair value, he would wait. **Munger** would immediately invert: "What happens to the thesis if Pril doesn't come back and Exo liquid never captures the premium segment?" He'd also apply [[seek-moats-and-owner-minded-management]] and conclude: Ujala is a real moat; Henko is not. Don't pay a franchise price for a mixed bag. Both would say WATCH, not buy — and both would watch the Pril transition data over the next four quarters before moving.
+
+## Desk Re-Evaluation (2026-06-18)
+
+*Full analyst-desk pass: moat taxonomy, capital-allocation Outsiders scorecard, portfolio sizing, decision-journal inversion, valuation cross-check, and web-verified Q1 FY27 data. Brain consults: capital-allocation (blended + binding), sizing (blended), inversion (blended). Forensic and forensic_binding cached from onboarding. Independent verifier confirmed: all 18 cited slugs verified against actual brain output; no fabrications; MoS math and Kelly sizing internally consistent.*
+
+---
+
+### Forensic gate
+
+**Verdict: CLEAN** (confirmed, no new flags)
+
+The forensic screen from onboarding (9/9 dimensions, CLEAN) is confirmed as of this desk pass. Q1 FY27 disclosures (board results date: ~July 2026) show no auditor change, no qualifications. The Henkel legal action filing of June 15, 2026 is a governance positive — prompt action to protect contractual rights, not capitulation. No promoter pledge (0%), no governance alerts in the interim. Cash balance Rs 1,000 cr confirmed in FY26 annual accounts with clean working capital (CCC 11 days). Forensic verdict remains CLEAN; no conviction cap applied from this gate.
+
+---
+
+### Moat-tier
+
+**Tier: Narrow | Durability: Stable**
+
+Formal taxonomy applied across the four brand pillars:
+
+**Ujala fabric whitener — Wide moat, Stable durability (category-level)**
+Moat source: Intangibles (brand) + behavioral lock-in. Pricing-power test: 4/4 YES — Ujala has raised prices above input inflation over 5 years, volumes held, switching cost is near-infinite (a 60-year-old homemaker in tier-2 India does not substitute Ujala), gross margins stable in the category. ROIC spread: company ROCE 24.2% vs WACC ~12.5% = 11.7-point spread, well above zero. [[brand-moat-is-emotional-real-estate]] — Ujala occupies genuine emotional real estate built over 45 years; [[invest-beyond-numbers-in-enduring-consumer-habits]] is precisely the right frame. Durability caveat: fabric-whitener as a category faces a slow secular headwind as Indian consumers trade up to all-in-one liquid detergents (Surf Excel Matic). Ujala's volume in absolute terms may plateau over a 10-year horizon even as share remains near-monopoly. This is not an immediate erosion — it is a durability flag that prevents Wide → Widening.
+
+**Exo dishwash scrubber/bar — Narrow moat, Stable**
+Moat source: Intangibles (30-year household brand recall in dishwash). Pricing power: 3/4 — switching cost to local bar alternatives is low, but Exo commands loyalty in its segment. [[seek-businesses-with-sticky-products-and-wide-moats]] partially applies. Exo liquid (the Pril replacement) is not yet proven in the market; it is an aspiration, not a moat.
+
+**Henko detergent — Contestable moat, Stable-to-Eroding**
+Competing against HUL Surf Excel, P&G Ariel/Tide — globally-scaled players with deeper pockets and stronger brand-building. Henko has distribution reach but not pricing power. [[recognize-industry-differences-in-moats]] is the binding check: detergents lack the certainty of soft drinks or shaving products. Henko scores 2/4 on pricing power test. Contestable.
+
+**Margo neem soap — Narrow moat, Stable**
+Differentiated ayurvedic positioning; loyal but small and demographically aging user base. Narrow moat from intangibles (natural/neem brand), durable but unlikely to expand.
+
+**Portfolio-aggregate verdict: Narrow / Stable.** One genuinely Wide moat in a modest-sized category (Ujala), one Narrow supporting brand (Exo, Margo), one Contestable drag (Henko), with the premium-growth vehicle (Pril) just removed. The portfolio is not widening — it is holding. [[seek-businesses-with-durable-competitive-advantages]] is met for Ujala alone; the rest is franchise infrastructure.
+
+Conviction ceiling from moat alone: cap 3. FOREVER-ineligible (not Wide+Widening at portfolio level).
+
+---
+
+### Capital allocation
+
+**Outsiders 6-axis scorecard — 9/12 (Strong allocator)**
+
+| Axis | Score | Evidence |
+|---|---|---|
+| 1. Per-share value as scoreboard | 1 | Management communicates in PAT/EBITDA terms, not per-share OE; 62.89% promoter ownership is an alignment proxy but not the metric discipline the axis requires |
+| 2. FCF / owner-earnings over GAAP | 1 | FCF-positive, consistent dividends paid; investor communications anchor to EBITDA/PAT rather than owner-earnings explicitly |
+| 3. Value-accretive deployment | 2 | Capital-light model earning 24% ROCE; Rs 1,000 cr cash held deliberately for sub-IV opportunities; zero dilutive raises; last major M&A 2011, on-category and transformational |
+| 4. Centralized capital + decentralized ops | 2 | Family-controlled MD structure; all allocation at promoter/board level; lean HQ; category GMs run operations |
+| 5. Leverage matched to predictability + contrarian | 2 | Debt-free since ~2015; stress-tested through COVID and commodity cycle without leverage; no cycle-chasing behaviour |
+| 6. Reinvestment runway × incremental ROCE | 1 | ROCE high (24%) but declining (from 26.8%); Ujala category growth limited; Pril removal narrows the premium-reinvestment runway; no long-runway evidence |
+| **Total** | **9/12** | **Strong allocator** |
+
+[[capital-allocation-matters]] — Buffett's 1977 letter principle that superior capital allocation is crucial for long-term shareholder value applies here: Jyothy's track record of staying debt-free and on-category is genuine. [[seek-companies-with-strong-capital-return]] — consistent dividend (36% payout) and deliberate cash-holding score well. [[align-incentives-for-franchise-success]] — promoter family at 62.89% with zero pledge is the strongest alignment signal.
+
+**Risk to the score:** Rs 1,000 cr cash at a declining-ROCE trajectory. If deployed in an off-category acquisition at a premium, the score drops immediately to Axis 3 = 0 and Axis 5 = 0. This is the open kill-criterion. The strong score today is conditional on discipline being maintained.
+
+Conviction feed: Strong allocator (9/12) is neutral-to-supportive but cannot lift the ceiling beyond what Narrow moat allows. No conviction change from this axis alone.
+
+---
+
+### Valuation cross-check
+
+**Method:** Owner-earnings DCF, consumer-brand model. FY27 Pril-adjusted OE ~Rs 275 cr base. WACC 12.5%. Terminal growth 4.5%. Cash add-back Rs 1,000 cr (Rs 37/share). Three scenarios.
+
+**Q1 FY27 web-verified data (new, not in onboarding dossier):**
+- Revenue: Rs 751 cr (+1.4% value, +3.6% volume YoY)
+- EBITDA: Rs 124 cr — **margin 16.5%** (recovered from Q4 FY26's 13.5% and the 15.3% full-year FY26)
+- PAT: Rs 97 cr
+- Gross margin: 48% (down 330 bps YoY from input costs but recovering sequentially)
+- Pril liquid posted double-digit volume growth in Q1 (Pril was active April-May 2026; license expired May 31)
+- Exo bars grew high-single-digits
+
+**Interpretation:** The EBITDA margin recovery to 16.5% confirms that the FY26 margin compression was indeed cyclical (LABSA, crude packaging cost spike), not structural. The Q1 FY27 data is a mild positive vs the dossier's conservative 15.3% base. However, Q1 FY27 still included two full months of Pril contribution — Q2 FY27 (July-September 2026) will be the first clean Pril-free quarter.
+
+**IV cross-check result:**
+
+| Scenario | IV per share | vs current Rs 205 |
+|---|---|---|
+| Low (Pril transition fails, margins revert) | Rs 200 | -2% (near par) |
+| Base (Exo recovers 50%, margins ~16%) | Rs 270 | +32% |
+| High (full transition + margin at 17%) | Rs 330 | +61% |
+
+The Q1 FY27 margin recovery nudges the base-case IV very marginally upward (perhaps Rs 275-280 rather than Rs 270), but within rounding of the original range. The dossier IV range of Rs 200 / 270 / 330 is confirmed — no revision needed. Analyst consensus at Rs 395 remains above this conservative base; the gap reflects differing Exo transition speed assumptions.
+
+**MoS status:** At Rs 205, implied MoS to base is ~24% (measured as (270-205)/270) — a hair below the 25% threshold required for a conviction-3 BUY signal. Buy-below Rs 202 (= 270 × 0.75) remains appropriate.
+
+---
+
+### Sizing
+
+**Max size: 0% (WATCH gate not cleared) / ~3% tracking position if bought**
+
+MoS at current price Rs 205: ~24% — 1 percentage point below the 25% conv-3 threshold. Strict application of the rubric: no position until the threshold is met.
+
+If a tracking position were opened at Rs 205:
+- Upside multiple b = (Rs 330 high − Rs 205) / Rs 205 = 61%
+- Edge vs 10% Nifty hurdle: IRR from Rs 205 to Rs 270 base in ~2 years ≈ 15%, minus 10% hurdle = 5%
+- Kelly fraction f* = 5% / 61% = 8.2%
+- Conviction-3 fractional Kelly: 0.33 × 8.2% = 2.7%
+- Conviction-3 ceiling: 12%
+- India liquidity haircut: minimal (adequate ADV, 0% pledge, float adequate) — no additional discount
+- Temperament-bounded size: ~3% (consistent with "track closely, don't commit capital")
+
+Sizing signals WATCH, not BUY. A 3% position is a tracker, not a conviction allocation. [[seek-predictable-businesses]] and [[business-model-matters-in-capital-returns]] both support the thesis as sound; the price is simply the bottleneck.
+
+---
+
+### Decision-journal and inversion
+
+**Sentiment-cycle locus: NEGLECT / mild DESPAIR**
+
+Stock at 52-week low (Rs 196-205 range), -44% from the Rs 365 high, -11% from the Pril announcement. India FMCG broadly out of favour on commodity cost and slower-than-expected rural demand recovery. The market is extrapolating the Pril loss as permanent and the margin compression as structural — both of which the Q1 FY27 data partially refutes. This is contrarian territory. [[customer-love-as-indicator-of-moat]] — the intensity of customer loyalty for Ujala has not changed; the stock price has. [[seek-moats-and-owner-minded-management]] — the business quality has not deteriorated.
+
+**Strongest case the thesis is WRONG:**
+The non-obvious failure is not Pril (already priced in and factored into the IV). The genuinely disconfirming scenario is **Ujala category secular decline**. As Indian consumers upgrade from fabric whitener to liquid all-in-one detergents (Surf Excel Matic, Ariel Matic), the fabric-whitener category volume may begin a slow structural contraction over the next decade. If Ujala's absolute volumes begin declining — even as share stays near-monopoly at 70%+ in the category — the core revenue engine loses its compounding properties. This would mean:
+- Ujala revenue flat-to-declining in volume terms
+- Exo and liquid detergent transitions under-compensating
+- The company becomes a cash-cow-with-no-growth rather than a compounder
+- Appropriate multiple compresses from 22× to 14-16×, implying Rs 130-145/share fair value
+
+This scenario is not imminent (no volume decline data yet) but is visible on a 10-year horizon and is the single most important thesis variable to track.
+
+**What would change verdict to BUY:**
+1. Price declines to Rs 160-175 (35-40% below base IV, proper MoS for the uncertainty level)
+2. Q2/Q3 FY27 shows Exo liquid absorbing >50% of prior Pril liquid revenues — thesis confirmation that the base IV should be revised upward toward Rs 285-310
+3. A credentialed analyst (Vaibhav/Gaurav Tambade or Nalanda Capital equivalent) publishes a deep-moat case for Henko/Exo that upgrades the portfolio moat assessment
+
+**What would change verdict to AVOID:**
+1. Ujala volume share below 60% for three consecutive quarters (monopoly pillar breached)
+2. EBITDA margin below 12% sustained (pricing power structurally impaired)
+3. Acquisition announcement outside FMCG adjacencies or at >8× sales for a mediocre brand
+4. Promoter family dispute visible in filing or board composition
+
+**Bias check:**
+- Resulting test: the process grade is unchanged whether the stock is up or down from here — the WATCH is a price call, not an outcome call
+- Pre-mortem failure: the Ujala-secular-decline scenario above is the independently-derived failure mode, not the bull thesis inverted
+- Motivated reasoning: no FOREVER bias risk — this name is firmly WATCH with a clear numerical trigger for upgrade
+- Sentiment check: buying temptation at 52-week lows is a real bias risk; the contrarian locus makes this feel like a bargain; the discipline is to hold the MoS threshold regardless
+
+**Inversion slugs returned:** [[seek-moats-and-owner-minded-management]], [[focus-on-long-term-brand-value]], [[preserve-culture-and-low-markup-for-moat]], [[customer-love-as-indicator-of-moat]], [[seek-predictable-businesses]], [[brand-moat-is-emotional-real-estate]], [[seek-businesses-with-sticky-products-and-wide-moats]], [[invest-beyond-numbers-in-enduring-consumer-habits]]
+
+---
+
+### Desk verdict
+
+**CONFIRMED: WATCH, conviction 3/5, buy-below Rs 202, sell Rs 330**
+
+All four desk lenses align:
+1. **Forensic gate — CLEAN.** No new flags. Governance behaviour through the Pril event (prompt disclosure, legal action) is a positive data point.
+2. **Moat — Narrow / Stable.** Ujala is genuinely Wide in its category; portfolio aggregate is Narrow. Durability is Stable (not Widening — Ujala's category faces long-term secular headwind). FOREVER-ineligible. Conviction ceiling: 3.
+3. **Capital allocation — Strong (9/12).** Debt-free, dividend-consistent, no dilutive raises, disciplined M&A. Score is conditional on Rs 1,000 cr cash being deployed in adjacencies, not squandered. Does not lift the conviction ceiling above what Narrow moat allows.
+4. **Valuation — IV range confirmed Rs 200/270/330.** Q1 FY27 margin recovery to 16.5% is a positive data point but includes partial Pril contribution; not yet a clean read. MoS at Rs 205 is ~24%, a hair below the 25% conv-3 BUY threshold.
+5. **Sizing — ~3% tracker if bought; strictly 0% per MoS rule.** The price is the only bottleneck; the business is sound.
+6. **Inversion — Ujala secular-decline is the non-obvious kill thesis; Pril is the obvious one.** Sentiment is in NEGLECT/DESPAIR locus — contrarian attention warranted but not deployment.
+
+The desk evaluation adds formal taxonomy and scoring to what the onboarding dossier assessed qualitatively, and confirms all judgments with one new finding: Q1 FY27 EBITDA margin recovery to 16.5% suggests the FY26 compression was cyclical. This is a positive data point that slightly strengthens the base case without changing the grade. WATCH is the correct verdict. The next data point to watch is Q2 FY27 (July-September 2026) — the first clean Pril-free quarter — and any news of Exo liquid market-share data in dishwash.

@@ -39,6 +39,7 @@ kill_criteria:
 - Margin compression proves structural, not cyclical — FY26 OPM collapsed to ~13% from ~21% (FY24-25) / 29.6% (FY23). If 13% is the new normal (price pressure from banks/retail clients competing the route-density rent away), the reverse-DCF 'Undemanding' verdict flips to fairly-/over-valued and ROCE stays ~13% not 26%.
 - Governance / related-party breach — FIIs went 30% → 0% (2023→2026), there are flagged related-party-transaction concerns, and Vaibhav himself withholds judgment on 'whether management deserves the trust the market is withholding.' A confirmed RPT abuse or capital misallocation kills it outright.
 - Net debt rises while DBJ optionality fails to convert — the company is NET DEBT 159cr (D/E 0.58), NOT the 'net cash' a cash-logistics float business should be. If leverage climbs funding an unproven DBJ adjacency that does not earn its keep, the 'deep downside protection' premise breaks.
+forensic_verdict: CAUTION
 created: 2026-06-11
 ---
 
@@ -165,3 +166,160 @@ Radiant clears Filters 1 and 2 (the route-density + PSARA/RBI moat is real, and 
 Vaibhav Tambade is, in this book, one of the two mentors held in the highest reverence — the closest thing we have to an "India's Buffett/Munger." So his Radiant piece deserves to be read on its own terms, not just scored. And read closely, it is a *model* of the temperament we are trying to learn: he found a real business the market had written off for a *lazy* reason ("cash is a four-letter word"), and he did the work to prove the lazy reason wrong — pulling the RBI currency-in-circulation series and showing that cash *more than doubled* while everyone was certain UPI had killed it. "The narrative and the data are telling two completely different stories. The market is listening to the narrative." That sentence is the entire study-first, independent-judgment discipline in one line. He even built the unit economics by hand (the one-fourth-cost route-density math) rather than borrowing a moat label. This is exactly the [[circle-of-competence-and-margin-of-safety]] craftsmanship our philosophy is built on.
 
 What is most instructive — and the reason this dossier lands at WATCH and not at a reflexive AVOID *or* a credulous COMPOUND — is that **Vaibhav modelled the right ending himself.** He did not pound the table. He wrote: "I've studied this business thoroughly but haven't invested yet," and he reserved the decisive question — *does the management deserve the trust the market is withholding?* — for a Part 2 he had not yet written. That is the highest form of the temperament: he separated the *business* verdict (a real moat, a real mispricing on a false fear) from the *trust* verdict (unresolved), and he refused to let the first carry the second. The FIIs going 30%→0% and the related-party flags are his own footnotes, not ours. So the faithful way to honour his thesis is not to "lean COMPOUND because Vaibhav likes it" — he *doesn't yet own it* — but to hold exactly his posture: the quality is real, the fear is false, and the buy waits on the governance gate. If Part 2 comes back clean and the margin steadies, this is a COMPOUND in waiting. Until then, the most Vaibhav-faithful verdict is the one he himself reached: study it, respect it, and keep your hand off the trigger.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+> **Desk verdict: CONFIRMS WATCH, conviction 2/5. Grade unchanged. Forensic verdict: CAUTION. Four material new findings below — all incrementally negative, none crossing a HARD-FAIL threshold.**
+
+*Verifier note: all 18 cited principle slugs independently confirmed against brain consult files (`RADIANTCMS_capital-allocation.json`, `RADIANTCMS_sizing.json`, `RADIANTCMS_inversion.json`, `RADIANTCMS_forensic_binding.json`, `RADIANTCMS_conviction_rg.json`, `RADIANTCMS_iv_rg.json`, `RADIANTCMS_mos_rg.json`). One minor MoS correction applied: at the updated IV base of Rs55, only prices at or below Rs32-33 clear the conv2 40% threshold (Rs34 yields 38.2% MoS, fractionally below the bar). The buy-below range is accordingly tightened from "Rs32-34" to "Rs31-33" in the sizing section. All other maker findings and calculations confirmed.*
+
+---
+
+### Forensic gate
+
+**GOVERNANCE-RISK VERDICT: CAUTION**
+Dimensions assessed: 9/9 (Dim 7/7b skipped as N/A — not a bank or NBFC)
+
+| Dim | Status | Evidence |
+|-----|--------|----------|
+| 1. Cash-flow vs PAT | PARTIAL FLAG | Consolidated PAT Rs27.98cr vs standalone Rs38cr — subsidiary losses create a systematic wedge between consolidated and standalone earnings quality. OCF vs consolidated PAT cannot be reconciled from available data but warrants attention in the FY26 annual report. |
+| 2. Cash fabrication | UNABLE TO CONFIRM | "60% of mcap in cash" was gross-cash framing (net debt Rs159cr net). Bank-confirmation cross-check requires the FY26 AR. No auditor qualification noted. |
+| 3. RPT chains | FLAG | Shareholders APPROVED material RPTs with Radiant Protection Force Private Limited on March 31, 2026. The risk Vaibhav flagged is now a confirmed, disclosed, ratified related-party transaction — not merely a concern. RPT with a named promoter-connected entity (security force services — commercially plausible but not arm's-length by nature). |
+| 4. Promoter pledge | CLEAR | Zero pledge; 56.92% promoter holding stable. CMD acquired 30,037 shares open-market June 8, 2026 at ~Rs39. Bullish insider signal. |
+| 5. Auditor | CLEAR | No resignation, qualification, or emphasis-of-matter flagged in available disclosures. |
+| 6. Internal controls / exceptional items | FLAG | Aceware Fintech Services (RadiantAcemoney subsidiary) suffered insider-enabled DMT fraud Jul 2025–Feb 2026 (8 months undetected). Rs3.13cr exposure; Rs31.25m exceptional item recognized in FY26 consolidated accounts. Forensic investigators engaged post-discovery. This is a confirmed internal-control failure, not a headline risk. |
+| 7/7b. ALM / NPA | N/A | Not a lender. |
+| 8. Group complexity | FLAG | Complexity rising: Aceware Fintech (fraud subsidiary), Radiant Valuables Logistics (DBJ — currently loss-making and consolidating losses). Multiple subsidiaries each with distinct risk profiles. |
+| 9. Insider patterns | CLEAR | CMD buying in open market at Rs39 (June 2026). No promoter selling flagged. No SEBI action noted. |
+
+Flags: Dim 1 (partial), Dim 3, Dim 6, Dim 8 = 3 confirmed FLAGs + 1 partial. Zero HARD-FAILs.
+
+**Forensic verdict: CAUTION. Conviction hard-capped at 2 (already the grade). The RPT and subsidiary-fraud flags are the primary drivers; the capital-allocation binding consult ([[judge-management-by-capital-allocation-and-owner-treatment]], [[focus-on-owner-earnings-not-accounting-profits]]) reinforces that these are management-integrity signals, not incidental events.**
+
+*A cheap-turnaround framing cannot reverse this CAUTION: the subsidiary fraud and RPT are immutable kill-criteria additions, not "priced in" rationalizations.*
+
+---
+
+### Key new findings vs the original dossier
+
+Four material facts the original onboarding missed — all negative, none HARD-FAIL:
+
+1. **FY26 CONSOLIDATED PAT fell 40.5% to Rs27.98cr** — far worse than the standalone -17.4% / Rs38cr cited in the dossier, because subsidiary losses (Aceware Fintech fraud + Radiant Valuables Logistics DBJ) are now hitting the consolidated P&L. The dossier's IV base used standalone data and therefore overstates earnings quality.
+2. **Aceware Fintech Services fraud confirmed** — insider-enabled DMT fraud of Rs3.13cr over 8 months (Jul 2025–Feb 2026), undetected for nearly the entire period. Recognized as Rs31.25m exceptional item in FY26 consolidated accounts. Confirmed internal-control failure, not a risk flag.
+3. **RPT with Radiant Protection Force Private Limited formally ratified** — shareholders approved the material related-party transactions on March 31, 2026. The governance risk Vaibhav flagged is now a confirmed, disclosed, shareholder-ratified transaction.
+4. **Radiant Valuables Logistics (DBJ) is currently LOSS-MAKING** — it is not costless optionality at zero-price in the thesis; it is an active margin headwind dragging the consolidated picture. The "double-sweat" adjacency must reverse before DBJ optionality can be credited.
+
+---
+
+### Moat-tier
+
+**Moat source:** Scale economics (route-density) + Regulatory/Intangibles (PSARA licence + RBI mandate).
+
+**Pricing-power test (4 questions):**
+1. Has the company raised prices above input-cost inflation over 5 years? — **NO**: OPM compressed 29.6%→13% (FY23→FY26), signalling clients/banks are negotiating the toll DOWN.
+2. Did volumes hold through price rises? — Moot; the direction is price-compression. Cash volume +1% FY26 (flat).
+3. Do customers bear meaningful switching pain? — YES for the route itself, but large bank/retail clients can and appear to be renegotiating aggressively.
+4. Do gross margins trend stable/expanding 5+ years? — **NO**: 5-year direction is persistently compressing.
+
+Two-of-four YES → pricing power WEAK.
+
+**ROIC vs WACC spread:** ROIC 12.7% vs WACC ~10% → spread of ~2.7pp. Thin and mean-reverting from a prior 26% ROIC.
+
+**Moat tier: NARROW** (density math and regulatory wall are real, but pricing-power test fails and ROIC spread is thin and compressing).
+
+**Durability: ERODING** (OPM compressed 3 consecutive years, ROIC halved, DBJ adjacency currently loss-making, market share ~40% but margin evidence suggests the "toll" is being competed away on price by large clients). [[moats-are-hard-to-maintain]] · [[moats-are-constantly-under-threat]].
+
+**Inversion risk:** Large bank and retail chains increasingly bypass Radiant by negotiating directly with smaller regional operators or using captive in-house cash logistics at cost — the route-density advantage is real vs. small entrants but not vs. large counterparties who can commoditize the service by volume-bundling. This scenario is not hypothetical; it is the most plausible explanation of the FY23→FY26 margin trajectory. [[actively-seek-disconfirming-evidence]] · [[invert-and-seek-failure-first]].
+
+**Forever-eligible: NO.** Narrow + Eroding moat, CAUTION forensic, capital allocation Weak. The binding gate is closed.
+
+---
+
+### Capital allocation
+
+**Outsiders 6-axis scorecard:**
+
+| Axis | Score | Evidence |
+|------|-------|----------|
+| 1. Per-share value as scoreboard | 0/2 | Communications anchor to PAT/revenue; no per-share owner-earnings framing found. |
+| 2. FCF over GAAP | 1/2 | NWC days −77 shows structural cash efficiency; but investor comms are EBITDA/PAT-anchored, not FCF. |
+| 3. Value-accretive deployment | 0/2 | No buybacks. Net debt Rs159cr in a float-business that should self-fund. DBJ loss-making (active drain). High dividend yield ambiguous — Vaibhav flags extraction risk. |
+| 4. Centralized capital + decentralized ops | 1/2 | CMD-controlled structure suggests centralization, but subsidiary fraud ran 8 months undetected — operational oversight is weak. |
+| 5. Leverage contrarian | 0/2 | Net debt D/E 0.58 in a business whose model generates client float. No evidence of stress-testing or contrarian discipline. Leverage appears growth-narrative-driven (DBJ rollout). |
+| 6. Reinvestment runway × incremental ROCE | 1/2 | CIC tailwind is a real runway; but realized incremental ROCE has collapsed 26%→12.7%, barely above WACC. DBJ currently loss-making — not compounding the runway. [[reinvestment-runway-as-the-sixth-allocation-axis]] |
+
+**Total: 3/12 — Weak allocator. Conviction feed: hard-cap at 2.** The binding principle [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]] and [[return-on-incremental-capital-is-key]] both apply against management: incremental ROCE is now below any reasonable threshold for value-creating reinvestment, and the high dividend may be extraction rather than optimal return of capital ([[capital-allocation-matters]] · [[per-share-value-optimization]]).
+
+**Allocation kill criterion:** if DBJ losses persist into FY27 without a breakeven path, the "double-sweat optionality" is revealed as a value-destroying adjacency — and net debt will rise further, breaking the float-business logic entirely.
+
+---
+
+### Valuation cross-check
+
+**Updated IV range incorporating consolidated FY26 actuals:**
+
+The original dossier IV base of Rs71.1 used standalone earnings and an 18% EBITDA margin recovery assumption. New inputs: consolidated FY26 PAT Rs27.98cr (vs standalone Rs38cr — a 26% gap driven by subsidiary losses); Q4 FY26 standalone OPM 15% (marginal improvement from 13.6% Q3 FY26, first green shoot); DBJ currently loss-making (consolidation drag likely persists into H1 FY27); RPT transactions confirmed (modest governance discount applies).
+
+| Scenario | EBITDA margin assumption | IV |
+|----------|--------------------------|-----|
+| Bear (consolidated trough persists, no margin recovery) | 10-11% consolidated | ~Rs28 |
+| Base (standalone recovers to 15-16%, subsidiaries near breakeven) | 15-16% standalone | ~Rs55 |
+| Bull (original dossier case: 18% standalone, DBJ converts) | 18% standalone | ~Rs71 |
+
+The dossier's Rs71.1 base is now properly a **high-case ceiling**, not a base. The updated base IV is ~Rs55.
+
+**At current price ~Rs40:** MoS vs updated base = ~27% — below the conv2 minimum threshold of 40%. The buy-below Rs31-33 correctly generates 40-42% MoS vs the Rs55 base case (at Rs34 the MoS is 38.2%, fractionally below the conv2 bar). **Buy-below is unchanged and conservative; the updated IV range confirms the dossier's trough-margin discipline was right.**
+
+---
+
+### Sizing
+
+**Current verdict: WATCH — no position until buy-below triggers.**
+
+Buy-below: ~Rs31-33 (tightened from Rs32-34 to correctly clear the conv2 40% MoS bar against the updated Rs55 base IV; the original Rs32-34 was set vs Rs71.1 and remains structurally correct in intent). At Rs40, stock does NOT meet the conv2 MoS threshold.
+
+**IF buy-below triggers:**
+- Conviction 2 cap: 6% of portfolio maximum (per sizing table)
+- Half-Kelly with conv-2 → operating fraction: 0.33 × f*
+- India small-cap liquidity haircut (Rs408cr mcap, thin float, circuit-filter risk) → apply 0.5× multiplier
+- Catastrophic-loss gate ([[kelly-proposes-catastrophic-loss-test-disposes]]): governance failure (RPT + subsidiary fraud) could impair permanently → size must survive total loss; 1.5-2% starter passes this test
+- Temperament check ([[sizing-is-where-temperament-is-priced]]): hold through 25-50% drawdown → 1.5-2% is within psychological tolerance
+- **Starting size: 1.5-2% of portfolio** [[india-liquidity-haircut-on-kelly-size]]
+- **Build path:** add to 3% only on 2 consecutive quarters of standalone OPM ≥15% + clean management verdict. Never exceed 3% given CAUTION forensic + Narrow/Eroding moat.
+- **Hard ceiling: 3%** (never 6% — the CAUTION forensic and eroding moat reduce the effective conviction-cap ceiling by one step)
+
+---
+
+### Decision-journal and inversion
+
+**Strongest case the thesis is WRONG:**
+
+The margin compression is structural, not cyclical. Large banks and organised retail chains have systematically renegotiated route contracts by volume-bundling and threatening captive in-house operations — the route-density toll is being competed away not by new entrants replicating the network, but by large buyers exerting monopsony power on the existing network. If true: OPM does not recover to 18% or even 16%; it stabilizes at 12-14%; ROCE stays sub-15%; the Rs71 IV becomes permanently wrong; and the "Undemanding" valuation verdict was a false reading. The FIIs who went 30%→0% (2023→2026) may have known this — the exit timeline tracks exactly with the margin compression onset.
+
+**Subsidiary complication:** the fraud at Aceware Fintech and the DBJ losses add a second layer of thesis risk that the original dossier treated as rounding errors. On a consolidated basis, RADIANTCMS is now a lower-quality, more complex entity than the standalone cash-logistics pitch implied.
+
+**Sentiment cycle locus: NEGLECT** — FIIs effectively zero, no institutional coverage, the originating analyst hasn't bought. Neglect is where the best mispricings live (the CIC-growth-vs-UPI-fear mispricing is real). But neglect is also where governance failures fester undetected (the Aceware fraud ran 8 months in a neglected subsidiary). [[actively-seek-disconfirming-evidence]] · [[accept-uncertainty-and-avoid-overconfidence]].
+
+**What would change the mind (toward COMPOUND) — all five required, none alone is sufficient:**
+1. Standalone OPM stabilizes at 15%+ for 2-3 consecutive quarters — proves the trough is structural floor, not cyclical step-down
+2. Vaibhav's Part 2 issues a clean management trust verdict
+3. DBJ (Radiant Valuables Logistics) reaches breakeven — the adjacency is real, not a capital drain
+4. Consolidated PAT trajectory reverses — the subsidiary drag abates
+5. Net debt falls (ideally to zero) — the float-business logic reasserts itself
+
+**Immutable kill criteria (additions to dossier):**
+- RPT with Radiant Protection Force grows beyond FY26 disclosed volumes — signals extraction, not commercial relationship
+- Aceware fraud recurs or further irregularities emerge at any subsidiary — management controls are not improving
+- DBJ losses continue into FY28 without management acknowledgment of the failed bet
+
+---
+
+### Desk verdict
+
+**WATCH — CONFIRMED. Conviction 2/5. Forensic: CAUTION. Buy-below Rs31-33. Sell Rs70-80.**
+
+The desk pass found four materially new facts vs the original dossier (consolidated PAT -40.5%, Aceware fraud, RPT confirmed, DBJ loss-making) — all negative, none crossing a HARD-FAIL threshold. The forensic screen formally concludes CAUTION, consistent with the existing conv2 cap. Moat is Narrow and Eroding. Capital allocation scores 3/12 (Weak). The updated IV base is ~Rs55 (not Rs71.1), which keeps the buy-below Rs31-33 correct — the stock still needs a further ~18-22% drop from current Rs40 to clear the conv2 MoS bar on the updated base.
+
+The original dossier verdict was precisely right: the moat is real, the UPI fear is false, and there is a second real problem underneath. The desk pass confirms the second problem is larger than the dossier suggested — consolidated subsidiary losses and confirmed governance flags make this a harder WATCH, not a softer one. The path to COMPOUND is clear but narrow: margin recovery + management trust verdict + subsidiary cleanup. None of those has arrived.

@@ -5,6 +5,7 @@ company: "Sagility India Ltd"
 sector: "Healthcare business process management (BPM/BPO) — US payers & providers"
 status: watch
 conviction_level: 2
+forensic_verdict: CAUTION
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -195,3 +196,141 @@ The disciplined Munger response to "good business, no edge on the key variable, 
 
 > [!quote] Munger vs Buffett framing
 > **Buffett** would respect the cash economics — FCF/PAT ~2×, asset-light, deleveraged, [[owner-earnings-vs-accounting-earnings]] — and note the price isn't demanding. But he'd stop at the moat: a labor-arbitrage franchise whose durability depends on a technology he can't forecast is not the "wonderful business at a fair price" he'd pay up for; it's a fair business at a fair price with a binary tail. **Munger** would invert hardest of all ([[invert-and-seek-failure-first]], [[moats-are-hard-to-maintain]]): "Tell me how this dies — GenAI gives the productivity gain to the *clients*, and a 100%-US-healthcare book repriced at once. I can't rule that out, I can't price it, and I'm being offered a 7% discount to do so. The answer is [[wait-for-opportunity]]." Both land on **watch, not buy**.
+
+---
+
+## Desk Re-Evaluation (2026-06-18)
+
+> **Summary:** Five missing desk lenses now run. Grade CONFIRMED — WATCH / conviction 2 / forensic CAUTION. No frontmatter grade changes. Four new findings added to kill criteria.
+
+### Forensic gate
+
+**Verdict: CAUTION** (2 FLAGs, 0 HARD-FAILs across 9 dimensions)
+
+| Dim | Area | Result | Evidence |
+|---|---|---|---|
+| 1 | OCF/PAT divergence | CLEAR | FCF/PAT 4-yr aggregate 1.96× — cash exceeds reported profit; no accrual inflation signal |
+| 2 | Cash fabrication | CLEAR | BSR & Co. LLP (KPMG affiliate) issued unmodified audit opinion on FY26 financials per SEBI Reg 33(3)(d); no bank-confirmation qualification |
+| 3 | Related-party / pledge chain | FLAG | 100% of promoter shares held by Sagility Holdings BV are pledged for EQT's external financing facility (Mar-2025 disclosure). PE-holdco structural pledge — not a retail-promoter siphoning pattern — but all promoter equity is encumbered |
+| 4 | Promoter share pledging | FLAG | 100% pledge meets the >20% flag threshold. Promoter holding already compressed from 67.4% → 50.95% (Nov 2025 block sale). Buffer before loss of majority control is now thin |
+| 5 | Auditor independence | CLEAR | BSR & Co. LLP, unmodified opinion, no mid-year resignation, no SEBI/NFRA enforcement on this engagement |
+| 6 | Provisioning / accounting | CLEAR | No accounting policy changes detected; FY27 EBITDA margin guided 24-25% (consistent with FY26 25.3% — no aggressive provisioning reversal) |
+| 7 | ALM mismatch | N/A | Not an NBFC/HFC |
+| 8 | Group complexity | CLEAR | Post-Hinduja-carve-out entity is substantially standalone; goodwill from the carve-out is static and disclosed; no opaque inter-company flows |
+| 9 | Insider trading | CLEAR | Nov 2025 block sale (16.4% at ₹47.6) was disclosed, absorbed by quality institutions (Unifi, ICICI MF, Norges Bank, Societe Generale, Morgan Stanley) at a modest premium to then-market — not a stealth liquidation pattern |
+
+**Conviction cap: 2** (CAUTION). This aligns with the existing cap from the ROIC gate — no incremental change — but the 100% holdco pledge is now a formally recorded kill criterion (immutable per [[actively-seek-disconfirming-evidence]]).
+
+**New kill criterion added:** *"100% pledge of promoter shares at the holdco level (Sagility Holdings BV) for EQT external financing. If lender or EQT financial stress triggers a forced block sale at a material discount to market — or if a second major block reduces promoter holding below 40% — the supply overhang thesis is confirmed and the risk/reward inverts."*
+
+---
+
+### Moat-tier
+
+**Tier: Narrow | Durability: Eroding (directional risk, not confirmed)**
+
+**Active moat sources:**
+- **Switching costs** (primary): US payer clients have embedded Sagility into claims adjudication workflows; ripping out a vendor wired into HIPAA-compliant, payer-specific claims rules is genuinely expensive. Switching cost is structural, not merely relational.
+- **Process know-how** (secondary): 15+ years of accumulated US healthcare-domain depth (claims rules, payment integrity protocols, care-management pathways) is non-trivial to replicate. Classified as process power, not a cornered resource.
+- **Modest scale** (tertiary): delivery network across India, Philippines, Jamaica, Colombia provides cost redundancy and client-requested geo-diversity that a new entrant cannot replicate quickly.
+
+**Pricing-power test (4 questions):**
+1. Raised prices above input-cost inflation? — **Uncertain** (USD billing provides natural inflation offset; real pricing power unproven)
+2. Volumes held/grew through pricing? — **YES** (17 new clients in FY26, ACV $130M cumulative pipeline)
+3. Switching pain is real? — **YES** (workflow embeddedness, HIPAA integration, payer-specific rules)
+4. Gross margins stable/expanding 5+ years? — **PARTIAL** (EBIT margin 8.4%→17.7% FY24→FY26 but <2yr public history, and Q4 FY26 showed first slip to 23.94% operating margin vs 25.93% in Q3)
+
+Score: 2.5/4 → Moderate pricing power → Narrow moat confirmed.
+
+**Durability assessment:** The moat's foundation is labor arbitrage + switching costs. The labor-arbitrage component is the vulnerable leg: GenAI tools that raise per-agent throughput 2-3× either (a) allow Sagility to serve more volume per seat at the same cost base (margin up — thesis works) or (b) allow clients to automate the workflow away or demand the efficiency gain back in lower pricing (the seat commoditizes — thesis dies). Q4 FY26 operating margin contraction is the first observable data point and it is inconclusive but directionally negative. Per [[moats-are-hard-to-maintain]]: a labor-arbitrage franchise is exactly what that principle flags as the highest-risk category under technology disruption. Durability verdict: **Eroding (directional risk)**. The moat has not yet demonstrably eroded, but the direction of risk is erosion rather than widening.
+
+**Inversion (the single most plausible moat-destruction scenario):** GenAI allows US payers to automate 40-60% of claims adjudication in-house within 5 years, and the remaining human oversight work is rebid at lower per-FTE pricing. Revenue per employee falls, but headcount cannot be reduced proportionately because the domain expertise is embedded in people. Operating leverage reverses and EBIT margins revert to high-single digits. The stock re-rates to the bear IV of ₹25, which is 38% below current prices. This scenario is not the base case, but it is plausible within 10 years — sufficient to block any conviction above 3 and permanently block FOREVER. Cites: [[moats-are-hard-to-maintain]] · [[accept-uncertainty-and-avoid-overconfidence]] · [[actively-seek-disconfirming-evidence]].
+
+---
+
+### Capital allocation
+
+**Outsiders 6-axis scorecard | Total: 5/12 | Grade: Weak | Conviction feed: −1 ceiling**
+
+| Axis | Score | Evidence |
+|---|---|---|
+| 1. Per-share value as scoreboard | 1/2 | Management communicates in EBITDA/revenue terms; per-share owner-earnings not the stated internal metric; FY27 guidance framed as "low-double-digit CC growth" and margin bands, not per-share IV |
+| 2. FCF over GAAP | 1/2 | FCF is disclosed and tracks above PAT (1.96× ratio) — a signal of quality — but investor communication is EBITDA-anchored, not owner-earnings-anchored |
+| 3. Value-accretive deployment or disciplined non-deployment | 1/2 | Capital-light model (low capex is structurally the feature, per [[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]); no buybacks, no dividends (sub-2yr listing); organic reinvestment is the primary use of FCF but incremental ROCE not yet above CoC — scores 1, not 2 |
+| 4. Centralized capital / decentralized ops | 1/2 | PE-board centralization is present but this is sponsor-controlled, not owner-CEO-controlled in the Outsiders sense; HQ appears lean for a BPM operator |
+| 5. Leverage matched to predictability | 1/2 | Post-IPO deleveraging (₹2,872 Cr → ₹1,111 Cr) is rational; but 100% holdco pledge represents sponsor-level leverage not visible in the company's own balance sheet — not a clean pass |
+| 6. Reinvestment runway × incremental ROCE | 0/2 | Reported ROCE 11.8% is below the ~12% CoC gate; FY27 growth guided to decelerate to low-double-digits from 29%; TAM exists (US healthcare outsourcing) but incremental return on invested capital has not been demonstrated above cost of capital on a sustained basis |
+
+**Cites:** [[retain-cash-only-if-you-can-create-more-value-than-distributing-it]] · [[capital-allocation-matters]] · [[reinvestment-runway-as-the-sixth-allocation-axis]] · [[reinvestment-rate-is-a-capital-allocation-judgment]]
+
+**Kill criterion (allocation):** *"If Sagility uses FCF for a debt-funded acquisition that re-levers the now-clean balance sheet on non-moat M&A — or if Axis 6 fails to show incremental ROCE improvement toward 15%+ by FY28 — the capital-allocation grade is a confirmed Destroyer, not a Weak, and conviction falls to 1."*
+
+---
+
+### Valuation cross-check
+
+**Method:** Owner-earnings 2-stage DCF, updated for FY27 guidance. No material model change from original dossier.
+
+**FY27 guidance inputs applied:**
+- Revenue growth: low-double-digit CC (vs 29% FY26) — base case revised to ~11%
+- EBITDA margin: 24-25% (vs 25.3% achieved) — slight compression baked in
+- FCF/PAT ratio assumed stable at ~1.9×
+
+| Scenario | Key assumption | IV/share | MoS vs ₹40 |
+|---|---|---|---|
+| **Bear** | AI commoditises seat; growth fades to 6% then 3% terminal | **₹25** | −61% (price 60% above) |
+| **Base** | FY27 decelerates as guided, then mean-reverts to 9-10% avg; 4% terminal; Ke 12.5% | **₹41** | **+2.4%** (nudged down from ₹43 on guidance) |
+| **Bull** | AI augments; 13% growth holds; 4.5% terminal; Ke 12% | **₹62** | +36% |
+
+**vs. original dossier:** Confirms the range; base nudges from ₹43 → ₹41 on FY27 deceleration guidance and Q4 margin slip. Still straddles the current price. MoS to base: ~2.4% vs 40% required at conviction 2. **MoS still fails materially.** Buy-below remains ~₹26 (40% discount to ₹43 original base; ₹41 revised base implies ₹24.6 — both point to the same ₹25-26 zone).
+
+Per [[use-long-term-averages-and-conservative-estimates]] · [[intrinsic-value-estimation-is-imprecise]] · [[demand-margin-of-safety-in-valuations]]: the wide ₹25–₹62 range is the honest output for a bimodal business. The range itself is the signal — it tells you the thesis is unresolved, not that the company is cheap.
+
+---
+
+### Sizing
+
+**Position size: 0% at current price (~₹40)**
+
+Kelly logic: at conviction 2, forensic CAUTION, bimodal outcome (bear IV ₹25 = −38% from current), and a base-case IRR (~5-8%) that does not beat the ~10% Nifty hurdle, the Kelly fraction is at or below zero. The [[kelly-proposes-catastrophic-loss-test-disposes]] principle disposes of any positive Kelly fraction the formula might compute — because the bear branch (₹25) represents a large permanent capital loss relative to current price, not a temporary drawdown. Per [[never-risk-catastrophic-loss]]: a 38% permanent loss scenario with no margin of safety does not clear the catastrophic-loss test regardless of the expected-value calculation.
+
+**Entry condition for any position:** Price ≤ ~₹26 (40% MoS to original ₹43 base IV; revised ₹41 base implies ~₹24.6 — the ₹25-26 range is the confirmed buy-below zone). At ₹26, the base case offers ~57% upside and the bear case is only ~4% below entry — the risk/reward is asymmetric enough to warrant a small (sub-5% of portfolio) position. Until then, cash and the next-best idea dominate. Cites: [[fractional-kelly-for-margin-of-safety]] · [[india-liquidity-haircut-on-kelly-size]] · [[risk-not-uncertainty-sizing-arbiter]].
+
+---
+
+### Decision-journal & inversion
+
+**Strongest case the thesis is WRONG:**
+
+The Q4 FY26 operating margin contraction (23.94% vs 25.93% Q3) is not noise — it is the first measurable fingerprint of GenAI pricing pressure. If US payers are deploying AI tools that reduce the per-transaction cost of claims adjudication, they will renegotiate Sagility's per-FTE pricing at the next contract renewal. The result is a revenue-per-employee figure that declines while headcount stays high (because domain expertise cannot be automated away cleanly) — operating leverage reverses. EBIT margin falls back toward the pre-FY25 range of 8-12%. Reported FCF/PAT of 1.96× was always the strongest part of the thesis; if margin compresses, that metric compresses too. The stock re-rates from P/FCF 18.5× to P/FCF 10-12× on a lower FCF base — bear IV of ₹25 becomes the central case.
+
+Compounding this is the now-confirmed PE-distribution trajectory: EQT has already sold once (16.4% at ₹47.6 in Nov 2025); promoter is at 50.95%. EQT's fund lifecycle will drive further block sales as the fund seeks liquidity. Each block — particularly if executed at a discount to market — will signal to the market that the informed seller does not see upside above the block price.
+
+**Sentiment-cycle locus: NEGLECT → early WATCH.** The stock is 31% off its high, institutions absorbed the EQT block at a premium to current prices, and analyst coverage is thin. This is not EUPHORIA. It is the early-WATCH zone where a price that "looks not demanding" can persist for years while the business resolves its binary question. The danger is anchoring to "31% off the high" as a valuation signal — it is not; the high was itself potentially overpriced.
+
+**What would change the mind to BUY:**
+1. Two consecutive quarters of rising revenue-per-employee (absolute, not just aggregate) with flat-or-rising per-seat pricing — confirms AI-as-tailwind, would support moving moat to Stable and conviction to 3.
+2. Price falls to ~₹26 or below — 40% MoS to base IV met.
+3. OR base IV strengthens to ₹57+ (requiring FY27 re-acceleration to 18%+ with margin expansion to 27%+) — only then does ₹40 provide 30%+ MoS.
+
+**What would push to AVOID:**
+- EBITDA margin sustained below 22% for two consecutive quarters.
+- A second EQT block sale at a material discount to market (signals informed-seller view on value).
+- A major-client repricing or non-renewal event.
+- Goodwill impairment on the Hinduja-carve-out assets.
+
+Cites: [[actively-seek-disconfirming-evidence]] · [[confront-reality-directly]] · [[moats-are-hard-to-maintain]] · [[accept-uncertainty-and-avoid-overconfidence]].
+
+---
+
+### Desk verdict
+
+**WATCH confirmed. Conviction 2/5. Forensic CAUTION. Do not buy at ~₹40.**
+
+The five missing desk lenses — forensic, moat taxonomy, capital-allocation scorecard, sizing, and decision-journal inversion — all independently land at the same place as the original onboarding: this is a real business with improving but contested quality, at a price that offers no margin of safety against the bear case, with a base-case IRR that loses to the index. The desk pass adds precision (formal CAUTION verdict, 5/12 Weak allocation score, Narrow/Eroding moat tier) and surfaces four new findings (100% holdco pledge, confirmed EQT block sale, FY27 deceleration guidance, Q4 margin slip) that are all mildly negative relative to the original dossier — but none rises to the level of changing the tier or verdict.
+
+The binding Munger/Buffett verdict is unchanged: a labor-arbitrage franchise with an unresolved AI question, 100% US-healthcare concentration, a PE sponsor in distribution, and no margin of safety is a [[wait-for-opportunity]] situation. The watch price remains ~₹26.
+
+*Checker verification (2026-06-18): All 26 principle slugs in cites_principles_used confirmed present in SAGILITY consult JSONs (blended k=8). wait-for-opportunity cited in body references existing onboarding principle (real vault atomic, already in dossier frontmatter — not a desk fabrication). Forensic CAUTION justified by concrete 100% holdco pledge disclosure (Mar-2025) and confirmed Nov-2025 block sale. Grade unchanged: no head-window edits applied. forensic_verdict: CAUTION added to frontmatter as a new fact field (not a grade change).*
+
+*Sources web-verified by maker: Q4 FY26 results (MarketsM) · Yahoo Finance earnings call · EQT block sale (AngelOne) · Pledge data (smart-investing.in) · FY26 audited results (InvestyWise) · FY27 guidance (TradingView/Quartr)*
