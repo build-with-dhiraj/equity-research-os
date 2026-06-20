@@ -1,0 +1,32 @@
+{
+  "ticker": "IEX",
+  "company": "Indian Energy Exchange Ltd",
+  "brain_model": "platform",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 66,
+  "iv_base": 87,
+  "iv_high": 119,
+  "margin_of_safety_pct": -37.6,
+  "required_mos_pct": 40,
+  "buy_below": 53,
+  "sell_target": 119,
+  "current_price": 122.79,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[owner-oriented-analysis]]",
+    "[[prioritize-quality-and-moats]]",
+    "[[adapt-business-models-to-market-changes]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[intrinsic-value-over-formulas]]"
+  ],
+  "one_line_thesis": "IEX is a near-perfect business \u2014 an asset-light electricity bourse with ~85% EBITDA margins, ~39% ROE, net cash, and 99% share of day-ahead/real-time power trading \u2014 wrapped around an uninvestable-at-",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

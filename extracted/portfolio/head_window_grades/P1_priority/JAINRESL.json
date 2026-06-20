@@ -1,0 +1,32 @@
+{
+  "ticker": "JAINRESL",
+  "company": "Jain Resource Recycling Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 90,
+  "iv_base": 119,
+  "iv_high": 162,
+  "margin_of_safety_pct": -65.2,
+  "required_mos_pct": 40,
+  "buy_below": 72,
+  "sell_target": 162,
+  "current_price": 344.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[wonderful-businesses-at-fair-prices]]"
+  ],
+  "one_line_thesis": "Jain Resource Recycling is a fast-growing but thin-margin commodity scrap-to-metal converter riding a real structural tailwind (copper supply deficit, circular economy mandates) that does not yet have",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

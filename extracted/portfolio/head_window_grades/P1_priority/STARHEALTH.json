@@ -1,0 +1,32 @@
+{
+  "ticker": "STARHEALTH",
+  "company": "Star Health & Allied Insurance Company Ltd",
+  "brain_model": "insurance",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 332,
+  "iv_base": 332,
+  "iv_high": 443,
+  "margin_of_safety_pct": -75.7,
+  "required_mos_pct": 40,
+  "buy_below": 199,
+  "sell_target": 443,
+  "current_price": 583.85,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]",
+    "[[complexity-increases-risk-of-error-and-fraud]]",
+    "[[greater-due-diligence-required-for-financials]]",
+    "[[skin-in-the-game-in-lending]]",
+    "[[industry-context-matters]]",
+    "[[imperfect-information-is-inherent-in-financials]]",
+    "[[yield-curve-shape-signals-economic-cycle]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[cost-of-float-over-size]]",
+    "[[value-of-insurance-float]]"
+  ],
+  "one_line_thesis": "Star Health & Allied Insurance Company Ltd \u2014 v2 head-window grade: WATCH, conviction 2/5, MoS -9999.0%.",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

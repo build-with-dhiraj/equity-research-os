@@ -1,51 +1,55 @@
 ---
 note_type: dossier
 ticker: ITC
-company: ITC Ltd
-sector: 'FMCG + Cigarettes (diversified: agri, paper, hotels-stake)'
-status: draft
+company: "ITC Ltd"
+sector: "'FMCG + Cigarettes (diversified: agri, paper, hotels-stake)'"
+brain_model: utility-psu
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 240
+iv_base: 290
+iv_high: 340
+intrinsic_value_estimate: 290
 intrinsic_value_low: 240
-intrinsic_value_base: 290
 intrinsic_value_high: 340
-current_price: 282
+buy_below: 218
+sell_target: 340
+current_price: 289.55
 margin_of_safety_pct: -14.9
-required_mos_pct: 25.0
-cites_principles:
-- '[[moats-are-hard-to-maintain]]'
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[scale-creates-self-reinforcing-moats]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[hold-quality-businesses-long-term]]'
-- '[[capital-allocation-matters]]'
-- '[[quality-over-price]]'
-- '[[wonderful-businesses-at-fair-prices]]'
-- '[[seek-economic-franchises-with-moats]]'
-- '[[focus-on-quality-over-cheapness]]'
-kill_criteria:
-- A second and steeper round of tobacco tax hikes (e.g., budget FY2028+) that structurally compresses cigarette volumes by >10% per year — the moat is pricing power, not volume; pricing can absorb modest tax, but aggressive multi-year hike cycles erode the consumer surplus cushion.
-- Illicit cigarette trade crossing 40%+ of total market (currently ~33%) — every percentage point of illicit share is a volume the legal moat cannot monetise; sustained illicit growth eventually hollows out the pricing-power narrative.
-- Non-cigarette FMCG segment failing to reach sustained double-digit EBIT margins within 3 years — if the diversification thesis does not deliver economics comparable to the core, ITC becomes a single-product utility distributing a slowly shrinking cash pile.
-- Capital allocation regression post-Hotels demerger — any large capex-heavy acquisition in non-FMCG at sub-ROCE terms (e.g., a second Hotels-scale drag) signals management reverting to conglomerate behaviour.
-- ESG-driven institutional exit (LIC, GIC re-classifying tobacco as restricted) reducing the shareholder register quality and setting a permanent discount ceiling on the stock.
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+intrinsic_value_base: 290
+cites_principles:
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # ITC Ltd (ITC)
 
 ## One-line thesis
 
-ITC is a durable but regulatorily-capped franchise: an near-unassailable cigarette moat generating ~₹16,000 cr of owner earnings annually, now taxed more aggressively and priced at fair-to-full value; the FMCG diversification story is real but early, making this a WATCH until the price offers a genuine margin of safety.
+ITC is a durable but regulatorily-capped franchise: an near-unassailable cigarette moat generating ~₹16,000 cr of owner earnings annually, now taxed more aggressively and priced at fair-to-full value;
 
----
 
 ## What the business actually does (in plain terms)
 

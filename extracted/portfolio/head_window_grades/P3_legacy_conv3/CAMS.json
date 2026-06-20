@@ -1,0 +1,32 @@
+{
+  "ticker": "CAMS",
+  "company": "Computer Age Management Services Ltd",
+  "brain_model": "platform",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 273,
+  "iv_base": 363,
+  "iv_high": 491,
+  "margin_of_safety_pct": -52.3,
+  "required_mos_pct": 25,
+  "buy_below": 273,
+  "sell_target": 491,
+  "current_price": 821.2,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[owner-oriented-analysis]]",
+    "[[prioritize-quality-and-moats]]",
+    "[[adapt-business-models-to-market-changes]]",
+    "[[whole-worldview-rational-lifelong-wealth-building-r3]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "CAMS is the dominant toll-booth on India's mutual-fund transaction flow \u2014 a 68%-AUM-share, ~49%-ROCE, debt-free regulated duopoly with a real switching-cost-plus-scale moat \u2014 but at Rs 761 the market ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

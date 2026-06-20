@@ -1,0 +1,24 @@
+{
+  "ticker": "ZYDUSLIFE",
+  "company": "Zydus Lifesciences Ltd",
+  "as_of": "2026-06-20T02:19:12.966518+00:00",
+  "units": 2,
+  "market_value": 2141.6,
+  "avg_cost": 948.6,
+  "live_price": 1070.8,
+  "pl_pct": 12.9,
+  "pnl_if_sold_full": 244.4,
+  "verdict": "AVOID",
+  "conv": 3,
+  "mos_pct": -10.1,
+  "iv_base": 984.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/ZYDUSLIFE.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

@@ -1,0 +1,49 @@
+{
+  "director": "terry-smith",
+  "display": "Terry Smith",
+  "layer": "perspective",
+  "ticker": "SWIGGY",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/terry-smith/atomic/dominant-position-pricing-power.md",
+  "claim_excerpt": "Durable franchises often require a dominant industry position to achieve pricing power and extract significant profits from their customer base.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/terry-smith/atomic/dominant-position-pricing-power.md",
+      "claim": "Durable franchises often require a dominant industry position to achieve pricing power and extract significant profits from their customer base.",
+      "slug": "dominant-position-pricing-power"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/terry-smith/atomic/stick-to-your-discipline.md",
+      "claim": "Investors should strictly adhere to their chosen investment discipline and avoid mixing strategies, as style drift undermines long-term results.",
+      "slug": "stick-to-your-discipline"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/terry-smith/atomic/capital-spending-return-threshold.md",
+      "claim": "A business must generate incremental cash flow sufficient to justify its capital spending, ideally targeting high returns on capital such as 30%.",
+      "slug": "capital-spending-return-threshold"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/terry-smith/atomic/valuation-discipline-relative-to-quality.md",
+      "claim": "Even high-quality companies must be purchased at reasonable valuations, measured by free cash flow yield relative to the market and their own history.",
+      "slug": "valuation-discipline-relative-to-quality"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/terry-smith/atomic/incremental-cash-flow-vs-cannibalization.md",
+      "claim": "True value creation requires incremental cash flow from new sources rather than cannibalizing existing business lines.",
+      "slug": "incremental-cash-flow-vs-cannibalization"
+    }
+  ],
+  "runoff_options": null
+}

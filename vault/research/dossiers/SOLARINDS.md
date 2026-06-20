@@ -1,41 +1,45 @@
 ---
 note_type: dossier
 ticker: SOLARINDS
-company: Solar Industries India Ltd
-sector: Industrial Explosives + Defence (Propellants, Ammunition, EFCs, Rockets)
-status: watch
+company: "Solar Industries India Ltd"
+sector: "Industrial Explosives + Defence (Propellants, Ammunition, EFCs, Rockets)"
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
+iv_low: 8000
+iv_base: 10500
+iv_high: 13000
 intrinsic_value_estimate: 10500
-current_price: 17141
+buy_below: 7875
+sell_target: 13000
+current_price: 18134.0
 margin_of_safety_pct: -38.8
-cites_principles:
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[moats-are-hard-to-maintain]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[demand-a-margin-of-safety-in-valuations]]'
-- '[[demand-a-margin-of-safety]]'
-- '[[invest-in-core-holdings-with-enduring-demand]]'
-- '[[focus-on-fundamentals-not-hype]]'
-- '[[apply-same-criteria-to-all-businesses]]'
-- '[[account-for-political-risk-in-foreign-investments]]'
-- '[[defend-and-improve-your-moat]]'
-kill_criteria:
-- Defence capex cycle delivers poor returns — FY27/28 capex of INR 2,050+ Cr fails to generate proportionate FCF; ROCE structurally declines below 20%.
-- Order book runoff with no replacement — current INR 21,300 Cr book is ~2.2x FY26 revenue, but Pinaka-concentration means a single programme pause dents the thesis.
-- Pricing power erosion in defence — the GoI escalation mechanism fails to cover input cost inflation, structurally compressing margins below 22% EBITDA.
-- Competition intensifies via Munitions India Limited (MIL) dual-vendor policy — MIL takes the anchor Pinaka share, Solar becomes secondary supplier.
-- Industrial explosives segment stagnates or structurally shrinks as mining/infrastructure capex cycles slow — this is the stable cash cow funding the defence build-out.
-- Valuation never corrects to a rational entry — stock remains above INR 12,000 and buyer is tempted in at >100x P/E.
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
 ---
 
 # Solar Industries India Ltd (SOLARINDS)
@@ -50,7 +54,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Solar Industries is India's only private company licensed to manufacture warheads — a licensing + scale moat in an industry with high barriers — riding a generational Indian defence ramp and global ammunition shortfall; but at ₹17,141 and ~89× earnings, the stock prices in perfection while FCF is temporarily negative and the defence capex cycle is still mid-build, leaving no margin of safety for a disciplined Buffett/Munger buyer.
+Solar Industries is India's only private company licensed to manufacture warheads — a licensing + scale moat in an industry with high barriers — riding a generational Indian defence ramp and global am
+
 
 ## What the business actually does (in plain terms)
 

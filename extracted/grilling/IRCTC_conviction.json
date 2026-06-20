@@ -1,5 +1,5 @@
 {
-  "company": "IRCTC Indian Railway Catering and Tourism Corporation",
+  "company": "Indian Railway Catering & Tourism Corporation Ltd",
   "model": "utility-psu",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of a regulated utility or government-owned business durable — regulated returns, monopoly franchise, capital intensity?",
@@ -107,7 +108,7 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.04713,
+      "rrf_score": 0.04737,
       "retrieved_by": [
         0,
         1,
@@ -177,7 +178,7 @@
       "applies_to_filter": [
         "margin-of-safety"
       ],
-      "rrf_score": 0.04456,
+      "rrf_score": 0.04478,
       "retrieved_by": [
         0,
         1,
@@ -202,7 +203,7 @@
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04306,
+      "rrf_score": 0.04348,
       "retrieved_by": [
         0,
         1,

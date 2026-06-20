@@ -1,0 +1,11 @@
+{
+  "director": "wealth-compass",
+  "display": "Wealth Compass",
+  "ticker": "ANGELONE",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": null,
+  "claim_excerpt": "WC target achieved",
+  "method": "wc_rules",
+  "atomics": []
+}

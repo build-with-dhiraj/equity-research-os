@@ -1,0 +1,32 @@
+{
+  "ticker": "PTC",
+  "company": "PTC India Ltd",
+  "brain_model": "bank",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 172,
+  "iv_base": 230,
+  "iv_high": 310,
+  "margin_of_safety_pct": 20.0,
+  "required_mos_pct": 25,
+  "buy_below": 172,
+  "sell_target": 310,
+  "current_price": 187.85,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[skin-in-the-game-mortgage-lending]]",
+    "[[prioritize-corporate-culture-and-morality]]",
+    "[[discipline-in-lending-creates-extraordinary-returns]]",
+    "[[skin-in-the-game-in-lending]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[limit-leverage-and-complexity-in-banking]]",
+    "[[culture-controls-risk]]",
+    "[[avoid-fads-and-bad-loans-in-banking]]",
+    "[[beware-institutional-monopolies]]",
+    "[[seek-businesses-with-durable-competitive-advantages]]"
+  ],
+  "one_line_thesis": "PTC India is India's #1 power trader for 24 straight years and the sole government nodal agency for Bhutan cross-border power \u2014 an indispensable credit-bridge intermediary in a structurally growing po",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

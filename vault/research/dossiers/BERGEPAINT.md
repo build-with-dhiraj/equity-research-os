@@ -3,50 +3,49 @@ note_type: dossier
 ticker: BERGEPAINT
 company: "Berger Paints India Ltd"
 sector: "Decorative & industrial paints (consumer brand / distribution-led)"
-status: draft
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: caution
+iv_low: 420
+iv_base: 487
+iv_high: 650
+intrinsic_value_estimate: 487
 intrinsic_value_low: 420
-intrinsic_value_base: 520
 intrinsic_value_high: 650
-current_price: 512
+buy_below: 366
+sell_target: 650
+current_price: 544.45
 margin_of_safety_pct: -1.5
-dossier_date: 2026-06-17
-source_articles:
-  - "Berger Paints Q4 FY26 results — Business Standard, 12-May-2026"
-  - "Berger Paints Q4 FY26 margin recovery — MarketsMojo, 2026"
-  - "Berger Paints Q4 profit jumps 27% — Storyboard18, May-2026"
-  - "Berger Paints price hikes — Business Standard CEO interview, 28-May-2026"
-  - "Berger Paints screener financials — Screener.in, Jun-2026"
-  - "Berger Paints stock overview — StockAnalysis.com, Jun-2026"
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-kill_criteria:
-  - "Asian Paints structurally widens its distribution lead in Tier-2/3 towns, locking out Berger from the primary growth geography."
-  - "JSW Dulux, Grasim/Birla Opus, or another well-capitalised new entrant sustains pricing below market, inflicting structural (not cyclical) margin compression."
-  - "Berger fails to sustain volume growth above 8% for three consecutive years while raw material costs normalise — signals distribution-share loss, not just macro."
-  - "Management quality degradation: Abhijit Roy exits without a credible internal successor; promoter group (Dhingra family) becomes passive or divides."
-  - "PAT stays below FY25 levels for more than two years — breaks the long-run compounder story."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-17
+- "Management quality degradation: "Abhijit Roy exits without a credible internal successor; promoter group (Dhingra family) becomes passive or divides."
+dossier_date: 2026-06-17
+intrinsic_value_base: 520
+source_articles: 
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Berger Paints India Ltd (BERGEPAINT)
@@ -60,7 +59,8 @@ created: 2026-06-17
 
 ## One-line thesis
 
-Berger Paints is India's second-largest paint company by revenue with a well-earned brand, a ~21% and growing decorative market share, best-in-class distribution across ~64,000 dealer points, and a nearly debt-free balance sheet — but at Rs 512/share (~53× P/E), the price already impounds a long runway of growth that the FY26 PAT decline and muted volume trajectory have yet to validate.
+Berger Paints is India's second-largest paint company by revenue with a well-earned brand, a ~21% and growing decorative market share, best-in-class distribution across ~64,000 dealer points, and a ne
+
 
 ## Business
 

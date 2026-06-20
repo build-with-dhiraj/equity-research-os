@@ -1,0 +1,32 @@
+{
+  "ticker": "DAMCAPITAL",
+  "company": "DAM Capital Advisors Ltd",
+  "brain_model": "bank",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 136,
+  "iv_base": 182,
+  "iv_high": 246,
+  "margin_of_safety_pct": 15.7,
+  "required_mos_pct": 25,
+  "buy_below": 137,
+  "sell_target": 246,
+  "current_price": 154.99,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[skin-in-the-game-mortgage-lending]]",
+    "[[capital-allocation-matters]]",
+    "[[discipline-in-lending-creates-extraordinary-returns]]",
+    "[[limit-leverage-and-complexity-in-banking]]",
+    "[[leverage-increases-risk-and-expected-returns]]",
+    "[[seek-companies-with-strong-capital-return]]",
+    "[[align-incentives-with-downside-risk]]",
+    "[[prioritize-corporate-culture-and-morality]]",
+    "[[skin-in-the-game-in-lending]]",
+    "[[underappreciated-moats-in-commodity-businesses]]"
+  ],
+  "one_line_thesis": "DAM Capital is a genuinely high-quality, asset-light, ~debt-free promoter-driven merchant bank run by a credible owner-operator (Dharmesh Mehta, who bought the business in a 2018 management buyout) \u2014 ",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

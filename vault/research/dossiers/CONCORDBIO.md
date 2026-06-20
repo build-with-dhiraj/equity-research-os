@@ -3,46 +3,45 @@ note_type: dossier
 ticker: CONCORDBIO
 company: "Concord Biotech Ltd"
 sector: "Fermentation-based API / specialty pharma (immunosuppressants, oncology, anti-infectives) + emerging CDMO"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 540
+iv_base: 720
+iv_high: 972
 intrinsic_value_estimate: 720
-current_price: 1380.2
-margin_of_safety_pct: -91.7
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-kill_criteria:
-  - "The FY26 earnings air-pocket proves structural, not cyclical: a second consecutive year of falling API revenue / ROCE stuck near ~14% would mean the immunosuppressant cash engine is being competed away (price erosion in a generic API), not just timing — the 'delayed vs broken' test resolving to broken."
-  - "A USFDA Form 483 / import alert on Dhar or Limbasi — the zero-483 record is load-bearing for the regulatory-derisking half of the thesis; one serious observation re-rates the moat and the multiple together."
-  - "CDMO optionality converts to capex with no signed multi-year contracts after 2-3 more years — i.e. the 'free call' turns into a paid call that dilutes ROCE while Limbasi utilisation stays stuck near ~35%."
-  - "Promoter (Vaid family) capital-allocation drift: a large debt-funded or off-moat acquisition, or pledge creep, breaking the clean owner-operator setup."
+buy_below: 540
+sell_target: 972
+current_price: 1335.2
+margin_of_safety_pct: -85.4
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Promoter (Vaid family) capital-allocation drift: "a large debt-funded or off-moat acquisition, or pledge creep, breaking the clean owner-operator setup."
+- "The FY26 earnings air-pocket proves structural, not cyclical: "a second consecutive year of falling API revenue / ROCE stuck near ~14% would mean the immunosuppressant cash engine is being competed away (price erosion in a generic API), not just timing — the 'delayed vs broken' test resolving to broken."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Concord Biotech Ltd (CONCORDBIO)
@@ -57,7 +56,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Concord Biotech is a genuinely-moated fermentation-API specialist — debt-free, owner-operated, zero-483, ~24% mid-cycle ROCE, making hard-to-replicate molecules where customers don't re-qualify suppliers easily — but it is in the middle of a real earnings air-pocket (FY26 revenue −12%, PAT −30%, ROCE 24%→14%) and the market is still asking ~56× trailing / ~33× forward, which prices in a full V-shaped recovery *and* an as-yet-unsigned CDMO call as if both were certain. Wonderful business, demanding price: the moat earns it onto the watchlist, the valuation keeps it off the buy list.
+Concord Biotech is a genuinely-moated fermentation-API specialist — debt-free, owner-operated, zero-483, ~24% mid-cycle ROCE, making hard-to-replicate molecules where customers don't re-qualify suppli
+
 
 ## What the business actually does (in plain terms)
 

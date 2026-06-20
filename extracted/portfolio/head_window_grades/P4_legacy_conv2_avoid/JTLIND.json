@@ -1,0 +1,32 @@
+{
+  "ticker": "JTLIND",
+  "company": "JTL Industries Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 0,
+  "iv_base": 0,
+  "iv_high": 0,
+  "margin_of_safety_pct": -11.2,
+  "required_mos_pct": 40,
+  "buy_below": 0,
+  "sell_target": 0,
+  "current_price": 79.69,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[intrinsic-value-over-accounting-figures]]"
+  ],
+  "one_line_thesis": "JTL is a mid-sized ERW steel-pipe manufacturer genuinely shifting from commodity volume to value-added (DFT structural pipes, API-grade, power-transmission towers) and making a credible but unproven f",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

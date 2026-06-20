@@ -3,36 +3,44 @@ note_type: dossier
 ticker: TATACONSUM
 company: "Tata Consumer Products Ltd"
 sector: "FMCG — branded food & beverages (tea, salt, coffee, pulses/spices, Starbucks JV)"
-status: graded
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: graded
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 625.0
-current_price: 1130.9
+iv_low: 469
+iv_base: 625
+iv_high: 844
+intrinsic_value_estimate: 625
+buy_below: 375
+sell_target: 844
+current_price: 1117.6
 margin_of_safety_pct: -80.9
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[brand-moat-is-emotional-real-estate]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[seek-businesses-with-sticky-products-and-customer-loyalty]]"
-  - "[[align-incentives-for-franchise-success]]"
-kill_criteria:
-  - "ROCE/ROE staying structurally below cost of capital (~9% vs ~12%) — the enlarged, acquisition-built capital base never earns its keep, so 'quality brand' never converts into a high-return compounder."
-  - "Multiple de-rating: a ~70x P/E on a low-ROCE food business mean-reverting toward FMCG-peer ~28-30x would halve the stock even if earnings keep compounding 15%."
-  - "Volume-led India momentum (16% in Q4 FY26) fading back to low-single-digit FMCG volume growth, removing the only thing that justifies the premium."
-  - "Tea/coffee commodity-cost cycles compressing margins faster than pricing can offset (food = inherently lower-certainty moat per Buffett)."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Multiple de-rating: "a ~70x P/E on a low-ROCE food business mean-reverting toward FMCG-peer ~28-30x would halve the stock even if earnings keep compounding 15%."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Tata Consumer Products Ltd (TATACONSUM)
@@ -46,7 +54,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Tata Consumer is a real, understandable, cash-generative branded-FMCG franchise (Tata Salt #1, Tata Tea, the fast-growing Tata Sampann pulses/spices line, Tata Coffee, the Starbucks India JV) with strong promoter stewardship and clean owner-earnings — but it earns only ~9% on its enlarged, acquisition-built capital base (below cost of capital) and trades at ~70x earnings, a ~145% premium to FMCG peers. It is a good business at a heroic price: a WATCH, not a buy, until either the price falls by more than half or returns on capital structurally inflect upward.
+Tata Consumer is a real, understandable, cash-generative branded-FMCG franchise (Tata Salt #1, Tata Tea, the fast-growing Tata Sampann pulses/spices line, Tata Coffee, the Starbucks India JV) with str
+
 
 ## What the business actually does (in plain terms)
 

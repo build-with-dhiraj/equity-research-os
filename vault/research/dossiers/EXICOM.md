@@ -1,43 +1,45 @@
 ---
 note_type: dossier
 ticker: EXICOM
-company: Exicom Tele-Systems Ltd
-sector: EV Charging / Critical Power (Telecom Power Systems + EVSE + Tritium global DC fast-charging)
-status: watching
+company: "Exicom Tele-Systems Ltd"
+sector: "EV Charging / Critical Power (Telecom Power Systems + EVSE + Tritium global DC fast-charging)"
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watching
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: EV/Sales; no DCF possible; FV range Rs 80–160 (0.7–1.4x EV/Sales bear–bull)
-current_price: 136.0
-margin_of_safety_pct: 0
-cites_principles:
-- '[[circle-of-competence-and-humility]]'
-- '[[circle-of-competence-and-margin-of-safety]]'
-- '[[invert-and-seek-failure-first]]'
-- '[[invert-to-identify-risks]]'
-- '[[use-inversion-to-avoid-adverse-outcomes]]'
-- '[[evaluate-multiple-business-factors]]'
-- '[[evaluate-business-quality-and-moat]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[owner-earnings-focus]]'
-- '[[margin-of-safety-through-purchase-price]]'
-- '[[demand-a-margin-of-safety-in-valuations]]'
-- '[[demand-a-margin-of-safety]]'
-- '[[margin-of-safety-through-undervaluation]]'
-- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
-- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
-- '[[evaluate-businesses-by-return-on-tangible-assets]]'
-kill_criteria:
-- Tritium misses EBITDA breakeven by Q4 FY27 — the entire thesis rests on this; continued EBITDA losses post-Q4 FY27 make the solvency math unsustainable.
-- Promoter-funded solvency lifeline is withdrawn or exhausted — if Nextwave stops backstopping via rights/unsecured loans the company cannot fund the turnaround from operations.
-- Net debt to equity exceeds 2x on a fresh equity-eroding loss — D/E 1.1 on shrinking equity is already dangerous; another bad year would make the balance sheet structurally impaired.
-- Core Critical Power backlog execution slips — Rs 1,400+ crore backlog and 24-30 month visibility is the only current cash-flow anchor; slippage would destroy the funding bridge.
-- A credible global DC fast-charger competitor (ABB, Kempower, BYD charging arm) wins the US/EU fleet contract pipeline that Tritium is pursuing — would eliminate the option value entirely.
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 169.28
+margin_of_safety_pct: 0.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Exicom Tele-Systems Ltd (EXICOM)
@@ -51,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Exicom is a deeply loss-making, high-leverage EV-charging and critical-power platform whose entire investment case rests on a single binary outcome: whether its distressed Australian acquisition (Tritium) can reach EBITDA breakeven by Q4 FY27 — if it does, a real compounding story may emerge from a low EV/Sales multiple; if it doesn't, the solvency math likely forces dilutive equity raises that destroy minority value.
+Exicom is a deeply loss-making, high-leverage EV-charging and critical-power platform whose entire investment case rests on a single binary outcome: whether its distressed Australian acquisition (Trit
+
 
 ## What the business actually does (in plain terms)
 

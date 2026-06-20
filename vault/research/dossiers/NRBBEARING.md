@@ -3,41 +3,44 @@ note_type: dossier
 ticker: NRBBEARING
 company: "NRB Bearings Ltd"
 sector: "Precision bearings — automotive & industrial (capital goods)"
-status: draft
+brain_model: capital-goods
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: fail
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
+iv_low: 255
+iv_base: 340
+iv_high: 459
 intrinsic_value_estimate: 340
-current_price: 440
-margin_of_safety_pct: -23
+buy_below: 204
+sell_target: 459
+current_price: 422.6
+margin_of_safety_pct: -23.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+- "Rs 500 cr capex programme destroys ROCE: "if ROCE falls below cost of capital (~12%) for two consecutive years post-capex, the reinvestment thesis is broken."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-oriented-analysis]]"
   - "[[capital-allocation-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[quality-over-price]]"
-kill_criteria:
-  - "Promoter pledge does not resolve within 2 years — any margin-call event or lender acceleration triggers immediate exit."
-  - "Promoter trust continues net selling while pledge remains elevated — dual signal of promoter financial stress."
-  - "EV powertrain shift structurally reduces needle-bearing content in two-wheelers (the highest-margin domestic segment) faster than aerospace/industrial replaces it."
-  - "Rs 500 cr capex programme destroys ROCE: if ROCE falls below cost of capital (~12%) for two consecutive years post-capex, the reinvestment thesis is broken."
-  - "Italian JV (Unitec) produces goodwill impairment or off-take shortfall — small JV but a signal of acquisition-accounting quality."
-  - "SEBI action or court order against any promoter entity (Harshbeena Sahney Zaveri or Sahney Trust) converts the pledge flag from CAUTION to HARD-FAIL."
-created: 2026-06-18
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[industry-context-matters]]"
+  - "[[prioritize-business-and-management-quality]]"
 ---
 
 # NRB Bearings Ltd (NRBBEARING)
@@ -51,7 +54,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-NRB Bearings is a technically capable, improving precision-bearings manufacturer with a genuine industrial moat in application-specific needle and roller bearings — but the promoter's share pledge (77.74% of promoter holding as of March 2026, actively unwinding) is a live governance CAUTION that caps conviction at 2, the EV/powertrain transition is a structural headwind to the high-margin two-wheeler needle-bearing segment, the stock is priced *above* a conservative intrinsic value estimate, and the Rs 500 cr capex cycle has not yet proven its ROCE economics. At current prices, this is a WATCH, not a buy.
+NRB Bearings is a technically capable, improving precision-bearings manufacturer with a genuine industrial moat in application-specific needle and roller bearings — but the promoter's share pledge (77
+
 
 ## What the business actually does (in plain terms)
 

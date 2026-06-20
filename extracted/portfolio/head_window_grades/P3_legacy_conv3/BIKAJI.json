@@ -1,0 +1,32 @@
+{
+  "ticker": "BIKAJI",
+  "company": "Bikaji Foods International Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 368,
+  "iv_base": 490,
+  "iv_high": 662,
+  "margin_of_safety_pct": -27.1,
+  "required_mos_pct": 25,
+  "buy_below": 368,
+  "sell_target": 662,
+  "current_price": 660.75,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[measure-your-own-risk-tolerance]]"
+  ],
+  "one_line_thesis": "Bikaji is a genuinely good regional-to-national ethnic-snacks compounder \u2014 clean FCF, improving distribution, authentic brand equity in Bikaneri bhujia \u2014 but at 63\u00d7 P/E and Rs 672 it is priced as a ce",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

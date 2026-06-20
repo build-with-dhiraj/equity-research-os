@@ -3,37 +3,43 @@ note_type: dossier
 ticker: GRWRHITECH
 company: "Garware Hi-Tech Films Ltd"
 sector: "Specialty Polymer Films (Sun Control, PPF, Architectural, Shrink)"
-status: watch
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "~Rs 4,200–4,600 (forward-DCF base at 14-18% revenue CAGR, 18-20% OPM, Ke 13.5%)"
-current_price: 6298.0
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 6720.0
 margin_of_safety_pct: -37.0
-cites_principles:
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[recognize-the-limits-of-moats]]"
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[focus-on-durable-competitive-advantage]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-earnings-matter]]"
-  - "[[subtract-capex-to-calculate-owners-earnings]]"
-  - "[[focus-on-owner-earnings]]"
-kill_criteria:
-  - "US tariffs become structural and permanent, collapsing the 74%-export revenue base without compensating domestic/MENA ramp to fill the gap within 2–3 years."
-  - "Architectural films target of Rs 500 Cr by FY27 is missed by more than 30% — signals that the second-growth-engine thesis is vaporware."
-  - "ROCE deteriorates sustainably below 15% as the TPU capex cycle and backward integration dilute returns (capex-heavy pivot from asset-light specialty to manufacturer)."
-  - "Chinese film manufacturers commoditize the PPF/SCF niche with price aggression — destroying the premium-brand positioning that justifies the 40x P/E."
-  - "Promoter (Garware family, 60.73%) makes a governance move — related-party dealings, pledge emergence, or capital-misallocation into unrelated areas."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
 ---
 
 # Garware Hi-Tech Films Ltd (GRWRHITECH)
@@ -47,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Garware is a genuinely good specialty-films business — debt-free, brand-led, quietly pivoting from exporter to consumer brand — but at Rs 6,298 the market is paying for a perfect execution of an ambitious 5-year plan, leaving no margin of safety for the real and serious risks: prolonged US tariffs, Chinese competition, and the difficulty of turning a B2B manufacturer into a B2C architectural-films brand.
+Garware is a genuinely good specialty-films business — debt-free, brand-led, quietly pivoting from exporter to consumer brand — but at Rs 6,298 the market is paying for a perfect execution of an ambit
+
 
 ## What the business actually does (in plain terms)
 

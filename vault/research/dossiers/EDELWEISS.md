@@ -3,42 +3,49 @@ note_type: dossier
 ticker: EDELWEISS
 company: "Edelweiss Financial Services Ltd"
 sector: "Diversified financial-services holding company (NBFC / ARC / asset management / insurance holdco)"
-status: researching
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: researching
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
+iv_low: 79
+iv_base: 105
+iv_high: 135
 intrinsic_value_estimate: 105
-current_price: 109.93
-margin_of_safety_pct: -4.5
-expected_irr_pct: 9.0
-beats_index_hurdle: false
 buy_below: 78
 sell_target: 135
+current_price: 123.62
+margin_of_safety_pct: -4.5
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-13
+- "ARC recovery cycle turns: "EARC earnings are lumpy and recovery-dependent on stressed-asset resolutions. A slowdown in resolutions or a regulatory tightening of ARC economics (IBC/RBI) compresses the largest profit engine."
+- "Complexity/opacity event: "a multi-entity financial holdco is exactly the structure Munger warns breeds undetected error and fraud. Any accounting restatement, related-party-transaction concern, or subsidiary-level blow-up at this leverage is structurally impairing, not a quarter's miss."
+- "Holdco refinancing stress: "Edelweiss rolls public NCDs at ~10% yields against ~3.2x D/E. A funding-cost spike, a rating downgrade, or a retail-NCD redemption squeeze turns the leverage from a tailwind into a solvency question — the Munger 'leverage cuts both ways' breach point."
+- "Value-unlock catalyst stalls or reverses: "the ~6-vertical breakup (EAAA Alternatives IPO, EARC/ARC monetization, Credit/NBFC, Insurance) slips again on timeline or executes at discount marks. The Sep-2025 follow-up already flagged 'setbacks, extended timelines, MF sold at a discount' — this is the whole bull case, and it is execution- and counterparty-dependent."
+beats_index_hurdle: false
+expected_irr_pct: 9.0
 cites_principles:
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[skin-in-the-game-mortgage-lending]]"
   - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
   - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[avoid-easy-lending-bubbles]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[yield-curve-shape-signals-economic-cycle]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
   - "[[culture-controls-risk]]"
-  - "[[beware-risky-derivatives]]"
-kill_criteria:
-  - "Value-unlock catalyst stalls or reverses: the ~6-vertical breakup (EAAA Alternatives IPO, EARC/ARC monetization, Credit/NBFC, Insurance) slips again on timeline or executes at discount marks. The Sep-2025 follow-up already flagged 'setbacks, extended timelines, MF sold at a discount' — this is the whole bull case, and it is execution- and counterparty-dependent."
-  - "Holdco refinancing stress: Edelweiss rolls public NCDs at ~10% yields against ~3.2x D/E. A funding-cost spike, a rating downgrade, or a retail-NCD redemption squeeze turns the leverage from a tailwind into a solvency question — the Munger 'leverage cuts both ways' breach point."
-  - "ARC recovery cycle turns: EARC earnings are lumpy and recovery-dependent on stressed-asset resolutions. A slowdown in resolutions or a regulatory tightening of ARC economics (IBC/RBI) compresses the largest profit engine."
-  - "Complexity/opacity event: a multi-entity financial holdco is exactly the structure Munger warns breeds undetected error and fraud. Any accounting restatement, related-party-transaction concern, or subsidiary-level blow-up at this leverage is structurally impairing, not a quarter's miss."
-created: 2026-06-13
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[understand-statistics-behind-ratings]]"
+  - "[[greater-due-diligence-required-for-financials]]"
 ---
 
 # Edelweiss Financial Services Ltd (EDELWEISS)
@@ -53,7 +60,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Edelweiss is a sum-of-the-parts holdco-discount unlock: a diversified financial group (ARC, alternatives asset management, NBFC credit, insurance) whose pieces are worth more separated than the consolidated stock implies, and where management is actively monetizing — Nuvama was step one, with ~6 more verticals lined up for IPO/stake-sale. The bull case is **catalyst, not compounding**: a re-rating *if* the breakup executes. But the underlying business earns a sub-cost-of-equity ROE (~9-11%), carries holdco leverage (~3.2x D/E rolled on ~10% public NCDs), and is exactly the high-leverage, high-complexity financial structure Munger flags as the "too-hard / prone to error and fraud" bucket. At ~Rs 110 the stock already trades at/above a conservative intrinsic value, so the margin of safety lives entirely in the event, not the price.
+Edelweiss is a sum-of-the-parts holdco-discount unlock: a diversified financial group (ARC, alternatives asset management, NBFC credit, insurance) whose pieces are worth more separated than the consol
+
 
 ## What the business actually does (in plain terms)
 

@@ -1,0 +1,32 @@
+{
+  "ticker": "GODREJCP",
+  "company": "Godrej Consumer Products Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 294,
+  "iv_base": 308,
+  "iv_high": 411,
+  "margin_of_safety_pct": -70.9,
+  "required_mos_pct": 25,
+  "buy_below": 231,
+  "sell_target": 411,
+  "current_price": 1008.7,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[business-model-matters-in-capital-returns]]"
+  ],
+  "one_line_thesis": "GCPL owns India's dominant household insecticides franchise (Goodknight/HIT, ~48% value share), a strong soaps position (#2 by volume), and the #1 volume position in hair colour \u2014 durable FMCG brands ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

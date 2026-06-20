@@ -1,5 +1,5 @@
 {
-  "company": "Dr Lal PathLabs",
+  "company": "Dr Lal PathLabs Ltd",
   "model": "general",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "generic-rerank",
   "questions": [
     "What makes the moat of a business durable — durable competitive advantage, pricing power, low-cost position?",
@@ -17,27 +18,6 @@
   "azure_calls": 3,
   "degraded": false,
   "principles": [
-    {
-      "claim": "Invest in businesses with enduring competitive advantages that protect high returns on capital from competitors.",
-      "path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
-      "slug": "seek-enduring-moats",
-      "citation": "[[seek-enduring-moats]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-letter-2007]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.0315,
-      "retrieved_by": [
-        0,
-        2
-      ]
-    },
     {
       "claim": "Management quality should be assessed by how well they allocate capital and how fairly they treat shareholders.",
       "path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
@@ -54,30 +34,30 @@
         "owner-earnings",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02973,
+      "rrf_score": 0.02844,
       "retrieved_by": [
         1,
         2
       ]
     },
     {
-      "claim": "Management should be judged by how well they allocate capital and how well they treat their owners.",
-      "path": "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
-      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
-      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+      "claim": "Invest in businesses with enduring competitive advantages that protect high returns on capital from competitors.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+      "slug": "seek-enduring-moats",
+      "citation": "[[seek-enduring-moats]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[berkshire-cnbc-meeting-1994]]",
+      "source_note": "[[berkshire-letter-2007]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "owner-earnings",
-        "management"
+        "moat",
+        "margin-of-safety"
       ],
-      "rrf_score": 0.02886,
+      "rrf_score": 0.0278,
       "retrieved_by": [
-        1,
+        0,
         2
       ]
     },
@@ -97,72 +77,49 @@
         "management",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02753,
+      "rrf_score": 0.02492,
       "retrieved_by": [
         1,
         2
       ]
     },
     {
-      "claim": "Assess a business based on the cash it generates for owners, not just reported earnings.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
-      "slug": "focus-on-owner-earnings-not-accounting-profits",
-      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
-      "mentor": "warren-buffett",
+      "claim": "Sustainable competitive advantages, such as economies of scale, brand, and distribution, create moats that protect businesses from competition and enhance long-term profitability.",
+      "path": "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+      "slug": "advantages-of-scale-and-moats",
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1992]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "owner-earnings"
+        "moat"
       ],
-      "rrf_score": 0.02679,
+      "rrf_score": 0.01667,
       "retrieved_by": [
-        1,
-        2
+        0
       ]
     },
     {
-      "claim": "Owner earnings",
-      "path": "vault/mentors/warren-buffett/atomic/owner-earnings-vs-accounting-earnings.md",
-      "slug": "owner-earnings-vs-accounting-earnings",
-      "citation": "[[owner-earnings-vs-accounting-earnings]]",
+      "claim": "Management should be judged by how well they allocate capital and how well they treat their owners.",
+      "path": "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
+      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[berkshire-letter-2024#^p-1]]",
+      "source_note": "[[berkshire-cnbc-meeting-1994]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "owner-earnings"
-      ],
-      "rrf_score": 0.02654,
-      "retrieved_by": [
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Focus on acquiring high-quality companies with durable competitive advantages (wide moats) and strong returns on equity.",
-      "path": "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md",
-      "slug": "prioritize-quality-and-moats",
-      "citation": "[[prioritize-quality-and-moats]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[warren-buffett-s-investment-strategy-value-investing-explained]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
         "owner-earnings",
-        "margin-of-safety"
+        "management"
       ],
-      "rrf_score": 0.02454,
+      "rrf_score": 0.01667,
       "retrieved_by": [
-        0,
-        2
+        1
       ]
     },
     {
@@ -181,6 +138,50 @@
         "opportunity-cost"
       ],
       "rrf_score": 0.01667,
+      "retrieved_by": [
+        2
+      ]
+    },
+    {
+      "claim": "The best businesses are those that require little or no capital to operate yet can grow large and generate substantial owner earnings.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-capital-efficiency.md",
+      "slug": "focus-on-capital-efficiency",
+      "citation": "[[focus-on-capital-efficiency]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        2
+      ]
+    },
+    {
+      "claim": "Invest in companies that can sustain high returns on capital and reinvest earnings over long periods.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-sustained-high-return-on-capital.md",
+      "slug": "focus-on-sustained-high-return-on-capital",
+      "citation": "[[focus-on-sustained-high-return-on-capital]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[if-you-invested-like-charlie-munger-in-2003-this-would-have-happened]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01613,
       "retrieved_by": [
         2
       ]

@@ -3,55 +3,47 @@ note_type: dossier
 ticker: CDSL
 company: "Central Depository Services (India) Ltd"
 sector: "Market infrastructure / regulated depository duopoly (toll-booth on securities holding)"
-status: researching
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: researching
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 668
+iv_base: 891
+iv_high: 1206
 intrinsic_value_estimate: 891
-current_price: 1267
-margin_of_safety_pct: -29.7
-expected_irr_pct: 4.5
-beats_index_hurdle: false
 buy_below: 668
-sell: 1206
+sell_target: 1206
+current_price: 1362.0
+margin_of_safety_pct: -29.7
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Earnings cyclicality proves structural, not transient: "the FY26 PAT decline (-13.5%) extends into a multi-year de-growth as the FY24-25 demat-account / IPO / retail-trading boom unwinds. ~75% of revenue is geared to retail account activity and new-account additions, NOT to a sticky asset-value base — so a prolonged retail-participation winter (a bear market that stops new demat openings and slows transactions) shrinks the toll, not just its growth rate. Watch incremental demat-account adds AND per-account monetization, not the headline 18-crore account milestone."
+beats_index_hurdle: false
+expected_irr_pct: 4.5
+sell: 1206
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
+  - "[[circle-of-competence-and-simplicity]]"
   - "[[circle-of-competence-and-selection]]"
   - "[[stick-to-circle-of-competence]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[wait-for-opportunity]]"
-  - "[[patience-with-wonderful-businesses-pays]]"
-  - "[[hold-quality-businesses-long-term]]"
-  - "[[focus-on-few-wonderful-businesses]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-pavlovian-association-bias]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-kill_criteria:
-  - "Earnings cyclicality proves structural, not transient: the FY26 PAT decline (-13.5%) extends into a multi-year de-growth as the FY24-25 demat-account / IPO / retail-trading boom unwinds. ~75% of revenue is geared to retail account activity and new-account additions, NOT to a sticky asset-value base — so a prolonged retail-participation winter (a bear market that stops new demat openings and slows transactions) shrinks the toll, not just its growth rate. Watch incremental demat-account adds AND per-account monetization, not the headline 18-crore account milestone."
-  - "NSDL (listed Dec 2025, the larger institutional-custody depository) de-rates the whole depository complex. A second, bigger listed comparable trading at a discount (~47x vs CDSL ~58x) re-anchors the duopoly's multiple downward — the multiple-reversion risk that already dominates the IRR math — and/or competes harder for the value-weighted institutional segment where CDSL is structurally weak (~13% of custody value)."
-  - "SEBI compresses the fee base. Depository charges (annual issuer charges, transaction fees) are SEBI-regulated and reset on a ~5-year cycle; a regulator that has actively suppressed F&O fees could cap depository tariffs next. The same regulator is also the source of the tailwind (T+1, mandatory demat for private/insurance) — so the policy lever cuts both ways and is not forecastable."
-  - "A securities-integrity / cyber / settlement event at the depository layer. For a market-infrastructure institution holding the dematerialized record of the nation's securities, a data-integrity or cyber breach is existential, not a line-item fine — and CDSL has had past cyber incidents (2022 malware detection)."
+  - "[[know-your-circle-of-competence]]"
+  - "[[stay-within-circle-of-competence]]"
+  - "[[invest-in-what-you-understand]]"
+  - "[[know-the-edge-of-your-competency]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Central Depository Services (India) Ltd (CDSL)
@@ -66,7 +58,8 @@ kill_criteria:
 
 ## One-line thesis
 
-CDSL is a genuinely wonderful, in-circle, capital-light regulated-duopoly depository — the dominant venue by *retail demat-account count* (~79-80% share, 18 cr accounts), near-zero debt, ROCE ~31-39%, ROE ~23-30%, FCF-positive every year — and it is materially better-positioned than the #2 exchange BSE because it is a *co-leader*, not a clear runner-up; **but** ~75% of its revenue is geared to cyclical retail account-opening and transaction activity (FY26 PAT actually *fell* −13.5% as the FY24-25 boom normalized), NSDL is now a listed comparable that can de-rate the whole complex, and at Rs 1,267 (~58× a declining trailing PAT, ~13.5× book) the price sits ~42% above base intrinsic value and the expected long-term IRR is ~4-5% — well below the ~10% index hurdle — so this is a **WATCH** (wonderful business, wrong price), revisit nearer **Rs 668**, not a buy and not yet a FOREVER.
+CDSL is a genuinely wonderful, in-circle, capital-light regulated-duopoly depository — the dominant venue by retail demat-account count (~79-80% share, 18 cr accounts), near-zero debt, ROCE ~31-39%, R
+
 
 ## What the business actually does (in plain terms)
 

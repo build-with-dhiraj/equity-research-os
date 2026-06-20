@@ -1,6 +1,6 @@
 {
-  "company": "Aeroflex Industries",
-  "model": "capital-goods",
+  "company": "Aeroflex Industries Ltd",
+  "model": "commodity-cyclical",
   "step": "verdict",
   "filters": [
     "moat",
@@ -8,14 +8,124 @@
     "opportunity-cost"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
-    "What qualifies a business like a capital-goods / industrial business to be held forever, and what would justify selling it?",
+    "What qualifies a business like a commodity / cyclical business to be held forever, and what would justify selling it?",
     "Why concentrate in a handful of wonderful businesses and act rarely instead of building a long buy-list?"
   ],
   "azure_calls": 0,
   "degraded": false,
   "principles": [
+    {
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03333,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
+      "slug": "avoid-commoditized-businesses",
+      "citation": "[[avoid-commoditized-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
+      "slug": "moats-matter-in-commodity-industries",
+      "citation": "[[moats-matter-in-commodity-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1982]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03175,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
+      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
+      "slug": "low-cost-producer-as-strong-moat",
+      "citation": "[[low-cost-producer-as-strong-moat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03132,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
+      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+      "slug": "underappreciated-moats-in-commodity-businesses",
+      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.03101,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
     {
       "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
       "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
@@ -33,52 +143,30 @@
         "opportunity-cost",
         "margin-of-safety"
       ],
-      "rrf_score": 0.03252,
+      "rrf_score": 0.03054,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
-      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
-      "slug": "superior-management-matters-more-in-complex-businesses",
-      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
-      "applies_to_model": [
-        "capital-goods",
-        "utility-psu",
-        "general"
-      ],
-      "applies_to_filter": [
-        "management",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.03205,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
-      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
-      "slug": "competitive-advantages-increase-value-over-time",
-      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
       "applies_to_model": [
-        "capital-goods",
+        "bank",
+        "commodity-cyclical",
         "general"
       ],
       "applies_to_filter": [
-        "moat",
-        "owner-earnings"
+        "margin-of-safety",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.032,
+      "rrf_score": 0.02964,
       "retrieved_by": [
         0,
         1
@@ -100,95 +188,10 @@
         "moat",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02878,
+      "rrf_score": 0.02797,
       "retrieved_by": [
         0,
         1
-      ]
-    },
-    {
-      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
-      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
-      "slug": "technology-can-destroy-commodity-businesses",
-      "citation": "[[technology-can-destroy-commodity-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
-      "applies_to_model": [
-        "commodity-cyclical"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.02661,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Do not dilute a wonderful business by acquiring or expanding into mediocre businesses where you lack a competitive advantage.",
-      "path": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
-      "slug": "avoid-diluting-superior-businesses-with-mediocre-acquisitions",
-      "citation": "[[avoid-diluting-superior-businesses-with-mediocre-acquisitions]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[warren-buffett-are-coca-cola-and-gillette-inevitab-WDqGX6SorI0]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.01667,
-      "retrieved_by": [
-        1
-      ]
-    },
-    {
-      "claim": "Owning a small number of wonderful, well-protected businesses is safer and more profitable than diversifying across many average companies.",
-      "path": "vault/mentors/charlie-munger/atomic/focus-on-few-wonderful-businesses.md",
-      "slug": "focus-on-few-wonderful-businesses",
-      "citation": "[[focus-on-few-wonderful-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.01639,
-      "retrieved_by": [
-        1
-      ]
-    },
-    {
-      "claim": "The preferred holding period for a high-quality business with a durable competitive advantage is forever.",
-      "path": "vault/mentors/charlie-munger/atomic/hold-quality-businesses-long-term.md",
-      "slug": "hold-quality-businesses-long-term",
-      "citation": "[[hold-quality-businesses-long-term]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.01587,
-      "retrieved_by": [
-        0
       ]
     }
   ]

@@ -1,0 +1,32 @@
+{
+  "ticker": "SWIGGY",
+  "company": "Swiggy Ltd (portfolio mapped as Billionbrains Garage Ventures Ltd \u2014 NSE ticker SWIGGY)",
+  "brain_model": "platform",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 124,
+  "iv_base": 165,
+  "iv_high": 223,
+  "margin_of_safety_pct": -54.7,
+  "required_mos_pct": 40,
+  "buy_below": 99,
+  "sell_target": 223,
+  "current_price": 253.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[owner-oriented-analysis]]",
+    "[[prioritize-quality-and-moats]]",
+    "[[adapt-business-models-to-market-changes]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[intrinsic-value-over-formulas]]"
+  ],
+  "one_line_thesis": "Swiggy is a dual-engine platform \u2014 food delivery finally printing segment profit and record GOV growth, Instamart burning Rs 3,000cr+ a year to fight Blinkit \u2014 but consolidated owner earnings are stil",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

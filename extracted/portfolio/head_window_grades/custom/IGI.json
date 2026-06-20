@@ -1,0 +1,32 @@
+{
+  "ticker": "IGI",
+  "company": "International Gemological Institute (India) Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 4,
+  "verdict": "WATCH",
+  "iv_low": 362,
+  "iv_base": 482,
+  "iv_high": 652,
+  "margin_of_safety_pct": 22.8,
+  "required_mos_pct": 15,
+  "buy_below": 410,
+  "sell_target": 652,
+  "current_price": 373.0,
+  "clears_bar": true,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]"
+  ],
+  "one_line_thesis": "IGI is one of two globally-trusted diamond and jewellery certification authorities \u2014 a trust-intermediary where the brand is the asset, competitors cannot manufacture credibility, and the pipeline sti",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

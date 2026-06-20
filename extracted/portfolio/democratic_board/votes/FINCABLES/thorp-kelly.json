@@ -1,0 +1,49 @@
+{
+  "director": "thorp-kelly",
+  "display": "Thorp Kelly",
+  "layer": "canon",
+  "ticker": "FINCABLES",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/thorp-kelly/atomic/kelly-fraction-calculation.md",
+  "claim_excerpt": "To maximize long-term capital growth, bet a fraction of capital equal to edge divided by odds, i.e., f* = (bp - q)/b for a bet with probability p of winning b units and probability q of losing 1 unit.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/thorp-kelly/atomic/kelly-fraction-calculation.md",
+      "claim": "To maximize long-term capital growth, bet a fraction of capital equal to edge divided by odds, i.e., f* = (bp - q)/b for a bet with probability p of winning b units and probability q of losing 1 unit.",
+      "slug": "kelly-fraction-calculation"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/thorp-kelly/atomic/fractional-kelly-for-risk-tolerance.md",
+      "claim": "Apply a fractional Kelly strategy (f = c * f*, 0 < c < 1) to reduce drawdowns and align with investor risk tolerance, especially when full Kelly is too aggressive.",
+      "slug": "fractional-kelly-for-risk-tolerance"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/thorp-kelly/atomic/opportunity-costs-in-position-sizing.md",
+      "claim": "Adjust the Kelly fraction for each position based on the number and quality of independent opportunities in the portfolio, as the optimal allocation per position decreases with more attractive alternatives.",
+      "slug": "opportunity-costs-in-position-sizing"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/thorp-kelly/atomic/joint-bet-correlation-adjustment.md",
+      "claim": "When allocating across multiple correlated opportunities, adjust individual Kelly fractions downward to account for positive covariance, using the joint distribution to solve for optimal allocations.",
+      "slug": "joint-bet-correlation-adjustment"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/thorp-kelly/atomic/prescriptive-vs-normative-utility.md",
+      "claim": "Select portfolio allocations based on prescriptive objectives (e.g., maximizing long-term growth rate) rather than normative utility functions, and use the compound growth efficient frontier to visualize tradeoffs between growth and risk.",
+      "slug": "prescriptive-vs-normative-utility"
+    }
+  ],
+  "runoff_options": null
+}

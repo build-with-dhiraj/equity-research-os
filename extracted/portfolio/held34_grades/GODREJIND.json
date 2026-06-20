@@ -1,0 +1,46 @@
+{
+  "ticker": "GODREJIND",
+  "company": "Godrej Industries Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 1,
+  "verdict": "AVOID",
+  "iv_low": 589,
+  "iv_base": 786,
+  "iv_high": 1061,
+  "margin_of_safety_pct": -42.8,
+  "required_mos_pct": 55,
+  "buy_below": 354,
+  "sell_target": 1061,
+  "current_price": 1122.3,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[stay-within-circle-of-competence]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[invest-in-what-you-understand]]",
+    "[[stick-to-your-circle-of-competence]]",
+    "[[know-your-circle-of-competence]]",
+    "[[stick-to-circle-of-competence]]",
+    "[[avoid-investing-in-complex-or-unclear-assets]]",
+    "[[circle-of-competence-and-selection]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]"
+  ],
+  "one_line_thesis": "Godrej Industries Ltd \u2014 held position under v2 review: AVOID at conv 1/5; live ~\u20b91122, base IV ~\u20b9786, MoS -42.8% vs required 55%. Returns ~7.0% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "fail",
+    "filter_3_owner_earnings": "fail",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 6.97,
+    "roe_pct": 10.83,
+    "fcf_positive_years": 0,
+    "pe": 30.480719,
+    "sector": "Industrials"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "SAGILITY",
+  "company": "Sagility India Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 25,
+  "iv_base": 43,
+  "iv_high": 62,
+  "margin_of_safety_pct": 7.0,
+  "required_mos_pct": 40,
+  "buy_below": 26,
+  "sell_target": 62,
+  "current_price": 39.38,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]",
+    "[[capital-allocation-matters]]",
+    "[[reinvestment-runway-as-the-sixth-allocation-axis]]",
+    "[[reinvestment-rate-is-a-capital-allocation-judgment]]",
+    "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]",
+    "[[capital-allocation-requires-patience-and-value-discipline]]",
+    "[[seek-companies-with-strong-capital-return]]",
+    "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]"
+  ],
+  "one_line_thesis": "Sagility is an asset-light, cash-generative (owner-earnings-vs-accounting-earnings: 4-yr FCF/PAT ~1.96\u00d7) healthcare-BPM outsourcer riding a real US-payer cost-containment tailwind, now ~31% off its hi",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CAUTION"
+}

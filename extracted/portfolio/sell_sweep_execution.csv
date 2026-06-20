@@ -1,0 +1,63 @@
+ticker,name,action,sell_pct,units,units_to_sell,market_value_inr,inr_freed,avg_cost,live_price,pnl_if_sold,pl_pct,regret_tier,verdict,mos_pct,conv,broker,regret_reason
+TITAGARH,Titagarh Rail Systems Ltd,SELL,100,76,76,70106.2,70106.2,771.26,922.45,11490.44,19.6,B_optional,AVOID,-63.9,2,Indmoney,Profit +20% but AVOID — regret zone
+KFINTECH,KFin Technologies Ltd,SELL,100,50,50,45767.5,45767.5,902.5,915.35,642.5,1.4,C_defer,AVOID,-32.3,3,Indmoney,WC +19% to FV (defer threshold 15%)
+TRENT,Trent Ltd,SELL,100,12,12,38469.6,38469.6,3180.31,3205.8,305.88,0.8,C_defer,WATCH,-64.1,4,Indmoney,Conv 4 franchise — quality floor
+MSTC,MSTC Ltd,TRIM,50,101,50,68659.79999999999,34329.9,568.61,679.8,5559.5,19.6,C_defer,WATCH,-46.2,3,Indmoney,Trim deferred — no liquidity urgency
+RAILTEL,Railtel Corporation of India Ltd,SELL,100,100,100,31940.0,31940.0,264.0,319.4,5540.0,21.0,B_optional,AVOID,-32.7,2,Indmoney,Profit +21% but AVOID — regret zone
+SWIGGY,Billionbrains Garage Ventures Ltd,SELL,100,100,100,25405.0,25405.0,211.18,254.05,4287.0,20.3,B_optional,AVOID,-35.1,2,Indmoney,Profit +20% but AVOID — regret zone
+RVNL,Rail Vikas Nigam Ltd,SELL,100,101,101,24642.99,24642.99,300.85,243.99,-5742.86,-18.9,A_core,AVOID,-74.6,2,Indmoney,"Structural AVOID (conv=2, pl=-19%)"
+ANGELONE,Angel One Ltd,SELL,100,50,50,17685.0,17685.0,226.05,353.7,6382.5,56.5,A_core,AVOID,-62.9,2,Indmoney,WC target achieved — exit per process
+STLTECH,Sterlite Technologies Ltd,SELL,100,26,26,17013.1,17013.1,109.89,654.35,14155.96,495.5,A_core,AVOID,-54.2,1,Indmoney,"Structural AVOID (conv=1, pl=+496%)"
+TATACOMM,Tata Communications Ltd,TRIM,50,17,8,33809.6,16904.8,1380.0,1988.8,4870.4,44.1,C_defer,WATCH,-35.5,2,Indmoney,Trim deferred — no liquidity urgency
+RELIANCE,Reliance Industries Ltd,TRIM,50,25,12,32737.5,16368.75,1339.6,1309.5,-361.2,-2.2,C_defer,WATCH,-30.1,2,Indmoney,Trim deferred — no liquidity urgency
+ZOMATO,Eternal Ltd,SELL,100,44,44,11629.2,11629.2,270.13,264.3,-256.52,-2.2,B_optional,AVOID,-28.5,2,Indmoney,AVOID — optional liquidity
+AWL,AWL Agri Business Ltd,SELL,100,50,50,9215.5,9215.5,235.5,184.31,-2559.5,-21.7,A_core,AVOID,-28.4,1,Indmoney,"Structural AVOID (conv=1, pl=-22%)"
+RATEGAIN,Rategain Travel Technologies Ltd,SELL,100,10,10,8677.0,8677.0,457.8,867.7,4099.0,89.5,B_optional,AVOID,-52.7,2,Indmoney,Profit +90% but AVOID — regret zone
+GILLETTE,Gillette India Ltd,SELL,100,1,1,7828.5,7828.5,7780.5,7828.5,48.0,0.6,B_optional,AVOID,-50.9,4,Indmoney,AVOID — optional liquidity
+LAURUSLABS,Laurus Labs Ltd,SELL,100,4,4,5651.6,5651.6,772.83,1412.9,2560.28,82.8,B_optional,AVOID,-42.3,3,Indmoney,Profit +83% but AVOID — regret zone
+LEMONTREE,Lemon Tree Hotels Ltd,SELL,100,48,48,5425.92,5425.92,159.35,113.04,-2222.88,-29.1,A_core,AVOID,-15.3,2,Indmoney,"Structural AVOID (conv=2, pl=-29%)"
+KNRCON,KNR Constructions Ltd,SELL,100,37,37,5211.82,5211.82,194.77,140.86,-1994.67,-27.7,A_core,AVOID,-30.4,1,Indmoney,"Structural AVOID (conv=1, pl=-28%)"
+ASHOKLEY,Ashok Leyland Ltd,SELL,100,30,30,4699.8,4699.8,122.36,156.66,1029.0,28.0,C_defer,AVOID,-30.4,1,Indmoney,Micro winner +28%
+TITAN,Titan Company Ltd,SELL,100,1,1,4419.9,4419.9,3700.0,4419.9,719.9,19.5,C_defer,AVOID,-57.7,4,Indmoney,Micro winner +20%
+BEL,Bharat Electronics Ltd,SELL,100,10,10,4269.0,4269.0,413.73,426.9,131.7,3.2,A_core_defer,AVOID,-45.0,3,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+UFLEX,Uflex Ltd,SELL,100,10,10,4259.0,4259.0,611.95,425.9,-1860.5,-30.4,A_core,AVOID,-35.2,2,Indmoney,Micro noise — marginal units
+APOLLOHOSP,Apollo Hospitals Enterprise Ltd,TRIM,50,1,1,8489.5,4244.75,7000.0,8489.5,1489.5,21.3,C_defer,WATCH,-39.5,2,Indmoney,Trim deferred — no liquidity urgency
+PAISALO,Paisalo Digital Ltd,TRIM,50,130,65,7645.3,3822.65,52.82,58.81,389.35,11.3,C_defer,WATCH,-30.3,2,Indmoney,Trim deferred — no liquidity urgency
+ITC,ITC Ltd,SELL,100,13,13,3802.5,3802.5,416.64,292.5,-1613.82,-29.8,C_defer,AVOID,-0.9,3,Indmoney,WC +20% to FV (defer threshold 15%)
+PETRONET,Petronet LNG Ltd,SELL,100,12,12,3464.4,3464.4,295.91,288.7,-86.52,-2.4,A_core,AVOID,-29.7,2,Indmoney,Micro noise — marginal units
+TEXRAIL,Texmaco Rail & Engineering Ltd,SELL,100,30,30,3278.7,3278.7,145.97,109.29,-1100.4,-25.1,A_core,AVOID,-30.5,1,Indmoney,Micro noise — marginal units
+LALPATHLAB,Dr Lal Pathlabs Ltd,SELL,100,2,2,3271.6,3271.6,1449.55,1635.8,372.5,12.8,A_core_defer,AVOID,-17.5,3,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+SUNTECK,Sunteck Realty Ltd,SELL,100,10,10,3261.0,3261.0,382.85,326.1,-567.5,-14.8,A_core,AVOID,-30.7,1,Indmoney,Micro noise — marginal units
+M&M,Mahindra & Mahindra Ltd,SELL,100,1,1,3074.8,3074.8,3146.7,3074.8,-71.9,-2.3,A_core,AVOID,-29.9,1,Indmoney,Micro noise — marginal units
+PARASDEF,Paras Defence and Space Technologies Ltd,SELL,100,2,2,2824.8,2824.8,822.0,1412.4,1180.8,71.8,C_defer,WATCH,-9999.0,2,Indmoney,Micro winner +72%
+ZYDUSLIFE,Zydus Lifesciences Ltd,SELL,100,2,2,2141.6,2141.6,948.6,1070.8,244.4,12.9,A_core_defer,AVOID,-8.1,3,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+COROMANDEL,Coromandel International Ltd,SELL,100,1,1,2015.2,2015.2,2250.7,2015.2,-235.5,-10.5,A_core,AVOID,-34.9,2,Indmoney,Micro noise — marginal units
+NFL,National Fertilizer Ltd,SELL,100,25,25,1946.5,1946.5,98.95,77.86,-527.25,-21.3,A_core,AVOID,-34.5,2,Indmoney,Micro noise — marginal units
+KIRLOSBROS,Kirloskar Brothers Ltd,SELL,100,1,1,1933.6,1933.6,2323.6,1933.6,-390.0,-16.8,A_core,AVOID,-45.5,2,Indmoney,Micro noise — marginal units
+WELSPUNLIV,Welspun Living Ltd,SELL,100,10,10,1622.3,1622.3,142.76,162.23,194.7,13.6,A_core_defer,AVOID,-35.9,2,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+ASTRAL,Astral Ltd,SELL,100,1,1,1542.1,1542.1,1534.0,1542.1,8.1,0.5,A_core_defer,WATCH,-72.1,3,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+NHPC,NHPC Ltd,SELL,100,20,20,1516.4,1516.4,81.39,75.82,-111.4,-6.8,A_core,AVOID,-30.1,1,Indmoney,Micro noise — marginal units
+PRESTIGE,Prestige Estates Projects Ltd,SELL,100,1,1,1497.3,1497.3,1645.0,1497.3,-147.7,-9.0,A_core,AVOID,-45.4,1,Indmoney,Micro noise — marginal units
+DLF,DLF Ltd,SELL,100,2,2,1249.0,1249.0,782.5,624.5,-316.0,-20.2,A_core,AVOID,-44.8,1,Indmoney,Micro noise — marginal units
+VMM,Vishal Mega Mart Ltd,SELL,100,10,10,1186.6,1186.6,124.93,118.66,-62.7,-5.0,A_core,AVOID,-45.2,2,Indmoney,Micro noise — marginal units
+KPRMILL,K P R Mill Ltd,SELL,100,1,1,1159.75,1159.75,1181.2,1159.75,-21.45,-1.8,A_core,AVOID,-36.1,2,Indmoney,Micro noise — marginal units
+MSUMI,Motherson Sumi Wiring India Ltd,SELL,100,30,30,1140.9,1140.9,39.73,38.03,-51.0,-4.3,A_core,AVOID,-44.8,3,Indmoney,Micro noise — marginal units
+GODREJIND,Godrej Industries Ltd,SELL,100,1,1,1112.4,1112.4,1251.0,1112.4,-138.6,-11.1,A_core,AVOID,-29.3,1,Indmoney,Micro noise — marginal units
+METROPOLIS,Metropolis Healthcare Ltd,TRIM,50,4,2,2211.0,1105.5,422.5,552.75,260.5,30.8,C_defer,WATCH,-43.6,3,Indmoney,Micro winner +31%
+BRIGADE,Brigade Enterprises Ltd,SELL,100,2,2,1090.9,1090.9,735.71,545.45,-380.52,-25.9,A_core,AVOID,-30.3,1,Indmoney,Micro noise — marginal units
+KEC,KEC International Ltd,SELL,100,2,2,1082.9,1082.9,909.45,541.45,-736.0,-40.5,A_core,AVOID,-31.3,1,Indmoney,Micro noise — marginal units
+SOMANYCERA,Somany Ceramics Ltd,SELL,100,2,2,1032.8,1032.8,556.75,516.4,-80.7,-7.2,A_core,AVOID,-35.1,2,Indmoney,Micro noise — marginal units
+MARICO,Marico Ltd,SELL,100,1,1,817.05,817.05,728.85,817.05,88.2,12.1,A_core_defer,AVOID,-11.9,3,Indmoney,CIO Core defer — quality micro winner (board Step 2)
+POLYMED,Poly Medicure Ltd,TRIM,50,1,1,1563.3,781.65,2063.1,1563.3,-499.8,-24.2,A_core,WATCH,-31.8,2,Indmoney,Micro noise — marginal units
+GAIL,GAIL (India) Ltd,SELL,100,4,4,695.6,695.6,185.44,173.9,-46.16,-6.2,A_core,AVOID,-29.8,1,Indmoney,Micro noise — marginal units
+VIJAYA,Vijaya Diagnostic Centre Ltd,TRIM,50,1,1,1364.2,682.1,930.05,1364.2,434.15,46.7,C_defer,WATCH,-42.8,3,Indmoney,Micro winner +47%
+PRAJIND,Praj Industries Ltd,SELL,100,2,2,681.0,681.0,478.5,340.5,-276.0,-28.8,A_core,AVOID,-61.0,2,Indmoney,Micro noise — marginal units
+BIKAJI,Bikaji Foods International Ltd,SELL,100,1,1,660.2,660.2,710.0,660.2,-49.8,-7.0,A_core,AVOID,-25.8,3,Indmoney,Micro noise — marginal units
+MARKSANS,Marksans Pharma Ltd,TRIM,50,5,2,1298.35,649.17,238.0,259.67,43.34,9.1,A_core,WATCH,-43.0,3,Indmoney,Micro noise — marginal units
+UJJIVANSFB,Ujjivan Small Finance Bank Ltd,TRIM,50,21,10,1202.67,601.34,49.1,57.27,81.7,16.6,C_defer,WATCH,-40.6,2,Indmoney,Micro winner +17%
+HAVELLS,Havells India Ltd,TRIM,50,1,1,1176.3,588.15,1574.6,1176.3,-398.3,-25.3,A_core,WATCH,-49.0,2,Indmoney,WC target achieved — exit per process
+FINCABLES,Finolex Cables Ltd,TRIM,50,1,1,1164.3,582.15,912.9,1164.3,251.4,27.5,C_defer,WATCH,-30.9,2,Indmoney,Micro winner +28%
+JKIL,J Kumar Infraprojects Ltd,TRIM,50,2,1,1000.4,500.2,730.15,500.2,-229.95,-31.5,A_core,WATCH,-31.4,2,Indmoney,Micro noise — marginal units
+SUNDRMFAST,Sundram Fasteners Ltd,TRIM,50,1,1,878.55,439.27,966.7,878.55,-88.15,-9.1,A_core,WATCH,-33.1,3,Indmoney,Micro noise — marginal units
+VEDL,Vedanta Aluminium Metal Ltd,SELL,100,1,1,300.8,300.8,31.57,300.8,269.23,852.8,C_defer,AVOID,-35.2,2,Indmoney,Micro winner +853%
+NORTHARC,Northern Arc Capital Ltd,SELL,100,1,1,295.05,295.05,292.35,295.05,2.7,0.9,A_core_defer,AVOID,0.7,2,Indmoney,CIO Core defer — quality micro winner (board Step 2)

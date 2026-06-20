@@ -3,49 +3,43 @@ note_type: dossier
 ticker: CIPLA
 company: "Cipla Ltd"
 sector: "Pharmaceuticals — Indian generics, respiratory specialty, global markets"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1050.0
-current_price: 1346.0
+iv_low: 788
+iv_base: 1050
+iv_high: 1418
+intrinsic_value_estimate: 1050
+buy_below: 630
+sell_target: 1418
+current_price: 1354.8
 margin_of_safety_pct: -28.3
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-earnings-are-key-metric]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-shapes-capital-allocation-r3]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[intrinsic-value-must-account-for-future-competitive-pressures]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[avoid-false-precision]]"
-  - "[[avoid-false-precision-and-formulaic-thinking]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[focus-on-capital-efficiency]]"
-kill_criteria:
-  - "FDA import alert or Warning Letter on a major Cipla manufacturing facility that shuts off US market access — this is the single fastest moat-impairment path."
-  - "Structural, multi-year per-unit price erosion in North America without a complex-generic pipeline offsetting it — the US generics treadmill devouring returns permanently."
-  - "Promoter (Hamied family) stake declining below 20%, signalling a loss of founder conviction or a pending control change."
-  - "R&D spend failing to convert to approved complex/specialty products for 3+ consecutive years — the innovation premium evaporates and Cipla becomes a commodity generics business."
-  - "Sustained OCF/PAT collapse below 0.75x for 2+ consecutive years (not explained by capex cycle) — signals earnings quality deterioration."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-18
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[moat-pricing-power-and-inflation-protection]]"
+  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[promoter-share-pledge-tracing]]"
+  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
 ---
 
 # Cipla Ltd (CIPLA)
@@ -59,7 +53,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Cipla is India's third-largest pharmaceutical company with a genuine regulatory moat in respiratory generics and a 90-year brand heritage — but it is a commodity-tinged business in a competitive generics market, currently priced for the peak earnings of its Revlimid windfall rather than its durable normalised earnings power, making it a WATCH at current levels.
+Cipla is India's third-largest pharmaceutical company with a genuine regulatory moat in respiratory generics and a 90-year brand heritage — but it is a commodity-tinged business in a competitive gener
+
 
 ## What the business actually does (in plain terms)
 

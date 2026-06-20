@@ -1,28 +1,51 @@
 ---
 ticker: SUPREMEIND
-company: Supreme Industries Ltd
+company: "Supreme Industries Ltd"
 nse_symbol: SUPREMEIND.NS
-sector: Building Materials / Plastics (PVC-CPVC piping, packaging, industrial & consumer products)
+sector: "Building Materials / Plastics (PVC-CPVC piping, packaging, industrial & consumer products)"
+brain_model: general
 model: general
+machinery: v2
+graded: 2026-06-19
 verdict: WATCH
-conviction_v2: 3
+verdict_v2: WATCH
+conviction_level: 3
+understanding: in
 iv_low: 2150
 iv_base: 2550
 iv_high: 3250
+intrinsic_value_estimate: 2550
 buy_below: 1912
-sell: 3250
-live_price: 3566.70
-mos_pct: -39.9
+sell_target: 3250
+current_price: 3499.6
+margin_of_safety_pct: -39.9
 required_mos_pct: 25
 clears_bar: false
 beats_index: false
-irr_pct: -1.8
+conviction_v2: 3
 data_quality: OK
-graded: 2026-06-16
-machinery: v2
+irr_pct: -1.8
+live_price: 3566.70
+mos_pct: -39.9
+sell: 3250
+cites_principles:
+  - "[[stay-within-circle-of-competence]]"
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[invest-in-what-you-understand]]"
+  - "[[circle-of-competence-and-selection]]"
+  - "[[stick-to-circle-of-competence]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
 ---
 
 # Supreme Industries Ltd (SUPREMEIND)
+## One-line thesis
+
+Supreme Industries Ltd — v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.
+
 
 ## One-line
 India's largest plastics-processing company — dominant in PVC/CPVC piping & fittings — a genuinely high-quality, near-debt-free, owner-run compounder, but trading ~40% above a conservative fair value with negative near-term IRR. **WATCH, not BUY.**

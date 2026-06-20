@@ -3,52 +3,48 @@ note_type: dossier
 ticker: HCLTECH
 company: "HCL Technologies Ltd"
 sector: "IT Services, Engineering R&D, Enterprise Software (model: platform)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+forensic_verdict: CLEAN
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 1100
+iv_base: 1312
+iv_high: 1750
+intrinsic_value_estimate: 1312
 intrinsic_value_low: 1100
-intrinsic_value_base: 1400
 intrinsic_value_high: 1750
-current_price: 1167.60
+buy_below: 788
+sell_target: 1750
+current_price: 1117.9
 margin_of_safety_pct: -16.7
-forensic_verdict: CLEAN
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[invest-only-when-value-is-obvious]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[be-cautious-when-uncertainty-is-high]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[focus-on-intrinsic-business-value]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
-  - "[[thoughtful-analysis-trumps-automated-calculators]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[insider-trading-pattern-detection]]"
-kill_criteria:
-  - "AI-native delivery models (agentic coding, autonomous infra ops) structurally commoditise the labour-arbitrage margin that funds HCLTech's EBIT — watch EBIT margin trend below 15% for two consecutive years."
-  - "HCLSoftware ARR enters sustained multi-year decline (>5% CC decline for 2+ years) — the software segment is the only true recurring-revenue IP moat; its loss turns HCLTECH into a pure services commodity."
-  - "Nadar family pledge remains zero now; any material pledge (>10% of promoter holding) signals promoter-level financial stress and changes the governance read."
-  - "Client concentration: top-5 clients > 30% of revenue AND one defects or insources — the switching-cost moat is thinner than it appears if a single hyper-scaler relationship dominates."
-  - "Revenue growth in CC terms falls below 0% for two consecutive years — a stagnating revenue base in IT services signals share loss, not cycle, and accelerates AI substitution risk."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-18
+- "Client concentration: "top-5 clients > 30% of revenue AND one defects or insources — the switching-cost moat is thinner than it appears if a single hyper-scaler relationship dominates."
+intrinsic_value_base: 1400
+cites_principles:
+  - "[[capital-allocation-matters]]"
+  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[systematic-capital-allocation]]"
+  - "[[beware-excessive-stock-compensation-dilution]]"
+  - "[[value-of-owner-aligned-capital-allocation]]"
+  - "[[avoid-low-or-declining-return-on-equity]]"
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[focus-on-long-term-business-value]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # HCL Technologies Ltd (HCLTECH)
@@ -63,7 +59,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-HCLTech is India's third-largest IT services company with a genuinely differentiated Engineering & R&D services arm and a software segment providing partial recurring-revenue ballast — but the core labour-arbitrage business faces structural disruption from AI, the valuation at Rs 1,168 prices in the optimistic scenario, and the moat is narrower and more contested than it appears from the ROIC headline.
+HCLTech is India's third-largest IT services company with a genuinely differentiated Engineering & R&D services arm and a software segment providing partial recurring-revenue ballast — but the core la
+
 
 ## What the business actually does (in plain terms)
 

@@ -1,5 +1,5 @@
 {
-  "company": "Star Health & Allied Insurance",
+  "company": "Star Health & Allied Insurance Company Ltd",
   "model": "insurance",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of an insurance business durable — float economics, underwriting discipline, pricing rationality?",
@@ -56,7 +57,7 @@
         "owner-earnings",
         "moat"
       ],
-      "rrf_score": 0.04744,
+      "rrf_score": 0.04674,
       "retrieved_by": [
         0,
         1,
@@ -78,7 +79,7 @@
         "owner-earnings",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04622,
+      "rrf_score": 0.04646,
       "retrieved_by": [
         0,
         1,
@@ -100,7 +101,7 @@
         "margin-of-safety",
         "management"
       ],
-      "rrf_score": 0.0461,
+      "rrf_score": 0.0459,
       "retrieved_by": [
         0,
         1,
@@ -123,7 +124,7 @@
         "owner-earnings",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04599,
+      "rrf_score": 0.04562,
       "retrieved_by": [
         0,
         1,
@@ -153,28 +154,6 @@
       ]
     },
     {
-      "claim": "Effectively managing and investing insurance float can be a significant driver of long-term returns.",
-      "path": "vault/mentors/warren-buffett/atomic/insurance-float-as-an-investment-advantage.md",
-      "slug": "insurance-float-as-an-investment-advantage",
-      "citation": "[[insurance-float-as-an-investment-advantage]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-cnbc-meeting-1996]]",
-      "applies_to_model": [
-        "insurance"
-      ],
-      "applies_to_filter": [
-        "owner-earnings",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.04515,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
       "claim": "Prioritize profitability and underwriting discipline over growth or premium volume in insurance and similar businesses.",
       "path": "vault/mentors/warren-buffett/atomic/focus-on-underwriting-profit-not-growth.md",
       "slug": "focus-on-underwriting-profit-not-growth",
@@ -189,7 +168,29 @@
         "owner-earnings",
         "margin-of-safety"
       ],
-      "rrf_score": 0.04511,
+      "rrf_score": 0.04509,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Effectively managing and investing insurance float can be a significant driver of long-term returns.",
+      "path": "vault/mentors/warren-buffett/atomic/insurance-float-as-an-investment-advantage.md",
+      "slug": "insurance-float-as-an-investment-advantage",
+      "citation": "[[insurance-float-as-an-investment-advantage]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-1996]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04496,
       "retrieved_by": [
         0,
         1,

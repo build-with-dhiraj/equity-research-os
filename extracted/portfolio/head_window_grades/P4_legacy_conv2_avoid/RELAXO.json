@@ -1,0 +1,32 @@
+{
+  "ticker": "RELAXO",
+  "company": "Relaxo Footwears Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 188,
+  "iv_base": 250,
+  "iv_high": 338,
+  "margin_of_safety_pct": -37.1,
+  "required_mos_pct": 40,
+  "buy_below": 150,
+  "sell_target": 338,
+  "current_price": 356.95,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[business-model-matters-in-capital-returns]]"
+  ],
+  "one_line_thesis": "udaychandak's \"Bamboo Theory\" pitch is that Relaxo is in \"Year 4\" \u2014 roots growing invisibly underground while the market sees death \u2014 and that a voluntary channel cleanup (cutting channel-stuffing to ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

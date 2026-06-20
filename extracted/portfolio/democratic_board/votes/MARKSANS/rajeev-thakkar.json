@@ -1,0 +1,49 @@
+{
+  "director": "rajeev-thakkar",
+  "display": "Rajeev Thakkar",
+  "layer": "perspective",
+  "ticker": "MARKSANS",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/rajeev-thakkar/atomic/risk-awareness-in-investing.md",
+  "claim_excerpt": "Investors should recognize and account for inherent market risks before making investment decisions.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/rajeev-thakkar/atomic/risk-awareness-in-investing.md",
+      "claim": "Investors should recognize and account for inherent market risks before making investment decisions.",
+      "slug": "risk-awareness-in-investing"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/rajeev-thakkar/atomic/thoughtful-instrument-selection.md",
+      "claim": "Select investment instruments carefully, favoring those with regulatory oversight and short maturities to minimize risk.",
+      "slug": "thoughtful-instrument-selection"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/rajeev-thakkar/atomic/capital-preservation-first.md",
+      "claim": "Capital preservation should be the primary objective when managing short-term funds.",
+      "slug": "capital-preservation-first"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/rajeev-thakkar/atomic/fund-structure-selection-driven-by-tax-and-cost-efficiency.md",
+      "claim": "When evaluating fund structures, investors should prioritize minimizing tax drag (especially on churn and dividends) and total expense ratios, as these materially affect long-term compounding.",
+      "slug": "fund-structure-selection-driven-by-tax-and-cost-efficiency"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/rajeev-thakkar/atomic/prioritize-liquidity-over-yield.md",
+      "claim": "For short-term surplus, prioritize liquidity and capital preservation over chasing higher yields.",
+      "slug": "prioritize-liquidity-over-yield"
+    }
+  ],
+  "runoff_options": null
+}

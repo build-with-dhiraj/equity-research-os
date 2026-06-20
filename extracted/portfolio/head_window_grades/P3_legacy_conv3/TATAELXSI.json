@@ -1,0 +1,32 @@
+{
+  "ticker": "TATAELXSI",
+  "company": "Tata Elxsi Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 2260,
+  "iv_base": 2876,
+  "iv_high": 3493,
+  "margin_of_safety_pct": -41.4,
+  "required_mos_pct": 25,
+  "buy_below": 2157,
+  "sell_target": 3493,
+  "current_price": 3990.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[invest-only-when-value-is-obvious]]"
+  ],
+  "one_line_thesis": "Tata Elxsi is an elite-quality, near-debt-free Tata-pedigree design-and-engineering-services franchise (ROCE historically 30-40%, asset-light, clean owner-earnings) that Sajal Kapoor pitches as a self",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

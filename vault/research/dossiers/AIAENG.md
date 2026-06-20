@@ -3,40 +3,43 @@ note_type: dossier
 ticker: AIAENG
 company: "AIA Engineering Ltd"
 sector: "Capital goods — high-chrome wear-resistant castings (grinding media, liners, diaphragms)"
-status: watchlist
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 2738
+iv_base: 3650
+iv_high: 4928
 intrinsic_value_estimate: 3650
-current_price: 4502
-margin_of_safety_pct: -23
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-kill_criteria:
-  - "Technological disruption — autonomous grinding optimisation or a step-change in ball-mill liner materials that eliminates the high-chrome media advantage; currently low-probability but asymmetric risk."
-  - "Anti-dumping duties spreading to the EU or major Asian markets (India already faced Canada/South Africa actions in FY22 that wiped ~32k MT volume); a coordinated global trade action would structurally impair the export engine."
-  - "Magotteaux arbitration (English Commercial Court) results in an adverse award of material size that is unprovisioned — the company has booked no provision; a large payment would impair both cash and management credibility."
-  - "Mining sector capex cycle turning down for a sustained period (3+ years) — while AIA benefits from consumables-vs-capex insulation, a structural retreat from greenfield mine development eliminates the conversion pipeline."
-  - "FCF/PAT ratio remaining persistently below 50% for 3+ consecutive years without a disclosed large-capex cycle explanation — would signal working-capital deterioration beyond the structural export-receivables explanation."
-  - "Promoter succession / key-man risk — Bhadresh Sanghvi founded the business; no disclosed succession plan; a health or governance event at the promoter level is an unquantifiable tail risk."
+buy_below: 2738
+sell_target: 4928
+current_price: 4637.9
+margin_of_safety_pct: -23.0
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-17
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
 ---
 
 # AIA Engineering Ltd (AIAENG)
@@ -51,7 +54,8 @@ created: 2026-06-17
 
 ## One-line thesis
 
-AIA Engineering is India's pre-eminent — and globally the second-largest — producer of high-chrome grinding media, selling a mission-critical industrial consumable into mining and cement operations across 120+ countries. The moat is real but narrower than it first appears: it rests on technical switching costs and Indian cost advantage rather than an unassailable brand or regulatory franchise. At the current price of Rs 4,502 (P/E 33x, market cap Rs 41,985 Cr), the stock demands sustained double-digit volume growth that the FY26 volume trajectory (258k MT, +1% YoY) has not yet confirmed — making this a "wonderful business at a heroic price" rather than Munger's preferred "wonderful business at a fair price."
+AIA Engineering is India's pre-eminent — and globally the second-largest — producer of high-chrome grinding media, selling a mission-critical industrial consumable into mining and cement operations ac
+
 
 ## Business
 

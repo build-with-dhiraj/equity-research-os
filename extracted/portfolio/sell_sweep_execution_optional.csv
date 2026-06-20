@@ -1,0 +1,8 @@
+ticker,name,action,sell_pct,units,units_to_sell,market_value_inr,inr_freed,avg_cost,live_price,pnl_if_sold,pl_pct,regret_tier,verdict,mos_pct,conv,broker,regret_reason
+TITAGARH,Titagarh Rail Systems Ltd,SELL,100,76,76,70106.2,70106.2,771.26,922.45,11490.44,19.6,B_optional,AVOID,-63.9,2,Indmoney,Profit +20% but AVOID — regret zone
+RAILTEL,Railtel Corporation of India Ltd,SELL,100,100,100,31940.0,31940.0,264.0,319.4,5540.0,21.0,B_optional,AVOID,-32.7,2,Indmoney,Profit +21% but AVOID — regret zone
+SWIGGY,Billionbrains Garage Ventures Ltd,SELL,100,100,100,25405.0,25405.0,211.18,254.05,4287.0,20.3,B_optional,AVOID,-35.1,2,Indmoney,Profit +20% but AVOID — regret zone
+ZOMATO,Eternal Ltd,SELL,100,44,44,11629.2,11629.2,270.13,264.3,-256.52,-2.2,B_optional,AVOID,-28.5,2,Indmoney,AVOID — optional liquidity
+RATEGAIN,Rategain Travel Technologies Ltd,SELL,100,10,10,8677.0,8677.0,457.8,867.7,4099.0,89.5,B_optional,AVOID,-52.7,2,Indmoney,Profit +90% but AVOID — regret zone
+GILLETTE,Gillette India Ltd,SELL,100,1,1,7828.5,7828.5,7780.5,7828.5,48.0,0.6,B_optional,AVOID,-50.9,4,Indmoney,AVOID — optional liquidity
+LAURUSLABS,Laurus Labs Ltd,SELL,100,4,4,5651.6,5651.6,772.83,1412.9,2560.28,82.8,B_optional,AVOID,-42.3,3,Indmoney,Profit +83% but AVOID — regret zone

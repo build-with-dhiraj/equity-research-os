@@ -1,0 +1,32 @@
+{
+  "ticker": "PIDILITIND",
+  "company": "Pidilite Industries Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 738,
+  "iv_base": 1210,
+  "iv_high": 1614,
+  "margin_of_safety_pct": -50.8,
+  "required_mos_pct": 25,
+  "buy_below": 828,
+  "sell_target": 1614,
+  "current_price": 1587.8,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[buy-quality-businesses-at-reasonable-prices]]"
+  ],
+  "one_line_thesis": "Pidilite is India's Fevicol \u2014 a near-monopoly brand in consumer adhesives with genuinely impregnable habits embedded in the carpenter/contractor ecosystem, clean FCF, disciplined owner-managers, and a",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

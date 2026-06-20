@@ -1,0 +1,32 @@
+{
+  "ticker": "GLAND",
+  "company": "Gland Pharma Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 1073,
+  "iv_base": 1431,
+  "iv_high": 1932,
+  "margin_of_safety_pct": -54.7,
+  "required_mos_pct": 40,
+  "buy_below": 859,
+  "sell_target": 1932,
+  "current_price": 2186.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[moat-pricing-power-and-inflation-protection]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[demand-margin-of-safety-in-valuations]]",
+    "[[intrinsic-value-estimation-is-imprecise]]"
+  ],
+  "one_line_thesis": "Gland Pharma is a competent, net-cash, capex-heavy generic-injectables manufacturer/CDMO whose returns on capital (ROE/ROCE ~9-11%) sit at, not above, the cost of capital \u2014 so even though it can grow ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

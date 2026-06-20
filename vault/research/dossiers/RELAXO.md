@@ -3,39 +3,44 @@ note_type: dossier
 ticker: RELAXO
 company: "Relaxo Footwears Ltd"
 sector: "Footwear (mass-market rubber/EVA slippers, sandals, sports shoes — consumer discretionary staple)"
-status: reviewed
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: reviewed
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 188
+iv_base: 250
+iv_high: 338
 intrinsic_value_estimate: 250
-current_price: 342.65
+buy_below: 150
+sell_target: 338
+current_price: 356.95
 margin_of_safety_pct: -37.1
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-13
+- "The FY27 inflection fails to show: "if FY27 revenue does NOT turn back to double-digit growth and ROCE does NOT climb back toward the 13%+ historical level by FY28, the entire 'bamboo Year 4' thesis is falsified — it was just a declining business at a premium multiple."
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-long-term-brand-value]]"
+  - "[[align-incentives-for-franchise-success]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
   - "[[prefer-businesses-with-customer-funding]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[seek-businesses-with-sticky-products-and-customer-loyalty]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-kill_criteria:
-  - "The FY27 inflection fails to show: if FY27 revenue does NOT turn back to double-digit growth and ROCE does NOT climb back toward the 13%+ historical level by FY28, the entire 'bamboo Year 4' thesis is falsified — it was just a declining business at a premium multiple."
-  - "Channel-cleanup 'voluntary revenue cut' turns out to be permanent demand loss to unorganized/competitor share rather than a temporary pipe-flush — i.e. secondary sales (Parivaar App data) do not recover even after primary billing normalizes."
-  - "ASP-cut weaponization compresses gross margin without winning enough unorganized-market volume — operating leverage at 56.5% utilization never converts because the price war is structural, not a one-time GST-driven land-grab."
-  - "Sustained ROCE below ~11% for 2+ more years confirms the business has structurally de-rated from a 25%+ ROCE compounder (FY18-20 era) to a mid-cycle commodity manufacturer — the moat eroded, it didn't pause."
-created: 2026-06-13
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[business-model-matters-in-capital-returns]]"
 ---
 
 # Relaxo Footwears Ltd (RELAXO)
@@ -47,9 +52,10 @@ created: 2026-06-13
 > P/E ~47.6 (fwd ~34.9) · ROCE ~10.8% (DOWN from 13.1% FY24) · ROE 8.3% · revenue declined 3 straight years · near debt-free
 > **Verdict: WATCH (buy-below ₹230).** A genuinely good brand and clean balance sheet, but the writer is asking me to pay ~47x earnings for an *unproven* FY27 inflection while every reported number (revenue, ROCE, PAT) is still going the wrong way. The price already embeds the recovery the thesis only hopes for.
 
-## One-line thesis (the writer's, restated honestly)
+## One-line thesis
 
-udaychandak's "Bamboo Theory" pitch is that Relaxo is in "Year 4" — roots growing invisibly underground while the market sees death — and that a voluntary channel cleanup (cutting channel-stuffing to switch to a pull model via the Relaxo Parivaar App), an aggressive ASP cut to ~₹153 that weaponizes GST 2.0 against unorganized players, Sparx premiumization, and a slashed capex base sitting at 56.5% factory utilization together set up an operating-leverage "shoot" into FY27+. My honest counter-reading: this is a **contested contrarian turnaround bought at a premium multiple**, where the only substantive comment on the post was a *bear* counter-thesis, the author himself concedes Relaxo has been "a great business but a terrible stock," and the reported financials show *falling* ROCE and three straight years of revenue decline — the opposite of the "lifting ROC" claim. The brand is real; the price asks me to pre-pay for a recovery that has not arrived.
+udaychandak's "Bamboo Theory" pitch is that Relaxo is in "Year 4" — roots growing invisibly underground while the market sees death — and that a voluntary channel cleanup (cutting channel-stuffing to
+
 
 ## What the business actually does (in plain terms)
 

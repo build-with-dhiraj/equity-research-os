@@ -1,41 +1,45 @@
 ---
 note_type: dossier
 ticker: WABAG
-company: VA Tech Wabag Ltd
-sector: Water / Wastewater EPC & O&M (asset-light, order-book-driven)
-status: watching
+company: "VA Tech Wabag Ltd"
+sector: "Water / Wastewater EPC & O&M (asset-light, order-book-driven)"
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watching
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
+iv_low: 1246
+iv_base: 1661
+iv_high: 2242
 intrinsic_value_estimate: 1661
-current_price: 1600
+buy_below: 1246
+sell_target: 2242
+current_price: 1890.1
 margin_of_safety_pct: 3.7
-cites_principles:
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[focus-on-businesses-with-durable-moats]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[defend-and-improve-your-moat]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[owner-earnings-focus]]'
-- '[[owner-earnings-are-key-metric]]'
-- '[[intrinsic-value-discount-to-value]]'
-- '[[focus-on-long-term-intrinsic-value]]'
-- '[[focus-on-intrinsic-value-not-accounting-noise]]'
-- '[[value-of-owner-aligned-capital-allocation]]'
-kill_criteria:
-- Sustained government payment delays turning working-capital stress into a structural balance-sheet problem (debtor days > 300 for two consecutive years).
-- EBITDA margin compression below 10% for two full years, signalling loss of pricing discipline or commoditisation of bids.
-- Order inflows shrinking in absolute terms for two quarters — the order book is the entire thesis; a drying pipeline kills it.
-- Promoter holding falls materially below 15% without a strategic explanation (already low at ~19%; further dilution would remove any ownership-alignment anchor).
-- A competing pure-play global water-tech firm entering India with subsidised pricing or superior technology, eroding WABAG's sole large-cap positioning.
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # VA Tech Wabag Ltd (WABAG)
@@ -49,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-WABAG is India's only large-cap pure-play water-technology company riding a multi-decade, policy-mandated infrastructure wave — but at Rs 1,600 the stock prices in 20%+ growth with almost no margin of safety, making it a WATCH rather than an entry today.
+WABAG is India's only large-cap pure-play water-technology company riding a multi-decade, policy-mandated infrastructure wave — but at Rs 1,600 the stock prices in 20%+ growth with almost no margin of
+
 
 ## What the business actually does (in plain terms)
 

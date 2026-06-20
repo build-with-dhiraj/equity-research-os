@@ -1,0 +1,32 @@
+{
+  "ticker": "TARIL",
+  "company": "Transformers & Rectifiers (India) Ltd",
+  "brain_model": "utility-psu",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 169,
+  "iv_base": 225,
+  "iv_high": 304,
+  "margin_of_safety_pct": -29.9,
+  "required_mos_pct": 40,
+  "buy_below": 135,
+  "sell_target": 304,
+  "current_price": 336.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[beware-institutional-monopolies]]",
+    "[[seek-businesses-with-durable-competitive-advantages]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[seek-predictable-businesses]]",
+    "[[beware-of-unsustainable-government-dependency]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+    "[[capitalize-on-cheap-funding-for-hard-assets]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[seek-moats-and-owner-minded-management]]"
+  ],
+  "one_line_thesis": "TARIL is India's only mid-cap proven high-voltage transformer maker (up to 765 kV, including HVDC repair) riding a genuine 7-8 year infrastructure supercycle \u2014 but at Rs 321 the market is pricing in 5",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

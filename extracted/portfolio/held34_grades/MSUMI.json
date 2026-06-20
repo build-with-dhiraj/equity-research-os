@@ -1,0 +1,46 @@
+{
+  "ticker": "MSUMI",
+  "company": "Motherson Sumi Wiring India Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 15,
+  "iv_base": 21,
+  "iv_high": 28,
+  "margin_of_safety_pct": -79.0,
+  "required_mos_pct": 25,
+  "buy_below": 16,
+  "sell_target": 28,
+  "current_price": 37.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[stay-within-circle-of-competence]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[circle-of-competence-discipline]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]"
+  ],
+  "one_line_thesis": "Motherson Sumi Wiring India Ltd \u2014 held position under v2 review: AVOID at conv 3/5; live ~\u20b938, base IV ~\u20b921, MoS -79.0% vs required 25%. Returns ~35.4% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "pass",
+    "filter_3_owner_earnings": "pass",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 35.41,
+    "roe_pct": 32.39,
+    "fcf_positive_years": 4,
+    "pe": 40.0,
+    "sector": "Consumer Cyclical"
+  }
+}

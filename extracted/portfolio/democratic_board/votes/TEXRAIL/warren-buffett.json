@@ -1,0 +1,49 @@
+{
+  "director": "warren-buffett",
+  "display": "Warren Buffett",
+  "layer": "mentor",
+  "ticker": "TEXRAIL",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/mentors/warren-buffett/atomic/invest-with-long-term-business-owner-mindset.md",
+  "claim_excerpt": "Investors should view their shares as ownership in a business and expect to hold them for the long term, rather than as speculative trading instruments.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/mentors/warren-buffett/atomic/invest-with-long-term-business-owner-mindset.md",
+      "claim": "Investors should view their shares as ownership in a business and expect to hold them for the long term, rather than as speculative trading instruments.",
+      "slug": "invest-with-long-term-business-owner-mindset"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/mentors/warren-buffett/atomic/capital-allocation-requires-patience-and-value-discipline.md",
+      "claim": "Maintain a disciplined and patient approach to capital allocation, holding cash when opportunities do not meet value criteria and only investing or repurchasing shares when the price/value equation is favorable.",
+      "slug": "capital-allocation-requires-patience-and-value-discipline"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/mentors/warren-buffett/atomic/take-profits-when-valuations-are-high.md",
+      "claim": "Trim positions and realize profits when investments have appreciated significantly and valuations are no longer compelling.",
+      "slug": "take-profits-when-valuations-are-high"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/mentors/warren-buffett/atomic/patience-in-capital-allocation.md",
+      "claim": "Investors should patiently wait for attractive opportunities rather than deploy capital hastily, even if sitting on large cash reserves.",
+      "slug": "patience-in-capital-allocation"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/mentors/warren-buffett/raw/warren-buffett-addresses-stake-in-apple-occidental-petroleum-and-warns-about-str.md",
+      "claim": "Warren Buffett addresses stake in Apple, Occidental Petroleum, and warns about streaming business",
+      "slug": "warren-buffett-addresses-stake-in-apple-occidental-petroleum-and-warns-about-str"
+    }
+  ],
+  "runoff_options": null
+}

@@ -1,50 +1,46 @@
 ---
 note_type: dossier
 ticker: KAJARIACER
-company: Kajaria Ceramics Ltd
-sector: Ceramic & vitrified tiles, sanitaryware & bath fittings (branded building-products manufacturer)
-status: watch
+company: "Kajaria Ceramics Ltd"
+sector: "Ceramic & vitrified tiles, sanitaryware & bath fittings (branded building-products manufacturer)"
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 750
+iv_base: 1000
+iv_high: 1350
 intrinsic_value_estimate: 1000
-current_price: 1106
+buy_below: 750
+sell_target: 1350
+current_price: 1155.5
 margin_of_safety_pct: -10.6
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[quality-over-cheapness]]"
-  - "[[quality-matters-more-than-price]]"
-  - "[[quality-over-price-in-investing]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[accept-missed-opportunities]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-kill_criteria:
-  - "EBITDA margin structurally settles below ~13-14% for more than two consecutive years (ex a single gas spike) — would prove the brand cannot pass through natural-gas cost and the Morbi unorganized players are winning on price; the FY25 dip to ~10% Q-margin already showed how thin the cushion is."
-  - "ROCE stays below ~15% for three-plus years after the FY26 recovery — the franchise is supposed to earn 20%+ through-cycle; a structural step-down means the moat is eroding, not just the cycle turning."
-  - "Morbi unorganized capacity + a deep-pocketed entrant (Somany, or an MNC) takes sustained organized-market share in Kajaria's core north/west geographies — distribution scale is the defensible part of the moat."
-  - "Management abandons the disciplined-capital-allocation record: value-destructive diversification, a debt-funded empire-building acquisition, or related-party leakage. Currently the opposite (first-ever buyback + dividend, net-cash) — but the inaugural buyback at 43x trailing is itself a mild capital-allocation question to watch."
-  - "Natural-gas / energy policy shock (a structural, not cyclical, rise in piped-gas cost with no pricing offset) that permanently resets tile-maker margins lower — the one input the business does not control."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Management abandons the disciplined-capital-allocation record: "value-destructive diversification, a debt-funded empire-building acquisition, or related-party leakage. Currently the opposite (first-ever buyback + dividend, net-cash) — but the inaugural buyback at 43x trailing is itself a mild capital-allocation question to watch."
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[business-model-matters-in-capital-returns]]"
 ---
 
 # Kajaria Ceramics Ltd (KAJARIACER)
@@ -60,7 +56,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Kajaria is India's largest, most-trusted tile brand with a clean net-cash balance sheet and a disciplined owner-operator — but tiles are a cyclical, gas-cost-exposed, commodity-adjacent business with a *narrow* moat, and the antifragile cyclical-bottom call that made this interesting in Dec-2024 has now succeeded: margins and PAT have roughly doubled off the trough, the stock has re-rated to 43x trailing / 27x forward, and at ₹1,106 (−16% off high is *not* a deep-value entry) there is no margin of safety and the conservative through-cycle IRR no longer clearly beats the index.
+Kajaria is India's largest, most-trusted tile brand with a clean net-cash balance sheet and a disciplined owner-operator — but tiles are a cyclical, gas-cost-exposed, commodity-adjacent business with
+
 
 ## What the business actually does (in plain terms)
 

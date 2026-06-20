@@ -1,21 +1,50 @@
 ---
 ticker: LINDEINDIA
-company: Linde India Ltd
+company: "Linde India Ltd"
 nse_symbol: LINDEINDIA
-sector: Industrial Gases (chemicals / capital-goods-like)
+sector: "Industrial Gases (chemicals / capital-goods-like)"
+brain_model: capital-goods
 model: capital-goods
-verdict: WATCH
-conviction_v2: 2
-graded: 2026-06-16
 machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
+conviction_level: 2
+understanding: in
+iv_low: 2617
+iv_base: 2617
+iv_high: 3490
+intrinsic_value_estimate: 2617
+buy_below: 1570
+sell_target: 3490
+current_price: 7162.0
+margin_of_safety_pct: -173.6
+required_mos_pct: 40
+clears_bar: false
+conviction_v2: 2
 data_quality: OK
-tags: [dossier, industrial-gases, watch, overvalued, capex-cycle]
+cites_principles:
+  - "[[industry-context-matters]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[invest-in-what-you-understand]]"
+  - "[[stick-to-your-circle-of-competence]]"
+  - "[[circle-of-competence]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
 ---
 
 # Linde India Ltd (LINDEINDIA)
 
 > v2 machinery grade. Vault (Munger/Buffett) is the binding CIO; cited slugs below are the
 > ONLY principles invoked, returned by `32_consult_brain.py`. No fabricated citations.
+
+## One-line thesis
+
+Linde India makes and sells industrial & medical gases — oxygen, nitrogen, argon, hydrogen, CO2, specialty gases — plus project-engineering of air-separation units (ASUs). Two revenue legs: - Tonnage
+
 
 ## 1. The business (understanding gate — IN circle)
 Linde India makes and sells **industrial & medical gases** — oxygen, nitrogen, argon, hydrogen,
