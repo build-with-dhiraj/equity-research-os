@@ -1,0 +1,32 @@
+{
+  "ticker": "PRIVISCL",
+  "company": "Privi Speciality Chemicals Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 1215,
+  "iv_base": 1620,
+  "iv_high": 2187,
+  "margin_of_safety_pct": -112.8,
+  "required_mos_pct": 40,
+  "buy_below": 972,
+  "sell_target": 2187,
+  "current_price": 3448.1,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[measure-your-own-risk-tolerance]]"
+  ],
+  "one_line_thesis": "Privi is a genuinely improving, globally-relevant specialty-chemicals business \u2014 the world's #2 maker of synthetic aroma chemicals \u2014 whose returns have inflected hard (ROCE ~25%, PAT FY23 Rs 22cr \u2192 FY",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

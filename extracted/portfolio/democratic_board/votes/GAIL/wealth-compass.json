@@ -1,0 +1,11 @@
+{
+  "director": "wealth-compass",
+  "display": "Wealth Compass",
+  "ticker": "GAIL",
+  "ballot": "ABSTAIN",
+  "confidence": "high",
+  "cited_vault_path": null,
+  "claim_excerpt": "No WC coverage",
+  "method": "wc_rules",
+  "atomics": []
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "ONESOURCE",
+  "company": "OneSource Specialty Pharma Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 888,
+  "iv_base": 1184,
+  "iv_high": 1598,
+  "margin_of_safety_pct": -37.0,
+  "required_mos_pct": 40,
+  "buy_below": 710,
+  "sell_target": 1598,
+  "current_price": 1628.8,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[owner-oriented-analysis]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[focus-on-capital-efficiency]]",
+    "[[intrinsic-value-estimation-is-imprecise]]",
+    "[[demand-margin-of-safety-in-valuations]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "OneSource is a demerged Strides/Stelis-lineage CDMO positioned at the centre of the GLP-1 manufacturing wave \u2014 one of few players globally able to do biologics drug-substance + drug-product on one sit",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

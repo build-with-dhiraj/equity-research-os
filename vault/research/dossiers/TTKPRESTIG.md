@@ -3,50 +3,48 @@ note_type: dossier
 ticker: TTKPRESTIG
 company: "TTK Prestige Ltd"
 sector: "Consumer durables — kitchenware, cookware & kitchen appliances"
-status: watchlist
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: caution
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 270
+iv_base: 360
+iv_high: 480
+intrinsic_value_estimate: 360
 intrinsic_value_low: 270
-intrinsic_value_base: 360
 intrinsic_value_high: 480
-current_price: 545
-margin_of_safety_pct: -34
-dossier_date: 2026-06-17
-source_articles:
-  - "Screener.in TTKPRESTIG consolidated financials (Jun 2026)"
-  - "Yahoo Finance Q4 FY26 earnings call highlights (May 2026)"
-  - "MultiBAGG Q4 FY26 results analysis (May 2026)"
-  - "MarketsMojo Q2 FY26 margin analysis (Oct 2025)"
-  - "Business Standard turnaround Q4 report (May 2026)"
-  - "ICICI Securities pressure cooker market analysis"
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-kill_criteria:
-  - "Sustained failure to restore OPM above 12% by FY28 — management guided 13-14% restoration; if still sub-11% in two years, the margin structure is permanently impaired, not cyclically depressed."
-  - "Revenue CAGR falls below 8% for two consecutive years — at 6% five-year CAGR the business is already borderline value-destructive at current multiples; deceleration confirms the category is maturing without volume offset."
-  - "ROCE does not recover above 18% — the historical 25% ROCE built the franchise value; if Rs 300cr capex fails to lift ROCE, it is destroying value, not building it."
-  - "Private-label and e-commerce competitors structurally break the distribution advantage — 50,000 outlet moat can be disrupted by D2C or Amazon/Blinkit house-brands winning the price-sensitive mass tier."
-  - "Exports never recover — the UK/international business adds only Rs ~200cr revenue but if it remains permanently impaired, write off that optionality."
+buy_below: 216
+sell_target: 480
+current_price: 536.6
+margin_of_safety_pct: -34.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-17
+dossier_date: 2026-06-17
+intrinsic_value_base: 360
+source_articles: 
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[promoter-share-pledge-tracing]]"
 ---
 
 # TTK Prestige Ltd (TTKPRESTIG)
@@ -61,7 +59,8 @@ created: 2026-06-17
 
 ## One-line thesis
 
-TTK Prestige owns India's most trusted kitchenware brand in a structurally growing market, but the moat has narrowed materially over five years — ROCE has halved, OPM has compressed from 16% to 9%, and at Rs 545 the market prices in a full turnaround that management has not yet demonstrated. **Watch, do not buy** until the margin recovery is visible in at least two consecutive quarters and the price offers a genuine margin of safety.
+TTK Prestige owns India's most trusted kitchenware brand in a structurally growing market, but the moat has narrowed materially over five years — ROCE has halved, OPM has compressed from 16% to 9%, an
+
 
 ## Business
 

@@ -3,37 +3,46 @@ note_type: dossier
 ticker: GODREJCP
 company: "Godrej Consumer Products Ltd"
 sector: "FMCG home & personal care — household insecticides, soaps, hair colour"
-status: watchlist
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 294
+iv_base: 308
+iv_high: 411
+intrinsic_value_estimate: 308
 intrinsic_value_low: 294
-intrinsic_value_base: 346
 intrinsic_value_high: 411
-current_price: 1009
+buy_below: 231
+sell_target: 411
+current_price: 1008.7
 margin_of_safety_pct: -70.9
-cites_principles:
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
-  - "[[durable-competitive-advantage]]"
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[brands-as-inflation-protection]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[moats-drive-long-term-value]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-kill_criteria:
-  - "Goodknight/HIT lose meaningful household insecticides market share (below 40%) to Reckitt, private-label, or new entrants — this is the core moat; if distribution or brand equity here cracks, the franchise is re-rated."
-  - "Sustained ROCE deterioration below 14% (from current 17%) with no recovery path — would confirm pricing power has structurally weakened, not a temporary margin squeeze."
-  - "Indonesia turns into a multi-year value trap absorbing capital without return improvement — watch for management continuing to pump investment into a structurally impaired market."
-  - "Governance/family dispute within the Godrej group post-demerger destabilises management continuity or capital allocation — the group split (Godrej Industries vs Godrej Enterprises) is a live, unresolved risk."
-  - "Sudhir Sitapati's exit (or reversal of the portfolio-discipline strategy) — his discipline in exiting non-core businesses has been the key quality-of-returns driver since 2021."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+intrinsic_value_base: 346
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[business-model-matters-in-capital-returns]]"
 ---
 
 # Godrej Consumer Products Ltd (GODREJCP)
@@ -48,7 +57,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-GCPL owns India's dominant household insecticides franchise (Goodknight/HIT, ~48% value share), a strong soaps position (#2 by volume), and the #1 volume position in hair colour — durable FMCG brands anchored in daily habit and trusted by the mass market. But the stock is priced at PE 55x and 2.9× owner-earnings intrinsic value, requiring heroic perpetual growth assumptions that leave no margin of safety for errors, execution risk in Africa/Indonesia, or any moat erosion. A wonderful business at a deeply unacceptable price.
+GCPL owns India's dominant household insecticides franchise (Goodknight/HIT, ~48% value share), a strong soaps position (#2 by volume), and the #1 volume position in hair colour — durable FMCG brands
+
 
 ## What the business actually does (in plain terms)
 

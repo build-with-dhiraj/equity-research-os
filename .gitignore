@@ -6,7 +6,9 @@ vault/.lancedb.snapshot-*/
 data/state/
 data/apify_runs/
 data/scratch/
-data/transcripts/
+# YouTube Apify JSON (large); search stub README is tracked
+data/transcripts/*
+!data/transcripts/README.md
 **/_backups/
 backups/
 *.log

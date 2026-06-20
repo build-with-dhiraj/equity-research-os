@@ -1,0 +1,32 @@
+{
+  "ticker": "KRBL",
+  "company": "KRBL Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 263,
+  "iv_base": 351,
+  "iv_high": 432,
+  "margin_of_safety_pct": -45.0,
+  "required_mos_pct": 40,
+  "buy_below": 211,
+  "sell_target": 432,
+  "current_price": 384.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[recognize-industry-differences-in-moats]]",
+    "[[focus-on-quality-and-value]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[adapt-to-local-tastes]]",
+    "[[location-matters]]",
+    "[[invest-in-strong-brands-with-moats]]",
+    "[[seek-businesses-with-inevitability]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]"
+  ],
+  "one_line_thesis": "KRBL owns India Gate, the leading premium basmati-rice brand, with genuine brand equity, decades-long paddy-aging know-how, an 80+-country distribution network, and a near-debt-free balance sheet. But",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

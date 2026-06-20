@@ -3,43 +3,43 @@ note_type: dossier
 ticker: PGIL
 company: "Pearl Global Industries Ltd"
 sector: "Apparel Manufacturing & Exports (multi-country, cut-make-trim + full-package)"
-status: watchlist
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 676.6
-current_price: 1620.0
-margin_of_safety_pct: -139.5
-cites_principles:
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[focus-on-durable-competitive-advantage]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[demand-a-margin-of-safety-in-valuations]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[avoid-extrapolating-past-growth]]"
-  - "[[quality-over-growth-for-large-firms]]"
-  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
-  - "[[focus-on-long-term-business-value]]"
-kill_criteria:
-  - "US-India tariff escalation (India duty jumping back to 65-69%) that structurally destroys the India-origin margin advantage and the company cannot reroute fast enough."
-  - "Loss of a top-3 global customer (Zara, Ralph Lauren, Walmart) — five-year wallet-share compounding unwinds if one anchor leaves."
-  - "Bangladesh political/regulatory shock (labour unrest, garment-sector ban) — the highest-utilisation base is concentrated there."
-  - "Promoter continued stake reduction from 61% toward 50% without a convincing strategic buyer explanation — signals a controlled exit, not portfolio management."
-  - "Sustained structural margin compression (EBITDA settling below 8%) as Bangladesh/Vietnam peers undercut on price — the only durable answer is moving up the value chain faster than competition copies."
+iv_low: 507
+iv_base: 676
+iv_high: 913
+intrinsic_value_estimate: 676
+buy_below: 406
+sell_target: 913
+current_price: 1803.1
+margin_of_safety_pct: -166.5
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-enduring-moats]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[moat-pricing-power-and-inflation-protection]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Pearl Global Industries Ltd (PGIL)
@@ -54,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Pearl Global is a well-managed multi-country apparel supply-chain platform at the sweet spot of China+1 — but it is a structurally thin-margin contract manufacturer with no durable moat, and at ~27× earnings the market has already paid fully for the macro tailwind; the thesis is real, the price is not.
+Pearl Global is a well-managed multi-country apparel supply-chain platform at the sweet spot of China+1 — but it is a structurally thin-margin contract manufacturer with no durable moat, and at ~27× e
+
 
 ## What the business actually does (in plain terms)
 

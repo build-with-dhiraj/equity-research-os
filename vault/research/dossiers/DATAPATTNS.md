@@ -1,40 +1,44 @@
 ---
 note_type: dossier
 ticker: DATAPATTNS
-company: Data Patterns (India) Ltd
-sector: Defence & Aerospace Electronics (vertically integrated)
-status: watch
+company: "Data Patterns (India) Ltd"
+sector: "Defence & Aerospace Electronics (vertically integrated)"
+brain_model: utility-psu
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 2032
+iv_base: 2613
+iv_high: 3821
 intrinsic_value_estimate: 2613
-current_price: 4205
+buy_below: 1960
+sell_target: 3821
+current_price: 4900.0
 margin_of_safety_pct: -37.9
-cites_principles:
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[evaluate-multiple-business-factors]]'
-- '[[prioritize-business-and-management-quality]]'
-- '[[defend-and-improve-your-moat]]'
-- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
-- '[[culture-and-management-matter-most]]'
-- '[[demand-a-margin-of-safety]]'
-- '[[buy-with-margin-of-safety-using-intrinsic-value]]'
-- '[[require-margin-of-safety]]'
-- '[[margin-of-safety-in-risk-assessment]]'
-- '[[buy-at-fair-value-and-accumulate-patiently]]'
-kill_criteria:
-- Su-30MKI upgrade radar contract (Hawk-I vs Virupaksha) goes entirely to DRDO/BEL route — eliminates the single largest near-term revenue catalyst.
-- Promoter (Srinivasagopalan Rangarajan) pledged shares re-emerge above 10% of paid-up capital with no credible deleveraging path — governance overhang.
-- Order-book-to-revenue ratio falls below 1.5x for two consecutive years, signalling demand-pull weakening in the govt defence capex cycle.
-- Sustained cash-conversion-cycle expansion beyond 600 days — would signal working capital permanently outpacing growth and destroying real cash.
-- A significant DRDO/PSU indigenisation mandate that structurally routes critical radar/EW contracts away from private-sector vendors.
-- ROCE falling durably below 15% — would indicate commoditisation or pricing pressure from govt monopsony squeezing margins on new contracts.
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Data Patterns (India) Ltd (DATAPATTNS)
@@ -48,7 +52,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Data Patterns is India's most vertically integrated private-sector defence electronics company — the "cognitive core" supplier for radars, EW, avionics and seekers — with a genuine technology moat protected by 30+ years of IP, regulatory lock-in, and DRDO/HAL programme relationships; at ₹4,205 the market already prices in perfection (~87x trailing PAT) and the stock offers no margin of safety against the lumpy FCF reality and government-monopsony risk.
+Data Patterns is India's most vertically integrated private-sector defence electronics company — the "cognitive core" supplier for radars, EW, avionics and seekers — with a genuine technology moat pro
+
 
 ## What the business actually does (in plain terms)
 

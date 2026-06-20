@@ -1,0 +1,35 @@
+{
+  "director": "karan-shah",
+  "display": "Karan Shah",
+  "layer": "perspective",
+  "ticker": "M&M",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/karan-shah/atomic/order-book-vs-execution-risk.md",
+  "claim_excerpt": "A large order book or pipeline is only valuable if the business can execute without slippage; aggressive capacity expansion, integration, or new verticals introduce execution risks that can negate the",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/karan-shah/atomic/order-book-vs-execution-risk.md",
+      "claim": "A large order book or pipeline is only valuable if the business can execute without slippage; aggressive capacity expansion, integration, or new verticals introduce execution risks that can negate the perceived margin of safety.",
+      "slug": "order-book-vs-execution-risk"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/karan-shah/atomic/platform-transition-optionalities.md",
+      "claim": "Durable franchises are often mispriced when the market values them as commodity or low-moat businesses, while they are quietly transitioning into integrated platforms with new optionalities that are not yet reflected in valuation.",
+      "slug": "platform-transition-optionalities"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/karan-shah/raw/karan-shah-source.md",
+      "claim": "Karan Shah (karanshah137) — captured reasoning-lens source (provenance)",
+      "slug": "karan-shah-source"
+    }
+  ],
+  "runoff_options": null
+}

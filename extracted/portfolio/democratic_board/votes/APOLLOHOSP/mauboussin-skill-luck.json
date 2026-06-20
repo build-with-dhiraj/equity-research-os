@@ -1,0 +1,49 @@
+{
+  "director": "mauboussin-skill-luck",
+  "display": "Mauboussin Skill Luck",
+  "layer": "canon",
+  "ticker": "APOLLOHOSP",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/mauboussin-skill-luck/atomic/competitive-parity-effect.md",
+  "claim_excerpt": "Recognize that as competitive parity increases (skills converge), luck becomes a larger determinant of outcomes.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/mauboussin-skill-luck/atomic/competitive-parity-effect.md",
+      "claim": "Recognize that as competitive parity increases (skills converge), luck becomes a larger determinant of outcomes.",
+      "slug": "competitive-parity-effect"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/mauboussin-skill-luck/atomic/social-influence-amplification.md",
+      "claim": "Account for social imitation and cumulative advantage as amplifiers of luck, which can decouple quality from commercial success.",
+      "slug": "social-influence-amplification"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/mauboussin-skill-luck/atomic/focus-on-process-over-outcome.md",
+      "claim": "Emphasize process quality over short-term outcomes in feedback and evaluation, especially in high-luck domains.",
+      "slug": "focus-on-process-over-outcome"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/mauboussin-skill-luck/atomic/can-you-lose-on-purpose-test.md",
+      "claim": "Apply the 'can you lose on purpose' test: if you can easily lose on purpose, skill dominates; if not, luck dominates.",
+      "slug": "can-you-lose-on-purpose-test"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/mauboussin-skill-luck/raw/mauboussin-skill-luck-source.md",
+      "claim": "Michael Mauboussin — Untangling Skill and Luck (Legg Mason Capital Management, 2010) — captured reasoning-lens source (provenance)",
+      "slug": "mauboussin-skill-luck-source"
+    }
+  ],
+  "runoff_options": null
+}

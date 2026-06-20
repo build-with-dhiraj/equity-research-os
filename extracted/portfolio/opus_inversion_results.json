@@ -1,0 +1,12 @@
+[
+  {
+    "ticker": "INDIAMART",
+    "verdict": "COMPOUND",
+    "action": "demote_to_WATCH"
+  },
+  {
+    "ticker": "UNIECOM",
+    "verdict": "COMPOUND",
+    "action": "demote_to_WATCH"
+  }
+]

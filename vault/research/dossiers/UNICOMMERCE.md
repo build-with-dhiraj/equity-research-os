@@ -3,53 +3,52 @@ note_type: dossier
 ticker: UNIECOM
 company: "Unicommerce eSolutions Ltd"
 sector: "E-commerce operations SaaS (multi-channel OMS/WMS + logistics middleware)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+forensic_verdict: CLEAN
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: partial
+iv_low: 103
+iv_base: 176
+iv_high: 365
+intrinsic_value_estimate: 176
 intrinsic_value_low: 103.0
-intrinsic_value_estimate: 176.0
 intrinsic_value_high: 365.0
-current_price: 90.17
+buy_below: 132
+sell_target: 365
+current_price: 89.1
 margin_of_safety_pct: 49.0
-required_margin_of_safety_pct: 25.0
-buy_below: 132.0
-sell_target: 365.0
-expected_irr_pct: 15.3
-beats_index_hurdle: true
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[avoid-overdiversification]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-pavlovian-association-bias]]"
-kill_criteria:
-  - "FBM migration becomes structural: Amazon/Flipkart push brands off dropship into fulfilled-by-marketplace at scale — the CEO himself names Uniware as 'most aligned to dropship', so this directly shrinks the event stream the whole moat feeds on."
-  - "ONDC (or a marketplace mandate) commoditises integrations into a free public utility — the moat is 'I charge for the complexity of 285+ integrations'; if integration becomes a standardised public good, the toll-booth becomes a free road."
-  - "AI-native disruption (strong form): agentic AI makes bespoke integrations near-free to build and maintain, collapsing the integration-breadth + institutional-knowledge moat that is the core defense."
-  - "Realization-per-transaction decline turns out to be genuine pricing pressure, not mix-shift — i.e. revenue/transaction keeps falling AND cross-sell (currently 8-10%) fails to convert, so the LTV story never shows up in owner earnings."
-  - "Owner-earnings quality breaks: the gap between 'adjusted EBITDA' (ESOP added back) and real cash flow widens, or capital allocation drifts into empire-building M&A beyond the disciplined Shipway 'sensor' logic."
-forensic_verdict: CLEAN
+required_mos_pct: 25
+clears_bar: true
+kill_criteria: 
 created: 2026-06-13
+- "AI-native disruption (strong form): "agentic AI makes bespoke integrations near-free to build and maintain, collapsing the integration-breadth + institutional-knowledge moat that is the core defense."
+- "FBM migration becomes structural: "Amazon/Flipkart push brands off dropship into fulfilled-by-marketplace at scale — the CEO himself names Uniware as 'most aligned to dropship', so this directly shrinks the event stream the whole moat feeds on."
+- "Owner-earnings quality breaks: "the gap between 'adjusted EBITDA' (ESOP added back) and real cash flow widens, or capital allocation drifts into empire-building M&A beyond the disciplined Shipway 'sensor' logic."
+beats_index_hurdle: true
+expected_irr_pct: 15.3
+required_margin_of_safety_pct: 25.0
+cites_principles:
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[capital-allocation-matters]]"
+  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
+  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
+  - "[[full-theory-of-business-value-r3]]"
+  - "[[moat-owner-earnings-float-patience-compounding-engine-r3]]"
+  - "[[capital-discipline-drives-earnings-growth]]"
+  - "[[return-on-incremental-capital-is-key]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Unicommerce eSolutions Ltd (UNIECOM)
@@ -63,7 +62,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Unicommerce is the "Intel Inside" operating system of Indian e-commerce — a rare *profitable* B2B vertical-SaaS monopoly that taxes the rising volume of multi-channel commerce regardless of which brand or marketplace wins, with a 285+ integration moat, >100% net revenue retention, negative working capital and an asset-light, net-cash balance sheet. The two writers pitched it at ~₹125-130 as "priced for perfection"; since then the stock has fallen ~42% to ₹90, which is the single most important fact in this refresh — for the first time the wonderful business is available with a real margin of safety rather than a heroic one, *if* the China-convergence growth thesis survives the live FBM/ONDC/AI threats the company itself names.
+Unicommerce is the "Intel Inside" operating system of Indian e-commerce — a rare profitable B2B vertical-SaaS monopoly that taxes the rising volume of multi-channel commerce regardless of which brand
+
 
 ## What the business actually does (in plain terms)
 

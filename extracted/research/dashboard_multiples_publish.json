@@ -1,0 +1,1713 @@
+{
+  "headers": {
+    "P": "P/E (TTM)",
+    "Q": "P/S",
+    "R": "EV/Sales"
+  },
+  "rows": [
+    {
+      "ticker": "3MINDIA",
+      "pe": 71.1,
+      "ps": 7.3,
+      "ev_sales": 7.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AADHARHFC",
+      "pe": 19.7,
+      "ps": 9.5,
+      "ev_sales": 17.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AARTIDRUGS",
+      "pe": 17.6,
+      "ps": 1.3,
+      "ev_sales": 1.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ADVENZYMES",
+      "pe": 24.7,
+      "ps": 5.6,
+      "ev_sales": 4.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AEROFLEX",
+      "pe": 116.7,
+      "ps": 15.0,
+      "ev_sales": 13.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AETHER",
+      "pe": 69.1,
+      "ps": 13.0,
+      "ev_sales": 13.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AIAENG",
+      "pe": 34.2,
+      "ps": 9.8,
+      "ev_sales": 8.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AJAX",
+      "pe": 28.2,
+      "ps": 3.0,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AKUMS",
+      "pe": 35.9,
+      "ps": 2.1,
+      "ev_sales": 1.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ALIVUS",
+      "pe": 23.5,
+      "ps": 5.2,
+      "ev_sales": 4.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ALTIUS",
+      "pe": null,
+      "ps": null,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ANANTRAJ",
+      "pe": 33.1,
+      "ps": 7.5,
+      "ev_sales": 7.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ANGELONE",
+      "avg_cost": 226.05
+    },
+    {
+      "ticker": "ANTHEM",
+      "pe": 77.0,
+      "ps": 21.3,
+      "ev_sales": 19.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "APLAPOLLO",
+      "pe": 42.9,
+      "ps": 2.2,
+      "ev_sales": 2.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "pe": 62.6,
+      "ps": 4.8,
+      "ev_sales": 5.1,
+      "avg_cost": 7000.0
+    },
+    {
+      "ticker": "ASHOKA",
+      "pe": 5.2,
+      "ps": 0.5,
+      "ev_sales": null,
+      "avg_cost": 184.33
+    },
+    {
+      "ticker": "ASHOKLEY",
+      "pe": 26.5,
+      "ps": 1.6,
+      "ev_sales": null,
+      "avg_cost": 122.36
+    },
+    {
+      "ticker": "ASIANPAINT",
+      "pe": 60.7,
+      "ps": 7.4,
+      "ev_sales": 7.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ASTERDM",
+      "pe": 123.9,
+      "ps": 8.8,
+      "ev_sales": 8.9,
+      "avg_cost": 558.8
+    },
+    {
+      "ticker": "ASTRAL",
+      "pe": 77.1,
+      "ps": 6.3,
+      "ev_sales": 6.3,
+      "avg_cost": 1534.0
+    },
+    {
+      "ticker": "ASTRAMICRO",
+      "pe": 85.5,
+      "ps": 14.2,
+      "ev_sales": 12.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ATLANTAELE",
+      "pe": 69.3,
+      "ps": 7.8,
+      "ev_sales": 8.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "AWL",
+      "pe": 23.3,
+      "ps": 0.3,
+      "ev_sales": null,
+      "avg_cost": 235.5
+    },
+    {
+      "ticker": "AZAD",
+      "pe": 100.9,
+      "ps": 22.3,
+      "ev_sales": 23.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BAJAJHLDNG",
+      "pe": 12.5,
+      "ps": 106.8,
+      "ev_sales": 111.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "pe": 31.6,
+      "ps": 13.7,
+      "ev_sales": null,
+      "avg_cost": 1081.5
+    },
+    {
+      "ticker": "BALKRISIND",
+      "pe": 34.4,
+      "ps": 4.0,
+      "ev_sales": 4.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BBL",
+      "pe": 26.5,
+      "ps": 1.4,
+      "ev_sales": 1.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BEL",
+      "pe": 51.7,
+      "ps": 11.3,
+      "ev_sales": null,
+      "avg_cost": 413.73
+    },
+    {
+      "ticker": "BERGEPAINT",
+      "pe": 56.0,
+      "ps": 5.3,
+      "ev_sales": 5.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BHAGYANGR",
+      "pe": 24.7,
+      "ps": 0.5,
+      "ev_sales": 0.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "pe": 42.7,
+      "ps": 5.5,
+      "ev_sales": 6.1,
+      "avg_cost": 1941.9
+    },
+    {
+      "ticker": "BIKAJI",
+      "pe": 64.2,
+      "ps": 5.5,
+      "ev_sales": 5.6,
+      "avg_cost": 710.0
+    },
+    {
+      "ticker": "BIOCON",
+      "pe": 146.9,
+      "ps": 4.0,
+      "ev_sales": 4.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BLUEJET",
+      "pe": 35.8,
+      "ps": 9.4,
+      "ev_sales": 9.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BOSCHLTD",
+      "pe": 42.6,
+      "ps": 5.9,
+      "ev_sales": 5.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BRIGADE",
+      "pe": 27.5,
+      "ps": 3.1,
+      "ev_sales": null,
+      "avg_cost": 735.71
+    },
+    {
+      "ticker": "BSE",
+      "pe": 66.8,
+      "ps": 31.9,
+      "ev_sales": 31.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "BSOFT",
+      "pe": 17.2,
+      "ps": 1.7,
+      "ev_sales": 1.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CAMS",
+      "pe": 43.1,
+      "ps": 13.5,
+      "ev_sales": 12.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CARBORUNIV",
+      "pe": 121.5,
+      "ps": 4.6,
+      "ev_sales": 3.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CARERATING",
+      "pe": 29.2,
+      "ps": 10.6,
+      "ev_sales": 9.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CASTROLIND",
+      "pe": 19.2,
+      "ps": 3.1,
+      "ev_sales": 2.9,
+      "avg_cost": 211.0
+    },
+    {
+      "ticker": "CDSL",
+      "pe": 61.7,
+      "ps": 22.8,
+      "ev_sales": 20.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CERA",
+      "pe": 38.9,
+      "ps": 3.9,
+      "ev_sales": 3.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CGRAPHICS",
+      "pe": 23.1,
+      "ps": null,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CIPLA",
+      "pe": 28.2,
+      "ps": 3.9,
+      "ev_sales": 3.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CMSINFO",
+      "pe": 16.1,
+      "ps": 2.0,
+      "ev_sales": 1.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "COALINDIA",
+      "pe": 9.0,
+      "ps": 1.7,
+      "ev_sales": 1.4,
+      "avg_cost": 382.0
+    },
+    {
+      "ticker": "COHANCE",
+      "pe": 86.9,
+      "ps": 6.9,
+      "ev_sales": 7.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "CONCORDBIO",
+      "pe": 54.2,
+      "ps": 13.3,
+      "ev_sales": 13.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "COROMANDEL",
+      "pe": 30.4,
+      "ps": 1.9,
+      "ev_sales": null,
+      "avg_cost": 2250.7
+    },
+    {
+      "ticker": "DABUR",
+      "pe": 39.9,
+      "ps": 5.7,
+      "ev_sales": 5.6,
+      "avg_cost": 423.5
+    },
+    {
+      "ticker": "DAMCAPITAL",
+      "pe": 15.1,
+      "ps": 4.8,
+      "ev_sales": 2.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "DATAPATTNS",
+      "pe": 101.1,
+      "ps": 29.6,
+      "ev_sales": 26.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "DEEDEV",
+      "pe": 64.6,
+      "ps": 4.4,
+      "ev_sales": 5.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "DIVISLAB",
+      "pe": 69.8,
+      "ps": 17.0,
+      "ev_sales": 16.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "DLF",
+      "pe": 35.2,
+      "ps": 19.0,
+      "ev_sales": null,
+      "avg_cost": 782.5
+    },
+    {
+      "ticker": "DODLA",
+      "pe": 24.9,
+      "ps": 1.6,
+      "ev_sales": 1.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "E2E",
+      "pe": null,
+      "ps": 35.6,
+      "ev_sales": 30.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ECOS",
+      "pe": null,
+      "ps": null,
+      "ev_sales": null,
+      "avg_cost": 125.74
+    },
+    {
+      "ticker": "EDELWEISS",
+      "pe": 16.6,
+      "ps": 1.7,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ELGIEQUIP",
+      "pe": 44.8,
+      "ps": 4.9,
+      "ev_sales": 4.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "EMMBI",
+      "pe": 22.2,
+      "ps": 0.4,
+      "ev_sales": 0.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ENTERO",
+      "pe": 41.4,
+      "ps": 0.7,
+      "ev_sales": 0.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "EXICOM",
+      "pe": null,
+      "ps": 2.1,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "FEDERALBNK",
+      "avg_cost": 284.27
+    },
+    {
+      "ticker": "FINCABLES",
+      "pe": 24.6,
+      "ps": 2.8,
+      "ev_sales": null,
+      "avg_cost": 912.9
+    },
+    {
+      "ticker": "FLUOROCHEM",
+      "pe": 74.7,
+      "ps": 8.6,
+      "ev_sales": 8.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GAIL",
+      "pe": 15.1,
+      "ps": 0.8,
+      "ev_sales": null,
+      "avg_cost": 185.44
+    },
+    {
+      "ticker": "GALAXYSURF",
+      "pe": 25.2,
+      "ps": 1.3,
+      "ev_sales": 1.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GANECOS",
+      "pe": 64.9,
+      "ps": 1.7,
+      "ev_sales": 1.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GENUSPOWER",
+      "pe": 15.4,
+      "ps": 1.9,
+      "ev_sales": 2.2,
+      "avg_cost": 369.89
+    },
+    {
+      "ticker": "GILLETTE",
+      "pe": 47.8,
+      "ps": 8.2,
+      "ev_sales": 8.0,
+      "avg_cost": 7780.5
+    },
+    {
+      "ticker": "GLAND",
+      "pe": 35.1,
+      "ps": 5.6,
+      "ev_sales": 5.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GODFRYPHLP",
+      "pe": 23.0,
+      "ps": 5.5,
+      "ev_sales": 5.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GODREJCP",
+      "pe": 55.3,
+      "ps": 6.8,
+      "ev_sales": 7.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GODREJIND",
+      "pe": 30.5,
+      "ps": 1.5,
+      "ev_sales": null,
+      "avg_cost": 1251.0
+    },
+    {
+      "ticker": "GRAVITA",
+      "pe": 32.9,
+      "ps": 2.9,
+      "ev_sales": 2.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GRINDWELL",
+      "pe": 56.5,
+      "ps": 7.6,
+      "ev_sales": 7.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "GRWRHITECH",
+      "pe": 46.1,
+      "ps": 7.4,
+      "ev_sales": 6.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HAVELLS",
+      "pe": 44.0,
+      "ps": 3.3,
+      "ev_sales": 3.2,
+      "avg_cost": 1574.6
+    },
+    {
+      "ticker": "HCG",
+      "pe": 652.4,
+      "ps": 3.6,
+      "ev_sales": 4.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HCLTECH",
+      "pe": 18.1,
+      "ps": 205.1,
+      "ev_sales": 213.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HDFCBANK",
+      "avg_cost": 890.43
+    },
+    {
+      "ticker": "HDFCLIFE",
+      "pe": 66.5,
+      "ps": 1.3,
+      "ev_sales": 1.2,
+      "avg_cost": 595.0
+    },
+    {
+      "ticker": "HERITGFOOD",
+      "pe": 20.5,
+      "ps": 0.7,
+      "ev_sales": 0.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HINDCOPPER",
+      "pe": 53.1,
+      "ps": 15.9,
+      "ev_sales": 15.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HINDUNILVR",
+      "pe": 48.5,
+      "ps": 8.0,
+      "ev_sales": 7.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HONAUT",
+      "pe": 63.2,
+      "ps": 7.1,
+      "ev_sales": 6.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "HSCL",
+      "pe": 45.7,
+      "ps": 7.4,
+      "ev_sales": 7.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ICRA",
+      "pe": 28.7,
+      "ps": 8.7,
+      "ev_sales": 7.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "IEX",
+      "pe": 22.1,
+      "ps": 14.6,
+      "ev_sales": 12.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "IGI",
+      "pe": 30.0,
+      "ps": 11.9,
+      "ev_sales": 12.1,
+      "avg_cost": 362.9
+    },
+    {
+      "ticker": "IKS",
+      "pe": 40.0,
+      "ps": 8.9,
+      "ev_sales": 8.6,
+      "avg_cost": 1606.37
+    },
+    {
+      "ticker": "INDGN",
+      "pe": 31.5,
+      "ps": 3.6,
+      "ev_sales": 3.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "INDIAMART",
+      "pe": 26.7,
+      "ps": 8.1,
+      "ev_sales": 6.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "INDIASHLTR",
+      "pe": 17.3,
+      "ps": 8.1,
+      "ev_sales": 13.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "INDIGOPNTS",
+      "pe": 33.6,
+      "ps": 3.5,
+      "ev_sales": 3.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "INOXINDIA",
+      "pe": 66.3,
+      "ps": 10.7,
+      "ev_sales": 10.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "INTELLECT",
+      "pe": 30.7,
+      "ps": 3.4,
+      "ev_sales": 3.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "IOC",
+      "pe": 4.7,
+      "ps": 0.3,
+      "ev_sales": 0.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "IRCTC",
+      "pe": 29.9,
+      "ps": 8.0,
+      "ev_sales": 7.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "IRIS",
+      "pe": 35.6,
+      "ps": 3.9,
+      "ev_sales": 2.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ITC",
+      "pe": 17.6,
+      "ps": 4.6,
+      "ev_sales": 4.4,
+      "avg_cost": 416.64
+    },
+    {
+      "ticker": "JAINRESL",
+      "pe": 35.6,
+      "ps": 1.3,
+      "ev_sales": 1.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "JKIL",
+      "pe": 9.6,
+      "ps": 0.6,
+      "ev_sales": null,
+      "avg_cost": 730.15
+    },
+    {
+      "ticker": "JTLIND",
+      "pe": 30.5,
+      "ps": 1.5,
+      "ev_sales": 1.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "JUBLINGREA",
+      "pe": 36.5,
+      "ps": 2.3,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "JYOTHYLAB",
+      "pe": 21.7,
+      "ps": 2.5,
+      "ev_sales": 2.3,
+      "avg_cost": 204.45
+    },
+    {
+      "ticker": "KAJARIACER",
+      "pe": 37.8,
+      "ps": 3.8,
+      "ev_sales": 3.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "KEC",
+      "pe": 23.4,
+      "ps": 0.6,
+      "ev_sales": null,
+      "avg_cost": 909.45
+    },
+    {
+      "ticker": "KFINTECH",
+      "pe": 44.8,
+      "ps": 11.9,
+      "ev_sales": 11.1,
+      "avg_cost": 902.5
+    },
+    {
+      "ticker": "KIRLOSBROS",
+      "pe": 40.7,
+      "ps": 3.3,
+      "ev_sales": null,
+      "avg_cost": 2323.6
+    },
+    {
+      "ticker": "KIRLOSENG",
+      "pe": 51.0,
+      "ps": 3.8,
+      "ev_sales": 4.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "KNRCON",
+      "pe": 9.0,
+      "ps": 1.5,
+      "ev_sales": null,
+      "avg_cost": 194.77
+    },
+    {
+      "ticker": "KPRMILL",
+      "pe": 45.0,
+      "ps": 5.9,
+      "ev_sales": null,
+      "avg_cost": 1181.2
+    },
+    {
+      "ticker": "KRBL",
+      "pe": 13.6,
+      "ps": 1.4,
+      "ev_sales": 1.3,
+      "avg_cost": 391.39
+    },
+    {
+      "ticker": "KRN",
+      "pe": 99.6,
+      "ps": 13.4,
+      "ev_sales": 12.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "KRONOX",
+      "pe": 20.4,
+      "ps": 5.6,
+      "ev_sales": 5.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "LALPATHLAB",
+      "pe": 52.5,
+      "ps": 10.1,
+      "ev_sales": 9.5,
+      "avg_cost": 1449.55
+    },
+    {
+      "ticker": "LAURUSLABS",
+      "pe": 83.4,
+      "ps": 10.9,
+      "ev_sales": 11.3,
+      "avg_cost": 772.83
+    },
+    {
+      "ticker": "LEMONTREE",
+      "pe": 39.3,
+      "ps": 6.2,
+      "ev_sales": null,
+      "avg_cost": 159.35
+    },
+    {
+      "ticker": "LINDEINDIA",
+      "pe": 112.6,
+      "ps": 24.4,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "LUPIN",
+      "pe": 20.0,
+      "ps": 3.8,
+      "ev_sales": 3.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "M&M",
+      "pe": 20.2,
+      "ps": 1.8,
+      "ev_sales": null,
+      "avg_cost": 3146.7
+    },
+    {
+      "ticker": "MACPOWER",
+      "pe": 31.8,
+      "ps": 3.2,
+      "ev_sales": 3.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "MAHLOG",
+      "pe": 1487.3,
+      "ps": 0.5,
+      "ev_sales": 0.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "MARICO",
+      "pe": 60.3,
+      "ps": 7.8,
+      "ev_sales": 7.5,
+      "avg_cost": 728.85
+    },
+    {
+      "ticker": "MARKSANS",
+      "pe": 27.9,
+      "ps": 4.0,
+      "ev_sales": 3.6,
+      "avg_cost": 238.0
+    },
+    {
+      "ticker": "MATRIMONY",
+      "pe": 24.5,
+      "ps": 1.7,
+      "ev_sales": 1.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "MEDIASSIST",
+      "pe": 29.8,
+      "ps": 3.0,
+      "ev_sales": 2.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "METROPOLIS",
+      "pe": 59.5,
+      "ps": 6.9,
+      "ev_sales": 6.7,
+      "avg_cost": 422.5
+    },
+    {
+      "ticker": "MRF",
+      "pe": 22.7,
+      "ps": 1.8,
+      "ev_sales": 1.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "MSTC",
+      "pe": 22.0,
+      "ps": 13.0,
+      "ev_sales": 10.3,
+      "avg_cost": 568.61
+    },
+    {
+      "ticker": "MSUMI",
+      "pe": 40.0,
+      "ps": 2.2,
+      "ev_sales": null,
+      "avg_cost": 39.73
+    },
+    {
+      "ticker": "MTARTECH",
+      "pe": 277.1,
+      "ps": 30.0,
+      "ev_sales": 27.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NAUKRI",
+      "pe": 43.9,
+      "ps": 19.3,
+      "ev_sales": 19.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "pe": 56.4,
+      "ps": 11.4,
+      "ev_sales": 11.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NEOGEN",
+      "pe": 179.7,
+      "ps": 6.2,
+      "ev_sales": 8.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NESTLEIND",
+      "pe": 77.4,
+      "ps": 11.7,
+      "ev_sales": 11.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "pe": 61.0,
+      "ps": 36.7,
+      "ev_sales": 35.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NEWGEN",
+      "pe": 22.5,
+      "ps": 4.2,
+      "ev_sales": 3.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NFL",
+      "pe": 18.1,
+      "ps": 0.2,
+      "ev_sales": null,
+      "avg_cost": 98.95
+    },
+    {
+      "ticker": "NHPC",
+      "pe": 27.2,
+      "ps": 6.5,
+      "ev_sales": null,
+      "avg_cost": 81.39
+    },
+    {
+      "ticker": "NMDC",
+      "avg_cost": 71.03
+    },
+    {
+      "ticker": "NOCIL",
+      "pe": 48.5,
+      "ps": 2.1,
+      "ev_sales": 1.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "NORTHARC",
+      "pe": 11.8,
+      "ps": 3.4,
+      "ev_sales": 11.8,
+      "avg_cost": 292.35
+    },
+    {
+      "ticker": "NRBBEARING",
+      "pe": 29.1,
+      "ps": 3.1,
+      "ev_sales": 3.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ONESOURCE",
+      "pe": null,
+      "ps": 13.1,
+      "ev_sales": 13.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PAGEIND",
+      "pe": 58.3,
+      "ps": 8.5,
+      "ev_sales": 8.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PAISALO",
+      "pe": 22.2,
+      "ps": 10.0,
+      "ev_sales": null,
+      "avg_cost": 52.82
+    },
+    {
+      "ticker": "PARADEEP",
+      "avg_cost": 207.82
+    },
+    {
+      "ticker": "PARAGMILK",
+      "pe": 21.7,
+      "ps": 0.8,
+      "ev_sales": 0.9,
+      "avg_cost": 270.98
+    },
+    {
+      "ticker": "PARAS",
+      "pe": 127.6,
+      "ps": 23.5,
+      "ev_sales": 18.2,
+      "avg_cost": 822.0
+    },
+    {
+      "ticker": "PERSISTENT",
+      "pe": 39.9,
+      "ps": 5.0,
+      "ev_sales": 5.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PETRONET",
+      "pe": 11.1,
+      "ps": 1.0,
+      "ev_sales": null,
+      "avg_cost": 295.91
+    },
+    {
+      "ticker": "PFC",
+      "pe": 5.5,
+      "ps": 3.0,
+      "ev_sales": 24.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PGIL",
+      "pe": 30.1,
+      "ps": 1.7,
+      "ev_sales": 1.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PIDILITIND",
+      "pe": 65.9,
+      "ps": 11.0,
+      "ev_sales": 10.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PNBHOUSING",
+      "pe": 11.4,
+      "ps": 6.7,
+      "ev_sales": null,
+      "avg_cost": 1109.0
+    },
+    {
+      "ticker": "POCL",
+      "pe": 30.9,
+      "ps": 1.4,
+      "ev_sales": 1.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "POLYMED",
+      "pe": 49.9,
+      "ps": 8.6,
+      "ev_sales": 8.0,
+      "avg_cost": 2063.1
+    },
+    {
+      "ticker": "PRAJIND",
+      "pe": 261.5,
+      "ps": 2.0,
+      "ev_sales": 1.8,
+      "avg_cost": 478.5
+    },
+    {
+      "ticker": "PRESTIGE",
+      "pe": 53.7,
+      "ps": 5.0,
+      "ev_sales": null,
+      "avg_cost": 1645.0
+    },
+    {
+      "ticker": "PRIVISCL",
+      "pe": 41.2,
+      "ps": 5.3,
+      "ev_sales": 5.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "PTC",
+      "pe": 9.2,
+      "ps": 0.3,
+      "ev_sales": 0.2,
+      "avg_cost": 188.95
+    },
+    {
+      "ticker": "QPOWER",
+      "pe": 81.9,
+      "ps": 10.5,
+      "ev_sales": 10.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RADIANTCMS",
+      "pe": 13.3,
+      "ps": 1.0,
+      "ev_sales": 0.9,
+      "avg_cost": 38.98
+    },
+    {
+      "ticker": "RAILTEL",
+      "avg_cost": 264.0
+    },
+    {
+      "ticker": "RAIN",
+      "pe": 21.3,
+      "ps": 0.4,
+      "ev_sales": 0.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RATEGAIN",
+      "avg_cost": 457.8
+    },
+    {
+      "ticker": "RATNAMANI",
+      "pe": 38.1,
+      "ps": 4.1,
+      "ev_sales": 4.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RECLTD",
+      "pe": 5.8,
+      "ps": 4.1,
+      "ev_sales": 25.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RELAXO",
+      "pe": 50.1,
+      "ps": 3.3,
+      "ev_sales": 3.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RELIANCE",
+      "avg_cost": 1339.6
+    },
+    {
+      "ticker": "REPCOHOME",
+      "pe": 5.1,
+      "ps": 2.9,
+      "ev_sales": 16.4,
+      "avg_cost": 391.15
+    },
+    {
+      "ticker": "RITES",
+      "pe": 24.8,
+      "ps": 4.2,
+      "ev_sales": 3.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ROLEXRINGS",
+      "pe": 27.4,
+      "ps": 3.4,
+      "ev_sales": 3.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RPGLIFE",
+      "pe": 32.8,
+      "ps": 5.3,
+      "ev_sales": 5.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "RVNL",
+      "avg_cost": 300.85
+    },
+    {
+      "ticker": "SAGILITY",
+      "pe": 19.7,
+      "ps": 2.5,
+      "ev_sales": 2.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SAILIFE",
+      "pe": 75.1,
+      "ps": 11.9,
+      "ev_sales": 11.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SAMMAANCAP",
+      "pe": null,
+      "ps": null,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SANSERA",
+      "pe": 55.7,
+      "ps": 5.2,
+      "ev_sales": 5.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SCHNEIDER",
+      "pe": 147.2,
+      "ps": 10.8,
+      "ev_sales": 9.8,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SENORES",
+      "pe": 50.3,
+      "ps": 9.7,
+      "ev_sales": 8.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SHAILY",
+      "pe": 74.2,
+      "ps": 12.7,
+      "ev_sales": 13.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SHARDA",
+      "pe": 12.1,
+      "ps": 1.6,
+      "ev_sales": 1.5,
+      "avg_cost": 880.25
+    },
+    {
+      "ticker": "SHILCHAR",
+      "pe": 32.5,
+      "ps": 7.9,
+      "ev_sales": 6.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SKFINDIA",
+      "pe": 30.4,
+      "ps": 2.1,
+      "ev_sales": 2.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SOLARINDS",
+      "pe": 97.5,
+      "ps": 16.6,
+      "ev_sales": 15.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SOMANYCERA",
+      "pe": 26.2,
+      "ps": 0.8,
+      "ev_sales": null,
+      "avg_cost": 556.75
+    },
+    {
+      "ticker": "SONACOMS",
+      "pe": 58.6,
+      "ps": 8.4,
+      "ev_sales": 8.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SRF",
+      "pe": 43.5,
+      "ps": 5.1,
+      "ev_sales": 5.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "STARHEALTH",
+      "pe": 60.2,
+      "ps": 1.9,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "STLTECH",
+      "avg_cost": 109.89
+    },
+    {
+      "ticker": "STYRENIX",
+      "pe": 21.6,
+      "ps": 1.1,
+      "ev_sales": 1.2,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SUNDARMFIN",
+      "pe": 23.8,
+      "ps": 10.9,
+      "ev_sales": 24.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SUNDRMFAST",
+      "pe": 30.7,
+      "ps": 2.9,
+      "ev_sales": 2.9,
+      "avg_cost": 966.7
+    },
+    {
+      "ticker": "SUNPHARMA",
+      "pe": 38.4,
+      "ps": 7.5,
+      "ev_sales": 6.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SUNTECK",
+      "pe": 23.2,
+      "ps": 4.2,
+      "ev_sales": null,
+      "avg_cost": 382.85
+    },
+    {
+      "ticker": "SUPREMEIND",
+      "pe": 46.4,
+      "ps": 4.0,
+      "ev_sales": 4.0,
+      "avg_cost": null
+    },
+    {
+      "ticker": "SUZLON",
+      "pe": 25.7,
+      "ps": 4.9,
+      "ev_sales": null,
+      "avg_cost": 61.12
+    },
+    {
+      "ticker": "SWIGGY",
+      "avg_cost": 211.18
+    },
+    {
+      "ticker": "SYNGENE",
+      "pe": 56.2,
+      "ps": 4.8,
+      "ev_sales": 4.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TARIL",
+      "pe": 37.9,
+      "ps": 4.0,
+      "ev_sales": 3.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TARSONS",
+      "pe": 97.3,
+      "ps": 3.3,
+      "ev_sales": 3.9,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TATACOMM",
+      "avg_cost": 1380.0
+    },
+    {
+      "ticker": "TATACONSUM",
+      "pe": 70.6,
+      "ps": 5.4,
+      "ev_sales": 5.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TATAELXSI",
+      "pe": 39.6,
+      "ps": 6.6,
+      "ev_sales": 6.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TATATECH",
+      "pe": 55.5,
+      "ps": 5.5,
+      "ev_sales": 5.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TDPOWERSYS",
+      "pe": 82.7,
+      "ps": 10.7,
+      "ev_sales": 9.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TEXRAIL",
+      "pe": 22.3,
+      "ps": 1.0,
+      "ev_sales": null,
+      "avg_cost": 145.97
+    },
+    {
+      "ticker": "TIMETECHNO",
+      "avg_cost": 221.57
+    },
+    {
+      "ticker": "TINNA",
+      "pe": 29.7,
+      "ps": 2.9,
+      "ev_sales": 3.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TITAGARH",
+      "avg_cost": 771.26
+    },
+    {
+      "ticker": "TITAN",
+      "pe": 76.8,
+      "ps": 4.5,
+      "ev_sales": 4.7,
+      "avg_cost": 3700.0
+    },
+    {
+      "ticker": "TRENT",
+      "pe": 98.7,
+      "ps": 8.4,
+      "ev_sales": 7.8,
+      "avg_cost": 3180.31
+    },
+    {
+      "ticker": "TRITURBINE",
+      "pe": 60.9,
+      "ps": 9.8,
+      "ev_sales": 9.4,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TTKPRESTIG",
+      "pe": 45.6,
+      "ps": 2.5,
+      "ev_sales": null,
+      "avg_cost": null
+    },
+    {
+      "ticker": "TVSSCS",
+      "pe": 52.7,
+      "ps": 0.5,
+      "ev_sales": 0.7,
+      "avg_cost": null
+    },
+    {
+      "ticker": "UFLEX",
+      "pe": 9.7,
+      "ps": 0.2,
+      "ev_sales": null,
+      "avg_cost": 611.95
+    },
+    {
+      "ticker": "UJJIVANSFB",
+      "pe": 16.5,
+      "ps": 2.7,
+      "ev_sales": 2.8,
+      "avg_cost": 49.1
+    },
+    {
+      "ticker": "UNIECOM",
+      "pe": 50.0,
+      "ps": 4.9,
+      "ev_sales": 4.9,
+      "avg_cost": 91.81
+    },
+    {
+      "ticker": "UNIMECH",
+      "pe": 93.6,
+      "ps": 24.6,
+      "ev_sales": 22.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "UNIPARTS",
+      "pe": 19.9,
+      "ps": 2.7,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "V2RETAIL",
+      "pe": 51.0,
+      "ps": 2.8,
+      "ev_sales": 3.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "VAIBHAVGBL",
+      "pe": 15.7,
+      "ps": 1.1,
+      "ev_sales": 1.1,
+      "avg_cost": null
+    },
+    {
+      "ticker": "VEDL",
+      "pe": 16.7,
+      "ps": 1.5,
+      "ev_sales": null,
+      "avg_cost": 31.57
+    },
+    {
+      "ticker": "VGUARD",
+      "pe": 44.5,
+      "ps": 2.3,
+      "ev_sales": 2.2,
+      "avg_cost": 370.0
+    },
+    {
+      "ticker": "VIJAYA",
+      "pe": 79.8,
+      "ps": 16.9,
+      "ev_sales": 16.6,
+      "avg_cost": 930.05
+    },
+    {
+      "ticker": "VMM",
+      "pe": 65.8,
+      "ps": 4.3,
+      "ev_sales": null,
+      "avg_cost": 124.93
+    },
+    {
+      "ticker": "VOLTAMP",
+      "pe": 33.5,
+      "ps": 4.7,
+      "ev_sales": 4.6,
+      "avg_cost": null
+    },
+    {
+      "ticker": "WAAREERTL",
+      "pe": 21.6,
+      "ps": 1242.3,
+      "ev_sales": 1186.4,
+      "avg_cost": 919.91
+    },
+    {
+      "ticker": "WABAG",
+      "pe": 27.7,
+      "ps": 3.0,
+      "ev_sales": 2.3,
+      "avg_cost": 1468.0
+    },
+    {
+      "ticker": "WAKEFIT",
+      "pe": 21.5,
+      "ps": 2.9,
+      "ev_sales": 2.5,
+      "avg_cost": null
+    },
+    {
+      "ticker": "WELSPUNLIV",
+      "pe": 74.5,
+      "ps": 1.6,
+      "ev_sales": null,
+      "avg_cost": 142.76
+    },
+    {
+      "ticker": "WENDT",
+      "pe": 109.3,
+      "ps": 6.7,
+      "ev_sales": 6.3,
+      "avg_cost": null
+    },
+    {
+      "ticker": "ZOMATO",
+      "avg_cost": 270.13
+    },
+    {
+      "ticker": "ZYDUSLIFE",
+      "pe": 21.4,
+      "ps": 4.0,
+      "ev_sales": 4.3,
+      "avg_cost": 948.6
+    }
+  ],
+  "avg_by_ticker": {
+    "ANGELONE": 226.05,
+    "APOLLOHOSP": 7000.0,
+    "ASTERDM": 558.8,
+    "ASTRAL": 1534.0,
+    "BHARTIARTL": 1941.9,
+    "BIKAJI": 710.0,
+    "CASTROLIND": 211.0,
+    "COALINDIA": 382.0,
+    "DABUR": 423.5,
+    "LALPATHLAB": 1449.55,
+    "ECOS": 125.74,
+    "GENUSPOWER": 369.89,
+    "GILLETTE": 7780.5,
+    "HDFCBANK": 890.43,
+    "HDFCLIFE": 595.0,
+    "HAVELLS": 1574.6,
+    "ITC": 416.64,
+    "IGI": 362.9,
+    "IKS": 1606.37,
+    "JYOTHYLAB": 204.45,
+    "KFINTECH": 902.5,
+    "KRBL": 391.39,
+    "LAURUSLABS": 772.83,
+    "LEMONTREE": 159.35,
+    "MSTC": 568.61,
+    "MARICO": 728.85,
+    "MARKSANS": 238.0,
+    "METROPOLIS": 422.5,
+    "NORTHARC": 292.35,
+    "PTC": 188.95,
+    "PARAGMILK": 270.98,
+    "PARAS": 822.0,
+    "POLYMED": 2063.1,
+    "PRAJIND": 478.5,
+    "RADIANTCMS": 38.98,
+    "RATEGAIN": 457.8,
+    "RELIANCE": 1339.6,
+    "REPCOHOME": 391.15,
+    "SHARDA": 880.25,
+    "SUNDRMFAST": 966.7,
+    "TITAN": 3700.0,
+    "TRENT": 3180.31,
+    "UJJIVANSFB": 49.1,
+    "UNIECOM": 91.81,
+    "VGUARD": 370.0,
+    "WABAG": 1468.0,
+    "VIJAYA": 930.05,
+    "WAAREERTL": 919.91,
+    "ZYDUSLIFE": 948.6
+  },
+  "notes": {
+    "pe_policy": "Trailing P/E (TTM) \u2014 price on what was earned, not broker hope. Blank for InvITs and negative-EPS names.",
+    "verified_live_prices": "INDmoney live prices spot-checked vs sheet GOOGLEFINANCE for TITAN/TRENT/GILLETTE/ITC/INDIAMART/IGI (19-Jun-2026)"
+  }
+}

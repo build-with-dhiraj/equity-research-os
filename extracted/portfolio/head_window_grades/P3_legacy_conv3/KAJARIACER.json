@@ -1,0 +1,32 @@
+{
+  "ticker": "KAJARIACER",
+  "company": "Kajaria Ceramics Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 750,
+  "iv_base": 1000,
+  "iv_high": 1350,
+  "margin_of_safety_pct": -10.6,
+  "required_mos_pct": 25,
+  "buy_below": 750,
+  "sell_target": 1350,
+  "current_price": 1155.5,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[business-model-matters-in-capital-returns]]"
+  ],
+  "one_line_thesis": "Kajaria is India's largest, most-trusted tile brand with a clean net-cash balance sheet and a disciplined owner-operator \u2014 but tiles are a cyclical, gas-cost-exposed, commodity-adjacent business with ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

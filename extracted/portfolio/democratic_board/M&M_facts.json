@@ -1,0 +1,24 @@
+{
+  "ticker": "M&M",
+  "company": "Mahindra & Mahindra Ltd",
+  "as_of": "2026-06-20T02:19:12.966366+00:00",
+  "units": 1,
+  "market_value": 3074.8,
+  "avg_cost": 3146.7,
+  "live_price": 3074.8,
+  "pl_pct": -2.3,
+  "pnl_if_sold_full": -71.9,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -42.8,
+  "iv_base": 2155.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/M&M.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

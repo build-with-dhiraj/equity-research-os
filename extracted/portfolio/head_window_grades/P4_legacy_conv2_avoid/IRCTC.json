@@ -1,0 +1,31 @@
+{
+  "ticker": "IRCTC",
+  "company": "Indian Railway Catering & Tourism Corporation Ltd",
+  "brain_model": "utility-psu",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 316,
+  "iv_base": 387,
+  "iv_high": 475,
+  "margin_of_safety_pct": -35.1,
+  "required_mos_pct": 40,
+  "buy_below": 232,
+  "sell_target": 475,
+  "current_price": 521.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[beware-institutional-monopolies]]",
+    "[[seek-businesses-with-durable-competitive-advantages]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[seek-predictable-businesses]]",
+    "[[beware-of-unsustainable-government-dependency]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+    "[[capitalize-on-cheap-funding-for-hard-assets]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "IRCTC is a government-mandated near-monopoly toll-collector on Indian rail travel (e-ticketing convenience fee, on-board + station catering, \"Rail Neer\" packaged water, and rail tourism) with stellar ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

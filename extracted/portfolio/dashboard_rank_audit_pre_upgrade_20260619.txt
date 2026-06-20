@@ -1,0 +1,260 @@
+=== ACTION DASHBOARD RANK AUDIT ===
+Rows (excl TOO_HARD): 209
+Mismatches vs canonical (dossier verdict/conv/mos): 200
+Mismatches vs live-derived MoS reorder: 202
+
+Top 12 — ACTUAL sheet:
+  #  1 INDIAMART    COMPOUND conv4 mos_doss=16.6 mos_live=16.0
+  #  2 3MINDIA      WATCH    conv4 mos_doss=-999.0 mos_live=-57.4
+  #  3 HINDUNILVR   WATCH    conv4 mos_doss=-18.2 mos_live=-25.2
+  #  4 TITAN        WATCH    conv4 mos_doss=-53.5 mos_live=-135.0
+  #  5 NESTLEIND    WATCH    conv4 mos_doss=-66.7 mos_live=-196.9
+  #  6 GILLETTE     WATCH    conv4 mos_doss=-101.4 mos_live=-103.8
+  #  7 TRENT        WATCH    conv4 mos_doss=-152.6 mos_live=-175.5
+  #  8 JYOTHYLAB    WATCH    conv3 mos_doss=24.0 mos_live=24.9
+  #  9 DAMCAPITAL   WATCH    conv3 mos_doss=15.7 mos_live=15.2
+  # 10 UNIECOM      WATCH    conv3 mos_doss=49.0 mos_live=13.1
+  # 11 PFC          WATCH    conv3 mos_doss=14.4 mos_live=11.1
+  # 12 RECLTD       WATCH    conv3 mos_doss=13.0 mos_live=11.2
+
+Top 12 — EXPECTED (canonical dossier sort):
+  #  1 INDIAMART    COMPOUND conv4 mos=16.6
+  #  2 HINDUNILVR   WATCH    conv4 mos=-18.2
+  #  3 TITAN        WATCH    conv4 mos=-53.5
+  #  4 NESTLEIND    WATCH    conv4 mos=-66.7
+  #  5 GILLETTE     WATCH    conv4 mos=-101.4
+  #  6 TRENT        WATCH    conv4 mos=-152.6
+  #  7 3MINDIA      WATCH    conv4 mos=-999.0
+  #  8 3MINDIA      WATCH    conv4 mos=-999.0
+  #  9 UNIECOM      WATCH    conv3 mos=49.0
+  # 10 JYOTHYLAB    WATCH    conv3 mos=24.0
+  # 11 PTC          WATCH    conv3 mos=20.0
+  # 12 DAMCAPITAL   WATCH    conv3 mos=15.7
+
+--- OUT OF ORDER (canonical v2 key) ---
+  3MINDIA      #193 → #  8 (-185)  WATCH conv4 mos=-999.0
+  HONAUT       #199 → # 81 (-118)  WATCH conv3 mos=-999.0
+  GRINDWELL    #198 → # 80 (-118)  WATCH conv3 mos=-999.0
+  DODLA        #196 → # 78 (-118)  WATCH conv3 mos=-999.0
+  GALAXYSURF   #195 → # 79 (-116)  WATCH conv3 mos=-999.0
+  SUPREMEIND   #197 → # 83 (-114)  WATCH conv3 mos=-999.0
+  NAUKRI       #194 → # 82 (-112)  WATCH conv3 mos=-999.0
+  ONESOURCE    #140 → #148 (+8)  WATCH conv2 mos=-37.0
+  TTKPRESTIG   #135 → #143 (+8)  WATCH conv2 mos=-34.0
+  NORTHARC     # 91 → # 99 (+8)  WATCH conv2 mos=0.0
+  RVNL         #192 → #199 (+7)  WATCH conv2 mos=-295.1
+  SHAILY       #191 → #198 (+7)  WATCH conv2 mos=-157.5
+  AEROFLEX     #190 → #197 (+7)  WATCH conv2 mos=-156.9
+  PGIL         #189 → #196 (+7)  WATCH conv2 mos=-139.5
+  UNIMECH      #188 → #195 (+7)  WATCH conv2 mos=-134.1
+  PRIVISCL     #187 → #194 (+7)  WATCH conv2 mos=-114.0
+  NEOGEN       #186 → #193 (+7)  WATCH conv2 mos=-110.0
+  FLUOROCHEM   #185 → #192 (+7)  WATCH conv2 mos=-109.8
+  MTARTECH     #184 → #191 (+7)  WATCH conv2 mos=-90.0
+  ANANTRAJ     #183 → #190 (+7)  WATCH conv2 mos=-84.0
+  GANECOS      #182 → #189 (+7)  WATCH conv2 mos=-82.0
+  TATACONSUM   #181 → #188 (+7)  WATCH conv2 mos=-80.9
+  TATATECH     #180 → #187 (+7)  WATCH conv2 mos=-78.3
+  HINDCOPPER   #179 → #186 (+7)  WATCH conv2 mos=-77.2
+  NAVINFLUOR   #178 → #185 (+7)  WATCH conv2 mos=-76.3
+  MAHLOG       #177 → #184 (+7)  WATCH conv2 mos=-74.1
+  TDPOWERSYS   #176 → #183 (+7)  WATCH conv2 mos=-73.1
+  SYNGENE      #175 → #182 (+7)  WATCH conv2 mos=-71.4
+  WAKEFIT      #174 → #181 (+7)  WATCH conv2 mos=-71.0
+  HAVELLS      #173 → #180 (+7)  WATCH conv2 mos=-69.4
+  ATLANTAELE   #172 → #179 (+7)  WATCH conv2 mos=-65.4
+  JAINRESL     #171 → #178 (+7)  WATCH conv2 mos=-65.2
+  APOLLOHOSP   #170 → #177 (+7)  WATCH conv2 mos=-64.9
+  INOXINDIA    #169 → #176 (+7)  WATCH conv2 mos=-62.8
+  PRAJIND      #168 → #175 (+7)  WATCH conv2 mos=-61.0
+  AETHER       #167 → #174 (+7)  WATCH conv2 mos=-60.7
+  BSE          #166 → #173 (+7)  WATCH conv2 mos=-57.0
+  GRAVITA      #165 → #172 (+7)  WATCH conv2 mos=-55.3
+  SWIGGY       #164 → #171 (+7)  WATCH conv2 mos=-54.7
+  GLAND        #163 → #170 (+7)  WATCH conv2 mos=-54.7
+  WENDT        #162 → #169 (+7)  WATCH conv2 mos=-54.2
+  BHAGYANGR    #161 → #168 (+7)  WATCH conv2 mos=-52.2
+  RAILTEL      #160 → #167 (+7)  WATCH conv2 mos=-49.8
+  SENORES      #159 → #166 (+7)  WATCH conv2 mos=-49.2
+  DEEDEV       #158 → #165 (+7)  WATCH conv2 mos=-48.0
+  QPOWER       #157 → #164 (+7)  WATCH conv2 mos=-47.8
+  KRN          #156 → #163 (+7)  WATCH conv2 mos=-46.7
+  SONACOMS     #155 → #162 (+7)  WATCH conv2 mos=-46.5
+  PARAS        #154 → #161 (+7)  WATCH conv2 mos=-45.0
+  KRBL         #153 → #160 (+7)  WATCH conv2 mos=-45.0
+  POCL         #152 → #159 (+7)  WATCH conv2 mos=-44.0
+  AZAD         #151 → #158 (+7)  WATCH conv2 mos=-43.3
+  POLYMED      #150 → #157 (+7)  WATCH conv2 mos=-42.2
+  RITES        #149 → #156 (+7)  WATCH conv2 mos=-40.3
+  JUBLINGREA   #148 → #155 (+7)  WATCH conv2 mos=-40.0
+  ENTERO       #147 → #154 (+7)  WATCH conv2 mos=-39.0
+  BIOCON       #146 → #153 (+7)  WATCH conv2 mos=-38.7
+  TINNA        #145 → #152 (+7)  WATCH conv2 mos=-37.8
+  IEX          #144 → #151 (+7)  WATCH conv2 mos=-37.6
+  RELAXO       #143 → #150 (+7)  WATCH conv2 mos=-37.1
+  ZOMATO       #142 → #149 (+7)  WATCH conv2 mos=-37.0
+  UJJIVANSFB   #139 → #146 (+7)  WATCH conv2 mos=-35.4
+  IRCTC        #138 → #145 (+7)  WATCH conv2 mos=-35.1
+  TATACOMM     #137 → #144 (+7)  WATCH conv2 mos=-34.2
+  RELIANCE     #134 → #141 (+7)  WATCH conv2 mos=-33.8
+  DIVISLAB     #133 → #140 (+7)  WATCH conv2 mos=-33.6
+  V2RETAIL     #132 → #139 (+7)  WATCH conv2 mos=-32.4
+  SAILIFE      #131 → #138 (+7)  WATCH conv2 mos=-32.0
+  AKUMS        #130 → #137 (+7)  WATCH conv2 mos=-32.0
+  UNIPARTS     #129 → #136 (+7)  WATCH conv2 mos=-30.7
+  TARIL        #128 → #135 (+7)  WATCH conv2 mos=-29.9
+  CIPLA        #127 → #134 (+7)  WATCH conv2 mos=-28.3
+  WAAREERTL    #126 → #133 (+7)  WATCH conv2 mos=-26.8
+  INDGN        #125 → #132 (+7)  WATCH conv2 mos=-26.6
+  SANSERA      #124 → #131 (+7)  WATCH conv2 mos=-25.7
+  ROLEXRINGS   #123 → #130 (+7)  WATCH conv2 mos=-25.0
+  INTELLECT    #122 → #129 (+7)  WATCH conv2 mos=-23.8
+  NRBBEARING   #121 → #128 (+7)  WATCH conv2 mos=-23.0
+  ADVENZYMES   #120 → #127 (+7)  WATCH conv2 mos=-22.2
+  ALTIUS       #119 → #126 (+7)  WATCH conv2 mos=-22.0
+  PARAGMILK    #118 → #125 (+7)  WATCH conv2 mos=-20.4
+  GENUSPOWER   #117 → #124 (+7)  WATCH conv2 mos=-19.4
+  CMSINFO      #116 → #123 (+7)  WATCH conv2 mos=-18.0
+  MEDIASSIST   #115 → #122 (+7)  WATCH conv2 mos=-17.6
+  NOCIL        #114 → #121 (+7)  WATCH conv2 mos=-16.8
+  HCLTECH      #113 → #120 (+7)  WATCH conv2 mos=-16.7
+  COALINDIA    #112 → #119 (+7)  WATCH conv2 mos=-16.5
+  IOC          #111 → #118 (+7)  WATCH conv2 mos=-16.4
+  CGRAPHICS    #110 → #117 (+7)  WATCH conv2 mos=-16.2
+  E2E          #109 → #116 (+7)  WATCH conv2 mos=-15.0
+  INDIGOPNTS   #108 → #115 (+7)  WATCH conv2 mos=-12.0
+  MRF          #107 → #114 (+7)  WATCH conv2 mos=-11.9
+  EMMBI        #106 → #113 (+7)  WATCH conv2 mos=-11.5
+  JTLIND       #105 → #112 (+7)  WATCH conv2 mos=-11.2
+  ALIVUS       #104 → #111 (+7)  WATCH conv2 mos=-10.6
+  FEDERALBNK   #103 → #110 (+7)  WATCH conv2 mos=-10.5
+  SHILCHAR     #102 → #109 (+7)  WATCH conv2 mos=-9.7
+  PARADEEP     #101 → #108 (+7)  WATCH conv2 mos=-9.6
+  SAMMAANCAP   #100 → #107 (+7)  WATCH conv2 mos=-9.0
+  VGUARD       # 99 → #106 (+7)  WATCH conv2 mos=-7.0
+  BALKRISIND   # 98 → #105 (+7)  WATCH conv2 mos=-6.9
+  IRIS         # 97 → #104 (+7)  WATCH conv2 mos=-6.8
+  BBL          # 96 → #103 (+7)  WATCH conv2 mos=-4.6
+  EDELWEISS    # 95 → #102 (+7)  WATCH conv2 mos=-4.5
+  HDFCBANK     # 94 → #101 (+7)  WATCH conv2 mos=-3.3
+  AARTIDRUGS   # 93 → #100 (+7)  WATCH conv2 mos=-3.2
+  MATRIMONY    # 90 → # 97 (+7)  WATCH conv2 mos=0.5
+  COHANCE      # 89 → # 96 (+7)  WATCH conv2 mos=0.7
+  RPGLIFE      # 88 → # 95 (+7)  WATCH conv2 mos=2.2
+  ECOS         # 87 → # 94 (+7)  WATCH conv2 mos=2.5
+  SAGILITY     # 86 → # 93 (+7)  WATCH conv2 mos=7.0
+  TARSONS      # 85 → # 92 (+7)  WATCH conv2 mos=7.1
+  STYRENIX     # 84 → # 91 (+7)  WATCH conv2 mos=9.5
+  SHARDA       # 83 → # 90 (+7)  WATCH conv2 mos=11.6
+  AADHARHFC    # 82 → # 89 (+7)  WATCH conv2 mos=12.0
+  RAIN         # 81 → # 88 (+7)  WATCH conv2 mos=16.0
+  INDIASHLTR   # 80 → # 87 (+7)  WATCH conv2 mos=17.2
+  TVSSCS       # 79 → # 86 (+7)  WATCH conv2 mos=33.2
+  RADIANTCMS   # 78 → # 85 (+7)  WATCH conv2 mos=46.3
+  REPCOHOME    # 77 → # 84 (+7)  WATCH conv2 mos=47.7
+  GRWRHITECH   #141 → #147 (+6)  WATCH conv2 mos=-37.0
+  HCG          #136 → #142 (+6)  WATCH conv2 mos=-34.0
+  EXICOM       # 92 → # 98 (+6)  WATCH conv2 mos=0.0
+  3MINDIA      #  2 → #  8 (+6)  WATCH conv4 mos=-999.0
+  PTC          # 14 → # 11 (-3)  WATCH conv3 mos=20.0
+  DAMCAPITAL   #  9 → # 12 (+3)  WATCH conv3 mos=15.7
+  LINDEINDIA   #203 → #201 (-2)  WATCH conv2 mos=-999.0
+  RATNAMANI    #200 → #202 (+2)  WATCH conv2 mos=-999
+  TATAELXSI    # 59 → # 61 (+2)  WATCH conv3 mos=-41.4
+  SUNDARMFIN   # 43 → # 45 (+2)  WATCH conv3 mos=-27.1
+  NEWGEN       # 13 → # 15 (+2)  WATCH conv3 mos=11.7
+  RECLTD       # 12 → # 14 (+2)  WATCH conv3 mos=13.0
+  PFC          # 11 → # 13 (+2)  WATCH conv3 mos=14.4
+  JYOTHYLAB    #  8 → # 10 (+2)  WATCH conv3 mos=24.0
+  STARHEALTH   #202 → #203 (+1)  WATCH conv2 mos=-999.0
+  HERITGFOOD   #201 → #200 (-1)  WATCH conv2 mos=-999.0
+  SCHNEIDER    # 76 → # 77 (+1)  WATCH conv3 mos=-663.0
+  ASTRAL       # 75 → # 76 (+1)  WATCH conv3 mos=-264.7
+  MACPOWER     # 74 → # 75 (+1)  WATCH conv3 mos=-124.7
+  KIRLOSENG    # 73 → # 74 (+1)  WATCH conv3 mos=-95.9
+  CONCORDBIO   # 72 → # 73 (+1)  WATCH conv3 mos=-91.7
+  METROPOLIS   # 71 → # 72 (+1)  WATCH conv3 mos=-76.0
+  GODREJCP     # 70 → # 71 (+1)  WATCH conv3 mos=-70.9
+  VIJAYA       # 69 → # 70 (+1)  WATCH conv3 mos=-69.0
+  NEULANDLAB   # 68 → # 69 (+1)  WATCH conv3 mos=-66.0
+  CARBORUNIV   # 67 → # 68 (+1)  WATCH conv3 mos=-54.3
+  HSCL         # 66 → # 67 (+1)  WATCH conv3 mos=-53.0
+  CAMS         # 65 → # 66 (+1)  WATCH conv3 mos=-52.3
+  GODFRYPHLP   # 64 → # 65 (+1)  WATCH conv3 mos=-52.1
+  PIDILITIND   # 63 → # 64 (+1)  WATCH conv3 mos=-50.8
+  SUNDRMFAST   # 62 → # 63 (+1)  WATCH conv3 mos=-45.6
+  BOSCHLTD     # 61 → # 62 (+1)  WATCH conv3 mos=-43.2
+  ANTHEM       # 58 → # 59 (+1)  WATCH conv3 mos=-40.9
+  ASIANPAINT   # 57 → # 58 (+1)  WATCH conv3 mos=-40.5
+  MARKSANS     # 56 → # 57 (+1)  WATCH conv3 mos=-40.4
+  SOLARINDS    # 55 → # 56 (+1)  WATCH conv3 mos=-38.8
+  DATAPATTNS   # 54 → # 55 (+1)  WATCH conv3 mos=-37.9
+  ASTRAMICRO   # 53 → # 54 (+1)  WATCH conv3 mos=-35.5
+  MSTC         # 52 → # 53 (+1)  WATCH conv3 mos=-34.0
+  AJAX         # 51 → # 52 (+1)  WATCH conv3 mos=-33.2
+  BLUEJET      # 50 → # 51 (+1)  WATCH conv3 mos=-32.1
+  LALPATHLAB   # 49 → # 50 (+1)  WATCH conv3 mos=-31.9
+  ICRA         # 48 → # 49 (+1)  WATCH conv3 mos=-31.5
+  CDSL         # 47 → # 48 (+1)  WATCH conv3 mos=-29.7
+  PERSISTENT   # 46 → # 47 (+1)  WATCH conv3 mos=-28.7
+  CARERATING   # 45 → # 46 (+1)  WATCH conv3 mos=-27.7
+  KFINTECH     # 42 → # 43 (+1)  WATCH conv3 mos=-27.0
+  SUNPHARMA    # 41 → # 42 (+1)  WATCH conv3 mos=-25.7
+  PAGEIND      # 40 → # 41 (+1)  WATCH conv3 mos=-24.5
+  IKS          # 39 → # 40 (+1)  WATCH conv3 mos=-24.5
+  AIAENG       # 38 → # 39 (+1)  WATCH conv3 mos=-23.0
+  DABUR        # 37 → # 38 (+1)  WATCH conv3 mos=-20.4
+  VOLTAMP      # 36 → # 37 (+1)  WATCH conv3 mos=-17.7
+  KRONOX       # 35 → # 36 (+1)  WATCH conv3 mos=-17.0
+  ASTERDM      # 34 → # 35 (+1)  WATCH conv3 mos=-17.0
+  ITC          # 33 → # 34 (+1)  WATCH conv3 mos=-14.9
+  CASTROLIND   # 32 → # 33 (+1)  WATCH conv3 mos=-14.8
+  CERA         # 31 → # 32 (+1)  WATCH conv3 mos=-14.5
+  SRF          # 30 → # 31 (+1)  WATCH conv3 mos=-13.2
+  SKFINDIA     # 29 → # 30 (+1)  WATCH conv3 mos=-13.0
+  ELGIEQUIP    # 28 → # 29 (+1)  WATCH conv3 mos=-13.0
+  MARICO       # 27 → # 28 (+1)  WATCH conv3 mos=-11.2
+  LUPIN        # 26 → # 27 (+1)  WATCH conv3 mos=-10.9
+  KAJARIACER   # 25 → # 26 (+1)  WATCH conv3 mos=-10.6
+  ZYDUSLIFE    # 24 → # 25 (+1)  WATCH conv3 mos=-10.1
+  APLAPOLLO    # 23 → # 24 (+1)  WATCH conv3 mos=-10.0
+  NMDC         # 22 → # 23 (+1)  WATCH conv3 mos=-3.5
+  HDFCLIFE     # 21 → # 22 (+1)  WATCH conv3 mos=-2.2
+  BERGEPAINT   # 20 → # 21 (+1)  WATCH conv3 mos=-1.5
+  VAIBHAVGBL   # 19 → # 20 (+1)  WATCH conv3 mos=1.5
+  WABAG        # 18 → # 19 (+1)  WATCH conv3 mos=3.7
+  BHARTIARTL   # 17 → # 18 (+1)  WATCH conv3 mos=5.0
+  BSOFT        # 16 → # 17 (+1)  WATCH conv3 mos=6.9
+  TIMETECHNO   # 15 → # 16 (+1)  WATCH conv3 mos=7.7
+  UNIECOM      # 10 → #  9 (-1)  WATCH conv3 mos=49.0
+  TRENT        #  7 → #  6 (-1)  WATCH conv4 mos=-152.6
+  GILLETTE     #  6 → #  5 (-1)  WATCH conv4 mos=-101.4
+  NESTLEIND    #  5 → #  4 (-1)  WATCH conv4 mos=-66.7
+  TITAN        #  4 → #  3 (-1)  WATCH conv4 mos=-53.5
+  HINDUNILVR   #  3 → #  2 (-1)  WATCH conv4 mos=-18.2
+
+--- ADJACENT INVERSIONS (canonical) ---
+  #2 3MINDIA (WATCH c4 mos-999.0) should rank BELOW #3 HINDUNILVR (WATCH c4 mos-18.2)
+  #9 DAMCAPITAL (WATCH c3 mos15.7) should rank BELOW #10 UNIECOM (WATCH c3 mos49.0)
+  #13 NEWGEN (WATCH c3 mos11.7) should rank BELOW #14 PTC (WATCH c3 mos20.0)
+  #43 SUNDARMFIN (WATCH c3 mos-27.1) should rank BELOW #44 BIKAJI (WATCH c3 mos-27.1)
+  #59 TATAELXSI (WATCH c3 mos-41.4) should rank BELOW #60 LAURUSLABS (WATCH c3 mos-41.4)
+  #91 NORTHARC (WATCH c2 mos0.0) should rank BELOW #92 EXICOM (WATCH c2 mos0.0)
+  #135 TTKPRESTIG (WATCH c2 mos-34.0) should rank BELOW #136 HCG (WATCH c2 mos-34.0)
+  #140 ONESOURCE (WATCH c2 mos-37.0) should rank BELOW #141 GRWRHITECH (WATCH c2 mos-37.0)
+  #192 RVNL (WATCH c2 mos-295.1) should rank BELOW #193 3MINDIA (WATCH c4 mos-999.0)
+  #194 NAUKRI (WATCH c3 mos-999.0) should rank BELOW #195 GALAXYSURF (WATCH c3 mos-999.0)
+  #195 GALAXYSURF (WATCH c3 mos-999.0) should rank BELOW #196 DODLA (WATCH c3 mos-999.0)
+  #197 SUPREMEIND (WATCH c3 mos-999.0) should rank BELOW #198 GRINDWELL (WATCH c3 mos-999.0)
+  #200 RATNAMANI (WATCH c2 mos-999) should rank BELOW #201 HERITGFOOD (WATCH c2 mos-999.0)
+  #202 STARHEALTH (WATCH c2 mos-999.0) should rank BELOW #203 LINDEINDIA (WATCH c2 mos-999.0)
+
+Sheet vs dossier verdict/conv drift (8 names — may explain live-MoS mismatch):
+  BSOFT: sheet WATCH/conv2 vs dossier WATCH/conv3
+  MACPOWER: sheet WATCH/conv2 vs dossier WATCH/conv3
+  EXICOM: sheet AVOID/conv1 vs dossier WATCH/conv2
+  JTLIND: sheet WATCH/conv1 vs dossier WATCH/conv2
+  COALINDIA: sheet AVOID/conv2 vs dossier WATCH/conv2
+  POCL: sheet WATCH/conv1 vs dossier WATCH/conv2
+  JAINRESL: sheet AVOID/conv1 vs dossier WATCH/conv2
+  HINDCOPPER: sheet AVOID/conv2 vs dossier WATCH/conv2

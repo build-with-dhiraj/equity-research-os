@@ -1,0 +1,24 @@
+{
+  "ticker": "RELIANCE",
+  "company": "Reliance Industries Ltd",
+  "as_of": "2026-06-20T02:19:12.964875+00:00",
+  "units": 25,
+  "market_value": 32737.5,
+  "avg_cost": 1339.6,
+  "live_price": 1309.5,
+  "pl_pct": -2.2,
+  "pnl_if_sold_full": -361.2,
+  "verdict": "WATCH",
+  "conv": 2,
+  "mos_pct": -33.8,
+  "iv_base": 915.75,
+  "sell_pct_v2": 50,
+  "dossier_path": "vault/research/dossiers/RELIANCE.md",
+  "wc": {
+    "covered": true,
+    "target_hit": false,
+    "fair_value": 1504.2,
+    "upside_to_fv_pct": 14.9
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

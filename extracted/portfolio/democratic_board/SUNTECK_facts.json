@@ -1,0 +1,24 @@
+{
+  "ticker": "SUNTECK",
+  "company": "Sunteck Realty Ltd",
+  "as_of": "2026-06-20T02:19:12.966286+00:00",
+  "units": 10,
+  "market_value": 3261.0,
+  "avg_cost": 382.85,
+  "live_price": 326.1,
+  "pl_pct": -14.8,
+  "pnl_if_sold_full": -567.5,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -43.2,
+  "iv_base": 226.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/SUNTECK.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

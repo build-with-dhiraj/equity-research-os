@@ -1,0 +1,49 @@
+{
+  "director": "vishal-khandelwal",
+  "display": "Vishal Khandelwal",
+  "layer": "perspective",
+  "ticker": "POLYMED",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/vishal-khandelwal/atomic/three-column-analysis-framework.md",
+  "claim_excerpt": "Analyzing a stock through three distinct columns—business, management, and price—ensures a balanced assessment and prevents overemphasis on any single factor.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/vishal-khandelwal/atomic/three-column-analysis-framework.md",
+      "claim": "Analyzing a stock through three distinct columns—business, management, and price—ensures a balanced assessment and prevents overemphasis on any single factor.",
+      "slug": "three-column-analysis-framework"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/vishal-khandelwal/atomic/price-as-separate-and-critical-judgment.md",
+      "claim": "Even a wonderful business run by trustworthy people can be a terrible investment if you pay too much; price must be evaluated independently and not skipped.",
+      "slug": "price-as-separate-and-critical-judgment"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/vishal-khandelwal/raw/vishal-khandelwal-source.md",
+      "claim": "Safal Niveshak / Vishal Khandelwal — captured reasoning-lens source (provenance)",
+      "slug": "vishal-khandelwal-source"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/vishal-khandelwal/atomic/emotional-awareness-over-process-polishing.md",
+      "claim": "Improving investment outcomes requires self-awareness and emotional growth, not just refining checklists or processes.",
+      "slug": "emotional-awareness-over-process-polishing"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/vishal-khandelwal/atomic/self-honesty-as-foundation-for-investing.md",
+      "claim": "Sustained investment success depends on honest self-assessment and confronting uncomfortable truths about one's behavior.",
+      "slug": "self-honesty-as-foundation-for-investing"
+    }
+  ],
+  "runoff_options": null
+}

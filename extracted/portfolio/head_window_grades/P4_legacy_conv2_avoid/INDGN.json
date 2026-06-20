@@ -1,0 +1,32 @@
+{
+  "ticker": "INDGN",
+  "company": "Indegene Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 305,
+  "iv_base": 407,
+  "iv_high": 549,
+  "margin_of_safety_pct": -26.6,
+  "required_mos_pct": 40,
+  "buy_below": 244,
+  "sell_target": 549,
+  "current_price": 523.05,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[stay-within-circle-of-competence]]",
+    "[[circle-of-competence]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[complexity-increases-risk-of-error-and-fraud]]",
+    "[[know-your-circle-of-competence]]",
+    "[[avoid-investing-in-complex-or-unclear-assets]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]"
+  ],
+  "one_line_thesis": "Indegene is the largest pure-play \"digital-first commercialization\" partner to global pharma \u2014 it runs the medical content, regulatory operations, omnichannel marketing and analytics that the world's ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

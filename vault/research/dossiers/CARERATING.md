@@ -3,53 +3,49 @@ note_type: dossier
 ticker: CARERATING
 company: "CARE Ratings Ltd (CareEdge Group)"
 sector: "Credit rating, research & analytics (financial infrastructure / trust-intermediary)"
-status: draft
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: caution
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 964
+iv_base: 1285
+iv_high: 1735
 intrinsic_value_estimate: 1285
-current_price: 1641
+buy_below: 964
+sell_target: 1735
+current_price: 1670.2
 margin_of_safety_pct: -27.7
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+- "Free Press Journal — CARE Ratings Q4 FY26: "Profit +23%, Revenue Rs 130.7 crore (May 2026)"
+- "Recurrence of governance/integrity failures: "the IL&FS forensic audit confirmed employee-level conflicts of interest. If the post-2022 management does not maintain clear separation, the moat is impaired from within."
+- "Whalesbook — CARE Ratings FY26: "Record profit, revenue up 18% consolidated"
 dossier_date: 2026-06-18
 last_close: 1641
-source_articles:
-  - "Free Press Journal — CARE Ratings Q4 FY26: Profit +23%, Revenue Rs 130.7 crore (May 2026)"
-  - "Whalesbook — CARE Ratings FY26: Record profit, revenue up 18% consolidated"
-  - "Screener.in — CARERATING consolidated financials FY20-FY26 (accessed Jun 2026)"
-  - "ReflectionsVista — CRISIL, ICRA, CARE 360-degree comparison (2025)"
-  - "ProInvest Nirmiti Substack — CARE Rating AAA Business Model analysis"
-  - "NewsClick / MoneyLife / Business Standard — IL&FS controversy, SEBI penalties 2019-2020"
-  - "ScanX / Wikipedia — CareEdge Group international subsidiaries, ESG license (Mar 2026)"
-  - "Alpha Spread — CARERATING intrinsic value Rs 1,268 (DCF + multiples, Jun 2026)"
+source_articles: 
 cites_principles:
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
   - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[intrinsic-value-discount-to-value]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[margin-of-safety-against-uncertainty]]"
   - "[[use-long-term-averages-and-conservative-estimates]]"
   - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[calculate-intrinsic-value-using-discounted-earnings]]"
   - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[discount-future-cash-flows-to-present-value]]"
-kill_criteria:
-  - "A high-profile rating failure — CARE rated AAA then D on IL&FS in one step in 2018; a repeat event would structurally impair the franchise and invite regulatory action beyond a Rs 1 crore penalty."
-  - "SEBI deregulation of mandatory credit ratings — any move to a disclosure-only regime removes CARE's captive fee base permanently."
-  - "Organic ratings-segment revenue growth below 8% for two consecutive years — signals market-share loss to CRISIL and ICRA and terminal pricing compression."
-  - "Recurrence of governance/integrity failures: the IL&FS forensic audit confirmed employee-level conflicts of interest. If the post-2022 management does not maintain clear separation, the moat is impaired from within."
-  - "Meaningful diversification into capital-intensive or structurally unrelated businesses at sub-ROCE returns — the international (Africa, Nepal) and ESG ventures must prove accretive or should be pruned."
-created: 2026-06-18
 ---
 
 # CARE Ratings Ltd (CARERATING)
@@ -65,7 +61,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-CARE Ratings is India's third-largest SEBI-mandated credit rating agency — a regulatory toll-booth on the fixed-income market with a genuine (though narrower than CRISIL/ICRA) moat, asset-light economics, improving margins, and a clean post-reform balance sheet. The obstacle is entirely valuation and historical governance: at Rs 1,641, the market prices in ~20% FCF CAGR, above the demonstrated 12–15% trajectory, and the IL&FS episode (2018-2020) leaves a permanent caution flag on management integrity that caps conviction regardless of the business quality.
+CARE Ratings is India's third-largest SEBI-mandated credit rating agency — a regulatory toll-booth on the fixed-income market with a genuine (though narrower than CRISIL/ICRA) moat, asset-light econom
+
 
 ## What the business actually does (in plain terms)
 

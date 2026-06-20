@@ -1,0 +1,24 @@
+{
+  "ticker": "DLF",
+  "company": "DLF Ltd",
+  "as_of": "2026-06-20T02:19:12.967151+00:00",
+  "units": 2,
+  "market_value": 1249.0,
+  "avg_cost": 782.5,
+  "live_price": 624.5,
+  "pl_pct": -20.2,
+  "pnl_if_sold_full": -316.0,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -81.9,
+  "iv_base": 345.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/DLF.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

@@ -3,42 +3,44 @@ note_type: dossier
 ticker: AEROFLEX
 company: "Aeroflex Industries Ltd"
 sector: "Industrial flow components (stainless-steel braided/flexible hoses, bellows, expansion joints); data-center liquid-cooling entrant"
-status: studied
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: studied
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 136
+iv_base: 182
+iv_high: 287
 intrinsic_value_estimate: 182
-current_price: 467.5
-margin_of_safety_pct: -156.9
+buy_below: 109
+sell_target: 287
+current_price: 495.6
+margin_of_safety_pct: -172.3
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
+- "Commodity/replicable engineering: "a competitor (domestic or Chinese) matches the stainless-steel flow-component spec at lower cost, compressing the value-added margin the bull case extrapolates."
 cites_principles:
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[industry-context-matters]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[invest-in-your-circle-of-competence]]"
   - "[[circle-of-competence]]"
   - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[capital-allocation-matters]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
   - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[avoid-diluting-superior-businesses-with-mediocre-acquisitions]]"
-  - "[[reevaluate-holdings-as-facts-change]]"
-  - "[[first-conclusion-bias-and-inconsistency-avoidance]]"
-kill_criteria:
-  - "The data-center liquid-cooling thesis is the entire bull case for the multiple; if the 5-year exclusive India agreement is not renewed, the US partner in-sources, or volumes fall short of the 15,000-unit/₹300-350cr-by-FY29 plan, the ~114x P/E has no support and de-rates violently."
-  - "FCF stays negative through the current capex super-cycle and never inflects — the business consumes owner cash to grow a cyclical component line, the opposite of an owner-earnings compounder."
-  - "ROCE continues its slide (27.8%→16.6% over 4 years) toward or below the ~12% cost of capital as the post-IPO equity base and data-center capex dilute returns — confirming this is an essential/capital-intensive industrial earning only reasonable, not exceptional, returns."
-  - "Commodity/replicable engineering: a competitor (domestic or Chinese) matches the stainless-steel flow-component spec at lower cost, compressing the value-added margin the bull case extrapolates."
-created: 2026-06-16
+  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Aeroflex Industries Ltd (AEROFLEX)
@@ -52,7 +54,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Aeroflex makes stainless-steel braided/flexible hoses, bellows and expansion joints — the "invisible plumbing" of industrial flow systems, exported to 80+ countries — and is pivoting a slice of capacity into high-margin liquid-cooling components for AI data centers under a 5-year exclusive India agreement with a large US player. It is a *good, understandable* niche engineering business, but its returns on capital are sliding, it has burned free cash for three of the last four years funding capex, and the market is already pricing the data-center dream at ~114x trailing earnings — leaving no margin of safety and, on conservative numbers, a price ~2.6x intrinsic value.
+Aeroflex makes stainless-steel braided/flexible hoses, bellows and expansion joints — the "invisible plumbing" of industrial flow systems, exported to 80+ countries — and is pivoting a slice of capaci
+
 
 ## What the business actually does (in plain terms)
 

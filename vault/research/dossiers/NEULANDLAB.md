@@ -3,46 +3,45 @@ note_type: dossier
 ticker: NEULANDLAB
 company: "Neuland Laboratories Ltd"
 sector: "Pharma — API (CMS/GDS) + emerging CDMO platform (peptides, commercial molecules)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_low: 6830
+iv_low: 6830
+iv_base: 10360
+iv_high: 14465
 intrinsic_value_estimate: 10360
+intrinsic_value_low: 6830
 intrinsic_value_high: 14465
-current_price: 17198.0
-margin_of_safety_pct: -66.0
-required_mos_pct: 25
 buy_below: 10360
 sell_target: 14465
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-kill_criteria:
-  - "Peptide/CDMO commercial scale-up stalls or a flagship commercial molecule is de-listed/loses volume — the entire 'mid-API → premium CDMO' re-rating thesis rests on these few projects converting; concentration is the structural risk."
-  - "FCF stays negative for multiple years beyond the current capex cycle (i.e. growth capex never converts to owner earnings) — distinguishes 'reinvestment for growth' from 'capital-intensive treadmill with no free cash.'"
-  - "Sustained margin reversion below ~20% EBITDA — the Q4 ~40% / FY26 ~30% margin is mix-driven; if the commercial-molecule mix proves a one-off rather than a structural step-up, the quality premium collapses."
-  - "A USFDA/regulatory action on the Unit-3/peptide facilities, or loss of a top CDMO customer — customer concentration plus regulated-facility risk are the two ways the moat is breached fastest."
+current_price: 17260.0
+margin_of_safety_pct: -66.0
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-13
+cites_principles:
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[adapt-business-models-to-market-changes]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Neuland Laboratories Ltd (NEULANDLAB)
@@ -57,7 +56,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Neuland is a real, improving business — a mid-sized Indian API maker mid-transition into a higher-margin CDMO/peptide platform, throwing off ROCE ~22% on a low-debt balance sheet — but it is being *graded at a price that has already paid for the transition*, so the question is not "is it good?" (it is) but "is there a margin of safety here?" (there is not). The bull case and the bear case collapse into the same observation, made by the bull writer himself: expectations are now elevated, and at ₹17,198 even an optimistic 5-year path returns below the Nifty hurdle.
+Neuland is a real, improving business — a mid-sized Indian API maker mid-transition into a higher-margin CDMO/peptide platform, throwing off ROCE ~22% on a low-debt balance sheet — but it is being gra
+
 
 ## What the business actually does (in plain terms)
 

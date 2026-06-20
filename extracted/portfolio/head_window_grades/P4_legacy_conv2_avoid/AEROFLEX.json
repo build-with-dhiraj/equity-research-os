@@ -1,0 +1,32 @@
+{
+  "ticker": "AEROFLEX",
+  "company": "Aeroflex Industries Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 136,
+  "iv_base": 182,
+  "iv_high": 287,
+  "margin_of_safety_pct": -172.3,
+  "required_mos_pct": 40,
+  "buy_below": 109,
+  "sell_target": 287,
+  "current_price": 495.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[circle-of-competence]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[complexity-increases-risk-of-error-and-fraud]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]"
+  ],
+  "one_line_thesis": "Aeroflex makes stainless-steel braided/flexible hoses, bellows and expansion joints \u2014 the \"invisible plumbing\" of industrial flow systems, exported to 80+ countries \u2014 and is pivoting a slice of capaci",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

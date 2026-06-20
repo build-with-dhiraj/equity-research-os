@@ -1,0 +1,49 @@
+{
+  "director": "thorndike-outsiders",
+  "display": "Thorndike Outsiders",
+  "layer": "canon",
+  "ticker": "TATACOMM",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/thorndike-outsiders/atomic/buybacks-when-cheap.md",
+  "claim_excerpt": "Assess share repurchase programs for opportunistic timing and scale—prefer buybacks executed only when shares are demonstrably undervalued, not in routine increments.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/thorndike-outsiders/atomic/buybacks-when-cheap.md",
+      "claim": "Assess share repurchase programs for opportunistic timing and scale—prefer buybacks executed only when shares are demonstrably undervalued, not in routine increments.",
+      "slug": "buybacks-when-cheap"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/thorndike-outsiders/atomic/per-share-value-optimization.md",
+      "claim": "Evaluate capital allocation decisions by their impact on long-term intrinsic value per share, not just aggregate profits or revenues.",
+      "slug": "per-share-value-optimization"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/thorndike-outsiders/atomic/opportunistic-buybacks-vs-programmatic.md",
+      "claim": "Test if share repurchases are executed opportunistically at discounts to intrinsic value in large, irregular blocks, rather than as steady, programmatic buybacks regardless of price.",
+      "slug": "opportunistic-buybacks-vs-programmatic"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/thorndike-outsiders/atomic/cash-flow-over-earnings.md",
+      "claim": "Prioritize free cash flow metrics over net income or EBITDA when analyzing investment decisions and capital allocation effectiveness.",
+      "slug": "cash-flow-over-earnings"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/thorndike-outsiders/atomic/contrarian-analytical-discipline.md",
+      "claim": "Assess whether major capital allocation decisions are rooted in independent, quantitative analysis by top management, even when actions are contrarian to industry norms.",
+      "slug": "contrarian-analytical-discipline"
+    }
+  ],
+  "runoff_options": null
+}

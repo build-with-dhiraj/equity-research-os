@@ -1,0 +1,49 @@
+{
+  "director": "howard-marks",
+  "display": "Howard Marks",
+  "layer": "perspective",
+  "ticker": "ZOMATO",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/howard-marks/atomic/avoiding-popular-assets.md",
+  "claim_excerpt": "Assets that are widely loved or favored tend to be overpriced and offer inadequate returns; avoiding them is as important as seeking bargains among hated assets.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/howard-marks/atomic/avoiding-popular-assets.md",
+      "claim": "Assets that are widely loved or favored tend to be overpriced and offer inadequate returns; avoiding them is as important as seeking bargains among hated assets.",
+      "slug": "avoiding-popular-assets"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/howard-marks/atomic/risk-is-not-volatility.md",
+      "claim": "True investment risk is not captured by price volatility alone; illiquid assets may hide risk rather than eliminate it.",
+      "slug": "risk-is-not-volatility"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/howard-marks/atomic/buying-assets-below-intrinsic-value.md",
+      "claim": "Superior returns require buying assets for less than their intrinsic value, often by exploiting market mispricings caused by mistakes, emotion, or technical factors.",
+      "slug": "buying-assets-below-intrinsic-value"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/howard-marks/atomic/discipline-in-capital-allocation-during-fads.md",
+      "claim": "Superior long-term results come from resisting the urge to deploy capital rapidly or lower standards during periods of excessive investor enthusiasm.",
+      "slug": "discipline-in-capital-allocation-during-fads"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/howard-marks/atomic/seek-mispricings-from-mistakes.md",
+      "claim": "Durable franchises are best acquired when sellers make mistakes—emotion, complexity, or technical factors drive assets below intrinsic value, enabling excess returns.",
+      "slug": "seek-mispricings-from-mistakes"
+    }
+  ],
+  "runoff_options": null
+}

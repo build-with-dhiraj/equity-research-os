@@ -1,0 +1,32 @@
+{
+  "ticker": "IRIS",
+  "company": "IRIS Business Services Ltd (IRIS RegTech Solutions Ltd)",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 166,
+  "iv_base": 222,
+  "iv_high": 300,
+  "margin_of_safety_pct": -6.8,
+  "required_mos_pct": 40,
+  "buy_below": 133,
+  "sell_target": 300,
+  "current_price": 264.4,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[intrinsic-value-estimation-is-imprecise]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "IRIS is India's only listed pure-play RegTech SaaS \u2014 it sells the plumbing that lets companies and regulators file machine-readable regulatory disclosures (XBRL), with a genuine global SaaS growth eng",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

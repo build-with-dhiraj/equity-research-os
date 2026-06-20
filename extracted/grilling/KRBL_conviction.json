@@ -1,6 +1,6 @@
 {
-  "company": "KRBL",
-  "model": "consumer-brand",
+  "company": "KRBL Ltd",
+  "model": "commodity-cyclical",
   "step": "conviction",
   "filters": [
     "moat",
@@ -8,200 +8,200 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
-    "What makes the moat of a consumer-brand business durable — brand strength, pricing power, share of mind, repeat purchase?",
-    "How should I judge the management of a consumer-brand business — brand stewardship, capital allocation of surplus cash, owner-orientation?",
-    "What do returns on capital and owner earnings reveal about whether a consumer-brand business is a truly high-quality business?"
+    "What makes the moat of a commodity / cyclical business durable — lowest-cost-producer position, balance-sheet strength through the cycle?",
+    "How should I judge the management of a commodity / cyclical business — capital discipline at the cycle top, cost control, honesty about the cycle?",
+    "What do returns on capital and owner earnings reveal about whether a commodity / cyclical business is a truly high-quality business?"
   ],
   "azure_calls": 0,
   "degraded": false,
   "principles": [
     {
-      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
-      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
-      "slug": "seek-moats-and-owner-minded-management",
-      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
       "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
       "applies_to_model": [
-        "general",
-        "consumer-brand"
+        "commodity-cyclical"
       ],
       "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04973,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
+      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+      "slug": "underappreciated-moats-in-commodity-businesses",
+      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat"
+      ],
+      "rrf_score": 0.04893,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
+      "slug": "avoid-commoditized-businesses",
+      "citation": "[[avoid-commoditized-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04815,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
+      "slug": "moats-matter-in-commodity-industries",
+      "citation": "[[moats-matter-in-commodity-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1982]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04788,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
+      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
+      "slug": "low-cost-producer-as-strong-moat",
+      "citation": "[[low-cost-producer-as-strong-moat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04714,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04569,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
+      "applies_to_model": [
+        "bank",
+        "commodity-cyclical",
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.04501,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Superior investment results come from purchasing businesses with good underlying economics, run by honest and able people, at sensible prices.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr.md",
+      "slug": "invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr",
+      "citation": "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1994]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
         "moat",
         "owner-earnings",
         "management",
-        "circle",
-        "margin-of-safety"
+        "margin-of-safety",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.05,
+      "rrf_score": 0.02985,
       "retrieved_by": [
         0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "The long-term success of a parent company depends on ensuring that its franchisees are able to build valuable, profitable businesses.",
-      "path": "vault/mentors/charlie-munger/atomic/align-incentives-for-franchise-success.md",
-      "slug": "align-incentives-for-franchise-success",
-      "citation": "[[align-incentives-for-franchise-success]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "owner-earnings",
-        "management"
-      ],
-      "rrf_score": 0.04918,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Intangible assets like goodwill, customer relationships, and brand value can be as real and valuable as tangible assets, even if not reflected on the balance sheet.",
-      "path": "vault/mentors/warren-buffett/atomic/intangible-assets-can-be-as-real-as-tangible-assets.md",
-      "slug": "intangible-assets-can-be-as-real-as-tangible-assets",
-      "citation": "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "owner-earnings"
-      ],
-      "rrf_score": 0.04713,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Businesses where customers pay in advance or provide float are especially attractive because they can operate with negative capital.",
-      "path": "vault/mentors/warren-buffett/atomic/prefer-businesses-with-customer-funding.md",
-      "slug": "prefer-businesses-with-customer-funding",
-      "citation": "[[prefer-businesses-with-customer-funding]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
-      "applies_to_model": [
-        "insurance",
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "owner-earnings"
-      ],
-      "rrf_score": 0.04599,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Building long-term brand value in the minds of customers is the foundation for sustainable revenue, margin, and profitability.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-long-term-brand-value.md",
-      "slug": "focus-on-long-term-brand-value",
-      "citation": "[[focus-on-long-term-brand-value]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.04492,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "A company's competitive strength can be judged by the intensity of customer loyalty to its products.",
-      "path": "vault/mentors/warren-buffett/atomic/customer-love-as-indicator-of-moat.md",
-      "slug": "customer-love-as-indicator-of-moat",
-      "citation": "[[customer-love-as-indicator-of-moat]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-talks-activision-investing-russia-and-why-he-s-not-a-fan-of-bitco]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat"
-      ],
-      "rrf_score": 0.04411,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "A company's economic moat is preserved by maintaining a strong culture and a disciplined low-markup policy.",
-      "path": "vault/mentors/charlie-munger/atomic/preserve-culture-and-low-markup-for-moat.md",
-      "slug": "preserve-culture-and-low-markup-for-moat",
-      "citation": "[[preserve-culture-and-low-markup-for-moat]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-on-costco-s-secret-to-success-stock-compensation-flaws-restful-in]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "management"
-      ],
-      "rrf_score": 0.04388,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Consistently earning customer trust through product quality and focus creates a durable competitive advantage.",
-      "path": "vault/mentors/warren-buffett/atomic/earn-customer-trust-every-day.md",
-      "slug": "earn-customer-trust-every-day",
-      "citation": "[[earn-customer-trust-every-day]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-hathaway-brooks-running-ceo-on-warren-buffett-why-running-is-recession]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat"
-      ],
-      "rrf_score": 0.04383,
-      "retrieved_by": [
-        0,
-        1,
         2
       ]
     }

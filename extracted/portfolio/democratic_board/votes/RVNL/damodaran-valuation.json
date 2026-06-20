@@ -1,0 +1,49 @@
+{
+  "director": "damodaran-valuation",
+  "display": "Damodaran Valuation",
+  "layer": "canon",
+  "ticker": "RVNL",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/damodaran-valuation/atomic/claimholder-cashflow-discount-rate-consistency.md",
+  "claim_excerpt": "Ensure that the cash flows being discounted match the claimholder (firm vs. equity) and use the corresponding discount rate (cost of capital for firm, cost of equity for equity).",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/damodaran-valuation/atomic/claimholder-cashflow-discount-rate-consistency.md",
+      "claim": "Ensure that the cash flows being discounted match the claimholder (firm vs. equity) and use the corresponding discount rate (cost of capital for firm, cost of equity for equity).",
+      "slug": "claimholder-cashflow-discount-rate-consistency"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/damodaran-valuation/atomic/terminal-value-percent-dcf-value-not-a-reliability-test.md",
+      "claim": "Do not use the percentage of terminal value in the total DCF as a proxy for reliability; this proportion depends on company type and forecast horizon, not model quality.",
+      "slug": "terminal-value-percent-dcf-value-not-a-reliability-test"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/damodaran-valuation/atomic/currency-consistency-cashflow-discount-rate.md",
+      "claim": "Verify that the currency used for projected cash flows matches the currency of the discount rate to avoid valuation errors.",
+      "slug": "currency-consistency-cashflow-discount-rate"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/damodaran-valuation/atomic/match-cash-flows-and-discount-rates.md",
+      "claim": "Always match the type of cash flow (to equity or to firm) with the appropriate discount rate (cost of equity or WACC) to avoid valuation bias.",
+      "slug": "match-cash-flows-and-discount-rates"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/damodaran-valuation/atomic/country-risk-premium-adjustment.md",
+      "claim": "Adjust the equity risk premium for country risk using either relative equity market volatility, country bond spreads, or a combination of both.",
+      "slug": "country-risk-premium-adjustment"
+    }
+  ],
+  "runoff_options": null
+}

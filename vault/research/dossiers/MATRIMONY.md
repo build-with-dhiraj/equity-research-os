@@ -3,18 +3,37 @@ note_type: dossier
 ticker: MATRIMONY
 company: "Matrimony.com Ltd"
 sector: "Online matchmaking / matrimony platform (subscriptions)"
-status: draft
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 392.0
-current_price: 389.9
+iv_low: 294
+iv_base: 392
+iv_high: 529
+intrinsic_value_estimate: 392
+buy_below: 235
+sell_target: 529
+current_price: 389.5
 margin_of_safety_pct: 0.5
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+- "Murugavel exits or reduces active involvement: "the founder is the product-vision anchor; succession is unclear."
+- "Network-effect collapse: "Jeevansathi (Info Edge-backed) or Shaadi.com materially closes the user-base gap and the ~55% market share begins structurally eroding."
+- "Social/dating app substitution accelerates: "if Bumble/Hinge/vernacular apps normalise marriage discovery for the 25-35 cohort and matrimony sites lose mindshare among new entrants to the marriage market."
 cites_principles:
+  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
@@ -22,19 +41,8 @@ cites_principles:
   - "[[owner-oriented-analysis]]"
   - "[[prioritize-quality-and-moats]]"
   - "[[adapt-business-models-to-market-changes]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[focus-on-intrinsic-business-value]]"
-kill_criteria:
-  - "Network-effect collapse: Jeevansathi (Info Edge-backed) or Shaadi.com materially closes the user-base gap and the ~55% market share begins structurally eroding."
-  - "Paid-subscriber count falls for 3+ consecutive quarters while billing growth is sustained only by ATV increases — a signal of a shrinking user funnel being milked rather than grown."
-  - "Social/dating app substitution accelerates: if Bumble/Hinge/vernacular apps normalise marriage discovery for the 25-35 cohort and matrimony sites lose mindshare among new entrants to the marriage market."
-  - "Revenue stagnation persists past FY27 — if the company cannot demonstrate a return to double-digit revenue growth after three years of flat/declining sales, the long-run TAM penetration thesis is broken."
-  - "Murugavel exits or reduces active involvement: the founder is the product-vision anchor; succession is unclear."
-created: 2026-06-18
+  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[related-party-loan-and-pledge-chain-analysis]]"
 ---
 
 # Matrimony.com Ltd (MATRIMONY)
@@ -48,7 +56,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Matrimony.com is India's dominant matchmaking platform with ~55% market share, a founder-led zero-debt business generating decent free cash flow — but it is a slow-growth subscriptions business where revenue has been flat for three years, paid subscribers are declining, and the current price already prices in a recovery that has not yet arrived. The margin of safety is effectively zero. Watch list, not buy list.
+Matrimony.com is India's dominant matchmaking platform with ~55% market share, a founder-led zero-debt business generating decent free cash flow — but it is a slow-growth subscriptions business where
+
 
 ## What the business actually does (in plain terms)
 

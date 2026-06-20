@@ -1,0 +1,32 @@
+{
+  "ticker": "RATNAMANI",
+  "company": "Ratnamani Metals & Tubes Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 2200,
+  "iv_base": 2700,
+  "iv_high": 3600,
+  "margin_of_safety_pct": 3.0,
+  "required_mos_pct": 40,
+  "buy_below": 1620,
+  "sell_target": 3600,
+  "current_price": 2617.7,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]",
+    "[[related-party-loan-and-pledge-chain-analysis]]"
+  ],
+  "one_line_thesis": "Ratnamani is India's best-in-class specialty pipe manufacturer \u2014 stainless steel and carbon steel tubes for oil/gas, refineries, nuclear, and petrochemicals \u2014 with a 40-year track record, debt-free ba",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

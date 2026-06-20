@@ -3,52 +3,48 @@ note_type: dossier
 ticker: NEWGEN
 company: "Newgen Software Technologies Ltd"
 sector: "Enterprise software — low-code platform, ECM/content services, BPM/process automation, customer communications"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 533.0
+iv_low: 378
+iv_base: 533
+iv_high: 660
+intrinsic_value_estimate: 533
 intrinsic_value_low: 378.0
 intrinsic_value_high: 660.0
-current_price: 470.5
+buy_below: 400
+sell_target: 660
+current_price: 473.85
 margin_of_safety_pct: 11.7
-required_margin_of_safety_pct: 25
-expected_irr_pct: 12.6
-beats_index_hurdle: true
-buy_below: 400.0
-sell_target: 660.0
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[wait-for-opportunity]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[beware-pavlovian-association-bias]]"
-kill_criteria:
-  - "Two-plus more quarters confirm the slowdown is STRUCTURAL, not deal-timing — i.e. order book and annuity revenue stop growing while large deals stay 'delayed' indefinitely. That converts the whole 'fooled by randomness' thesis from a delayed business into a broken one, and at ~6% structural growth ~22x is not cheap."
-  - "AI-native workflow / agentic automation (the LLM-orchestration layer that subsumes ECM + BPM + low-code) visibly compresses Newgen's win-rates, deal sizes, or renewal pricing — the moat is the configurable-platform switching cost, and that is exactly what `moats-are-constantly-under-threat` warns can be re-platformed."
-  - "Annuity / subscription mix or net revenue retention starts FALLING (it is the one unambiguously improving metric — 62% of revenue, +24% subscription, +36% SaaS). If recurring revenue rolls over, the quality thesis breaks."
-  - "Capital allocation turns empire-building — a large, off-moat, equity-funded acquisition or a collapse in the net-cash position (currently ~₹1,075 Cr net cash). The owner-earnings engine only compounds if the cash is left to compound or returned."
-  - "Promoter/management selling shifts from incidental to sustained distribution, signalling insiders disagree with the 'temporary trough' framing."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+beats_index_hurdle: true
+expected_irr_pct: 12.6
+required_margin_of_safety_pct: 25
+cites_principles:
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[adapt-business-models-to-market-changes]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[intrinsic-value-over-accounting-figures]]"
 ---
 
 # Newgen Software Technologies Ltd (NEWGEN)
@@ -63,7 +59,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Newgen is a genuinely high-quality, capital-light enterprise-software compounder (ROCE ~25%, net cash, FCF-positive every year, annuity revenue now 62% of the top line) that the market has cut by 63% on a sudden growth deceleration to ~6% — and the entire bull case rests on whether that deceleration is **temporary deal-timing noise (a delayed business) or a structural break (a broken business)**. That is precisely the question Sajal Kapoor's pitch ("Fooled By Randomness") claims to answer — but his argument is **paywalled and uncapturable**, with **zero comments** to triangulate, so the load-bearing variable of the thesis cannot be verified from the source. On my own conservative numbers the business is wonderful but only ~12% below base-case fair value (and *above* the bear case), which is not the margin of safety a 3-conviction, AI-threatened software moat in a slowing-growth regime demands. **Wonderful business, not yet a fair-enough price.**
+Newgen is a genuinely high-quality, capital-light enterprise-software compounder (ROCE ~25%, net cash, FCF-positive every year, annuity revenue now 62% of the top line) that the market has cut by 63%
+
 
 ## What the business actually does (in plain terms)
 

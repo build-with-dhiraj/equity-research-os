@@ -1,0 +1,32 @@
+{
+  "ticker": "V2RETAIL",
+  "company": "V2 Retail Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 131,
+  "iv_base": 175,
+  "iv_high": 236,
+  "margin_of_safety_pct": -32.4,
+  "required_mos_pct": 40,
+  "buy_below": 105,
+  "sell_target": 236,
+  "current_price": 236.95,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[intrinsic-value-estimation-is-imprecise]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "V2 Retail is a genuinely improving value-fashion operator run by a scar-tissue founder rebuilding the same listed shell he once blew up on debt \u2014 but it has no durable moat (only an execution-rhythm l",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

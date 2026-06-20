@@ -3,35 +3,45 @@ note_type: dossier
 ticker: ANANTRAJ
 company: "Anant Raj Limited"
 sector: "Real Estate (pivoting) → AI Data Centers / IT Parks"
-status: watching
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watching
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 91.4
-current_price: 570.0
+iv_low: 69
+iv_base: 91
+iv_high: 123
+intrinsic_value_estimate: 91
+buy_below: 55
+sell_target: 123
+current_price: 520.0
 margin_of_safety_pct: -84.0
-cites_principles:
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[recognize-the-limits-of-moats]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[acknowledge-technological-limits-and-hype]]"
-  - "[[why-charlie-munger-warned-that-complexity-destroys-wealth]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-matter]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
-kill_criteria:
-  - "DC execution fails: leasing velocity slows materially, Manesar/Panchkula capacity utilisation stays below ~50% for 2+ years after commissioning."
-  - "Promoter holding falls below 50% (currently 57.41%, down 5.8pp over 3 years) — continued creep signals weak alignment."
-  - "FCF stays deeply negative (FY26 FCF ~ −Rs 796cr) beyond FY28 without a clear debt-funded-build-then-harvest S-curve visible in bookings data."
-  - "Policy reversal: the 2047 data-centre tax-incentive framework is diluted or withdrawn — the entire annuity thesis rests on this pillar."
-  - "Real-estate legacy bleeds operating margin below 20% OPM while DC revenue is still sub-scale — both legs weak simultaneously."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- "DC execution fails: "leasing velocity slows materially, Manesar/Panchkula capacity utilisation stays below ~50% for 2+ years after commissioning."
+- "Policy reversal: "the 2047 data-centre tax-incentive framework is diluted or withdrawn — the entire annuity thesis rests on this pillar."
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Anant Raj Limited (ANANTRAJ)
@@ -45,7 +55,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Anant Raj is a Delhi-NCR real-estate developer that owns brownfield land at Manesar and Panchkula and is converting it into AI data-center capacity ahead of India's 2047 data-centre policy tailwind — the optionality is real, but at Rs 570 / PE 37x the market has already priced a heroic execution scenario, leaving no margin of safety and creating a speculative-grade risk/reward for a disciplined value buyer.
+Anant Raj is a Delhi-NCR real-estate developer that owns brownfield land at Manesar and Panchkula and is converting it into AI data-center capacity ahead of India's 2047 data-centre policy tailwind —
+
 
 ## What the business actually does (in plain terms)
 

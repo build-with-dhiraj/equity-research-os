@@ -3,43 +3,43 @@ note_type: dossier
 ticker: E2E
 company: "E2E Networks Limited"
 sector: "AI Cloud / GPU Infrastructure (neocloud)"
-status: watch
+brain_model: utility-psu
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "₹5,880–6,720 Cr equity (base case per Dhruva's NTM-EV/Sales model) → ~₹286–327/share post-split (7-8x ~₹840 Cr exit-ARR)"
-current_price: 369.0
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 425.9
 margin_of_safety_pct: -15.0
-cites_principles:
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[use-inversion-to-avoid-adverse-outcomes]]"
-  - "[[invert-and-prevent-bad-decisions]]"
-  - "[[focus-on-durable-competitive-advantage]]"
-  - "[[prioritize-durable-competitive-advantage]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[evaluate-business-quality-and-moat]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-are-key-metric]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-matter]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owners-earnings]]"
-  - "[[beware-deceptive-accounting-changes]]"
-  - "[[focus-on-operating-earnings-not-gaap-distortions]]"
-kill_criteria:
-  - "GPU hardware commoditisation — Nvidia supply loosens, hyperscalers flood India, and E2E loses pricing power; EV/Sales compresses from ~8x to ~3x as it re-rates to a utility."
-  - "Technology generation obsolescence — the Hopper→Blackwell→Rubin cycle means any cluster idle for >18 months is already impaired; a misstep in the Blackwell deployment (delay, supply failure, or low utilisation) destroys the near-term thesis."
-  - "Hyperscaler entry at scale — AWS, Azure, or Google launching sovereign India GPU regions with INR billing directly attacks E2E's only defensible moat (local, fast provisioning, rupee pricing, sovereign narrative)."
-  - "Promoter dilution spiral — Tarun Dua + family already at 39.45% (down from 43.60%); further dilution rounds or pledging to fund capex deteriorates founder-owner alignment."
-  - "L&T relationship turns adversarial — if the Vyoma data-centre MoU evolves into a captive arrangement where L&T extracts the margin, E2E becomes an operator with a thin spread, not a high-return platform."
-  - "Capital cycle overkill — if every Indian conglomerate (Adani, Jio, Tata, NTT) scales sovereign GPU capacity simultaneously, the supply glut kills the 80% utilisation on which the whole bull case rests."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # E2E Networks Limited (NSE: E2E)
@@ -54,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-E2E is India's leading listed neocloud — first-mover, NVIDIA-certified, sovereign-narrative beneficiary, 186% Q4 revenue growth, 60%+ EBITDA margins, L&T-backed — but trades at ~38x EV/FY26 Sales on a GAAP-loss balance sheet with no durable moat against better-capitalised hyperscalers, making the current ₹369 price a bet on flawless multi-year execution rather than a margin-of-safety purchase.
+E2E is India's leading listed neocloud — first-mover, NVIDIA-certified, sovereign-narrative beneficiary, 186% Q4 revenue growth, 60%+ EBITDA margins, L&T-backed — but trades at ~38x EV/FY26 Sales on a
+
 
 ## What the business actually does (in plain terms)
 

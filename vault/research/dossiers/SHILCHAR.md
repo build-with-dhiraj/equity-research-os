@@ -3,31 +3,46 @@ note_type: dossier
 ticker: SHILCHAR
 company: "Shilchar Technologies Ltd"
 sector: "Power, distribution & renewable-energy transformers (capital goods)"
-status: researching
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: researching
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 3478.4
+iv_low: 2609
+iv_base: 3478
+iv_high: 4696
+intrinsic_value_estimate: 3478
+buy_below: 2087
+sell_target: 4696
 current_price: 3850.0
 margin_of_safety_pct: -9.7
-cites_principles:
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[focus-on-durable-competitive-advantage]]"
-  - "[[sell-when-competitive-advantage-erodes]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-focus]]"
-  - "[[intrinsic-value-discount-to-value]]"
-kill_criteria:
-  - "Capex up-cycle reverses: order pipeline stops growing and utilisation drops below ~70%, exposing that ROCE 50% was a peak-cycle artefact, not a structural moat."
-  - "Margin normalisation: EBITDA margin (29-31%) compresses toward the 15-18% industry average as the new 6,500 MVA capacity (and competitor capacity) floods the low/medium-voltage segment Shilchar competes in."
-  - "Customer/geography concentration shock: a sustained hit to the ~48% export book (notably the US ~18-19% under tariff volatility, or Middle East ~30%) without domestic offset."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- "Capex up-cycle reverses: "order pipeline stops growing and utilisation drops below ~70%, exposing that ROCE 50% was a peak-cycle artefact, not a structural moat."
+- "Customer/geography concentration shock: "a sustained hit to the ~48% export book (notably the US ~18-19% under tariff volatility, or Middle East ~30%) without domestic offset."
+- "Margin normalisation: "EBITDA margin (29-31%) compresses toward the 15-18% industry average as the new 6,500 MVA capacity (and competitor capacity) floods the low/medium-voltage segment Shilchar competes in."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Shilchar Technologies Ltd (SHILCHAR)
@@ -40,7 +55,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Shilchar is a genuinely excellent small-cap niche transformer maker — debt-free, ROCE ~50%, ~48% exports, riding a real multi-decade grid/renewable capex tailwind — but the financial signature is almost certainly *cyclical peak earnings dressed as a structural moat*, and the price is **Heroic** (no margin of safety; the reverse-DCF says the stock trades slightly *above* fair value), so it is a **Bench / watch** name, not a buy today.
+Shilchar is a genuinely excellent small-cap niche transformer maker — debt-free, ROCE ~50%, ~48% exports, riding a real multi-decade grid/renewable capex tailwind — but the financial signature is almo
+
 
 ## What the business actually does (in plain terms)
 

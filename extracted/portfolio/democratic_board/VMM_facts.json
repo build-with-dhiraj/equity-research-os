@@ -1,0 +1,24 @@
+{
+  "ticker": "VMM",
+  "company": "Vishal Mega Mart Ltd",
+  "as_of": "2026-06-20T02:19:12.967220+00:00",
+  "units": 10,
+  "market_value": 1186.6,
+  "avg_cost": 124.93,
+  "live_price": 118.66,
+  "pl_pct": -5.0,
+  "pnl_if_sold_full": -62.7,
+  "verdict": "AVOID",
+  "conv": 2,
+  "mos_pct": -81.3,
+  "iv_base": 65.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/VMM.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

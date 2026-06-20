@@ -3,37 +3,45 @@ note_type: dossier
 ticker: ZYDUSLIFE
 company: "Zydus Lifesciences Ltd"
 sector: "Pharmaceuticals (India branded formulations + US generics, API, biosimilars, consumer wellness, medtech)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 738
+iv_base: 984
+iv_high: 1328
 intrinsic_value_estimate: 984
-current_price: 1083.0
+buy_below: 738
+sell_target: 1328
+current_price: 1074.9
 margin_of_safety_pct: -10.1
 required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
 beats_index_hurdle: false
 data_quality: GOOD
 cites_principles:
+  - "[[industry-context-matters]]"
   - "[[avoid-commoditized-businesses]]"
   - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[avoid-easy-lending-bubbles]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[industry-context-matters]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[long-term-game-focus]]"
-kill_criteria:
-  - "A USFDA warning letter / import alert on Moraiya or another major revenue plant — for a US-generics exporter this is the dominant structural risk; one OAI/WL can wipe out a year of US earnings and de-rate the multiple. Zydus's Moraiya plant has a chequered FDA history."
-  - "The normalized earnings base proves materially below the FY26 ~Rs 5,040cr PAT once the gRevlimid + gMyrbetriq limited-competition windfalls fully roll off (mgmt itself guides ~5% US sales DECLINE in FY27) — i.e. FY25/FY26 PAT was a peak, not a base, and the stock was bought on a peak multiple of peak earnings."
-  - "ROCE relapses toward the FY23 ~14.5% trough as US generic price erosion outruns new launches and the debt-funded Amplitude/Comfort-Click M&A fails to earn its cost of capital — confirming the cyclical-not-structural character of the 2024-25 returns inflection."
-  - "Debt-funded M&A continues (FY26 net debt rose to ~Rs 3,000cr; gross debt jumped Rs 3,213cr→Rs 12,496cr) into lower-return medtech/consumer adjacencies, diluting the high-ROCE India-pharma core and turning a net-cash compounder into a leveraged conglomerate."
-created: 2026-06-16
+  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Zydus Lifesciences Ltd (ZYDUSLIFE)
@@ -48,7 +56,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Zydus is a genuinely good Indian pharma franchise — a durable ~14%-growing India branded business plus a large, cash-generative but **structurally commoditized US generics export engine** — but at ~Rs 1,083 the market is paying ~22-24× a near-peak FY26 PAT that was materially boosted by one-off, limited-competition US windfalls (gRevlimid, gMyrbetriq) which **management itself says have peaked and will shrink (~5% US sales decline guided FY27)**. The vault is unambiguous that US generics is exactly the kind of business where "technological improvement benefits customers, not owners" ([[technology-can-destroy-commodity-businesses]]) and where only a durable cost advantage earns superior returns ([[moats-matter-in-commodity-industries]]). Wonderful-business-at-a-fair-price needs the *fair price*; this is a good (not wonderful) business at a full price on inflated earnings, so it is a **WATCH**, not a buy, and clearly **not a FOREVER**.
+Zydus is a genuinely good Indian pharma franchise — a durable ~14%-growing India branded business plus a large, cash-generative but structurally commoditized US generics export engine — but at ~Rs 1,0
+
 
 ## What the business actually does (in plain terms)
 

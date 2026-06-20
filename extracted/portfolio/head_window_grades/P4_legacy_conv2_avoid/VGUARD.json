@@ -1,0 +1,32 @@
+{
+  "ticker": "VGUARD",
+  "company": "V-Guard Industries Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 260,
+  "iv_base": 307,
+  "iv_high": 410,
+  "margin_of_safety_pct": -7.0,
+  "required_mos_pct": 40,
+  "buy_below": 184,
+  "sell_target": 410,
+  "current_price": 313.3,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[related-party-loan-and-pledge-chain-analysis]]",
+    "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  ],
+  "one_line_thesis": "V-Guard is India's most recognisable mid-market consumer electricals brand \u2014 a Kerala-founded franchise that owns 40-45% of the stabiliser market, a strong wiring/cables position, and is executing a c",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

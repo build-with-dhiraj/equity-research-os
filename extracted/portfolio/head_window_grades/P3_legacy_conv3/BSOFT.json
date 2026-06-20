@@ -1,0 +1,32 @@
+{
+  "ticker": "BSOFT",
+  "company": "Birlasoft Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 263,
+  "iv_base": 350,
+  "iv_high": 473,
+  "margin_of_safety_pct": 6.9,
+  "required_mos_pct": 25,
+  "buy_below": 263,
+  "sell_target": 473,
+  "current_price": 319.7,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[owner-earnings-focus]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[owner-oriented-analysis]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[prioritize-quality-and-moats]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "Birlasoft is a brick-by-brick IT services turnaround \u2014 real margin discipline and Tier-1 displacement wins suggest latent capability premium; but without durable AI differentiation converting into sus",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

@@ -1,0 +1,49 @@
+{
+  "director": "aswath-damodaran",
+  "display": "Aswath Damodaran",
+  "layer": "perspective",
+  "ticker": "NHPC",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/aswath-damodaran/atomic/start-with-beliefs-about-market-mistakes.md",
+  "claim_excerpt": "Every investment philosophy should begin with a clear set of beliefs about how and where markets make mistakes, and how those mistakes are corrected.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/aswath-damodaran/atomic/start-with-beliefs-about-market-mistakes.md",
+      "claim": "Every investment philosophy should begin with a clear set of beliefs about how and where markets make mistakes, and how those mistakes are corrected.",
+      "slug": "start-with-beliefs-about-market-mistakes"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/aswath-damodaran/atomic/opportunistic-contrarianism-list-building.md",
+      "claim": "Build a pre-crisis list of high-quality companies with strong growth, margins, and low reinvestment needs, then wait for market dislocations to buy below updated intrinsic value.",
+      "slug": "opportunistic-contrarianism-list-building"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/aswath-damodaran/raw/aswath-damodaran-source.md",
+      "claim": "Aswath Damodaran — captured reasoning-lens source (provenance)",
+      "slug": "aswath-damodaran-source"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/aswath-damodaran/atomic/knee-jerk-contrarianism-selection-bias.md",
+      "claim": "Blindly buying assets that have fallen assumes inevitable recovery, but ignores selection bias and the risk that price declines may reflect permanent impairment.",
+      "slug": "knee-jerk-contrarianism-selection-bias"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/aswath-damodaran/atomic/constrained-contrarianism-quality-screens.md",
+      "claim": "Enhance contrarian value investing by screening for quality—profitability, competitive advantages, and low risk—to avoid value traps and improve risk-adjusted returns.",
+      "slug": "constrained-contrarianism-quality-screens"
+    }
+  ],
+  "runoff_options": null
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "JYOTHYLAB",
+  "company": "Jyothy Labs Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 200,
+  "iv_base": 247,
+  "iv_high": 330,
+  "margin_of_safety_pct": 24.0,
+  "required_mos_pct": 25,
+  "buy_below": 186,
+  "sell_target": 330,
+  "current_price": 202.09,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[business-model-matters-in-capital-returns]]",
+    "[[capital-allocation-matters]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[seek-companies-with-strong-capital-return]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+    "[[technology-can-destroy-commodity-businesses]]"
+  ],
+  "one_line_thesis": "Jyothy Labs is a second-tier FMCG compounder built on one genuinely dominant brand (Ujala fabric whitener, near-monopoly in its category) and three solid challenger brands (Exo, Henko, Margo), run by ",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

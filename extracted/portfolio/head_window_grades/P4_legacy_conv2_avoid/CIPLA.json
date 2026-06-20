@@ -1,0 +1,32 @@
+{
+  "ticker": "CIPLA",
+  "company": "Cipla Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 788,
+  "iv_base": 1050,
+  "iv_high": 1418,
+  "margin_of_safety_pct": -28.3,
+  "required_mos_pct": 40,
+  "buy_below": 630,
+  "sell_target": 1418,
+  "current_price": 1354.8,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[owner-earnings-focus]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[moat-pricing-power-and-inflation-protection]]",
+    "[[related-party-loan-and-pledge-chain-analysis]]",
+    "[[promoter-share-pledge-tracing]]",
+    "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  ],
+  "one_line_thesis": "Cipla is India's third-largest pharmaceutical company with a genuine regulatory moat in respiratory generics and a 90-year brand heritage \u2014 but it is a commodity-tinged business in a competitive gener",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

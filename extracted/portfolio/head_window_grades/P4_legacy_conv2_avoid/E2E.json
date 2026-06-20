@@ -1,0 +1,32 @@
+{
+  "ticker": "E2E",
+  "company": "E2E Networks Limited",
+  "brain_model": "utility-psu",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 0,
+  "iv_base": 0,
+  "iv_high": 0,
+  "margin_of_safety_pct": -15.0,
+  "required_mos_pct": 40,
+  "buy_below": 0,
+  "sell_target": 0,
+  "current_price": 425.9,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[beware-institutional-monopolies]]",
+    "[[seek-businesses-with-durable-competitive-advantages]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[seek-predictable-businesses]]",
+    "[[beware-of-unsustainable-government-dependency]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[margin-of-safety-essential-in-utility-and-investment-decisions]]",
+    "[[capitalize-on-cheap-funding-for-hard-assets]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]"
+  ],
+  "one_line_thesis": "E2E is India's leading listed neocloud \u2014 first-mover, NVIDIA-certified, sovereign-narrative beneficiary, 186% Q4 revenue growth, 60%+ EBITDA margins, L&T-backed \u2014 but trades at ~38x EV/FY26 Sales on a",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

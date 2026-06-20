@@ -1,0 +1,32 @@
+{
+  "ticker": "NESTLEIND",
+  "company": "Nestle India Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 4,
+  "verdict": "AVOID",
+  "iv_low": 355,
+  "iv_base": 473,
+  "iv_high": 639,
+  "margin_of_safety_pct": -66.7,
+  "required_mos_pct": 15,
+  "buy_below": 402,
+  "sell_target": 639,
+  "current_price": 1406.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "Nestle India is India's most impregnable packaged-food franchise \u2014 a multi-brand toll-booth on Indian household consumption with near-100% ROCE, negative working capital, and brand moats that survived",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

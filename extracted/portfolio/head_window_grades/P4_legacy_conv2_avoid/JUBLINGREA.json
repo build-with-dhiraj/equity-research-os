@@ -1,0 +1,32 @@
+{
+  "ticker": "JUBLINGREA",
+  "company": "Jubilant Ingrevia Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 342,
+  "iv_base": 456,
+  "iv_high": 616,
+  "margin_of_safety_pct": -40.0,
+  "required_mos_pct": 40,
+  "buy_below": 274,
+  "sell_target": 616,
+  "current_price": 638.4,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[wonderful-businesses-at-fair-prices]]"
+  ],
+  "one_line_thesis": "Jubilant Ingrevia is a mid-cap life-science / specialty chemicals + CDMO maker that the writer frames as an \"ambidextrous\" organisation \u2014 a mature, cash-generative core (life-science chemicals, nutrit",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

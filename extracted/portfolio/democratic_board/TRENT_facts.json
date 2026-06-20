@@ -1,0 +1,24 @@
+{
+  "ticker": "TRENT",
+  "company": "Trent Ltd",
+  "as_of": "2026-06-20T02:19:12.960012+00:00",
+  "units": 12,
+  "market_value": 38469.6,
+  "avg_cost": 3180.31,
+  "live_price": 3205.8,
+  "pl_pct": 0.8,
+  "pnl_if_sold_full": 305.88,
+  "verdict": "WATCH",
+  "conv": 4,
+  "mos_pct": -152.6,
+  "iv_base": 1150.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/TRENT.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

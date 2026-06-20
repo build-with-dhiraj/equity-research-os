@@ -1,6 +1,6 @@
 ---
 note_type: dossier
-ticker: '543225'
+ticker: ALTIUS
 company: Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)
 sector: Telecom tower infrastructure (InvIT — yield instrument)
 status: watchlist
@@ -14,6 +14,11 @@ filter_6_opportunity_cost: partial
 intrinsic_value_estimate: 132.59
 current_price: 170.0
 margin_of_safety_pct: -22.0
+required_mos_pct: 40
+buy_below: 80
+iv_high: 155
+sell_target: 155
+verdict: WATCH
 cites_principles:
 - '[[margin-of-safety-avoid-excessive-leverage]]'
 - '[[never-risk-catastrophic-loss]]'

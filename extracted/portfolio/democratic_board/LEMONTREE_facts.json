@@ -1,0 +1,24 @@
+{
+  "ticker": "LEMONTREE",
+  "company": "Lemon Tree Hotels Ltd",
+  "as_of": "2026-06-20T02:19:12.965409+00:00",
+  "units": 48,
+  "market_value": 5425.92,
+  "avg_cost": 159.35,
+  "live_price": 113.04,
+  "pl_pct": -29.1,
+  "pnl_if_sold_full": -2222.88,
+  "verdict": "AVOID",
+  "conv": 2,
+  "mos_pct": -15.6,
+  "iv_base": 95.7,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/LEMONTREE.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

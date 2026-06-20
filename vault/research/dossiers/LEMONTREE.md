@@ -3,7 +3,7 @@ note_type: dossier
 ticker: LEMONTREE
 company: "Lemon Tree Hotels Limited"
 sector: "Consumer Cyclical / Lodging (mid-scale & upscale hotels; owned + managed)"
-status: not_owned
+status: owned
 conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
@@ -14,7 +14,7 @@ filter_6_opportunity_cost: fail
 intrinsic_value_low: 68.7
 intrinsic_value_estimate: 95.7
 intrinsic_value_high: 124.2
-current_price: 110.63
+current_price: 112.85
 margin_of_safety_pct: -15.6
 required_mos_pct: 40
 buy_below: 57.4

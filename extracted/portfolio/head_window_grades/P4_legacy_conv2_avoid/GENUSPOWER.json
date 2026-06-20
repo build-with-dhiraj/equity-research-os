@@ -1,0 +1,32 @@
+{
+  "ticker": "GENUSPOWER",
+  "company": "Genus Power Infrastructures Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 285,
+  "iv_base": 380,
+  "iv_high": 513,
+  "margin_of_safety_pct": -19.4,
+  "required_mos_pct": 40,
+  "buy_below": 228,
+  "sell_target": 513,
+  "current_price": 326.45,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[intrinsic-value-estimation-is-imprecise]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "Genus Power is a well-positioned execution machine in India's mandated smart-meter rollout, but it is NOT a franchise business \u2014 it is a government-dependent EPC/AMISP with chronically negative FCF, a",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

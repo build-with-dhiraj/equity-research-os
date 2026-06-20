@@ -1,0 +1,42 @@
+{
+  "director": "behavioral",
+  "display": "Desk — behavioral",
+  "layer": "desk",
+  "ticker": "PAISALO",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/desk/behavioral/atomic/forever-label-as-commitment-trap.md",
+  "claim_excerpt": "Forever Label as Commitment Trap",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/desk/behavioral/atomic/forever-label-as-commitment-trap.md",
+      "claim": "Forever Label as Commitment Trap",
+      "slug": "forever-label-as-commitment-trap"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/desk/behavioral/atomic/sentiment-cycle-locus-of-a-decision.md",
+      "claim": "Sentiment Cycle Locus of a Decision",
+      "slug": "sentiment-cycle-locus-of-a-decision"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/desk/behavioral/atomic/and-then-what-as-second-level-thinking.md",
+      "claim": "And Then What as Second Level Thinking",
+      "slug": "and-then-what-as-second-level-thinking"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/desk/behavioral/atomic/psychological-distance-on-own-thesis.md",
+      "claim": "Psychological Distance on Own Thesis",
+      "slug": "psychological-distance-on-own-thesis"
+    }
+  ],
+  "runoff_options": null
+}

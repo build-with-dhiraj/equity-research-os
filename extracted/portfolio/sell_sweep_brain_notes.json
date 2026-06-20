@@ -1,0 +1,98 @@
+{
+  "WAAREERTL": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "prioritize-durable-competitive-advantage",
+      "accept-uncertainty-and-avoid-overconfidence"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  },
+  "MSTC": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "accept-uncertainty-and-avoid-overconfidence",
+      "moats-are-hard-to-maintain"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  },
+  "FEDERALBNK": {
+    "questions": [
+      "Invert: what could destroy a bank / lending business \u2014 how do moats built on deposit franchise, low-cost funding, underwriting culture, credit discipline actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "skin-in-the-game-mortgage-lending",
+      "align-incentives-with-downside-risk",
+      "prioritize-corporate-culture-and-morality"
+    ],
+    "kill_criteria_hint": "Retaining ownership of originated mortgages aligns the interests of lender and borrower, reducing incentives for irresponsible lending and increasing the likelihood of sound loans."
+  },
+  "REPCOHOME": {
+    "questions": [
+      "Invert: what could destroy a bank / lending business \u2014 how do moats built on deposit franchise, low-cost funding, underwriting culture, credit discipline actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "skin-in-the-game-mortgage-lending",
+      "prioritize-corporate-culture-and-morality",
+      "skin-in-the-game-in-lending"
+    ],
+    "kill_criteria_hint": "Retaining ownership of originated mortgages aligns the interests of lender and borrower, reducing incentives for irresponsible lending and increasing the likelihood of sound loans."
+  },
+  "IKS": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "accept-uncertainty-and-avoid-overconfidence",
+      "moats-are-hard-to-maintain"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  },
+  "IGI": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "prioritize-durable-competitive-advantage",
+      "beware-influence-from-mere-association"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  },
+  "TATACOMM": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "welcome-bad-news-to-avoid-persian-messenger-syndrome",
+      "accept-uncertainty-and-avoid-overconfidence"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  },
+  "RELIANCE": {
+    "questions": [
+      "Invert: what could destroy a business \u2014 how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
+      "Which psychological biases make an investor overrate a business \u2014 overconfidence, mere association, commitment and consistency?"
+    ],
+    "top_principles": [
+      "actively-seek-disconfirming-evidence",
+      "beware-influence-from-mere-association",
+      "first-conclusion-bias-and-inconsistency-avoidance"
+    ],
+    "kill_criteria_hint": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making."
+  }
+}

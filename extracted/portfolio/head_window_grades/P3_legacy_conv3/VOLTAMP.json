@@ -1,0 +1,32 @@
+{
+  "ticker": "VOLTAMP",
+  "company": "Voltamp Transformers Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 5888,
+  "iv_base": 7850,
+  "iv_high": 10598,
+  "margin_of_safety_pct": -17.7,
+  "required_mos_pct": 25,
+  "buy_below": 5888,
+  "sell_target": 10598,
+  "current_price": 10175.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]",
+    "[[capital-allocation-matters]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[intrinsic-value-over-accounting-figures]]"
+  ],
+  "one_line_thesis": "Voltamp is India's most disciplined private-sector transformer manufacturer \u2014 24 years debt-free, ~40% share in organized dry-type transformers, and a compounding PAT track record \u2014 but the moat is mo",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

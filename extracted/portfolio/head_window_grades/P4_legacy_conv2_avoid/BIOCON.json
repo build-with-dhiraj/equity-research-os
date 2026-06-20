@@ -1,0 +1,32 @@
+{
+  "ticker": "BIOCON",
+  "company": "Biocon Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 175,
+  "iv_base": 300,
+  "iv_high": 430,
+  "margin_of_safety_pct": -38.7,
+  "required_mos_pct": 40,
+  "buy_below": 180,
+  "sell_target": 430,
+  "current_price": 415.7,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[demand-margin-of-safety-in-price]]"
+  ],
+  "one_line_thesis": "Biocon owns genuinely world-class scientific and manufacturing capability \u2014 recombinant insulin, a deep biosimilars pipeline, and a majority stake in the credible Syngene CRDMO \u2014 yet four straight yea",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

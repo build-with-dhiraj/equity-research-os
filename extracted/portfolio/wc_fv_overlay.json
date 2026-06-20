@@ -1,0 +1,340 @@
+{
+  "as_of": "2026-06-20T01:59:00.523445+00:00",
+  "source": "WhatsApp Chat - The Wealth Compass - Unified.zip",
+  "policy": {
+    "defer_threshold_pct": 15,
+    "note": "Defer v2 sell when live upside to latest WC FV exceeds threshold"
+  },
+  "tickers": {
+    "PGHH": {
+      "ticker": "PGHH",
+      "reco_date": "19 Apr 2026",
+      "fair_value": 11262.0,
+      "buy_below": 10011.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 12.5,
+      "position_pct_flp": 1,
+      "status": "active"
+    },
+    "ICICIGI": {
+      "ticker": "ICICIGI",
+      "reco_date": "08 Feb 2026",
+      "fair_value": 2105.8,
+      "buy_below": null,
+      "cmp_at_reco": 1861.6,
+      "upside_pct_at_reco": 13.11,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "ITC": {
+      "ticker": "ITC",
+      "reco_date": "15 Feb 2026",
+      "fair_value": 349.9,
+      "buy_below": 315.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 11.07,
+      "position_pct_flp": 1,
+      "status": "active"
+    },
+    "WAAREERTL": {
+      "ticker": "WAAREERTL",
+      "reco_date": "24 May 2026",
+      "fair_value": 1225.0,
+      "buy_below": null,
+      "cmp_at_reco": 951.0,
+      "upside_pct_at_reco": 28.81,
+      "position_pct_flp": 2,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "PAGEIND": {
+      "ticker": "PAGEIND",
+      "reco_date": "22 Feb 2026",
+      "fair_value": 36499.0,
+      "buy_below": 32850.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 11.11,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "reco_date": "22 Feb 2026",
+      "fair_value": 991.2,
+      "buy_below": null,
+      "cmp_at_reco": 911.85,
+      "upside_pct_at_reco": 8.7,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "IRCTC": {
+      "ticker": "IRCTC",
+      "reco_date": "31 May 2026",
+      "fair_value": 573.6,
+      "buy_below": 509.95,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 12.5,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "ANGELONE": {
+      "ticker": "ANGELONE",
+      "reco_date": "01 Mar 2026",
+      "fair_value": 276.65,
+      "buy_below": null,
+      "cmp_at_reco": 233.2,
+      "upside_pct_at_reco": 18.63,
+      "position_pct_flp": 2,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "TCS": {
+      "ticker": "TCS",
+      "reco_date": "31 May 2026",
+      "fair_value": 2541.0,
+      "buy_below": 2258.9,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 12.5,
+      "position_pct_flp": 1,
+      "status": "active"
+    },
+    "HINDUNILVR": {
+      "ticker": "HINDUNILVR",
+      "reco_date": "08 Mar 2026",
+      "fair_value": 2474.4,
+      "buy_below": 2227.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 11.11,
+      "position_pct_flp": 1,
+      "status": "active"
+    },
+    "VBL": {
+      "ticker": "VBL",
+      "reco_date": "15 Mar 2026",
+      "fair_value": 446.65,
+      "buy_below": 402.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 11.1,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "ACC": {
+      "ticker": "ACC",
+      "reco_date": "22 Mar 2026",
+      "fair_value": 1541.0,
+      "buy_below": 1390.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 11.08,
+      "position_pct_flp": 1,
+      "status": "active"
+    },
+    "DABUR": {
+      "ticker": "DABUR",
+      "reco_date": "7 Jun 2026",
+      "fair_value": 471.25,
+      "buy_below": 426.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 10.62,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "HAVELLS": {
+      "ticker": "HAVELLS",
+      "reco_date": "7 Jun 2026",
+      "fair_value": 1296.9,
+      "buy_below": 1155.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 12.28,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "BAJAJAUTO": {
+      "ticker": "BAJAJAUTO",
+      "reco_date": "5 Apr 2026",
+      "fair_value": 10110.0,
+      "buy_below": null,
+      "cmp_at_reco": 8758.8,
+      "upside_pct_at_reco": 15.43,
+      "position_pct_flp": 2,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "COLPAL": {
+      "ticker": "COLPAL",
+      "reco_date": "5 Apr 2026",
+      "fair_value": 2070.0,
+      "buy_below": 1840.0,
+      "cmp_at_reco": null,
+      "upside_pct_at_reco": 12.5,
+      "position_pct_flp": 1,
+      "status": "target_achieved",
+      "target_hit": true
+    },
+    "RELIANCE": {
+      "ticker": "RELIANCE",
+      "reco_date": "13 Apr 2026",
+      "fair_value": 1504.2,
+      "buy_below": null,
+      "cmp_at_reco": 1315.1,
+      "upside_pct_at_reco": 14.37,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "INFY": {
+      "ticker": "INFY",
+      "reco_date": "19 Apr 2026",
+      "fair_value": 1520.2,
+      "buy_below": null,
+      "cmp_at_reco": 1318.7,
+      "upside_pct_at_reco": 15.28,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "HDFCLIFE": {
+      "ticker": "HDFCLIFE",
+      "reco_date": "26 Apr 2026",
+      "fair_value": 681.9,
+      "buy_below": null,
+      "cmp_at_reco": 588.2,
+      "upside_pct_at_reco": 15.92,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "KFINTECH": {
+      "ticker": "KFINTECH",
+      "reco_date": "3 May 2026",
+      "fair_value": 1091.0,
+      "buy_below": null,
+      "cmp_at_reco": 895.7,
+      "upside_pct_at_reco": 21.8,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "JIOFIN": {
+      "ticker": "JIOFIN",
+      "reco_date": "10 May 2026",
+      "fair_value": 296.65,
+      "buy_below": null,
+      "cmp_at_reco": 249.34,
+      "upside_pct_at_reco": 18.97,
+      "position_pct_flp": 2,
+      "status": "active"
+    },
+    "GLAXO": {
+      "ticker": "GLAXO",
+      "reco_date": "17 May 2026",
+      "fair_value": 2837.0,
+      "buy_below": null,
+      "cmp_at_reco": 2438.8,
+      "upside_pct_at_reco": 16.32,
+      "position_pct_flp": 2,
+      "status": "active"
+    }
+  },
+  "target_achievements": [
+    {
+      "ticker": "HAVELLS",
+      "buy_price": 1285.0,
+      "target_price": 1427.7,
+      "achieved_date": "16-Feb-2026"
+    },
+    {
+      "ticker": "DMART",
+      "buy_price": 3719.8,
+      "target_price": 4175.9,
+      "achieved_date": "1-Apr-2026"
+    },
+    {
+      "ticker": "ANGELONE",
+      "buy_price": 233.2,
+      "target_price": 276.65,
+      "achieved_date": "9-Apr-2026"
+    },
+    {
+      "ticker": "PAGEIND",
+      "buy_price": 32850.0,
+      "target_price": 36499.0,
+      "achieved_date": "15-Apr-2026"
+    },
+    {
+      "ticker": "VBL",
+      "buy_price": 402.0,
+      "target_price": 446.65,
+      "achieved_date": "15-Apr-2026"
+    },
+    {
+      "ticker": "WAAREERTL",
+      "buy_price": 889.95,
+      "target_price": 1049.0,
+      "achieved_date": "16-Apr-2026"
+    },
+    {
+      "ticker": "CAMS",
+      "buy_price": 680.0,
+      "target_price": 755.5,
+      "achieved_date": "17-Apr-2026"
+    },
+    {
+      "ticker": "COLPAL",
+      "buy_price": 1840.0,
+      "target_price": 2070.0,
+      "achieved_date": "17-Apr-2026"
+    },
+    {
+      "ticker": "IRCTC",
+      "buy_price": 511.0,
+      "target_price": 567.7,
+      "achieved_date": "17-Apr-2026"
+    },
+    {
+      "ticker": "CERA",
+      "buy_price": 4983.0,
+      "target_price": 5537.0,
+      "achieved_date": "22-Apr-2026"
+    },
+    {
+      "ticker": "BAJAJAUTO",
+      "buy_price": 8758.8,
+      "target_price": 10110.0,
+      "achieved_date": "4-May-2026"
+    },
+    {
+      "ticker": "DABUR",
+      "buy_price": 435.0,
+      "target_price": 483.3,
+      "achieved_date": "8-May-2026"
+    },
+    {
+      "ticker": "JSWINFRA",
+      "buy_price": 257.7,
+      "target_price": 294.15,
+      "achieved_date": "11-May-2026"
+    },
+    {
+      "ticker": "VBL",
+      "buy_price": 459.4,
+      "target_price": 547.5,
+      "achieved_date": "17-Jun-2026"
+    }
+  ],
+  "target_hit_tickers": [
+    "ANGELONE",
+    "BAJAJAUTO",
+    "CAMS",
+    "CERA",
+    "COLPAL",
+    "DABUR",
+    "DMART",
+    "HAVELLS",
+    "IRCTC",
+    "JSWINFRA",
+    "PAGEIND",
+    "VBL",
+    "WAAREERTL"
+  ]
+}

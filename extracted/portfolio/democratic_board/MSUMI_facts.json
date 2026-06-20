@@ -1,0 +1,24 @@
+{
+  "ticker": "MSUMI",
+  "company": "Motherson Sumi Wiring India Ltd",
+  "as_of": "2026-06-20T02:19:12.967374+00:00",
+  "units": 30,
+  "market_value": 1140.9,
+  "avg_cost": 39.73,
+  "live_price": 38.03,
+  "pl_pct": -4.3,
+  "pnl_if_sold_full": -51.0,
+  "verdict": "AVOID",
+  "conv": 3,
+  "mos_pct": -79.0,
+  "iv_base": 21.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/MSUMI.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

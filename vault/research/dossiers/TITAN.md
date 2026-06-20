@@ -1,42 +1,45 @@
 ---
 note_type: dossier
 ticker: TITAN
-company: Titan Company Ltd
-sector: Consumer franchises — jewellery (Tanishq/Mia/Zoya/Damas), watches (Titan/Fastrack/Helios), eyewear (Titan EyePlus), CaratLane (online diamond jewellery)
-status: watch
+company: "Titan Company Ltd"
+sector: "Consumer franchises — jewellery (Tanishq/Mia/Zoya/Damas), watches (Titan/Fastrack/Helios), eyewear (Titan EyePlus), CaratLane (online diamond jewellery)"
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 4
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 1403
+iv_base: 1871
+iv_high: 2526
 intrinsic_value_estimate: 1871
-current_price: 4025
+buy_below: 1590
+sell_target: 2526
+current_price: 4418.6
 margin_of_safety_pct: -53.5
-cites_principles:
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[invest-in-businesses-with-enduring-competitive-advantages]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[preserve-culture-and-low-markup-for-moat]]'
-- '[[focus-on-quality-over-cheapness]]'
-- '[[wonderful-businesses-at-fair-prices]]'
-- '[[wonderful-business-at-fair-price]]'
-- '[[invest-in-understandable-businesses-not-macroeconomic-forecasts]]'
-- '[[quality-over-price]]'
-- '[[hold-great-businesses-long-term]]'
-- '[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]'
-kill_criteria:
-- Gold-price shock so severe that consumer jewellery spending collapses multi-year — not cyclical softness, but structural demand destruction.
-- Tanishq brand trust damaged via purity/fraud scandal — trust is the moat; one verified adulteration incident would structurally impair it.
-- Tata group capital allocation deteriorates — empire-building into low-return adjacencies that destroy the franchise economics (ROCE persistently below 15%).
-- Sustained margin compression in jewellery EBIT below 10% as Malabar/Reliance/BlueStone compete on price — the moat's economic expression is the jewellery EBIT margin.
-- Continued failure to convert jewellery revenue into clean owner-earnings FCF — the gold-working-capital trap becomes structural, not cyclical.
+required_mos_pct: 15
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Titan Company Ltd (TITAN)
@@ -50,7 +53,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Titan/Tanishq is India's most durable consumer franchise in jewellery and watches — a Tata-backed brand monopoly in organized jewellery retail with genuine pricing power and high ROCE — but the stock at Rs 4,025 (70x trailing earnings, ~2.1x management's own guided fair value) prices in sustained growth of ~25-26% per year for a decade, which is heroic even for this business. Wonderful company; unacceptable price.
+Titan/Tanishq is India's most durable consumer franchise in jewellery and watches — a Tata-backed brand monopoly in organized jewellery retail with genuine pricing power and high ROCE — but the stock
+
 
 ## What the business actually does (in plain terms)
 

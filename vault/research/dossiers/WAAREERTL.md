@@ -1,42 +1,47 @@
 ---
 note_type: dossier
 ticker: WAAREERTL
-company: Waaree Renewable Technologies Ltd
-sector: 'Solar EPC transitioning to integrated energy infrastructure (Waaree 2.0: ASPL transmission + BESS + data-center EPC)'
-status: watch
+company: "Waaree Renewable Technologies Ltd"
+sector: "'Solar EPC transitioning to integrated energy infrastructure (Waaree 2.0: ASPL transmission + BESS + data-center EPC)'"
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 710.5
-current_price: 970.0
+iv_low: 533
+iv_base: 710
+iv_high: 959
+intrinsic_value_estimate: 710
+buy_below: 426
+sell_target: 959
+current_price: 987.3
 margin_of_safety_pct: -26.8
-cites_principles:
-- '[[advantages-of-scale-and-moats]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[seek-efficient-business-operations]]'
-- '[[scale-creates-self-reinforcing-moats]]'
-- '[[preserve-culture-and-low-markup-for-moat]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[moats-are-hard-to-maintain]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[subtract-capex-to-calculate-owners-earnings]]'
-- '[[focus-on-owner-earnings-not-accounting-profits]]'
-- '[[owner-earnings-focus]]'
-- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
-- '[[focus-on-per-share-results-not-just-total-earnings]]'
-kill_criteria:
-- EBITDA margin breaks structurally below ~18% and keeps sliding — the Q4 FY26 27%→19% step-down becoming a trend, not a blip. EPC has no pricing power; margin IS the whole thesis.
-- 'Working-capital reversal: debtor days re-expand (the 114→80-day collection win unwinds) and the receivables-to-revenue gap forces fresh debt/dilution as revenue scales — owner earnings stay far below reported PAT.'
-- ALMM / module-protection regime is liberalised — Chinese module imports re-opened collapses the integrated-Waaree-group cost advantage that underwrites the EPC win-rate.
-- 'Waaree 2.0 fails to monetise: ASPL transmission integration stalls or BESS/data-centre stays sub-scale, so the ''infra re-rating'' optionality the price already pays for never arrives.'
-- Parent (Waaree Energies) credit/related-party stress — refinancing or governance contagion from the listed parent, on which WRTL's LC/BG-heavy model leans.
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- 'Waaree 2.0 fails to monetise: "ASPL transmission integration stalls or BESS/data-centre stays sub-scale, so the ''infra re-rating'' optionality the price already pays for never arrives.'"
+- 'Working-capital reversal: "debtor days re-expand (the 114→80-day collection win unwinds) and the receivables-to-revenue gap forces fresh debt/dilution as revenue scales — owner earnings stay far below reported PAT.'"
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Waaree Renewable Technologies Ltd (WAAREERTL)
@@ -50,7 +55,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-A genuinely exceptional *operator* — ROCE 83.6%, revenue and PAT both +~109% in FY26, near-debt-free — trapped in a structurally low-moat business (solar EPC contracting), now telling an ambitious "Waaree 2.0" infrastructure-platform story (ASPL transmission, BESS, data-centre EPC) that the market is *already paying for* at ~Rs 970; on the numbers the business does, not the story it tells, fair value sits *below* today's price, so this is a watch-and-wait, not a buy.
+A genuinely exceptional operator — ROCE 83.6%, revenue and PAT both +~109% in FY26, near-debt-free — trapped in a structurally low-moat business (solar EPC contracting), now telling an ambitious "Waar
+
 
 ## What the business actually does (in plain terms)
 

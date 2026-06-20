@@ -1,0 +1,24 @@
+{
+  "ticker": "LAURUSLABS",
+  "company": "Laurus Labs Ltd",
+  "as_of": "2026-06-20T02:19:12.965330+00:00",
+  "units": 4,
+  "market_value": 5651.6,
+  "avg_cost": 772.83,
+  "live_price": 1412.9,
+  "pl_pct": 82.8,
+  "pnl_if_sold_full": 2560.28,
+  "verdict": "AVOID",
+  "conv": 3,
+  "mos_pct": -41.4,
+  "iv_base": 815.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/LAURUSLABS.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

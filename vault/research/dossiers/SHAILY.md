@@ -3,35 +3,43 @@ note_type: dossier
 ticker: SHAILY
 company: "Shaily Engineering Plastics Ltd"
 sector: "Precision injection-moulded plastics & pharma drug-delivery devices — contract manufacturer (capital-goods)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1145.0
-current_price: 2948.0
-margin_of_safety_pct: -157.5
+iv_low: 859
+iv_base: 1145
+iv_high: 1546
+intrinsic_value_estimate: 1145
+buy_below: 687
+sell_target: 1546
+current_price: 2775.2
+margin_of_safety_pct: -142.4
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[quality-over-cheapness]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[wait-for-opportunities-within-framework]]"
-  - "[[play-in-your-circle-of-competence]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-kill_criteria:
-  - "Customer-concentration shock — loss or volume air-pocket at one of the few global OEM anchors (consumer-products / pharma-device clients); the moat is a designed-in, co-developed supplier position and designed-in positions break when the platform or relationship breaks."
-  - "Device / GLP-1 pen-injector ramp slips from 'delayed' to 'broken' — the entire premium multiple is the option value on drug-delivery-device scale-up; a multi-year delay or a failure to win/retain device programmes de-rates the 38x forward with no earnings cushion to catch the fall."
-  - "FCF never inflects — capex re-accelerated to Rs 186cr in FY26 and free cash flow has been thin/negative for years (FY23 −22, FY24 −3, FY25 +38, FY26 +40cr); if the capacity build never converts to sustained free cash, this is a capital-hungry contract manufacturer, not a compounder, and the 80x trailing multiple is unsupportable."
-  - "Returns on the new capital fall structurally below the ~26% ROCE history — winning device volume at thin incremental margins/returns is revenue, not value; watch incremental ROCE on the capex being deployed, not headline revenue or backlog."
-created: 2026-06-16
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[adapt-business-models-to-market-changes]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Shaily Engineering Plastics Ltd (SHAILY)
@@ -46,7 +54,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Shaily Engineering is a well-run, founder-led precision injection-moulding contract manufacturer that has earned its way up the value chain — from furniture-hardware and consumer-products components into high-margin pharma drug-delivery devices (incl. GLP-1 pen-injector optionality) — posting a ~70%/yr PAT ramp and ~26% ROCE; but at ~80x trailing / ~38x forward earnings the market has already capitalised the device optionality in full, while free cash flow stays thin and lumpy as capex re-accelerates, so the price offers no margin of safety and a conservative long-term IRR that does not beat the index.
+Shaily Engineering is a well-run, founder-led precision injection-moulding contract manufacturer that has earned its way up the value chain — from furniture-hardware and consumer-products components i
+
 
 ## What the business actually does (in plain terms)
 

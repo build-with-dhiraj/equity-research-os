@@ -3,38 +3,45 @@ note_type: dossier
 ticker: NORTHARC
 company: "Northern Arc Capital Ltd"
 sector: "Diversified NBFC — financial-inclusion debt platform (lending + placements + fund management)"
-status: researching
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: researching
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 297.0
-current_price: 296.45
+iv_low: 223
+iv_base: 297
+iv_high: 401
+intrinsic_value_estimate: 297
+buy_below: 178
+sell_target: 401
+current_price: 296.95
 margin_of_safety_pct: 0.0
-cites_principles:
-  - "[[avoid-leverage-to-prevent-catastrophic-loss]]"
-  - "[[margin-of-safety-avoid-excessive-leverage]]"
-  - "[[combine-ignorance-and-leverage-recipe-for-trouble]]"
-  - "[[invert-to-identify-risks]]"
-  - "[[circle-of-competence-and-humility]]"
-  - "[[margin-of-safety-in-capital-allocation]]"
-  - "[[underwriting-discipline-trumps-growth-in-insurance]]"
-  - "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]"
-  - "[[apply-multiple-financial-criteria-to-narrow-candidates]]"
-  - "[[low-price-to-book-indicates-margin-of-safety]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-discount-to-value]]"
-  - "[[value-assets-relative-to-interest-rates]]"
-  - "[[focus-on-owner-earnings]]"
-kill_criteria:
-  - "Credit-cycle blow-up: GNPA / credit cost breaking materially above the ~2.7-2.8% guided band (e.g. back toward FY25's 3.2% and rising), revealing that the 'fortress' asset quality was cycle-flattered, not structural. For a 3x-levered lender this is the permanent-loss path."
-  - "MFI / financial-inclusion sector stress re-accelerating (sector GNPA already doubled to ~4.1% in FY25; a second leg of Karnataka-type sociopolitical / over-leverage stress) faster than Northern Arc's diversification can absorb."
-  - "The 0%-promoter PE/VC overhang turning into sustained distribution that caps the re-rating the entire bull case depends on (IIFL/360One, LeapFrog, Augusta, Accion, Eight Roads selling down; retail already ~84%)."
-  - "Cost-of-funds squeeze: loss of the AA- rating or a funding-market tightening that erodes the 8.6-8.7% incremental cost of funds, compressing the spread that is the only real edge."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- "Cost-of-funds squeeze: "loss of the AA- rating or a funding-market tightening that erodes the 8.6-8.7% incremental cost of funds, compressing the spread that is the only real edge."
+- "Credit-cycle blow-up: "GNPA / credit cost breaking materially above the ~2.7-2.8% guided band (e.g. back toward FY25's 3.2% and rising), revealing that the 'fortress' asset quality was cycle-flattered, not structural. For a 3x-levered lender this is the permanent-loss path."
+cites_principles:
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[skin-in-the-game-in-lending]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
+  - "[[culture-controls-risk]]"
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[align-incentives-with-downside-risk]]"
+  - "[[understand-statistics-behind-ratings]]"
 ---
 
 # Northern Arc Capital Ltd (NORTHARC)
@@ -48,7 +55,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Northern Arc is a well-run, diversified financial-inclusion debt platform with genuinely fortress asset quality *for now* (GNPA 1.2%, CAR 22.6%) — but it is a **3x-levered lender earning an 11.1% ROE that is below its ~13.5% cost of equity**, sitting on top of a stressed MFI/financial-inclusion cycle, with a 0%-promoter PE/VC selling overhang, priced at ~1.2-1.3x book where the modest premium *already embeds a future ROE lift that has not yet happened* — i.e. you are paying for the turnaround, not being handed a margin of safety on it.
+Northern Arc is a well-run, diversified financial-inclusion debt platform with genuinely fortress asset quality for now (GNPA 1.2%, CAR 22.6%) — but it is a 3x-levered lender earning an 11.1% ROE that
+
 
 ## What the business actually does (in plain terms)
 
