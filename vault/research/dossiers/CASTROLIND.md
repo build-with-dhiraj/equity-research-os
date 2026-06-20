@@ -3,34 +3,43 @@ note_type: dossier
 ticker: CASTROLIND
 company: "Castrol India Ltd"
 sector: "Automotive & industrial lubricants (BP/Stonepeak subsidiary)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: TOO_HARD
+verdict_v2: TOO_HARD
 conviction_level: 3
+understanding: too_hard
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 155.0
-current_price: 182.0
+iv_low: 116
+iv_base: 155
+iv_high: 209
+intrinsic_value_estimate: 155
+buy_below: 116
+sell_target: 209
+current_price: 185.5
 margin_of_safety_pct: -14.8
-cites_principles:
-  - "[[recognize-the-limits-of-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[be-alert-to-major-industry-changes]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[focus-on-durable-moats]]"
-  - "[[demand-a-margin-of-safety-in-valuations]]"
-  - "[[invest-in-core-holdings-with-enduring-demand]]"
-  - "[[prioritize-quality-management-in-investment-selection]]"
-  - "[[moats-drive-long-term-value]]"
-kill_criteria:
-  - "EV penetration in India accelerating past 15-20% of new vehicle sales — automotive lube volumes enter structural multi-year decline, not merely cyclical softness."
-  - "ICE oil-change interval extends meaningfully (API/OEM standards shift), shrinking per-car annual volume regardless of fleet size."
-  - "Revenue/litre (unit realisation) turns structurally negative — volume masking price-mix erosion — watch quarterly revenue ÷ volume sold."
-  - "Stonepeak open-market stake reduction (post-MTO) that triggers governance instability or an aggressive value-extraction regime (higher royalties, related-party pressure)."
-  - "Industrial + EV-fluids segments fail to offset automotive base decline — if combined non-automotive revenue stays below 25% of total 3 years out, the diversification thesis is not working."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Castrol India Ltd (CASTROLIND)
@@ -44,7 +53,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Castrol India is a wonderful, asset-light, high-ROCE consumer franchise — brand + distribution moat in automotive lubricants — but it is a WATCH, not a FOREVER: the structural EV threat to the automotive lubricants category means the reinvestment runway is finite and shrinking, the current price at ~Rs 182 gives a negative margin of safety to a conservative IV, and the pending Stonepeak ownership change introduces a new governance unknown. Own it well below Rs 130; at Rs 182 the wonderful business is priced for no bad news on EV or royalty.
+Castrol India is a wonderful, asset-light, high-ROCE consumer franchise — brand + distribution moat in automotive lubricants — but it is a WATCH, not a FOREVER: the structural EV threat to the automot
+
 
 ## What the business actually does (in plain terms)
 

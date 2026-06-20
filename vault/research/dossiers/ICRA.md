@@ -3,50 +3,49 @@ note_type: dossier
 ticker: ICRA
 company: "ICRA Ltd"
 sector: "Credit rating, research & analytics (financial infrastructure / trust-intermediary)"
-status: draft
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 2648
+iv_base: 3530
+iv_high: 4766
 intrinsic_value_estimate: 3530
-current_price: 5152
+buy_below: 2648
+sell_target: 4766
+current_price: 5332.0
 margin_of_safety_pct: -31.5
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-17
+- "Free Press Journal — ICRA Q4 FY26 results: "28% revenue growth, profit -5.8% (May 2026)"
+- "TradingView/Quartr — ICRA FY26: "robust revenue growth, special dividend, Fintellix impact"
+- "Wikipedia / Trendlyne — ICRA ownership: "Moody's 51.86% stake"
 dossier_date: 2026-06-17
 last_close: 5152
-source_articles:
-  - "Screener.in — ICRA consolidated financials (accessed Jun 2026)"
-  - "Free Press Journal — ICRA Q4 FY26 results: 28% revenue growth, profit -5.8% (May 2026)"
-  - "Investing.com — ICRA Q4 2026 earnings call transcript (May 25 2026)"
-  - "Business Standard — ICRA acquires Fintellix India for $26 million (Jun 2025)"
-  - "TradingView/Quartr — ICRA FY26: robust revenue growth, special dividend, Fintellix impact"
-  - "Wikipedia / Trendlyne — ICRA ownership: Moody's 51.86% stake"
+source_articles: 
 cites_principles:
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
   - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[advantages-of-scale-and-moats]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
   - "[[use-long-term-averages-and-conservative-estimates]]"
   - "[[intrinsic-value-estimation-is-imprecise]]"
   - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[avoid-false-precision]]"
-  - "[[focus-on-intrinsic-business-value]]"
-kill_criteria:
-  - "A credibility/integrity scandal — the moat IS reputation, and one high-profile rating failure (analogous to global CRA blowups in 2008) structurally impairs the franchise."
-  - "Structural loss of SEBI-mandated rating requirements — any deregulation of mandatory credit ratings shrinks the captive addressable volume permanently."
-  - "Moody's exit or strategic disengagement — the parent supplies proprietary methodologies and global credibility; a breakdown of the Technical Services Agreement is a silent moat-killer."
-  - "Organic Ratings business growth below 10% for two consecutive years — signals market share erosion to CRISIL/CARE and terminal rate compression."
-  - "Price paid exceeding Rs 4,000 at entry (already the case at Rs 5,152) — the valuation risk materialises as an opportunity cost trap if growth disappoints."
-created: 2026-06-17
 ---
 
 # ICRA Ltd (ICRA)
@@ -61,7 +60,8 @@ created: 2026-06-17
 
 ## One-line thesis
 
-ICRA is India's second-largest SEBI-regulated credit rating agency — a Moody's-affiliated trust-intermediary where decades of regulatory mandates and analytical reputation have built a genuine, narrow-to-wide moat. The business is asset-light, generates strong owner earnings, and is run by disciplined management. The problem is price: at Rs 5,152, the market is already pricing in ~25% FCF CAGR — well above the 13-15% the business has historically delivered — leaving no margin of safety.
+ICRA is India's second-largest SEBI-regulated credit rating agency — a Moody's-affiliated trust-intermediary where decades of regulatory mandates and analytical reputation have built a genuine, narrow
+
 
 ## What the business actually does (in plain terms)
 

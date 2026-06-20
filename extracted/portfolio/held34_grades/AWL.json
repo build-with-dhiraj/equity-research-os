@@ -1,0 +1,46 @@
+{
+  "ticker": "AWL",
+  "company": "AWL Agri Business Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 1,
+  "verdict": "AVOID",
+  "iv_low": 99,
+  "iv_base": 132,
+  "iv_high": 178,
+  "margin_of_safety_pct": -42.4,
+  "required_mos_pct": 55,
+  "buy_below": 59,
+  "sell_target": 178,
+  "current_price": 187.96,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[recognize-industry-differences-in-moats]]",
+    "[[focus-on-quality-and-value]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[adapt-to-local-tastes]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+    "[[seek-businesses-with-inevitability]]",
+    "[[location-matters]]",
+    "[[invest-in-strong-brands-with-moats]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  ],
+  "one_line_thesis": "AWL Agri Business Ltd \u2014 held position under v2 review: AVOID at conv 1/5; live ~\u20b9188, base IV ~\u20b9132, MoS -42.4% vs required 55%. Returns ~9.9% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "fail",
+    "filter_3_owner_earnings": "partial",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 9.94,
+    "roe_pct": 10.52,
+    "fcf_positive_years": 2,
+    "pe": 23.349068,
+    "sector": "Consumer Defensive"
+  }
+}

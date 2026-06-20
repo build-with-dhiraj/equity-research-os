@@ -1,0 +1,49 @@
+{
+  "director": "ravi-dharamshi",
+  "display": "Ravi Dharamshi",
+  "layer": "perspective",
+  "ticker": "VEDL",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/ravi-dharamshi/atomic/circle-of-competence-focus.md",
+  "claim_excerpt": "Investors should operate within their circle of competence, focusing on industries and businesses they deeply understand to avoid costly mistakes.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/ravi-dharamshi/atomic/circle-of-competence-focus.md",
+      "claim": "Investors should operate within their circle of competence, focusing on industries and businesses they deeply understand to avoid costly mistakes.",
+      "slug": "circle-of-competence-focus"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/ravi-dharamshi/atomic/margin-of-safety-priority.md",
+      "claim": "Prioritizing investments with a significant margin of safety helps protect capital against unforeseen risks and valuation errors.",
+      "slug": "margin-of-safety-priority"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/ravi-dharamshi/atomic/strategic-sectors-over-economics.md",
+      "claim": "When evaluating strategic sectors like energy or defense, prioritize national resilience and supply chain control over short-term economic efficiency.",
+      "slug": "strategic-sectors-over-economics"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/ravi-dharamshi/atomic/forward-discounting-and-risk-quantification.md",
+      "claim": "Markets tend to bottom when risks become quantifiable and are priced in, so focus on forward discounting and risk assessment rather than trying to time events.",
+      "slug": "forward-discounting-and-risk-quantification"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/ravi-dharamshi/atomic/focus-on-cycle-over-valuation.md",
+      "claim": "Prioritizing the stage and duration of an industry cycle over current valuations can capture outsized returns, as valuations alone may cause investors to miss the full opportunity.",
+      "slug": "focus-on-cycle-over-valuation"
+    }
+  ],
+  "runoff_options": null
+}

@@ -1,0 +1,14 @@
+{
+  "IGI": {
+    "ticker": "IGI",
+    "symbol": "IGI",
+    "company": "International Gemological Institute (India) Ltd",
+    "verdict": "WATCH",
+    "buyBelow": 410.0,
+    "sell": 652.0,
+    "conv": 4,
+    "why": "IGI is one of two globally-trusted diamond and jewellery certification authorities \u2014 a trust-intermediary where the bran",
+    "priceFallback": 373.0,
+    "exch": "NSE"
+  }
+}

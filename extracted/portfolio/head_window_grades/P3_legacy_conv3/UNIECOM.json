@@ -1,0 +1,32 @@
+{
+  "ticker": "UNIECOM",
+  "company": "Unicommerce eSolutions Ltd",
+  "brain_model": "platform",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "COMPOUND",
+  "iv_low": 103,
+  "iv_base": 176,
+  "iv_high": 365,
+  "margin_of_safety_pct": 49.0,
+  "required_mos_pct": 25,
+  "buy_below": 132,
+  "sell_target": 365,
+  "current_price": 89.1,
+  "clears_bar": true,
+  "cites_principles": [
+    "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]",
+    "[[capital-allocation-matters]]",
+    "[[reinvestment-runway-as-the-sixth-allocation-axis]]",
+    "[[reinvestment-rate-is-a-capital-allocation-judgment]]",
+    "[[full-theory-of-business-value-r3]]",
+    "[[moat-owner-earnings-float-patience-compounding-engine-r3]]",
+    "[[capital-discipline-drives-earnings-growth]]",
+    "[[return-on-incremental-capital-is-key]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]"
+  ],
+  "one_line_thesis": "Unicommerce is the \"Intel Inside\" operating system of Indian e-commerce \u2014 a rare profitable B2B vertical-SaaS monopoly that taxes the rising volume of multi-channel commerce regardless of which brand ",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

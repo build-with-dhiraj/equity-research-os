@@ -1,45 +1,45 @@
 ---
 note_type: dossier
 ticker: GANECOS
-company: Ganesha Ecosphere Ltd
-sector: PET/rPET Recycling & Circular Economy (semi-cyclical, EPR-mandate tailwind)
-status: watchlist
+company: "Ganesha Ecosphere Ltd"
+sector: "PET/rPET Recycling & Circular Economy (semi-cyclical, EPR-mandate tailwind)"
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watchlist
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: ~Rs 420–500 (normalised mid-cycle earnings; wide range, LOW confidence)
-current_price: 909.0
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 935.6
 margin_of_safety_pct: -82.0
-cites_principles:
-- '[[advantages-of-scale-and-moats]]'
-- '[[scale-creates-self-reinforcing-moats]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[defend-and-improve-your-moat]]'
-- '[[recognize-limits-of-innovation-as-moat]]'
-- '[[vertical-integration-as-a-competitive-advantage]]'
-- '[[invert-to-avoid-failure]]'
-- '[[inversion-and-error-avoidance]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[owner-earnings-capital-allocation-test]]'
-- '[[stability-required-for-intrinsic-value-estimation]]'
-- '[[focus-on-intrinsic-value-not-accounting-noise]]'
-- '[[focus-on-intrinsic-value-not-accounting-numbers]]'
-- '[[circle-of-competence-and-margin-of-safety]]'
-- '[[buy-with-margin-of-safety-using-intrinsic-value]]'
-- '[[volatility-is-not-risk]]'
-- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
-- '[[intrinsic-value-discount-to-value]]'
-kill_criteria:
-- EPR enforcement is rolled back, weakened, or indefinitely delayed beyond FY28 — the entire thesis is regulatory; without enforcement the business reverts to commodity.
-- Promoter pledge rises further, or pledged shares are actually invoked — at 31.9% pledged on a 39.33% holding, any sustained price fall triggers forced selling and governance collapse.
-- rPET granule (bottle-grade) pricing normalises to near-commodity levels as 15–18 new FSSAI-approved competitors scale — pricing power disappears before volume ramp offsets it.
-- Debt-funded capex (Rs 700–750 cr Odisha greenfield + Warangal expansion) coincides with prolonged demand delay — net debt could spike past Rs 1,200 cr, breaching the balance sheet.
-- Any further PAT deterioration in FY27 confirms the trough is structural not cyclical — watch H1 FY27 numbers as the definitive verdict on the EPR thesis timing.
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Ganesha Ecosphere Ltd (GANECOS)
@@ -53,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Ganesha is India's largest PET recycler perched at a genuine regulatory inflection — EPR mandates legally force rising rPET demand from FY27, and the company has already built certified supply — but the stock prices in a perfect execution of that thesis at a significant premium to normalised earnings, governance is weak (pledged promoter, low-conviction holding), and the trough is deep enough that timing risk alone could impair the investment for several years.
+Ganesha is India's largest PET recycler perched at a genuine regulatory inflection — EPR mandates legally force rising rPET demand from FY27, and the company has already built certified supply — but t
+
 
 ## What the business actually does (in plain terms)
 

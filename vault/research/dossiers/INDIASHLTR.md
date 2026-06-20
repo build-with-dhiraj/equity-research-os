@@ -3,40 +3,44 @@ note_type: dossier
 ticker: INDIASHLTR
 company: "India Shelter Finance Corporation Ltd"
 sector: "Affordable housing finance (HFC) — Tier 2/3, self-employed, first-home borrowers"
-status: draft
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: pending
+iv_low: 712
+iv_base: 950
+iv_high: 1282
 intrinsic_value_estimate: 950
-current_price: 787
+buy_below: 570
+sell_target: 1282
+current_price: 786.9
 margin_of_safety_pct: 17.2
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+- "ALM stress: "NCDs or bank lines cannot be rolled over at a spread below 10%, or a liquidity event forces asset-side NPA recognition acceleration — the IL&FS 2018-19 scenario applied to this book."
 cites_principles:
-  - "[[skin-in-the-game-in-lending]]"
   - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
   - "[[culture-controls-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
   - "[[debt-as-raw-material-diagnostic]]"
   - "[[regulatory-capital-constraint-check]]"
-  - "[[loan-loss-provision-conservatism-test]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-kill_criteria:
-  - "Gross Stage 3 rises above 2.5% for two consecutive quarters — the self-employed, Tier 2/3 book has no salaried-income safety net; credit deterioration is structural, not cyclical once it breaches 2.5%."
-  - "WestBridge / Aravali completing its full exit without a credible long-horizon anchor investor taking the block — the business loses its most important capital-allocation decision-maker with no replacement in sight."
-  - "ALM stress: NCDs or bank lines cannot be rolled over at a spread below 10%, or a liquidity event forces asset-side NPA recognition acceleration — the IL&FS 2018-19 scenario applied to this book."
-  - "ROE structurally drops below 12% — at that level, growth destroys value (cost of equity is ~12-13%), and the justified P/B collapses below book."
-  - "RBI circular restricts self-employed borrower classification or changes provisioning norms for informal-income housing loans — this would force NPA reclassification and wipe the thin PCR buffer."
-created: 2026-06-18
 ---
 
 # India Shelter Finance Corporation Ltd (INDIASHLTR)
@@ -50,7 +54,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-India Shelter Finance is a well-run affordable-housing HFC carving a real niche in Tier 2/3 India — high spread, disciplined origination, genuine phygital moat — but the PE-promoter exit overhang (WestBridge/Aravali), the thin provision-coverage ratio on a self-employed-borrower book, and an ALM mismatch structural to all HFCs collectively cap this at WATCH with conviction 2 until the promoter structure stabilises and the book's credit quality is tested through a genuine cycle.
+India Shelter Finance is a well-run affordable-housing HFC carving a real niche in Tier 2/3 India — high spread, disciplined origination, genuine phygital moat — but the PE-promoter exit overhang (Wes
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,48 +3,45 @@ note_type: dossier
 ticker: AKUMS
 company: "Akums Drugs & Pharmaceuticals Ltd"
 sector: "Pharma CDMO / contract manufacturing + APIs + trade-generic formulations"
-status: researched
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: researched
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 352
+iv_base: 470
+iv_high: 634
 intrinsic_value_estimate: 470
-current_price: 619.95
+buy_below: 282
+sell_target: 634
+current_price: 598.05
 margin_of_safety_pct: -32.0
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[quality-over-price-in-investing]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[beware-influence-from-mere-association]]"
-kill_criteria:
-  - "Margin recovery proves transient — the adj-EBITDA jump to 13.1% reverses back toward the ~9% historical band over the next 2-3 quarters, confirming it was a working-capital/mix blip, not structural. The whole bull case is 'margins inflected'; if that un-inflects, there is nothing left but a low-return trade-generic toll-maker at 23x."
-  - "NLEM / price-control creep or competitive CDMO oversupply compresses the trade-generic and CDMO take, capping ROCE structurally below ~12% — i.e. the business is confirmed as a permanently sub-cost-of-capital compounder, not a temporarily depressed one."
-  - "Customer concentration bites: loss or in-sourcing by one of the anchor clients (Cipla / Sun / Dr Reddy's / Alembic / Dabur) reveals the 'services everyone' scale story is actually fragile dependence."
-  - "A regulatory / recall event repeats the FY24 loss-year — the moat is manufacturing reliability and one quality failure at a top client torches it (the business already had a recall-driven loss in FY24)."
-  - "The thesis is unverifiable: the writer's (Sajal Kapoor's) actual reasoning stays paywalled and no independent disconfirming read emerges — I would be buying on borrowed conviction, which is itself a kill per [[do-not-outsource-your-investment-judgment]]."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Customer concentration bites: "loss or in-sourcing by one of the anchor clients (Cipla / Sun / Dr Reddy's / Alembic / Dabur) reveals the 'services everyone' scale story is actually fragile dependence."
+- "The thesis is unverifiable: "the writer's (Sajal Kapoor's) actual reasoning stays paywalled and no independent disconfirming read emerges — I would be buying on borrowed conviction, which is itself a kill per [[do-not-outsource-your-investment-judgment]]."
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Akums Drugs & Pharmaceuticals Ltd (AKUMS)
@@ -58,7 +55,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Akums is India's largest pharma CDMO — it manufactures roughly a quarter to a third of all integrated medicines sold in India by volume and supplies nearly every major Indian pharma brand — but it is a *mid-return, thin-margin, price-control-exposed* toll-manufacturer whose stock has just re-rated to its 52-week high on a single quarter of margin recovery, leaving no margin of safety and only mid-tier business quality. It is a credible **WATCH**, not a buy: the scale and the FY26 free-cash inflection are real, but ROCE ~12-14% / ROE ~8% is not the high-return-on-capital signature the vault demands, and at ~23x adjusted / ~37x reported earnings at the high, the conservative expected IRR does not clearly beat the ~10% Nifty hurdle.
+Akums is India's largest pharma CDMO — it manufactures roughly a quarter to a third of all integrated medicines sold in India by volume and supplies nearly every major Indian pharma brand — but it is
+
 
 ## Author's voice (what the writer actually said — and the honest gap)
 

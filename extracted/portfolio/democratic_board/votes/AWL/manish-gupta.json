@@ -1,0 +1,49 @@
+{
+  "director": "manish-gupta",
+  "display": "Manish Gupta",
+  "layer": "perspective",
+  "ticker": "AWL",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/manish-gupta/atomic/margin-driven-segment-selection.md",
+  "claim_excerpt": "Prioritize business segments with higher and sustainable margins, even if volumes or price per ton are lower, to ensure long-term viability.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/manish-gupta/atomic/margin-driven-segment-selection.md",
+      "claim": "Prioritize business segments with higher and sustainable margins, even if volumes or price per ton are lower, to ensure long-term viability.",
+      "slug": "margin-driven-segment-selection"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/manish-gupta/atomic/plan-a-b-c-risk-management.md",
+      "claim": "Resilient businesses systematically plan for multiple scenarios (plan A, B, C) and ensure survival even if growth stalls, optimizing for longevity over short-term profits.",
+      "slug": "plan-a-b-c-risk-management"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/manish-gupta/atomic/long-term-capex-and-roc-cycles.md",
+      "claim": "Evaluating chemical companies requires a multi-year view on capital allocation: upfront capex and ROC cycles must be interpreted over 5-10 years, not short-term, as durable growth needs reinvestment ahead of visible demand.",
+      "slug": "long-term-capex-and-roc-cycles"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/manish-gupta/atomic/managements-that-ignore-stock-price-for-long-term-value.md",
+      "claim": "Durable franchises are built by managements who prioritize long-term business value over short-term stock price movements, even at the cost of temporary market underappreciation.",
+      "slug": "managements-that-ignore-stock-price-for-long-term-value"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/manish-gupta/atomic/ownership-mindset-promoter-alignment.md",
+      "claim": "Solidarity prioritizes backing companies led by promoters with an ownership mindset, demonstrated by personal risk-taking and long-term commitment.",
+      "slug": "ownership-mindset-promoter-alignment"
+    }
+  ],
+  "runoff_options": null
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "WAAREERTL",
+  "company": "Waaree Renewable Technologies Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 533,
+  "iv_base": 710,
+  "iv_high": 959,
+  "margin_of_safety_pct": -26.8,
+  "required_mos_pct": 40,
+  "buy_below": 426,
+  "sell_target": 959,
+  "current_price": 987.3,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[owner-earnings-focus]]",
+    "[[owner-oriented-analysis]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  ],
+  "one_line_thesis": "A genuinely exceptional operator \u2014 ROCE 83.6%, revenue and PAT both +~109% in FY26, near-debt-free \u2014 trapped in a structurally low-moat business (solar EPC contracting), now telling an ambitious \"Waar",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

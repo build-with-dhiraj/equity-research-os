@@ -3,50 +3,44 @@ note_type: dossier
 ticker: BAJAJHLDNG
 company: "Bajaj Holdings & Investment Ltd"
 sector: "Investment holding company (NBFC-ND-SI)"
-status: draft
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 1
+understanding: in
+forensic_verdict: CLEAN
+status: draft
 filter_1_circle: pass
 filter_2_moat: caution
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
+iv_low: 11100
+iv_base: 14800
+iv_high: 19980
 intrinsic_value_estimate: 14800
-current_price: 10270
+buy_below: 6660
+sell_target: 19980
+current_price: 10761.0
 margin_of_safety_pct: -30.7
-cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[avoid-false-precision]]"
-  - "[[focus-on-owners-earnings]]"
-  - "[[avoid-false-precision-and-formulaic-thinking]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-kill_criteria:
-  - "A structural collapse in the value of either Bajaj Auto or Bajaj Finserv — BHIL is a 2-stock portfolio; one permanent impairment destroys NAV, not just dividends."
-  - "The holding-company discount widens permanently beyond 55-60% as India re-rates NBFC holding structures downward (e.g. new regulations forcing mandatory subsidiary liquidation timelines or dividend caps on holding entities)."
-  - "Sanjiv Bajaj or the core Jamnalal Sons family begins pledging shares or taking on leveraged debt at the holding-company level to fund lifestyle or empire-building acquisitions outside the core BAL/BFS/MSL portfolio."
-  - "SEBI or RBI enforces a material constraint on the NBFC-ND-SI classification that forces BHIL to liquidate holdings, potentially at forced-sale prices."
-  - "Promoter family begins sustained share offloading (not the disclosed FY26 Finserv stake trim) without a strategic narrative — the sell-side of Rahul Bajaj's capital-allocation legacy."
-forensic_verdict: CLEAN
+required_mos_pct: 55
+clears_bar: false
+kill_criteria: 
 created: 2026-06-18
+cites_principles:
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[capital-allocation-matters]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
+  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[leverage-increases-risk-and-expected-returns]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[align-incentives-with-downside-risk]]"
+  - "[[skin-in-the-game-in-lending]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Bajaj Holdings & Investment Ltd (BAJAJHLDNG)
@@ -62,7 +56,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Bajaj Holdings & Investment is the Bajaj Group's apex holding vehicle — a two-stock portfolio (36.68% Bajaj Auto + 41.56% Bajaj Finserv) trading at a chronic ~47% discount to net asset value, run by the family with impeccable governance and zero debt, but offering no direct operating leverage, no "owner earnings" in the Buffett sense, and a moat that is entirely derivative of the two businesses held rather than one possessed by BHIL itself.
+Bajaj Holdings & Investment is the Bajaj Group's apex holding vehicle — a two-stock portfolio (36.68% Bajaj Auto + 41.56% Bajaj Finserv) trading at a chronic ~47% discount to net asset value, run by t
+
 
 ## What the business actually does (in plain terms)
 

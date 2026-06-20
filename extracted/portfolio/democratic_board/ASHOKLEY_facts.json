@@ -1,0 +1,24 @@
+{
+  "ticker": "ASHOKLEY",
+  "company": "Ashok Leyland Ltd",
+  "as_of": "2026-06-20T02:19:12.965555+00:00",
+  "units": 30,
+  "market_value": 4699.8,
+  "avg_cost": 122.36,
+  "live_price": 156.66,
+  "pl_pct": 28.0,
+  "pnl_if_sold_full": 1029.0,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -43.5,
+  "iv_base": 109.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/ASHOKLEY.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

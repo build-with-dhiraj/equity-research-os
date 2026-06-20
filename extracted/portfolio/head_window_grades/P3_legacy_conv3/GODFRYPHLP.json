@@ -1,0 +1,32 @@
+{
+  "ticker": "GODFRYPHLP",
+  "company": "Godfrey Phillips India Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 945,
+  "iv_base": 1260,
+  "iv_high": 1701,
+  "margin_of_safety_pct": -52.1,
+  "required_mos_pct": 25,
+  "buy_below": 945,
+  "sell_target": 1701,
+  "current_price": 2252.7,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  ],
+  "one_line_thesis": "Godfrey Phillips is a high-quality tobacco franchise with real pricing power, decent ROCE, and a rising share of ITC's market \u2014 but it is a Marlboro licensee (not the owner), faces governance risk fro",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

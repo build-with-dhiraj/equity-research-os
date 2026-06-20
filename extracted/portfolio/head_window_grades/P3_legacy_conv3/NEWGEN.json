@@ -1,0 +1,32 @@
+{
+  "ticker": "NEWGEN",
+  "company": "Newgen Software Technologies Ltd",
+  "brain_model": "platform",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 378,
+  "iv_base": 533,
+  "iv_high": 660,
+  "margin_of_safety_pct": 11.7,
+  "required_mos_pct": 25,
+  "buy_below": 400,
+  "sell_target": 660,
+  "current_price": 473.85,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[align-incentives-for-franchise-success]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[owner-oriented-analysis]]",
+    "[[prioritize-quality-and-moats]]",
+    "[[adapt-business-models-to-market-changes]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[intrinsic-value-over-accounting-figures]]"
+  ],
+  "one_line_thesis": "Newgen is a genuinely high-quality, capital-light enterprise-software compounder (ROCE ~25%, net cash, FCF-positive every year, annuity revenue now 62% of the top line) that the market has cut by 63% ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

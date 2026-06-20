@@ -1,0 +1,49 @@
+{
+  "director": "tren-griffin-moats",
+  "display": "Tren Griffin Moats",
+  "layer": "canon",
+  "ticker": "PRAJIND",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/tren-griffin-moats/atomic/moat-durability-analysis.md",
+  "claim_excerpt": "Evaluate the durability of a company's moat by analyzing the persistence of excess returns and identifying risks of competitive erosion or industry change.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/tren-griffin-moats/atomic/moat-durability-analysis.md",
+      "claim": "Evaluate the durability of a company's moat by analyzing the persistence of excess returns and identifying risks of competitive erosion or industry change.",
+      "slug": "moat-durability-analysis"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/tren-griffin-moats/atomic/pricing-power-test-8.md",
+      "claim": "Assess whether the company can raise prices without significant loss of customers to competitors; sustainable pricing power indicates a strong moat.",
+      "slug": "pricing-power-test-8"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/tren-griffin-moats/atomic/pricing-power-test.md",
+      "claim": "Assess moat strength by testing whether the business can raise prices without significant loss of customers or volume.",
+      "slug": "pricing-power-test"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/tren-griffin-moats/atomic/quantitative-moat-test-roic.md",
+      "claim": "Test for a moat by verifying that the company has earned returns on invested capital (ROIC) substantially above the opportunity cost of capital for at least three to five consecutive years.",
+      "slug": "quantitative-moat-test-roic"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/tren-griffin-moats/atomic/barriers-to-entry-analysis.md",
+      "claim": "Evaluate the presence and strength of barriers to entry; low barriers suggest competition will erode profitability and moat durability.",
+      "slug": "barriers-to-entry-analysis"
+    }
+  ],
+  "runoff_options": null
+}

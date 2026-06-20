@@ -1,0 +1,242 @@
+{
+  "TITAGARH": {
+    "symbol": "TITAGARH.NS",
+    "price": 937.05,
+    "roce_pct": 8.56,
+    "roe_pct": 5.01,
+    "fcf_4yr": [
+      -464400000.0,
+      -3334200000.0,
+      -777400000.0,
+      41759000.0
+    ],
+    "fcf_positive_years": 1,
+    "market_cap_cr": 12619.6047872,
+    "pe": 103.77077,
+    "ps": 3.9611795
+  },
+  "FEDERALBNK": {
+    "symbol": "FEDERALBNK.NS",
+    "price": 320.7,
+    "roce_pct": null,
+    "roe_pct": 10.85,
+    "fcf_4yr": [
+      40409000000.0,
+      80462700000.0,
+      61032494000.0,
+      52759000.0
+    ],
+    "fcf_positive_years": 4,
+    "market_cap_cr": 79052.8393216,
+    "pe": 18.357185,
+    "ps": 5.440637
+  },
+  "TATACOMM": {
+    "symbol": "TATACOMM.NS",
+    "price": 1947.5,
+    "roce_pct": 14.01,
+    "roe_pct": 29.06,
+    "fcf_4yr": [
+      20459200000.0,
+      7052200000.0,
+      10996600000.0,
+      28912100000.0
+    ],
+    "fcf_positive_years": 4,
+    "market_cap_cr": 55507.0062592,
+    "pe": 53.283176,
+    "ps": 2.2379403
+  },
+  "RAILTEL": {
+    "symbol": "RAILTEL.NS",
+    "price": 322.25,
+    "roce_pct": 19.71,
+    "roe_pct": 14.99,
+    "fcf_4yr": [
+      -697100000.0,
+      3466700000.0,
+      1074000000.0,
+      1339400000.0
+    ],
+    "fcf_positive_years": 3,
+    "market_cap_cr": 10342.240256,
+    "pe": 32.51766,
+    "ps": 2.417835
+  },
+  "RVNL": {
+    "symbol": "RVNL.NS",
+    "price": 245.0,
+    "roce_pct": 10.93,
+    "roe_pct": 8.91,
+    "fcf_4yr": [
+      -19548900000.0,
+      14464500000.0,
+      26154200000.0,
+      -41251500000.0
+    ],
+    "fcf_positive_years": 2,
+    "market_cap_cr": 51082.9953024,
+    "pe": 58.333336,
+    "ps": 2.5025816
+  },
+  "SWIGGY": {
+    "symbol": "SWIGGY.NS",
+    "price": 255.3,
+    "roce_pct": -18.95,
+    "roe_pct": -22.68,
+    "fcf_4yr": [
+      -38170000000.0,
+      -29190000000.0,
+      -16644490000.0,
+      -42282080000.0
+    ],
+    "fcf_positive_years": 0,
+    "market_cap_cr": 66532.573184,
+    "pe": null,
+    "ps": 2.88607
+  },
+  "STLTECH": {
+    "symbol": "STLTECH.NS",
+    "price": 666.5,
+    "roce_pct": 7.39,
+    "roe_pct": 2.47,
+    "fcf_4yr": [
+      3270000000.0,
+      2110000000.0,
+      5110000000.0,
+      -1470000000.0
+    ],
+    "fcf_positive_years": 3,
+    "market_cap_cr": 32536.3728384,
+    "pe": 595.0893,
+    "ps": 6.8569803
+  },
+  "NMDC": {
+    "symbol": "NMDC.NS",
+    "price": 88.93,
+    "roce_pct": 25.38,
+    "roe_pct": 21.87,
+    "fcf_4yr": [
+      18255000000.0,
+      -13360600000.0,
+      55468500000.0,
+      5903700000.0
+    ],
+    "fcf_positive_years": 3,
+    "market_cap_cr": 78185.627648,
+    "pe": 10.49941,
+    "ps": 2.4379
+  },
+  "ZOMATO": {
+    "symbol": "ETERNAL.NS",
+    "price": 259.0,
+    "roce_pct": 2.83,
+    "roe_pct": 1.18,
+    "fcf_4yr": [
+      -11190000000.0,
+      -6280000000.0,
+      4310000000.0,
+      -9470000000.0
+    ],
+    "fcf_positive_years": 1,
+    "market_cap_cr": 237983.891456,
+    "pe": 681.18427,
+    "ps": 4.380138
+  },
+  "TIMETECHNO": {
+    "symbol": "TIMETECHNO.NS",
+    "price": 179.63,
+    "roce_pct": 14.89,
+    "roe_pct": 11.46,
+    "fcf_4yr": [
+      -1371700000.0,
+      2346900000.0,
+      2254061000.0,
+      1456454000.0
+    ],
+    "fcf_positive_years": 3,
+    "market_cap_cr": 8867.1731712,
+    "pe": 17.963001,
+    "ps": 1.4502115
+  },
+  "PARADEEP": {
+    "symbol": "PARADEEP.NS",
+    "price": 137.1,
+    "roce_pct": 13.56,
+    "roe_pct": 14.69,
+    "fcf_4yr": [
+      -18796600000.0,
+      11902200000.0,
+      10252555000.0,
+      -28128565000.0
+    ],
+    "fcf_positive_years": 2,
+    "market_cap_cr": 14233.3198336,
+    "pe": 14.28125,
+    "ps": 0.6521226
+  },
+  "RELIANCE": {
+    "symbol": "RELIANCE.NS",
+    "price": 1330.6,
+    "roce_pct": 11.31,
+    "roe_pct": 8.93,
+    "fcf_4yr": [
+      691970000000.0,
+      387360000000.0,
+      59050000000.0,
+      -259560000000.0
+    ],
+    "fcf_positive_years": 3,
+    "market_cap_cr": 1800630.6455552,
+    "pe": 22.303051,
+    "ps": 1.7031766
+  },
+  "HDFCBANK": {
+    "symbol": "HDFCBANK.NS",
+    "price": 781.25,
+    "roce_pct": null,
+    "roe_pct": 8.77,
+    "fcf_4yr": [
+      1129220100000.0,
+      968484400000.0,
+      433580300000.0,
+      554693800000.0
+    ],
+    "fcf_positive_years": 4,
+    "market_cap_cr": 1202932.9932288,
+    "pe": 17.430834,
+    "ps": 4.2459154
+  },
+  "RATEGAIN": {
+    "symbol": "RATEGAIN.NS",
+    "price": 889.45,
+    "roce_pct": 9.59,
+    "roe_pct": 9.69,
+    "fcf_4yr": [
+      2295620000.0,
+      1134880000.0,
+      1480830000.0,
+      474960000.0
+    ],
+    "fcf_positive_years": 4,
+    "market_cap_cr": 10504.208384,
+    "pe": 54.037064,
+    "ps": 5.760295
+  },
+  "ANGELONE": {
+    "symbol": "ANGELONE.NS",
+    "price": 354.7,
+    "roce_pct": 11.91,
+    "roe_pct": 14.96,
+    "fcf_4yr": [
+      -42225840000.0,
+      -20237160000.0,
+      -5374090000.0,
+      6900390000.0
+    ],
+    "fcf_positive_years": 1,
+    "market_cap_cr": 32396.5026304,
+    "pe": 35.973633,
+    "ps": 6.829848
+  }
+}

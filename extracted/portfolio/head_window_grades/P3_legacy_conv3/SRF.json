@@ -1,0 +1,32 @@
+{
+  "ticker": "SRF",
+  "company": "SRF Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 1819,
+  "iv_base": 2425,
+  "iv_high": 2890,
+  "margin_of_safety_pct": -13.2,
+  "required_mos_pct": 25,
+  "buy_below": 1819,
+  "sell_target": 2890,
+  "current_price": 2702.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[industry-context-matters]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "SRF Ltd \u2014 v2 head-window grade: AVOID, conviction 3/5, MoS -13.2%.",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

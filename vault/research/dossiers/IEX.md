@@ -3,36 +3,44 @@ note_type: dossier
 ticker: IEX
 company: "Indian Energy Exchange Ltd"
 sector: "Power trading exchange / market infrastructure (electricity bourse)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 87.8
-current_price: 120.84
+iv_low: 66
+iv_base: 87
+iv_high: 119
+intrinsic_value_estimate: 87
+buy_below: 53
+sell_target: 119
+current_price: 122.79
 margin_of_safety_pct: -37.6
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[quality-business-at-fair-price-beats-bargain-in-poor-business]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[actively-counter-biases]]"
-kill_criteria:
-  - "CERC issues final market-coupling regulations that federate DAM (and then RTM) bids — the 99% liquidity moat is commoditised in months, not years; thesis ends, not pauses."
-  - "Phase 2 fee cut (2 → 1.5 paise) is notified AND volume growth does not run +33% to offset it — direct ~25% revenue hit with no recovery path."
-  - "RTM coupling moves from 'deferred indefinitely' to an active CERC pilot/draft — removes the last protected high-margin segment (the only thing holding the moat read together)."
-  - "Owner-earnings durability breaks: FCF stays negative or PAT compounding turns negative for >1 year as the fee/volume scissor bites."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-13
+- "Owner-earnings durability breaks: "FCF stays negative or PAT compounding turns negative for >1 year as the fee/volume scissor bites."
+cites_principles:
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[adapt-business-models-to-market-changes]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[intrinsic-value-over-formulas]]"
 ---
 
 # Indian Energy Exchange Ltd (IEX)
@@ -46,7 +54,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-IEX is a near-perfect *business* — an asset-light electricity bourse with ~85% EBITDA margins, ~39% ROE, net cash, and 99% share of day-ahead/real-time power trading — wrapped around an *uninvestable-at-this-price moat*: its dominance is a **regulatory permission**, not an enduring competitive advantage, and the same regulator (CERC) is mid-swing to dismantle it via market coupling (Phase 1) and a 25% fee cut (Phase 2). The writers themselves concede the moat "collapses in months, not years" if coupling federates bids. That makes IEX a binary regulatory bet — exactly the kind of business the vault demands a *wider* margin of safety for — and at ₹120.84 (near its 52-wk low) the price still sits *above* a conservative base intrinsic value. The economics qualify; the durability and the price do not.
+IEX is a near-perfect business — an asset-light electricity bourse with ~85% EBITDA margins, ~39% ROE, net cash, and 99% share of day-ahead/real-time power trading — wrapped around an uninvestable-at-
+
 
 ## What the business actually does (in plain terms)
 

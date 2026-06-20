@@ -1,0 +1,32 @@
+{
+  "ticker": "ZYDUSLIFE",
+  "company": "Zydus Lifesciences Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 738,
+  "iv_base": 984,
+  "iv_high": 1328,
+  "margin_of_safety_pct": -10.1,
+  "required_mos_pct": 25,
+  "buy_below": 738,
+  "sell_target": 1328,
+  "current_price": 1074.9,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "Zydus is a genuinely good Indian pharma franchise \u2014 a durable ~14%-growing India branded business plus a large, cash-generative but structurally commoditized US generics export engine \u2014 but at ~Rs 1,0",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "MARICO",
+  "company": "Marico Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 540,
+  "iv_base": 720,
+  "iv_high": 972,
+  "margin_of_safety_pct": -11.2,
+  "required_mos_pct": 25,
+  "buy_below": 540,
+  "sell_target": 972,
+  "current_price": 820.95,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  ],
+  "one_line_thesis": "Marico is India's dominant branded coconut-oil and hair-care franchise \u2014 Parachute at 62% market share, Saffola at 41% in oats \u2014 with near-50% ROCE, clean FCF, and a credible digital-first transformat",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

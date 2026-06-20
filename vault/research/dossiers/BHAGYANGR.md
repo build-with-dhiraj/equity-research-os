@@ -1,42 +1,45 @@
 ---
 note_type: dossier
 ticker: BHAGYANGR
-company: Bhagyanagar India Limited
-sector: Copper products / Silver-plated busbars (Data-center power infrastructure)
-status: watch
+company: "Bhagyanagar India Limited"
+sector: "Copper products / Silver-plated busbars (Data-center power infrastructure)"
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 146.6
-current_price: 307.0
+iv_low: 110
+iv_base: 146
+iv_high: 198
+intrinsic_value_estimate: 146
+buy_below: 88
+sell_target: 198
+current_price: 392.0
 margin_of_safety_pct: -52.2
-cites_principles:
-- '[[circle-of-competence-stay-inside]]'
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[focus-on-businesses-with-durable-moats]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[vertical-integration-as-a-competitive-advantage]]'
-- '[[moats-drive-long-term-business-value]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[owner-earnings-focus]]'
-- '[[focus-on-owner-earnings]]'
-- '[[evaluate-businesses-by-return-on-tangible-assets]]'
-- '[[focus-on-productive-assets-over-speculation]]'
-- '[[invest-in-productive-assets]]'
-- '[[focus-on-intrinsic-value-not-accounting-numbers]]'
-- '[[defend-and-improve-your-moat]]'
-kill_criteria:
-- Silver-plated busbar pivot stalls — value-added mix fails to cross ~80% of revenue within 3 years, leaving the business structurally a commodity pass-through with no durable margin.
-- Tieramet demerger completes in a way that strips most margin-generating assets into the new entity, leaving BIL minority holders with rump wind-power and land at an inflated multiple.
-- Working-capital spiral — net debt rises materially above Rs 400cr as silver/copper prices spike, threatening covenant breaches or equity dilution.
-- OEM certifications for silver-plated busbars fail to convert to committed long-term off-take agreements — the 'relationship moat' remains prospective, not proven.
-- Promoter holding continues its 3-year slide (already down ~9.8pp) toward or below 55%, signalling insider distribution.
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Bhagyanagar India Limited (BHAGYANGR)
@@ -50,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Bhagyanagar India is a 40-year-old commodity copper converter pivoting, credibly but incompletely, toward silver-plated busbars for AI data-center power; the pivot optionality is real but the current price already prices in near-heroic execution, the owner-earnings base is structurally thin, and an NCLT-admitted demerger (copper → Tieramet Ltd) creates a live value-allocation risk that no honest dossier can wave away — WATCH, not COMPOUND, until post-demerger structure clarifies and the margin thesis is proven in reported numbers.
+Bhagyanagar India is a 40-year-old commodity copper converter pivoting, credibly but incompletely, toward silver-plated busbars for AI data-center power; the pivot optionality is real but the current
+
 
 ## What the business actually does (in plain terms)
 

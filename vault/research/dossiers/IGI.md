@@ -3,40 +3,43 @@ note_type: dossier
 ticker: IGI
 company: "International Gemological Institute (India) Ltd"
 sector: "Diamond, gemstone & jewellery certification (testing / trust-intermediary)"
-status: owned
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 4
+understanding: in
+status: owned
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: pass
-intrinsic_value_estimate: 482.9
+iv_low: 362
+iv_base: 482
+iv_high: 652
+intrinsic_value_estimate: 482
+buy_below: 410
+sell_target: 652
 current_price: 373.0
 margin_of_safety_pct: 22.8
-cites_principles:
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-durable-moats]]"
-  - "[[seek-enduring-moats]]"
-  - "[[moats-are-key-to-long-term-success]]"
-  - "[[moats-drive-long-term-value]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-focus]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[focus-on-long-term-business-health]]"
-  - "[[avoid-assets-with-no-intrinsic-value]]"
-  - "[[invert-and-prevent-bad-decisions]]"
-  - "[[do-not-outsource-your-investment-judgment]]"
-kill_criteria:
-  - "A certification-credibility scandal — the moat IS trust; one accreditation/grading-integrity failure structurally impairs it."
-  - "Structural (not cyclical) collapse in the certifiable diamond pool from lab-grown deflation shrinking the addressable fee base for years, not quarters — watch certification-volume growth, not price."
-  - "Blackstone (promoter) block-selling that goes from overhang to sustained distribution and breaks the business's pricing power or independence."
-  - "Sustained per-certificate fee erosion that the volume CAGR can no longer outrun — the LGD-price-deflation risk showing up in revenue/cert, not just headline revenue."
+required_mos_pct: 15
+clears_bar: true
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
 ---
 
 # International Gemological Institute (India) Ltd (IGI)
@@ -50,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-IGI is one of two globally-trusted diamond and jewellery certification authorities — a trust-intermediary where the brand *is* the asset, competitors cannot manufacture credibility, and the pipeline still reads the price as undemanding, giving the rare combination of a wide moat available with a real margin of safety. The fresh 2026 data sharpens the thesis: the lab-grown wave that *deflates* diamond prices is simultaneously *expanding the volume of stones that must be certified*, and IGI is the dominant lab-grown grader — so the business has so far grown revenue 20%+ even as the underlying stones got 88% cheaper.
+IGI is one of two globally-trusted diamond and jewellery certification authorities — a trust-intermediary where the brand is the asset, competitors cannot manufacture credibility, and the pipeline sti
+
 
 ## What the business actually does (in plain terms)
 

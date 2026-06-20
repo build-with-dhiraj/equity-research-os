@@ -3,48 +3,53 @@ note_type: dossier
 ticker: WENDT
 company: "Wendt (India) Ltd"
 sector: "Capital goods — super-abrasives & precision grinding machines (Murugappa/CUMI group)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 3500
+iv_base: 4400
+iv_high: 5300
 intrinsic_value_estimate: 4400
 intrinsic_value_low: 3500
-intrinsic_value_base: 4400
 intrinsic_value_high: 5300
-current_price: 6783.0
-margin_of_safety_pct: -54.2
-required_margin_of_safety_pct: 40
-expected_irr_pct: 6.5
-beats_index_hurdle: false
 buy_below: 2650
 sell_target: 5300
-conviction_note: "Capped at 2 by the quality gate — FY26 ROCE ~9% / ROE ~5.9% is below the ~12% ROIC floor (cyclically depressed). The through-cycle business is better (FY24 ROCE 25%+); but the gate is mechanical and applies to the trough we can actually see."
+current_price: 8041.0
+margin_of_safety_pct: -54.2
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-13
+- "Earnings DON'T recover: "the Q2 FY26 PAT -75% / OPM-to-7% collapse proves to be structural (lost a key aerospace/auto/defence customer, super-abrasives demand stalls) rather than cyclical — the bull case rests entirely on normalization."
 author: "Ankit Kanodia (Zen Nivesh / zennivesh)"
+beats_index_hurdle: false
+conviction_note: "Capped at 2 by the quality gate — FY26 ROCE ~9% / ROE ~5.9% is below the ~12% ROIC floor (cyclically depressed). The through-cycle business is better (FY24 ROCE 25%+); but the gate is mechanical and applies to the trough we can actually see."
+expected_irr_pct: 6.5
+intrinsic_value_base: 4400
+required_margin_of_safety_pct: 40
 source_url: "https://zennivesh.substack.com/p/wendt-india-ltd-a-deep-dive"
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[capital-allocation-matters]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
   - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-  - "[[systematic-filtering-and-inversion]]"
-kill_criteria:
-  - "Multiple re-rates structurally LOWER (toward 25-30x) before earnings recover — the price is the whole problem; a de-rate without an earnings rebound is a permanent capital loss, not a dip to buy."
-  - "Earnings DON'T recover: the Q2 FY26 PAT -75% / OPM-to-7% collapse proves to be structural (lost a key aerospace/auto/defence customer, super-abrasives demand stalls) rather than cyclical — the bull case rests entirely on normalization."
-  - "CUMI/Murugappa launches a minority-squeeze / delisting OFS or buyout at a price below intrinsic value — with ~70%+ promoter and only 20 lakh shares, the minority holder is a price-taker in any corporate action."
-  - "The €3.8M global 'Wendt' brand acquisition fails to convert into a real export ramp within 3 years — if exports don't grow, the single biggest growth lever in the bull thesis is dead and the niche-monopoly stays domestically capped."
-  - "Liquidity stays this thin (~20 lakh shares total) — you cannot build or exit a meaningful position without moving the price; the security itself is structurally hard to own at size."
-created: 2026-06-13
 ---
 
 # Wendt (India) Ltd (WENDT)
@@ -58,7 +63,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Wendt is a genuine niche near-monopoly — India's dominant super-abrasives and precision-grinding house, net-cash, zero-debt, now wholly owned by the Murugappa/CUMI group after a 13-year JV dispute was resolved, with a freshly-acquired global "Wendt" brand that uncaps exports. But the stock trades at ~60x **collapsing** earnings (Q2 FY26 PAT −75%, operating margin gutted from ~21% to ~7%), so any earnings recovery is offset by near-certain multiple compression toward a normalized 25-30x — the conservative expected IRR does not clear the index hurdle. **Right business, wrong price.** This is the textbook [[wonderful-businesses-at-fair-prices]] trap inverted: a wonderful business at an *unfair* price is not a buy.
+Wendt is a genuine niche near-monopoly — India's dominant super-abrasives and precision-grinding house, net-cash, zero-debt, now wholly owned by the Murugappa/CUMI group after a 13-year JV dispute was
+
 
 ## What the business actually does (in plain terms)
 

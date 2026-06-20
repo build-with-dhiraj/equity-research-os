@@ -1,0 +1,32 @@
+{
+  "ticker": "NRBBEARING",
+  "company": "NRB Bearings Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 255,
+  "iv_base": 340,
+  "iv_high": 459,
+  "margin_of_safety_pct": -23.0,
+  "required_mos_pct": 40,
+  "buy_below": 204,
+  "sell_target": 459,
+  "current_price": 422.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]",
+    "[[capital-allocation-matters]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[industry-context-matters]]",
+    "[[prioritize-business-and-management-quality]]"
+  ],
+  "one_line_thesis": "NRB Bearings is a technically capable, improving precision-bearings manufacturer with a genuine industrial moat in application-specific needle and roller bearings \u2014 but the promoter's share pledge (77",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

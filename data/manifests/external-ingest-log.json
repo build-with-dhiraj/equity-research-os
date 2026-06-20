@@ -8061,6 +8061,727 @@
       },
       "result": "committed",
       "at": "2026-06-17T05:59:30.931686+00:00"
+    },
+    {
+      "source_id": "damodaran-reits",
+      "tag": "damodaran-reits-20260620T093613",
+      "n_accepted": 12,
+      "n_rejected": 0,
+      "rejected": [],
+      "written": [
+        "vault/canon/damodaran-reits/atomic/real-estate-dcf-valuation-parity.md",
+        "vault/canon/damodaran-reits/atomic/cap-rate-as-inverted-multiple.md",
+        "vault/canon/damodaran-reits/atomic/discount-rate-real-estate-adjustments.md",
+        "vault/canon/damodaran-reits/atomic/total-beta-for-undiversified-investors.md",
+        "vault/canon/damodaran-reits/atomic/liquidity-discount-for-illiquid-assets.md",
+        "vault/canon/damodaran-reits/atomic/market-portfolio-inclusion.md",
+        "vault/canon/damodaran-reits/atomic/reits-as-risk-proxies.md",
+        "vault/canon/damodaran-reits/atomic/cash-flow-estimation-for-real-estate.md",
+        "vault/canon/damodaran-reits/atomic/terminal-value-multiple-approaches.md",
+        "vault/canon/damodaran-reits/atomic/debt-ratio-based-on-asset-value.md",
+        "vault/canon/damodaran-reits/atomic/survey-approach-to-discount-rates.md",
+        "vault/canon/damodaran-reits/atomic/option-valuation-for-undeveloped-land.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/charlie-munger/atomic/invest-in-your-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T09:36:59.706715+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        ]
+      },
+      "result": "written-no-commit"
+    },
+    {
+      "source_id": "bogle-index-funds",
+      "tag": "bogle-index-funds-20260620T093718",
+      "n_accepted": 14,
+      "n_rejected": 2,
+      "rejected": [
+        {
+          "reason": "over-cap",
+          "claim": "Transparent communication, including full disclosure of all relevant costs and risks, is foundational to investor empowerment and sound deci"
+        },
+        {
+          "reason": "over-cap",
+          "claim": "Relying on past performance to predict future investment results is misguided due to the tendency of reversion to the mean."
+        }
+      ],
+      "written": [
+        "vault/perspectives/bogle-index-funds/atomic/cost-minimization-as-investor-value-driver.md",
+        "vault/perspectives/bogle-index-funds/atomic/presentism-as-blindspot-in-investment-industry.md",
+        "vault/perspectives/bogle-index-funds/atomic/fiduciary-duty-over-business-profit-maximization.md",
+        "vault/perspectives/bogle-index-funds/atomic/economies-of-scale-should-benefit-investors.md",
+        "vault/perspectives/bogle-index-funds/atomic/cost-matters-hypothesis.md",
+        "vault/perspectives/bogle-index-funds/atomic/humble-arithmetic-of-returns.md",
+        "vault/perspectives/bogle-index-funds/atomic/compounding-costs-vs-compounding-returns.md",
+        "vault/perspectives/bogle-index-funds/atomic/stay-the-course-temperament.md",
+        "vault/perspectives/bogle-index-funds/atomic/costs-matter-in-investment-returns.md",
+        "vault/perspectives/bogle-index-funds/atomic/diversification-as-defense-against-uncertainty.md",
+        "vault/perspectives/bogle-index-funds/atomic/long-term-patience-trumps-impulse.md",
+        "vault/perspectives/bogle-index-funds/atomic/servant-leadership-and-stewardship.md",
+        "vault/perspectives/bogle-index-funds/atomic/costs-erode-returns.md",
+        "vault/perspectives/bogle-index-funds/atomic/conflict-of-interest-in-fund-structure.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/charlie-munger/atomic/invest-in-what-you-understand.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T09:37:58.969790+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md"
+        ]
+      },
+      "result": "written-no-commit"
+    },
+    {
+      "source_id": "buffett-on-index",
+      "tag": "buffett-on-index-20260620T105057",
+      "n_accepted": 14,
+      "n_rejected": 1,
+      "rejected": [
+        {
+          "reason": "fabricated-or-overlong-quote",
+          "claim": "Market downturns are inevitable and unpredictable, but they provide opportunities for those who remain calm and avoid leverage."
+        }
+      ],
+      "written": [
+        "vault/perspectives/buffett-on-index/atomic/index-fund-outperformance-fees.md",
+        "vault/perspectives/buffett-on-index/atomic/activity-vs-inactivity.md",
+        "vault/perspectives/buffett-on-index/atomic/risk-definition-long-term.md",
+        "vault/perspectives/buffett-on-index/atomic/costs-of-experts-vs-simple-strategy.md",
+        "vault/perspectives/buffett-on-index/atomic/intrinsic-value-vs-book-value.md",
+        "vault/perspectives/buffett-on-index/atomic/repurchase-price-discipline.md",
+        "vault/perspectives/buffett-on-index/atomic/float-as-revolving-fund.md",
+        "vault/perspectives/buffett-on-index/atomic/moats-through-cost-advantage.md",
+        "vault/perspectives/buffett-on-index/atomic/capital-allocation-error-acknowledgment.md",
+        "vault/perspectives/buffett-on-index/atomic/index-funds-as-default-for-know-nothing-investors.md",
+        "vault/perspectives/buffett-on-index/atomic/cost-matters-most-in-passive-investing.md",
+        "vault/perspectives/buffett-on-index/atomic/intrinsic-value-exceeds-book-value.md",
+        "vault/perspectives/buffett-on-index/atomic/partial-ownership-of-wonderful-businesses.md",
+        "vault/perspectives/buffett-on-index/atomic/capital-allocation-flexibility-as-advantage.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/charlie-munger/atomic/invest-in-your-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T10:51:43.173525+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-capital-efficiency.md"
+        ]
+      },
+      "result": "written-no-commit"
+    },
+    {
+      "source_id": "howard-marks-deepen",
+      "tag": "howard-marks-deepen-20260620T105821",
+      "n_accepted": 14,
+      "n_rejected": 2,
+      "rejected": [
+        {
+          "reason": "over-cap",
+          "claim": "Investor psychology, not fundamentals, is the main driver of market prices swinging far above or below intrinsic value."
+        },
+        {
+          "reason": "over-cap",
+          "claim": "The ease and quality of capital issuance signal where we are in the risk cycle: abundant, low-quality issuance indicates rising risk and shr"
+        }
+      ],
+      "written": [
+        "vault/perspectives/howard-marks-cycles/atomic/pendulum-of-investor-psychology.md",
+        "vault/perspectives/howard-marks-cycles/atomic/cycle-position-as-master-gauge.md",
+        "vault/perspectives/howard-marks-cycles/atomic/contrarianism-in-response-to-psychological-swings.md",
+        "vault/perspectives/howard-marks-cycles/atomic/emotional-bias-as-source-of-mispricing.md",
+        "vault/perspectives/howard-marks-cycles/atomic/risk-is-permanent-loss-not-volatility.md",
+        "vault/perspectives/howard-marks-cycles/atomic/future-is-unknowable-probability-distributions-matter.md",
+        "vault/perspectives/howard-marks-cycles/atomic/risk-increases-when-perceived-risk-is-low.md",
+        "vault/perspectives/howard-marks-cycles/atomic/margin-of-safety-is-best-risk-control.md",
+        "vault/perspectives/howard-marks-cycles/atomic/cycle-position-calibration.md",
+        "vault/perspectives/howard-marks-cycles/atomic/price-vs-intrinsic-value-governed-action.md",
+        "vault/perspectives/howard-marks-cycles/atomic/contrarian-cycle-adjustment.md",
+        "vault/perspectives/howard-marks-cycles/atomic/diagnostic-not-forecasting.md",
+        "vault/perspectives/howard-marks-cycles/atomic/cycle-position-calibration-12.md",
+        "vault/perspectives/howard-marks-cycles/atomic/contrarian-response-to-extremes.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T10:59:02.618071+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        ]
+      },
+      "result": "written-no-commit"
+    },
+    {
+      "source_id": "ray-dalio",
+      "tag": "ray-dalio-20260620T110646",
+      "n_accepted": 14,
+      "n_rejected": 1,
+      "rejected": [
+        {
+          "reason": "over-cap",
+          "claim": "Holding non-debt-denominated assets like gold can reduce risk and enhance returns during paradigm shifts, especially when fiat currencies ar"
+        }
+      ],
+      "written": [
+        "vault/perspectives/ray-dalio/atomic/expect-surprises-and-study-history.md",
+        "vault/perspectives/ray-dalio/atomic/break-down-assets-into-components.md",
+        "vault/perspectives/ray-dalio/atomic/risk-balance-over-capital-balance.md",
+        "vault/perspectives/ray-dalio/atomic/map-assets-to-environmental-drivers.md",
+        "vault/perspectives/ray-dalio/atomic/accept-uncertainty-and-invest-in-balance.md",
+        "vault/perspectives/ray-dalio/atomic/cause-effect-first-then-data.md",
+        "vault/perspectives/ray-dalio/atomic/productivity-and-indebtedness-as-primary-drivers.md",
+        "vault/perspectives/ray-dalio/atomic/competitiveness-through-value-for-money.md",
+        "vault/perspectives/ray-dalio/atomic/culture-as-determinant-of-economic-outcomes.md",
+        "vault/perspectives/ray-dalio/atomic/debt-cycles-cause-short-term-volatility.md",
+        "vault/perspectives/ray-dalio/atomic/identify-paradigm-and-test-for-unsustainability.md",
+        "vault/perspectives/ray-dalio/atomic/diversify-to-survive-paradigm-shifts.md",
+        "vault/perspectives/ray-dalio/atomic/avoid-extrapolating-past-paradigm.md",
+        "vault/perspectives/ray-dalio/atomic/risk-of-debt-and-monetary-easing.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T11:07:29.837623+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+          "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        ]
+      },
+      "result": "written-no-commit"
+    },
+    {
+      "source_id": "malkiel-ellis",
+      "tag": "malkiel-ellis-20260620T111600",
+      "n_accepted": 14,
+      "n_rejected": 1,
+      "rejected": [
+        {
+          "reason": "over-cap",
+          "claim": "Adopt a disciplined humility by defaulting to low-cost index investing, recognizing that even in less-than-perfectly efficient markets, most"
+        }
+      ],
+      "written": [
+        "vault/canon/malkiel-ellis/atomic/winner-vs-loser-game-diagnostic.md",
+        "vault/canon/malkiel-ellis/atomic/cost-drag-quantification.md",
+        "vault/canon/malkiel-ellis/atomic/index-as-null-hypothesis.md",
+        "vault/canon/malkiel-ellis/atomic/error-avoidance-discipline.md",
+        "vault/canon/malkiel-ellis/atomic/defensive-research-bias.md",
+        "vault/canon/malkiel-ellis/atomic/efficient-market-humility.md",
+        "vault/canon/malkiel-ellis/atomic/anomaly-robustness-test.md",
+        "vault/canon/malkiel-ellis/atomic/active-vs-index-base-rate.md",
+        "vault/canon/malkiel-ellis/atomic/arbitrage-implementability-check.md",
+        "vault/canon/malkiel-ellis/atomic/data-mining-caution.md",
+        "vault/canon/malkiel-ellis/atomic/active-management-underperformance-test.md",
+        "vault/canon/malkiel-ellis/atomic/cost-drag-analysis.md",
+        "vault/canon/malkiel-ellis/atomic/performance-persistence-check.md",
+        "vault/canon/malkiel-ellis/atomic/survivorship-bias-adjustment.md"
+      ],
+      "canary": [
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+          "binding": true
+        },
+        {
+          "company": "a bank",
+          "model": "bank",
+          "step": "conviction",
+          "top": "vault/mentors/warren-buffett/atomic/skin-in-the-game-mortgage-lending.md",
+          "binding": true
+        },
+        {
+          "company": "any business",
+          "model": "general",
+          "step": "circle",
+          "top": "vault/mentors/warren-buffett/atomic/stay-within-circle-of-competence.md",
+          "binding": true
+        },
+        {
+          "company": "a compounder",
+          "model": "general",
+          "step": "intrinsic-value",
+          "top": "vault/mentors/warren-buffett/atomic/use-long-term-averages-and-conservative-estimates.md",
+          "binding": true
+        },
+        {
+          "company": "a cyclical",
+          "model": "commodity-cyclical",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+          "binding": true
+        },
+        {
+          "company": "a platform",
+          "model": "platform",
+          "step": "verdict",
+          "top": "vault/mentors/warren-buffett/atomic/avoid-diluting-superior-businesses-with-mediocre-acquisitions.md",
+          "binding": true
+        },
+        {
+          "company": "a capital-goods maker",
+          "model": "capital-goods",
+          "step": "inversion",
+          "top": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+          "binding": true
+        },
+        {
+          "company": "a new idea",
+          "model": "general",
+          "step": "opportunity-cost",
+          "top": "vault/_synthesis/opportunity-cost-as-the-master-capital-allocation-filter-djco.md",
+          "binding": true
+        },
+        {
+          "company": "a wonderful business",
+          "model": "consumer-brand",
+          "step": "margin-of-safety",
+          "top": "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
+          "binding": true
+        },
+        {
+          "company": "a regulated utility",
+          "model": "utility-psu",
+          "step": "conviction",
+          "top": "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+          "binding": true
+        }
+      ],
+      "at": "2026-06-20T11:16:45.751343+00:00",
+      "blended_proof": {
+        "top_is_binding": true,
+        "n_perspectives": 1,
+        "perspectives_paths": [
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md"
+        ],
+        "top_path": "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+        "all_paths": [
+          "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
+          "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+          "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+          "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
+          "vault/perspectives/rohit-tomar/atomic/owner-earnings-as-quality-proof.md",
+          "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+          "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+          "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md"
+        ]
+      },
+      "result": "written-no-commit"
     }
   ]
 }

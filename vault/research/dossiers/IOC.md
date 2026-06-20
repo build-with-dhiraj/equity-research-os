@@ -3,33 +3,42 @@ note_type: dossier
 ticker: IOC
 company: "Indian Oil Corporation Ltd"
 sector: "PSU oil refining & marketing (commodity cyclical, price-controlled)"
-status: watch
+brain_model: utility-psu
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 112.0
-current_price: 134.0
+iv_low: 84
+iv_base: 112
+iv_high: 151
+intrinsic_value_estimate: 112
+buy_below: 67
+sell_target: 151
+current_price: 144.01
 margin_of_safety_pct: -16.4
-cites_principles:
-  - "[[moats-drive-long-term-business-value]]"
-  - "[[focus-on-owner-earnings]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[focus-on-intrinsic-business-value]]"
-  - "[[retained-earnings-drive-compounding-and-value]]"
-  - "[[apply-same-criteria-to-all-businesses]]"
-kill_criteria:
-  - "Sustained crack-spread compression below $4/bbl for more than 2 consecutive years — the business generates near-zero or negative owner earnings at trough margins."
-  - "Government re-imposing LPG/petrol/diesel underrecovery without compensation — as in FY23/FY20, this can erase an entire year's profit instantly."
-  - "Crude oil price spike combined with retail fuel price freeze (election cycle) — the margin compression is binary and government-controlled."
-  - "Energy transition accelerating faster than India's baseline demand growth, shrinking the domestic fuels addressable market by 2032-2035."
-  - "Massive unproductive capex (₹1 lakh crore by 2030 plan) into commoditised petrochemicals or stranded refinery assets that earns below cost of capital."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Indian Oil Corporation Ltd (IOC)
@@ -42,7 +51,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-IOC is India's largest refiner and fuel retailer — but it is a government-controlled commodity price-taker with no durable pricing power, wildly lumpy FCF, and a capital allocation agenda driven by Delhi rather than owner economics; the current price at ₹134 offers no margin of safety on a conservative mid-cycle basis and likely overstate normalised earnings by 2-3×.
+IOC is India's largest refiner and fuel retailer — but it is a government-controlled commodity price-taker with no durable pricing power, wildly lumpy FCF, and a capital allocation agenda driven by De
+
 
 ## What the business actually does (in plain terms)
 

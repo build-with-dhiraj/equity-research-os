@@ -1,0 +1,32 @@
+{
+  "ticker": "GRWRHITECH",
+  "company": "Garware Hi-Tech Films Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 0,
+  "iv_base": 0,
+  "iv_high": 0,
+  "margin_of_safety_pct": -37.0,
+  "required_mos_pct": 40,
+  "buy_below": 0,
+  "sell_target": 0,
+  "current_price": 6720.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  ],
+  "one_line_thesis": "Garware is a genuinely good specialty-films business \u2014 debt-free, brand-led, quietly pivoting from exporter to consumer brand \u2014 but at Rs 6,298 the market is paying for a perfect execution of an ambit",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

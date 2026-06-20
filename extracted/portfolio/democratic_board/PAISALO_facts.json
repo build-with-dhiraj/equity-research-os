@@ -1,0 +1,24 @@
+{
+  "ticker": "PAISALO",
+  "company": "Paisalo Digital Ltd",
+  "as_of": "2026-06-20T02:19:12.965927+00:00",
+  "units": 130,
+  "market_value": 7645.3,
+  "avg_cost": 52.82,
+  "live_price": 58.81,
+  "pl_pct": 11.3,
+  "pnl_if_sold_full": 389.35,
+  "verdict": "WATCH",
+  "conv": 2,
+  "mos_pct": -42.0,
+  "iv_base": 41.0,
+  "sell_pct_v2": 50,
+  "dossier_path": "vault/research/dossiers/PAISALO.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

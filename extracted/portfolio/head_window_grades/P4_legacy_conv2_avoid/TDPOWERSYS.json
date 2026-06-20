@@ -1,0 +1,32 @@
+{
+  "ticker": "TDPOWERSYS",
+  "company": "TD Power Systems Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 236,
+  "iv_base": 315,
+  "iv_high": 425,
+  "margin_of_safety_pct": -73.1,
+  "required_mos_pct": 40,
+  "buy_below": 189,
+  "sell_target": 425,
+  "current_price": 1277.1,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]",
+    "[[capital-allocation-matters]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[related-party-loan-and-pledge-chain-analysis]]",
+    "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  ],
+  "one_line_thesis": "TD Power Systems is a niche, engineer-to-order generator and motor manufacturer with genuine technical differentiation (6,000+ global installations, Siemens technology partnership, 104-country export ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

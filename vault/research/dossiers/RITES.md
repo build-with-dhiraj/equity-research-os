@@ -3,33 +3,42 @@ note_type: dossier
 ticker: RITES
 company: "RITES Ltd (Rail India Technical and Economic Service)"
 sector: "Railway PSU — transport infrastructure consultancy, engineering, rolling stock export"
-status: watch
+brain_model: utility-psu
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 90
+iv_base: 120
+iv_high: 162
 intrinsic_value_estimate: 120
-current_price: 201
+buy_below: 72
+sell_target: 162
+current_price: 211.94
 margin_of_safety_pct: -40.3
-cites_principles:
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[owner-earnings-focus]]"
-  - "[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[real-return-must-exceed-inflation-and-tax]]"
-  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[vigilant-leadership-on-debt]]"
-kill_criteria:
-  - "Ministry of Railways redirects project assignments away from RITES to IRCON, RVNL, or private consultants — structural share loss."
-  - "Export orders fail/default (Bangladesh coach order or African locomotive deals) — signals RITES cannot compete commercially without captive government clients."
-  - "Revenue CAGR falls below 8% for two consecutive years despite a full order book — indicates execution drag or margin-for-volume trade-off eroding returns."
-  - "ROCE drops sustainably below 15% — signals the consultancy premium is being competed away by cheaper/newer PSU rivals."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # RITES Ltd (Rail India Technical and Economic Service)
@@ -43,7 +52,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-RITES is the government's own railway consultancy and export arm — competent, clean FCF, record order book — but the government is simultaneously the 72% promoter, the dominant customer, and the entity directing 90%+ of profits out as dividends, leaving no room for the compounding that makes a Buffett-style compounder. At ₹201 the stock asks you to pay ~21x earnings for a business growing revenue at ~5% CAGR with guided margin compression — a price you would only accept if you believed the order book would re-rate the business, not if you applied owner-earnings discipline.
+RITES is the government's own railway consultancy and export arm — competent, clean FCF, record order book — but the government is simultaneously the 72% promoter, the dominant customer, and the entit
+
 
 ## What the business actually does (in plain terms)
 

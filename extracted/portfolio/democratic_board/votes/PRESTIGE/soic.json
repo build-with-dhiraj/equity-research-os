@@ -1,0 +1,49 @@
+{
+  "director": "soic",
+  "display": "Soic",
+  "layer": "perspective",
+  "ticker": "PRESTIGE",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/soic/atomic/concentration-through-conviction.md",
+  "claim_excerpt": "Concentration in a few positions is a natural outcome of deep conviction and limited circle of competence, not a pre-set target, and should be allowed to evolve as conviction grows.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/soic/atomic/concentration-through-conviction.md",
+      "claim": "Concentration in a few positions is a natural outcome of deep conviction and limited circle of competence, not a pre-set target, and should be allowed to evolve as conviction grows.",
+      "slug": "concentration-through-conviction"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/soic/atomic/quality-plus-margin-of-safety-holy-grail.md",
+      "claim": "The optimal investment setup is combining a high-quality business with a significant margin of safety at entry price, as seen in Buffett's Apple investment.",
+      "slug": "quality-plus-margin-of-safety-holy-grail"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/soic/atomic/performance-measurement-over-cycles-not-years.md",
+      "claim": "Performance should be evaluated over full market cycles rather than annually, since returns are lumpy and short-term measurement can prompt poor decisions.",
+      "slug": "performance-measurement-over-cycles-not-years"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/soic/atomic/lead-indicators-over-lagging-financials.md",
+      "claim": "Prioritize lead indicators—such as business model shifts, category creation, and management actions—over lagging financials when evaluating inflection points in underappreciated businesses.",
+      "slug": "lead-indicators-over-lagging-financials"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/soic/atomic/stick-to-strategy-through-cycle.md",
+      "claim": "Investors should stick to their chosen strategy throughout a full market cycle and avoid switching approaches during corrections, as strategy hopping leads to suboptimal outcomes.",
+      "slug": "stick-to-strategy-through-cycle"
+    }
+  ],
+  "runoff_options": null
+}

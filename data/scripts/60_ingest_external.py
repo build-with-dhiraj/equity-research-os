@@ -97,6 +97,12 @@ LAYER_CANON_WEIGHT = {
 # canon atomic's down-weight. write_atomic already supports both columns.
 _ROLE_TO_MODELS: dict[str, list[str]] = {
     "banks": ["bank", "insurance"],
+    # ETF/REIT machinery (Phase 1): a valuation-role METHOD (Damodaran on REIT
+    # NAV/FFO/cap-rate/distributable-DCF, country/equity-risk-premium for valuing
+    # a trend) is FOR the new fund models, so it must boost on a model-scoped
+    # consult (e.g. --model reit --step conviction). These slugs match the four
+    # fund brain models added in Phase 2 of the ETF/REIT plan.
+    "valuation": ["reit", "invit", "passive-etf", "commodity-etf"],
 }
 # canonical-theme slug -> scoped-filter slug (only where they map; the rest of
 # the 11 themes have no scoped-filter twin and are simply not emitted as filters)

@@ -3,37 +3,43 @@ note_type: dossier
 ticker: JAINRESL
 company: "Jain Resource Recycling Ltd"
 sector: "Non-Ferrous Metal Recycling (Copper, Lead, Aluminium, Tin) — Commodity Cyclical"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 119.7
+iv_low: 90
+iv_base: 119
+iv_high: 162
+intrinsic_value_estimate: 119
+buy_below: 72
+sell_target: 162
 current_price: 344.0
 margin_of_safety_pct: -65.2
-cites_principles:
-  - "[[stick-to-circle-of-competence]]"
-  - "[[warren-buffett-charlie-munger-circle-of-competence]]"
-  - "[[seek-durable-moats-and-integrity-in-management]]"
-  - "[[prefer-businesses-resistant-to-change-and-competition]]"
-  - "[[filter-ruthlessly-for-alignment]]"
-  - "[[integrity-and-discipline-create-moats]]"
-  - "[[defend-and-improve-your-moat]]"
-  - "[[demand-a-margin-of-safety-in-valuations]]"
-  - "[[require-margin-of-safety]]"
-  - "[[invest-in-understandable-and-stable-businesses]]"
-  - "[[buy-quality-at-fair-price]]"
-  - "[[circle-of-competence-stay-inside]]"
-kill_criteria:
-  - "Copper/lead spread compression persists beyond one cycle — the entire value-add thesis relies on scrap-to-metal spreads; any structural narrowing (e.g. Chinese overcapacity in secondary copper) destroys the economics before forward integration can rescue them."
-  - "Promoter governance deteriorates further — a second IPO-fund misuse, a confirmed (non-stayed) SEBI penalty, or promoter pledge creation on the current 73.59% holding would be a terminal red flag."
-  - "Forward integration into value-added copper products fails to reach the guided Rs 70,000–75,000 EBITDA/ton (from current ~Rs 47,000) within two years of commissioning — implying the margin-upgrade thesis is management aspiration rather than structural reality."
-  - "Net working capital cycle does not normalise below 70 days as guided — sustained 80+ day cycles at this volume level mean the business is a credit-funded commodity trader with structural cash-flow drag, not a compounding platform."
-  - "Revenue growth decelerates to below 20% with margins flat-to-declining — the only case where the current Heroic valuation could be justified is 40%+ growth compounding for 5+ years; any deceleration collapses the multiple severely."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Jain Resource Recycling Ltd (NSE: JAINREC / Pipeline: JAINRESL)
@@ -48,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Jain Resource Recycling is a fast-growing but thin-margin commodity scrap-to-metal converter riding a real structural tailwind (copper supply deficit, circular economy mandates) that does not yet have a moat, trades at a Heroic multiple on peak-cycle margins, and carries promoter governance red flags that make it unsuitable at current prices despite the genuine long-run narrative.
+Jain Resource Recycling is a fast-growing but thin-margin commodity scrap-to-metal converter riding a real structural tailwind (copper supply deficit, circular economy mandates) that does not yet have
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,53 +3,47 @@ note_type: dossier
 ticker: SAGILITY
 company: "Sagility India Ltd"
 sector: "Healthcare business process management (BPM/BPO) — US payers & providers"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
 forensic_verdict: CAUTION
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 25
+iv_base: 43
+iv_high: 62
+intrinsic_value_estimate: 43
 intrinsic_value_low: 25.0
-intrinsic_value_estimate: 43.0
 intrinsic_value_high: 62.0
-current_price: 40.0
+buy_below: 26
+sell_target: 62
+current_price: 39.38
 margin_of_safety_pct: 7.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
 required_margin_of_safety_pct: 40
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[prioritize-quality-and-moats]]"
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[capital-allocation-matters]]"
+  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
+  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
+  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
+  - "[[capital-allocation-requires-patience-and-value-discipline]]"
+  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[wait-for-opportunity]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-kill_criteria:
-  - "Evidence that GenAI is structurally deflating healthcare-BPM realisations — watch revenue-per-employee and pricing/seat trends, not headline revenue. If automation transfers the productivity gain to clients (price down) rather than Sagility (margin up), the labor-arbitrage moat is being de-rated and the thesis is dead."
-  - "Loss or material repricing of a top client, or adverse US healthcare-policy/payer-consolidation shock — ~100% of revenue is US-healthcare payers/providers, so single-market concentration is the structural fault line."
-  - "Margin reversal showing the FY23→FY26 PAT inflection was a one-off (post-IPO interest-cost drop + cyclical operating leverage) rather than durable — EBIT margin slipping back toward high-single/low-double digits."
-  - "Goodwill/intangible impairment from the Hinduja Global carve-out, or a debt-funded acquisition that re-levers the now-clean balance sheet on non-moat M&A."
-  - "EQT-backed PE sponsor moving from lock-in to sustained block distribution that overhangs the float and signals a finite-horizon owner exiting."
-created: 2026-06-16
+  - "[[seek-enduring-moats]]"
 ---
 
 # Sagility India Ltd (SAGILITY)
@@ -64,7 +58,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Sagility is an asset-light, cash-generative ([[owner-earnings-vs-accounting-earnings]]: 4-yr FCF/PAT ~1.96×) healthcare-BPM outsourcer riding a real US-payer cost-containment tailwind, now ~31% off its high so the price is *not* demanding on its face — but it is a pure labor-arbitrage business with ~100% single-market (US healthcare) concentration, a sub-2-year listing record, and one binary overhang the vault names directly ([[moats-are-hard-to-maintain]]): GenAI either *augments* its agents (margin up → thesis works) or *commoditizes* the seat (price down → thesis dies). Until that fork resolves, there is no durable margin of safety and the expected return doesn't beat the index.
+Sagility is an asset-light, cash-generative (owner-earnings-vs-accounting-earnings: 4-yr FCF/PAT ~1.96×) healthcare-BPM outsourcer riding a real US-payer cost-containment tailwind, now ~31% off its hi
+
 
 ## What the business actually does (in plain terms)
 

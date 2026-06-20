@@ -3,45 +3,43 @@ note_type: dossier
 ticker: ANTHEM
 company: "Anthem Biosciences Ltd"
 sector: "Pharmaceuticals — CRDMO (contract research, development & manufacturing) + specialty fermentation ingredients"
-status: graded
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: graded
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 559.7
-current_price: 788.7
+iv_low: 420
+iv_base: 559
+iv_high: 756
+intrinsic_value_estimate: 559
+buy_below: 420
+sell_target: 756
+current_price: 794.75
 margin_of_safety_pct: -40.9
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[wait-for-opportunity]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-kill_criteria:
-  - "Loss of a top-5 client (>70% of revenue concentrated there) — a single relationship breaking is a step-down in earnings power, not a wobble."
-  - "Regulatory action (USFDA / EU) at a manufacturing site — a CRDMO sells trust to global pharma; one warning letter impairs the franchise the thesis rests on."
-  - "Unit-4 capex (₹1,200 cr FY27-28) fails to fill — if the new capacity does not convert to revenue at historic returns, the 'cubes vs lines' thesis is wrong and it is a value-destroying build, not a delayed one."
-  - "Sustained gross-margin compression as the mix shifts from high-value early-phase/specialty work toward commoditised large-scale manufacturing — the moat would be eroding even as revenue grows."
-  - "Multiple stays >70x while growth decelerates to mid-teens — the de-rate the IRR math already assumes simply takes the price down to meet earnings; a buyer at today's price wears it."
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-13
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Anthem Biosciences Ltd (ANTHEM)
@@ -56,7 +54,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Anthem is a genuinely high-quality Indian CRDMO — a differentiated fermentation-and-specialty-chemistry platform compounding 18-20%+ at ~43% EBITDA margins and ~27% ROCE, riding a real China+1/WuXi-derisking tailwind — but it trades at ~75x trailing earnings, a price that already embeds a decade of flawless execution. The business clears the quality filters comfortably; it fails the price and opportunity-cost filters decisively. At ₹788.7 a conservative five-year forward IRR is negative-to-flat, so the only Buffett-consistent action is to admire it and wait.
+Anthem is a genuinely high-quality Indian CRDMO — a differentiated fermentation-and-specialty-chemistry platform compounding 18-20%+ at ~43% EBITDA margins and ~27% ROCE, riding a real China+1/WuXi-de
+
 
 ## What the business actually does (in plain terms)
 

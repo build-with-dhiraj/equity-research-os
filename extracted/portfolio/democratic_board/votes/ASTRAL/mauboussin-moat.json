@@ -1,0 +1,49 @@
+{
+  "director": "mauboussin-moat",
+  "display": "Mauboussin Moat",
+  "layer": "canon",
+  "ticker": "ASTRAL",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/mauboussin-moat/atomic/disruption-risk-evaluation.md",
+  "claim_excerpt": "Analyze the likelihood and impact of disruptive innovation and industry integration shifts on the company's competitive position.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/mauboussin-moat/atomic/disruption-risk-evaluation.md",
+      "claim": "Analyze the likelihood and impact of disruptive innovation and industry integration shifts on the company's competitive position.",
+      "slug": "disruption-risk-evaluation"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/mauboussin-moat/atomic/pricing-power-assessment.md",
+      "claim": "Evaluate the company's ability to raise prices without losing customers as a proxy for competitive advantage and moat strength.",
+      "slug": "pricing-power-assessment"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/mauboussin-moat/raw/mauboussin-moat-source.md",
+      "claim": "Michael Mauboussin & Dan Callahan — Measuring the Moat (Credit Suisse / CSFB, 2016) — captured reasoning-lens source (provenance)",
+      "slug": "mauboussin-moat-source"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/mauboussin-moat/atomic/market-share-stability-metric.md",
+      "claim": "Calculate average absolute market share changes over a five-year period to assess industry stability and its implications for sustainable value creation.",
+      "slug": "market-share-stability-metric"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/mauboussin-moat/atomic/two-dimensions-of-value-creation.md",
+      "claim": "Assess sustainable value creation by measuring both the magnitude of returns above the cost of capital and the duration those returns can be sustained.",
+      "slug": "two-dimensions-of-value-creation"
+    }
+  ],
+  "runoff_options": null
+}

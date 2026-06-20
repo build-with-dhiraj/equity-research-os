@@ -1,41 +1,45 @@
 ---
 note_type: dossier
 ticker: PTC
-company: PTC India Ltd
-sector: Power trading (electricity intermediary / financial-infrastructure utility)
-status: watchlist
+company: "PTC India Ltd"
+sector: "Power trading (electricity intermediary / financial-infrastructure utility)"
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 230.0
-current_price: 184.0
+iv_low: 172
+iv_base: 230
+iv_high: 310
+intrinsic_value_estimate: 230
+buy_below: 172
+sell_target: 310
+current_price: 187.85
 margin_of_safety_pct: 20.0
-cites_principles:
-- '[[use-margin-of-safety-by-comparing-book-value-and-market-price]]'
-- '[[low-price-to-book-indicates-margin-of-safety]]'
-- '[[seek-value-in-low-pe-high-dividend-stocks]]'
-- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
-- '[[demand-a-margin-of-safety-in-valuations]]'
-- '[[demand-a-margin-of-safety]]'
-- '[[intrinsic-value-discount-to-value]]'
-- '[[margin-of-safety-through-undervaluation]]'
-- '[[prioritize-share-repurchase-over-dividends-when-stock-undervalued]]'
-- '[[invest-in-businesses-with-durable-moats]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[invert-and-seek-failure-first]]'
-kill_criteria:
-- The cash stops coming back to owners — a structurally lower dividend payout, or the net-cash hoard redeployed into a value-destroying acquisition/diversification rather than dividends/buybacks. The thesis IS the asset value plus the dividend; break the distribution and you break the thesis.
-- PFS (the NBFC subsidiary) relapses into a fresh stressed-asset cycle that consumes parent capital — the very wart the deep-value case assumes is healing. Watch Gross Stage III assets re-rising, not the quarter's PAT.
-- Regulatory disintermediation actually bites — market coupling / mandatory-exchange routing collapses the long-term-PPA trading margin (the 6-8 paise/unit core), turning the 'bridge' into a toll-booth nobody has to cross. Watch trading margin per unit AND long-term volume share, not headline revenue.
-- Loss of the Bhutan cross-border nodal-agency mandate, or its margins competed away — the one piece of the moat that is a true government-granted monopoly.
-- The PSU promoters (PGCIL/NTPC/PFC/NHPC, ~16% combined) use PTC as a policy instrument against minority interests — directed lending, below-market power deals, or a forced merger at an unfair ratio.
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[skin-in-the-game-in-lending]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
+  - "[[culture-controls-risk]]"
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[beware-institutional-monopolies]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
 ---
 
 # PTC India Ltd (PTC)
@@ -49,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-PTC India is India's #1 power trader for 24 straight years and the sole government nodal agency for Bhutan cross-border power — an indispensable credit-bridge intermediary in a structurally growing power market — trading at a sub-9 P/E, **below book value (P/B 0.91)**, with roughly 80% of its market capitalisation sitting in cash and a 6-8% dividend yield. The deep-value crux is not a DCF on growth; it is that you are buying an asset-rich, net-cash, cash-distributing intermediary for less than the equity on its own balance sheet, getting paid 6-8% a year to wait, with the cyclical NBFC subsidiary (PFS) — the historic wart — now demonstrably healing.
+PTC India is India's #1 power trader for 24 straight years and the sole government nodal agency for Bhutan cross-border power — an indispensable credit-bridge intermediary in a structurally growing po
+
 
 ## What the business actually does (in plain terms)
 

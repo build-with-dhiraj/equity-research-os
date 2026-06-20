@@ -1,18 +1,46 @@
 ---
 ticker: 3MINDIA
-company: 3M India Limited
-exchange: NSE
-sector: Diversified Industrials / Consumer & Industrial Products
+company: "3M India Limited"
+sector: "Diversified Industrials / Consumer & Industrial Products"
+brain_model: consumer-brand
 model: consumer-brand
-verdict: WATCH
-conviction: 4
-graded: 2026-06-16
 machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
+conviction_level: 4
+understanding: in
+iv_low: 18000
+iv_base: 21000
+iv_high: 25000
+intrinsic_value_estimate: 21000
+buy_below: 17850
+sell_target: 25000
+current_price: 32925.0
+margin_of_safety_pct: -56.8
+required_mos_pct: 15
+clears_bar: false
+conviction: 4
 data_quality: SOURCED
-tags: [stock-dossier, industrials, mnc-subsidiary, consumer-brand]
+exchange: NSE
+cites_principles:
+  - "[[recognize-industry-differences-in-moats]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[focus-on-quality-and-value]]"
+  - "[[location-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[adapt-to-local-tastes]]"
+  - "[[industry-context-matters]]"
+  - "[[seek-businesses-with-inevitability]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
 ---
 
 # 3M India Limited (3MINDIA)
+## One-line thesis
+
+3M India Limited — v2 head-window grade: WATCH, conviction 4/5, MoS -9999.0%.
+
 
 ## Business in one paragraph
 3M India is the ~75%-owned listed Indian subsidiary of 3M Company (USA). It sells thousands

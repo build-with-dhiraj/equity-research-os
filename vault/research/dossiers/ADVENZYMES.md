@@ -3,43 +3,43 @@ note_type: dossier
 ticker: ADVENZYMES
 company: "Advanced Enzyme Technologies Ltd"
 sector: "Specialty / industrial & nutraceutical enzymes (B2B ingredients)"
-status: watch
+brain_model: capital-goods
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 301.0
-current_price: 367.35
+iv_low: 226
+iv_base: 301
+iv_high: 428
+intrinsic_value_estimate: 301
+buy_below: 181
+sell_target: 428
+current_price: 371.2
 margin_of_safety_pct: -22.2
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[advantages-of-scale-and-moats]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-oriented-analysis]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[margin-of-safety-against-uncertainty]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[wait-for-opportunity]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-kill_criteria:
-  - "The FY26 PAT step-up (₹131cr→₹169cr) proves to be a one-off (FX, one large customer order, or a tax/other-income item) rather than a durable earnings reset — i.e. PAT reverts toward ₹120-135cr — confirming the franchise is structurally a low-double-digit-ROE compounder, not a re-rating story."
-  - "ROE/ROCE fails to migrate above the mid-teens over a 3-year window — capital keeps compounding at ~11% ROE, which is below or barely at the cost of equity, so reinvested earnings create little value (the [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]] failure)."
-  - "Customer or product concentration shock — loss of a top nutraceutical/animal-nutrition customer or a single-enzyme franchise (the historic concentration risk) cuts revenue/margin materially, exposing that the 'moat' was a few sticky accounts rather than a broad franchise."
-  - "Pricing/competition erosion in commodity industrial enzymes (global majors Novozymes/Novonesis, DSM, etc. plus Chinese supply) compresses the ~31% EBITDA margin structurally toward the low-20s, breaking the high-margin specialty thesis."
-created: 2026-06-16
+  - "[[capital-allocation-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Advanced Enzyme Technologies Ltd (ADVENZYMES)
@@ -54,7 +54,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Advanced Enzymes is a genuinely understandable, net-cash, capex-light specialty-enzymes franchise with high (~31%) EBITDA margins — but it compounds capital at only ~11% ROE, the FY26 profit jump is a single lumpy year rather than a proven reset, and at ₹367 (~24x trailing) the price sits *above* a conservative base intrinsic value with **no margin of safety**, so it is a quality-screened **WATCH**, not a buy, especially since the lone source thesis is fully paywalled and cannot be read.
+Advanced Enzymes is a genuinely understandable, net-cash, capex-light specialty-enzymes franchise with high (~31%) EBITDA margins — but it compounds capital at only ~11% ROE, the FY26 profit jump is a
+
 
 ## Author's voice (from the capture)
 

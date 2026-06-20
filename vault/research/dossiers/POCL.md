@@ -3,36 +3,43 @@ note_type: dossier
 ticker: POCL
 company: "Pondy Oxides & Chemicals Ltd"
 sector: "Recycling (lead & copper secondary smelting / commodity cyclical)"
-status: watchlist
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watchlist
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "Rs 550-660 (bull-case FY27 guided earnings at 12-15x PE); Rs 340-420 mid-cycle conservative"
-current_price: 1183.0
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 1352.4
 margin_of_safety_pct: -44.0
-cites_principles:
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[circle-of-competence-stay-inside]]"
-  - "[[invest-in-understandable-and-stable-businesses]]"
-  - "[[sell-when-competitive-advantage-erodes]]"
-  - "[[prioritize-margin-of-safety-over-high-returns]]"
-  - "[[focus-on-productive-assets-over-speculation]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[margin-of-safety-in-capital-allocation]]"
-  - "[[recognize-and-avoid-negative-lollapalooza]]"
-  - "[[wait-for-opportunity]]"
-  - "[[focus-on-fundamentals-not-macroeconomic-forecasts]]"
-kill_criteria:
-  - "Lead/copper spread compression lasting more than 2 consecutive quarters — thin margins (5-7%) mean even a 100-150 bps EBITDA squeeze wipes out PAT."
-  - "Promoter holding falls below 35% (already at 39.3%, down 9.5pp in 3 years) — continued dilution signals weak owner-operator conviction."
-  - "EPR policy enforcement stalls or is diluted — the entire re-rating thesis rests on formalisation of the sector; without it, POCL is a commodity trader at a growth valuation."
-  - "Management guides 20%+ CAGR but fails to reach 8% EBITDA by FY28 — the margin expansion thesis is the only justification for holding at current multiples; miss it and the stock re-rates to 8-10x earnings."
-  - "Negative operating cash flow persists beyond one quarter — FY26 already flagged negative OCF (management called it timing); if this is structural (high-NWC commodity cycle), it will destroy the apparent earnings quality."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Pondy Oxides & Chemicals Ltd (POCL)
@@ -47,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-POCL is India's largest secondary-lead manufacturer riding a real regulatory tailwind (EPR formalisation) and strong capacity build-out, but it is a spread-driven commodity processor with no pricing power, a thin moat, and a current price (Rs 1,183) that already capitalises near-peak FY26 earnings — the margin of safety is deeply negative, not the other way around.
+POCL is India's largest secondary-lead manufacturer riding a real regulatory tailwind (EPR formalisation) and strong capacity build-out, but it is a spread-driven commodity processor with no pricing p
+
 
 ## What the business actually does (in plain terms)
 

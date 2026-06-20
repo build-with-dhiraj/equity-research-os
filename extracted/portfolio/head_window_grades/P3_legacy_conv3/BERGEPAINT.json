@@ -1,0 +1,32 @@
+{
+  "ticker": "BERGEPAINT",
+  "company": "Berger Paints India Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 420,
+  "iv_base": 487,
+  "iv_high": 650,
+  "margin_of_safety_pct": -1.5,
+  "required_mos_pct": 25,
+  "buy_below": 366,
+  "sell_target": 650,
+  "current_price": 544.45,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[wonderful-businesses-at-fair-prices]]"
+  ],
+  "one_line_thesis": "Berger Paints is India's second-largest paint company by revenue with a well-earned brand, a ~21% and growing decorative market share, best-in-class distribution across ~64,000 dealer points, and a ne",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

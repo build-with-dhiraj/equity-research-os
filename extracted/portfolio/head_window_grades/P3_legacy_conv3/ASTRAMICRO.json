@@ -1,0 +1,32 @@
+{
+  "ticker": "ASTRAMICRO",
+  "company": "Astra Microwave Products Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 750,
+  "iv_base": 900,
+  "iv_high": 1150,
+  "margin_of_safety_pct": -35.5,
+  "required_mos_pct": 25,
+  "buy_below": 675,
+  "sell_target": 1150,
+  "current_price": 1689.9,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]",
+    "[[focus-on-owner-earnings-not-accounting-profits]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[use-long-term-averages-and-conservative-estimates]]",
+    "[[intrinsic-value-estimation-is-imprecise]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "Astra is India's most capable private-sector RF/microwave subsystem designer, embedded in every major missile and radar programme; the business quality is real but the price already prices perfection ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

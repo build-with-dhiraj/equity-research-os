@@ -1,0 +1,32 @@
+{
+  "ticker": "GRAVITA",
+  "company": "Gravita India Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 788,
+  "iv_base": 1050,
+  "iv_high": 1418,
+  "margin_of_safety_pct": -55.3,
+  "required_mos_pct": 40,
+  "buy_below": 630,
+  "sell_target": 1418,
+  "current_price": 1745.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[moat-pricing-power-and-inflation-protection]]",
+    "[[focus-on-capital-efficiency]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]"
+  ],
+  "one_line_thesis": "Gravita is India's largest and best-run lead recycler \u2014 a genuine scale-and-procurement advantage riding a real EPR-driven circular-economy megatrend \u2014 but it is a thin-margin, working-capital-heavy c",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

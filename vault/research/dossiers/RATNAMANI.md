@@ -3,20 +3,36 @@ note_type: dossier
 ticker: RATNAMANI
 company: "Ratnamani Metals & Tubes Ltd"
 sector: "Specialty industrial pipes & tubes (stainless steel + carbon steel; oil/gas, refinery, nuclear, petrochemical)"
-status: draft
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+forensic_verdict: CLEAN
+status: draft
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: watch
 filter_6_opportunity_cost: watch
+iv_low: 2200
+iv_base: 2700
+iv_high: 3600
+intrinsic_value_estimate: 2700
 intrinsic_value_low: 2200
-intrinsic_value_base: 2800
 intrinsic_value_high: 3600
-current_price: 2462
-margin_of_safety_pct: null
-forensic_verdict: CLEAN
+buy_below: 1620
+sell_target: 3600
+current_price: 2617.7
+margin_of_safety_pct: 3.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+intrinsic_value_base: 2800
 cites_principles:
   - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
@@ -24,16 +40,10 @@ cites_principles:
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[avoid-easy-lending-bubbles]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[demand-margin-of-safety-in-price]]"
-kill_criteria:
-  - "Sustained loss of cost/quality leadership to a lower-cost domestic or Chinese competitor — the moat is relative position, not a wall."
-  - "End-customer capex cycle entering a multi-year freeze (oil-price collapse, nuclear-programme cancellation, refinery overbuild) that structurally shrinks the addressable order pool."
-  - "Commodity steel input-price spike that cannot be passed through, causing sustained EBITDA margin compression below 12% for ≥2 consecutive years."
-  - "Loss of antidumping duty protection on stainless steel seamless pipes, reopening the Chinese price competition that currently shields volumes."
-  - "Promoter capital-allocation drift into unrelated businesses (beyond bearing rings + spooling) at the expense of the core pipe franchise."
-created: 2026-06-18
+  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[related-party-loan-and-pledge-chain-analysis]]"
 ---
 
 # Ratnamani Metals & Tubes Ltd (RATNAMANI)
@@ -48,7 +58,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Ratnamani is India's best-in-class specialty pipe manufacturer — stainless steel and carbon steel tubes for oil/gas, refineries, nuclear, and petrochemicals — with a 40-year track record, debt-free balance sheet, zero promoter pledge, and a 5Y ROCE of ~25%, but it earns those returns in a cyclical order-book-driven business where the moat is relative (cost + quality + certification) rather than structural, making it a careful-price-dependent WATCH rather than a lifetime compounder at today's quotation.
+Ratnamani is India's best-in-class specialty pipe manufacturer — stainless steel and carbon steel tubes for oil/gas, refineries, nuclear, and petrochemicals — with a 40-year track record, debt-free ba
+
 
 ## What the business actually does (in plain terms)
 

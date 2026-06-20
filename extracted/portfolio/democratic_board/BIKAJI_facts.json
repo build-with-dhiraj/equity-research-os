@@ -1,0 +1,24 @@
+{
+  "ticker": "BIKAJI",
+  "company": "Bikaji Foods International Ltd",
+  "as_of": "2026-06-20T02:19:12.971960+00:00",
+  "units": 1,
+  "market_value": 660.2,
+  "avg_cost": 710.0,
+  "live_price": 660.2,
+  "pl_pct": -7.0,
+  "pnl_if_sold_full": -49.8,
+  "verdict": "AVOID",
+  "conv": 3,
+  "mos_pct": -27.1,
+  "iv_base": 490.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/BIKAJI.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

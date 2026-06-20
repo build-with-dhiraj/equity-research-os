@@ -1,0 +1,49 @@
+{
+  "director": "warren-buffett",
+  "display": "Warren Buffett",
+  "layer": "mentor",
+  "ticker": "BEL",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/mentors/warren-buffett/atomic/invest-with-long-term-business-owner-mindset.md",
+  "claim_excerpt": "Investors should view their shares as ownership in a business and expect to hold them for the long term, rather than as speculative trading instruments.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/mentors/warren-buffett/atomic/invest-with-long-term-business-owner-mindset.md",
+      "claim": "Investors should view their shares as ownership in a business and expect to hold them for the long term, rather than as speculative trading instruments.",
+      "slug": "invest-with-long-term-business-owner-mindset"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/mentors/warren-buffett/atomic/shareholder-value-dilution-must-be-weighed-carefully.md",
+      "claim": "Issuing undervalued shares to fund acquisitions destroys shareholder value and should be avoided.",
+      "slug": "shareholder-value-dilution-must-be-weighed-carefully"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/mentors/warren-buffett/atomic/take-profits-when-valuations-are-high.md",
+      "claim": "Trim positions and realize profits when investments have appreciated significantly and valuations are no longer compelling.",
+      "slug": "take-profits-when-valuations-are-high"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/mentors/warren-buffett/atomic/buy-quality-businesses-at-reasonable-prices.md",
+      "claim": "It is preferable to buy a fractional interest in an excellent business at a fair price than to buy the entire business at an excessive price.",
+      "slug": "buy-quality-businesses-at-reasonable-prices"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/mentors/warren-buffett/raw/buy-american-i-am-nyt-2008.md",
+      "claim": "Buy American. I Am. (New York Times op-ed, 2008)",
+      "slug": "buy-american-i-am-nyt-2008"
+    }
+  ],
+  "runoff_options": null
+}

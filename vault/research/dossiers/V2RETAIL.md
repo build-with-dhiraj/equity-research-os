@@ -3,52 +3,43 @@ note_type: dossier
 ticker: V2RETAIL
 company: "V2 Retail Ltd"
 sector: "Value fashion / apparel retail (private-label, cluster-led)"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 175.0
-current_price: 231.66
+iv_low: 131
+iv_base: 175
+iv_high: 236
+intrinsic_value_estimate: 175
+buy_below: 105
+sell_target: 236
+current_price: 236.95
 margin_of_safety_pct: -32.4
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[quality-over-price-in-investing]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[buy-at-a-significant-discount]]"
-  - "[[opportunity-cost-in-investing]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[wait-for-opportunity]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-pavlovian-association-bias]]"
-  - "[[beware-influence-from-mere-association]]"
-kill_criteria:
-  - "Cash conversion stays broken — OCF/FCF negative for a second consecutive year as inventory and working-capital days keep climbing. FY26 OCF -₹103 cr / FCF -₹334 cr is the warning; a repeat confirms growth that structurally cannot self-fund."
-  - "Newer stores stall near ₹730–740 PSF and blended PSF weakens structurally (the writer's own exit trigger) — the store box stops validating, so the entire 'underwrite the next box' thesis fails."
-  - "Markdown becomes the main sell-through driver / full-price share falls below ~80% with inventory days >125–135 — value-fashion freshness failure; dead inventory blocks shelf, traps cash, kills the freshness lever."
-  - "Debt-funded expansion accelerates against negative FCF (D/E already ~110%, cash ₹6 cr) — the founder's original Vishal Retail leverage-collapse pattern reappearing in the listed shell."
-  - "Trent/Zudio or Vishal Mega Mart compress V2's price/assortment edge in its core clusters — confirming there was never a durable moat, only a temporary execution-rhythm lead."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-enduring-moats]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # V2 Retail Ltd (V2RETAIL)
@@ -64,7 +55,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-V2 Retail is a genuinely improving value-fashion operator run by a scar-tissue founder rebuilding the same listed shell he once blew up on debt — but it has **no durable moat** (only an execution-rhythm lead in a brutal category against Trent/Zudio), it **just consumed cash to grow** (FY26 FCF −₹334 cr), and it trades at **~50× earnings with a negative margin of safety** to a conservative IV. The writer himself frames it as "not protected by obvious cheapness, protected by execution" and sizes it at a deliberately probationary 2–3%. On the user's binding rules — no-moat, weak-FCF, no price MoS — this is a **WATCH, not a buy**: exactly the writer's "underwrite the next box first, own only if it keeps validating" posture, now with the cash warning light on.
+V2 Retail is a genuinely improving value-fashion operator run by a scar-tissue founder rebuilding the same listed shell he once blew up on debt — but it has no durable moat (only an execution-rhythm l
+
 
 ## What the business actually does (in plain terms)
 

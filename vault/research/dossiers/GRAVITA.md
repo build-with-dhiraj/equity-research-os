@@ -1,44 +1,45 @@
 ---
 note_type: dossier
 ticker: GRAVITA
-company: Gravita India Ltd
-sector: Lead / aluminium / plastic / copper recycling (circular economy)
-status: watch
+company: "Gravita India Ltd"
+sector: "Lead / aluminium / plastic / copper recycling (circular economy)"
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1050.0
-current_price: 1631.0
+iv_low: 788
+iv_base: 1050
+iv_high: 1418
+intrinsic_value_estimate: 1050
+buy_below: 630
+sell_target: 1418
+current_price: 1745.6
 margin_of_safety_pct: -55.3
-cites_principles:
-- '[[advantages-of-scale-and-moats]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[moats-are-hard-to-maintain]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[superior-management-matters-more-in-complex-businesses]]'
-- '[[prepare-for-disaster-with-cash-and-clarity]]'
-- '[[margin-of-safety-through-diversification-and-assets]]'
-- '[[use-float-for-compounding]]'
-- '[[focus-on-owner-earnings]]'
-- '[[owner-earnings-focus]]'
-- '[[focus-on-owner-earnings-not-accounting-profits]]'
-- '[[subtract-capex-to-calculate-owners-earnings]]'
-- '[[prefer-capital-efficient-businesses-but-scale-matters]]'
-- '[[reasonable-returns-are-acceptable-in-essential-industries]]'
-- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
-- '[[long-term-holding-of-productive-assets]]'
-- '[[operate-with-integrity-and-long-term-orientation]]'
-kill_criteria:
-- Metal-spread inversion — a sustained collapse in the scrap-to-refined-metal spread (lead/copper/aluminium) compresses the thin ~9-10% EBITDA margin toward breakeven faster than capacity volume can offset, because earnings are spread × throughput, not a stable toll.
-- Working-capital blow-up — the ~22% NWC/sales model means a fast revenue ramp consumes cash; if receivables/inventory days stretch or scrap prices spike, debt funds growth and CFO/PAT stays weak, breaking the owner-earnings conversion.
-- Debt-funded empire-building beyond the on-thesis bolt-ons — borrowings already jumped Rs286cr→Rs736cr funding the RMIL copper acquisition; another leveraged diversification away from the procurement-moat core, especially at peak-cycle margins, would flip the management read from pass to fail.
-- EPR/regulatory enforcement stalls — the entire organized-share-gain thesis runs on EPR and recycled-content mandates being enforced; delayed or diluted enforcement removes the structural tailwind and leaves a thin-margin commodity processor on 30x+ earnings.
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moat-pricing-power-and-inflation-protection]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Gravita India Ltd (GRAVITA)
@@ -52,7 +53,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Gravita is India's largest and best-run lead recycler — a genuine scale-and-procurement advantage riding a real EPR-driven circular-economy megatrend — but it is a **thin-margin, working-capital-heavy commodity-cyclical** dressed as a compounder, and at ~32x near-peak earnings the market is already paying the full bull case (the FY28 capacity-doubling and 35% PAT CAGR) in advance, leaving no margin of safety. Wonderful runway, wrong price.
+Gravita is India's largest and best-run lead recycler — a genuine scale-and-procurement advantage riding a real EPR-driven circular-economy megatrend — but it is a thin-margin, working-capital-heavy c
+
 
 ## What the business actually does (in plain terms)
 

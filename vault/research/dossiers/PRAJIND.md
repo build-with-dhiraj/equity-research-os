@@ -3,40 +3,43 @@ note_type: dossier
 ticker: PRAJIND
 company: "Praj Industries Ltd"
 sector: "Biorefinery / ethanol-EPC engineering (asset-light, project order-based)"
-status: monitoring
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: monitoring
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "137–220 (normalized, see body)"
-current_price: 355.0
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 339.5
 margin_of_safety_pct: -61.0
-cites_principles:
-  - "[[stick-to-circle-of-competence]]"
-  - "[[prioritize-durable-competitive-advantage]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[defend-and-improve-your-moat]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[demand-a-margin-of-safety-in-valuations]]"
-  - "[[buy-with-margin-of-safety-using-intrinsic-value]]"
-  - "[[margin-of-safety-through-purchase-price]]"
-  - "[[buy-at-fair-value-and-accumulate-patiently]]"
-  - "[[focus-on-long-term-business-health]]"
-  - "[[owner-oriented-thinking-in-investment]]"
-  - "[[invest-in-understandable-and-stable-businesses]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[consider-both-risks-and-benefits]]"
-kill_criteria:
-  - "EV penetration in India accelerates materially faster than 2030 projections, shrinking the petrol pool and thus ethanol blending demand permanently."
-  - "Government fails to raise ethanol procurement prices in line with feedstock FRP for 2+ years, destroying distillery economics industry-wide and halting new capex orders to Praj."
-  - "SAF and CBG order books fail to materially offset the domestic 1G ethanol slowdown by FY28, proving the diversification thesis hollow — watch GenX utilisation and CBG order intake."
-  - "A competing biorefinery engineering firm (domestic or global EPC) enters India at scale, breaking Praj's near-monopoly in the distillery-EPC segment."
-  - "Promoter holding falls below 25% (currently ~33%) via sustained secondary sales, signalling founder de-commitment."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moat-pricing-power-and-inflation-protection]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Praj Industries Ltd (PRAJIND)
@@ -51,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Praj is India's only at-scale biorefinery engineer — a genuine near-monopoly on the distillery-EPC layer of the ethanol value chain — but FY26 delivered an earnings collapse (PAT −89%, OPM 2.8%, ROCE 6.3%) on overcapacity and execution failures, the stock is priced at a heroic recovery multiple (P/E 335 on trough earnings), and a margin of safety does not exist at current levels; the business earns a monitor rating not because the moat is fake but because the price is real.
+Praj is India's only at-scale biorefinery engineer — a genuine near-monopoly on the distillery-EPC layer of the ethanol value chain — but FY26 delivered an earnings collapse (PAT −89%, OPM 2.8%, ROCE
+
 
 ## What the business actually does (in plain terms)
 

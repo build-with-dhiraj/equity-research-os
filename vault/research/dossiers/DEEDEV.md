@@ -3,39 +3,44 @@ note_type: dossier
 ticker: DEEDEV
 company: "DEE Development Engineers Limited"
 sector: "Process Piping / Capital Goods (Power, Oil & Gas, Nuclear, Hydrogen)"
-status: watch
+brain_model: capital-goods
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 350.0
-current_price: 671.0
+iv_low: 262
+iv_base: 350
+iv_high: 473
+intrinsic_value_estimate: 350
+buy_below: 210
+sell_target: 473
+current_price: 727.0
 margin_of_safety_pct: -48.0
-cites_principles:
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[circle-of-competence-and-humility]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
-  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
-  - "[[insist-on-margin-of-safety]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[focus-on-operating-earnings-not-market-fluctuations]]"
-kill_criteria:
-  - "India infrastructure capex cycle pauses or reverses — the entire operating-leverage thesis unwinds with order-book depletion; DEEDEV has no annuity revenue to cushion the drawdown."
-  - "Biomass power division fails to reach EBITDA neutrality and continues bleeding Rs 2.5 cr/month — the drag structurally depresses consolidated margins below the 18% core target."
-  - "Seamless pipe plant (Rs 110 cr capex) misses commercial production targets or fails to achieve the 30-35% IRR guide — the key margin-expansion lever disappears and valuation re-rates down."
-  - "Working capital deterioration worsens: inventory days above 700 and CCC above 500 are already alarming; any project-execution failure, cost overrun or client dispute extends these further and strains the Rs 705 cr net-debt balance sheet."
-  - "ROCE does not recover toward mid-teens by FY27-28 — at current ROCE 10.9% and Ke ~13.5%, DEEDEV is destroying shareholder value in economic terms; sustained low ROCE at a 59x P/E is the definition of the value trap."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- "Working capital deterioration worsens: "inventory days above 700 and CCC above 500 are already alarming; any project-execution failure, cost overrun or client dispute extends these further and strains the Rs 705 cr net-debt balance sheet."
+cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[capital-allocation-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # DEE Development Engineers Limited (DEEDEV)
@@ -49,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-DEE Development Engineers is a credible process-piping engineering business entering an operating-leverage inflection point — but at Rs 671 (P/E 59x on thin 6.7% net margins, ROCE 10.9%), the market is fully pricing in perfect execution of management's ambitious target before any proof arrives; the buy opportunity is ~Rs 250-375, not today.
+DEE Development Engineers is a credible process-piping engineering business entering an operating-leverage inflection point — but at Rs 671 (P/E 59x on thin 6.7% net margins, ROCE 10.9%), the market i
+
 
 ## What the business actually does (in plain terms)
 

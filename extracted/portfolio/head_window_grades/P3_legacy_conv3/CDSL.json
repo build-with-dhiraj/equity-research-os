@@ -1,0 +1,32 @@
+{
+  "ticker": "CDSL",
+  "company": "Central Depository Services (India) Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 668,
+  "iv_base": 891,
+  "iv_high": 1206,
+  "margin_of_safety_pct": -29.7,
+  "required_mos_pct": 25,
+  "buy_below": 668,
+  "sell_target": 1206,
+  "current_price": 1362.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[invest-in-your-circle-of-competence]]",
+    "[[circle-of-competence-and-simplicity]]",
+    "[[circle-of-competence-and-selection]]",
+    "[[stick-to-circle-of-competence]]",
+    "[[know-your-circle-of-competence]]",
+    "[[stay-within-circle-of-competence]]",
+    "[[invest-in-what-you-understand]]",
+    "[[know-the-edge-of-your-competency]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]"
+  ],
+  "one_line_thesis": "CDSL is a genuinely wonderful, in-circle, capital-light regulated-duopoly depository \u2014 the dominant venue by retail demat-account count (~79-80% share, 18 cr accounts), near-zero debt, ROCE ~31-39%, R",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

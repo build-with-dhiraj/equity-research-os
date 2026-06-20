@@ -1,5 +1,5 @@
 {
-  "company": "Linde India",
+  "company": "Linde India Ltd",
   "model": "capital-goods",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of a capital-goods / industrial business durable — installed base, service economics, engineering reputation, switching costs?",
@@ -89,31 +90,6 @@
       ]
     },
     {
-      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
-      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
-      "slug": "seek-moats-and-owner-minded-management",
-      "citation": "[[seek-moats-and-owner-minded-management]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
-      "applies_to_model": [
-        "general",
-        "consumer-brand"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "owner-earnings",
-        "management",
-        "circle",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.03016,
-      "retrieved_by": [
-        0,
-        2
-      ]
-    },
-    {
       "claim": "Management quality should be assessed by how well they allocate capital and how fairly they treat shareholders.",
       "path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
       "slug": "judge-management-by-capital-allocation-and-owner-treatment",
@@ -129,7 +105,7 @@
         "owner-earnings",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02996,
+      "rrf_score": 0.03016,
       "retrieved_by": [
         1,
         2
@@ -151,7 +127,7 @@
         "management",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02862,
+      "rrf_score": 0.02921,
       "retrieved_by": [
         1,
         2
@@ -173,9 +149,34 @@
         "management",
         "opportunity-cost"
       ],
-      "rrf_score": 0.0284,
+      "rrf_score": 0.02904,
       "retrieved_by": [
         1,
+        2
+      ]
+    },
+    {
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "applies_to_model": [
+        "general",
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings",
+        "management",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02886,
+      "retrieved_by": [
+        0,
         2
       ]
     },
@@ -194,7 +195,7 @@
         "moat",
         "owner-earnings"
       ],
-      "rrf_score": 0.02703,
+      "rrf_score": 0.02599,
       "retrieved_by": [
         0,
         2

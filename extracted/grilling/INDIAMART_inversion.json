@@ -1,6 +1,6 @@
 {
-  "company": "IndiaMART InterMESH",
-  "model": "platform",
+  "company": "IndiaMART InterMESH Ltd",
+  "model": "general",
   "step": "inversion",
   "filters": [
     "moat",
@@ -8,144 +8,55 @@
     "margin-of-safety"
   ],
   "entities": [],
-  "route": "scoped",
+  "corpus": "binding",
+  "route": "generic-rerank",
   "questions": [
-    "Invert: what could destroy a platform / network-effects business — how do moats built on network effects, switching costs, winner-take-most economics actually erode?",
+    "Invert: what could destroy a business — how do moats built on durable competitive advantage, pricing power, low-cost position actually erode?",
     "Which psychological biases make an investor overrate a business — overconfidence, mere association, commitment and consistency?",
-    "What disconfirming evidence should I actively seek before allowing myself high conviction in IndiaMART InterMESH?"
+    "What disconfirming evidence should I actively seek before allowing myself high conviction in IndiaMART InterMESH Ltd?"
   ],
-  "azure_calls": 0,
+  "azure_calls": 3,
   "degraded": false,
   "principles": [
     {
-      "claim": "Investors should avoid businesses that profit from exploiting customers or operate with gross immorality, as these models are unsustainable and risky.",
-      "path": "vault/mentors/charlie-munger/atomic/avoid-businesses-with-inherent-conflicts-and-immorality.md",
-      "slug": "avoid-businesses-with-inherent-conflicts-and-immorality",
-      "citation": "[[avoid-businesses-with-inherent-conflicts-and-immorality]]",
+      "claim": "Actively seeking out and paying extra attention to disconfirming evidence helps counteract psychological biases and improves decision-making.",
+      "path": "vault/mentors/charlie-munger/atomic/actively-seek-disconfirming-evidence.md",
+      "slug": "actively-seek-disconfirming-evidence",
+      "citation": "[[actively-seek-disconfirming-evidence]]",
       "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
+      "source_note": "[[charlie-munger-on-psychological-thought-system-examples-harvard-university-1995]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "circle",
-        "moat",
-        "management",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.03126,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Incentives powerfully influence behavior and can cause even honest people to rationalize or engage in bad actions, so investors must vigilantly account for incentive-caused bias in themselves and others.",
-      "path": "vault/mentors/charlie-munger/atomic/incentive-caused-bias-distorts-judgment.md",
-      "slug": "incentive-caused-bias-distorts-judgment",
-      "citation": "[[incentive-caused-bias-distorts-judgment]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-why-smart-people-make-stupid-mistakes-full-speech-on-human-misjud]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "management",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.02927,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Superior corporate culture and morality are key differentiators that make certain banks better long-term investments than their peers.",
-      "path": "vault/mentors/charlie-munger/atomic/prioritize-corporate-culture-and-morality.md",
-      "slug": "prioritize-corporate-culture-and-morality",
-      "citation": "[[prioritize-corporate-culture-and-morality]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-on-banks-and-derivatives]]",
-      "applies_to_model": [
-        "bank"
-      ],
-      "applies_to_filter": [
-        "management",
-        "moat"
-      ],
-      "rrf_score": 0.02744,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Incentive-caused bias can lead even intelligent people and organizations to make poor decisions, especially when combined with other psychological tendencies.",
-      "path": "vault/mentors/charlie-munger/atomic/incentives-distort-decision-making.md",
-      "slug": "incentives-distort-decision-making",
-      "citation": "[[incentives-distort-decision-making]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-combine-psychological-tendencies-harvard-university-1995-c-c-m-ep]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "management",
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02669,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Building a system with discipline and integrity, such as eliminating corruption, creates a durable competitive advantage.",
-      "path": "vault/mentors/charlie-munger/atomic/integrity-and-discipline-create-moats.md",
-      "slug": "integrity-and-discipline-create-moats",
-      "citation": "[[integrity-and-discipline-create-moats]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-on-lee-kuan-yew-singapore]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "management"
-      ],
-      "rrf_score": 0.02601,
-      "retrieved_by": [
-        0,
-        2
-      ]
-    },
-    {
-      "claim": "It is important to discourage buyers with unrealistic expectations and to design offerings that minimize speculative demand and potential disappointment.",
-      "path": "vault/mentors/warren-buffett/atomic/avoid-creating-unrealistic-expectations.md",
-      "slug": "avoid-creating-unrealistic-expectations",
-      "citation": "[[avoid-creating-unrealistic-expectations]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[1996-berkshire-hathaway-annual-meeting-morning-session-warren-buffett-charlie-mu]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.02485,
+      "rrf_score": 0.02982,
       "retrieved_by": [
         1,
         2
+      ]
+    },
+    {
+      "claim": "Investors must recognize and guard against the tendency to make decisions based on accidental associations rather than causative factors.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-influence-from-mere-association.md",
+      "slug": "beware-influence-from-mere-association",
+      "citation": "[[beware-influence-from-mere-association]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-10-influence-from-mere-association-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
       ]
     },
     {
@@ -169,27 +80,102 @@
       ]
     },
     {
-      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
-      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
-      "slug": "seek-moats-and-owner-minded-management",
-      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "claim": "Investors must recognize and guard against the subconscious influence of Pavlovian association, which can lead to misjudging correlations as causation in decision making.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-pavlovian-association-bias.md",
+      "slug": "beware-pavlovian-association-bias",
+      "citation": "[[beware-pavlovian-association-bias]]",
       "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "source_note": "[[charlie-munger-on-bias-from-pavlovian-association-harvard-university-1995-c-c-m]]",
       "applies_to_model": [
-        "general",
-        "consumer-brand"
+        "general"
+      ],
+      "applies_to_filter": [],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "Humans tend to quickly reach conclusions and then resist changing them, so one should actively seek disconfirming evidence and re-examine beliefs to avoid persistent error.",
+      "path": "vault/mentors/charlie-munger/atomic/first-conclusion-bias-and-inconsistency-avoidance.md",
+      "slug": "first-conclusion-bias-and-inconsistency-avoidance",
+      "citation": "[[first-conclusion-bias-and-inconsistency-avoidance]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-psychology-of-human-misjudgment]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        2
+      ]
+    },
+    {
+      "claim": "Even businesses that appear to have strong competitive advantages can lose them due to technological change and competition.",
+      "path": "vault/mentors/charlie-munger/atomic/moats-are-constantly-under-threat.md",
+      "slug": "moats-are-constantly-under-threat",
+      "citation": "[[moats-are-constantly-under-threat]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "general"
       ],
       "applies_to_filter": [
         "moat",
-        "owner-earnings",
-        "management",
-        "circle",
-        "margin-of-safety"
+        "margin-of-safety",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.01667,
+      "rrf_score": 0.01639,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Excessive self-regard leads investors to overestimate their abilities, often resulting in poor decision-making and errors.",
+      "path": "vault/mentors/charlie-munger/atomic/beware-overconfidence-in-ability.md",
+      "slug": "beware-overconfidence-in-ability",
+      "citation": "[[beware-overconfidence-in-ability]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-s-misjudgment-12-excessive-self-regard-tendency]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01613,
       "retrieved_by": [
         1
+      ]
+    },
+    {
+      "claim": "Not all moats are permanent; technological change and competition can erode even strong competitive advantages.",
+      "path": "vault/mentors/charlie-munger/atomic/recognize-the-limits-of-moats.md",
+      "slug": "recognize-the-limits-of-moats",
+      "citation": "[[recognize-the-limits-of-moats]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[elon-musk-vs-warren-buffett-charlie-munger-the-complete-saga]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
       ]
     }
   ]

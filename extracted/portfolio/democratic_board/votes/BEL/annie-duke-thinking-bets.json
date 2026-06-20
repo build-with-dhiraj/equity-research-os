@@ -1,0 +1,49 @@
+{
+  "director": "annie-duke-thinking-bets",
+  "display": "Annie Duke Thinking Bets",
+  "layer": "canon",
+  "ticker": "BEL",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/annie-duke-thinking-bets/atomic/self-serving-bias-detection.md",
+  "claim_excerpt": "Detect self-serving bias by checking if positive outcomes are attributed to skill and negative outcomes to luck, and adjust attribution accordingly.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/annie-duke-thinking-bets/atomic/self-serving-bias-detection.md",
+      "claim": "Detect self-serving bias by checking if positive outcomes are attributed to skill and negative outcomes to luck, and adjust attribution accordingly.",
+      "slug": "self-serving-bias-detection"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/annie-duke-thinking-bets/atomic/status-quo-decision-equivalence.md",
+      "claim": "Treat maintaining the status quo as an active decision, subject to the same scenario analysis and scrutiny as new choices.",
+      "slug": "status-quo-decision-equivalence"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/annie-duke-thinking-bets/raw/annie-duke-thinking-bets-source.md",
+      "claim": "Annie Duke — Thinking in Bets | Talks at Google (YouTube, 2018) — captured reasoning-lens source (provenance)",
+      "slug": "annie-duke-thinking-bets-source"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/annie-duke-thinking-bets/atomic/accuracy-vs-rightness-reasoning.md",
+      "claim": "Prioritize reasoning for accuracy (objective truth) over reasoning to be right (affirming priors), especially when evaluating decisions post hoc.",
+      "slug": "accuracy-vs-rightness-reasoning"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/annie-duke-thinking-bets/atomic/resulting-outcome-bias-test.md",
+      "claim": "Evaluate decision quality independently of outcome to avoid 'resulting' bias, which retrofits decision merit to observed results.",
+      "slug": "resulting-outcome-bias-test"
+    }
+  ],
+  "runoff_options": null
+}

@@ -3,52 +3,46 @@ note_type: dossier
 ticker: TATAELXSI
 company: "Tata Elxsi Ltd"
 sector: "ER&D / design & technology services (auto/EV, media-comms, healthcare)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 2876
 iv_low: 2260
 iv_base: 2876
 iv_high: 3493
-current_price: 4068
+intrinsic_value_estimate: 2876
+buy_below: 2157
+sell_target: 3493
+current_price: 3990.0
 margin_of_safety_pct: -41.4
 required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
+- "ER&D moat proves cyclical-not-structural: "the FY26 PAT de-growth (-20%) and ROCE slide (40%→27%) continue for another 2-3 years, confirming the 'flywheel' was an up-cycle illusion rather than a durable franchise."
 beats_index_hurdle: false
 expected_irr_pct: 7.0
-sell_target: 3493
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[examine-past-success-for-non-causative-factors]]"
-  - "[[beware-inconsistency-avoidance]]"
-kill_criteria:
-  - "ER&D moat proves cyclical-not-structural: the FY26 PAT de-growth (-20%) and ROCE slide (40%→27%) continue for another 2-3 years, confirming the 'flywheel' was an up-cycle illusion rather than a durable franchise."
-  - "Auto/EV + media verticals (the growth engines) stay in structural slowdown as OEM R&D budgets and discretionary tech spend stay cut — revenue/PAT fail to re-accelerate to double digits."
-  - "Multiple compression to a normal IT-services range (20-25x) without earnings growth — the de-rating from 40x is not finished and the 'quality premium' was the up-cycle, not the moat."
-  - "Client concentration / pricing pressure in ER&D shows up as falling realisations or a top-client loss — the toll on the franchise is the relationship, and it is concentrated."
-created: 2026-06-16
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[invest-only-when-value-is-obvious]]"
 ---
 
 # Tata Elxsi Ltd (TATAELXSI)
@@ -64,7 +58,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Tata Elxsi is an elite-quality, near-debt-free Tata-pedigree design-and-engineering-services franchise (ROCE historically 30-40%, asset-light, clean owner-earnings) that Sajal Kapoor pitches as a self-reinforcing "flywheel… with friction" — but the friction is real and the price has not corrected enough to matter: FY26 PAT actually *fell ~20%*, ROCE has compressed from 40% to 27%, and even after a 37% de-rate the stock trades at ~40x on flat-to-falling earnings (sub-3% FCF yield), so a conservative reverse-DCF puts intrinsic value *below* the current price and the long-run IRR does not clearly beat the index. Wonderful business, wrong price — a WATCH, not a buy.
+Tata Elxsi is an elite-quality, near-debt-free Tata-pedigree design-and-engineering-services franchise (ROCE historically 30-40%, asset-light, clean owner-earnings) that Sajal Kapoor pitches as a self
+
 
 ## What the business actually does (in plain terms)
 
