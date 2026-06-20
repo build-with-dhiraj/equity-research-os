@@ -1,5 +1,5 @@
 {
-  "company": "Dabur India",
+  "company": "Dabur India Ltd",
   "model": "consumer-brand",
   "step": "verdict",
   "filters": [
@@ -8,6 +8,7 @@
     "opportunity-cost"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What qualifies a business like a consumer-brand business to be held forever, and what would justify selling it?",
@@ -57,7 +58,7 @@
         "moat",
         "circle"
       ],
-      "rrf_score": 0.03125,
+      "rrf_score": 0.0315,
       "retrieved_by": [
         0,
         1
@@ -79,7 +80,7 @@
         "circle",
         "moat"
       ],
-      "rrf_score": 0.03054,
+      "rrf_score": 0.03077,
       "retrieved_by": [
         0,
         1
@@ -103,50 +104,7 @@
         "owner-earnings",
         "management"
       ],
-      "rrf_score": 0.02996,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Deliver superior quality at a compelling price point to create lasting customer loyalty and competitive advantage.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
-      "slug": "focus-on-quality-and-value",
-      "citation": "[[focus-on-quality-and-value]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.02986,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
-      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
-      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
-      "applies_to_model": [
-        "consumer-brand"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.02983,
+      "rrf_score": 0.03016,
       "retrieved_by": [
         0,
         1
@@ -168,7 +126,50 @@
         "circle",
         "moat"
       ],
-      "rrf_score": 0.02967,
+      "rrf_score": 0.03012,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Deliver superior quality at a compelling price point to create lasting customer loyalty and competitive advantage.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
+      "slug": "focus-on-quality-and-value",
+      "citation": "[[focus-on-quality-and-value]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.03008,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
+      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
+      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "applies_to_model": [
+        "consumer-brand"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.03002,
       "retrieved_by": [
         0,
         1
@@ -192,7 +193,7 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02938,
+      "rrf_score": 0.02955,
       "retrieved_by": [
         0,
         1

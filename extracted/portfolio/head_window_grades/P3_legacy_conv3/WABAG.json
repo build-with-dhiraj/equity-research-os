@@ -1,0 +1,32 @@
+{
+  "ticker": "WABAG",
+  "company": "VA Tech Wabag Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 1246,
+  "iv_base": 1661,
+  "iv_high": 2242,
+  "margin_of_safety_pct": 3.7,
+  "required_mos_pct": 25,
+  "buy_below": 1246,
+  "sell_target": 2242,
+  "current_price": 1890.1,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]",
+    "[[owner-oriented-analysis]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[advantages-of-scale-and-moats]]",
+    "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+    "[[focus-on-capital-efficiency]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  ],
+  "one_line_thesis": "WABAG is India's only large-cap pure-play water-technology company riding a multi-decade, policy-mandated infrastructure wave \u2014 but at Rs 1,600 the stock prices in 20%+ growth with almost no margin of",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

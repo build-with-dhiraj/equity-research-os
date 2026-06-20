@@ -1,0 +1,32 @@
+{
+  "ticker": "TATATECH",
+  "company": "Tata Technologies Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 322,
+  "iv_base": 430,
+  "iv_high": 580,
+  "margin_of_safety_pct": -78.3,
+  "required_mos_pct": 40,
+  "buy_below": 258,
+  "sell_target": 580,
+  "current_price": 748.35,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[warren-buffett-charlie-munger-circle-of-competence]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[know-your-circle-of-competence]]",
+    "[[complexity-increases-risk-of-error-and-fraud]]",
+    "[[circle-of-competence-in-technology]]",
+    "[[circle-of-competence-invest-only-where-you-understand]]",
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]"
+  ],
+  "one_line_thesis": "Tata Technologies is a competent, asset-light engineering-services house that designs cars (and, increasingly, planes and digital factories) for global OEMs \u2014 a real business with clean cash flow and ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

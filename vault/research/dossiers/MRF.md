@@ -3,46 +3,55 @@ note_type: dossier
 ticker: MRF
 company: "MRF Ltd"
 sector: "Tyre manufacturing — passenger car, commercial vehicle, two-wheeler, off-road (India #1)"
-status: watch
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 95000
+iv_base: 101250
+iv_high: 135000
+intrinsic_value_estimate: 101250
 intrinsic_value_low: 95000
-intrinsic_value_base: 115000
 intrinsic_value_high: 135000
-current_price: 128645
+buy_below: 60750
+sell_target: 135000
+current_price: 129420.0
 margin_of_safety_pct: -11.9
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+- "Chinese tyre dumping escalates: "Aeolus, Hankook, Nexen crack open the replacement market with sub-MRF pricing, forcing MRF to choose between market share and margin."
+intrinsic_value_base: 115000
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
   - "[[earn-customer-trust-every-day]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[align-incentives-for-franchise-success]]"
-kill_criteria:
-  - "A structural shift to EV adoption forces a replacement-cycle lengthening that durably compresses tyre industry volumes — EVs already use fewer raw materials per tyre and have longer wear life."
-  - "Chinese tyre dumping escalates: Aeolus, Hankook, Nexen crack open the replacement market with sub-MRF pricing, forcing MRF to choose between market share and margin."
-  - "Natural rubber price super-cycle (drought/geopolitical) structurally compresses margins for multiple years; MRF cannot pass through cost fast enough given competitive pressure."
-  - "Promoter family governance fracture — three Mammen-branch MDs (KM, Arun, Rahul) creates succession ambiguity; any board coup, civil dispute, or forced dilution is a structural governance break."
-  - "Sustained capex overhang from Sivaganga greenfield (₹5,300 Cr over 12 years, MoU signed Mar 2026) and prior Tamil Nadu/Gujarat expansions deflating ROIC below 14% for >3 consecutive years."
-created: 2026-06-18
+  - "[[recognize-industry-differences-in-moats]]"
+  - "[[focus-on-quality-and-value]]"
 ---
 
 # MRF Ltd (NSE: MRF)
 
 ## One-line thesis
 
-India's dominant tyre brand with genuine consumer-brand pricing power and near-zero debt, but a capital-heavy manufacturing base and commodity-cost exposure limit owner-earnings quality; current price offers no margin of safety against a conservative IV range of ₹95,000–₹1,35,000.
+India's dominant tyre brand with genuine consumer-brand pricing power and near-zero debt, but a capital-heavy manufacturing base and commodity-cost exposure limit owner-earnings quality; current price
 
----
 
 ## What the business actually does (in plain terms)
 

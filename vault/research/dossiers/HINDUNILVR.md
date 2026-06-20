@@ -3,40 +3,43 @@ note_type: dossier
 ticker: HINDUNILVR
 company: "Hindustan Unilever Ltd"
 sector: "FMCG — home & personal care (Unilever India subsidiary)"
-status: draft
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 4
+understanding: in
+status: draft
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 1312
+iv_base: 1750
+iv_high: 2362
 intrinsic_value_estimate: 1750
-current_price: 2140
+buy_below: 1488
+sell_target: 2362
+current_price: 2193.9
 margin_of_safety_pct: -18.2
-cites_principles:
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
-  - "[[quality-over-cheapness]]"
-  - "[[quality-over-price]]"
-  - "[[price-matters-even-for-wonderful-businesses]]"
-  - "[[buy-what-you-understand-at-a-sensible-price]]"
-  - "[[brands-as-inflation-protection]]"
-  - "[[moats-are-key-to-long-term-success]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[reevaluate-moats-over-time]]"
-  - "[[capital-allocation-matters]]"
-  - "[[align-with-long-term-owners]]"
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-kill_criteria:
-  - "Unilever PLC divests its 61.9% controlling stake or materially reduces it — the parent is the innovation engine, brand licensing pipeline, and global formulation library; a standalone HUL is a weaker business."
-  - "Structural volume-share loss in 3+ core categories (skin cleansing, laundry, hair care) to Patanjali/D2C/regional for more than 4 consecutive quarters — the distribution moat can absorb tactical share losses, not structural ones."
-  - "Operating margin compression below 20% on a sustained basis — signalling either raw-material pass-through failure or pricing-power erosion. Current 23.7% already at the low end of the historical 22-26% range."
-  - "PAT growth decoupling from volume growth — if volumes are up but PAT is flat or declining, the mix-premium thesis is failing."
-  - "Parent imposes a capital-extractive related-party structure (royalties, technology fees above ~3.5% of revenue) that structurally lowers owner earnings for minority shareholders."
+required_mos_pct: 15
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
 ---
 
 # Hindustan Unilever Ltd (HINDUNILVR)
@@ -50,7 +53,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-HUL is arguably India's finest FMCG franchise — a brand-portfolio-plus-distribution moat that reaches 90%+ of Indian households — but at Rs 2,140 it is priced as a growth compounder when the business has delivered flat PAT, low single-digit revenue growth, and is shedding volume share at the edges: a wonderful business priced for a perfection it is not currently delivering.
+HUL is arguably India's finest FMCG franchise — a brand-portfolio-plus-distribution moat that reaches 90%+ of Indian households — but at Rs 2,140 it is priced as a growth compounder when the business
+
 
 ## What the business actually does (in plain terms)
 

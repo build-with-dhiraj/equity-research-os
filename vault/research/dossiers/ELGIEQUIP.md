@@ -3,40 +3,46 @@ note_type: dossier
 ticker: ELGIEQUIP
 company: "Elgi Equipments Ltd"
 sector: "Capital Goods — Air Compressors & Automotive Equipment"
-status: watchlist
+brain_model: capital-goods
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
+iv_low: 430
+iv_base: 495
+iv_high: 660
+intrinsic_value_estimate: 495
 intrinsic_value_low: 430
-intrinsic_value_base: 540
 intrinsic_value_high: 660
-current_price: 610
-margin_of_safety_pct: -13
+buy_below: 371
+sell_target: 660
+current_price: 608.95
+margin_of_safety_pct: -13.0
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-18
+intrinsic_value_base: 540
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[capital-allocation-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[capital-allocation-matters]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
   - "[[stability-required-for-intrinsic-value-estimation]]"
   - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-kill_criteria:
-  - "Sustained margin erosion from intensifying global competition (Atlas Copco, Ingersoll Rand, Kaeser) driving EBITDA below 13% for 2+ consecutive years."
-  - "Failure of the global top-3 ambition — if the overseas expansion (US, Europe, Australia) burns cash without building share, the capex cycle becomes value-destructive rather than moat-widening."
-  - "ROCE falling and staying below 18% for 3 consecutive years — would signal the moat is narrower than the premium valuation assumes."
-  - "Promoter family succession uncertainty or departure of Jairam Varadaraj from operational leadership without a qualified successor in place."
-  - "A structural slowing of Indian industrial capex/manufacturing cycle that compresses the domestic air-compressor TAM for multiple years."
-created: 2026-06-18
 ---
 
 # Elgi Equipments Ltd (ELGIEQUIP)
@@ -51,7 +57,8 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Elgi is a high-quality Indian industrial compounder — the Coimbatore family-run air-compressor maker pursuing a credible top-3 global ambition with a net-cash balance sheet, consistent ~27% ROCE, and honest management — but the stock's current premium (32x trailing P/E, ~13% above the base IV) prices in a level of execution on global expansion that has not yet been demonstrated at scale, making this a "watch and buy on weakness" name rather than a buy today.
+Elgi is a high-quality Indian industrial compounder — the Coimbatore family-run air-compressor maker pursuing a credible top-3 global ambition with a net-cash balance sheet, consistent ~27% ROCE, and
+
 
 ## What the business actually does (in plain terms)
 

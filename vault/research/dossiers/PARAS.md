@@ -3,42 +3,45 @@ note_type: dossier
 ticker: PARAS
 company: "Paras Defence and Space Technologies"
 sector: "Defence & Space Engineering (Optics, Electronics, EMP, Semi-conductor)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "Rs 375–531 (base/bull DCF) | Rs 550–720 (forward P/E 40–50x FY27E)"
-current_price: 976
-margin_of_safety_pct: -45
-cites_principles:
-  - "[[recognize-the-limits-of-moats]]"
-  - "[[know-the-edge-of-your-competency]]"
-  - "[[defend-and-improve-your-moat]]"
-  - "[[recognize-limits-of-innovation-as-moat]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[focus-on-durable-competitive-advantage]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[circle-of-competence-discipline]]"
-  - "[[owners-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[intrinsic-value-discount-to-value]]"
-  - "[[insist-on-margin-of-safety]]"
-  - "[[focus-on-owners-earnings]]"
-  - "[[owner-earnings-are-key-metric]]"
-kill_criteria:
-  - "Order-book-to-revenue conversion breaks down — Paras keeps winning orders but can't execute; watch: order book growth rate vs actual revenue recognition quarterly."
-  - "Margin structurally deteriorates below 20% OPM as raw-material cost spikes (Q3 FY26: +93% RM costs) become permanent, not cyclical — kills the owner-earnings case."
-  - "Semiconductor foray (Paras Semiconductors, Rs 500 Cr capex) fails to reach commercial production by FY29 or drains the balance sheet — watch debt/equity crossing 0.5."
-  - "Promoter holding falls below 45% without a disclosed strategic rationale — the promoter already declined from 58.9% (Mar-2023) to 53.2% (Dec-2025); continued dilution is a governance yellow flag."
-  - "A peer with comparable optics/electronics capability emerges — e.g., a PSU-backed entity or a private company receiving DRDO technology transfer in the same periscope/hyperspectral niche."
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 1395.5
+margin_of_safety_pct: -45.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- "Margin structurally deteriorates below 20% OPM as raw-material cost spikes (Q3 FY26: "+93% RM costs) become permanent, not cyclical — kills the owner-earnings case."
+- "Order-book-to-revenue conversion breaks down — Paras keeps winning orders but can't execute; watch: "order book growth rate vs actual revenue recognition quarterly."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Paras Defence and Space Technologies (PARAS)
@@ -52,7 +55,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Paras Defence has a genuine, narrow moat built on rare-know-how in Indian defence optics and electronics — but at P/E 88x / P/B 10.7x with only 12.6% ROE, the stock prices in heroic growth that has not yet been demonstrated at scale, making it a WATCH: compelling business, wrong price.
+Paras Defence has a genuine, narrow moat built on rare-know-how in Indian defence optics and electronics — but at P/E 88x / P/B 10.7x with only 12.6% ROE, the stock prices in heroic growth that has no
+
 
 ## What the business actually does (in plain terms)
 

@@ -1,0 +1,42 @@
+{
+  "director": "banks",
+  "display": "Desk — banks",
+  "layer": "desk",
+  "ticker": "BIKAJI",
+  "ballot": "HOLD",
+  "confidence": "high",
+  "cited_vault_path": "vault/desk/banks/atomic/deposit-franchise-is-bank-float.md",
+  "claim_excerpt": "Deposit Franchise is Bank Float",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/desk/banks/atomic/deposit-franchise-is-bank-float.md",
+      "claim": "Deposit Franchise is Bank Float",
+      "slug": "deposit-franchise-is-bank-float"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/desk/banks/atomic/discount-the-bank-re-rating-pitch.md",
+      "claim": "Discount the Bank Re Rating Pitch",
+      "slug": "discount-the-bank-re-rating-pitch"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/desk/banks/atomic/regulatory-capital-is-forced-reinvestment.md",
+      "claim": "Regulatory Capital is Forced Reinvestment",
+      "slug": "regulatory-capital-is-forced-reinvestment"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/desk/banks/atomic/normalize-bank-provisioning-through-cycle.md",
+      "claim": "Normalize Bank Provisioning Through Cycle",
+      "slug": "normalize-bank-provisioning-through-cycle"
+    }
+  ],
+  "runoff_options": null
+}

@@ -3,37 +3,43 @@ note_type: dossier
 ticker: MARICO
 company: "Marico Ltd"
 sector: "FMCG (Coconut oil / hair care / edible oil / digital-first personal care)"
-status: watch
+brain_model: consumer-brand
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 540
+iv_base: 720
+iv_high: 972
 intrinsic_value_estimate: 720
-current_price: 811
+buy_below: 540
+sell_target: 972
+current_price: 820.95
 margin_of_safety_pct: -11.2
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-12
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[pay-up-for-quality-businesses]]"
-  - "[[hold-quality-businesses-long-term]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[no-one-size-fits-all-in-investing]]"
-  - "[[brands-as-inflation-protection]]"
-  - "[[seek-economic-franchises-with-moats]]"
-  - "[[invest-in-core-holdings-with-enduring-demand]]"
-  - "[[focus-on-intrinsic-value-not-market-mood]]"
-  - "[[moats-drive-long-term-value]]"
-  - "[[avoid-speculation-and-stick-to-understandable-businesses]]"
-kill_criteria:
-  - "Parachute volume market share in coconut oil falls below 55% for two consecutive years — structural erosion, not a copra-cycle effect."
-  - "EBITDA margin structurally retreats below 17% as copra input volatility or competitive discounting outpaces brand pricing power."
-  - "D2C/digital portfolio (Beardo, Plix, True Elements, 4700BC, Cosmix) reaches Rs 1,500+ Cr in revenue but remains loss-making — capital misallocation signal."
-  - "Harsh Mariwala promoter family begins pledging shares or systematic stake reduction — alignment break."
-  - "Saffola edible oils loses #2 position in refined oils to Adani Wilmar / Reliance — Saffola is a Rs 3,000+ Cr brand that anchors the non-coconut portfolio."
-created: 2026-06-12
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
 ---
 
 # Marico Ltd (MARICO)
@@ -47,7 +53,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Marico is India's dominant branded coconut-oil and hair-care franchise — Parachute at 62% market share, Saffola at 41% in oats — with near-50% ROCE, clean FCF, and a credible digital-first transformation underway; it is a wonderful business currently priced for perfection at 58x PE and 84x owner earnings, where even a short deceleration in copra prices, category growth, or D2C execution would leave no cushion.
+Marico is India's dominant branded coconut-oil and hair-care franchise — Parachute at 62% market share, Saffola at 41% in oats — with near-50% ROCE, clean FCF, and a credible digital-first transformat
+
 
 ## What the business actually does (in plain terms)
 

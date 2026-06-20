@@ -1,46 +1,46 @@
 ---
 note_type: dossier
 ticker: RADIANTCMS
-company: Radiant Cash Management Services Ltd
-sector: Retail cash management / cash logistics (cash-in-transit, ATM & retail pickup; DBJ diamond-bullion-jewellery logistics optionality)
-status: watchlist
+company: "Radiant Cash Management Services Ltd"
+sector: "Retail cash management / cash logistics (cash-in-transit, ATM & retail pickup; DBJ diamond-bullion-jewellery logistics optionality)"
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+forensic_verdict: CAUTION
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: fail
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 71.1
-current_price: 38.2
+iv_low: 53
+iv_base: 71
+iv_high: 96
+intrinsic_value_estimate: 71
+buy_below: 43
+sell_target: 96
+current_price: 40.0
 margin_of_safety_pct: 46.3
-cites_principles:
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[recognize-the-limits-of-moats]]'
-- '[[moats-are-hard-to-maintain]]'
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[use-inversion-to-avoid-adverse-outcomes]]'
-- '[[invert-and-seek-failure-first]]'
-- '[[be-wary-of-excessive-financial-innovation]]'
-- '[[margin-of-safety-through-diversification-and-assets]]'
-- '[[preserve-culture-and-low-markup-for-moat]]'
-- '[[act-before-fear-and-inertia-steal-your-time]]'
-- '[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]'
-- '[[insist-on-margin-of-safety]]'
-- '[[demand-a-margin-of-safety-in-valuations]]'
-- '[[seek-margin-of-safety-in-undervalued-securities]]'
-- '[[margin-of-safety-through-undervaluation]]'
-- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
-- '[[circle-of-competence-and-margin-of-safety]]'
-- '[[reasonable-returns-are-acceptable-in-essential-industries]]'
-- '[[allocate-capital-productively]]'
-kill_criteria:
-- Currency-in-circulation (CIC) actually turns down structurally — the whole bull thesis is that CIC keeps rising even as UPI grows; if CIC/GDP rolls over for years (not quarters), the feared secular decline is real and the toll-booth shrinks.
-- Margin compression proves structural, not cyclical — FY26 OPM collapsed to ~13% from ~21% (FY24-25) / 29.6% (FY23). If 13% is the new normal (price pressure from banks/retail clients competing the route-density rent away), the reverse-DCF 'Undemanding' verdict flips to fairly-/over-valued and ROCE stays ~13% not 26%.
-- Governance / related-party breach — FIIs went 30% → 0% (2023→2026), there are flagged related-party-transaction concerns, and Vaibhav himself withholds judgment on 'whether management deserves the trust the market is withholding.' A confirmed RPT abuse or capital misallocation kills it outright.
-- Net debt rises while DBJ optionality fails to convert — the company is NET DEBT 159cr (D/E 0.58), NOT the 'net cash' a cash-logistics float business should be. If leverage climbs funding an unproven DBJ adjacency that does not earn its keep, the 'deep downside protection' premise breaks.
-forensic_verdict: CAUTION
+required_mos_pct: 40
+clears_bar: true
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[capital-allocation-matters]]"
+  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
+  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
+  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
+  - "[[return-on-incremental-capital-is-key]]"
+  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[per-share-value-optimization]]"
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # Radiant Cash Management Services Ltd (RADIANTCMS)
@@ -54,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Radiant is India's #1 retail cash-management operator (~40% share, 70,000+ pickup points across 14,095 PIN codes) whose route-density-plus-regulatory moat is genuinely real and whose price embeds a *secular-decline* fear ("UPI kills cash") that the hard data refutes — currency-in-circulation more than **doubled** from ~Rs 18 lakh crore (2016) to Rs 36–39 lakh crore (2025) while UPI exploded. That is the Vaibhav Tambade quality-at-a-fair-price setup, and on the moat-and-narrative axis it survives grilling. But this is **not** IGI: the live earnings are actively deteriorating (FY26 PAT −17%, Q4 −44%, 3Y PAT CAGR −15%, margins 21%→13%), the balance sheet is **net debt** not net cash, FIIs have exited 30%→0%, and the analyst who wrote the thesis explicitly **hasn't invested** and is reserving judgment on management. So: a real toll-booth, mispriced on a *false* fear, but with a *true* second problem (margin/governance) sitting underneath the false one. That combination is a WATCH that *could* become a COMPOUND — not a buy today.
+Radiant is India's #1 retail cash-management operator (~40% share, 70,000+ pickup points across 14,095 PIN codes) whose route-density-plus-regulatory moat is genuinely real and whose price embeds a se
+
 
 ## What the business actually does (in plain terms)
 

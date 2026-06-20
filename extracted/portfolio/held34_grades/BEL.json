@@ -1,0 +1,46 @@
+{
+  "ticker": "BEL",
+  "company": "Bharat Electronics Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 176,
+  "iv_base": 235,
+  "iv_high": 317,
+  "margin_of_safety_pct": -81.8,
+  "required_mos_pct": 25,
+  "buy_below": 176,
+  "sell_target": 317,
+  "current_price": 427.15,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[stick-to-your-circle-of-competence]]",
+    "[[invest-in-what-you-understand]]",
+    "[[circle-of-competence-discipline]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]"
+  ],
+  "one_line_thesis": "Bharat Electronics Ltd \u2014 held position under v2 review: AVOID at conv 3/5; live ~\u20b9427, base IV ~\u20b9235, MoS -81.8% vs required 25%. Returns ~33.5% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "pass",
+    "filter_3_owner_earnings": "pass",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 33.51,
+    "roe_pct": 27.56,
+    "fcf_positive_years": 3,
+    "pe": 51.65054,
+    "sector": "Industrials"
+  }
+}

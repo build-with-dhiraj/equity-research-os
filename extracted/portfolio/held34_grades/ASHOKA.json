@@ -1,0 +1,46 @@
+{
+  "ticker": "ASHOKA",
+  "company": "Ashoka Buildcon Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 79,
+  "iv_base": 106,
+  "iv_high": 143,
+  "margin_of_safety_pct": -24.7,
+  "required_mos_pct": 25,
+  "buy_below": 80,
+  "sell_target": 143,
+  "current_price": 132.14,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[prioritize-business-and-management-quality]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[circle-of-competence-discipline]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]"
+  ],
+  "one_line_thesis": "Ashoka Buildcon Ltd \u2014 held position under v2 review: WATCH at conv 3/5; live ~\u20b9132, base IV ~\u20b9106, MoS -24.7% vs required 25%. Returns ~46.8% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "pass",
+    "filter_3_owner_earnings": "pass",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 46.84,
+    "roe_pct": 47.99,
+    "fcf_positive_years": 4,
+    "pe": 5.2085137,
+    "sector": "Industrials"
+  }
+}

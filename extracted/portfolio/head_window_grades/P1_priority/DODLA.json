@@ -1,0 +1,32 @@
+{
+  "ticker": "DODLA",
+  "company": "Dodla Dairy Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 676,
+  "iv_base": 803,
+  "iv_high": 930,
+  "margin_of_safety_pct": -36.0,
+  "required_mos_pct": 25,
+  "buy_below": 602,
+  "sell_target": 930,
+  "current_price": 1114.9,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[business-model-matters-in-capital-returns]]"
+  ],
+  "one_line_thesis": "Dodla Dairy Ltd \u2014 v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

@@ -1,0 +1,1722 @@
+{
+  "3MINDIA": {
+    "ticker": "3MINDIA",
+    "dossier_path": "vault/research/dossiers/3MINDIA.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "3M India Limited",
+    "dossier_price": 0.0,
+    "live_price": 32925.0,
+    "price_stale": false
+  },
+  "AADHARHFC": {
+    "ticker": "AADHARHFC",
+    "dossier_path": "vault/research/dossiers/AADHARHFC.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Aadhar Housing Finance Ltd",
+    "dossier_price": 500.0,
+    "live_price": 489.0,
+    "price_stale": false
+  },
+  "AARTIDRUGS": {
+    "ticker": "AARTIDRUGS",
+    "dossier_path": "vault/research/dossiers/AARTIDRUGS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Aarti Drugs Ltd",
+    "dossier_price": 371.7,
+    "live_price": 373.45,
+    "price_stale": false
+  },
+  "ADVENZYMES": {
+    "ticker": "ADVENZYMES",
+    "dossier_path": "vault/research/dossiers/ADVENZYMES.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Advanced Enzyme Technologies Ltd",
+    "dossier_price": 367.35,
+    "live_price": 371.2,
+    "price_stale": false
+  },
+  "AEROFLEX": {
+    "ticker": "AEROFLEX",
+    "dossier_path": "vault/research/dossiers/AEROFLEX.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Aeroflex Industries Ltd",
+    "dossier_price": 467.5,
+    "live_price": 495.6,
+    "price_stale": true
+  },
+  "AETHER": {
+    "ticker": "AETHER",
+    "dossier_path": "vault/research/dossiers/AETHER.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Aether Industries Limited",
+    "dossier_price": 1142.9,
+    "live_price": 1147.6,
+    "price_stale": false
+  },
+  "AIAENG": {
+    "ticker": "AIAENG",
+    "dossier_path": "vault/research/dossiers/AIAENG.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "AIA Engineering Ltd",
+    "dossier_price": 4502.0,
+    "live_price": 4637.9,
+    "price_stale": false
+  },
+  "AJAX": {
+    "ticker": "AJAX",
+    "dossier_path": "vault/research/dossiers/AJAX.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Ajax Engineering Ltd",
+    "dossier_price": 570.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "AKUMS": {
+    "ticker": "AKUMS",
+    "dossier_path": "vault/research/dossiers/AKUMS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Akums Drugs & Pharmaceuticals Ltd",
+    "dossier_price": 619.95,
+    "live_price": 598.05,
+    "price_stale": false
+  },
+  "ALIVUS": {
+    "ticker": "ALIVUS",
+    "dossier_path": "vault/research/dossiers/ALIVUS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Alivus Life Sciences Ltd",
+    "dossier_price": 1051.0,
+    "live_price": 1075.5,
+    "price_stale": false
+  },
+  "ANANTRAJ": {
+    "ticker": "ANANTRAJ",
+    "dossier_path": "vault/research/dossiers/ANANTRAJ.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Anant Raj Limited",
+    "dossier_price": 570.0,
+    "live_price": 520.0,
+    "price_stale": true
+  },
+  "ANTHEM": {
+    "ticker": "ANTHEM",
+    "dossier_path": "vault/research/dossiers/ANTHEM.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Anthem Biosciences Ltd",
+    "dossier_price": 788.7,
+    "live_price": 794.75,
+    "price_stale": false
+  },
+  "ASIANPAINT": {
+    "ticker": "ASIANPAINT",
+    "dossier_path": "vault/research/dossiers/ASIANPAINT.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Asian Paints Ltd",
+    "dossier_price": 2691.0,
+    "live_price": 2733.2,
+    "price_stale": false
+  },
+  "ASTRAMICRO": {
+    "ticker": "ASTRAMICRO",
+    "dossier_path": "vault/research/dossiers/ASTRAMICRO.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Astra Microwave Products Ltd",
+    "dossier_price": 1396.0,
+    "live_price": 1689.9,
+    "price_stale": true
+  },
+  "ATLANTAELE": {
+    "ticker": "ATLANTAELE",
+    "dossier_path": "vault/research/dossiers/ATLANTAELE.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Atlanta Electricals Ltd",
+    "dossier_price": 1856.0,
+    "live_price": 1881.0,
+    "price_stale": false
+  },
+  "AZAD": {
+    "ticker": "AZAD",
+    "dossier_path": "vault/research/dossiers/AZAD.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Azad Engineering Ltd",
+    "dossier_price": 2150.0,
+    "live_price": 2087.7,
+    "price_stale": false
+  },
+  "BAJAJHLDNG": {
+    "ticker": "BAJAJHLDNG",
+    "dossier_path": "vault/research/dossiers/BAJAJHLDNG.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Bajaj Holdings & Investment Ltd",
+    "dossier_price": 10270.0,
+    "live_price": 10761.0,
+    "price_stale": false
+  },
+  "BALKRISIND": {
+    "ticker": "BALKRISIND",
+    "dossier_path": "vault/research/dossiers/BALKRISIND.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Balkrishna Industries Ltd",
+    "dossier_price": 2191.0,
+    "live_price": 2220.0,
+    "price_stale": false
+  },
+  "BBL": {
+    "ticker": "BBL",
+    "dossier_path": "vault/research/dossiers/BBL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Bharat Bijlee Ltd",
+    "dossier_price": 2301.0,
+    "live_price": 2825.0,
+    "price_stale": true
+  },
+  "BERGEPAINT": {
+    "ticker": "BERGEPAINT",
+    "dossier_path": "vault/research/dossiers/BERGEPAINT.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Berger Paints India Ltd",
+    "dossier_price": 512.0,
+    "live_price": 544.45,
+    "price_stale": true
+  },
+  "BHAGYANGR": {
+    "ticker": "BHAGYANGR",
+    "dossier_path": "vault/research/dossiers/BHAGYANGR.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Bhagyanagar India Limited",
+    "dossier_price": 307.0,
+    "live_price": 392.0,
+    "price_stale": true
+  },
+  "BIKAJI": {
+    "ticker": "BIKAJI",
+    "dossier_path": "vault/research/dossiers/BIKAJI.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Bikaji Foods International Ltd",
+    "dossier_price": 672.0,
+    "live_price": 660.75,
+    "price_stale": false
+  },
+  "BIOCON": {
+    "ticker": "BIOCON",
+    "dossier_path": "vault/research/dossiers/BIOCON.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Biocon Ltd",
+    "dossier_price": 416.05,
+    "live_price": 415.7,
+    "price_stale": false
+  },
+  "BLUEJET": {
+    "ticker": "BLUEJET",
+    "dossier_path": "vault/research/dossiers/BLUEJET.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Blue Jet Healthcare Ltd",
+    "dossier_price": 512.5,
+    "live_price": 512.95,
+    "price_stale": false
+  },
+  "BOSCHLTD": {
+    "ticker": "BOSCHLTD",
+    "dossier_path": "vault/research/dossiers/BOSCHLTD.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Bosch Ltd",
+    "dossier_price": 39045.0,
+    "live_price": 40040.0,
+    "price_stale": false
+  },
+  "BSE": {
+    "ticker": "BSE",
+    "dossier_path": "vault/research/dossiers/BSE.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "BSE Ltd",
+    "dossier_price": 4041.0,
+    "live_price": 4041.9,
+    "price_stale": false
+  },
+  "BSOFT": {
+    "ticker": "BSOFT",
+    "dossier_path": "vault/research/dossiers/BSOFT.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Birlasoft Ltd",
+    "dossier_price": 328.0,
+    "live_price": 319.7,
+    "price_stale": false
+  },
+  "CAMS": {
+    "ticker": "CAMS",
+    "dossier_path": "vault/research/dossiers/CAMS.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Computer Age Management Services Ltd",
+    "dossier_price": 761.0,
+    "live_price": 821.2,
+    "price_stale": true
+  },
+  "CARBORUNIV": {
+    "ticker": "CARBORUNIV",
+    "dossier_path": "vault/research/dossiers/CARBORUNIV.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Carborundum Universal Ltd (CUMI)",
+    "dossier_price": 1053.0,
+    "live_price": 1249.4,
+    "price_stale": true
+  },
+  "CARERATING": {
+    "ticker": "CARERATING",
+    "dossier_path": "vault/research/dossiers/CARERATING.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "CARE Ratings Ltd (CareEdge Group)",
+    "dossier_price": 1641.0,
+    "live_price": 1670.2,
+    "price_stale": false
+  },
+  "CASTROLIND": {
+    "ticker": "CASTROLIND",
+    "dossier_path": "vault/research/dossiers/CASTROLIND.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Castrol India Ltd",
+    "dossier_price": 182.0,
+    "live_price": 185.5,
+    "price_stale": false
+  },
+  "CDSL": {
+    "ticker": "CDSL",
+    "dossier_path": "vault/research/dossiers/CDSL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Central Depository Services (India) Ltd",
+    "dossier_price": 1267.0,
+    "live_price": 1362.0,
+    "price_stale": true
+  },
+  "CERA": {
+    "ticker": "CERA",
+    "dossier_path": "vault/research/dossiers/CERA.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Cera Sanitaryware Ltd",
+    "dossier_price": 5855.0,
+    "live_price": 6373.5,
+    "price_stale": true
+  },
+  "CIPLA": {
+    "ticker": "CIPLA",
+    "dossier_path": "vault/research/dossiers/CIPLA.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Cipla Ltd",
+    "dossier_price": 1346.0,
+    "live_price": 1354.8,
+    "price_stale": false
+  },
+  "COALINDIA": {
+    "ticker": "COALINDIA",
+    "dossier_path": "vault/research/dossiers/COALINDIA.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Coal India Ltd",
+    "dossier_price": 455.0,
+    "live_price": 451.45,
+    "price_stale": false
+  },
+  "COHANCE": {
+    "ticker": "COHANCE",
+    "dossier_path": "vault/research/dossiers/COHANCE.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Cohance Lifesciences Ltd (formerly Suven Pharmaceuticals Ltd)",
+    "dossier_price": 427.0,
+    "live_price": 405.65,
+    "price_stale": true
+  },
+  "CONCORDBIO": {
+    "ticker": "CONCORDBIO",
+    "dossier_path": "vault/research/dossiers/CONCORDBIO.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Concord Biotech Ltd",
+    "dossier_price": 1380.2,
+    "live_price": 1335.2,
+    "price_stale": false
+  },
+  "DABUR": {
+    "ticker": "DABUR",
+    "dossier_path": "vault/research/dossiers/DABUR.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Dabur India Ltd",
+    "dossier_price": 433.3,
+    "live_price": 425.65,
+    "price_stale": false
+  },
+  "DAMCAPITAL": {
+    "ticker": "DAMCAPITAL",
+    "dossier_path": "vault/research/dossiers/DAMCAPITAL.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "DAM Capital Advisors Ltd",
+    "dossier_price": 153.56,
+    "live_price": 154.99,
+    "price_stale": false
+  },
+  "DATAPATTNS": {
+    "ticker": "DATAPATTNS",
+    "dossier_path": "vault/research/dossiers/DATAPATTNS.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Data Patterns (India) Ltd",
+    "dossier_price": 4205.0,
+    "live_price": 4900.0,
+    "price_stale": true
+  },
+  "DEEDEV": {
+    "ticker": "DEEDEV",
+    "dossier_path": "vault/research/dossiers/DEEDEV.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "DEE Development Engineers Limited",
+    "dossier_price": 671.0,
+    "live_price": 727.0,
+    "price_stale": true
+  },
+  "DIVISLAB": {
+    "ticker": "DIVISLAB",
+    "dossier_path": "vault/research/dossiers/DIVISLAB.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Divi's Laboratories Ltd",
+    "dossier_price": 6638.0,
+    "live_price": 6751.0,
+    "price_stale": false
+  },
+  "DODLA": {
+    "ticker": "DODLA",
+    "dossier_path": "vault/research/dossiers/DODLA.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Dodla Dairy Ltd",
+    "dossier_price": 0.0,
+    "live_price": 1114.9,
+    "price_stale": false
+  },
+  "E2E": {
+    "ticker": "E2E",
+    "dossier_path": "vault/research/dossiers/E2E.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "E2E Networks Limited",
+    "dossier_price": 369.0,
+    "live_price": 425.9,
+    "price_stale": true
+  },
+  "ECOS": {
+    "ticker": "ECOS",
+    "dossier_path": "vault/research/dossiers/ECOS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "ECOS (India) Mobility & Hospitality Limited",
+    "dossier_price": 125.82,
+    "live_price": null,
+    "price_stale": false
+  },
+  "EDELWEISS": {
+    "ticker": "EDELWEISS",
+    "dossier_path": "vault/research/dossiers/EDELWEISS.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Edelweiss Financial Services Ltd",
+    "dossier_price": 109.93,
+    "live_price": 123.62,
+    "price_stale": true
+  },
+  "ELGIEQUIP": {
+    "ticker": "ELGIEQUIP",
+    "dossier_path": "vault/research/dossiers/ELGIEQUIP.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Elgi Equipments Ltd",
+    "dossier_price": 610.0,
+    "live_price": 608.95,
+    "price_stale": false
+  },
+  "ENTERO": {
+    "ticker": "ENTERO",
+    "dossier_path": "vault/research/dossiers/ENTERO.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Entero Healthcare Solutions Ltd",
+    "dossier_price": 1116.0,
+    "live_price": 1094.5,
+    "price_stale": false
+  },
+  "EXICOM": {
+    "ticker": "EXICOM",
+    "dossier_path": "vault/research/dossiers/EXICOM.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Exicom Tele-Systems Ltd",
+    "dossier_price": 136.0,
+    "live_price": 169.28,
+    "price_stale": true
+  },
+  "FLUOROCHEM": {
+    "ticker": "FLUOROCHEM",
+    "dossier_path": "vault/research/dossiers/FLUOROCHEM.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Gujarat Fluorochemicals Limited",
+    "dossier_price": 3671.7,
+    "live_price": 3884.0,
+    "price_stale": true
+  },
+  "GALAXYSURF": {
+    "ticker": "GALAXYSURF",
+    "dossier_path": "vault/research/dossiers/GALAXYSURF.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Galaxy Surfactants Ltd",
+    "dossier_price": 0.0,
+    "live_price": 1891.9,
+    "price_stale": false
+  },
+  "GANECOS": {
+    "ticker": "GANECOS",
+    "dossier_path": "vault/research/dossiers/GANECOS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Ganesha Ecosphere Ltd",
+    "dossier_price": 909.0,
+    "live_price": 935.6,
+    "price_stale": false
+  },
+  "GENUSPOWER": {
+    "ticker": "GENUSPOWER",
+    "dossier_path": "vault/research/dossiers/GENUSPOWER.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Genus Power Infrastructures Ltd",
+    "dossier_price": 310.0,
+    "live_price": 326.45,
+    "price_stale": true
+  },
+  "GILLETTE": {
+    "ticker": "GILLETTE",
+    "dossier_path": "vault/research/dossiers/GILLETTE.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Gillette India Ltd",
+    "dossier_price": 7740.0,
+    "live_price": 7833.0,
+    "price_stale": false
+  },
+  "GLAND": {
+    "ticker": "GLAND",
+    "dossier_path": "vault/research/dossiers/GLAND.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Gland Pharma Ltd",
+    "dossier_price": 2213.0,
+    "live_price": 2186.6,
+    "price_stale": false
+  },
+  "GODFRYPHLP": {
+    "ticker": "GODFRYPHLP",
+    "dossier_path": "vault/research/dossiers/GODFRYPHLP.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Godfrey Phillips India Ltd",
+    "dossier_price": 2193.0,
+    "live_price": 2252.7,
+    "price_stale": false
+  },
+  "GODREJCP": {
+    "ticker": "GODREJCP",
+    "dossier_path": "vault/research/dossiers/GODREJCP.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Godrej Consumer Products Ltd",
+    "dossier_price": 1009.0,
+    "live_price": 1008.7,
+    "price_stale": false
+  },
+  "GRAVITA": {
+    "ticker": "GRAVITA",
+    "dossier_path": "vault/research/dossiers/GRAVITA.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Gravita India Ltd",
+    "dossier_price": 1631.0,
+    "live_price": 1745.6,
+    "price_stale": true
+  },
+  "GRINDWELL": {
+    "ticker": "GRINDWELL",
+    "dossier_path": "vault/research/dossiers/GRINDWELL.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Grindwell Norton Ltd",
+    "dossier_price": 0.0,
+    "live_price": 2090.1,
+    "price_stale": false
+  },
+  "GRWRHITECH": {
+    "ticker": "GRWRHITECH",
+    "dossier_path": "vault/research/dossiers/GRWRHITECH.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Garware Hi-Tech Films Ltd",
+    "dossier_price": 6298.0,
+    "live_price": 6720.0,
+    "price_stale": true
+  },
+  "HCLTECH": {
+    "ticker": "HCLTECH",
+    "dossier_path": "vault/research/dossiers/HCLTECH.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "HCL Technologies Ltd",
+    "dossier_price": 1167.6,
+    "live_price": 1117.9,
+    "price_stale": false
+  },
+  "HERITGFOOD": {
+    "ticker": "HERITGFOOD",
+    "dossier_path": "vault/research/dossiers/HERITGFOOD.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Heritage Foods Ltd",
+    "dossier_price": 0.0,
+    "live_price": 331.0,
+    "price_stale": false
+  },
+  "HINDCOPPER": {
+    "ticker": "HINDCOPPER",
+    "dossier_path": "vault/research/dossiers/HINDCOPPER.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Hindustan Copper Ltd",
+    "dossier_price": 526.0,
+    "live_price": 504.5,
+    "price_stale": false
+  },
+  "HINDUNILVR": {
+    "ticker": "HINDUNILVR",
+    "dossier_path": "vault/research/dossiers/HINDUNILVR.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Hindustan Unilever Ltd",
+    "dossier_price": 2140.0,
+    "live_price": 2193.9,
+    "price_stale": false
+  },
+  "HONAUT": {
+    "ticker": "HONAUT",
+    "dossier_path": "vault/research/dossiers/HONAUT.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Honeywell Automation India Ltd",
+    "dossier_price": 0.0,
+    "live_price": 37410.0,
+    "price_stale": false
+  },
+  "HSCL": {
+    "ticker": "HSCL",
+    "dossier_path": "vault/research/dossiers/HSCL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Himadri Speciality Chemical Ltd",
+    "dossier_price": 685.0,
+    "live_price": 676.95,
+    "price_stale": false
+  },
+  "ICRA": {
+    "ticker": "ICRA",
+    "dossier_path": "vault/research/dossiers/ICRA.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "ICRA Ltd",
+    "dossier_price": 5152.0,
+    "live_price": 5332.0,
+    "price_stale": false
+  },
+  "IEX": {
+    "ticker": "IEX",
+    "dossier_path": "vault/research/dossiers/IEX.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Indian Energy Exchange Ltd",
+    "dossier_price": 120.84,
+    "live_price": 122.79,
+    "price_stale": false
+  },
+  "IGI": {
+    "ticker": "IGI",
+    "dossier_path": "vault/research/dossiers/IGI.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "International Gemological Institute (India) Ltd",
+    "dossier_price": 373.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "IKS": {
+    "ticker": "IKS",
+    "dossier_path": "vault/research/dossiers/IKS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Inventurus Knowledge Solutions Ltd (IKS Health)",
+    "dossier_price": 1659.0,
+    "live_price": 1678.4,
+    "price_stale": false
+  },
+  "INDGN": {
+    "ticker": "INDGN",
+    "dossier_path": "vault/research/dossiers/INDGN.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Indegene Ltd",
+    "dossier_price": 515.65,
+    "live_price": 523.05,
+    "price_stale": false
+  },
+  "INDIASHLTR": {
+    "ticker": "INDIASHLTR",
+    "dossier_path": "vault/research/dossiers/INDIASHLTR.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "India Shelter Finance Corporation Ltd",
+    "dossier_price": 787.0,
+    "live_price": 786.9,
+    "price_stale": false
+  },
+  "INDIGOPNTS": {
+    "ticker": "INDIGOPNTS",
+    "dossier_path": "vault/research/dossiers/INDIGOPNTS.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Indigo Paints Ltd",
+    "dossier_price": 1005.0,
+    "live_price": 1028.65,
+    "price_stale": false
+  },
+  "INTELLECT": {
+    "ticker": "INTELLECT",
+    "dossier_path": "vault/research/dossiers/INTELLECT.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Intellect Design Arena Ltd",
+    "dossier_price": 743.0,
+    "live_price": 743.85,
+    "price_stale": false
+  },
+  "IOC": {
+    "ticker": "IOC",
+    "dossier_path": "vault/research/dossiers/IOC.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Indian Oil Corporation Ltd",
+    "dossier_price": 134.0,
+    "live_price": 144.01,
+    "price_stale": true
+  },
+  "IRCTC": {
+    "ticker": "IRCTC",
+    "dossier_path": "vault/research/dossiers/IRCTC.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Indian Railway Catering & Tourism Corporation Ltd",
+    "dossier_price": 522.9,
+    "live_price": 521.0,
+    "price_stale": false
+  },
+  "IRIS": {
+    "ticker": "IRIS",
+    "dossier_path": "vault/research/dossiers/IRIS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "IRIS Business Services Ltd (IRIS RegTech Solutions Ltd)",
+    "dossier_price": 237.0,
+    "live_price": 264.4,
+    "price_stale": true
+  },
+  "ITC": {
+    "ticker": "ITC",
+    "dossier_path": "vault/research/dossiers/ITC.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "ITC Ltd",
+    "dossier_price": 282.0,
+    "live_price": 289.55,
+    "price_stale": false
+  },
+  "JAINRESL": {
+    "ticker": "JAINRESL",
+    "dossier_path": "vault/research/dossiers/JAINRESL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Jain Resource Recycling Ltd",
+    "dossier_price": 344.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "JTLIND": {
+    "ticker": "JTLIND",
+    "dossier_path": "vault/research/dossiers/JTLIND.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "JTL Industries Ltd",
+    "dossier_price": 71.3,
+    "live_price": 79.69,
+    "price_stale": true
+  },
+  "JUBLINGREA": {
+    "ticker": "JUBLINGREA",
+    "dossier_path": "vault/research/dossiers/JUBLINGREA.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Jubilant Ingrevia Ltd",
+    "dossier_price": 638.2,
+    "live_price": 638.4,
+    "price_stale": false
+  },
+  "JYOTHYLAB": {
+    "ticker": "JYOTHYLAB",
+    "dossier_path": "vault/research/dossiers/JYOTHYLAB.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Jyothy Labs Ltd",
+    "dossier_price": 205.0,
+    "live_price": 202.09,
+    "price_stale": false
+  },
+  "KAJARIACER": {
+    "ticker": "KAJARIACER",
+    "dossier_path": "vault/research/dossiers/KAJARIACER.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Kajaria Ceramics Ltd",
+    "dossier_price": 1106.0,
+    "live_price": 1155.5,
+    "price_stale": false
+  },
+  "KFINTECH": {
+    "ticker": "KFINTECH",
+    "dossier_path": "vault/research/dossiers/KFINTECH.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "KFin Technologies Ltd",
+    "dossier_price": 852.9,
+    "live_price": 905.0,
+    "price_stale": true
+  },
+  "KIRLOSENG": {
+    "ticker": "KIRLOSENG",
+    "dossier_path": "vault/research/dossiers/KIRLOSENG.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Kirloskar Oil Engines Ltd",
+    "dossier_price": 1933.8,
+    "live_price": 1988.3,
+    "price_stale": false
+  },
+  "KRBL": {
+    "ticker": "KRBL",
+    "dossier_path": "vault/research/dossiers/KRBL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "KRBL Ltd",
+    "dossier_price": 382.0,
+    "live_price": 384.6,
+    "price_stale": false
+  },
+  "KRN": {
+    "ticker": "KRN",
+    "dossier_path": "vault/research/dossiers/KRN.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "KRN Heat Exchanger and Refrigeration Ltd",
+    "dossier_price": 1256.0,
+    "live_price": 1234.2,
+    "price_stale": false
+  },
+  "LALPATHLAB": {
+    "ticker": "LALPATHLAB",
+    "dossier_path": "vault/research/dossiers/LALPATHLAB.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Dr Lal PathLabs Ltd",
+    "dossier_price": 1781.2,
+    "live_price": 1640.8,
+    "price_stale": true
+  },
+  "LAURUSLABS": {
+    "ticker": "LAURUSLABS",
+    "dossier_path": "vault/research/dossiers/LAURUSLABS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Laurus Labs Ltd",
+    "dossier_price": 1391.0,
+    "live_price": 1398.8,
+    "price_stale": false
+  },
+  "LINDEINDIA": {
+    "ticker": "LINDEINDIA",
+    "dossier_path": "vault/research/dossiers/LINDEINDIA.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Linde India Ltd",
+    "dossier_price": 0.0,
+    "live_price": 7162.0,
+    "price_stale": false
+  },
+  "LUPIN": {
+    "ticker": "LUPIN",
+    "dossier_path": "vault/research/dossiers/LUPIN.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Lupin Ltd",
+    "dossier_price": 2273.0,
+    "live_price": 2328.3,
+    "price_stale": false
+  },
+  "MACPOWER": {
+    "ticker": "MACPOWER",
+    "dossier_path": "vault/research/dossiers/MACPOWER.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Macpower CNC Machines Ltd",
+    "dossier_price": 963.0,
+    "live_price": 1094.0,
+    "price_stale": true
+  },
+  "MAHLOG": {
+    "ticker": "MAHLOG",
+    "dossier_path": "vault/research/dossiers/MAHLOG.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Mahindra Logistics Ltd",
+    "dossier_price": 348.2,
+    "live_price": 356.1,
+    "price_stale": false
+  },
+  "MARICO": {
+    "ticker": "MARICO",
+    "dossier_path": "vault/research/dossiers/MARICO.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Marico Ltd",
+    "dossier_price": 811.0,
+    "live_price": 820.95,
+    "price_stale": false
+  },
+  "MARKSANS": {
+    "ticker": "MARKSANS",
+    "dossier_path": "vault/research/dossiers/MARKSANS.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Marksans Pharma Ltd",
+    "dossier_price": 248.0,
+    "live_price": 259.73,
+    "price_stale": false
+  },
+  "MATRIMONY": {
+    "ticker": "MATRIMONY",
+    "dossier_path": "vault/research/dossiers/MATRIMONY.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Matrimony.com Ltd",
+    "dossier_price": 389.9,
+    "live_price": 389.5,
+    "price_stale": false
+  },
+  "MRF": {
+    "ticker": "MRF",
+    "dossier_path": "vault/research/dossiers/MRF.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "MRF Ltd",
+    "dossier_price": 128645.0,
+    "live_price": 129420.0,
+    "price_stale": false
+  },
+  "MSTC": {
+    "ticker": "MSTC",
+    "dossier_path": "vault/research/dossiers/MSTC.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "MSTC Limited",
+    "dossier_price": 555.75,
+    "live_price": null,
+    "price_stale": false
+  },
+  "MTARTECH": {
+    "ticker": "MTARTECH",
+    "dossier_path": "vault/research/dossiers/MTARTECH.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "MTAR Technologies Ltd",
+    "dossier_price": 6306.0,
+    "live_price": 8442.5,
+    "price_stale": true
+  },
+  "NAUKRI": {
+    "ticker": "NAUKRI",
+    "dossier_path": "vault/research/dossiers/NAUKRI.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "NAUKRI",
+    "dossier_price": 0.0,
+    "live_price": 978.15,
+    "price_stale": false
+  },
+  "NAVINFLUOR": {
+    "ticker": "NAVINFLUOR",
+    "dossier_path": "vault/research/dossiers/NAVINFLUOR.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Navin Fluorine International Ltd",
+    "dossier_price": 7303.0,
+    "live_price": 7407.0,
+    "price_stale": false
+  },
+  "NEOGEN": {
+    "ticker": "NEOGEN",
+    "dossier_path": "vault/research/dossiers/NEOGEN.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Neogen Chemicals Ltd",
+    "dossier_price": 1883.0,
+    "live_price": 1930.9,
+    "price_stale": false
+  },
+  "NESTLEIND": {
+    "ticker": "NESTLEIND",
+    "dossier_path": "vault/research/dossiers/NESTLEIND.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Nestle India Ltd",
+    "dossier_price": 1422.0,
+    "live_price": 1406.0,
+    "price_stale": false
+  },
+  "NEULANDLAB": {
+    "ticker": "NEULANDLAB",
+    "dossier_path": "vault/research/dossiers/NEULANDLAB.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Neuland Laboratories Ltd",
+    "dossier_price": 17198.0,
+    "live_price": 17260.0,
+    "price_stale": false
+  },
+  "NEWGEN": {
+    "ticker": "NEWGEN",
+    "dossier_path": "vault/research/dossiers/NEWGEN.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Newgen Software Technologies Ltd",
+    "dossier_price": 470.5,
+    "live_price": 473.85,
+    "price_stale": false
+  },
+  "NORTHARC": {
+    "ticker": "NORTHARC",
+    "dossier_path": "vault/research/dossiers/NORTHARC.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Northern Arc Capital Ltd",
+    "dossier_price": 296.45,
+    "live_price": 296.95,
+    "price_stale": false
+  },
+  "NRBBEARING": {
+    "ticker": "NRBBEARING",
+    "dossier_path": "vault/research/dossiers/NRBBEARING.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "NRB Bearings Ltd",
+    "dossier_price": 440.0,
+    "live_price": 422.6,
+    "price_stale": false
+  },
+  "ONESOURCE": {
+    "ticker": "ONESOURCE",
+    "dossier_path": "vault/research/dossiers/ONESOURCE.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "OneSource Specialty Pharma Ltd",
+    "dossier_price": 1623.4,
+    "live_price": 1628.8,
+    "price_stale": false
+  },
+  "PAGEIND": {
+    "ticker": "PAGEIND",
+    "dossier_path": "vault/research/dossiers/PAGEIND.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Page Industries Ltd",
+    "dossier_price": 37740.0,
+    "live_price": 40145.0,
+    "price_stale": true
+  },
+  "PARAS": {
+    "ticker": "PARAS",
+    "dossier_path": "vault/research/dossiers/PARAS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Paras Defence and Space Technologies",
+    "dossier_price": 976.0,
+    "live_price": 1395.5,
+    "price_stale": true
+  },
+  "PGIL": {
+    "ticker": "PGIL",
+    "dossier_path": "vault/research/dossiers/PGIL.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Pearl Global Industries Ltd",
+    "dossier_price": 1620.0,
+    "live_price": 1803.1,
+    "price_stale": true
+  },
+  "PIDILITIND": {
+    "ticker": "PIDILITIND",
+    "dossier_path": "vault/research/dossiers/PIDILITIND.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Pidilite Industries Ltd",
+    "dossier_price": 1499.0,
+    "live_price": 1587.8,
+    "price_stale": true
+  },
+  "POCL": {
+    "ticker": "POCL",
+    "dossier_path": "vault/research/dossiers/POCL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Pondy Oxides & Chemicals Ltd",
+    "dossier_price": 1183.0,
+    "live_price": 1352.4,
+    "price_stale": true
+  },
+  "PRAJIND": {
+    "ticker": "PRAJIND",
+    "dossier_path": "vault/research/dossiers/PRAJIND.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Praj Industries Ltd",
+    "dossier_price": 355.0,
+    "live_price": 339.5,
+    "price_stale": false
+  },
+  "PRIVISCL": {
+    "ticker": "PRIVISCL",
+    "dossier_path": "vault/research/dossiers/PRIVISCL.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Privi Speciality Chemicals Ltd",
+    "dossier_price": 3469.0,
+    "live_price": 3448.1,
+    "price_stale": false
+  },
+  "PTC": {
+    "ticker": "PTC",
+    "dossier_path": "vault/research/dossiers/PTC.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "PTC India Ltd",
+    "dossier_price": 184.0,
+    "live_price": 187.85,
+    "price_stale": false
+  },
+  "QPOWER": {
+    "ticker": "QPOWER",
+    "dossier_path": "vault/research/dossiers/QPOWER.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Quality Power Electrical Equipments Ltd",
+    "dossier_price": 1072.0,
+    "live_price": 1315.0,
+    "price_stale": true
+  },
+  "RADIANTCMS": {
+    "ticker": "RADIANTCMS",
+    "dossier_path": "vault/research/dossiers/RADIANTCMS.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Radiant Cash Management Services Ltd",
+    "dossier_price": 38.2,
+    "live_price": 40.0,
+    "price_stale": false
+  },
+  "RAILTEL": {
+    "ticker": "RAILTEL",
+    "dossier_path": "vault/research/dossiers/RAILTEL.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "RailTel Corporation of India Ltd",
+    "dossier_price": 322.1,
+    "live_price": 320.85,
+    "price_stale": false
+  },
+  "RAIN": {
+    "ticker": "RAIN",
+    "dossier_path": "vault/research/dossiers/RAIN.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Rain Industries Ltd",
+    "dossier_price": 195.0,
+    "live_price": 190.2,
+    "price_stale": false
+  },
+  "RATNAMANI": {
+    "ticker": "RATNAMANI",
+    "dossier_path": "vault/research/dossiers/RATNAMANI.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Ratnamani Metals & Tubes Ltd",
+    "dossier_price": 2462.0,
+    "live_price": 2617.7,
+    "price_stale": true
+  },
+  "RELAXO": {
+    "ticker": "RELAXO",
+    "dossier_path": "vault/research/dossiers/RELAXO.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Relaxo Footwears Ltd",
+    "dossier_price": 342.65,
+    "live_price": 356.95,
+    "price_stale": false
+  },
+  "REPCOHOME": {
+    "ticker": "REPCOHOME",
+    "dossier_path": "vault/research/dossiers/REPCOHOME.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Repco Home Finance Ltd",
+    "dossier_price": 388.0,
+    "live_price": 393.05,
+    "price_stale": false
+  },
+  "RITES": {
+    "ticker": "RITES",
+    "dossier_path": "vault/research/dossiers/RITES.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "RITES Ltd (Rail India Technical and Economic Service)",
+    "dossier_price": 201.0,
+    "live_price": 211.94,
+    "price_stale": true
+  },
+  "ROLEXRINGS": {
+    "ticker": "ROLEXRINGS",
+    "dossier_path": "vault/research/dossiers/ROLEXRINGS.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Rolex Rings Ltd",
+    "dossier_price": 136.78,
+    "live_price": 142.74,
+    "price_stale": false
+  },
+  "RPGLIFE": {
+    "ticker": "RPGLIFE",
+    "dossier_path": "vault/research/dossiers/RPGLIFE.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "RPG Life Sciences Ltd",
+    "dossier_price": 2297.7,
+    "live_price": 2276.7,
+    "price_stale": false
+  },
+  "RVNL": {
+    "ticker": "RVNL",
+    "dossier_path": "vault/research/dossiers/RVNL.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Rail Vikas Nigam Ltd",
+    "dossier_price": 244.94,
+    "live_price": 244.17,
+    "price_stale": false
+  },
+  "SAGILITY": {
+    "ticker": "SAGILITY",
+    "dossier_path": "vault/research/dossiers/SAGILITY.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Sagility India Ltd",
+    "dossier_price": 40.0,
+    "live_price": 39.38,
+    "price_stale": false
+  },
+  "SAILIFE": {
+    "ticker": "SAILIFE",
+    "dossier_path": "vault/research/dossiers/SAILIFE.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Sai Life Sciences Ltd",
+    "dossier_price": 1218.0,
+    "live_price": 1228.2,
+    "price_stale": false
+  },
+  "SAMMAANCAP": {
+    "ticker": "SAMMAANCAP",
+    "dossier_path": "vault/research/dossiers/SAMMAANCAP.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Sammaan Capital Ltd (formerly Indiabulls Housing Finance)",
+    "dossier_price": 174.42,
+    "live_price": 176.37,
+    "price_stale": false
+  },
+  "SANSERA": {
+    "ticker": "SANSERA",
+    "dossier_path": "vault/research/dossiers/SANSERA.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Sansera Engineering Limited",
+    "dossier_price": 2914.0,
+    "live_price": 2939.6,
+    "price_stale": false
+  },
+  "SCHNEIDER": {
+    "ticker": "SCHNEIDER",
+    "dossier_path": "vault/research/dossiers/SCHNEIDER.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Schneider Electric Infrastructure Ltd",
+    "dossier_price": 1089.0,
+    "live_price": 1312.7,
+    "price_stale": true
+  },
+  "SENORES": {
+    "ticker": "SENORES",
+    "dossier_path": "vault/research/dossiers/SENORES.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Senores Pharmaceuticals Ltd",
+    "dossier_price": 1283.2,
+    "live_price": 1326.5,
+    "price_stale": false
+  },
+  "SHAILY": {
+    "ticker": "SHAILY",
+    "dossier_path": "vault/research/dossiers/SHAILY.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Shaily Engineering Plastics Ltd",
+    "dossier_price": 2948.0,
+    "live_price": 2775.2,
+    "price_stale": true
+  },
+  "SHARDA": {
+    "ticker": "SHARDA",
+    "dossier_path": "vault/research/dossiers/SHARDA.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Sharda Cropchem Limited",
+    "dossier_price": 893.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "SHILCHAR": {
+    "ticker": "SHILCHAR",
+    "dossier_path": "vault/research/dossiers/SHILCHAR.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Shilchar Technologies Ltd",
+    "dossier_price": 3850.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "SKFINDIA": {
+    "ticker": "SKFINDIA",
+    "dossier_path": "vault/research/dossiers/SKFINDIA.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "SKF India Ltd",
+    "dossier_price": 1638.8,
+    "live_price": 1643.4,
+    "price_stale": false
+  },
+  "SOLARINDS": {
+    "ticker": "SOLARINDS",
+    "dossier_path": "vault/research/dossiers/SOLARINDS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Solar Industries India Ltd",
+    "dossier_price": 17141.0,
+    "live_price": 18134.0,
+    "price_stale": true
+  },
+  "SONACOMS": {
+    "ticker": "SONACOMS",
+    "dossier_path": "vault/research/dossiers/SONACOMS.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Sona BLW Precision Forgings Ltd (Sona Comstar)",
+    "dossier_price": 596.35,
+    "live_price": 609.1,
+    "price_stale": false
+  },
+  "SRF": {
+    "ticker": "SRF",
+    "dossier_path": "vault/research/dossiers/SRF.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "SRF Ltd",
+    "dossier_price": 2744.0,
+    "live_price": 2702.0,
+    "price_stale": false
+  },
+  "STARHEALTH": {
+    "ticker": "STARHEALTH",
+    "dossier_path": "vault/research/dossiers/STARHEALTH.md",
+    "brain_model": "insurance",
+    "val_method": "PE embedded value",
+    "company": "Star Health & Allied Insurance Company Ltd",
+    "dossier_price": 0.0,
+    "live_price": 583.85,
+    "price_stale": false
+  },
+  "STLTECH": {
+    "ticker": "STLTECH",
+    "dossier_path": "vault/research/dossiers/STLTECH.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Sterlite Technologies Ltd",
+    "dossier_price": 665.0,
+    "live_price": 659.7,
+    "price_stale": false
+  },
+  "STYRENIX": {
+    "ticker": "STYRENIX",
+    "dossier_path": "vault/research/dossiers/STYRENIX.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Styrenix Performance Materials Ltd",
+    "dossier_price": 2236.0,
+    "live_price": 2273.5,
+    "price_stale": false
+  },
+  "SUNDARMFIN": {
+    "ticker": "SUNDARMFIN",
+    "dossier_path": "vault/research/dossiers/SUNDARMFIN.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Sundaram Finance Limited",
+    "dossier_price": 4466.9,
+    "live_price": 4444.3,
+    "price_stale": false
+  },
+  "SUPREMEIND": {
+    "ticker": "SUPREMEIND",
+    "dossier_path": "vault/research/dossiers/SUPREMEIND.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Supreme Industries Ltd",
+    "dossier_price": 0.0,
+    "live_price": 3499.6,
+    "price_stale": false
+  },
+  "SWIGGY": {
+    "ticker": "SWIGGY",
+    "dossier_path": "vault/research/dossiers/SWIGGY.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Swiggy Ltd (portfolio mapped as Billionbrains Garage Ventures Ltd \u2014 NSE ticker SWIGGY)",
+    "dossier_price": 255.2,
+    "live_price": 253.6,
+    "price_stale": false
+  },
+  "SYNGENE": {
+    "ticker": "SYNGENE",
+    "dossier_path": "vault/research/dossiers/SYNGENE.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Syngene International Ltd",
+    "dossier_price": 458.55,
+    "live_price": 440.0,
+    "price_stale": false
+  },
+  "TARIL": {
+    "ticker": "TARIL",
+    "dossier_path": "vault/research/dossiers/TARIL.md",
+    "brain_model": "utility-psu",
+    "val_method": "DCF",
+    "company": "Transformers & Rectifiers (India) Ltd",
+    "dossier_price": 321.0,
+    "live_price": 336.0,
+    "price_stale": false
+  },
+  "TARSONS": {
+    "ticker": "TARSONS",
+    "dossier_path": "vault/research/dossiers/TARSONS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Tarsons Products Ltd",
+    "dossier_price": 205.35,
+    "live_price": 261.75,
+    "price_stale": true
+  },
+  "TATACONSUM": {
+    "ticker": "TATACONSUM",
+    "dossier_path": "vault/research/dossiers/TATACONSUM.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Tata Consumer Products Ltd",
+    "dossier_price": 1130.9,
+    "live_price": 1117.6,
+    "price_stale": false
+  },
+  "TATAELXSI": {
+    "ticker": "TATAELXSI",
+    "dossier_path": "vault/research/dossiers/TATAELXSI.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Tata Elxsi Ltd",
+    "dossier_price": 4068.0,
+    "live_price": 3990.0,
+    "price_stale": false
+  },
+  "TATATECH": {
+    "ticker": "TATATECH",
+    "dossier_path": "vault/research/dossiers/TATATECH.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Tata Technologies Ltd",
+    "dossier_price": 766.55,
+    "live_price": 748.35,
+    "price_stale": false
+  },
+  "TDPOWERSYS": {
+    "ticker": "TDPOWERSYS",
+    "dossier_path": "vault/research/dossiers/TDPOWERSYS.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "TD Power Systems Ltd",
+    "dossier_price": 1170.0,
+    "live_price": 1277.1,
+    "price_stale": true
+  },
+  "TINNA": {
+    "ticker": "TINNA",
+    "dossier_path": "vault/research/dossiers/TINNA.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Tinna Rubber and Infrastructure Ltd",
+    "dossier_price": 868.0,
+    "live_price": null,
+    "price_stale": false
+  },
+  "TITAN": {
+    "ticker": "TITAN",
+    "dossier_path": "vault/research/dossiers/TITAN.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Titan Company Ltd",
+    "dossier_price": 4025.0,
+    "live_price": 4418.6,
+    "price_stale": true
+  },
+  "TRITURBINE": {
+    "ticker": "TRITURBINE",
+    "dossier_path": "vault/research/dossiers/TRITURBINE.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Triveni Turbine Ltd",
+    "dossier_price": null,
+    "live_price": 672.0,
+    "price_stale": false
+  },
+  "TTKPRESTIG": {
+    "ticker": "TTKPRESTIG",
+    "dossier_path": "vault/research/dossiers/TTKPRESTIG.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "TTK Prestige Ltd",
+    "dossier_price": 545.0,
+    "live_price": 536.6,
+    "price_stale": false
+  },
+  "TVSSCS": {
+    "ticker": "TVSSCS",
+    "dossier_path": "vault/research/dossiers/TVSSCS.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "TVS Supply Chain Solutions Ltd",
+    "dossier_price": 120.24,
+    "live_price": 136.09,
+    "price_stale": true
+  },
+  "UJJIVANSFB": {
+    "ticker": "UJJIVANSFB",
+    "dossier_path": "vault/research/dossiers/UJJIVANSFB.md",
+    "brain_model": "bank",
+    "val_method": "justified-P/B",
+    "company": "Ujjivan Small Finance Bank Ltd",
+    "dossier_price": 53.6,
+    "live_price": 57.98,
+    "price_stale": true
+  },
+  "UNIECOM": {
+    "ticker": "UNIECOM",
+    "dossier_path": "vault/research/dossiers/UNICOMMERCE.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Unicommerce eSolutions Ltd",
+    "dossier_price": 90.17,
+    "live_price": 89.1,
+    "price_stale": false
+  },
+  "UNIMECH": {
+    "ticker": "UNIMECH",
+    "dossier_path": "vault/research/dossiers/UNIMECH.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Unimech Aerospace & Manufacturing Ltd",
+    "dossier_price": 1146.85,
+    "live_price": 1195.5,
+    "price_stale": false
+  },
+  "UNIPARTS": {
+    "ticker": "UNIPARTS",
+    "dossier_path": "vault/research/dossiers/UNIPARTS.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Uniparts India Ltd",
+    "dossier_price": 663.65,
+    "live_price": 681.3,
+    "price_stale": false
+  },
+  "V2RETAIL": {
+    "ticker": "V2RETAIL",
+    "dossier_path": "vault/research/dossiers/V2RETAIL.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "V2 Retail Ltd",
+    "dossier_price": 231.66,
+    "live_price": 236.95,
+    "price_stale": false
+  },
+  "VGUARD": {
+    "ticker": "VGUARD",
+    "dossier_path": "vault/research/dossiers/VGUARD.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "V-Guard Industries Ltd",
+    "dossier_price": 306.0,
+    "live_price": 313.3,
+    "price_stale": false
+  },
+  "VIJAYA": {
+    "ticker": "VIJAYA",
+    "dossier_path": "vault/research/dossiers/VIJAYA.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Vijaya Diagnostic Centre Ltd",
+    "dossier_price": 1320.0,
+    "live_price": 1333.9,
+    "price_stale": false
+  },
+  "VOLTAMP": {
+    "ticker": "VOLTAMP",
+    "dossier_path": "vault/research/dossiers/VOLTAMP.md",
+    "brain_model": "capital-goods",
+    "val_method": "DCF",
+    "company": "Voltamp Transformers Ltd",
+    "dossier_price": 9532.0,
+    "live_price": 10175.0,
+    "price_stale": true
+  },
+  "WAAREERTL": {
+    "ticker": "WAAREERTL",
+    "dossier_path": "vault/research/dossiers/WAAREERTL.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "Waaree Renewable Technologies Ltd",
+    "dossier_price": 970.0,
+    "live_price": 987.3,
+    "price_stale": false
+  },
+  "WABAG": {
+    "ticker": "WABAG",
+    "dossier_path": "vault/research/dossiers/WABAG.md",
+    "brain_model": "general",
+    "val_method": "DCF",
+    "company": "VA Tech Wabag Ltd",
+    "dossier_price": 1600.0,
+    "live_price": 1890.1,
+    "price_stale": true
+  },
+  "WAKEFIT": {
+    "ticker": "WAKEFIT",
+    "dossier_path": "vault/research/dossiers/WAKEFIT.md",
+    "brain_model": "consumer-brand",
+    "val_method": "DCF",
+    "company": "Wakefit Innovations Limited",
+    "dossier_price": 116.0,
+    "live_price": 130.34,
+    "price_stale": true
+  },
+  "WENDT": {
+    "ticker": "WENDT",
+    "dossier_path": "vault/research/dossiers/WENDT.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Wendt (India) Ltd",
+    "dossier_price": 6783.0,
+    "live_price": 8041.0,
+    "price_stale": true
+  },
+  "ZOMATO": {
+    "ticker": "ZOMATO",
+    "dossier_path": "vault/research/dossiers/ZOMATO.md",
+    "brain_model": "platform",
+    "val_method": "reverse-DCF",
+    "company": "Eternal Ltd (formerly Zomato)",
+    "dossier_price": 259.0,
+    "live_price": 258.0,
+    "price_stale": false
+  },
+  "ZYDUSLIFE": {
+    "ticker": "ZYDUSLIFE",
+    "dossier_path": "vault/research/dossiers/ZYDUSLIFE.md",
+    "brain_model": "commodity-cyclical",
+    "val_method": "mid-cycle-EPS",
+    "company": "Zydus Lifesciences Ltd",
+    "dossier_price": 1083.0,
+    "live_price": 1074.9,
+    "price_stale": false
+  }
+}

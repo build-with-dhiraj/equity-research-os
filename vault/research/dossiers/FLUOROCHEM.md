@@ -3,35 +3,44 @@ note_type: dossier
 ticker: FLUOROCHEM
 company: "Gujarat Fluorochemicals Limited"
 sector: "Fluoropolymers / fluorochemicals + battery-chemicals & new-energy materials (specialty chemicals, cyclical)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1750.0
-current_price: 3671.7
-margin_of_safety_pct: -109.8
+iv_low: 1312
+iv_base: 1750
+iv_high: 2450
+intrinsic_value_estimate: 1750
+buy_below: 1050
+sell_target: 2450
+current_price: 3884.0
+margin_of_safety_pct: -121.9
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
+- "Chinese fluoropolymer/electrolyte overcapacity compresses the very high-value FKM/PVDF/LiPF6 spreads GFL is building 4-7x capacity into — commodity overcapacity is the canonical way a fluorochemical 'moat' gets competed away (Munger: "technology benefits the customer, not the owner)."
 cites_principles:
-  - "[[avoid-commoditized-businesses]]"
   - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[demand-margin-of-safety-in-price]]"
   - "[[avoid-easy-lending-bubbles]]"
-  - "[[avoid-businesses-with-inherent-conflicts-and-immorality]]"
-kill_criteria:
-  - "The EV/battery-chemicals runway (LiPF6, PVDF, NGAAM graphite anode) never matures into high-ROCE revenue — if consolidated ROCE stays sub-cost-of-capital (~9-10% vs ~12% hurdle) for another 2-3 years while FCF stays negative, the entire 'new-energy growth' thesis that justifies the ~70x multiple is falsified."
-  - "Owner earnings stay negative — FY24, FY25 and FY26 all printed negative free cash flow on ₹880-1,250 Cr/yr capex; a fourth/fifth straight year of FCF burn confirms this is a capital-consuming, not capital-compounding, business at the current phase."
-  - "Fluoropolymer/refrigerant pricing reverts toward the FY24 trough rather than re-rating — FY23's ₹1,329 Cr PAT (27% ROCE) was a refrigerant/PTFE super-cycle peak that has NOT repeated; if realisations and FKM/PVDF spreads stay soft, normalized earnings sit far below what the multiple assumes."
-  - "Chinese fluoropolymer/electrolyte overcapacity compresses the very high-value FKM/PVDF/LiPF6 spreads GFL is building 4-7x capacity into — commodity overcapacity is the canonical way a fluorochemical 'moat' gets competed away (Munger: technology benefits the customer, not the owner)."
-  - "Heroic price never gives a margin of safety — even the bull-case intrinsic value (₹2,450) sits ~33% BELOW today's ₹3,672, so the thesis can be 100% right on the business and still lose money from this entry."
-created: 2026-06-16
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Gujarat Fluorochemicals Limited (FLUOROCHEM)
@@ -46,7 +55,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Gujarat Fluorochemicals (GFL) is India's most vertically-integrated fluoropolymer / fluorochemical producer, now pivoting hard into high-value fluoropolymers (FKM, PVDF, PFA) and EV/battery-chemicals (LiPF6 electrolyte salt, fluoro-specialty, and a Natural Graphite Anode Active Material plant). The bull case — pitched by the new-energy growth narrative — is that today's depressed ~9% ROCE and negative free cash flow are the price of admission for a long, high-return reinvestment runway as the EV/fluoropolymer capacity ramps. The vault CIO (Munger/Buffett) and the numbers push back hard: this is a **cyclical chemical commodity-plus business** whose FY23 peak (27% ROCE, ₹1,329 Cr PAT) was a refrigerant/PTFE super-cycle that has **not** repeated, whose returns have since normalized **below the cost of capital**, that has burned free cash three straight years, and that the market prices at **~70x trailing / ~56x mid-cycle earnings** — leaving no margin of safety and a deeply negative base-case IRR. A quality-runway *story* priced for perfection, not a demonstrated high-quality compounder.
+Gujarat Fluorochemicals (GFL) is India's most vertically-integrated fluoropolymer / fluorochemical producer, now pivoting hard into high-value fluoropolymers (FKM, PVDF, PFA) and EV/battery-chemicals
+
 
 ## What the business actually does (in plain terms)
 

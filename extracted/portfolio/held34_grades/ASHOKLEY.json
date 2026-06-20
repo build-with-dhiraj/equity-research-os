@@ -1,0 +1,46 @@
+{
+  "ticker": "ASHOKLEY",
+  "company": "Ashok Leyland Ltd",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 1,
+  "verdict": "AVOID",
+  "iv_low": 81,
+  "iv_base": 109,
+  "iv_high": 147,
+  "margin_of_safety_pct": -43.5,
+  "required_mos_pct": 55,
+  "buy_below": 49,
+  "sell_target": 147,
+  "current_price": 156.38,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[industry-context-matters]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[circle-of-competence]]",
+    "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]",
+    "[[complexity-increases-risk-of-error-and-fraud]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]"
+  ],
+  "one_line_thesis": "Ashok Leyland Ltd \u2014 held position under v2 review: AVOID at conv 1/5; live ~\u20b9156, base IV ~\u20b9109, MoS -43.5% vs required 55%. Returns ~7.9% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "fail",
+    "filter_3_owner_earnings": "fail",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": 7.94,
+    "roe_pct": 21.64,
+    "fcf_positive_years": 0,
+    "pe": 26.460238,
+    "sector": "Industrials"
+  }
+}

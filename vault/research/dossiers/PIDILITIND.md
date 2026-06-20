@@ -3,44 +3,46 @@ note_type: dossier
 ticker: PIDILITIND
 company: "Pidilite Industries Ltd"
 sector: "Consumer franchises — adhesives, sealants, construction chemicals (near-monopoly)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 738
+iv_base: 1210
+iv_high: 1614
+intrinsic_value_estimate: 1210
 intrinsic_value_low: 738
-intrinsic_value_base: 1104
 intrinsic_value_high: 1614
-current_price: 1499
-margin_of_safety_pct: -50.8
 buy_below: 828
-cites_principles:
-  - "[[invest-in-businesses-with-durable-moats]]"
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[own-high-quality-businesses-with-pricing-power]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[adaptability-is-key-to-business-survival]]"
-  - "[[wonderful-business-at-fair-price]]"
-  - "[[price-paid-determines-return]]"
-  - "[[price-matters-even-for-wonderful-businesses]]"
-  - "[[quality-vs-price-overpaying-risk]]"
-  - "[[price-paid-does-not-increase-earnings]]"
-  - "[[intrinsic-value-discount-to-value]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-kill_criteria:
-  - "Fevicol brand loses category leadership in carpenter/contractor mind — the brand IS the moat; a credibly superior alternative gaining traction in the influencer (carpenter) channel would signal moat erosion before market-share data shows it."
-  - "Sika India or Birla Opus achieves sustainable 20%+ market share in Dr. Fixit waterproofing / construction chemicals — this is the highest-margin, highest-growth segment; structural share-loss here alters the growth thesis."
-  - "Gross margin structural compression below 45% on a sustained basis — input costs (VAM, crude derivatives) are the P&L lever; margin recovery historically reliable but EV threat or commodity super-cycle could change this."
-  - "Management shift away from builder/carpenter ecosystem investment toward unrelated diversification — Pidilite's capital allocation discipline has historically been tight; any empire-building is a sell signal."
-  - "Revenue growth decelerates structurally below 10% for 3+ consecutive years — if construction cycle revival does not materialise and rural penetration plateaus, the growth premium embedded in 62x P/E collapses."
+sell_target: 1614
+current_price: 1587.8
+margin_of_safety_pct: -50.8
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-12
+intrinsic_value_base: 1104
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
 ---
 
 # Pidilite Industries Ltd (PIDILITIND)
@@ -55,7 +57,8 @@ created: 2026-06-12
 
 ## One-line thesis
 
-Pidilite is India's Fevicol — a near-monopoly brand in consumer adhesives with genuinely impregnable habits embedded in the carpenter/contractor ecosystem, clean FCF, disciplined owner-managers, and a long runway. At Rs 828 or below it earns a COMPOUND. At Rs 1499 it is priced for 46% annualised FCF growth forever — not a price a margin-of-safety investor can pay.
+Pidilite is India's Fevicol — a near-monopoly brand in consumer adhesives with genuinely impregnable habits embedded in the carpenter/contractor ecosystem, clean FCF, disciplined owner-managers, and a
+
 
 ## What the business actually does (in plain terms)
 

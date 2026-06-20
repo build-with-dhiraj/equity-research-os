@@ -3,39 +3,43 @@ note_type: dossier
 ticker: SUNDARMFIN
 company: "Sundaram Finance Limited"
 sector: "NBFC — diversified retail financier (vehicle/commercial-vehicle finance core)"
-status: watch
+brain_model: bank
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 3515.0
-current_price: 4466.9
+iv_low: 2636
+iv_base: 3515
+iv_high: 4745
+intrinsic_value_estimate: 3515
+buy_below: 2636
+sell_target: 4745
+current_price: 4444.3
 margin_of_safety_pct: -27.1
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
+created: 2026-06-16
 cites_principles:
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[culture-controls-risk]]"
-  - "[[align-incentives-with-downside-risk]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
+  - "[[culture-controls-risk]]"
   - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
   - "[[understand-statistics-behind-ratings]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[yield-curve-shape-signals-economic-cycle]]"
-kill_criteria:
-  - "Credit-discipline rupture — a sustained rise in GNPA / credit cost showing the conservative-underwriting culture has been abandoned for growth. The whole thesis is 'they underwrite better than peers'; if the loss numbers say otherwise, the moat is gone."
-  - "Cost-of-funds advantage erodes — if Sundaram loses its low-cost-funding / high-credit-rating edge (rating downgrade, deposit-franchise weakness), spread compresses and the ROE base case fails."
-  - "Leverage creep — D/E pushed materially above the ~4x book to chase growth, raising systemic fragility ([[leverage-increases-risk-and-expected-returns]]); a lender's leverage is the business but also the kill switch."
-  - "Permanent ROE re-rating below ~12-13% (its cost of equity) — sustained, not one cyclical year — which would cap conviction at 2 and break the compounding case."
-created: 2026-06-16
+  - "[[greater-due-diligence-required-for-financials]]"
 ---
 
 # Sundaram Finance Limited (SUNDARMFIN)
@@ -50,7 +54,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Sundaram Finance is one of India's most conservatively-run NBFCs — a four-decade vehicle/commercial-vehicle financier with a banker's underwriting culture, low cost of funds, and a clean group pedigree — but at ~24× trailing earnings and ~3.3× book on a ~14.7% ROE the market is already paying a full quality premium, so even after a 21% drawdown there is no margin of safety and the conservative long-run IRR does not clearly beat the index. A high-quality compounder I want to own — at a meaningfully lower price.
+Sundaram Finance is one of India's most conservatively-run NBFCs — a four-decade vehicle/commercial-vehicle financier with a banker's underwriting culture, low cost of funds, and a clean group pedigre
+
 
 ## What the business actually does (in plain terms)
 

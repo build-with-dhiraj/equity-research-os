@@ -1,0 +1,35 @@
+{
+  "director": "capital-allocation",
+  "display": "Desk — capital-allocation",
+  "layer": "desk",
+  "ticker": "MARICO",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/desk/capital-allocation/atomic/holding-cash-is-a-deliberate-allocation-choice.md",
+  "claim_excerpt": "Holding Cash is a Deliberate Allocation Choice",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/desk/capital-allocation/atomic/holding-cash-is-a-deliberate-allocation-choice.md",
+      "claim": "Holding Cash is a Deliberate Allocation Choice",
+      "slug": "holding-cash-is-a-deliberate-allocation-choice"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/desk/capital-allocation/atomic/capital-light-vs-capital-heavy-allocation-is-not-a-style-score.md",
+      "claim": "Capital Light vs Capital Heavy Allocation is Not a Style Score",
+      "slug": "capital-light-vs-capital-heavy-allocation-is-not-a-style-score"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/desk/capital-allocation/atomic/reinvestment-runway-as-the-sixth-allocation-axis.md",
+      "claim": "Reinvestment Runway as the Sixth Allocation Axis",
+      "slug": "reinvestment-runway-as-the-sixth-allocation-axis"
+    }
+  ],
+  "runoff_options": null
+}

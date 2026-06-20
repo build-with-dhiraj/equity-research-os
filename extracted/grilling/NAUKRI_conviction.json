@@ -1,5 +1,5 @@
 {
-  "company": "Info Edge (India)",
+  "company": "NAUKRI",
   "model": "platform",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of a platform / network-effects business durable — network effects, switching costs, winner-take-most economics?",
@@ -35,7 +36,7 @@
         "owner-earnings",
         "management"
       ],
-      "rrf_score": 0.04867,
+      "rrf_score": 0.04893,
       "retrieved_by": [
         0,
         1,
@@ -61,51 +62,10 @@
         "circle",
         "margin-of-safety"
       ],
-      "rrf_score": 0.0484,
+      "rrf_score": 0.04892,
       "retrieved_by": [
         0,
         1,
-        2
-      ]
-    },
-    {
-      "claim": "Synthesize the whole worldview: how do circle of competence, mental models, inversion, psychology of misjudgment, moats, quality-vs-price, intrinsic value, owner earnings, capital allocation, margin of safety, temperament, patience, opportunity cost, and compounding all interconnect into one philosophy of rational lifelong wealth-building?",
-      "path": "vault/_synthesis/whole-worldview-rational-lifelong-wealth-building-r3.md",
-      "slug": "whole-worldview-rational-lifelong-wealth-building-r3",
-      "citation": "[[whole-worldview-rational-lifelong-wealth-building-r3]]",
-      "mentor": "synthesis",
-      "note_type": "synthesis",
-      "source_note": null,
-      "applies_to_model": [],
-      "applies_to_filter": [],
-      "rrf_score": 0.03125,
-      "retrieved_by": [
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Superior investment results come from purchasing businesses with good underlying economics, run by honest and able people, at sensible prices.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr.md",
-      "slug": "invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr",
-      "citation": "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1994]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "owner-earnings",
-        "management",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.03062,
-      "retrieved_by": [
-        0,
         2
       ]
     },
@@ -146,7 +106,32 @@
         "moat",
         "owner-earnings"
       ],
-      "rrf_score": 0.02947,
+      "rrf_score": 0.03009,
+      "retrieved_by": [
+        0,
+        2
+      ]
+    },
+    {
+      "claim": "Superior investment results come from purchasing businesses with good underlying economics, run by honest and able people, at sensible prices.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr.md",
+      "slug": "invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr",
+      "citation": "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1994]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "owner-earnings",
+        "management",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02991,
       "retrieved_by": [
         0,
         2
@@ -168,7 +153,7 @@
         "management",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02927,
+      "rrf_score": 0.02908,
       "retrieved_by": [
         1,
         2
@@ -190,10 +175,34 @@
         "owner-earnings",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02844,
+      "rrf_score": 0.02854,
       "retrieved_by": [
         0,
         2
+      ]
+    },
+    {
+      "claim": "Businesses must modify their models in response to changing industry dynamics to maintain profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/adapt-business-models-to-market-changes.md",
+      "slug": "adapt-business-models-to-market-changes",
+      "citation": "[[adapt-business-models-to-market-changes]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-i-want-20-minimum-wage-may-5-2012]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "owner-earnings",
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02764,
+      "retrieved_by": [
+        0,
+        1
       ]
     }
   ]

@@ -1,0 +1,32 @@
+{
+  "ticker": "EDELWEISS",
+  "company": "Edelweiss Financial Services Ltd",
+  "brain_model": "bank",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 79,
+  "iv_base": 105,
+  "iv_high": 135,
+  "margin_of_safety_pct": -4.5,
+  "required_mos_pct": 40,
+  "buy_below": 78,
+  "sell_target": 135,
+  "current_price": 123.62,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[skin-in-the-game-mortgage-lending]]",
+    "[[prioritize-corporate-culture-and-morality]]",
+    "[[discipline-in-lending-creates-extraordinary-returns]]",
+    "[[skin-in-the-game-in-lending]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[limit-leverage-and-complexity-in-banking]]",
+    "[[culture-controls-risk]]",
+    "[[avoid-fads-and-bad-loans-in-banking]]",
+    "[[understand-statistics-behind-ratings]]",
+    "[[greater-due-diligence-required-for-financials]]"
+  ],
+  "one_line_thesis": "Edelweiss is a sum-of-the-parts holdco-discount unlock: a diversified financial group (ARC, alternatives asset management, NBFC credit, insurance) whose pieces are worth more separated than the consol",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

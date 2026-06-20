@@ -1,0 +1,32 @@
+{
+  "ticker": "DEEDEV",
+  "company": "DEE Development Engineers Limited",
+  "brain_model": "capital-goods",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 262,
+  "iv_base": 350,
+  "iv_high": 473,
+  "margin_of_safety_pct": -48.0,
+  "required_mos_pct": 40,
+  "buy_below": 210,
+  "sell_target": 473,
+  "current_price": 727.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[competitive-advantages-increase-value-over-time]]",
+    "[[superior-management-matters-more-in-complex-businesses]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-oriented-analysis]]",
+    "[[capital-allocation-matters]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[demand-margin-of-safety-in-valuations]]"
+  ],
+  "one_line_thesis": "DEE Development Engineers is a credible process-piping engineering business entering an operating-leverage inflection point \u2014 but at Rs 671 (P/E 59x on thin 6.7% net margins, ROCE 10.9%), the market i",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

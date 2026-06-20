@@ -1,0 +1,397 @@
+{
+  "directors": [
+    {
+      "slug": "charlie-munger",
+      "display": "Charlie Munger",
+      "layer": "mentor",
+      "path_prefix": "vault/mentors/charlie-munger/",
+      "type": "vault"
+    },
+    {
+      "slug": "warren-buffett",
+      "display": "Warren Buffett",
+      "layer": "mentor",
+      "path_prefix": "vault/mentors/warren-buffett/",
+      "type": "vault"
+    },
+    {
+      "slug": "91capital",
+      "display": "91Capital",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/91capital/",
+      "type": "vault"
+    },
+    {
+      "slug": "amit-jeswani",
+      "display": "Amit Jeswani",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/amit-jeswani/",
+      "type": "vault"
+    },
+    {
+      "slug": "anand-sridharan-nalanda",
+      "display": "Anand Sridharan Nalanda",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/anand-sridharan-nalanda/",
+      "type": "vault"
+    },
+    {
+      "slug": "aswath-damodaran",
+      "display": "Aswath Damodaran",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/aswath-damodaran/",
+      "type": "vault"
+    },
+    {
+      "slug": "gaurav-tambade",
+      "display": "Gaurav Tambade",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/gaurav-tambade/",
+      "type": "vault"
+    },
+    {
+      "slug": "guy-spier",
+      "display": "Guy Spier",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/guy-spier/",
+      "type": "vault"
+    },
+    {
+      "slug": "howard-marks",
+      "display": "Howard Marks",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/howard-marks/",
+      "type": "vault"
+    },
+    {
+      "slug": "karan-shah",
+      "display": "Karan Shah",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/karan-shah/",
+      "type": "vault"
+    },
+    {
+      "slug": "li-lu",
+      "display": "Li Lu",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/li-lu/",
+      "type": "vault"
+    },
+    {
+      "slug": "manish-gupta",
+      "display": "Manish Gupta",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/manish-gupta/",
+      "type": "vault"
+    },
+    {
+      "slug": "megatrend-investor",
+      "display": "Megatrend Investor",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/megatrend-investor/",
+      "type": "vault"
+    },
+    {
+      "slug": "mohnish-pabrai",
+      "display": "Mohnish Pabrai",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/mohnish-pabrai/",
+      "type": "vault"
+    },
+    {
+      "slug": "motilal-wcs",
+      "display": "Motilal Wcs",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/motilal-wcs/",
+      "type": "vault"
+    },
+    {
+      "slug": "neel-chhabra",
+      "display": "Neel Chhabra",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/neel-chhabra/",
+      "type": "vault"
+    },
+    {
+      "slug": "nomad-sleep",
+      "display": "Nomad Sleep",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/nomad-sleep/",
+      "type": "vault"
+    },
+    {
+      "slug": "ppfas-thakkar",
+      "display": "Ppfas Thakkar",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/ppfas-thakkar/",
+      "type": "vault"
+    },
+    {
+      "slug": "prashant-khemka",
+      "display": "Prashant Khemka",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/prashant-khemka/",
+      "type": "vault"
+    },
+    {
+      "slug": "raamdeo-agrawal",
+      "display": "Raamdeo Agrawal",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/raamdeo-agrawal/",
+      "type": "vault"
+    },
+    {
+      "slug": "rajeev-thakkar",
+      "display": "Rajeev Thakkar",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/rajeev-thakkar/",
+      "type": "vault"
+    },
+    {
+      "slug": "ravi-dharamshi",
+      "display": "Ravi Dharamshi",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/ravi-dharamshi/",
+      "type": "vault"
+    },
+    {
+      "slug": "rohit-tomar",
+      "display": "Rohit Tomar",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/rohit-tomar/",
+      "type": "vault"
+    },
+    {
+      "slug": "sageone-vartak",
+      "display": "Sageone Vartak",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/sageone-vartak/",
+      "type": "vault"
+    },
+    {
+      "slug": "sajal-kapoor",
+      "display": "Sajal Kapoor",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/sajal-kapoor/",
+      "type": "vault"
+    },
+    {
+      "slug": "sanjay-bakshi",
+      "display": "Sanjay Bakshi",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/sanjay-bakshi/",
+      "type": "vault"
+    },
+    {
+      "slug": "saurabh-mukherjea",
+      "display": "Saurabh Mukherjea",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/saurabh-mukherjea/",
+      "type": "vault"
+    },
+    {
+      "slug": "soic",
+      "display": "Soic",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/soic/",
+      "type": "vault"
+    },
+    {
+      "slug": "terry-smith",
+      "display": "Terry Smith",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/terry-smith/",
+      "type": "vault"
+    },
+    {
+      "slug": "uday-chandak",
+      "display": "Uday Chandak",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/uday-chandak/",
+      "type": "vault"
+    },
+    {
+      "slug": "vaibhav-tambade",
+      "display": "Vaibhav Tambade",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/vaibhav-tambade/",
+      "type": "vault"
+    },
+    {
+      "slug": "vishal-khandelwal",
+      "display": "Vishal Khandelwal",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/vishal-khandelwal/",
+      "type": "vault"
+    },
+    {
+      "slug": "zennivesh",
+      "display": "Zennivesh",
+      "layer": "perspective",
+      "path_prefix": "vault/perspectives/zennivesh/",
+      "type": "vault"
+    },
+    {
+      "slug": "annie-duke-thinking-bets",
+      "display": "Annie Duke Thinking Bets",
+      "layer": "canon",
+      "path_prefix": "vault/canon/annie-duke-thinking-bets/",
+      "type": "vault"
+    },
+    {
+      "slug": "damodaran-banks",
+      "display": "Damodaran Banks",
+      "layer": "canon",
+      "path_prefix": "vault/canon/damodaran-banks/",
+      "type": "vault"
+    },
+    {
+      "slug": "damodaran-forensic",
+      "display": "Damodaran Forensic",
+      "layer": "canon",
+      "path_prefix": "vault/canon/damodaran-forensic/",
+      "type": "vault"
+    },
+    {
+      "slug": "damodaran-valuation",
+      "display": "Damodaran Valuation",
+      "layer": "canon",
+      "path_prefix": "vault/canon/damodaran-valuation/",
+      "type": "vault"
+    },
+    {
+      "slug": "fs-behavioral",
+      "display": "Fs Behavioral",
+      "layer": "canon",
+      "path_prefix": "vault/canon/fs-behavioral/",
+      "type": "vault"
+    },
+    {
+      "slug": "mauboussin-moat",
+      "display": "Mauboussin Moat",
+      "layer": "canon",
+      "path_prefix": "vault/canon/mauboussin-moat/",
+      "type": "vault"
+    },
+    {
+      "slug": "mauboussin-sizing",
+      "display": "Mauboussin Sizing",
+      "layer": "canon",
+      "path_prefix": "vault/canon/mauboussin-sizing/",
+      "type": "vault"
+    },
+    {
+      "slug": "mauboussin-skill-luck",
+      "display": "Mauboussin Skill Luck",
+      "layer": "canon",
+      "path_prefix": "vault/canon/mauboussin-skill-luck/",
+      "type": "vault"
+    },
+    {
+      "slug": "pat-dorsey-moats",
+      "display": "Pat Dorsey Moats",
+      "layer": "canon",
+      "path_prefix": "vault/canon/pat-dorsey-moats/",
+      "type": "vault"
+    },
+    {
+      "slug": "sebi-ilfs-cra",
+      "display": "Sebi Ilfs Cra",
+      "layer": "canon",
+      "path_prefix": "vault/canon/sebi-ilfs-cra/",
+      "type": "vault"
+    },
+    {
+      "slug": "sebi-satyam",
+      "display": "Sebi Satyam",
+      "layer": "canon",
+      "path_prefix": "vault/canon/sebi-satyam/",
+      "type": "vault"
+    },
+    {
+      "slug": "thorndike-outsiders",
+      "display": "Thorndike Outsiders",
+      "layer": "canon",
+      "path_prefix": "vault/canon/thorndike-outsiders/",
+      "type": "vault"
+    },
+    {
+      "slug": "thorp-kelly",
+      "display": "Thorp Kelly",
+      "layer": "canon",
+      "path_prefix": "vault/canon/thorp-kelly/",
+      "type": "vault"
+    },
+    {
+      "slug": "tren-griffin-moats",
+      "display": "Tren Griffin Moats",
+      "layer": "canon",
+      "path_prefix": "vault/canon/tren-griffin-moats/",
+      "type": "vault"
+    },
+    {
+      "slug": "banks",
+      "display": "Desk \u2014 banks",
+      "layer": "desk",
+      "path_prefix": "vault/desk/banks/",
+      "type": "vault"
+    },
+    {
+      "slug": "behavioral",
+      "display": "Desk \u2014 behavioral",
+      "layer": "desk",
+      "path_prefix": "vault/desk/behavioral/",
+      "type": "vault"
+    },
+    {
+      "slug": "capital-allocation",
+      "display": "Desk \u2014 capital-allocation",
+      "layer": "desk",
+      "path_prefix": "vault/desk/capital-allocation/",
+      "type": "vault"
+    },
+    {
+      "slug": "forensic",
+      "display": "Desk \u2014 forensic",
+      "layer": "desk",
+      "path_prefix": "vault/desk/forensic/",
+      "type": "vault"
+    },
+    {
+      "slug": "moat",
+      "display": "Desk \u2014 moat",
+      "layer": "desk",
+      "path_prefix": "vault/desk/moat/",
+      "type": "vault"
+    },
+    {
+      "slug": "primary-research",
+      "display": "Desk \u2014 primary-research",
+      "layer": "desk",
+      "path_prefix": "vault/desk/primary-research/",
+      "type": "vault"
+    },
+    {
+      "slug": "sizing",
+      "display": "Desk \u2014 sizing",
+      "layer": "desk",
+      "path_prefix": "vault/desk/sizing/",
+      "type": "vault"
+    },
+    {
+      "slug": "valuation",
+      "display": "Desk \u2014 valuation",
+      "layer": "desk",
+      "path_prefix": "vault/desk/valuation/",
+      "type": "vault"
+    },
+    {
+      "slug": "wealth-compass",
+      "display": "Wealth Compass",
+      "layer": "wc",
+      "path_prefix": null,
+      "type": "wc"
+    }
+  ],
+  "count": 56
+}

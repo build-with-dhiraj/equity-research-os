@@ -1,0 +1,32 @@
+{
+  "ticker": "KIRLOSENG",
+  "company": "Kirloskar Oil Engines Ltd",
+  "brain_model": "bank",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 740,
+  "iv_base": 987,
+  "iv_high": 1332,
+  "margin_of_safety_pct": -101.4,
+  "required_mos_pct": 25,
+  "buy_below": 740,
+  "sell_target": 1332,
+  "current_price": 1988.3,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[skin-in-the-game-mortgage-lending]]",
+    "[[prioritize-corporate-culture-and-morality]]",
+    "[[discipline-in-lending-creates-extraordinary-returns]]",
+    "[[skin-in-the-game-in-lending]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[limit-leverage-and-complexity-in-banking]]",
+    "[[culture-controls-risk]]",
+    "[[avoid-fads-and-bad-loans-in-banking]]",
+    "[[understand-statistics-behind-ratings]]",
+    "[[greater-due-diligence-required-for-financials]]"
+  ],
+  "one_line_thesis": "Kirloskar Oil Engines is a durable, owner-minded capital-goods franchise \u2014 a diesel/gas-engine and genset maker reinventing itself as a \"fuel-agnostic energy solutions provider\" \u2014 that the single sour",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

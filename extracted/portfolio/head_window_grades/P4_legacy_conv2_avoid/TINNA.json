@@ -1,0 +1,32 @@
+{
+  "ticker": "TINNA",
+  "company": "Tinna Rubber and Infrastructure Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 405,
+  "iv_base": 540,
+  "iv_high": 729,
+  "margin_of_safety_pct": -37.8,
+  "required_mos_pct": 40,
+  "buy_below": 324,
+  "sell_target": 729,
+  "current_price": 868.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[focus-on-quality-over-cheapness]]"
+  ],
+  "one_line_thesis": "Tinna is the dominant (60\u201380% share), highest-recovery, port-proximate integrated end-of-life-tyre recycler in India, and it is operationally excellent \u2014 but the entire bull case rests on a NITI-Aayog",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

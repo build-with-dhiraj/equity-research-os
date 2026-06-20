@@ -1,0 +1,49 @@
+{
+  "director": "sebi-ilfs-cra",
+  "display": "Sebi Ilfs Cra",
+  "layer": "canon",
+  "ticker": "PARASDEF",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/sebi-ilfs-cra/atomic/triangulation-of-banker-and-auditor-feedback.md",
+  "claim_excerpt": "Corroborate management claims with direct feedback from bankers, auditors, and debenture trustees to validate the true financial position and repayment history.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/sebi-ilfs-cra/atomic/triangulation-of-banker-and-auditor-feedback.md",
+      "claim": "Corroborate management claims with direct feedback from bankers, auditors, and debenture trustees to validate the true financial position and repayment history.",
+      "slug": "triangulation-of-banker-and-auditor-feedback"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/sebi-ilfs-cra/atomic/independent-verification-of-fundraising-events.md",
+      "claim": "Independently confirm the status and timing of major fundraising events (e.g., rights issues) and match them against upcoming debt obligations to assess real liquidity risk.",
+      "slug": "independent-verification-of-fundraising-events"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/sebi-ilfs-cra/atomic/alignment-of-fund-inflow-timing-with-obligation-dates.md",
+      "claim": "Match the expected timing of fund inflows (e.g., rights issue proceeds) with the schedule of debt repayments to identify potential liquidity gaps.",
+      "slug": "alignment-of-fund-inflow-timing-with-obligation-dates"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/sebi-ilfs-cra/atomic/proactive-rating-outlook-adjustment.md",
+      "claim": "Update rating outlooks or place ratings under credit watch promptly upon detection of deteriorating financials or delays in deleveraging/asset sales, regardless of management assurances.",
+      "slug": "proactive-rating-outlook-adjustment"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/sebi-ilfs-cra/atomic/timeliness-of-financial-data-in-analysis.md",
+      "claim": "Ensure that all financial analysis, especially liquidity and maturity profiles, uses the most recent available data, not outdated statements, to avoid misrepresenting current risk.",
+      "slug": "timeliness-of-financial-data-in-analysis"
+    }
+  ],
+  "runoff_options": null
+}

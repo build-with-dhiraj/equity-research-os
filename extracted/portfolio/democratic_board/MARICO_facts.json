@@ -1,0 +1,24 @@
+{
+  "ticker": "MARICO",
+  "company": "Marico Ltd",
+  "as_of": "2026-06-20T02:19:12.968802+00:00",
+  "units": 1,
+  "market_value": 817.05,
+  "avg_cost": 728.85,
+  "live_price": 817.05,
+  "pl_pct": 12.1,
+  "pnl_if_sold_full": 88.2,
+  "verdict": "AVOID",
+  "conv": 3,
+  "mos_pct": -11.2,
+  "iv_base": 720.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/MARICO.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

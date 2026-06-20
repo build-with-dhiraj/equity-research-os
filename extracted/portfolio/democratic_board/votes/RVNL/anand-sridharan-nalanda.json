@@ -1,0 +1,49 @@
+{
+  "director": "anand-sridharan-nalanda",
+  "display": "Anand Sridharan Nalanda",
+  "layer": "perspective",
+  "ticker": "RVNL",
+  "ballot": "DEFER",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/focus-on-controllables-relative-performance.md",
+  "claim_excerpt": "Assess businesses by their relative performance versus peers and balance sheet strength, rather than short-term P&L metrics that are often outside management's control.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/focus-on-controllables-relative-performance.md",
+      "claim": "Assess businesses by their relative performance versus peers and balance sheet strength, rather than short-term P&L metrics that are often outside management's control.",
+      "slug": "focus-on-controllables-relative-performance"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/shareholders-as-residual-claimants.md",
+      "claim": "In highly levered businesses, shareholders are residual claimants and must demand a much higher margin of safety due to amplified downside risk.",
+      "slug": "shareholders-as-residual-claimants"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/leverage-magnifies-errors.md",
+      "claim": "Leverage amplifies small errors in business value estimation into massive swings in equity value, making valuation especially hazardous for shareholders.",
+      "slug": "leverage-magnifies-errors"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/beware-prediction-addiction.md",
+      "claim": "Confident short-term market predictions signal unreliable expertise and should be discounted in investment decisions.",
+      "slug": "beware-prediction-addiction"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/anand-sridharan-nalanda/atomic/actions-over-words.md",
+      "claim": "Judge investors and managers by the consistency between their stated philosophy and actual portfolio actions, not by their public statements or branding.",
+      "slug": "actions-over-words"
+    }
+  ],
+  "runoff_options": null
+}

@@ -3,44 +3,45 @@ note_type: dossier
 ticker: SENORES
 company: "Senores Pharmaceuticals Ltd"
 sector: "Pharma — differentiated generics / regulated-market manufacturing + API/CDMO (US-focused, capacity-build phase)"
-status: watchlist
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
 forensic_verdict: CAUTION
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1411.0
-current_price: 1283.2
+iv_low: 1058
+iv_base: 1411
+iv_high: 2150
+intrinsic_value_estimate: 1411
+buy_below: 847
+sell_target: 2150
+current_price: 1326.5
 margin_of_safety_pct: -49.2
-cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[wait-for-opportunity]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[moats-are-constantly-under-threat]]"
-kill_criteria:
-  - "FCF never inflects positive: the company has burned free cash for four straight years (cumulative ~−532 cr FY23→FY26) funding capacity. If OpCF cannot outgrow maintenance+growth capex within ~2-3 years and the build-out keeps requiring fresh equity/debt, the owner-earnings case is structurally broken — growth is being bought, not earned."
-  - "Incremental ROIC on the capex stays below cost of capital — ROE is only 13.8% and ROIC is almost certainly lower given D/E 35.5; the whole thesis is that new lines/filings earn high returns. If ramped capacity runs at low utilisation/margin, reinvestment destroys value and the 48x multiple collapses."
-  - "Regulatory shock — a USFDA warning letter / import alert on a key US-facing facility, or a major ANDA/product-approval reversal, in a business whose entire premium rests on clean regulated-market access."
-  - "Customer / product concentration shock the disclosure does not let an outsider see coming — loss or de-prioritisation of a top product or top-handful client in the US channel."
-  - "The ~48x trailing / ~30x forward multiple de-rates to a differentiated-generics-normal ~22-26x faster than earnings grow into it — on this base, that de-rating costs more than the growth adds (the IRR grid already shows the base case landing at/below the ~10% Nifty hurdle)."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "FCF never inflects positive: "the company has burned free cash for four straight years (cumulative ~−532 cr FY23→FY26) funding capacity. If OpCF cannot outgrow maintenance+growth capex within ~2-3 years and the build-out keeps requiring fresh equity/debt, the owner-earnings case is structurally broken — growth is being bought, not earned."
+cites_principles:
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[capital-allocation-matters]]"
+  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
+  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
+  - "[[return-on-incremental-capital-is-key]]"
+  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
+  - "[[systematic-capital-allocation]]"
+  - "[[per-share-value-optimization]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
 ---
 
 # Senores Pharmaceuticals Ltd (SENORES)
@@ -54,7 +55,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Senores is a fast-scaling Indian pharma platform aimed at regulated markets (US-led differentiated generics plus API/CDMO), whose revenue has gone ~18× and PAT ~14× in three years (₹35→633 cr revenue, ₹8→115 cr PAT, FY23→FY26) — but it trades at ~48× trailing / ~30× forward earnings effectively *at* its 52-week high, and it has burned free cash for four straight years (cumulative ~−532 cr) funding the very capacity the bull case depends on. The hypergrowth is real and the writer (a credible pharma/CDMO specialist) treats it as a serious long-term idea; the *fair price* and the *owner-earnings proof* are not yet present. This is a watch-and-wait name, not a buy — the disconfirming fact (persistent −203 cr FCF under a 108% earnings-growth headline) is exactly what a conservative buyer must respect.
+Senores is a fast-scaling Indian pharma platform aimed at regulated markets (US-led differentiated generics plus API/CDMO), whose revenue has gone ~18× and PAT ~14× in three years (₹35→633 cr revenue,
+
 
 ## What the business actually does (in plain terms)
 

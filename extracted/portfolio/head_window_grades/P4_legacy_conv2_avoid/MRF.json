@@ -1,0 +1,32 @@
+{
+  "ticker": "MRF",
+  "company": "MRF Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 95000,
+  "iv_base": 101250,
+  "iv_high": 135000,
+  "margin_of_safety_pct": -11.9,
+  "required_mos_pct": 40,
+  "buy_below": 60750,
+  "sell_target": 135000,
+  "current_price": 129420.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[recognize-industry-differences-in-moats]]",
+    "[[focus-on-quality-and-value]]"
+  ],
+  "one_line_thesis": "India's dominant tyre brand with genuine consumer-brand pricing power and near-zero debt, but a capital-heavy manufacturing base and commodity-cost exposure limit owner-earnings quality; current price",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

@@ -1,5 +1,5 @@
 {
-  "company": "Supreme Industries",
+  "company": "Supreme Industries Ltd",
   "model": "general",
   "step": "conviction",
   "filters": [
@@ -8,6 +8,7 @@
     "owner-earnings"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "generic-rerank",
   "questions": [
     "What makes the moat of a business durable — durable competitive advantage, pricing power, low-cost position?",
@@ -33,7 +34,7 @@
         "owner-earnings",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02973,
+      "rrf_score": 0.02874,
       "retrieved_by": [
         1,
         2
@@ -54,30 +55,9 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02862,
+      "rrf_score": 0.0274,
       "retrieved_by": [
         0,
-        2
-      ]
-    },
-    {
-      "claim": "Management should be judged by how well they allocate capital and how well they treat their owners.",
-      "path": "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
-      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
-      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-cnbc-meeting-1994]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "owner-earnings",
-        "management"
-      ],
-      "rrf_score": 0.02843,
-      "retrieved_by": [
-        1,
         2
       ]
     },
@@ -97,27 +77,7 @@
         "management",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02731,
-      "retrieved_by": [
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Assess a business based on the cash it generates for owners, not just reported earnings.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
-      "slug": "focus-on-owner-earnings-not-accounting-profits",
-      "citation": "[[focus-on-owner-earnings-not-accounting-profits]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1992]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "owner-earnings"
-      ],
-      "rrf_score": 0.02729,
+      "rrf_score": 0.02492,
       "retrieved_by": [
         1,
         2
@@ -142,51 +102,90 @@
         "circle",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02632,
+      "rrf_score": 0.02353,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "Focus on acquiring high-quality companies with durable competitive advantages (wide moats) and strong returns on equity.",
-      "path": "vault/mentors/warren-buffett/atomic/prioritize-quality-and-moats.md",
-      "slug": "prioritize-quality-and-moats",
-      "citation": "[[prioritize-quality-and-moats]]",
+      "claim": "Management should be judged by how well they allocate capital and how well they treat their owners.",
+      "path": "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
+      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[warren-buffett-s-investment-strategy-value-investing-explained]]",
+      "source_note": "[[berkshire-cnbc-meeting-1994]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "moat",
         "owner-earnings",
-        "margin-of-safety"
+        "management"
       ],
-      "rrf_score": 0.02504,
+      "rrf_score": 0.01667,
       "retrieved_by": [
-        0,
+        1
+      ]
+    },
+    {
+      "claim": "The ideal business generates high returns on capital with minimal reinvestment needs, allowing excess earnings to be redeployed into new opportunities.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-high-returns-on-capital-and-low-capital-requirements.md",
+      "slug": "seek-businesses-with-high-returns-on-capital-and-low-capital-requirements",
+      "citation": "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2016-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
         2
       ]
     },
     {
-      "claim": "Evaluate investments based on their ability to generate owner earnings, not just reported profits.",
-      "path": "vault/mentors/warren-buffett/atomic/owner-earnings-focus.md",
-      "slug": "owner-earnings-focus",
-      "citation": "[[owner-earnings-focus]]",
-      "mentor": "warren-buffett",
+      "claim": "Sustainable competitive advantages, such as economies of scale, brand, and distribution, create moats that protect businesses from competition and enhance long-term profitability.",
+      "path": "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
+      "slug": "advantages-of-scale-and-moats",
+      "citation": "[[advantages-of-scale-and-moats]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1996]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
-        "owner-earnings"
+        "moat"
       ],
-      "rrf_score": 0.02439,
+      "rrf_score": 0.01639,
       "retrieved_by": [
-        1,
+        0
+      ]
+    },
+    {
+      "claim": "The best businesses are those that require little or no capital to operate yet can grow large and generate substantial owner earnings.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-capital-efficiency.md",
+      "slug": "focus-on-capital-efficiency",
+      "citation": "[[focus-on-capital-efficiency]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-on-companies-with-the-best-return-o-nLTtEEaGHtQ]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01639,
+      "retrieved_by": [
         2
       ]
     }

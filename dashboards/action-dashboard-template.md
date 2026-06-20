@@ -1,9 +1,11 @@
 # 🎯 Action Dashboard — Style Template (LOCKED)
 
 Source of truth for the styling of the **🎯 Action Dashboard** tab in the
-"decision cockpit" spreadsheet. Captured live from the sheet (not reconstructed)
-on the date in the JSON spec. Do not hand-edit the sheet's look; use the helper
-scripts so every new stock row reproduces this exactly.
+"decision cockpit" spreadsheet. **Owner-manually locked 2026-06-19** — font,
+sizes, column widths, row heights, banding, and conditional formatting on the
+live sheet are canonical. Re-captured via `introspect-dashboard.js` on the date
+in the JSON spec. Do not hand-edit the sheet's look; use the helper scripts so
+every new stock row reproduces this exactly.
 
 - **Spreadsheet fileId:** `1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY`
 - **Tab:** `🎯 Action Dashboard` — sheetId/gid `1722681272`
@@ -18,11 +20,11 @@ scripts so every new stock row reproduces this exactly.
 
 | Property | Value |
 |---|---|
-| Total columns | 16 (A–P) |
-| Total rows | 60 (extended from 19 as the styling buffer) |
+| Total columns | **18 (A–R)** |
+| Total rows | 1253 (grid); banding/CF buffer rows **4–253** via `lock-dashboard-style.js` |
 | Frozen rows | 3 (banner + spacer + header) |
 | Frozen columns | 0 |
-| **Merges (ONLY this one)** | `A1:P1` (banner). **Never merge anything over B–P** — that is the "header-merge trap" that swallows writes. |
+| **Merges (ONLY this one)** | `A1:R1` (banner). **Never merge anything over B–R** — that is the "header-merge trap" that swallows writes. |
 
 ## 2. Row heights
 
@@ -31,47 +33,50 @@ scripts so every new stock row reproduces this exactly.
 | 1 | Title banner | 40 px |
 | 2 | Spacer | 6 px |
 | 3 | Header | 20 px |
-| 4–13 | Data (10 stocks) | 42 px each |
-| 14–60 | Buffer (empty, pre-styled) | default (≈21 px) — the helper sets a new data row to **42 px** when it stamps it |
+| 4+ | Data rows | **40 px** each (owner-locked) |
+| buffer | Empty pre-styled rows | default (≈21 px) — helpers stamp new data rows at **40 px** |
 
 ## 3. Column widths (sheet-level, persist for all rows)
 
 | Col | Field | Width |
 |---|---|---|
-| A | Rank | 42 px |
+| A | Rank | 36 px |
 | B | Stock | 69 px |
-| C | Company | 212 px |
-| D | Verdict | 62 px |
+| C | Company | 107 px |
+| D | Verdict | 69 px |
 | E | Buy below ₹ | 70 px |
-| F | My avg ₹ | 70 px |
-| G | Live ₹ | 70 px |
-| H | Sell ₹ | 70 px |
-| I | Status (live) | 81 px |
-| J | To buy | 80 px |
-| K | Upside | 66 px |
-| L | 1-yr trend | 120 px |
-| M | Max size | 68 px |
-| N | Conv | 46 px |
-| O | Why (1-line) | 209 px |
-| P | Dossier | 71 px |
+| F | My avg ₹ | 55 px |
+| G | Live ₹ | 48 px |
+| H | Sell ₹ | 63 px |
+| I | Status (live) | 84 px |
+| J | To buy | 46 px |
+| K | Upside | 47 px |
+| L | 1-yr trend | 110 px |
+| M | Conv | 36 px |
+| N | Why (1-line) | **360 px** |
+| O | Dossier | 48 px |
+| P | P/E (TTM) | 62 px |
+| Q | P/S | 49 px |
+| R | EV/Sales | 54 px |
 
 > Header label note: column F's actual header text is **"My avg ₹"** (the owner's
 > wording), and the data header row is row 3.
 
-## 4. Title banner (A1, merged A1:P1)
+## 4. Title banner (A1, merged A1:R1)
 
-- Text: `🎯 LIFETIME-STOCK ACTION DASHBOARD`
+- Text: `🎯 LIFETIME-STOCK STUDY LIST · rank = Verdict → Conviction → Margin-of-Safety (v2) · target: 1–3 lifelong holds, acted on rarely · see ⚙️ Machinery v2`
 - Background `#1e2838`, text **white #ffffff, bold, 14 pt**, centered / middle.
 
 ## 5. Spacer (row 2)
 
 - Empty, 6 px tall. Cell format: italic 9 pt `#666666`, middle-aligned (irrelevant — empty).
 
-## 6. Header row (row 3, A3:P3)
+## 6. Header row (row 3, A3:R3)
 
 - Background `#2b3d4f`, text **white #ffffff, bold, 9 pt**, **center / middle / WRAP**.
-- 16 labels A→P: `Rank, Stock, Company, Verdict, Buy below ₹, My avg ₹, Live ₹,
-  Sell ₹, Status (live), To buy, Upside, 1-yr trend, Max size, Conv, Why (1-line), Dossier`.
+- 18 labels A→R: `Rank, Stock, Company, Verdict, Buy below ₹, My avg ₹, Live ₹,
+  Sell ₹, Status (live), To buy, Upside, 1-yr trend, Conv, Why (1-line), Dossier,
+  P/E (TTM), P/S, EV/Sales`.
 
 ## 7. Data rows (canonical = rows 5–13)
 

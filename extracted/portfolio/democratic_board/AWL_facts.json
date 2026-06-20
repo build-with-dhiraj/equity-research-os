@@ -1,0 +1,24 @@
+{
+  "ticker": "AWL",
+  "company": "AWL Agri Business Ltd",
+  "as_of": "2026-06-20T02:19:12.965101+00:00",
+  "units": 50,
+  "market_value": 9215.5,
+  "avg_cost": 235.5,
+  "live_price": 184.31,
+  "pl_pct": -21.7,
+  "pnl_if_sold_full": -2559.5,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -42.4,
+  "iv_base": 132.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/AWL.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

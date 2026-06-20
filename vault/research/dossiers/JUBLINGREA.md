@@ -3,43 +3,44 @@ note_type: dossier
 ticker: JUBLINGREA
 company: "Jubilant Ingrevia Ltd"
 sector: "Life-science & specialty chemicals + CDMO (chemical intermediates, nutrition/animal-nutrition, pharma & specialty)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 342
+iv_base: 456
+iv_high: 616
 intrinsic_value_estimate: 456
-current_price: 638.2
+buy_below: 274
+sell_target: 616
+current_price: 638.4
 margin_of_safety_pct: -40.0
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[quality-matters-more-than-price]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[invert-and-seek-failure-first]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-kill_criteria:
-  - "Sub-cost-of-capital ROIC confirmed structural: if post-tax ROIC stays in the 6-8% band (below the ~9-10% Nifty hurdle) for several more years, this is a price-taking commodity-chemicals compounder of capital DESTRUCTION, not a temporary FY24-trough, and the 'ambidextrous pivot' thesis is falsified."
-  - "The CDMO + specialty mix-shift never lifts blended margins/ROCE — the entire bull case is that the exploratory units (CDMO, specialty) re-rate the whole company toward 14-15% ROCE; if the mix stays mature-core-dominated and ROCE stays ~10-11%, there is nothing for the 36x trailing multiple to grow into."
-  - "FCF stays structurally weak — 4-yr cumulative FCF is only +Rs 210cr against Rs 1,019cr cumulative PAT (FCF/PAT 0.21). If the easing-capex (Rs ~300cr) does not let FCF/PAT climb durably above ~0.5, this is a capital-consuming intermediates business, not a buy-for-life compounder."
-  - "Commodity cyclicality re-asserts (a second FY24-style EBITDA/FCF trough from a China price war, agro-input destocking, or a vitamins/nutrition down-cycle) before the specialty/CDMO base is large enough to cushion it — confirming the EBITDA cannot be extrapolated and the cycle, not the moat, drives the P&L."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Sub-cost-of-capital ROIC confirmed structural: "if post-tax ROIC stays in the 6-8% band (below the ~9-10% Nifty hurdle) for several more years, this is a price-taking commodity-chemicals compounder of capital DESTRUCTION, not a temporary FY24-trough, and the 'ambidextrous pivot' thesis is falsified."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Jubilant Ingrevia Ltd (JUBLINGREA)
@@ -54,7 +55,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Jubilant Ingrevia is a mid-cap life-science / specialty chemicals + CDMO maker that the writer frames as an "ambidextrous" organisation — a mature, cash-generative core (life-science chemicals, nutrition/animal-nutrition) run for exploitation, plus carved-out CDMO and specialty-chemicals units run for exploration. The bull case is entirely a *management-execution-on-the-pivot* story dressed in HBR/Mauboussin language; the business itself today is a sub-cost-of-capital, capex-heavy, cyclical intermediates maker (post-tax ROIC 6-8%, FCF/PAT 0.21) trading at 36x trailing earnings even after a 25% drawdown — so the price already embeds a successful pivot that has not yet shown up in the returns on capital. Wonderful-business test fails on quality; margin-of-safety test fails on price.
+Jubilant Ingrevia is a mid-cap life-science / specialty chemicals + CDMO maker that the writer frames as an "ambidextrous" organisation — a mature, cash-generative core (life-science chemicals, nutrit
+
 
 ## What the business actually does (in plain terms)
 

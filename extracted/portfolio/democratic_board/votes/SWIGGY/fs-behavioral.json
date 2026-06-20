@@ -1,0 +1,49 @@
+{
+  "director": "fs-behavioral",
+  "display": "Fs Behavioral",
+  "layer": "canon",
+  "ticker": "SWIGGY",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/canon/fs-behavioral/atomic/clarity-and-simplicity-in-decision-records.md",
+  "claim_excerpt": "Use clear, direct, jargon-free language in decision documentation to minimize self-deception and ensure decisions are understandable to a layperson.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/canon/fs-behavioral/atomic/clarity-and-simplicity-in-decision-records.md",
+      "claim": "Use clear, direct, jargon-free language in decision documentation to minimize self-deception and ensure decisions are understandable to a layperson.",
+      "slug": "clarity-and-simplicity-in-decision-records"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/canon/fs-behavioral/atomic/fat-tailed-risk-awareness.md",
+      "claim": "Identify whether the domain exhibits fat-tailed risk (potential for extreme, unpredictable outcomes) and adjust risk management and scenario planning accordingly, rather than assuming normal (bell curve) distributions.",
+      "slug": "fat-tailed-risk-awareness"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/canon/fs-behavioral/atomic/structured-team-dissent.md",
+      "claim": "Frame criticism as a hypothetical future scenario to encourage honest feedback and reduce social penalties for raising concerns.",
+      "slug": "structured-team-dissent"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/canon/fs-behavioral/atomic/and-then-what-sequence.md",
+      "claim": "Systematically ask 'And then what?' after each projected outcome to uncover second- and third-order effects of a decision.",
+      "slug": "and-then-what-sequence"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/canon/fs-behavioral/atomic/psychological-distance-exploitation.md",
+      "claim": "Increase objectivity in decision analysis by simulating psychological distance—evaluating your own plans as if they were someone else's to counteract optimism bias.",
+      "slug": "psychological-distance-exploitation"
+    }
+  ],
+  "runoff_options": null
+}

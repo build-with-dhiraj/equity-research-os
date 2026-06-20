@@ -1,0 +1,32 @@
+{
+  "ticker": "3MINDIA",
+  "company": "3M India Limited",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 4,
+  "verdict": "WATCH",
+  "iv_low": 18000,
+  "iv_base": 21000,
+  "iv_high": 25000,
+  "margin_of_safety_pct": -56.8,
+  "required_mos_pct": 15,
+  "buy_below": 17850,
+  "sell_target": 25000,
+  "current_price": 32925.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[recognize-industry-differences-in-moats]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+    "[[focus-on-quality-and-value]]",
+    "[[location-matters]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[adapt-to-local-tastes]]",
+    "[[industry-context-matters]]",
+    "[[seek-businesses-with-inevitability]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  ],
+  "one_line_thesis": "3M India Limited \u2014 v2 head-window grade: WATCH, conviction 4/5, MoS -9999.0%.",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

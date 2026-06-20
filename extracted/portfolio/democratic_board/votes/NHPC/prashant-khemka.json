@@ -1,0 +1,49 @@
+{
+  "director": "prashant-khemka",
+  "display": "Prashant Khemka",
+  "layer": "perspective",
+  "ticker": "NHPC",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/perspectives/prashant-khemka/atomic/apples-to-apples-peer-comparison.md",
+  "claim_excerpt": "Portfolio performance should be compared against peers with similar market cap and sector exposures, and over a full market cycle, to avoid misleading conclusions.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/perspectives/prashant-khemka/atomic/apples-to-apples-peer-comparison.md",
+      "claim": "Portfolio performance should be compared against peers with similar market cap and sector exposures, and over a full market cycle, to avoid misleading conclusions.",
+      "slug": "apples-to-apples-peer-comparison"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/perspectives/prashant-khemka/atomic/bottom-up-stock-selection.md",
+      "claim": "WhiteOak Capital prioritizes bottom-up stock selection, focusing on deep analysis of business models and management quality rather than macro or top-down sector bets.",
+      "slug": "bottom-up-stock-selection"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/perspectives/prashant-khemka/raw/prashant-khemka-source.md",
+      "claim": "WhiteOak Capital / Prashant Khemka — captured reasoning-lens source (provenance)",
+      "slug": "prashant-khemka-source"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/perspectives/prashant-khemka/atomic/risk-adjusted-valuation-framework.md",
+      "claim": "Valuation must be adjusted for leverage and risk, not just conventional price-to-book multiples, to avoid misleading conclusions about franchise quality.",
+      "slug": "risk-adjusted-valuation-framework"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/perspectives/prashant-khemka/atomic/governance-as-core-quality-filter.md",
+      "claim": "WhiteOak Capital prioritizes strong corporate governance as a primary filter for durable franchises, systematically underweighting poorly governed companies even when they outperform.",
+      "slug": "governance-as-core-quality-filter"
+    }
+  ],
+  "runoff_options": null
+}

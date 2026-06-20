@@ -3,37 +3,44 @@ note_type: dossier
 ticker: ENTERO
 company: "Entero Healthcare Solutions Ltd"
 sector: "Pharma & MedTech distribution (buy-and-build roll-up)"
-status: watch
+brain_model: platform
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
 forensic_verdict: CAUTION
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: "Not determinable at flat-growth DCF; inflection-dependent; bull-case Rs 900–1,100 if EBITDA margins reach 6%+ and OCF turns sustainably positive"
-current_price: 1116
-margin_of_safety_pct: -39
-cites_principles:
-  - "[[scale-creates-self-reinforcing-moats]]"
-  - "[[inversion-avoid-stupidity]]"
-  - "[[read-across-disciplines-build-mental-models]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owners-earnings-vs-accounting-earnings]]"
-  - "[[owner-earnings-are-key-metric]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[distinguish-accounting-vs-economic-goodwill]]"
-  - "[[circle-of-competence-stay-inside]]"
-  - "[[wonderful-business-at-fair-price]]"
-kill_criteria:
-  - "OCF remains persistently negative past FY27 — the entire bull thesis rests on a 4%-to-6%+ EBITDA margin inflection converting to real cash; if that doesn't show up by FY28, the roll-up model is structurally broken."
-  - "Acquisition pace accelerates faster than integration — serial M&A goodwill write-downs or working-capital blowouts would confirm the Danaher-wannabe story is really a debt-fuelled dilution cycle."
-  - "A major pharma manufacturer (Abbott, Roche) pulls an exclusive distribution agreement — the Servier exit in May 2025 is the live proof-of-concept; more exits would gut the demand-generation revenue line."
-  - "EBITDA margin expansion stalls at 4% despite scale — means the mix-shift to MedTech is failing and the platform story reverts to commodity distribution permanently."
-  - "Promoter stake drops meaningfully (below 45%) via equity raises for acquisitions — dilution-funded growth in a thin-margin business destroys per-share value."
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 1094.5
+margin_of_safety_pct: -39.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+cites_principles:
+  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
+  - "[[capital-allocation-matters]]"
+  - "[[return-on-incremental-capital-is-key]]"
+  - "[[focus-on-sustained-high-return-on-capital]]"
+  - "[[avoid-low-or-declining-return-on-equity]]"
+  - "[[capital-allocation-requires-patience-and-value-discipline]]"
+  - "[[patience-in-capital-allocation]]"
+  - "[[buy-businesses-with-good-economics-great-managers-and-fair-prices]]"
+  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
+  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
 ---
 
 # Entero Healthcare Solutions Ltd (ENTERO)
@@ -47,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Entero is executing a credible buy-and-build consolidation of India's hopelessly fragmented pharma and MedTech distribution market, but the economics have not yet demonstrated the margin inflection that would justify the 40× P/E and near-zero free cash flow — at Rs 1,116 you are paying FOREVER prices for a business still in the middle of proving whether it can earn COMPOUND returns.
+Entero is executing a credible buy-and-build consolidation of India's hopelessly fragmented pharma and MedTech distribution market, but the economics have not yet demonstrated the margin inflection th
+
 
 ## What the business actually does (in plain terms)
 

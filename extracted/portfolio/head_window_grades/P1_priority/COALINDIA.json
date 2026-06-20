@@ -1,0 +1,32 @@
+{
+  "ticker": "COALINDIA",
+  "company": "Coal India Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 292,
+  "iv_base": 390,
+  "iv_high": 526,
+  "margin_of_safety_pct": -16.5,
+  "required_mos_pct": 40,
+  "buy_below": 234,
+  "sell_target": 526,
+  "current_price": 451.45,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]",
+    "[[stability-required-for-intrinsic-value-estimation]]"
+  ],
+  "one_line_thesis": "Coal India is the world's largest coal miner, supplying >80% of India's commercial coal and holding a de-facto volume monopoly in an economy that still depends on coal for ~75% of electricity \u2014 but th",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CAUTION"
+}

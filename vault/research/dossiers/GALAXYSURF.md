@@ -1,17 +1,46 @@
 ---
 ticker: GALAXYSURF
-company: Galaxy Surfactants Ltd
+company: "Galaxy Surfactants Ltd"
 nse_symbol: GALAXYSURF.NS
-sector: Specialty Chemicals — Surfactants & Specialty Care Ingredients
-model: general (specialty-chemicals lens)
-verdict: WATCH
-conviction: 3
-graded: 2026-06-16
+sector: "Specialty Chemicals — Surfactants & Specialty Care Ingredients"
+brain_model: general
+model: "general (specialty-chemicals lens)"
 machinery: v2
-data_quality: SOURCED (yfinance statements FY23-FY26)
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
+conviction_level: 3
+understanding: in
+iv_low: 1479
+iv_base: 1479
+iv_high: 1973
+intrinsic_value_estimate: 1479
+buy_below: 1110
+sell_target: 1973
+current_price: 1891.9
+margin_of_safety_pct: -10.0
+required_mos_pct: 25
+clears_bar: false
+conviction: 3
+data_quality: "SOURCED (yfinance statements FY23-FY26)"
+cites_principles:
+  - "[[stay-within-circle-of-competence]]"
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[know-your-circle-of-competence]]"
+  - "[[stick-to-circle-of-competence]]"
+  - "[[circle-of-competence]]"
+  - "[[avoid-investments-you-cannot-understand]]"
+  - "[[avoid-investing-in-complex-or-unclear-assets]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-enduring-moats]]"
 ---
 
 # Galaxy Surfactants (GALAXYSURF) — v2 dossier
+## One-line thesis
+
+Galaxy Surfactants is India's leading maker of surfactants and specialty care ingredients — the active chemicals that go into shampoos, body washes, skin creams, toothpaste, baby care and home-care fo
+
 
 ## What the business is
 Galaxy Surfactants is India's leading maker of **surfactants and specialty care

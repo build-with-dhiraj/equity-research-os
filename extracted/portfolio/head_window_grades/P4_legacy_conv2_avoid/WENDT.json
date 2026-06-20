@@ -1,0 +1,32 @@
+{
+  "ticker": "WENDT",
+  "company": "Wendt (India) Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 3500,
+  "iv_base": 4400,
+  "iv_high": 5300,
+  "margin_of_safety_pct": -54.2,
+  "required_mos_pct": 40,
+  "buy_below": 2650,
+  "sell_target": 5300,
+  "current_price": 8041.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[buy-quality-businesses-at-reasonable-prices]]"
+  ],
+  "one_line_thesis": "Wendt is a genuine niche near-monopoly \u2014 India's dominant super-abrasives and precision-grinding house, net-cash, zero-debt, now wholly owned by the Murugappa/CUMI group after a 13-year JV dispute was",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

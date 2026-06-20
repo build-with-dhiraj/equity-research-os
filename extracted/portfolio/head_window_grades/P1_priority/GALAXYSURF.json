@@ -1,0 +1,32 @@
+{
+  "ticker": "GALAXYSURF",
+  "company": "Galaxy Surfactants Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 1479,
+  "iv_base": 1479,
+  "iv_high": 1973,
+  "margin_of_safety_pct": -10.0,
+  "required_mos_pct": 25,
+  "buy_below": 1110,
+  "sell_target": 1973,
+  "current_price": 1891.9,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[stay-within-circle-of-competence]]",
+    "[[invest-in-your-circle-of-competence]]",
+    "[[know-your-circle-of-competence]]",
+    "[[stick-to-circle-of-competence]]",
+    "[[circle-of-competence]]",
+    "[[avoid-investments-you-cannot-understand]]",
+    "[[avoid-investing-in-complex-or-unclear-assets]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[owner-earnings-focus]]",
+    "[[seek-enduring-moats]]"
+  ],
+  "one_line_thesis": "Galaxy Surfactants is India's leading maker of surfactants and specialty care ingredients \u2014 the active chemicals that go into shampoos, body washes, skin creams, toothpaste, baby care and home-care fo",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

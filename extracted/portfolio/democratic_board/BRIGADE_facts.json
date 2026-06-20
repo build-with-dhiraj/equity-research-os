@@ -1,0 +1,24 @@
+{
+  "ticker": "BRIGADE",
+  "company": "Brigade Enterprises Ltd",
+  "as_of": "2026-06-20T02:19:12.968495+00:00",
+  "units": 2,
+  "market_value": 1090.9,
+  "avg_cost": 735.71,
+  "live_price": 545.45,
+  "pl_pct": -25.9,
+  "pnl_if_sold_full": -380.52,
+  "verdict": "AVOID",
+  "conv": 1,
+  "mos_pct": -42.8,
+  "iv_base": 380.0,
+  "sell_pct_v2": 100,
+  "dossier_path": "vault/research/dossiers/BRIGADE.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

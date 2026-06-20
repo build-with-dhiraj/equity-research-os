@@ -1,0 +1,32 @@
+{
+  "ticker": "TVSSCS",
+  "company": "TVS Supply Chain Solutions Ltd",
+  "brain_model": "general",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 135,
+  "iv_base": 180,
+  "iv_high": 243,
+  "margin_of_safety_pct": 33.2,
+  "required_mos_pct": 40,
+  "buy_below": 108,
+  "sell_target": 243,
+  "current_price": 136.09,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]",
+    "[[capital-allocation-matters]]",
+    "[[reinvestment-runway-as-the-sixth-allocation-axis]]",
+    "[[reinvestment-rate-is-a-capital-allocation-judgment]]",
+    "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]",
+    "[[allocate-capital-to-high-return-opportunities]]",
+    "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]",
+    "[[opportunity-cost-shapes-capital-allocation-r3]]",
+    "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+    "[[seek-enduring-moats]]"
+  ],
+  "one_line_thesis": "TVS SCS is a margin-normalisation + pipeline-monetisation turnaround: a large global 3PL that just returned to profit after an FY25 loss, with a Rs 6,300 crore order pipeline and real operating levera",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CAUTION"
+}

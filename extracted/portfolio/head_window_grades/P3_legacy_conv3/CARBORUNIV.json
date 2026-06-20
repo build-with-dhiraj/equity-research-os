@@ -1,0 +1,32 @@
+{
+  "ticker": "CARBORUNIV",
+  "company": "Carborundum Universal Ltd (CUMI)",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "WATCH",
+  "iv_low": 462,
+  "iv_base": 682,
+  "iv_high": 1024,
+  "margin_of_safety_pct": -54.3,
+  "required_mos_pct": 25,
+  "buy_below": 512,
+  "sell_target": 1024,
+  "current_price": 1249.4,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[invest-only-when-value-is-obvious]]"
+  ],
+  "one_line_thesis": "CUMI is a 70-year-old Murugappa-group, vertically-integrated \"mines-to-market\" materials company with a real, narrow-but-durable moat (a ~65-70% abrasives duopoly with Grindwell Norton, raw-material s",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

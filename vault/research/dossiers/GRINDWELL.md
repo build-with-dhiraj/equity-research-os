@@ -1,22 +1,42 @@
 ---
 ticker: GRINDWELL
-company: Grindwell Norton Ltd
+company: "Grindwell Norton Ltd"
 nse_symbol: GRINDWELL
-sector: Capital Goods / Industrial Products (Abrasives, Ceramics & Refractories)
+sector: "Capital Goods / Industrial Products (Abrasives, Ceramics & Refractories)"
+brain_model: capital-goods
 model: capital-goods
+machinery: v2
+graded: 2026-06-19
 verdict: WATCH
-conviction: 3
+verdict_v2: WATCH
+conviction_level: 3
+understanding: in
 iv_low: 1051
 iv_base: 1314
 iv_high: 1502
+intrinsic_value_estimate: 1314
 buy_below: 986
-sell: 1502
+sell_target: 1502
+current_price: 2090.1
+margin_of_safety_pct: -56.0
+required_mos_pct: 25
+clears_bar: false
+conviction: 3
+data_quality: OK
 live_price: 2047.30
 live_price_date: 2026-06-16
-data_quality: OK
-graded: 2026-06-16
-machinery: v2
-tags: [research, dossier, capital-goods, abrasives, saint-gobain, watch]
+sell: 1502
+cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[capital-allocation-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Grindwell Norton (GRINDWELL) — WATCH
@@ -24,6 +44,11 @@ tags: [research, dossier, capital-goods, abrasives, saint-gobain, watch]
 > Wonderful-ish business at a heroic price. India's #2 abrasives + ceramics maker, 51.66% owned
 > by Saint-Gobain, clean owner-earnings and 21-27% ROCE — but trading at ~54x earnings, ~56%
 > above a generous intrinsic value. Quality is real; the price is not. **Watch, don't buy.**
+
+## One-line thesis
+
+Grindwell Norton (GNO) is the Indian listed arm of Saint-Gobain (parent holds 51.66%). It makes: - Abrasives — bonded, coated, super-abrasives (Norton brand). The cash engine; picks-and-shovels   to n
+
 
 ## 1. The business (understanding gate — IN circle)
 Grindwell Norton (GNO) is the Indian listed arm of Saint-Gobain (parent holds **51.66%**). It makes:

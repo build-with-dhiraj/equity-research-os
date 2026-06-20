@@ -1,0 +1,46 @@
+{
+  "ticker": "VMM",
+  "company": "Vishal Mega Mart Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 48,
+  "iv_base": 65,
+  "iv_high": 87,
+  "margin_of_safety_pct": -81.3,
+  "required_mos_pct": 40,
+  "buy_below": 39,
+  "sell_target": 87,
+  "current_price": 117.83,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[recognize-industry-differences-in-moats]]",
+    "[[focus-on-quality-and-value]]",
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[location-matters]]",
+    "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+    "[[invest-in-strong-brands-with-moats]]",
+    "[[adapt-to-local-tastes]]",
+    "[[seek-businesses-with-inevitability]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  ],
+  "one_line_thesis": "Vishal Mega Mart Ltd \u2014 held position under v2 review: AVOID at conv 2/5; live ~\u20b9118, base IV ~\u20b965, MoS -81.3% vs required 40%. Returns ~12.2% on capital.",
+  "graded": "2026-06-19",
+  "filters": {
+    "filter_1_circle": "pass",
+    "filter_2_moat": "partial",
+    "filter_3_owner_earnings": "pass",
+    "filter_4_management": "partial",
+    "filter_5_margin_of_safety": "fail",
+    "filter_6_opportunity_cost": "fail"
+  },
+  "fundamentals": {
+    "roce_pct": null,
+    "roe_pct": 12.15,
+    "fcf_positive_years": 4,
+    "pe": 65.82682,
+    "sector": "Consumer Cyclical"
+  }
+}

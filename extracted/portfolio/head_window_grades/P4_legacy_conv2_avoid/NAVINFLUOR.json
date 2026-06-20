@@ -1,0 +1,32 @@
+{
+  "ticker": "NAVINFLUOR",
+  "company": "Navin Fluorine International Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 2915,
+  "iv_base": 4143,
+  "iv_high": 6372,
+  "margin_of_safety_pct": -76.3,
+  "required_mos_pct": 40,
+  "buy_below": 5067,
+  "sell_target": 6372,
+  "current_price": 7407.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[invest-only-when-value-is-obvious]]"
+  ],
+  "one_line_thesis": "Navin Fluorine is a real specialty-fluorochemicals + CDMO franchise enjoying a sharp FY26 operating inflection (revenue +41%, PAT +130%, ROCE back to ~23%) as a heavy three-year capex cycle finally ra",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

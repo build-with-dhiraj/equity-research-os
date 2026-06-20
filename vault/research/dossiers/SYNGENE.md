@@ -3,46 +3,51 @@ note_type: dossier
 ticker: SYNGENE
 company: "Syngene International Ltd"
 sector: "Contract Research, Development & Manufacturing (CRO/CDMO) — pharma & biotech outsourcing"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 267.5
+iv_low: 142
+iv_base: 267
+iv_high: 388
+intrinsic_value_estimate: 267
 intrinsic_value_low: 142.0
 intrinsic_value_high: 388.2
-current_price: 458.55
+buy_below: 160
+sell_target: 388
+current_price: 440.0
 margin_of_safety_pct: -71.4
 required_mos_pct: 40
-buy_below: 160.5
-sell_target: 388.2
-expected_irr_pct: 6.4
+clears_bar: false
+kill_criteria: 
+created: 2026-06-13
+- "Biocon parent governance / related-party drag: "any sign the captive-to-Biocon relationship or promoter-group capital needs subordinate Syngene minority interests."
+- "Earnings keep going backwards: "another year of flat/declining PAT and EBITDA-margin compression below ~28% confirms the toll-booth thesis is broken and the business is a price-taker, not a moat."
+- "ROCE stays structurally below cost of capital (~12%): "a quality-CDMO thesis requires returns ABOVE Ke. Two more sub-10% ROCE years means the narrative (Biocon-backed, WuXi-displacement) is just narrative — the business destroys value at the reinvestment margin."
+- "WuXi-displacement optionality fails to convert: "if the 'institutional capital flees China CDMO' tailwind does NOT show up as accelerating revenue + margin recovery by FY28, the entire bull case was a story."
 beats_index_hurdle: false
+expected_irr_pct: 6.4
 cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-oriented-analysis]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[avoid-overdiversification]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-kill_criteria:
-  - "Earnings keep going backwards: another year of flat/declining PAT and EBITDA-margin compression below ~28% confirms the toll-booth thesis is broken and the business is a price-taker, not a moat."
-  - "ROCE stays structurally below cost of capital (~12%): a quality-CDMO thesis requires returns ABOVE Ke. Two more sub-10% ROCE years means the narrative (Biocon-backed, WuXi-displacement) is just narrative — the business destroys value at the reinvestment margin."
-  - "Biocon parent governance / related-party drag: any sign the captive-to-Biocon relationship or promoter-group capital needs subordinate Syngene minority interests."
-  - "WuXi-displacement optionality fails to convert: if the 'institutional capital flees China CDMO' tailwind does NOT show up as accelerating revenue + margin recovery by FY28, the entire bull case was a story."
-created: 2026-06-13
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
 ---
 
 # Syngene International Ltd (SYNGENE)
@@ -57,7 +62,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Syngene is a genuinely high-quality, institutionally-credible Indian CRO/CDMO (Biocon-parented) that *bulls* frame as a beneficiary of the "WuXi moment" — global pharma capital fleeing Chinese CDMOs toward trusted alternatives — but the current numbers describe a business whose earnings went **backwards** (PAT ₹496cr → ₹317cr, −36% YoY in FY26), whose margins are **compressing** (EBITDA 34% → 29%), and whose ROCE (~8.4%) sits **below its cost of capital**, all priced at **~58× trailing earnings**. The moat-and-optionality story may eventually be real; the price you are asked to pay today gives you no margin of safety and a sub-hurdle expected return. This is a WATCH, not a buy.
+Syngene is a genuinely high-quality, institutionally-credible Indian CRO/CDMO (Biocon-parented) that bulls frame as a beneficiary of the "WuXi moment" — global pharma capital fleeing Chinese CDMOs tow
+
 
 ## What the business actually does (in plain terms)
 

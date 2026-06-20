@@ -1,0 +1,24 @@
+{
+  "ticker": "SUNDRMFAST",
+  "company": "Sundram Fasteners Ltd",
+  "as_of": "2026-06-20T02:19:12.973639+00:00",
+  "units": 1,
+  "market_value": 878.55,
+  "avg_cost": 966.7,
+  "live_price": 878.55,
+  "pl_pct": -9.1,
+  "pnl_if_sold_full": -88.15,
+  "verdict": "WATCH",
+  "conv": 3,
+  "mos_pct": -45.6,
+  "iv_base": 588.0,
+  "sell_pct_v2": 50,
+  "dossier_path": "vault/research/dossiers/SUNDRMFAST.md",
+  "wc": {
+    "covered": false,
+    "target_hit": false,
+    "fair_value": null,
+    "upside_to_fv_pct": null
+  },
+  "note": "Facts only \u2014 not authoritative for democratic votes"
+}

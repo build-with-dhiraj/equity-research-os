@@ -1,0 +1,32 @@
+{
+  "ticker": "BBL",
+  "company": "Bharat Bijlee Ltd",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "WATCH",
+  "iv_low": 1700,
+  "iv_base": 2025,
+  "iv_high": 2700,
+  "margin_of_safety_pct": -4.6,
+  "required_mos_pct": 40,
+  "buy_below": 1215,
+  "sell_target": 2700,
+  "current_price": 2825.0,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[related-party-loan-and-pledge-chain-analysis]]",
+    "[[test-for-inflated-cash-balances-and-bank-confirmations]]"
+  ],
+  "one_line_thesis": "Bharat Bijlee is a 80-year-old electrical engineering company riding India's power-infrastructure build-out \u2014 but it is a solid industrial manufacturer, not a franchise-moat compounder, and at the cur",
+  "graded": "2026-06-19",
+  "forensic_verdict": "CLEAN"
+}

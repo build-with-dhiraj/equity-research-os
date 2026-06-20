@@ -3,43 +3,45 @@ note_type: dossier
 ticker: UNIMECH
 company: "Unimech Aerospace & Manufacturing Ltd"
 sector: "Aerospace & defence precision-engineering CDMO — build-to-print tooling, jigs, fixtures, sub-assemblies (capital-goods)"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 490.0
-current_price: 1146.85
-margin_of_safety_pct: -134.1
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[capital-allocation-matters]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[invest-only-when-value-is-obvious]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[avoid-speculation-and-stick-to-understandable-businesses]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[evaluate-decisions-by-opportunity-cost-in-time]]"
-  - "[[play-in-your-circle-of-competence]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-  - "[[systematic-filtering-and-inversion]]"
-  - "[[avoid-creating-unrealistic-expectations]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-kill_criteria:
-  - "Buy-trigger, not kill: post-storm earnings durability proven across several quarters — the Q3 FY26 collapse (PAT Rs 2.4cr, revenue halved QoQ) was a 10x single-quarter earnings swing; one recovery quarter (Q4 FY26) is not proof. WATCH until lumpiness narrows into a demonstrable, repeatable run-rate, not a sawtooth."
-  - "Buy-trigger, not kill: a price far below a conservative IV (a real margin of safety) rather than ~18% off the 52-week high — the writer's own 'plummeting price = MoS entry' has NOT arrived; entry today is above even the high-case IV."
-  - "The idle Rs 465cr net-cash pile (IPO proceeds) is deployed into low-return capacity, M&A, or it just sits — destroying the high pre-IPO ROCE permanently. Capital allocation of that cash is THE thing to judge; a fragile new IPO that misallocates its war-chest is uninvestable. Watch incremental ROCE on deployed capital, not headline cash."
-  - "Customer / order concentration shock — a top-OEM programme loss or an aero/defence order-cycle air-pocket the lumpy book cannot backfill. The moat is a designed-in, certification-gated supplier position; designed-in positions break when the platform or the customer relationship breaks, and a single quarter already showed how violent that swing is."
-  - "Permanent disqualifier if it fires: equity raised to plug operating losses, or cumulative FCF stays negative across the next multi-year capex cycle — the signature of a business that consumes owner cash while growing the top line. 4-yr cumulative FCF is already ~ -Rs 19.5cr."
+iv_low: 368
+iv_base: 490
+iv_high: 662
+intrinsic_value_estimate: 490
+buy_below: 294
+sell_target: 662
+current_price: 1195.5
+margin_of_safety_pct: -144.0
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Buy-trigger, not kill: "a price far below a conservative IV (a real margin of safety) rather than ~18% off the 52-week high — the writer's own 'plummeting price = MoS entry' has NOT arrived; entry today is above even the high-case IV."
+- "Permanent disqualifier if it fires: "equity raised to plug operating losses, or cumulative FCF stays negative across the next multi-year capex cycle — the signature of a business that consumes owner cash while growing the top line. 4-yr cumulative FCF is already ~ -Rs 19.5cr."
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
 ---
 
 # Unimech Aerospace & Manufacturing Ltd (UNIMECH)
@@ -54,7 +56,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Unimech is a real, high-certification aerospace-and-defence precision-engineering CDMO with genuine operational strengths (build-to-print/build-to-spec tooling, jigs, fixtures and sub-assemblies, ~70% gross margins, 43-57% pre-IPO ROCE) — but it is a freshly-listed, unproven, non-linear IPO whose earnings cratered 10x QoQ in Q3 FY26, whose four-year cumulative free cash flow is *negative*, and which trades at 92x trailing earnings (PAT down 24% YoY) only ~18% off its all-time high, so there is no margin of safety, the IRR does not beat the index, and the only honest call — the writer's own — is wait-and-watch until the business earns a Lindy track record and the price offers a real discount.
+Unimech is a real, high-certification aerospace-and-defence precision-engineering CDMO with genuine operational strengths (build-to-print/build-to-spec tooling, jigs, fixtures and sub-assemblies, ~70%
+
 
 ## What the business actually does (in plain terms)
 

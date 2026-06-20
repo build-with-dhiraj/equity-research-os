@@ -1,5 +1,5 @@
 {
-  "company": "Linde India",
+  "company": "Linde India Ltd",
   "model": "capital-goods",
   "step": "verdict",
   "filters": [
@@ -8,6 +8,7 @@
     "opportunity-cost"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What qualifies a business like a capital-goods / industrial business to be held forever, and what would justify selling it?",
@@ -33,7 +34,29 @@
         "opportunity-cost",
         "margin-of-safety"
       ],
-      "rrf_score": 0.03252,
+      "rrf_score": 0.03279,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
+      "applies_to_model": [
+        "capital-goods",
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.03226,
       "retrieved_by": [
         0,
         1
@@ -63,28 +86,6 @@
       ]
     },
     {
-      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
-      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
-      "slug": "competitive-advantages-increase-value-over-time",
-      "citation": "[[competitive-advantages-increase-value-over-time]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
-      "applies_to_model": [
-        "capital-goods",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "owner-earnings"
-      ],
-      "rrf_score": 0.032,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
       "claim": "When you find a truly wonderful business, hold it for the long term, as patience with such holdings can offset many mediocre decisions.",
       "path": "vault/mentors/warren-buffett/atomic/patience-with-wonderful-businesses-pays.md",
       "slug": "patience-with-wonderful-businesses-pays",
@@ -100,7 +101,29 @@
         "moat",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02878,
+      "rrf_score": 0.02899,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.02661,
       "retrieved_by": [
         0,
         1
@@ -144,9 +167,29 @@
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.01639,
+      "rrf_score": 0.01587,
       "retrieved_by": [
         1
+      ]
+    },
+    {
+      "claim": "The preferred holding period for a high-quality business with a durable competitive advantage is forever.",
+      "path": "vault/mentors/charlie-munger/atomic/hold-quality-businesses-long-term.md",
+      "slug": "hold-quality-businesses-long-term",
+      "citation": "[[hold-quality-businesses-long-term]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.01587,
+      "retrieved_by": [
+        0
       ]
     }
   ]

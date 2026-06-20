@@ -1,0 +1,32 @@
+{
+  "ticker": "CERA",
+  "company": "Cera Sanitaryware Ltd",
+  "brain_model": "consumer-brand",
+  "understanding": "in",
+  "conviction_level": 3,
+  "verdict": "AVOID",
+  "iv_low": 3750,
+  "iv_base": 5000,
+  "iv_high": 6750,
+  "margin_of_safety_pct": -14.5,
+  "required_mos_pct": 25,
+  "buy_below": 3750,
+  "sell_target": 6750,
+  "current_price": 6373.5,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[seek-moats-and-owner-minded-management]]",
+    "[[align-incentives-for-franchise-success]]",
+    "[[intangible-assets-can-be-as-real-as-tangible-assets]]",
+    "[[prefer-businesses-with-customer-funding]]",
+    "[[focus-on-long-term-brand-value]]",
+    "[[customer-love-as-indicator-of-moat]]",
+    "[[preserve-culture-and-low-markup-for-moat]]",
+    "[[earn-customer-trust-every-day]]",
+    "[[quality-vs-price-value-proposition]]",
+    "[[business-model-matters-in-capital-returns]]"
+  ],
+  "one_line_thesis": "Cera is India's #2 sanitaryware brand with a lean asset-light model, clean FCF, and a founder-owner; the moat is real but narrower and more replicable than it looks \u2014 at \u20b95,855 the stock prices in 15%",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

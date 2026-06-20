@@ -3,43 +3,46 @@ note_type: dossier
 ticker: DIVISLAB
 company: "Divi's Laboratories Ltd"
 sector: "Pharmaceutical APIs / Custom Synthesis (CDMO)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 4969.0
+iv_low: 3298
+iv_base: 4969
+iv_high: 7151
+intrinsic_value_estimate: 4969
 intrinsic_value_low: 3298.0
 intrinsic_value_high: 7151.0
-current_price: 6638.0
+buy_below: 2981
+sell_target: 7151
+current_price: 6751.0
 margin_of_safety_pct: -33.6
 required_mos_pct: 40
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[seek-disconfirming-evidence]]"
-kill_criteria:
-  - "A USFDA/regulatory failure (import alert / OAI / 483 escalation) at a Divi's plant — the moat IS regulatory trust + clean track record; a major data-integrity or GMP breach structurally impairs the foundry franchise."
-  - "Chinese API/CDMO competition compressing the commodity-generic-API leg's pricing to the point margins compress structurally below the high-20s — the moat is being commoditised, not defended."
-  - "Customer concentration shock — loss or in-housing of a top custom-synthesis customer (the CDMO leg is where the re-rating optionality lives; losing an anchor customer breaks the captivity thesis)."
-  - "The capex super-cycle (Kakinada) fails to convert: 3+ more years of FCF being eaten by capex with no commensurate step-up in revenue/PAT — the 'fab capacity compounds' bet is falsified and the capital-heavy phase becomes permanent, not transitional."
+clears_bar: false
+kill_criteria: 
 created: 2026-06-13
+- "The capex super-cycle (Kakinada) fails to convert: "3+ more years of FCF being eaten by capex with no commensurate step-up in revenue/PAT — the 'fab capacity compounds' bet is falsified and the capital-heavy phase becomes permanent, not transitional."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[measure-your-own-risk-tolerance]]"
 ---
 
 # Divi's Laboratories Ltd (DIVISLAB)
@@ -53,7 +56,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Divi's is a genuinely wonderful, fortress-balance-sheet API + custom-synthesis manufacturer that the bull (the Substack writer) wants to re-rate as the "TSMC of pharma" — a trusted CDMO foundry big pharma outsources its hardest chemistry to. The business box is ticked; the price box fails hard. At 68x trailing earnings with a ~1.5% entry yield and free cash flow currently consumed almost entirely by the Kakinada capex cycle, there is no margin of safety, and the conservative long-term IRR sits below the ~9-10% Nifty hurdle in every case except a sustained high-teens-growth scenario that also holds a rich exit multiple. This is a WATCH, not a buy — the right action is to wait for a materially cheaper entry (closer to ~40-45x on forward earnings).
+Divi's is a genuinely wonderful, fortress-balance-sheet API + custom-synthesis manufacturer that the bull (the Substack writer) wants to re-rate as the "TSMC of pharma" — a trusted CDMO foundry big ph
+
 
 ## What the business actually does (in plain terms)
 

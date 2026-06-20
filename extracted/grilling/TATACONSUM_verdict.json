@@ -1,6 +1,6 @@
 {
-  "company": "Tata Consumer Products",
-  "model": "consumer-brand",
+  "company": "Tata Consumer Products Ltd",
+  "model": "commodity-cyclical",
   "step": "verdict",
   "filters": [
     "moat",
@@ -8,76 +8,140 @@
     "opportunity-cost"
   ],
   "entities": [],
+  "corpus": "binding",
   "route": "scoped",
   "questions": [
-    "What qualifies a business like a consumer-brand business to be held forever, and what would justify selling it?",
+    "What qualifies a business like a commodity / cyclical business to be held forever, and what would justify selling it?",
     "Why concentrate in a handful of wonderful businesses and act rarely instead of building a long buy-list?"
   ],
   "azure_calls": 0,
   "degraded": false,
   "principles": [
     {
-      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
-      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
-      "slug": "seek-moats-and-owner-minded-management",
-      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
+      "slug": "technology-can-destroy-commodity-businesses",
+      "citation": "[[technology-can-destroy-commodity-businesses]]",
       "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
       "applies_to_model": [
-        "general",
-        "consumer-brand"
+        "commodity-cyclical"
       ],
       "applies_to_filter": [
         "moat",
-        "owner-earnings",
-        "management",
-        "circle",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03333,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
+      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
+      "slug": "avoid-commoditized-businesses",
+      "citation": "[[avoid-commoditized-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.03252,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
+      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
+      "slug": "moats-matter-in-commodity-industries",
+      "citation": "[[moats-matter-in-commodity-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1982]]",
+      "applies_to_model": [
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.0328,
+      "rrf_score": 0.03175,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "Invest in businesses whose core products possess a high degree of inevitability and enduring dominance.",
-      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-inevitability.md",
-      "slug": "seek-businesses-with-inevitability",
-      "citation": "[[seek-businesses-with-inevitability]]",
-      "mentor": "warren-buffett",
+      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
+      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
+      "slug": "low-cost-producer-as-strong-moat",
+      "citation": "[[low-cost-producer-as-strong-moat]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
       "applies_to_model": [
         "consumer-brand",
+        "commodity-cyclical",
         "general"
       ],
       "applies_to_filter": [
         "moat",
-        "circle"
+        "margin-of-safety"
       ],
-      "rrf_score": 0.03125,
+      "rrf_score": 0.03132,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "Understand that some industries, like food, inherently lack the certainty and dominance found in others, such as soft drinks or shaving products.",
-      "path": "vault/mentors/warren-buffett/atomic/recognize-industry-differences-in-moats.md",
-      "slug": "recognize-industry-differences-in-moats",
-      "citation": "[[recognize-industry-differences-in-moats]]",
-      "mentor": "warren-buffett",
+      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
+      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+      "slug": "underappreciated-moats-in-commodity-businesses",
+      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
       "applies_to_model": [
-        "consumer-brand",
-        "general"
+        "bank",
+        "commodity-cyclical"
       ],
       "applies_to_filter": [
-        "circle",
         "moat"
+      ],
+      "rrf_score": 0.03101,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "In essential, capital-intensive industries, seeking a reasonable return on investment is sufficient and sustainable, rather than expecting spectacular returns.",
+      "path": "vault/mentors/warren-buffett/atomic/reasonable-returns-are-acceptable-in-essential-industries.md",
+      "slug": "reasonable-returns-are-acceptable-in-essential-industries",
+      "citation": "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-charlie-rose-november-13-2009]]",
+      "applies_to_model": [
+        "utility-psu",
+        "capital-goods",
+        "commodity-cyclical"
+      ],
+      "applies_to_filter": [
+        "opportunity-cost",
+        "margin-of-safety"
       ],
       "rrf_score": 0.03054,
       "retrieved_by": [
@@ -86,113 +150,45 @@
       ]
     },
     {
-      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
-      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
-      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
+      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
+      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
+      "slug": "avoid-easy-lending-bubbles",
+      "citation": "[[avoid-easy-lending-bubbles]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
+      "source_note": "[[berkshire-cnbc-meeting-2005]]",
       "applies_to_model": [
-        "consumer-brand"
+        "bank",
+        "commodity-cyclical",
+        "general"
       ],
       "applies_to_filter": [
-        "moat",
-        "circle"
+        "margin-of-safety",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.03002,
+      "rrf_score": 0.02964,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "The long-term success of a parent company depends on ensuring that its franchisees are able to build valuable, profitable businesses.",
-      "path": "vault/mentors/charlie-munger/atomic/align-incentives-for-franchise-success.md",
-      "slug": "align-incentives-for-franchise-success",
-      "citation": "[[align-incentives-for-franchise-success]]",
-      "mentor": "charlie-munger",
+      "claim": "When you find a truly wonderful business, hold it for the long term, as patience with such holdings can offset many mediocre decisions.",
+      "path": "vault/mentors/warren-buffett/atomic/patience-with-wonderful-businesses-pays.md",
+      "slug": "patience-with-wonderful-businesses-pays",
+      "citation": "[[patience-with-wonderful-businesses-pays]]",
+      "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "source_note": "[[berkshire-letter-2023]]",
       "applies_to_model": [
-        "consumer-brand",
         "general"
       ],
       "applies_to_filter": [
         "circle",
         "moat",
-        "owner-earnings",
-        "management"
+        "opportunity-cost"
       ],
-      "rrf_score": 0.02996,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "A good location is essential for attracting customers and achieving business success.",
-      "path": "vault/mentors/warren-buffett/atomic/location-matters.md",
-      "slug": "location-matters",
-      "citation": "[[location-matters]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[webisode-1-lemons-to-lemonade-warren-buffett-s-secret-millionaires-club]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat"
-      ],
-      "rrf_score": 0.02988,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Deliver superior quality at a compelling price point to create lasting customer loyalty and competitive advantage.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
-      "slug": "focus-on-quality-and-value",
-      "citation": "[[focus-on-quality-and-value]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.02986,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Favor investing in businesses whose long-term economics are predictable and unlikely to be disrupted by technological or other major change.",
-      "path": "vault/mentors/warren-buffett/atomic/seek-predictable-businesses.md",
-      "slug": "seek-predictable-businesses",
-      "citation": "[[seek-predictable-businesses]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "utility-psu",
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.02955,
+      "rrf_score": 0.02797,
       "retrieved_by": [
         0,
         1

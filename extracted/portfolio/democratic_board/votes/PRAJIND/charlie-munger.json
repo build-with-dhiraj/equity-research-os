@@ -1,0 +1,49 @@
+{
+  "director": "charlie-munger",
+  "display": "Charlie Munger",
+  "layer": "mentor",
+  "ticker": "PRAJIND",
+  "ballot": "SELL_100",
+  "confidence": "high",
+  "cited_vault_path": "vault/mentors/charlie-munger/atomic/do-not-panic-sell-in-downturns.md",
+  "claim_excerpt": "Investors should avoid panic selling during market downturns and remain patient, as markets historically recover and reward long-term holders.",
+  "method": "heuristic",
+  "atomics": [
+    {
+      "rank": 1,
+      "score": 0.016667,
+      "vault_path": "vault/mentors/charlie-munger/atomic/do-not-panic-sell-in-downturns.md",
+      "claim": "Investors should avoid panic selling during market downturns and remain patient, as markets historically recover and reward long-term holders.",
+      "slug": "do-not-panic-sell-in-downturns"
+    },
+    {
+      "rank": 2,
+      "score": 0.016393,
+      "vault_path": "vault/mentors/charlie-munger/atomic/align-actions-with-long-term-shareholder-interests.md",
+      "claim": "Management should only sell shares at prices that are fair to existing shareholders and reflect the intrinsic value of the business.",
+      "slug": "align-actions-with-long-term-shareholder-interests"
+    },
+    {
+      "rank": 3,
+      "score": 0.016129,
+      "vault_path": "vault/mentors/charlie-munger/raw/charlie-munger-secrets-to-getting-rich.md",
+      "claim": "Charlie Munger Secrets To Getting Rich",
+      "slug": "charlie-munger-secrets-to-getting-rich"
+    },
+    {
+      "rank": 4,
+      "score": 0.015873,
+      "vault_path": "vault/mentors/charlie-munger/atomic/repurchase-only-below-intrinsic-value.md",
+      "claim": "Shares should only be repurchased when they are trading below a conservative estimate of intrinsic value, ensuring remaining shareholders are better off after the buyback.",
+      "slug": "repurchase-only-below-intrinsic-value"
+    },
+    {
+      "rank": 5,
+      "score": 0.015625,
+      "vault_path": "vault/mentors/charlie-munger/atomic/reevaluate-holdings-as-facts-change.md",
+      "claim": "Continuously reevaluate your investments as industry dynamics and competitive positions change, even if the process is gradual.",
+      "slug": "reevaluate-holdings-as-facts-change"
+    }
+  ],
+  "runoff_options": null
+}

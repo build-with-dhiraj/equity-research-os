@@ -1,25 +1,49 @@
 ---
 ticker: NAUKRI
-name: Info Edge (India) Ltd
-exchange: NSE
-sector: Internet / Online Classifieds + Investment Holding
+sector: "Internet / Online Classifieds + Investment Holding"
+brain_model: platform
 model: platform
+machinery: v2
+graded: 2026-06-19
 verdict: WATCH
-conviction: 3
-live_price: 997.65
+verdict_v2: WATCH
+conviction_level: 3
+understanding: in
+iv_low: 0
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0
+buy_below: 0
+sell_target: 0
+current_price: 978.15
+margin_of_safety_pct: -99.0
+required_mos_pct: 25
+clears_bar: false
 as_of: 2026-06-16
+conviction: 3
 data_quality: SOURCED
-tags: [dossier, platform, internet, holdco, naukri, info-edge]
+exchange: NSE
+live_price: 997.65
+name: "Info Edge (India) Ltd"
+cites_principles:
+  - "[[industry-context-matters]]"
+  - "[[stay-within-circle-of-competence]]"
+  - "[[circle-of-competence]]"
+  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
+  - "[[know-the-edge-of-your-competency]]"
+  - "[[circle-of-competence-discipline]]"
+  - "[[recognizing-great-businesses-is-hard-and-competitive]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Info Edge (India) Ltd (NAUKRI)
 
 ## One-line thesis
+
 A genuinely wonderful, near-monopoly recruitment platform (Naukri.com) — high margin, recurring,
-network-effect-protected — wrapped inside a holding company that also funds loss-making consumer
-verticals (99acres, Jeevansaathi, Shiksha) and runs a large quasi-VC portfolio (listed stakes in
-Eternal/Zomato and PB Fintech/Policybazaar). The crown jewel is FOREVER-grade; the wrapper is not,
-and at ₹998 the whole sits at ~base intrinsic value with no margin of safety.
+
 
 ## What the business actually does (in plain terms)
 Three distinct things bolted into one ticker:

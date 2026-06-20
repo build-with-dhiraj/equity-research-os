@@ -1,38 +1,46 @@
 ---
 note_type: dossier
 ticker: TINNA
-company: Tinna Rubber and Infrastructure Ltd
-sector: End-of-life tyre / rubber recycling (crumb rubber, CRMB, MRP, recovered carbon black)
-status: researching
+company: "Tinna Rubber and Infrastructure Ltd"
+sector: "End-of-life tyre / rubber recycling (crumb rubber, CRMB, MRP, recovered carbon black)"
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: researching
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 540.0
+iv_low: 405
+iv_base: 540
+iv_high: 729
+intrinsic_value_estimate: 540
+buy_below: 324
+sell_target: 729
 current_price: 868.0
 margin_of_safety_pct: -37.8
-cites_principles:
-- '[[use-inversion-to-avoid-adverse-outcomes]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[prefer-businesses-resistant-to-change-and-competition]]'
-- '[[prioritize-durable-competitive-advantage]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[moats-drive-long-term-value]]'
-- '[[focus-on-durable-moats]]'
-- '[[focus-on-owners-earnings]]'
-- '[[owner-earnings-focus]]'
-- '[[owners-earnings-vs-accounting-earnings]]'
-- '[[owner-earnings-vs-accounting-earnings]]'
-- '[[intrinsic-value-discount-to-value]]'
-- '[[excellence-not-required-for-profit-in-monopolies]]'
-kill_criteria:
-- The CRMB refinery-blending mandate is never gazetted (or is gazetted but voluntary/unenforced) — the 4x demand-step the thesis rests on simply does not arrive, leaving a commodity processor on a Heroic multiple.
-- Margin compression from end-of-life-tyre (ELT) feedstock cost inflation or from competitors entering once the regulatory qualification barrier is cleared — the 99% recovery / cost edge proves replicable and CRM/CRMB reprices toward commodity economics.
-- 'Sustained negative owner earnings: expansion capex (>15% of revenue) stays elevated for years without the revenue step materialising, so reported PAT never converts to distributable cash and the balance sheet levers up past D/E 0.5.'
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- 'Sustained negative owner earnings: "expansion capex (>15% of revenue) stays elevated for years without the revenue step materialising, so reported PAT never converts to distributable cash and the balance sheet levers up past D/E 0.5.'"
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[focus-on-quality-over-cheapness]]"
 ---
 
 # Tinna Rubber and Infrastructure Ltd (TINNA)
@@ -46,7 +54,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Tinna is the dominant (60–80% share), highest-recovery, port-proximate integrated end-of-life-tyre recycler in India, and it is *operationally* excellent — but the entire bull case rests on a NITI-Aayog/MoEFCC-**recommended** (not yet gazetted) refinery-level CRMB blending mandate that would 4x the addressable market, and at ~Rs 868 the market is already paying in full for a catalyst that has not arrived; this is buying a policy hope at a Heroic price, which is the opposite of a Buffett/Munger setup.
+Tinna is the dominant (60–80% share), highest-recovery, port-proximate integrated end-of-life-tyre recycler in India, and it is operationally excellent — but the entire bull case rests on a NITI-Aayog
+
 
 ## What the business actually does (in plain terms)
 

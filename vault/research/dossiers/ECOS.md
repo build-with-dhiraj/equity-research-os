@@ -1,36 +1,48 @@
 ---
 note_type: dossier
 ticker: ECOS
-company: ECOS (India) Mobility & Hospitality Limited
-sector: Corporate mobility — chauffeur-driven car rental (CCR) & employee transportation services (ETS); asset-light
-status: researching
+company: "ECOS (India) Mobility & Hospitality Limited"
+sector: "Corporate mobility — chauffeur-driven car rental (CCR) & employee transportation services (ETS); asset-light"
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
+status: researching
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 129.1
+iv_low: 97
+iv_base: 129
+iv_high: 174
+intrinsic_value_estimate: 129
+buy_below: 77
+sell_target: 174
 current_price: 125.82
 margin_of_safety_pct: 2.5
-cites_principles:
-- '[[do-not-be-charmed-by-moats-alone]]'
-- '[[buy-quality-businesses-over-cheap-assets]]'
-- '[[sell-when-competitive-advantage-erodes]]'
-- '[[focus-on-durable-competitive-advantage]]'
-- '[[advantages-of-scale-and-moats]]'
-- '[[seek-businesses-with-wide-moats]]'
-- '[[focus-on-durable-moats]]'
-- '[[profitable-float-over-growth]]'
-- '[[demand-a-margin-of-safety]]'
-- '[[intrinsic-value-discount-to-value]]'
-- '[[wonderful-business-at-fair-price]]'
-kill_criteria:
-- 'Margin spiral continues: EBITDA margin stays at/below ~11.5% for another 2-3 quarters with no operating-leverage inflection at the promised Rs 1,000-1,200cr revenue run-rate — confirms the cheapness is a value trap, not an opportunity.'
-- 'Ride-hailing/tech encroachment commoditizes ETS: Uber''s new India ETS vertical (launched early 2026 in the 6 metros = 92% of GCCs), MoveInSync, Routematic or Lithium take share or force a price war ECOS cannot win without further margin loss.'
-- 'Client concentration shock: loss of a top-25 client (top 25 = ~46% of revenue) or escalation of the litigated ~Rs 8cr account into broader receivables/doubtful-debt problems — recurring ''one-time'' provisions become structural.'
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-11
+- 'Client concentration shock: "loss of a top-25 client (top 25 = ~46% of revenue) or escalation of the litigated ~Rs 8cr account into broader receivables/doubtful-debt problems — recurring ''one-time'' provisions become structural.'"
+- 'Margin spiral continues: "EBITDA margin stays at/below ~11.5% for another 2-3 quarters with no operating-leverage inflection at the promised Rs 1,000-1,200cr revenue run-rate — confirms the cheapness is a value trap, not an opportunity.'"
+- 'Ride-hailing/tech encroachment commoditizes ETS: "Uber''s new India ETS vertical (launched early 2026 in the 6 metros = 92% of GCCs), MoveInSync, Routematic or Lithium take share or force a price war ECOS cannot win without further margin loss.'"
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[prefer-businesses-with-customer-funding]]"
 ---
 
 # ECOS (India) Mobility & Hospitality Limited (ECOS)
@@ -44,7 +56,8 @@ created: 2026-06-11
 
 ## One-line thesis
 
-ECOS is India's largest asset-light corporate car-rental and employee-transport operator — genuinely understandable, 30%+ ROCE, near debt-free, 67.8% promoter-owned, and one of the only "Undemanding" names in the book — **but its moat is relationship/route-density stickiness, not a structural barrier, and the live margin collapse (EBITDA 14.1%→11.6%) under ride-hailing and tech-platform encroachment is exactly the signature of a cheap multiple that is a value trap rather than a bargain.**
+ECOS is India's largest asset-light corporate car-rental and employee-transport operator — genuinely understandable, 30%+ ROCE, near debt-free, 67.8% promoter-owned, and one of the only "Undemanding"
+
 
 ## What the business actually does (in plain terms)
 

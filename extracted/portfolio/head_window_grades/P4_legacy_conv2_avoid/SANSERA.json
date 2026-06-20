@@ -1,0 +1,32 @@
+{
+  "ticker": "SANSERA",
+  "company": "Sansera Engineering Limited",
+  "brain_model": "commodity-cyclical",
+  "understanding": "in",
+  "conviction_level": 2,
+  "verdict": "AVOID",
+  "iv_low": 1520,
+  "iv_base": 2165,
+  "iv_high": 3125,
+  "margin_of_safety_pct": -25.7,
+  "required_mos_pct": 40,
+  "buy_below": 1299,
+  "sell_target": 3125,
+  "current_price": 2939.6,
+  "clears_bar": false,
+  "cites_principles": [
+    "[[technology-can-destroy-commodity-businesses]]",
+    "[[underappreciated-moats-in-commodity-businesses]]",
+    "[[avoid-commoditized-businesses]]",
+    "[[moats-matter-in-commodity-industries]]",
+    "[[low-cost-producer-as-strong-moat]]",
+    "[[reasonable-returns-are-acceptable-in-essential-industries]]",
+    "[[avoid-easy-lending-bubbles]]",
+    "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
+    "[[stability-required-for-intrinsic-value-estimation]]",
+    "[[demand-margin-of-safety-in-price]]"
+  ],
+  "one_line_thesis": "Sansera is a competent precision-engineering compounder selling a transferable forging/machining capability into higher-value verticals (xEV, aerospace, defence, non-auto) \u2014 the writer's \"compounding ",
+  "graded": "2026-06-19",
+  "forensic_verdict": null
+}

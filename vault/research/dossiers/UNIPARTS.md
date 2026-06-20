@@ -3,44 +3,45 @@ note_type: dossier
 ticker: UNIPARTS
 company: "Uniparts India Ltd"
 sector: "Off-highway vehicle (OHV) components — 3-point linkage systems & precision-machined parts; export-heavy to US/EU agri & construction OEMs (capital-goods, cyclical)"
-status: watch
+brain_model: commodity-cyclical
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 460.0
-current_price: 663.65
+iv_low: 345
+iv_base: 460
+iv_high: 621
+intrinsic_value_estimate: 460
+buy_below: 276
+sell_target: 621
+current_price: 681.3
 margin_of_safety_pct: -30.7
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[measure-your-own-risk-tolerance]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
-  - "[[opportunity-cost-and-concentration]]"
-  - "[[play-in-your-circle-of-competence]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-  - "[[systematic-filtering-and-inversion]]"
-kill_criteria:
-  - "Buy-trigger, not kill: a price materially below a conservative through-cycle IV (a real margin of safety), rather than ~1% off the 52-week high. The entry today is ~44% ABOVE the mid-cycle base IV and above even the high-case IV — there is no margin of safety on a name whose earnings have NOT reclaimed the FY23 peak."
-  - "Buy-trigger, not kill: through-cycle earnings power proven to STEP UP, not just recover. FY26 PAT Rs 158cr is a sharp rebound off the FY25 trough (Rs 88cr) but is still below the FY23 peak (Rs 205cr). Watch for a new peak that exceeds FY23 on a clean 12-month basis before underwriting growth — until then this is a recovering cyclical, not a compounder."
-  - "Structural loss of the US/EU off-highway export demand the business is levered to — a multi-year agri/construction-equipment capex down-cycle, OEM in-sourcing of 3-point-linkage/precision-machined content, or an FX regime that erodes the export margin. The FY25 trough (rev -27% vs FY23, PAT -57%) showed how violently global capex swings hit this P&L."
-  - "Customer / OEM concentration shock — loss of a top off-highway OEM programme that the order book cannot backfill. This is a tier-supplier position; designed-in supplier relationships break when the platform or the customer relationship breaks."
-  - "Working-capital discipline breaks: the WC ~Rs 586cr (inventory + receivables heavy, typical of export forging/machining) balloons faster than sales, FCF turns negative across a down-cycle, or the near-net-cash balance sheet (D/E ~0.18) is levered up to fund it. 4-yr FCF has been positive every year (Rs 221->164->149->144cr) but is DECLINING — that trend turning negative is the signature to kill on."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+- "Buy-trigger, not kill: "through-cycle earnings power proven to STEP UP, not just recover. FY26 PAT Rs 158cr is a sharp rebound off the FY25 trough (Rs 88cr) but is still below the FY23 peak (Rs 205cr). Watch for a new peak that exceeds FY23 on a clean 12-month basis before underwriting growth — until then this is a recovering cyclical, not a compounder."
+- "Working-capital discipline breaks: "the WC ~Rs 586cr (inventory + receivables heavy, typical of export forging/machining) balloons faster than sales, FCF turns negative across a down-cycle, or the near-net-cash balance sheet (D/E ~0.18) is levered up to fund it. 4-yr FCF has been positive every year (Rs 221->164->149->144cr) but is DECLINING — that trend turning negative is the signature to kill on."
+cites_principles:
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Uniparts India Ltd (UNIPARTS)
@@ -58,7 +59,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Uniparts India is a decent, asset-light, near-net-cash maker of off-highway-vehicle components (3-point linkage systems and precision-machined parts) for global agriculture and construction-equipment OEMs, with mid-cycle ROCE in the low-20s% and four straight years of positive free cash flow — but it is a **structurally cyclical, US/EU-export-dependent** tier supplier whose revenue and profit are still below the FY23 peak, whose returns swing violently with the global capex cycle (ROCE ~30% peak → ~13% trough), and which today trades only ~1% off its 52-week high at ~19x trailing earnings, so there is **no margin of safety**, the through-cycle IRR does not clearly beat the index, and the only honest call is **WATCH** until the price offers a real discount to a conservative through-cycle value and the earnings power proves it has stepped past the old peak.
+Uniparts India is a decent, asset-light, near-net-cash maker of off-highway-vehicle components (3-point linkage systems and precision-machined parts) for global agriculture and construction-equipment
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,54 +3,48 @@ note_type: dossier
 ticker: COHANCE
 company: "Cohance Lifesciences Ltd (formerly Suven Pharmaceuticals Ltd)"
 sector: "Pharma CDMO / specialty chemicals / API (complex chemistry, ADC, oligonucleotides)"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
+understanding: in
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 430.0
+iv_low: 290
+iv_base: 430
+iv_high: 620
+intrinsic_value_estimate: 430
 intrinsic_value_low: 290.0
 intrinsic_value_high: 620.0
-current_price: 427.0
+buy_below: 258
+sell_target: 620
+current_price: 405.65
 margin_of_safety_pct: 0.7
-required_margin_of_safety_pct: 40
-buy_below: 258.0
-sell_target: 620.0
-expected_irr_pct: 6.5
-beats_index_hurdle: false
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[invert-and-prevent-bad-decisions]]"
-  - "[[do-not-be-charmed-by-moats-alone]]"
-  - "[[circle-of-competence-and-simplicity]]"
-kill_criteria:
-  - "The destock proves structural, not transient — if FY27 revenue/EBITDA does NOT recover toward the FY25 run-rate as the two large CDMO molecules re-order, 'delayed' was a euphemism for 'broken' and the entire P/E-91 thesis is invalidated."
-  - "Client concentration bites again — a second large molecule de-stocks or churns, confirming the revenue base is a handful of lumpy contracts rather than a durable, diversified CDMO franchise."
-  - "Nacharam API+ disruption persists beyond FY27 or recurs — execution risk on the asset base turning into a chronic, not one-off, drag."
-  - "Merger value destruction — goodwill impairment, integration attrition of key chemists/clients, or capital-employed staying bloated (ROCE failing to climb back toward the high-teens) shows the Suven+Cohance combination diluted rather than compounded."
-  - "Management/owner-alignment breaks — the PE sponsor (Advent) block-distributes into the recovery, or Vohra's capital allocation turns to empire-building toward the '$1bn-by-2030' headline rather than per-share value."
+required_mos_pct: 40
+clears_bar: false
+kill_criteria: 
 created: 2026-06-16
+beats_index_hurdle: false
+expected_irr_pct: 6.5
+required_margin_of_safety_pct: 40
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-enduring-moats]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Cohance Lifesciences Ltd (COHANCE)
@@ -66,7 +60,8 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Cohance is a credibly-backed Indian CDMO with real complex-chemistry optionality (ADC, oligonucleotides) and a new heavyweight at the helm (ex-Cipla CEO Umang Vohra), pitched by Sajal Kapoor as the "skin in the game" quality operator versus Neuland/Laurus — but right now it is a business whose FY26 earnings have collapsed (PAT −63% YoY, four consecutive deteriorating quarters, ROCE ~4.8%), trading at a trailing P/E of ~91 that prices a 2027+ recovery *not yet visible in the run-rate*. The investable question is binary and unanswered: is the FY26 slump a "delayed business" (destock + Nacharam disruption that reverses) or a "broken business" (structurally lumpy, client-concentrated revenue that won't re-rate)? With no margin of safety and the disconfirming evidence still accumulating, this is a WATCH until the recovery is *shown*, not promised.
+Cohance is a credibly-backed Indian CDMO with real complex-chemistry optionality (ADC, oligonucleotides) and a new heavyweight at the helm (ex-Cipla CEO Umang Vohra), pitched by Sajal Kapoor as the "s
+
 
 ## What the business actually does (in plain terms)
 

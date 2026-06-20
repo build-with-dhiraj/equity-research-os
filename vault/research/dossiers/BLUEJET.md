@@ -3,48 +3,50 @@ note_type: dossier
 ticker: BLUEJET
 company: "Blue Jet Healthcare Ltd"
 sector: "Specialty chemicals / pharma intermediates — contrast-media intermediates, high-intensity sweeteners, CDMO"
-status: watch
+brain_model: general
+machinery: v2
+graded: 2026-06-19
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
+understanding: in
+status: watch
 filter_1_circle: partial
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_low: 245
+iv_low: 245
+iv_base: 388
+iv_high: 638
 intrinsic_value_estimate: 388
+intrinsic_value_low: 245
 intrinsic_value_high: 638
-current_price: 512.5
-margin_of_safety_pct: -32.1
-required_margin_of_safety_pct: 25
-expected_irr_pct: 6.9
-beats_index_hurdle: false
 buy_below: 291
 sell_target: 638
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[buy-at-a-significant-discount]]"
-  - "[[quality-over-price-in-investing]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[circle-of-competence-as-a-shield-against-misjudgment-biases]]"
-kill_criteria:
-  - "GE Healthcare (the ~63% historic concentration) qualifies a second source (e.g. Divi's) and shifts volume — a single-customer pricing/volume shock that the diversified sweeteners + CDMO cannot offset."
-  - "The CDMO 'optionality' fails to convert: Bempedoic ramp stalls, Esperion further diversifies away from the supply chain, and the Phase-III pipeline does not graduate — leaving a richly-priced contrast-media-plus-saccharin core that no longer justifies a 30x+ multiple."
-  - "The Sucralose/new-sweetener greenfield (Vizag) becomes a capex sink that earns below cost of capital because China dumps sucralose the way it dumped saccharin in FY24 (sweetener revenue −30%)."
-  - "Promoter OFS overhang (79% → must reach 75% by Oct 2026) turns into sustained distribution that the float cannot absorb, compressing the multiple structurally rather than cyclically."
-  - "Owner-earnings divergence: reported PAT keeps printing while FCF stays thin/negative on perpetual greenfield capex — the business never actually converts profit to distributable cash across a full cycle."
+current_price: 512.95
+margin_of_safety_pct: -32.1
+required_mos_pct: 25
+clears_bar: false
+kill_criteria: 
 created: 2026-06-13
+- "Owner-earnings divergence: "reported PAT keeps printing while FCF stays thin/negative on perpetual greenfield capex — the business never actually converts profit to distributable cash across a full cycle."
+- "The CDMO 'optionality' fails to convert: "Bempedoic ramp stalls, Esperion further diversifies away from the supply chain, and the Phase-III pipeline does not graduate — leaving a richly-priced contrast-media-plus-saccharin core that no longer justifies a 30x+ multiple."
+beats_index_hurdle: false
+expected_irr_pct: 6.9
+required_margin_of_safety_pct: 25
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[moat-pricing-power-and-inflation-protection]]"
+  - "[[prioritize-business-and-management-quality]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
 ---
 
 # Blue Jet Healthcare Ltd (BLUEJET)
@@ -60,7 +62,8 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Blue Jet is a genuinely moaty "invisible supplier" — the validated intermediates maker sitting inside the contrast-media oligopoly (GE, Bracco, Guerbet, Bayer) and the last non-Chinese pharma-grade saccharin producer — but it is a *narrow, customer-concentrated, lumpy* franchise whose entire bull case is unproven CDMO/Sucralose **optionality**, and at ₹512.5 (~35x trailing, ~33x normalized) the market is already paying for that optionality to fire. A wonderful-ish business at an unwonderful price: the quality is real, the price gives no margin of safety, and the honest expected return sits below the index hurdle. **Watch, don't buy — the thesis only turns ownable near ₹290.**
+Blue Jet is a genuinely moaty "invisible supplier" — the validated intermediates maker sitting inside the contrast-media oligopoly (GE, Bracco, Guerbet, Bayer) and the last non-Chinese pharma-grade sa
+
 
 ## What the business actually does (in plain terms)
 
