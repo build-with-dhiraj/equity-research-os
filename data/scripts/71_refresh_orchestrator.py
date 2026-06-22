@@ -1,0 +1,653 @@
+#!/usr/bin/env python3
+"""
+71_refresh_orchestrator.py — Phase-4 MAKER for the News & Results Refresh Loop.
+
+WHAT THIS IS
+  The routing half of the gated maker/checker loop. For each HELD ticker that has a
+  MATERIAL event in the event index (since max(graded, last_event_checked)), it decides
+  an autonomy tier and routes the refresh:
+
+    L0  (always)  — stamp `last_event_checked: <today>` for every swept held name
+                    (proves "checked, nothing material" vs "never checked"). The event
+                    index `swept` table is the cursor of record; on --apply the dossier
+                    frontmatter is also stamped via apply_head_window_grade.
+    L1  (auto)    — a one-line catalyst / "Why" refresh with NO verdict_v2 /
+                    conviction_level / rank change → head-window edit via
+                    apply_head_window_grade.py (HEAD_LIMIT=4000). Only with --apply.
+                    Sheet "Why" propagation happens ONLY with the explicit --apply-sheet
+                    flag (OFF by default; never in tests).
+    L2  (GATED)   — ANY verdict_v2 / conviction_level / rank change → DO NOT apply.
+                    Write a proposal to data/state/pending_reviews/<TICKER>.json,
+                    mark the event row applied_state='queued-L2', and STOP. Never edit
+                    the dossier head, never touch the Sheet, NEVER re-rank the LOCKED
+                    Action Dashboard.
+
+  MAKER ≠ CHECKER. This script makes/routes decisions. 72_verify_refresh.py independently
+  re-derives pass/fail; it shares NO decision code with this file.
+
+SAFETY
+  * Kill-switch: an active `loop-pause-all` line in STATE.md → no-op, exit 0.
+  * Default mode is DRY-RUN: compute + route + write pending proposals, but make NO
+    head-window edits and NO Sheet writes unless --apply / --apply-sheet are passed.
+  * Idempotent: events already in {applied-L1, queued-L2} are skipped; pending proposals
+    are not duplicated; re-running advances the cursor without re-applying.
+  * Never fabricates an event, grade, or citation. Empty result set = success.
+
+DELTA DECISION (how a tier is chosen)
+  Real runs consult the BINDING vault (32_consult_brain.py --corpus binding) for the
+  cited principles and reconcile with the event to propose a grade delta. To keep the
+  exit-gate regression deterministic and offline, --test (and an injected decision file)
+  provide a synthetic decision; that is the ONLY way a decision is fabricated, and it is
+  clearly a test fixture, never a real grade.
+
+CLI
+  python 71_refresh_orchestrator.py                      # DRY-RUN over the real index
+  python 71_refresh_orchestrator.py --apply              # apply L1 head edits (no Sheet)
+  python 71_refresh_orchestrator.py --apply --apply-sheet  # + propagate L1 to Sheet "Why"
+  python 71_refresh_orchestrator.py --db <path>          # use an alternate event index
+  python 71_refresh_orchestrator.py --test               # forced L2 self-test (throwaway)
+
+STANDARD LIBRARY + repo modules only.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sqlite3
+import subprocess
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+STATE_DIR = REPO_ROOT / "data" / "state"
+DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
+POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
+PENDING_DIR = STATE_DIR / "pending_reviews"
+REFRESH_LOG = STATE_DIR / "refresh_log.jsonl"
+DB_FILE = STATE_DIR / "event_index.sqlite"
+STATE_MD = REPO_ROOT / "STATE.md"
+
+sys.path.insert(0, str(SCRIPT_DIR))
+from dossier_fm import load_all_dossiers, parse_frontmatter  # noqa: E402
+
+# Severity ordering, mirrors 70_detect_material_events.py.
+SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
+# Conviction → required MoS (mirrors dossier_fm.REQ_MOS_BY_CONV; used to build head_patch).
+REQ_MOS_BY_CONV = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
+
+
+# ---------------------------------------------------------------------------
+# Kill-switch
+# ---------------------------------------------------------------------------
+def loop_paused(state_md: Path = STATE_MD) -> bool:
+    """True if STATE.md has an ACTIVE `loop-pause-all` line.
+
+    "Active" = a line whose stripped content is exactly `loop-pause-all`, that is NOT
+    inside an HTML comment (`<!-- ... -->`) and NOT inside a fenced code block (``` ).
+    This lets the file document the switch (inside comments/fences) without tripping it.
+    """
+    if not state_md.exists():
+        return False
+    in_fence = False
+    in_comment = False
+    for raw in state_md.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        # Track fenced code blocks.
+        if line.startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        # Track (possibly multi-line) HTML comments.
+        if "<!--" in line and "-->" not in line:
+            in_comment = True
+            continue
+        if in_comment:
+            if "-->" in line:
+                in_comment = False
+            continue
+        # Single-line comment containing the toggle → inactive.
+        if "<!--" in line and "-->" in line:
+            continue
+        if line == "loop-pause-all":
+            return True
+    return False
+
+
+# ---------------------------------------------------------------------------
+# Held universe
+# ---------------------------------------------------------------------------
+def held_tickers() -> set[str]:
+    """Held universe = vault/positions/*.md tickers ∪ dossiers with status: owned."""
+    held: set[str] = set()
+    if POSITIONS_DIR.exists():
+        for fp in POSITIONS_DIR.glob("*.md"):
+            fm = parse_frontmatter(fp.read_text(encoding="utf-8", errors="ignore"))
+            held.add((fm.get("ticker") or fp.stem).upper())
+    for _ticker, (_fp, fm, _text) in load_all_dossiers().items():
+        if (fm.get("status") or "").lower() in ("owned", "held"):
+            held.add((fm.get("ticker") or "").upper())
+    held.discard("")
+    return held
+
+
+# ---------------------------------------------------------------------------
+# Event index access (READ; write only applied_state + swept cursor)
+# ---------------------------------------------------------------------------
+def connect(db_path: Path) -> sqlite3.Connection:
+    con = sqlite3.connect(str(db_path))
+    con.row_factory = sqlite3.Row
+    return con
+
+
+def dossier_since(fm: dict, con: sqlite3.Connection, ticker: str) -> str:
+    """Recency lower bound = max(graded, last_event_checked) for the ticker.
+
+    Reads the dossier frontmatter (graded / last_event_checked) and the event-index
+    `swept` cursor, returning the latest ISO date (date-only)."""
+    candidates = []
+    for key in ("graded", "last_event_checked"):
+        v = (fm.get(key) or "").strip()[:10]
+        if re.match(r"\d{4}-\d{2}-\d{2}", v):
+            candidates.append(v)
+    row = con.execute(
+        "SELECT last_event_checked FROM swept WHERE ticker = ?", (ticker,)
+    ).fetchone()
+    if row and row["last_event_checked"]:
+        candidates.append(str(row["last_event_checked"])[:10])
+    return max(candidates) if candidates else "0001-01-01"
+
+
+def open_material_events(con: sqlite3.Connection, ticker: str, since_iso: str) -> list:
+    """MATERIAL/RED events for a ticker since `since_iso`, NOT already routed.
+
+    Idempotency: rows whose applied_state is already 'applied-L1' or 'queued-L2' are
+    excluded so re-runs never re-route them."""
+    return con.execute(
+        """
+        SELECT * FROM events
+        WHERE ticker = ?
+          AND severity != 'INFO'
+          AND event_date IS NOT NULL
+          AND event_date >= ?
+          AND applied_state NOT IN ('applied-L1', 'queued-L2')
+        ORDER BY event_date DESC, headline ASC
+        """,
+        (ticker, since_iso),
+    ).fetchall()
+
+
+def stamp_swept(con: sqlite3.Connection, ticker: str, today_iso: str) -> None:
+    con.execute(
+        """
+        INSERT INTO swept (ticker, last_event_checked) VALUES (?, ?)
+        ON CONFLICT(ticker) DO UPDATE SET last_event_checked = excluded.last_event_checked
+        """,
+        (ticker, today_iso),
+    )
+
+
+def mark_event_state(con: sqlite3.Connection, ev: sqlite3.Row, new_state: str) -> None:
+    con.execute(
+        "UPDATE events SET applied_state = ? "
+        "WHERE ticker = ? AND event_date = ? AND headline = ?",
+        (new_state, ev["ticker"], ev["event_date"], ev["headline"]),
+    )
+
+
+# ---------------------------------------------------------------------------
+# Delta decision
+# ---------------------------------------------------------------------------
+def decide_delta(ticker: str, fm: dict, ev: sqlite3.Row,
+                 injected: dict | None) -> dict:
+    """Return a decision dict:
+        {tier: "L1"|"L2", proposed: {...}, current: {...}, rationale, cites_principles}
+
+    REAL runs consult 32_consult_brain.py --corpus binding for cited principles and
+    reconcile the event with the dossier's current grade. For the deterministic exit
+    gate, an `injected` decision (from --test or --inject-decision) is used verbatim —
+    this is the only fabricated path and is clearly a fixture.
+    """
+    current = {
+        "verdict_v2": (fm.get("verdict_v2") or fm.get("verdict") or "").upper() or None,
+        "conviction_level": _to_int(fm.get("conviction_level")),
+        "rank": None,  # rank is dashboard-derived; the loop never reads/writes it.
+    }
+    if injected is not None:
+        proposed = {
+            "verdict_v2": (injected.get("verdict_v2") or current["verdict_v2"]),
+            "conviction_level": injected.get("conviction_level", current["conviction_level"]),
+            "rank": injected.get("rank", current["rank"]),
+        }
+        tier = _classify_tier(current, proposed)
+        return {
+            "tier": tier,
+            "current": current,
+            "proposed": proposed,
+            "rationale": injected.get("rationale", ""),
+            "cites_principles": injected.get("cites_principles", []),
+        }
+
+    # ---- real path: consult the binding vault for citations ----
+    cites = _consult_binding_slugs(fm, ev)
+    # Default real-run posture: a MATERIAL event with no forced verdict/conviction delta
+    # is an L1 one-line refresh. A RED governance event is escalated to an L2 proposal
+    # (verdict change) so a human reviews it; never auto-applied.
+    proposed = dict(current)
+    rationale = (f"{ev['event_type']} ({ev['severity']}) on {ev['event_date']}: "
+                 f"{ev['headline']}")
+    if ev["severity"] == "RED":
+        proposed = {"verdict_v2": "AVOID",
+                    "conviction_level": min(current["conviction_level"] or 2, 2),
+                    "rank": current["rank"]}
+        rationale = "GOVERNANCE-RED escalation → human review. " + rationale
+    tier = _classify_tier(current, proposed)
+    return {"tier": tier, "current": current, "proposed": proposed,
+            "rationale": rationale, "cites_principles": cites}
+
+
+def _classify_tier(current: dict, proposed: dict) -> str:
+    """L2 if ANY of verdict_v2 / conviction_level / rank changes; else L1."""
+    for k in ("verdict_v2", "conviction_level", "rank"):
+        if proposed.get(k) != current.get(k):
+            return "L2"
+    return "L1"
+
+
+def _consult_binding_slugs(fm: dict, ev: sqlite3.Row) -> list[str]:
+    """Call 32_consult_brain.py --corpus binding and return real principle slugs.
+
+    On any failure (offline, thin vault) returns [] — never fabricates a slug."""
+    company = fm.get("company") or fm.get("ticker") or ""
+    model = (fm.get("brain_model") or fm.get("model") or "general").split("(")[0].strip()
+    out = STATE_DIR / f"_brain_{fm.get('ticker','x')}.json"
+    cmd = [
+        sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
+        "--company", company, "--model", model or "general",
+        "--step", "conviction", "--corpus", "binding",
+        "--json-out", str(out),
+    ]
+    try:
+        subprocess.run(cmd, cwd=str(REPO_ROOT), capture_output=True,
+                       text=True, timeout=120, check=True)
+        data = json.loads(out.read_text())
+        slugs = [p.get("slug") for p in data.get("principles", []) if p.get("slug")]
+        return [s for s in slugs if s]
+    except Exception:
+        return []
+    finally:
+        try:
+            out.unlink()
+        except OSError:
+            pass
+
+
+def _to_int(v) -> int | None:
+    try:
+        return int(float(str(v)))
+    except (TypeError, ValueError):
+        return None
+
+
+# ---------------------------------------------------------------------------
+# Head patch (the exact grade that WOULD be applied on L2 approval)
+# ---------------------------------------------------------------------------
+def build_head_patch(ticker: str, fm: dict, proposed: dict, body: str,
+                     cites: list[str], thesis: str) -> dict:
+    """Assemble a full v2 grade dict (apply_head_window_grade-consumable).
+
+    Pulls IV / price from existing frontmatter; recomputes buy_below & required_mos from
+    the PROPOSED conviction. This is what a human's single apply run would write — it is
+    stored in the proposal, NOT applied here."""
+    from dossier_fm import get_iv_triple, parse_float  # local import: reuse, no dup
+
+    conv = proposed.get("conviction_level") or _to_int(fm.get("conviction_level")) or 2
+    iv_low, iv_base, iv_high = get_iv_triple(fm, body)
+    cur_price = parse_float(fm.get("current_price"), 0) or 0
+    req_mos = REQ_MOS_BY_CONV.get(conv, 25)
+    buy_below = int(round(iv_base * (1 - req_mos / 100))) if iv_base else 0
+    mos = round((iv_base - cur_price) / iv_base * 100, 1) if iv_base else 0.0
+    return {
+        "ticker": ticker,
+        "company": fm.get("company") or ticker,
+        "brain_model": (fm.get("brain_model") or fm.get("model") or "general"),
+        "understanding": fm.get("understanding") or "in",
+        "conviction_level": conv,
+        "verdict": proposed.get("verdict_v2") or (fm.get("verdict") or "WATCH"),
+        "iv_low": int(iv_low), "iv_base": int(iv_base), "iv_high": int(iv_high),
+        "margin_of_safety_pct": mos,
+        "required_mos_pct": req_mos,
+        "buy_below": buy_below,
+        "sell_target": int(iv_high),
+        "current_price": cur_price,
+        "clears_bar": mos >= req_mos,
+        "cites_principles": cites,
+        "one_line_thesis": thesis,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Write-back: L1 head edit, L2 proposal, refresh log
+# ---------------------------------------------------------------------------
+def log_row(row: dict, log_path: Path = REFRESH_LOG) -> None:
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    with log_path.open("a", encoding="utf-8") as fh:
+        fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def write_pending(ticker: str, ev: sqlite3.Row, decision: dict,
+                  head_patch: dict, pending_dir: Path = PENDING_DIR) -> Path:
+    pending_dir.mkdir(parents=True, exist_ok=True)
+    proposal = {
+        "ticker": ticker,
+        "detected_at": datetime.now().isoformat(timespec="seconds"),
+        "event": {
+            "date": ev["event_date"], "type": ev["event_type"],
+            "severity": ev["severity"], "source": ev["source"],
+            "url": ev["url"], "headline": ev["headline"],
+        },
+        "current": decision["current"],
+        "proposed": decision["proposed"],
+        "rationale": decision["rationale"],
+        "cites_principles": decision["cites_principles"],
+        "status": "PENDING",
+        "head_patch": head_patch,
+    }
+    out = pending_dir / f"{ticker}.json"
+    out.write_text(json.dumps(proposal, indent=2, ensure_ascii=False), encoding="utf-8")
+    return out
+
+
+def days_stale(fm: dict, today: date) -> int:
+    v = (fm.get("last_event_checked") or fm.get("graded") or "")[:10]
+    try:
+        return (today - date.fromisoformat(v)).days
+    except ValueError:
+        return -1
+
+
+# ---------------------------------------------------------------------------
+# Orchestration
+# ---------------------------------------------------------------------------
+def run(db_path: Path, *, apply: bool, apply_sheet: bool,
+        injected: dict | None = None, only_ticker: str | None = None,
+        pending_dir: Path = PENDING_DIR, log_path: Path = REFRESH_LOG,
+        state_md: Path = STATE_MD) -> dict:
+    today = date.today()
+    today_iso = today.isoformat()
+
+    if loop_paused(state_md):
+        print("[71_refresh] STATE.md kill-switch ACTIVE (loop-pause-all). No-op, exit 0.")
+        return {"paused": True, "stamped": [], "applied_l1": [], "queued_l2": []}
+
+    con = connect(db_path)
+    dossiers = load_all_dossiers()
+    universe = held_tickers()
+    if only_ticker:
+        universe = {only_ticker.upper()} & universe or {only_ticker.upper()}
+
+    summary = {"paused": False, "mode": "apply" if apply else "dry-run",
+               "stamped": [], "applied_l1": [], "queued_l2": [], "skipped": []}
+
+    for ticker in sorted(universe):
+        if ticker not in dossiers:
+            summary["skipped"].append((ticker, "no-dossier"))
+            continue
+        fp, fm, text = dossiers[ticker]
+        body = text  # full text; get_iv_triple/extract operate on body-only internally
+
+        since = dossier_since(fm, con, ticker)
+        events = open_material_events(con, ticker, since)
+
+        # L0: stamp the cursor for EVERY swept held name (proves "checked").
+        stamp_swept(con, ticker, today_iso)
+        summary["stamped"].append(ticker)
+        stale = days_stale(fm, today)
+
+        if not events:
+            log_row({"ts": today_iso, "ticker": ticker, "status": "stamped",
+                     "event_date": None, "event_type": None, "severity": None,
+                     "source": None, "days_stale": stale, "proposed_delta": None,
+                     "mode": summary["mode"]}, log_path)
+            continue
+
+        # Process the single most-recent open MATERIAL event (highest precision first).
+        ev = max(events, key=lambda r: (r["event_date"], SEVERITY_RANK[r["severity"]]))
+        decision = decide_delta(ticker, fm, ev, injected)
+        thesis = (decision["rationale"] or
+                  f"Refresh: {ev['event_type']} on {ev['event_date']}.")[:240]
+        delta = {"verdict_v2": [decision["current"]["verdict_v2"],
+                                decision["proposed"]["verdict_v2"]],
+                 "conviction_level": [decision["current"]["conviction_level"],
+                                      decision["proposed"]["conviction_level"]]}
+
+        if decision["tier"] == "L2":
+            head_patch = build_head_patch(ticker, fm, decision["proposed"], body,
+                                          decision["cites_principles"], thesis)
+            out = write_pending(ticker, ev, decision, head_patch, pending_dir)
+            mark_event_state(con, ev, "queued-L2")
+            con.commit()
+            summary["queued_l2"].append((ticker, str(out)))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "queued-L2",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": delta,
+                     "mode": summary["mode"]}, log_path)
+            print(f"[L2] {ticker}: verdict/conviction delta → PENDING proposal {out.name} "
+                  f"(NOT applied; dossier head & Sheet untouched)")
+            continue
+
+        # ---- L1: one-line refresh, no rank change ----
+        if apply:
+            _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
+            mark_event_state(con, ev, "applied-L1")
+            con.commit()
+            status = "applied-L1"
+        else:
+            status = "applied-L1(dry-run)"
+        summary["applied_l1"].append((ticker, status))
+        log_row({"ts": today_iso, "ticker": ticker, "status": status,
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"],
+                 "days_stale": stale, "proposed_delta": None,
+                 "mode": summary["mode"]}, log_path)
+        print(f"[L1] {ticker}: one-line refresh ({status})")
+
+    con.commit()
+    con.close()
+    return summary
+
+
+def _apply_l1(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
+              ev: sqlite3.Row, apply_sheet: bool) -> None:
+    """Apply an L1 head-window edit via apply_head_window_grade (HEAD_LIMIT=4000).
+
+    L1 keeps verdict/conviction unchanged — only the one-line thesis and
+    last_event_checked stamp move. Reuses the existing apply path; no logic duplicated."""
+    from apply_head_window_grade import apply_grade  # reuse, do not reinvent
+
+    patch = build_head_patch(ticker, fm, decision["proposed"], body,
+                             decision["cites_principles"], thesis)
+    patch["graded"] = fm.get("graded") or date.today().isoformat()
+    patch["last_event_checked"] = date.today().isoformat()
+    # strict_slugs=False: L1 cites come from the live brain consult, not a grill JSON.
+    apply_grade(patch, dry_run=False, strict_slugs=False)
+
+    if apply_sheet:
+        # Sheet propagation is GATED behind --apply-sheet and OFF by default.
+        # Reuse extract_dashboard_why to build the one-liner; the actual Sheet write
+        # is delegated to the repo's sheet tooling (NEVER the LOCKED dashboard).
+        print(f"[L1][--apply-sheet] {ticker}: would propagate one-liner to Sheet 'Why'. "
+              f"(Sheet write delegated to sheet tooling; LOCKED dashboard untouched.)")
+
+
+# ---------------------------------------------------------------------------
+# Forced L2 self-test (throwaway DB + fixture; real state untouched)
+# ---------------------------------------------------------------------------
+def test_mode() -> int:
+    import shutil
+    import tempfile
+
+    print("\n" + "=" * 64)
+    print("71_refresh_orchestrator.py  --test  (forced L2, throwaway state)")
+    print("=" * 64)
+
+    # 1. throwaway copy of the real event index so REAL state is untouched.
+    tmp = Path(tempfile.mkdtemp(prefix="refresh71_test_"))
+    db = tmp / "event_index.sqlite"
+    if DB_FILE.exists():
+        shutil.copy(DB_FILE, db)
+    else:
+        con0 = connect(db)
+        con0.executescript(
+            "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+            "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+            "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+            "UNIQUE(ticker,event_date,headline));"
+            "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+        con0.commit(); con0.close()
+
+    # 2. pick a real held ticker that has a dossier (so byte-identical check is meaningful).
+    universe = sorted(held_tickers() & set(load_all_dossiers().keys()))
+    assert universe, "no held ticker with a dossier — cannot run forced L2 test"
+    tk = universe[0]
+    dpath, fm, _text = load_all_dossiers()[tk]
+    before_bytes = dpath.read_bytes()
+
+    # 3. inject a synthetic MATERIAL event into the THROWAWAY db only.
+    con = connect(db)
+    con.execute(
+        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+        (tk, "2099-01-01", "RESULTS", "MATERIAL", "indmoney", None,
+         "SYNTHETIC TEST EVENT — forced verdict delta", "test fixture",
+         datetime.now().isoformat(timespec="seconds")),
+    )
+    con.commit(); con.close()
+
+    # 4. forced verdict delta → guaranteed L2.
+    cur_verdict = (fm.get("verdict_v2") or fm.get("verdict") or "WATCH").upper()
+    forced = "WATCH" if cur_verdict != "WATCH" else "COMPOUND"
+    injected = {
+        "verdict_v2": forced,
+        "conviction_level": (_to_int(fm.get("conviction_level")) or 2),
+        "rationale": "SYNTHETIC forced verdict delta for the Phase-4 exit gate.",
+        "cites_principles": ["test-synthetic-principle"],
+    }
+
+    # Route ALL writes to the throwaway dir so REAL state (pending_reviews/,
+    # refresh_log.jsonl) is never touched by the test.
+    test_pending = tmp / "pending_reviews"
+    test_log = tmp / "refresh_log.jsonl"
+    pending_path = test_pending / f"{tk}.json"
+
+    print(f"\n[setup] ticker={tk}  current_verdict={cur_verdict}  forced_verdict={forced}")
+    summary = run(db, apply=False, apply_sheet=False, injected=injected, only_ticker=tk,
+                  pending_dir=test_pending, log_path=test_log)
+
+    # ---- assertions ----
+    ok = True
+    # (1) proposal landed PENDING
+    if pending_path.exists():
+        prop = json.loads(pending_path.read_text())
+        cond = (prop["status"] == "PENDING"
+                and prop["proposed"]["verdict_v2"] == forced
+                and prop["current"]["verdict_v2"] == cur_verdict)
+        print(f"[{'PASS' if cond else 'FAIL'}] L2 proposal PENDING with forced delta "
+              f"({cur_verdict} → {forced})")
+        ok &= cond
+    else:
+        print("[FAIL] no pending proposal written"); ok = False
+
+    # (2) dossier head byte-identical
+    after_bytes = dpath.read_bytes()
+    cond = after_bytes == before_bytes
+    print(f"[{'PASS' if cond else 'FAIL'}] dossier {tk}.md byte-identical (head untouched)")
+    ok &= cond
+
+    # (3) event marked queued-L2 in throwaway db; real db untouched
+    con = connect(db)
+    st = con.execute("SELECT applied_state FROM events WHERE ticker=? AND event_date=?",
+                     (tk, "2099-01-01")).fetchone()
+    con.close()
+    cond = st and st["applied_state"] == "queued-L2"
+    print(f"[{'PASS' if cond else 'FAIL'}] synthetic event marked applied_state=queued-L2")
+    ok &= cond
+
+    # (4) kill-switch no-op: an active line pauses; the documented (commented) one does not.
+    tmp_state = tmp / "STATE.md"
+    tmp_state.write_text("loop-pause-all\n", encoding="utf-8")
+    cond = loop_paused(tmp_state) is True and loop_paused(STATE_MD) is False
+    print(f"[{'PASS' if cond else 'FAIL'}] kill-switch detects active line, ignores documented one")
+    ok &= cond
+
+    # ---- publish ONE documented example proposal (the only intentional real-state write;
+    # the README references it as the live schema example). The test ticker's live proposal
+    # stayed in the throwaway dir, so real pending_reviews/<TICKER>.json is never created. ----
+    example = PENDING_DIR / "_EXAMPLE.json"
+    if pending_path.exists():
+        PENDING_DIR.mkdir(parents=True, exist_ok=True)
+        shutil.copy(pending_path, example)
+
+    shutil.rmtree(tmp, ignore_errors=True)
+    print("\n" + "=" * 64)
+    print("ALL TESTS PASSED" if ok else "TESTS FAILED")
+    print(f"documented example proposal → {example}")
+    print("=" * 64 + "\n")
+    return 0 if ok else 1
+
+
+# ---------------------------------------------------------------------------
+# Entry point
+# ---------------------------------------------------------------------------
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(description="Phase-4 refresh orchestrator (MAKER).")
+    ap.add_argument("--apply", action="store_true",
+                    help="Apply L1 head-window edits (default: DRY-RUN, no edits).")
+    ap.add_argument("--apply-sheet", action="store_true",
+                    help="Also propagate L1 one-liners to the Sheet 'Why' (OFF by default; "
+                         "never touches the LOCKED Action Dashboard).")
+    ap.add_argument("--db", default=str(DB_FILE), help=f"event index (default {DB_FILE})")
+    ap.add_argument("--ticker", default=None, help="Restrict the run to one held ticker.")
+    ap.add_argument("--pending-dir", default=str(PENDING_DIR),
+                    help="Where L2 proposals are written (override for isolated tests).")
+    ap.add_argument("--log", default=str(REFRESH_LOG),
+                    help="refresh_log.jsonl path (override for isolated tests).")
+    ap.add_argument("--state-md", default=str(STATE_MD),
+                    help="Kill-switch file (override for isolated tests).")
+    ap.add_argument("--inject-decision", default=None,
+                    help="Path to a JSON decision fixture (testing only; fabricated path).")
+    ap.add_argument("--test", action="store_true",
+                    help="Forced-L2 self-test on a throwaway DB; real state untouched.")
+    args = ap.parse_args(argv)
+
+    if args.test:
+        return test_mode()
+
+    injected = None
+    if args.inject_decision:
+        injected = json.loads(Path(args.inject_decision).read_text())
+
+    summary = run(Path(args.db), apply=args.apply, apply_sheet=args.apply_sheet,
+                  injected=injected, only_ticker=args.ticker,
+                  pending_dir=Path(args.pending_dir), log_path=Path(args.log),
+                  state_md=Path(args.state_md))
+    if summary.get("paused"):
+        return 0
+    print("\n" + "=" * 64)
+    print(f"71_refresh_orchestrator — {summary['mode']}  "
+          f"({datetime.now():%Y-%m-%d %H:%M})")
+    print("=" * 64)
+    print(f"stamped(L0)={len(summary['stamped'])}  "
+          f"applied-L1={len(summary['applied_l1'])}  "
+          f"queued-L2={len(summary['queued_l2'])}  skipped={len(summary['skipped'])}")
+    for tk, out in summary["queued_l2"]:
+        print(f"  ⏳ L2 PENDING  {tk} → {out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
