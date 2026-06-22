@@ -87,11 +87,6 @@ def _fm(text: str) -> dict[str, str]:
     return out
 
 
-def _head_window(text: str) -> str:
-    """The first HEAD_LIMIT chars — what the brain embeds and apply_head edits."""
-    return text[:HEAD_LIMIT]
-
-
 def _to_num(v) -> float:
     """Coerce a possibly-string/None numeric field to float (0.0 on failure)."""
     try:
@@ -147,14 +142,20 @@ def gate_mechanical(pending: list[dict], dossiers: dict, con: sqlite3.Connection
         if _to_num(hp.get("iv_base")) == 0:
             fails.append(f"{tk}: head_patch iv_base==0 (no usable IV — bogus zero grade)")
 
-    # 1b. every held dossier's head window ≤ HEAD_LIMIT.
+    # 1b. every held dossier's edited region (frontmatter + one-line-thesis CONTENT,
+    # exactly what apply_head_window_grade.py writes) ends within HEAD_LIMIT. We assert
+    # the END of the thesis SECTION, not just the heading position: apply_head's
+    # _patch_one_line_thesis defines the section as `## One-line thesis ... (?=\n## |\Z)`
+    # — heading through the next `## ` heading or EOF — and that whole span is the region
+    # the brain embeds. A missing thesis heading is an explicit FAIL, not a silent pass.
     for tk, (fp, _fm_, text) in dossiers.items():
-        # The head window is the first HEAD_LIMIT chars by construction; we assert that
-        # the frontmatter + one-line thesis (what edits touch) fits inside it.
-        m = re.search(r"## One-line thesis", text)
-        edited_region_end = m.end() if m else len(_head_window(text))
-        if edited_region_end > HEAD_LIMIT and m:
-            fails.append(f"{tk}: one-line thesis sits beyond HEAD_LIMIT ({edited_region_end})")
+        m = re.search(r"## One-line thesis(?:[^\n]*)?\s*\n+[\s\S]*?(?=\n## |\Z)", text)
+        if not m:
+            fails.append(f"{tk}: no '## One-line thesis' heading (edited region undefined)")
+            continue
+        edited_region_end = m.end()
+        if edited_region_end > HEAD_LIMIT:
+            fails.append(f"{tk}: one-line thesis section ends beyond HEAD_LIMIT ({edited_region_end})")
 
     # 1c. every routed event row has a dated source.
     rows = con.execute(
@@ -334,7 +335,7 @@ def print_report(rep: dict) -> None:
         print(f"        - {r['ticker']} {r['event_date']} state={r['applied_state']}")
     print(f"  [{'PASS' if not rep['mech_fails'] else 'FAIL'}] mechanical (schema / head≤"
           f"{HEAD_LIMIT} / dated source)  ({len(rep['mech_fails'])} fails)")
-    for f in rep["mech_fails"][:10]:
+    for f in rep["mech_fails"]:        # show ALL fails (count above); never truncate a verification list
         print(f"        - {f}")
     rs = rep["recall_status"]
     tag = "PASS" if rs in ("PASS", "NOT-EXERCISED") else "FAIL"
@@ -445,6 +446,27 @@ def test_mode() -> int:
     rep4 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
     cond = any("iv_base==0" in f for f in rep4["mech_fails"]) and rep4["stop_done"] is False
     print(f"[{'PASS' if cond else 'FAIL'}] zero-IV head_patch ⇒ mechanical FAIL (FIX 1 guard)")
+    ok &= cond
+
+    # FIX gate-1b: a dossier whose thesis HEADING lands under HEAD_LIMIT but whose thesis
+    # SECTION CONTENT overflows past 4000 (next `## ` heading sits beyond 4000) must FAIL
+    # gate 1b. The old logic checked only the heading offset and passed this incorrectly.
+    # The well-formed AWL fixture (heading + short content, no next heading) must PASS.
+    (pend / "ZIV.json").unlink()
+    of_fp = tmp / "OVERFLOW.md"
+    of_fp.write_text(
+        "---\nticker: OVERFLOW\ncompany: Overflow Test Ltd\n---\n\n"
+        "## One-line thesis\n\n" + ("y" * 4100) + "\n\n## Business\n\ntail\n",
+        encoding="utf-8")
+    of_fix = {"AWL": fixture["AWL"],
+              "OVERFLOW": (of_fp, {"ticker": "OVERFLOW", "company": "Overflow Test Ltd"},
+                           of_fp.read_text(encoding="utf-8"))}
+    rep5 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=of_fix)
+    overflow_flagged = any("OVERFLOW" in f and "HEAD_LIMIT" in f for f in rep5["mech_fails"])
+    awl_clean = not any(f.startswith("AWL:") for f in rep5["mech_fails"])
+    cond = overflow_flagged and awl_clean
+    print(f"[{'PASS' if cond else 'FAIL'}] thesis content past 4000 ⇒ gate-1b FAIL; "
+          f"well-formed dossier ⇒ PASS")
     ok &= cond
 
     shutil.rmtree(tmp, ignore_errors=True)
