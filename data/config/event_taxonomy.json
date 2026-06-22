@@ -1,0 +1,152 @@
+{
+  "_meta": {
+    "name": "event_taxonomy",
+    "version": "1.1.0",
+    "updated": "2026-06-21",
+    "purpose": "Materiality keyword/category map for the News & Results Refresh Loop detector (70_detect_material_events.py). Classifies a news item (title+description) into an event_type and a severity. Data-driven + versioned so the rulebook can evolve without code changes.",
+    "changelog": {
+      "1.0.0": "Initial: GOVERNANCE/RESULTS/DEAL/FILING/NOISE categories with precedence + max-severity logic.",
+      "1.1.0": "Precision pass after the STLTECH+BEL MVP proof. (a) GOVERNANCE narrowed to integrity-NEGATIVE signals only (a routine CVO/auditor APPOINTMENT is not RED) + a negation guard so '...is NOT a related-party transaction' does not fire RED. (b) DEAL keyword precision: dropped bare 'acquire'/'stake' (matched 'acquired 36 lakh shares' by a mutual fund = market flow, not an M&A event); kept explicit M&A forms. (c) Added a title-noise demotion: a WEAK deal (DEAL matched only via a passing noun, with no monetary magnitude and no strong deal-action verb) inside a NOISE-titled item (e.g. 'profit booking', 'stock surge') is demoted to INFO, so price-commentary stays out of the material set while real announcements (value or action verb) stay MATERIAL."
+    },
+    "event_types": ["RESULTS", "DEAL", "FILING", "GOVERNANCE", "NOISE"],
+    "severities": ["INFO", "MATERIAL", "RED"],
+    "classification_rules": {
+      "matching": "Case-insensitive substring match of each keyword against the combined 'title + \" \" + description' text, UNLESS the keyword is listed in negation_guarded (then a preceding negator like 'not a'/'no ' suppresses the match).",
+      "event_type_precedence": ["GOVERNANCE", "RESULTS", "DEAL", "FILING", "NOISE"],
+      "event_type_logic": "A single item may match several categories. The winning event_type is the highest-precedence category that has a keyword hit, EXCEPT that NOISE never wins if any of GOVERNANCE/RESULTS/DEAL/FILING also matched (NOISE is a demoter, not a primary type). If only NOISE matches, event_type=NOISE. If nothing matches, event_type=FILING with severity INFO (an unclassified-but-recorded item -- never silently dropped).",
+      "severity_logic": "severity = the maximum base_severity across ALL matched material categories (GOVERNANCE/RESULTS/DEAL/FILING), where RED > MATERIAL > INFO. If a material category matched, its base_severity holds even when NOISE keywords are also present (a real order that the market booked profit on is still a real order). If ONLY NOISE matched (no material category), severity = INFO.",
+      "weak_deal_demotion": "If the ONLY material category that matched is DEAL, AND the item's TITLE contains a NOISE keyword, AND the DEAL hit is 'weak' (no token from deal_strength.monetary and no phrase from deal_strength.action_verbs anywhere in title+description), then the item is demoted to event_type=NOISE / severity=INFO. This keeps 'Massive Stock Surge ... driven by a multi-year supply contract' (passing mention, noise headline) out of the material set, while 'Secures Major Defence Orders ... order worth Rs 608 crore' (strong verb + magnitude) stays MATERIAL. RESULTS/GOVERNANCE/FILING are never weak-demoted.",
+      "material_set": "An item is 'material' (kept, surfaced by --query) iff severity != INFO. INFO items are still recorded in the event-index for completeness/idempotency but are excluded from material queries."
+    },
+    "negation_guarded": ["related-party", "related party"],
+    "negators": ["not a ", "not an ", "no ", "not ", "without ", "non-"],
+    "deal_strength": {
+      "_comment": "Used ONLY by weak_deal_demotion to decide if a DEAL hit is strong enough to survive a NOISE title. A DEAL inside a noise-titled item is kept MATERIAL iff it has a monetary magnitude OR a strong deal-action verb.",
+      "monetary": ["billion", "crore", "lakh crore", "$", "rs ", "₹"],
+      "action_verbs": [
+        "secures order", "secures major", "secures deal", "secures contract",
+        "wins order", "wins contract", "bags order", "bags contract",
+        "awarded", "awards", "order worth", "received an order", "receives order",
+        "supply agreement", "signs mou", "signed an mou", "signs agreement",
+        "acquisition", "to acquire", "acquires", "completes acquisition",
+        "qip", "fundraise", "fund raise", "raises rs", "raises ₹"
+      ]
+    }
+  },
+  "categories": {
+    "GOVERNANCE": {
+      "base_severity": "RED",
+      "precedence": 1,
+      "rationale": "Integrity-NEGATIVE promoter/insider/board signals only. Aligns with the forensic-accounting-redflags gate. A routine CVO or auditor APPOINTMENT is NOT a red flag (the forensic concern is a probe, an indictment, a resignation, a pledge, promoter selling, or insider trading) -- so the bare nouns 'CVO'/'auditor' are deliberately NOT keywords here; only trouble-signalling phrasings are. RED escalates for human review.",
+      "keywords": [
+        "pledge",
+        "pledged shares",
+        "promoter sell",
+        "promoter selling",
+        "promoter stake sale",
+        "promoter offloads",
+        "insider trading",
+        "insider-trading",
+        "resignation",
+        "resigns",
+        "resigned",
+        "steps down",
+        "auditor resign",
+        "auditor flags",
+        "qualified opinion",
+        "cvo probe",
+        "vigilance probe",
+        "related-party",
+        "related party"
+      ]
+    },
+    "RESULTS": {
+      "base_severity": "MATERIAL",
+      "precedence": 2,
+      "rationale": "Quarterly/annual earnings, guidance, concall -- the core periodic fundamentals refresh.",
+      "keywords": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "net profit",
+        "results",
+        "pat ",
+        "concall",
+        "earnings call",
+        "guidance",
+        "quarterly",
+        "ebitda margin"
+      ]
+    },
+    "DEAL": {
+      "base_severity": "MATERIAL",
+      "precedence": 3,
+      "rationale": "Orders, contracts, supply agreements, M&A, capital raises -- the business-reality events that move intrinsic value and that the freeze rule was letting rot (the STLTECH $1.11B lesson). Bare 'acquire'/'stake' were dropped in v1.1.0 (they matched market share-buying by funds, not corporate M&A). Generic nouns like 'contract'/'order book' still match, but a NOISE-titled item needs a magnitude or action verb to stay material (see weak_deal_demotion).",
+      "keywords": [
+        "billion",
+        "crore order",
+        "order book",
+        "order worth",
+        "order from",
+        "contract",
+        "wins order",
+        "bags order",
+        "secures order",
+        "secures major",
+        "supply agreement",
+        "supply contract",
+        "acquisition",
+        "to acquire",
+        "acquires",
+        "qip",
+        "fundraise",
+        "fund raise",
+        "capex",
+        "mou",
+        "memorandum of understanding"
+      ]
+    },
+    "FILING": {
+      "base_severity": "MATERIAL",
+      "precedence": 4,
+      "rationale": "Regulatory filings, rating actions, auditor matters. Material but lower-precedence than a deal/result; SEBI/rating/auditor items deserve eyes.",
+      "keywords": [
+        "sebi",
+        "exchange filing",
+        "regulatory filing",
+        "credit rating",
+        "rating downgrade",
+        "rating upgrade",
+        "rating action",
+        "auditor change",
+        "appoints auditor"
+      ]
+    },
+    "NOISE": {
+      "base_severity": "INFO",
+      "precedence": 5,
+      "rationale": "Price commentary, broker calls, technical chatter, listicles, ASM/surveillance tags. Dropped from the material set unless a real material keyword co-occurs (and, for DEAL, survives weak_deal_demotion).",
+      "keywords": [
+        "profit-booking",
+        "profit booking",
+        "buy call",
+        "top buy",
+        "target price",
+        "breakout",
+        "stock in focus",
+        "stocks in focus",
+        "stocks to watch",
+        "asm",
+        "rally",
+        "surge",
+        "shares fell",
+        "shares rose",
+        "recommends",
+        "analyst rating",
+        "positive outlook",
+        "brokerage"
+      ]
+    }
+  }
+}

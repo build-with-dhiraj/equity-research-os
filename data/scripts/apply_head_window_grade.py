@@ -26,6 +26,7 @@ FM_KEYS_ORDER = [
     "model",
     "machinery",
     "graded",
+    "last_event_checked",
     "verdict",
     "verdict_v2",
     "conviction_level",
@@ -72,6 +73,8 @@ def _merge_fm(fm: dict, grade: dict) -> dict:
     out["current_price"] = str(round(float(grade["current_price"]), 2))
     out["machinery"] = "v2"
     out["graded"] = grade.get("graded") or date.today().isoformat()
+    if grade.get("last_event_checked"):
+        out["last_event_checked"] = grade["last_event_checked"]
     out["brain_model"] = grade.get("brain_model", "general")
     if grade.get("understanding"):
         out["understanding"] = grade["understanding"]
@@ -82,11 +85,39 @@ def _merge_fm(fm: dict, grade: dict) -> dict:
     return out
 
 
-def _fm_to_yaml(fm: dict, cites: list[str]) -> str:
+# Multi-line YAML list fields the flat parse_frontmatter() flattens to "" and
+# would otherwise be silently dropped on round-trip. We preserve their raw block
+# verbatim from the source frontmatter instead. cites_principles is handled
+# separately (rebuilt from the grade), so it is NOT in this set.
+PRESERVED_LIST_KEYS = ("kill_criteria",)
+
+
+def _extract_raw_block(fm_text: str, key: str) -> str | None:
+    """Return the verbatim `key:` block (the key line + its indented `- ` items)
+    from a frontmatter body, or None if the key is absent or is a scalar."""
+    lines = fm_text.splitlines()
+    for i, line in enumerate(lines):
+        if re.match(rf"^{re.escape(key)}\s*:", line):
+            block = [line]
+            for nxt in lines[i + 1 :]:
+                if re.match(r"^\s+", nxt) and nxt.strip():
+                    block.append(nxt)
+                else:
+                    break
+            # only treat as a list block if it actually has indented items
+            if len(block) > 1:
+                return "\n".join(block)
+            return None
+    return None
+
+
+def _fm_to_yaml(fm: dict, cites: list[str], preserved: dict[str, str] | None = None) -> str:
+    preserved = preserved or {}
     lines: list[str] = []
     written = set()
+    skip = {"cites_principles", *PRESERVED_LIST_KEYS}
     for k in FM_KEYS_ORDER:
-        if k == "cites_principles":
+        if k in skip:
             continue
         if k in fm:
             v = fm[k]
@@ -96,12 +127,16 @@ def _fm_to_yaml(fm: dict, cites: list[str]) -> str:
                 lines.append(f"{k}: {v}")
             written.add(k)
     for k, v in sorted(fm.items()):
-        if k in written or k == "cites_principles":
+        if k in written or k in skip:
             continue
         if " " in str(v) or ":" in str(v):
             lines.append(f'{k}: "{v}"')
         else:
             lines.append(f"{k}: {v}")
+    # Re-emit preserved multi-line list blocks verbatim (e.g. kill_criteria).
+    for k in PRESERVED_LIST_KEYS:
+        if preserved.get(k):
+            lines.append(preserved[k])
     lines.append("cites_principles:")
     for c in cites:
         s = c.strip('"')
@@ -145,8 +180,13 @@ def apply_grade(grade: dict, *, dry_run: bool = False, strict_slugs: bool = True
         raise ValueError(f"No frontmatter in {fp}")
     merged = _merge_fm(fm, grade)
     cites = grade.get("cites_principles") or []
+    preserved = {
+        k: blk
+        for k in PRESERVED_LIST_KEYS
+        if (blk := _extract_raw_block(m.group(1), k))
+    }
     body = _patch_one_line_thesis(text[m.end() :], grade["one_line_thesis"])
-    new_text = "---\n" + _fm_to_yaml(merged, cites) + "\n---" + body
+    new_text = "---\n" + _fm_to_yaml(merged, cites, preserved) + "\n---" + body
 
     if not dry_run:
         fp.write_text(new_text, encoding="utf-8")

@@ -34,3 +34,15 @@ vault/.obsidian/workspace.json
 # Local sheet/grid backups (large revert points) + ephemeral brain-consult dumps
 extracted/dengine/backup_*/
 extracted/grilling/
+
+# News & Results Refresh Loop — throwaway run artifacts (regenerated each run)
+# Timestamped dossier/event-index backups written by the detector + re-grade steps
+extracted/dengine/backup_*.md
+extracted/dengine/event_index_backup_*.sqlite
+# Raw MCP holdings dumps (source snapshots, not deliverables)
+extracted/portfolio/_mcp_holdings_raw_*.json
+# Source chat export (large binary dump, not committed)
+WhatsApp Chat - The Wealth Compass - Unified.zip
+# One-off scratch helpers (hardcoded local paths / sheet IDs; not reusable tools)
+data/scripts/_split_etf_reit_vs_stocks.py
+extracted/dengine/_pnlclean_build_requests.py
