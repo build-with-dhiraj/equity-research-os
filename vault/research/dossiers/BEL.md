@@ -6,6 +6,7 @@ sector: Industrials
 brain_model: capital-goods
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-06-21
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -28,6 +29,9 @@ margin_of_safety_pct: -81.8
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-19
+kill_criteria:
+  - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
+  - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
   - "[[industry-context-matters]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
@@ -39,9 +43,6 @@ cites_principles:
   - "[[circle-of-competence-discipline]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-oriented-analysis]]"
-kill_criteria:
-  - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
-  - "Forensic or governance RED flag — immediate AVOID re-grade."
 ---
 
 # Bharat Electronics Ltd (BEL)
@@ -53,7 +54,8 @@ kill_criteria:
 
 ## One-line thesis
 
-Bharat Electronics Ltd — held position under v2 review: AVOID at conv 3/5; live ~₹427, base IV ~₹235, MoS -81.8% vs required 25%. Returns ~33.5% on capital.
+Defence-electronics PSU (radar/EW/avionics, ~debt-free, ROE ~27.6%) riding a record ₹73,882cr order book + ₹55,000cr FY27 inflow target; Q4 FY26 PAT +4.6%. Business reality is strong — but the verdict stays AVOID on valuation, not order intake: live ~₹427 vs conservative base IV ~₹235 (P/E ~52, P/B ~13) leaves MoS -81.8% vs required 25% at conv 3/5; the order book is already more than priced in after the PSU re-rating.
+
 
 ## What the business actually does (in plain terms)
 
