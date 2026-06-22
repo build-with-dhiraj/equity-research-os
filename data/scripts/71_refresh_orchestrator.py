@@ -72,6 +72,7 @@ STATE_MD = REPO_ROOT / "STATE.md"
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from dossier_fm import load_all_dossiers, parse_frontmatter  # noqa: E402
+from held_universe import held_tickers  # noqa: E402  (snapshot-backed, degrade-safe)
 
 # Severity ordering, mirrors 70_detect_material_events.py.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
@@ -118,20 +119,11 @@ def loop_paused(state_md: Path = STATE_MD) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# Held universe
+# Held universe — resolved by the shared, snapshot-backed held_universe module
+# (data/manifests/held_universe.json, generated from the live INDmoney portfolio by
+# 73_refresh_held_universe.py). Imported above as `held_tickers`; degrades loudly to the
+# legacy positions∪owned set if the snapshot is missing/stale (never silently sweeps ~10).
 # ---------------------------------------------------------------------------
-def held_tickers() -> set[str]:
-    """Held universe = vault/positions/*.md tickers ∪ dossiers with status: owned."""
-    held: set[str] = set()
-    if POSITIONS_DIR.exists():
-        for fp in POSITIONS_DIR.glob("*.md"):
-            fm = parse_frontmatter(fp.read_text(encoding="utf-8", errors="ignore"))
-            held.add((fm.get("ticker") or fp.stem).upper())
-    for _ticker, (_fp, fm, _text) in load_all_dossiers().items():
-        if (fm.get("status") or "").lower() in ("owned", "held"):
-            held.add((fm.get("ticker") or "").upper())
-    held.discard("")
-    return held
 
 
 # ---------------------------------------------------------------------------
@@ -296,16 +288,25 @@ def _to_int(v) -> int | None:
 # Head patch (the exact grade that WOULD be applied on L2 approval)
 # ---------------------------------------------------------------------------
 def build_head_patch(ticker: str, fm: dict, proposed: dict, body: str,
-                     cites: list[str], thesis: str) -> dict:
+                     cites: list[str], thesis: str) -> dict | None:
     """Assemble a full v2 grade dict (apply_head_window_grade-consumable).
 
     Pulls IV / price from existing frontmatter; recomputes buy_below & required_mos from
     the PROPOSED conviction. This is what a human's single apply run would write — it is
-    stored in the proposal, NOT applied here."""
+    stored in the proposal, NOT applied here.
+
+    REFUSES (returns None) when no usable intrinsic value exists (iv_base == 0). A
+    zero-IV patch would emit iv_base/buy_below/sell_target=0 that slips past the
+    mechanical schema gate (validate_grade rejects None/missing, not zeros). Rather than
+    propose a bogus all-zero grade, we skip the name; the caller logs that it needs a
+    manual dossier. (Defense-in-depth: 72_verify_refresh also FAILs any iv_base==0 patch.)
+    """
     from dossier_fm import get_iv_triple, parse_float  # local import: reuse, no dup
 
     conv = proposed.get("conviction_level") or _to_int(fm.get("conviction_level")) or 2
     iv_low, iv_base, iv_high = get_iv_triple(fm, body)
+    if not iv_base:
+        return None  # no usable IV — cannot propose; caller skips + logs
     cur_price = parse_float(fm.get("current_price"), 0) or 0
     req_mos = REQ_MOS_BY_CONV.get(conv, 25)
     buy_below = int(round(iv_base * (1 - req_mos / 100))) if iv_base else 0
@@ -427,6 +428,18 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         if decision["tier"] == "L2":
             head_patch = build_head_patch(ticker, fm, decision["proposed"], body,
                                           decision["cites_principles"], thesis)
+            if head_patch is None:
+                # No usable IV → cannot build a valid proposal. Do NOT emit zeros and do
+                # NOT advance the event past 'new'; flag for a manual dossier and move on.
+                summary["skipped"].append((ticker, "no-IV"))
+                log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+                         "event_date": ev["event_date"], "event_type": ev["event_type"],
+                         "severity": ev["severity"], "source": ev["source"],
+                         "days_stale": stale, "proposed_delta": delta,
+                         "mode": summary["mode"]}, log_path)
+                print(f"[SKIP] {ticker}: no usable IV in dossier — cannot propose a grade. "
+                      f"Needs a manual dossier/IV before this event can be routed.")
+                continue
             out = write_pending(ticker, ev, decision, head_patch, pending_dir)
             mark_event_state(con, ev, "queued-L2")
             con.commit()
@@ -441,6 +454,19 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
             continue
 
         # ---- L1: one-line refresh, no rank change ----
+        # Guard: even an L1 refresh writes a head patch (one-line thesis + stamp); if the
+        # dossier has no usable IV the patch would carry zeros, so skip + flag instead.
+        if build_head_patch(ticker, fm, decision["proposed"], body,
+                            decision["cites_principles"], thesis) is None:
+            summary["skipped"].append((ticker, "no-IV"))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": None,
+                     "mode": summary["mode"]}, log_path)
+            print(f"[SKIP] {ticker}: no usable IV in dossier — cannot apply L1 refresh. "
+                  f"Needs a manual dossier/IV.")
+            continue
         if apply:
             _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
             mark_event_state(con, ev, "applied-L1")

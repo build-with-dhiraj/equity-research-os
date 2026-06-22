@@ -30,8 +30,12 @@ NEWS ITEM SHAPE (Source A = INDmoney)
 EVENT INDEX  (data/state/event_index.sqlite)
   events(
     ticker, event_date, event_type, severity, source, url, headline,
-    description, first_seen, applied_state DEFAULT 'new'
-  )  with  UNIQUE(ticker, event_date, headline)   -> idempotent re-runs (0 new on re-run)
+    description, first_seen, applied_state DEFAULT 'new', dedup_key
+  )  with  UNIQUE(ticker, event_date, dedup_key)  -> idempotent re-runs (0 new on re-run)
+    dedup_key = COALESCE(NULLIF(url,''), headline): URL when a feed carries one
+      (BSE/NSE corporate announcements), else the headline (INDmoney Source A, null URLs).
+      This keeps two distinct same-day same-headline filings with different URLs DISTINCT.
+      migrate_schema() upgrades an older headline-only-UNIQUE DB to this safely & idempotently.
   swept(ticker, last_event_checked)               -> per-ticker "checked up to" stamp
     (the dossier-frontmatter stamp comes in the NEXT stage; here we record it in SQLite)
 
@@ -247,23 +251,44 @@ def connect(db_path: Path = DB_FILE) -> sqlite3.Connection:
     return con
 
 
-def init_schema(con: sqlite3.Connection) -> None:
-    con.executescript(
-        """
-        CREATE TABLE IF NOT EXISTS events (
-            ticker        TEXT NOT NULL,
-            event_date    DATE,
-            event_type    TEXT NOT NULL,
-            severity      TEXT NOT NULL,
-            source        TEXT NOT NULL,
-            url           TEXT,
-            headline      TEXT NOT NULL,
-            description   TEXT,
-            first_seen    TIMESTAMP NOT NULL,
-            applied_state TEXT NOT NULL DEFAULT 'new',
-            UNIQUE(ticker, event_date, headline)
-        );
+def compute_dedup_key(url: str | None, headline: str) -> str:
+    """Idempotency key for an event row.
 
+    Uses the URL when the feed carries one (BSE/NSE corporate announcements in Phase-0),
+    else falls back to the headline (INDmoney Source A, whose URLs are null today). This
+    keeps two distinct same-day same-headline filings with different URLs as DISTINCT rows,
+    while URL-less feeds dedup on headline exactly as before. COALESCE(NULLIF(url,''),headline).
+    """
+    u = (url or "").strip()
+    return u if u else (headline or "").strip()
+
+
+# Canonical (post-migration) events schema. The ONLY uniqueness is the URL-robust
+# dedup index below — the legacy table-level UNIQUE(ticker,event_date,headline) is
+# intentionally gone so two distinct-URL same-headline filings stay DISTINCT rows.
+_EVENTS_DDL = """
+CREATE TABLE IF NOT EXISTS events (
+    ticker        TEXT NOT NULL,
+    event_date    DATE,
+    event_type    TEXT NOT NULL,
+    severity      TEXT NOT NULL,
+    source        TEXT NOT NULL,
+    url           TEXT,
+    headline      TEXT NOT NULL,
+    description   TEXT,
+    first_seen    TIMESTAMP NOT NULL,
+    applied_state TEXT NOT NULL DEFAULT 'new',
+    dedup_key     TEXT
+);
+"""
+
+
+def init_schema(con: sqlite3.Connection) -> None:
+    # Fresh DBs get the canonical schema directly; existing DBs are upgraded idempotently
+    # by migrate_schema() (which rebuilds the table to drop the legacy headline UNIQUE).
+    con.executescript(
+        _EVENTS_DDL
+        + """
         CREATE TABLE IF NOT EXISTS swept (
             ticker             TEXT PRIMARY KEY,
             last_event_checked TIMESTAMP NOT NULL
@@ -272,6 +297,77 @@ def init_schema(con: sqlite3.Connection) -> None:
         CREATE INDEX IF NOT EXISTS idx_events_ticker_date
             ON events(ticker, event_date);
         """
+    )
+    con.commit()
+    migrate_schema(con)
+
+
+def _events_has_legacy_unique(con: sqlite3.Connection) -> bool:
+    """True if the events table still carries the legacy UNIQUE(...,headline) constraint."""
+    row = con.execute(
+        "SELECT sql FROM sqlite_master WHERE type='table' AND name='events'"
+    ).fetchone()
+    sql = (row["sql"] if row else "") or ""
+    return "UNIQUE(ticker, event_date, headline)" in sql or \
+           "UNIQUE (ticker, event_date, headline)" in sql
+
+
+def migrate_schema(con: sqlite3.Connection) -> None:
+    """Idempotently upgrade an existing event-index to the URL-robust dedup key.
+
+    Steps (all guarded so re-running is a no-op):
+      1. Add the `dedup_key` column if absent.
+      2. Backfill dedup_key = COALESCE(NULLIF(url,''), headline) for any NULL/empty rows.
+      3. If the legacy table-level UNIQUE(ticker,event_date,headline) is still present,
+         REBUILD the table without it (the legacy constraint would wrongly collapse two
+         distinct-URL same-headline filings). The rebuild preserves rowid order so
+         first_seen stays stable.
+      4. Collapse any pre-existing duplicates on (ticker,event_date,dedup_key), keeping the
+         earliest rowid (= stable first_seen) before enforcing the new constraint.
+      5. Create UNIQUE INDEX idx_events_dedup on (ticker,event_date,dedup_key) IF NOT EXISTS.
+
+    PRESERVES Phase-3 idempotency: re-runs add 0 rows and first_seen stays stable. Running
+    this on an already-migrated DB is a no-op (no legacy UNIQUE, column present, index present).
+    """
+    cols = {r["name"] for r in con.execute("PRAGMA table_info(events)").fetchall()}
+    if "dedup_key" not in cols:
+        con.execute("ALTER TABLE events ADD COLUMN dedup_key TEXT")
+    # Backfill any rows missing a dedup_key (new column, or older inserts).
+    con.execute(
+        "UPDATE events SET dedup_key = "
+        "  CASE WHEN url IS NOT NULL AND TRIM(url) <> '' THEN TRIM(url) "
+        "       ELSE TRIM(headline) END "
+        "WHERE dedup_key IS NULL OR dedup_key = ''"
+    )
+
+    # Drop the legacy headline-based UNIQUE via a table rebuild (SQLite can't ALTER a
+    # constraint). Guarded: only when the legacy constraint is actually present.
+    if _events_has_legacy_unique(con):
+        con.executescript(
+            _EVENTS_DDL.replace("events (", "events_new (")
+            + """
+            INSERT INTO events_new
+                (rowid, ticker, event_date, event_type, severity, source, url,
+                 headline, description, first_seen, applied_state, dedup_key)
+            SELECT rowid, ticker, event_date, event_type, severity, source, url,
+                   headline, description, first_seen, applied_state, dedup_key
+            FROM events;
+            DROP TABLE events;
+            ALTER TABLE events_new RENAME TO events;
+            CREATE INDEX IF NOT EXISTS idx_events_ticker_date
+                ON events(ticker, event_date);
+            """
+        )
+
+    # Collapse duplicates on the NEW key before enforcing it, keeping the earliest rowid
+    # (= earliest first_seen) so the idempotency 'first_seen stable' guarantee holds.
+    con.execute(
+        "DELETE FROM events WHERE rowid NOT IN ("
+        "  SELECT MIN(rowid) FROM events GROUP BY ticker, event_date, dedup_key)"
+    )
+    con.execute(
+        "CREATE UNIQUE INDEX IF NOT EXISTS idx_events_dedup "
+        "ON events(ticker, event_date, dedup_key)"
     )
     con.commit()
 
@@ -308,6 +404,7 @@ def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict) -> dict:
             event_date = parse_event_date(title)
             headline = strip_date_from_headline(title) or title
             event_type, severity, _matched = classify(title, description, taxonomy)
+            dedup_key = compute_dedup_key(url, headline)
 
             summary["total_items"] += 1
             if severity != "INFO":
@@ -316,16 +413,17 @@ def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict) -> dict:
             if event_date and (max_event_date is None or event_date > max_event_date):
                 max_event_date = event_date
 
-            # Idempotent UPSERT: INSERT OR IGNORE on UNIQUE(ticker, event_date, headline).
+            # Idempotent UPSERT: INSERT OR IGNORE on UNIQUE(ticker, event_date, dedup_key).
+            # dedup_key = url when present (BSE/NSE feeds), else headline (INDmoney Source A).
             cur = con.execute(
                 """
                 INSERT OR IGNORE INTO events
                     (ticker, event_date, event_type, severity, source, url,
-                     headline, description, first_seen, applied_state)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'new')
+                     headline, description, first_seen, applied_state, dedup_key)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'new', ?)
                 """,
                 (ticker, event_date, event_type, severity, SOURCE, url,
-                 headline, description, now_iso),
+                 headline, description, now_iso, dedup_key),
             )
             if cur.rowcount == 1:
                 t_new += 1
@@ -523,6 +621,60 @@ def test_mode() -> None:
     assert s2["new_rows"] == 0, ("idempotency broken", s2)
     assert s2["dup_rows"] == 2, s2
     print("[PASS] idempotent ingest (run1=2 new, run2=0 new)")
+
+    # ---- URL-robust dedup (Phase-0 BSE/NSE feeds) ----
+    # Two distinct same-day SAME-HEADLINE filings with DIFFERENT urls must be DISTINCT.
+    url_dump = {
+        "tickers": {
+            "URLT": {
+                "news": [
+                    {"title": "Board Meeting Outcome - 03 Jun, 2026",
+                     "description": "outcome filing",
+                     "url": "https://bse.example/ann/A1"},
+                    {"title": "Board Meeting Outcome - 03 Jun, 2026",
+                     "description": "outcome filing",
+                     "url": "https://bse.example/ann/A2"},
+                ]
+            }
+        }
+    }
+    su1 = ingest_dump(con, url_dump, tax)
+    assert su1["new_rows"] == 2, ("url-distinct same-headline collapsed", su1)
+    su2 = ingest_dump(con, url_dump, tax)  # re-run: both already present
+    assert su2["new_rows"] == 0, ("url dedup not idempotent", su2)
+    # And a URL-less feed still dedups on headline (same-headline null-url collapses).
+    nourl_dump = {"tickers": {"NOURL": {"news": [
+        {"title": "Same Headline - 04 Jun, 2026", "description": "x"},
+        {"title": "Same Headline - 04 Jun, 2026", "description": "x"},
+    ]}}}
+    sn = ingest_dump(con, nourl_dump, tax)
+    assert sn["new_rows"] == 1, ("null-url same-headline should dedup to 1", sn)
+    print("[PASS] URL-robust dedup (distinct urls=2 rows, null-url same-headline=1 row)")
+
+    # ---- migration is idempotent on a legacy (headline-UNIQUE) DB ----
+    legacy = tmp / "legacy.sqlite"
+    lcon = connect(legacy)
+    lcon.executescript(
+        "CREATE TABLE events (ticker TEXT NOT NULL, event_date DATE, event_type TEXT NOT NULL,"
+        " severity TEXT NOT NULL, source TEXT NOT NULL, url TEXT, headline TEXT NOT NULL,"
+        " description TEXT, first_seen TIMESTAMP NOT NULL, applied_state TEXT NOT NULL DEFAULT 'new',"
+        " UNIQUE(ticker, event_date, headline));"
+        "CREATE TABLE swept(ticker TEXT PRIMARY KEY, last_event_checked TIMESTAMP NOT NULL);"
+    )
+    lcon.execute(
+        "INSERT INTO events(ticker,event_date,event_type,severity,source,url,headline,"
+        "description,first_seen) VALUES('LEG','2026-06-01','RESULTS','MATERIAL','indmoney',"
+        "NULL,'Legacy headline','d','2026-06-01T00:00:00')")
+    lcon.commit()
+    fs_before = lcon.execute("SELECT first_seen FROM events").fetchone()["first_seen"]
+    migrate_schema(lcon)                       # first migration: rebuilds table
+    assert not _events_has_legacy_unique(lcon), "legacy UNIQUE not dropped"
+    migrate_schema(lcon)                        # second: must be a no-op
+    rows = lcon.execute("SELECT count(*), first_seen FROM events").fetchone()
+    assert rows[0] == 1, ("migration changed row count", rows[0])
+    assert rows[1] == fs_before, ("migration changed first_seen", rows[1], fs_before)
+    lcon.close()
+    print("[PASS] migration idempotent (legacy UNIQUE dropped, count+first_seen stable)")
 
     # ---- query ----
     mat = query_material(con, "TEST", "2026-06-01")
