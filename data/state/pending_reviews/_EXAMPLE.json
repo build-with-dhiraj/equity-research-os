@@ -1,0 +1,48 @@
+{
+  "ticker": "AWL",
+  "detected_at": "2026-06-22T19:32:08",
+  "event": {
+    "date": "2099-01-01",
+    "type": "RESULTS",
+    "severity": "MATERIAL",
+    "source": "indmoney",
+    "url": null,
+    "headline": "SYNTHETIC TEST EVENT — forced verdict delta"
+  },
+  "current": {
+    "verdict_v2": "WATCH",
+    "conviction_level": 2,
+    "rank": null
+  },
+  "proposed": {
+    "verdict_v2": "COMPOUND",
+    "conviction_level": 2,
+    "rank": null
+  },
+  "rationale": "SYNTHETIC forced verdict delta for the Phase-4 exit gate.",
+  "cites_principles": [
+    "test-synthetic-principle"
+  ],
+  "status": "PENDING",
+  "head_patch": {
+    "ticker": "AWL",
+    "company": "AWL Agri Business Ltd",
+    "brain_model": "commodity-cyclical",
+    "understanding": "in",
+    "conviction_level": 2,
+    "verdict": "COMPOUND",
+    "iv_low": 130,
+    "iv_base": 178,
+    "iv_high": 230,
+    "margin_of_safety_pct": -5.8,
+    "required_mos_pct": 40,
+    "buy_below": 107,
+    "sell_target": 230,
+    "current_price": 188.34,
+    "clears_bar": false,
+    "cites_principles": [
+      "test-synthetic-principle"
+    ],
+    "one_line_thesis": "SYNTHETIC forced verdict delta for the Phase-4 exit gate."
+  }
+}
