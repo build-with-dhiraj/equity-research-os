@@ -469,6 +469,28 @@ def test_mode() -> int:
           f"well-formed dossier ⇒ PASS")
     ok &= cond
 
+    # CORPUS empty-universe guard: an EMPTY held universe (no dossiers) with an empty queue
+    # is a DONE, not a bug — there is nothing to verify, so the stop condition is satisfied
+    # and the loop exits 0. (Mirrors the maker's "empty result set = success" posture and
+    # protects the scheduler from false-FAIL when the held snapshot is momentarily empty.)
+    empty_pend = tmp / "pending_empty"
+    empty_pend.mkdir()
+    empty_db = tmp / "event_index_empty.sqlite"
+    con = sqlite3.connect(str(empty_db))
+    con.executescript(
+        "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,severity TEXT,"
+        "source TEXT,url TEXT,headline TEXT,description TEXT,first_seen TIMESTAMP,"
+        "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
+        "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+    con.commit(); con.close()
+    rep6 = evaluate(empty_db, empty_pend, skip_citation=True, strict_slugs=False, dossiers={})
+    cond = (rep6["stop_done"] is True and rep6["held"] == 0
+            and not rep6["not_checked"] and not rep6["pending_l2"]
+            and not rep6["mech_fails"])
+    print(f"[{'PASS' if cond else 'FAIL'}] empty held universe ⇒ stop_done=True ⇒ exit 0 "
+          f"(corpus empty-universe guard)")
+    ok &= cond
+
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n" + "=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
