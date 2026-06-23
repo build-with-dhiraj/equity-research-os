@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-23T11:13:43",
+  "generated_at": "2026-06-23T12:41:19",
   "source": "indmoney:networth_holdings(IND_STOCK)",
   "holdings_total": 105,
   "resolved": [
@@ -20,7 +20,6 @@
     "DABUR",
     "DLF",
     "ECOS",
-    "ETERNAL",
     "FEDERALBNK",
     "FINCABLES",
     "GAIL",
@@ -92,6 +91,7 @@
     "WAAREERTL",
     "WABAG",
     "WELSPUNLIV",
+    "ZOMATO",
     "ZYDUSLIFE"
   ],
   "resolved_companies": {
@@ -112,7 +112,6 @@
     "DABUR": "Dabur India Ltd",
     "DLF": "DLF Ltd",
     "ECOS": "Ecos (India) Mobility & Hospitality Ltd",
-    "ETERNAL": "Eternal Ltd",
     "FEDERALBNK": "Federal Bank Ltd",
     "FINCABLES": "Finolex Cables Ltd",
     "GAIL": "GAIL (India) Ltd",
@@ -184,11 +183,12 @@
     "WAAREERTL": "Waaree Renewable Technologies Ltd",
     "WABAG": "Va Tech Wabag Ltd",
     "WELSPUNLIV": "Welspun Living Ltd",
+    "ZOMATO": "Eternal Ltd",
     "ZYDUSLIFE": "Zydus Lifesciences Ltd"
   },
   "alias_resolved": {
     "Billionbrains Garage Ventures Ltd": "GROWW",
-    "Eternal Ltd": "ETERNAL",
+    "Eternal Ltd": "ZOMATO",
     "Inventurus Knowledge Solutions Ltd": "IKS",
     "Vedanta Iron & Steel Ltd": "VEDL",
     "Vedanta Ltd": "VEDL",
