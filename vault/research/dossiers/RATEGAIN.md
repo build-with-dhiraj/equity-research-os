@@ -52,19 +52,18 @@ created: 2026-06-16
 # RateGain Travel Technologies Ltd (RATEGAIN)
 
 > [!warning] Dossier snapshot
-> Status: graded (NOT owned) · Conviction: 2/5 · Sector: Travel/hospitality SaaS (distribution, pricing intelligence, travel-intent data)
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial (contested) · 3 OwnerEarnings: ◐ partial · 4 Management: ◐ partial · 5 MoS: ❌ · 6 OppCost: ❌
-> Conservative IV range: **₹175 (low) / ₹410 (base) / ₹810 (high)** · Current price: **₹824.55** (NSE, 15-Jun-2026, at/near all-time high)
-> Margin of safety vs base IV: **~−101%** (price is ~2× the base IV) · Required for conviction-2: **≥40%** → **FAILS**
-> 5-yr expected IRR (base) ≈ **−2%**; bull ≈ **+8%** — below the ~10% Nifty hurdle → **does NOT beat index**
-> Pitched by **antifragilethinking** ("RateGain and Ixigo: Travel Goes AI", 2026-02-23, PAID — only the free preview is accessible)
-> **Verdict: AVOID** — a deteriorating-quality, M&A-levered SaaS roll-up priced for the bull case to work flawlessly, with zero price margin of safety and an unresolved existential thesis-risk (the very AI wave the writer celebrates).
+> Status: NOT owned · Conviction: 2/5 · Sector: Travel/hospitality SaaS
+> Filters — 1 Circle: ✅ · 2 Moat: ◐ (contested) · 3 OwnerEarnings: ◐ · 4 Management: ◐ · 5 MoS: ❌ · 6 OppCost: ❌
+> Conservative IV: **₹175 / ₹410 / ₹810** · Current price: **₹824.55** (near all-time high) · MoS vs base IV: **~−101%** → **FAILS** conv-2's ≥40%
+> 5-yr IRR base ≈ **−2%**, bull ≈ **+8%** → does NOT beat the ~10% Nifty
+> Pitched by **antifragilethinking** ("RateGain and Ixigo: Travel Goes AI", 2026-02-23, PAID — preview only)
+> **Verdict: AVOID** — a deteriorating, M&A-levered SaaS roll-up priced for the bull, no margin of safety, unresolved AI thesis-risk.
 
 ## One-line thesis (the writer's, then mine)
 
-**Writer (antifragilethinking):** RateGain is an AI-era *survivor*, not a victim — as Gen AI (ChatGPT/Gemini) pulls trip *discovery* away from OTAs and commoditises bookings, RateGain becomes the indispensable "execution layer" and travel-intent-data backbone (payments, itineraries, pricing, cross-brand data) that AI assistants must route through, capturing personalisation/conversion value. A Taleb-style optionality bet — "certainty is an illusion."
+**Writer (antifragilethinking):** an AI-era *survivor* — as Gen AI commoditises trip discovery and bookings, RateGain becomes the "execution layer" and travel-intent-data backbone AI assistants must route through. A Taleb-style optionality bet.
 
-**My grade:** It is an *understandable* business, but the 2026 fundamentals say the opposite of "wonderful compounder": a +70% revenue year delivered by debt-funded acquisitions (Adara, Sojern) in which **PAT actually fell** (₹209→₹194cr) and **ROCE collapsed from 16.0% to 9.8%** — below the cost of capital. The market already pays ~50× TTM / ~25× forward, pricing earnings to roughly *double* next year. Even my most generous DCF (20% organic growth for a decade, the bull thesis fully working) yields an IV fractionally *below* the current price. There is no margin of safety, the quality trend is down, and the moat the bull case depends on is precisely what Gen AI threatens. This is a WATCH-list business at best and an AVOID at this price.
+**My grade:** the 2026 fundamentals are not a "wonderful compounder": a +70% revenue year from debt-funded acquisitions (Adara, Sojern) in which **PAT fell** (₹209→₹194cr) and **ROCE collapsed 16.0%→9.8%**, below cost of capital. The market pays ~50× TTM / ~25× forward, pricing earnings to roughly *double* next year — yet even my bull-case DCF (20% organic for a decade) yields an IV *below* the price. No margin of safety, quality down, and the bull-case moat is what Gen AI threatens.
 
 ## What the business actually does (in plain terms)
 

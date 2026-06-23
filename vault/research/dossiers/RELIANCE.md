@@ -57,20 +57,17 @@ created: 2026-06-18
 # Reliance Industries Ltd (RELIANCE)
 
 > [!warning] Source context
-> This name originated from a WhatsApp SWING-TRADE tip channel. NO Substack analyst coverage, NO existing dossier. Built entirely from fresh web research + brain consults. The tip channel's "fair value" (a thin P/E-reversion number) has been ignored entirely; this dossier builds its own conservative IV.
+> Originated from a WhatsApp SWING-TRADE tip channel — NO Substack coverage, NO existing dossier. Built from fresh web research + brain consults; the tip's P/E-reversion "fair value" is ignored.
 
 > [!info] Dossier snapshot
 > Status: WATCH · Conviction: 2/5 · Sector: Conglomerate (O2C + Jio + Retail + New Energy)
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ❌ · 4 Management: ◐ partial · 5 MoS: ❌ · 6 OppCost: ❌
-> Forensic: CAUTION (complexity + conglomerate opacity + FCF/capex mismatch)
-> IV range (SOP): Rs 854 / Rs 995 / Rs 1,221 · Current price: Rs 1,330.90 (18-Jun-2026)
-> MoS vs iv_base: **−33.8%** (price is ABOVE base IV — no margin of safety)
-> Buy below: Rs 597 (iv_base × 60%, conviction-2 required MoS = 40%)
-> Verdict: **WATCH** — India's most complex business, genuinely interesting Jio moat, but price already bakes in full value. Zero margin of safety at Rs 1,331. Swing-trade tip is irrelevant to this mandate.
+> Filters — 1 Circle: ✅ · 2 Moat: ◐ · 3 OwnerEarnings: ❌ · 4 Management: ◐ · 5 MoS: ❌ · 6 OppCost: ❌ · Forensic: CAUTION (complexity + conglomerate opacity)
+> IV (SOP): Rs 854 / Rs 995 / Rs 1,221 · Current price: Rs 1,330.90 (18-Jun-2026) · MoS vs iv_base: **−33.8%** (price ABOVE base IV) · Buy below: Rs 597 (iv_base × 60%, conviction-2 MoS = 40%)
+> Verdict: **WATCH** — India's most complex business, real Jio moat, but price bakes in full value. Zero margin of safety at Rs 1,331.
 
 ## One-line thesis
 
-Reliance is a conglomerate of three meaningfully different quality businesses bundled into one opaque mega-cap: Jio (a genuine narrow moat at duopoly economics) sits alongside a commodity O2C refiner (no moat) and a scale-chasing retailer (contestable moat), all funded by Rs 1.17L cr net debt and Rs 1.31L cr annual capex that has driven ROCE down to 7.9% — well below the cost of capital — and the current price of Rs 1,331 sits materially above a conservative sum-of-parts intrinsic value of Rs 995, leaving no margin of safety for a Buffett/Munger mandate.
+Three different-quality businesses in one opaque mega-cap: Jio (genuine narrow moat, duopoly economics), a commodity O2C refiner (no moat), and a scale-chasing retailer (contestable moat) — funded by Rs 1.17L cr net debt and Rs 1.31L cr capex that has driven ROCE to 7.9%, below cost of capital. At Rs 1,331 the price sits above a conservative SOP IV of Rs 995: no margin of safety.
 
 ## Business / What Reliance Actually Does
 

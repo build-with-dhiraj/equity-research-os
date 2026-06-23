@@ -49,15 +49,15 @@ created: 2026-06-16
 # Apollo Hospitals Enterprise Ltd (APOLLOHOSP)
 
 > [!warning] Dossier snapshot
-> Status: NOT owned · Conviction: 2/5 · Sector: Hospitals + diagnostics + digital pharmacy (Apollo HealthCo)
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ◐ partial · 4 Management: ◐ partial · 5 MoS: ❌ FAIL · 6 OppCost: ❌ FAIL
-> Intrinsic value (earnings-multiple range): low ₹4,054 / base ₹5,135 / high ₹6,080 · Current price: ₹8,468.5 (APOLLOHOSP.NS, 15-Jun-2026) · Margin of safety: **−64.9%** (price is ~65% ABOVE base IV)
-> Pitched by: **antifragilethinking** — "Apollo Hospitals: Beyond Beds and Buildings" (2026-05-23, PAID/teaser; analysis lives in a paywalled deck). A quality/moat/industrialisation compounder framing — explicitly **not** a value pitch.
-> **Verdict: WATCH (AVOID at this price).** Apollo is the best-in-class version of the same trade NH already failed — a genuinely improving healthcare compounder priced at ~63x TTM at its 52-week high. Conservative expected IRR ~7% < ~10% Nifty hurdle. Buy-below ≈ **₹6,300** (~46x, near the 52w low) where the IRR clears the bar.
+> Status: NOT owned · Conviction: 2/5 · Sector: Hospitals + diagnostics + digital pharmacy (HealthCo)
+> Filters — 1 Circle: ✅ · 2 Moat: ◐ · 3 OwnerEarnings: ◐ · 4 Management: ◐ · 5 MoS: ❌ FAIL · 6 OppCost: ❌ FAIL
+> IV (earnings-multiple): low ₹4,054 / base ₹5,135 / high ₹6,080 · Current price: ₹8,468.5 (15-Jun-2026) · MoS: **−64.9%** (price ~65% ABOVE base IV)
+> Pitched by: **antifragilethinking** — "Apollo Hospitals: Beyond Beds and Buildings" (2026-05-23, PAID/teaser). A quality/moat/industrialisation compounder framing — explicitly **not** a value pitch.
+> **Verdict: WATCH (AVOID at this price).** Best-in-class version of the same trade NH failed — a genuinely improving healthcare compounder priced at ~63x TTM at its 52-week high. Conservative IRR ~7% < ~10% Nifty hurdle. Buy-below ≈ **₹6,300** (~46x, near 52w low).
 
 ## One-line thesis (the writer's, and where it breaks on price)
 
-antifragilethinking frames Apollo as the most important healthcare business in India and poses the genuinely interesting question: **can high-quality healthcare be industrialised at scale without losing trust?** That is a moat-and-execution thesis (brand trust + operating frameworks + the digital/pharmacy/diagnostics flywheel), not a cheap-valuation thesis — and the writer never claims it is cheap. On the *business* I largely agree the quality is real and improving (ROCE 13.1%→19.8% over four years, PAT +34% in FY26, the strongest moat in listed Indian hospitals). On *price* the thesis runs into the wall the writer politely walks past in the title: "beyond beds and buildings" is partly a way of not dwelling on the fact that the beds-and-buildings build-out still eats most of the operating cash (FY26 FCF only ~31% of OCF) — and the market is already paying ~63x trailing earnings, ~13x book, at the 52-week high, for that. [[insist-on-margin-of-safety-in-price]] is unmet; there is a margin of *danger*, not safety.
+antifragilethinking's question is genuinely interesting: **can high-quality healthcare be industrialised at scale without losing trust?** A moat-and-execution thesis (brand trust + operating frameworks + the digital/pharmacy/diagnostics flywheel), explicitly *not* a value pitch. On the business the quality is real and improving (ROCE 13.1%→19.8% over four years, PAT +34% in FY26, strongest moat in listed Indian hospitals). On price it hits a wall: the build-out still eats most operating cash (FY26 FCF ~31% of OCF), yet the market pays ~63x trailing, ~13x book, at the high. [[insist-on-margin-of-safety-in-price]] unmet — margin of *danger*.
 
 ## What the business actually does (in plain terms)
 

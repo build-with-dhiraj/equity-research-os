@@ -38,6 +38,10 @@ cites_principles:
 
 **Graded fresh through v2 machinery, 2026-06-16. Live ₹780.05 (yfinance/INDmoney concur; prev close ₹786.7). Mid-cap, mcap ≈ ₹40,761 cr. Verdict: WATCH.**
 
+## One-line thesis
+
+A good, understandable, improving India hospital chain (net cash, ~22% ROCE, clean post-GCC-divestiture simplification) — but a narrow, regional, capital-hungry moat with thin free owner-earnings during the build-out and control passing to a PE fund, priced at negative margin of safety with an expected IRR at/below the Nifty. **Verdict: WATCH** (conviction 3/5); IV range ₹551 / **₹667** / ₹821; buy-below ~₹500 (25% MoS).
+
 > Net-new name supplied directly by the Chairman — NOT sourced from the Substack writer corpus (`extracted/*` has zero Aster mentions). No "Author's voice" / "Comment-thread" sections; bull thesis assembled from company filings + sell-side + web. Flagged as data_quality MEDIUM for that reason.
 
 ## 1. What the business is (circle of competence)
