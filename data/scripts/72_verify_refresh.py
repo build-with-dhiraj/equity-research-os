@@ -98,17 +98,25 @@ def _to_num(v) -> float:
 def held_dossiers() -> dict[str, tuple[Path, dict, str]]:
     """ticker -> (path, fm, text) for the held universe.
 
-    Membership comes from the shared snapshot-backed resolver (held_tickers), so the
-    checker verifies the SAME ~90-name held set the maker sweeps — not the legacy ~10.
-    Only held names that have a dossier file appear here (the loop can only verify a name
-    it has a grade for); held-but-un-researched names live in the snapshot's "net_new"."""
+    Membership comes SOLELY from the shared snapshot-backed resolver (held_tickers), so the
+    checker verifies the IDENTICAL held set the maker (71) sweeps. The maker keys its sweep
+    off held_tickers() too; demanding any name the maker does not sweep is a maker/checker
+    divergence the loop can never satisfy. Concretely: a dossier with a stale `status: owned`
+    flag that is NOT in the live INDmoney snapshot (e.g. a sold position, or a holding whose
+    company name resolves to a DIFFERENT ticker) used to be demanded here via an extra
+    `or status in {owned,held}` clause but was never stamped by the maker → permanent
+    `incomplete`. That clause is removed; the snapshot (regenerated from the live portfolio)
+    is the single source of truth for "what is held".
+
+    Only held names that have a dossier file appear here (the loop can only verify a name it
+    has a grade for); held-but-un-researched names live in the snapshot's "net_new"."""
     held = held_tickers()
     out: dict[str, tuple[Path, dict, str]] = {}
     for fp in DOSSIER_DIR.glob("*.md"):
         text = fp.read_text(encoding="utf-8", errors="ignore")
         fm = _fm(text)
         tk = (fm.get("ticker") or fp.stem).upper()
-        if tk in held or (fm.get("status") or "").lower() in ("owned", "held"):
+        if tk in held:
             out[tk] = (fp, fm, text)
     return out
 
@@ -489,6 +497,38 @@ def test_mode() -> int:
             and not rep6["mech_fails"])
     print(f"[{'PASS' if cond else 'FAIL'}] empty held universe ⇒ stop_done=True ⇒ exit 0 "
           f"(corpus empty-universe guard)")
+    ok &= cond
+
+    # MAKER/CHECKER DIVERGENCE guard: held_dossiers() membership must come SOLELY from the
+    # snapshot resolver, NOT from a dossier's `status: owned` flag. A stale status:owned
+    # dossier that is NOT in the snapshot (a sold position, or a holding whose company name
+    # resolves to a different ticker) must NOT be demanded — otherwise the maker (which sweeps
+    # only the snapshot) can never stamp it and the loop is permanently `incomplete`. This
+    # exercises held_dossiers() directly (the membership code), unlike the dossiers= injection
+    # used above, by stubbing the snapshot resolver (held_tickers) and DOSSIER_DIR this module
+    # reads. held_tickers is patched in THIS module's namespace (it is imported by name) so the
+    # default-arg-captured SNAPSHOT path is irrelevant.
+    div_doss = tmp / "div_dossiers"
+    div_doss.mkdir()
+    # IN_SNAP: a held name that IS in the snapshot's resolved list → must be demanded.
+    (div_doss / "INSNAP.md").write_text(
+        "---\nticker: INSNAP\ncompany: In Snapshot Ltd\nstatus: owned\n---\n\n"
+        "## One-line thesis\nx\n", encoding="utf-8")
+    # STALE_OWNED: status:owned but NOT in the snapshot → must NOT be demanded (the fix).
+    (div_doss / "STALEOWN.md").write_text(
+        "---\nticker: STALEOWN\ncompany: Stale Owned Ltd\nstatus: owned\n---\n\n"
+        "## One-line thesis\nx\n", encoding="utf-8")
+    _saved_dd, _saved_ht = DOSSIER_DIR, globals()["held_tickers"]
+    try:
+        globals()["DOSSIER_DIR"] = div_doss
+        globals()["held_tickers"] = lambda *a, **k: {"INSNAP"}  # snapshot says only INSNAP held
+        demanded = set(held_dossiers().keys())
+    finally:
+        globals()["DOSSIER_DIR"] = _saved_dd
+        globals()["held_tickers"] = _saved_ht
+    cond = demanded == {"INSNAP"}
+    print(f"[{'PASS' if cond else 'FAIL'}] held_dossiers() = snapshot only "
+          f"(stale status:owned NOT in snapshot is NOT demanded) — demanded={sorted(demanded)}")
     ok &= cond
 
     shutil.rmtree(tmp, ignore_errors=True)
