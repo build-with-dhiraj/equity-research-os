@@ -3,47 +3,43 @@ note_type: dossier
 ticker: VIJAYA
 company: "Vijaya Diagnostic Centre Ltd"
 sector: "Diagnostics / healthcare services (pathology + radiology, regional brand)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: researched
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 585
-iv_base: 780
-iv_high: 1053
 intrinsic_value_estimate: 780
-buy_below: 585
-sell_target: 1053
-current_price: 1333.9
-margin_of_safety_pct: -69.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Capital-allocation drift: "the hub-and-spoke + M&A build-out (Medinova MRI/EEG/NCV buy, eastern-India ambition, genomics) turns from on-moat densification into empire-building / overpaying, and ROCE drifts below the ~12% cost of capital."
-- "Governance/promoter overhang: "any related-party or promoter-conduct issue that impairs the trust component of a healthcare-services brand."
-- "Margin-of-safety case never arrives: "the stock is held at a heroic ~63-76x P/E; if growth decelerates toward ~15% while the multiple stays rich, total returns compress below the index regardless of business quality (the central reason this is a WATCH not a BUY)."
-- "Regional concentration breaks the wrong way: "a well-capitalised national entrant (Dr Lal / Metropolis / Tata 1mg / Agilus) wins material share in the Telangana/AP core on price + convenience, and per-test realisation erodes — the moat is a regional brand, not a structural one."
+current_price: 1320
+margin_of_safety_pct: -69
 cites_principles:
   - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stay-within-circle-of-competence]]"
   - "[[circle-of-competence-and-simplicity]]"
   - "[[industry-context-matters]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
+  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[quality-over-price]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-must-account-for-future-competitive-pressures]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "Regional concentration breaks the wrong way: a well-capitalised national entrant (Dr Lal / Metropolis / Tata 1mg / Agilus) wins material share in the Telangana/AP core on price + convenience, and per-test realisation erodes — the moat is a regional brand, not a structural one."
+  - "Margin-of-safety case never arrives: the stock is held at a heroic ~63-76x P/E; if growth decelerates toward ~15% while the multiple stays rich, total returns compress below the index regardless of business quality (the central reason this is a WATCH not a BUY)."
+  - "Capital-allocation drift: the hub-and-spoke + M&A build-out (Medinova MRI/EEG/NCV buy, eastern-India ambition, genomics) turns from on-moat densification into empire-building / overpaying, and ROCE drifts below the ~12% cost of capital."
+  - "Governance/promoter overhang: any related-party or promoter-conduct issue that impairs the trust component of a healthcare-services brand."
+created: 2026-06-16
 ---
 
 # Vijaya Diagnostic Centre Ltd (VIJAYA)
@@ -57,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-Vijaya is a high-quality, fast-growing regional diagnostics franchise (the dominant integrated pathology-plus-radiology brand in Hyderabad / Telangana / coastal Andhra) earning consistent ~19-20% ROCE
-
+Vijaya is a high-quality, fast-growing **regional** diagnostics franchise (the dominant integrated pathology-plus-radiology brand in Hyderabad / Telangana / coastal Andhra) earning consistent ~19-20% ROCE and ~18% ROE with clean cash generation — a comprehensible, wonderful-ish business. But two things keep it a WATCH, not a buy: (1) its moat is a **regional brand**, not a structural toll-booth — diagnostics has weak switching costs, limited pricing power, and a queue of well-capitalised national entrants (Dr Lal, Metropolis, Agilus, Tata 1mg); and (2) at ~63-76x earnings the market has already priced in years of continued perfection, leaving a **deeply negative margin of safety**. The vault is blunt on both: [[insist-on-margin-of-safety-in-price]] ("no matter how wonderful a business is, only buy at a price that provides a margin of safety") and [[moats-are-constantly-under-threat]].
 
 ## What the business actually does (in plain terms)
 

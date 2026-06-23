@@ -3,43 +3,38 @@ note_type: dossier
 ticker: GILLETTE
 company: "Gillette India Ltd"
 sector: "FMCG — grooming (razors/blades) & oral care (Oral-B); P&G India listed subsidiary"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 4
-understanding: in
 status: watch
+conviction_level: 4
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 2883
-iv_base: 3844
-iv_high: 5189
 intrinsic_value_estimate: 3844
-buy_below: 3267
-sell_target: 5189
-current_price: 7833.0
-margin_of_safety_pct: 15.0
-required_mos_pct: 15
-clears_bar: true
-kill_criteria: 
-created: 2026-06-16
+current_price: 7740
+margin_of_safety_pct: -101.4
 cites_principles:
   - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
   - "[[seek-businesses-with-inevitability]]"
   - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[location-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[invest-in-strong-brands-with-moats]]"
-  - "[[align-incentives-for-franchise-success]]"
+  - "[[focus-on-quality-and-value]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[seek-businesses-with-sticky-products-and-customer-loyalty]]"
+  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+kill_criteria:
+  - "Buying near the current ~Rs 7,740 (≈2× the base-case intrinsic value / ~45× TTM earnings) — the verdict is WATCH, and the single most likely way to lose money here is overpaying for a great business."
+  - "Royalty / related-party drag to P&G parent escalating — the controlling owner can quietly transfer minority economics out via brand royalty and technical fees; watch the related-party note in every annual report."
+  - "Structural share loss in core razors to direct-to-consumer / disruptor brands (Bombay Shaving Company, Beardo, private label) compressing the historically ~20% OPM, OR an extended growth stall (the ~9-10% multi-year topline CAGR can't justify a 45× multiple if it slips)."
+  - "P&G parent delisting/open-offer or a forced restructuring that removes the public minority's optionality on terms set by the 75% promoter."
+created: 2026-06-16
 ---
 
 # Gillette India Ltd (GILLETTE)
@@ -52,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Gillette India is a genuinely wonderful, predictable, sticky consumer-staple franchise — the dominant razors-and-blades brand in India with a P&G parent, pristine ~50%+ returns on capital, clean cash
-
+Gillette India is a genuinely wonderful, predictable, sticky consumer-staple franchise — the dominant razors-and-blades brand in India with a P&G parent, pristine ~50%+ returns on capital, clean cash conversion and a net-cash balance sheet — but at ~Rs 7,740 it trades at roughly **twice** a conservative intrinsic value and ~45× trailing earnings for a business compounding profit at ~10-15%. The quality clears every Buffett/Munger business test; the **price fails the margin-of-safety gate decisively**, so the honest verdict is WATCH (buy far lower), not own-now and not FOREVER.
 
 ## What the business actually does (in plain terms)
 

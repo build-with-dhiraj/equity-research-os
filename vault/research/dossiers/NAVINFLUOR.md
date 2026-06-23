@@ -3,48 +3,45 @@ note_type: dossier
 ticker: NAVINFLUOR
 company: "Navin Fluorine International Ltd"
 sector: "Specialty fluorochemicals + CDMO (HF / refrigerant gas legacy + Specialty Chemicals + CDMO + High-Performance Products)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 2915
-iv_base: 4143
-iv_high: 6372
-intrinsic_value_estimate: 4143
 intrinsic_value_low: 2915
+intrinsic_value_estimate: 4143
 intrinsic_value_high: 6372
-buy_below: 5067
-sell_target: 6372
-current_price: 7407.0
+current_price: 7303.0
 margin_of_safety_pct: -76.3
 required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
-- "FY26's positive FCF (Rs 404cr) proves a one-off, not a turn: "a fresh capex super-cycle or a working-capital blow-out pushes owner-earnings back to zero/negative — the franchise never demonstrates that the FY23-25 capital actually earns its keep."
-- "Multiple compression alone: "at 56x trailing near a 52-wk high, a de-rate to a still-premium-but-sane multiple is a ~30-40% price hit even if the business executes — the valuation IS the risk."
+buy_below: 5067
+sell_target: 6372
 expected_irr_pct: 6.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[invest-only-when-value-is-obvious]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[demand-a-large-margin-of-safety]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[wait-for-opportunity]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[seek-disconfirming-evidence]]"
+  - "[[beware-influence-from-mere-association]]"
+kill_criteria:
+  - "FY26's positive FCF (Rs 404cr) proves a one-off, not a turn: a fresh capex super-cycle or a working-capital blow-out pushes owner-earnings back to zero/negative — the franchise never demonstrates that the FY23-25 capital actually earns its keep."
+  - "A CDMO anchor-contract loss or material slippage in the agro/pharma molecule pipeline that the premium multiple is underwriting — the 're-rate to CDMO quality' thesis breaks if the contract book proves lumpy/concentrated."
+  - "HFO transition + Chinese fluorochemical over-capacity compresses the legacy refrigerant-gas / commodity HF economics structurally (not cyclically), exposing the 'antifragile' label as narrative."
+  - "Multiple compression alone: at 56x trailing near a 52-wk high, a de-rate to a still-premium-but-sane multiple is a ~30-40% price hit even if the business executes — the valuation IS the risk."
+created: 2026-06-13
 ---
 
 # Navin Fluorine International Ltd (NAVINFLUOR)
@@ -59,8 +56,7 @@ cites_principles:
 
 ## One-line thesis
 
-Navin Fluorine is a real specialty-fluorochemicals + CDMO franchise enjoying a sharp FY26 operating inflection (revenue +41%, PAT +130%, ROCE back to ~23%) as a heavy three-year capex cycle finally ra
-
+Navin Fluorine is a real specialty-fluorochemicals + CDMO franchise enjoying a sharp FY26 operating inflection (revenue +41%, PAT +130%, ROCE back to ~23%) as a heavy three-year capex cycle finally ramps — but it trades at ~56x trailing earnings / ~11x sales near a 52-week high, ~76% above a normalized-earnings intrinsic value, on a free-cash-flow record that only just turned positive after four cumulatively-negative years. The business may be wonderful; the price is not fair. The vault's own machinery (owner-earnings, margin-of-safety, opportunity-cost) pushes this hard to WATCH.
 
 ## What the business actually does (in plain terms)
 

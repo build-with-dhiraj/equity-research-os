@@ -1,49 +1,21 @@
 ---
 ticker: STARHEALTH
-company: "Star Health & Allied Insurance Company Ltd"
-sector: "Insurance (standalone health / retail health)"
-brain_model: insurance
-model: insurance
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-iv_low: 332
-iv_base: 332
-iv_high: 443
-intrinsic_value_estimate: 332
-buy_below: 199
-sell_target: 443
-current_price: 583.85
-margin_of_safety_pct: -75.7
-required_mos_pct: 40
-clears_bar: false
-conviction: 2
-data_quality: OK
+company: Star Health & Allied Insurance Company Ltd
 exchange: NSE
+sector: Insurance (standalone health / retail health)
+model: insurance
+verdict: WATCH
+conviction: 2
+graded: 2026-06-16
+machinery: v2 (vault-aligned)
 live_price: 521.75
-market_cap_cr: 31107
 price_date: 2026-06-16
-cites_principles:
-  - "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[industry-context-matters]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[yield-curve-shape-signals-economic-cycle]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[cost-of-float-over-size]]"
-  - "[[value-of-insurance-float]]"
+market_cap_cr: 31107
+data_quality: OK
+tags: [dossier, insurance, health-insurance, watch]
 ---
 
 # Star Health & Allied Insurance (STARHEALTH)
-## One-line thesis
-
-Star Health & Allied Insurance Company Ltd — v2 head-window grade: WATCH, conviction 2/5, MoS -9999.0%.
-
 
 ## Snapshot (sourced)
 - **Live price:** ₹521.75 (NSE, 2026-06-16, INDmoney). Prev close ₹528.65; day −1.31%.

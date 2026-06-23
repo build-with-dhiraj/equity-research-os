@@ -3,45 +3,34 @@ note_type: dossier
 ticker: IRCTC
 company: "Indian Railway Catering & Tourism Corporation Ltd"
 sector: "Railway e-ticketing / catering / packaged water / tourism (PSU monopoly-by-mandate)"
-brain_model: utility-psu
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: reviewed
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 316
-iv_base: 387
-iv_high: 475
-intrinsic_value_estimate: 387
+intrinsic_value_estimate: 387.0
 intrinsic_value_low: 316.0
 intrinsic_value_high: 475.0
-buy_below: 232
-sell_target: 475
-current_price: 521.0
+current_price: 522.9
 margin_of_safety_pct: -35.1
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Margin-of-safety failure persists: "the price stays at/above the conservative IV-high (~Rs 475); a quality-but-overpriced PSU compounder that can't beat the ~10% Nifty hurdle from today's price is a WATCH, never a BUY."
 cites_principles:
   - "[[beware-institutional-monopolies]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
   - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+kill_criteria:
+  - "The controlling shareholder (Govt of India / Ministry of Railways) cuts or caps the convenience fee again, or forces a fee share — the canonical 2019 precedent showed the 'moat' is revocable by the owner-regulator overnight, with a ~one-day halving of the stock."
+  - "Margin-of-safety failure persists: the price stays at/above the conservative IV-high (~Rs 475); a quality-but-overpriced PSU compounder that can't beat the ~10% Nifty hurdle from today's price is a WATCH, never a BUY."
+  - "Forward growth settles structurally below the ~11% delivered (mature e-ticketing penetration, capped fee, tourism cyclicality) so the justified multiple compresses while the market still pays ~30x trailing."
+  - "Disinvestment / OFS overhang (GoI ~62%) turns from latent to active block-selling, capping re-rating."
+created: 2026-06-16
 ---
 
 # Indian Railway Catering & Tourism Corporation Ltd (IRCTC)
@@ -54,9 +43,7 @@ cites_principles:
 > **Verdict: WATCH.** Genuinely high-quality, understandable monopoly-economics business — but the moat is a *mandate the controlling shareholder can revoke* (it did, in 2019), and at ~30x trailing the price is above a conservative fair value. No margin of safety, fails the index hurdle. A good business at a bad price.
 
 ## One-line thesis
-
-IRCTC is a government-mandated near-monopoly toll-collector on Indian rail travel (e-ticketing convenience fee, on-board + station catering, "Rail Neer" packaged water, and rail tourism) with stellar
-
+IRCTC is a government-mandated near-monopoly toll-collector on Indian rail travel (e-ticketing convenience fee, on-board + station catering, "Rail Neer" packaged water, and rail tourism) with stellar PSU-rare economics — 43% ROCE, 32% ROE, debt-free, clean cash conversion — but its single most important "moat," the e-ticketing convenience fee, exists only because its 62% owner (the Ministry of Railways) lets it, and that same owner halved the fee by fiat in 2019 (and the stock with it). It is a wonderful-looking business whose competitive advantage is *granted, not earned* — and today it is priced as if the moat were durable and earned.
 
 ## What the business actually does (in plain terms)
 Four segments, all riding on the Indian Railways monopoly:

@@ -3,44 +3,36 @@ note_type: dossier
 ticker: RAIN
 company: "Rain Industries Ltd"
 sector: "Carbon (CPC / Coal Tar Pitch), Advanced Materials & Cement — commodity cyclical"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: watching
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 190.2
+forensic_verdict: CLEAN
+intrinsic_value_estimate: "~Rs 232 (mid-cycle normalised reverse-DCF, LOW confidence); EV/EBITDA mid-cycle 7-8x → equity Rs 155-220; wide range reflects leverage sensitivity"
+current_price: 195.0
 margin_of_safety_pct: 16.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[circle-of-competence-and-simplicity]]"
+  - "[[avoid-leverage-to-prevent-catastrophic-loss]]"
+  - "[[focus-on-sustained-high-return-on-capital]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
+  - "[[circle-of-competence-stay-inside]]"
+  - "[[beware-deceptive-accounting-changes]]"
+  - "[[focus-on-operating-earnings-not-accounting-noise]]"
+kill_criteria:
+  - "Aluminium cycle reverses before Net-Debt/EBITDA reaches ~2x — the equity cushion is too thin to survive a second trough."
+  - "Carbon spreads (CPC/CTP) compress structurally — ELYSIS commercial adoption accelerating, or Middle East/China capacity flooding the open market."
+  - "Cement expansion (Rs 757 cr, FY27 commissioning) blows its 14-16% IRR target — execution failure on Rain's one domestic growth bet."
+  - "Interest coverage stays below 1.5x for more than 2 consecutive years — signals the debt load is eating the recovery before equity holders see it."
+  - "GPC (green petroleum coke) input availability tightens again — any reversion of the CAQM import-restriction relief would kill blend-strategy and margins."
+created: 2026-06-11
 ---
 
 # Rain Industries Ltd (NSE: RAIN)
@@ -55,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Rain is the world's largest coal-tar distiller and second-largest CPC producer, recovering from a two-year loss cycle on the back of an aluminium-geography shift (China capacity-capped → incremental d
-
+Rain is the world's largest coal-tar distiller and second-largest CPC producer, recovering from a two-year loss cycle on the back of an aluminium-geography shift (China capacity-capped → incremental demand at non-China smelters where Rain has plants) — but the business has no durable moat, carries dangerous leverage, and earns sub-par through-cycle returns; it is a *recovery trade with optionality*, not a compounder.
 
 ## What the business actually does (in plain terms)
 

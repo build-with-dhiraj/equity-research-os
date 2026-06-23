@@ -3,50 +3,43 @@ note_type: dossier
 ticker: DAMCAPITAL
 company: "DAM Capital Advisors Ltd"
 sector: "Merchant bank / promoter-driven investment bank (IB + institutional equities; fee-driven, asset-light)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
-forensic_verdict: CLEAN
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 136
-iv_base: 182
-iv_high: 246
 intrinsic_value_estimate: 182
-buy_below: 137
-sell_target: 246
-current_price: 154.99
+current_price: 153.56
 margin_of_safety_pct: 15.7
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Key-man / culture failure: "the moat IS Dharmesh Mehta ('Mr. DAM') plus a small senior team and a low-politics, employee-owned culture. His departure, incapacitation, or a wave of senior-banker attrition to a bulge-bracket competitor would impair the franchise structurally — this is the dominant, named risk for an intangible people-moat ([[moats-are-constantly-under-threat]])."
-- "Reputation / mandate-integrity event: "a mis-priced or mis-marketed marquee IPO, a regulatory censure, or a 'Left Lead' deal that blows up would erode the trust that is the entire asset. For a promoter-driven bank, lost issuer trust is not a fine — it is the business."
-- "Structural fee compression: "JM Financial, Kotak, Axis Capital, Motilal, IIFL, Nuvama and bulge-bracket banks competing the IB fee pool away (shared mandates, price war) so that even a buoyant cycle delivers thinner economics than the FY24-25 boom implied."
-- "The cycle does not turn (the bet fails on its own terms): "if the IPO/QIP/M&A cycle stays risk-off for 'quarters or years' (author's own words), normalized ~Rs 200cr PAT never arrives, trailing PAT stays depressed, and the ~15x multiple de-rates further off a low base. The thesis is a cycle-timing bet; this is the inversion of it."
-beats_index_hurdle: false
 expected_irr_pct: 3.5
+beats_index_hurdle: false
+buy_below: 137
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[capital-allocation-matters]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[opportunity-cost-in-investing]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[wait-for-opportunity]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "Key-man / culture failure: the moat IS Dharmesh Mehta ('Mr. DAM') plus a small senior team and a low-politics, employee-owned culture. His departure, incapacitation, or a wave of senior-banker attrition to a bulge-bracket competitor would impair the franchise structurally — this is the dominant, named risk for an intangible people-moat ([[moats-are-constantly-under-threat]])."
+  - "Reputation / mandate-integrity event: a mis-priced or mis-marketed marquee IPO, a regulatory censure, or a 'Left Lead' deal that blows up would erode the trust that is the entire asset. For a promoter-driven bank, lost issuer trust is not a fine — it is the business."
+  - "The cycle does not turn (the bet fails on its own terms): if the IPO/QIP/M&A cycle stays risk-off for 'quarters or years' (author's own words), normalized ~Rs 200cr PAT never arrives, trailing PAT stays depressed, and the ~15x multiple de-rates further off a low base. The thesis is a cycle-timing bet; this is the inversion of it."
+  - "Structural fee compression: JM Financial, Kotak, Axis Capital, Motilal, IIFL, Nuvama and bulge-bracket banks competing the IB fee pool away (shared mandates, price war) so that even a buoyant cycle delivers thinner economics than the FY24-25 boom implied."
+forensic_verdict: CLEAN
+created: 2026-06-16
 ---
 
 # DAM Capital Advisors Ltd (DAMCAPITAL)
@@ -62,8 +55,7 @@ cites_principles:
 
 ## One-line thesis
 
-DAM Capital is a genuinely high-quality, asset-light, ~debt-free promoter-driven merchant bank run by a credible owner-operator (Dharmesh Mehta, who bought the business in a 2018 management buyout) —
-
+DAM Capital is a genuinely high-quality, asset-light, ~debt-free promoter-driven merchant bank run by a credible owner-operator (Dharmesh Mehta, who *bought* the business in a 2018 management buyout) — but its earnings swing violently with the IPO/QIP/M&A cycle, the moat is fragile intangible "trust + people," and at Rs 153 the apparent cheapness (~15x P/E) rests on cyclically-elevated trailing earnings, so the margin of safety is **conditional on a market revival the analyst himself refuses to time**, not a hard discount to conservative intrinsic value.
 
 ## What the business actually does (in plain terms)
 

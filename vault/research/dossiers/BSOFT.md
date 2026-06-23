@@ -1,45 +1,41 @@
 ---
 note_type: dossier
 ticker: BSOFT
-company: "Birlasoft Ltd"
-sector: "Mid-cap IT Services (Digital, AI, ERP, Cloud)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
+company: Birlasoft Ltd
+sector: Mid-cap IT Services (Digital, AI, ERP, Cloud)
 status: watch
+conviction_level: 3
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: partial
-iv_low: 263
-iv_base: 350
-iv_high: 473
-intrinsic_value_estimate: 350
-buy_below: 263
-sell_target: 473
-current_price: 319.7
+intrinsic_value_estimate: 350.6
+current_price: 328.0
 margin_of_safety_pct: 6.9
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+- '[[moats-are-hard-to-maintain]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[advantages-of-scale-and-moats]]'
+- '[[moats-are-constantly-under-threat]]'
+- '[[recognize-the-limits-of-moats]]'
+- '[[recognize-limits-of-innovation-as-moat]]'
+- '[[prefer-businesses-resistant-to-change-and-competition]]'
+- '[[scale-creates-self-reinforcing-moats]]'
+- '[[owner-earnings-vs-accounting-earnings]]'
+- '[[owner-earnings-focus]]'
+- '[[owner-earnings-matter]]'
+- '[[retained-earnings-drive-compounding-and-value]]'
+- '[[distinguish-accounting-vs-economic-goodwill]]'
+kill_criteria:
+- Revenue growth stays flat-to-negative for two consecutive full years while peers (Coforge, Persistent) compound at 15%+ — signals structural share loss, not cycle.
+- EBITDA margin regresses to 12% or below and stays there, revealing that the 369-bps Q2 FY26 expansion was entirely one-off and the structural efficiency thesis was wrong.
+- AI-first narrative produces no measurable TCV uplift after 4 quarters — 'leading every deal with AI' becomes a sales script, not a capability differentiator.
+- Americas concentration deepens or a key top-5 client (which together contribute 37.1% of revenue) churns without offset — tail-account pruning cannot compensate at that scale.
+- Promoter sells a meaningful block (>5% of outstanding) in the open market — the CKA Birla Group has held ~40-41% steadily; any break signals reduced conviction at the parent.
+created: 2026-06-11
 ---
 
 # Birlasoft Ltd (BSOFT)
@@ -53,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Birlasoft is a brick-by-brick IT services turnaround — real margin discipline and Tier-1 displacement wins suggest latent capability premium; but without durable AI differentiation converting into sus
-
+Birlasoft is a brick-by-brick IT services turnaround — real margin discipline and Tier-1 displacement wins suggest latent capability premium; but without durable AI differentiation converting into sustained revenue growth, this is a quality-but-thin-moat business priced for perfection at Rs 328.
 
 ## What the business actually does (in plain terms)
 

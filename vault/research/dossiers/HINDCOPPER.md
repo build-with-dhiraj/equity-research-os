@@ -1,45 +1,40 @@
 ---
 note_type: dossier
 ticker: HINDCOPPER
-company: "Hindustan Copper Ltd"
-sector: "Copper mining (India's only primary copper-ore miner; PSU)"
-brain_model: utility-psu
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
+company: Hindustan Copper Ltd
+sector: Copper mining (India's only primary copper-ore miner; PSU)
 status: watchlist
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 90
-iv_base: 120
-iv_high: 162
-intrinsic_value_estimate: 120
-buy_below: 72
-sell_target: 162
-current_price: 504.5
+intrinsic_value_estimate: 120.0
+current_price: 526.0
 margin_of_safety_pct: -77.2
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+- '[[technology-can-destroy-commodity-businesses]]'
+- '[[be-alert-to-major-industry-changes]]'
+- '[[beware-institutional-monopolies]]'
+- '[[buy-quality-attractive-prices]]'
+- '[[vertical-integration-as-a-competitive-advantage]]'
+- '[[circle-of-competence-focus]]'
+- '[[owner-earnings-vs-accounting-earnings]]'
+- '[[owner-earnings-focus]]'
+- '[[focus-on-owner-earnings]]'
+- '[[owner-earnings-matter-more-than-reported-earnings]]'
+- '[[demand-a-margin-of-safety]]'
+- '[[seek-margin-of-safety-in-undervalued-securities]]'
+- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
+- '[[circle-of-competence-and-margin-of-safety]]'
+kill_criteria:
+- Copper-price roll-over — the entire FY26 earnings explosion (PAT +98%, OPM 48%) is copper-price-driven; LME copper is at all-time highs (~$13-14k/t, Jan 2026) and consensus expects normalisation toward $10-12k. A 20-30% copper drop collapses owner earnings while the P/E 51 / P/B 15 is still embedded.
+- Mean-reversion of the multiple. Paying ~80x trailing (author) / 51x (pipeline) for a commodity miner is paying a quality-compounder multiple for a price-taker; multiple compression + earnings compression is the classic cyclical double-kill.
+- Capex-cycle FCF drain — the 3.5→12.2 MTPA expansion (FY31) runs heavy underground-mine development capex (~12% of revenue vs D&A ~6%); through the build phase owner earnings can run materially below reported PAT, and execution/clearance slippage on PSU timelines is the base rate.
+- PSU policy-over-profit risk — 66% GoI owner can prioritise strategic/national objectives (supply security, social capex, dividend extraction) over per-share value; the monopoly is granted by the State, not earned, so the State can also dilute its economics.
+created: 2026-06-11
 ---
 
 # Hindustan Copper Ltd (HINDCOPPER)
@@ -53,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Hindustan Copper is a genuine strategic asset — India's only primary copper-ore miner, sitting on ~45% of the country's copper-ore reserves with a State-granted monopoly and a real energy-transition d
-
+Hindustan Copper is a genuine strategic asset — India's only primary copper-ore miner, sitting on ~45% of the country's copper-ore reserves with a State-granted monopoly and a real energy-transition demand tailwind — but it is a **commodity price-taker priced like a quality compounder** (P/E 51, P/B 15, ~80x trailing per the author) at the top of a copper super-cycle, so the wonderful-business question is "yes-ish" while the fair-price question is an emphatic "no." The thing the bulls call a moat is a State-conferred licence, not a pricing power; the thing the screen calls 48% margins is peak-cycle copper, not durable economics; and the price already discounts a flawless 12 MTPA expansion *and* sustained record copper. This is the textbook cyclical trap: highest earnings, highest margins and highest multiple all printing at once.
 
 ## What the business actually does (in plain terms)
 

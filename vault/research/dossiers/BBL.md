@@ -3,47 +3,40 @@ note_type: dossier
 ticker: BBL
 company: "Bharat Bijlee Ltd"
 sector: "Capital goods — power transformers, electric motors, drives & industrial automation"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: caution
 filter_4_management: partial
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
-iv_low: 1700
-iv_base: 2025
-iv_high: 2700
-intrinsic_value_estimate: 2025
 intrinsic_value_low: 1700
-intrinsic_value_high: 2700
-buy_below: 1215
-sell_target: 2700
-current_price: 2825.0
-margin_of_safety_pct: -4.6
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 intrinsic_value_base: 2200
+intrinsic_value_high: 2700
+current_price: 2301
+margin_of_safety_pct: -4.6
+forensic_verdict: CLEAN
+created: 2026-06-18
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[test-for-inflated-cash-balances-and-bank-confirmations]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+kill_criteria:
+  - "ROCE falls and stays below 8% for two consecutive years as the transformer-capacity expansion (to 28,000 MVA) comes online — the new capex must earn or the business is commoditising."
+  - "Operating margin remains structurally below 8% (FY26 Q4 was 7.2%) — the material-cost spike is manageable only if it is cyclical; if raw-material inflation is structural, the moat is thin."
+  - "Order-book growth stalls while competitors (ABB, Siemens, CG Power, Voltamp) take share in the high-margin 220 kV+ transformer segment — BBL's leadership in that band is the thesis cornerstone."
+  - "Promoter holding drops below 25% or any pledge appears — low holding (33.65%) leaves limited buffer and a pledge would flip the forensic verdict to CAUTION instantly."
+  - "India's power-capex cycle turns — a sustained slowdown in T&D spending by PGCIL/state DISCOMs would collapse the near-term order book and expose the high working-capital structure."
 ---
 
 # Bharat Bijlee Ltd (BBL)
@@ -58,8 +51,7 @@ cites_principles:
 
 ## One-line thesis
 
-Bharat Bijlee is a 80-year-old electrical engineering company riding India's power-infrastructure build-out — but it is a solid industrial manufacturer, not a franchise-moat compounder, and at the cur
-
+Bharat Bijlee is a 80-year-old electrical engineering company riding India's power-infrastructure build-out — but it is a solid industrial manufacturer, not a franchise-moat compounder, and at the current price (~Rs 2,301) it is priced at or above a fair-mid-cycle value with declining near-term earnings; it belongs on WATCH, not in the portfolio, until either the price corrects 25%+ or the margin trajectory demonstrates recovery.
 
 ## What the business actually does (in plain terms)
 

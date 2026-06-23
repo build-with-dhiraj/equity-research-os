@@ -3,43 +3,42 @@ note_type: dossier
 ticker: ALIVUS
 company: "Alivus Life Sciences Ltd"
 sector: "Pharmaceuticals — API / CDMO (active pharmaceutical ingredients, contract development & manufacturing)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 712
-iv_base: 950
-iv_high: 1282
 intrinsic_value_estimate: 950
-buy_below: 570
-sell_target: 1282
-current_price: 1075.5
+current_price: 1051.0
 margin_of_safety_pct: -10.6
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-enduring-moats]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[prioritize-quality-and-moats]]"
   - "[[demand-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[wait-for-opportunity]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "ROCE/ROE deceleration continues — if returns on capital keep grinding down (28.5%→21.8% ROCE, 21.8%→16.9% ROE over 4yr) toward the low-teens, the 'high-quality compounder' thesis is structurally falsified, not cyclically dented. Watch incremental ROIC on retained earnings, not headline profit."
+  - "Customer / molecule concentration shock — API is a B2B supply business; loss of a top customer, a key molecule going generic-commoditised, or a regulatory (USFDA) action on a core site impairs the cash-endurance thesis Kapoor is buying."
+  - "China API price war re-intensifies — sustained Chinese (and WuXi-adjacent) capacity dumping that compresses API gross margins below the current ~58%, turning the 'clean cash compounder' into a price-taker."
+  - "Nirma-ownership capital misallocation — the new promoter (Nirma) redeploys Alivus's clean balance sheet into related-party or empire-building M&A rather than returning cash / reinvesting on-moat. The net-cash sheet is the asset; misallocating it is the kill."
+created: 2026-06-16
 ---
 
 # Alivus Life Sciences Ltd (ALIVUS)
@@ -53,8 +52,7 @@ cites_principles:
 
 ## One-line thesis
 
-Alivus (the renamed Glenmark Life Sciences, now Nirma-controlled) is a genuinely high-quality, effectively net-cash Indian API/CDMO leader that throws off durable cash — exactly the "clean balance she
-
+Alivus (the renamed Glenmark Life Sciences, now Nirma-controlled) is a genuinely high-quality, effectively net-cash Indian API/CDMO leader that throws off durable cash — exactly the "clean balance sheet, cash that endures" business Sajal Kapoor pitches — but it is a *moderate*-moat manufacturing business with **decelerating returns on capital** (ROCE 28.5%→21.8%, ROE 21.8%→16.9% over four years) trading at a *full* ~23× P/E only 8.5% off its 52-week high, so the wonderful-business half is real while the fair-price half is absent. Buy the quality, not at this price.
 
 ## What the business actually does (in plain terms)
 

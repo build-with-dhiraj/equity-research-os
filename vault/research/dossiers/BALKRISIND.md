@@ -3,37 +3,19 @@ note_type: dossier
 ticker: BALKRISIND
 company: "Balkrishna Industries Ltd"
 sector: "Off-Highway Tires (OHT) — commodity-cyclical manufacturer / global niche exporter"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1600
-iv_base: 1912
-iv_high: 2550
-intrinsic_value_estimate: 1912
 intrinsic_value_low: 1600
-intrinsic_value_high: 2550
-buy_below: 1148
-sell_target: 2550
-current_price: 2220.0
-margin_of_safety_pct: -6.9
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
-- "BKT's diversification into PCR/TBR (passenger car and truck bus radial) destroys capital: "these segments are hyper-competitive globally with established giants (Michelin, Bridgestone, MRF) — empire-building, not moat-extension."
-- "Rs 6,800 cr capex program delivers sub-optimal returns: "new OTR/PCR/TBR capacity idles for 2+ years post-commissioning, pushing ROCE below cost-of-capital structurally."
 intrinsic_value_base: 2050
+intrinsic_value_high: 2550
+current_price: 2191
+margin_of_safety_pct: -6.9
 cites_principles:
   - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
@@ -41,10 +23,19 @@ cites_principles:
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
   - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
   - "[[related-party-loan-and-pledge-chain-analysis]]"
+kill_criteria:
+  - "US tariff remains at 50%+ and BKT is locked out of the Americas permanently — ~10-14% of historic volume destroyed without substitute."
+  - "Europe (85% of revenue) enters a sustained agricultural recession or moves to domestic-sourcing protectionism — single-market concentration is the dominant tail risk."
+  - "Rs 6,800 cr capex program delivers sub-optimal returns: new OTR/PCR/TBR capacity idles for 2+ years post-commissioning, pushing ROCE below cost-of-capital structurally."
+  - "Natural rubber price sustains above Rs 220/kg for 2+ years — raw-material pass-through is slow and margin compression becomes structural, not cyclical."
+  - "BKT's diversification into PCR/TBR (passenger car and truck bus radial) destroys capital: these segments are hyper-competitive globally with established giants (Michelin, Bridgestone, MRF) — empire-building, not moat-extension."
+  - "Management's Rs 23,000 cr FY30 revenue target (2.2x from Rs 10,823 cr FY26) requires sustained 20%+ revenue CAGR in a business that has historically grown 10-15% organically — heroic assumptions not yet earned."
+created: 2026-06-18
 ---
 
 # Balkrishna Industries Ltd (BALKRISIND)
@@ -59,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-BKT is the world's second-largest dedicated off-highway tire manufacturer, holding ~6% global OHT market share (20%+ in European agriculture), with a genuine cost moat built on backward integration (c
-
+BKT is the world's second-largest dedicated off-highway tire manufacturer, holding ~6% global OHT market share (20%+ in European agriculture), with a genuine cost moat built on backward integration (carbon black), 3,200+ SKU breadth, and a 160-country distribution network. But it is a commodity-cyclical business — volumes are tied to agricultural/construction cycles, margins fluctuate with natural rubber prices, and the FY30 Rs 23,000 cr revenue dream requires 20%+ CAGR in a capital-intensive, tariff-exposed global export business. The vault is explicit: [[avoid-commoditized-businesses]] and [[technology-can-destroy-commodity-businesses]] are the two standing warnings, while [[underappreciated-moats-in-commodity-businesses]] and [[low-cost-producer-as-strong-moat]] acknowledge BKT's genuine niche advantage. The honest summary: it is a WATCH, not a BUY, at current prices — return to the funnel when the stock corrects 20–30% or the US tariff situation resolves.
 
 ## What the business actually does (in plain terms)
 

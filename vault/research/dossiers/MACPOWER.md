@@ -1,46 +1,42 @@
 ---
 note_type: dossier
 ticker: MACPOWER
-company: "Macpower CNC Machines Ltd"
-sector: "CNC machine tools (capital goods / industrial manufacturing equipment)"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
+company: Macpower CNC Machines Ltd
+sector: CNC machine tools (capital goods / industrial manufacturing equipment)
 status: watchlist
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 322
-iv_base: 428
-iv_high: 579
-intrinsic_value_estimate: 428
-buy_below: 322
-sell_target: 579
-current_price: 1094.0
-margin_of_safety_pct: -155.2
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- 'Chinese CNC dumping structurally compresses domestic pricing: "Macpower loses on price, not technology — which is the kill for a moderate-moat manufacturer.'"
+intrinsic_value_estimate: 428.7
+current_price: 963.0
+margin_of_safety_pct: -124.7
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[advantages-of-scale-and-moats]]'
+- '[[recognize-the-limits-of-moats]]'
+- '[[moats-are-hard-to-maintain]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[moats-are-constantly-under-threat]]'
+- '[[prioritize-durable-competitive-advantage]]'
+- '[[focus-on-durable-competitive-advantage]]'
+- '[[owner-earnings-vs-accounting-earnings]]'
+- '[[owner-earnings-focus]]'
+- '[[focus-on-intrinsic-value-not-accounting-noise]]'
+- '[[focus-on-owner-earnings-not-accounting-profits]]'
+- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
+- '[[value-of-owner-aligned-capital-allocation]]'
+- '[[prefer-capital-efficient-businesses-but-scale-matters]]'
+kill_criteria:
+- 'Chinese CNC dumping structurally compresses domestic pricing: Macpower loses on price, not technology — which is the kill for a moderate-moat manufacturer.'
+- CFO/PAT ratio stays below 50% for 2+ consecutive years, confirming the working capital trap is worsening and reported profit does not convert to owner cash.
+- Revenue CAGR decelerates below 15% for a sustained period without a clear cycle explanation — the growth story was the entire thesis justification for the valuation; without it, P/E 28-30 is indefensible.
+- Promoter reduces holding below 65% without a credible strategic rationale — strong promoter consolidation from 44% → 73% was a trust signal; unwinding it is the opposite.
+- Entry of a well-capitalised Indian or global OEM (BFW/DMG Mori JV, ACE Micromatic expansion) targeting Macpower's price tier with better service networks in Tier-2/3 industrial clusters.
+created: 2026-06-11
 ---
 
 # Macpower CNC Machines Ltd (MACPOWER)
@@ -54,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Macpower is a well-run, nearly debt-free Gujarat CNC machine-tool maker riding India's manufacturing decade — a real compounding business with good management and rising ROCE — but the current price o
-
+Macpower is a well-run, nearly debt-free Gujarat CNC machine-tool maker riding India's manufacturing decade — a real compounding business with good management and rising ROCE — but the current price of ~Rs 963 prices in growth at 2.4× what it has demonstrated, making it a clear WATCH: own only on a significant correction to the Rs 400-450 range.
 
 ## What the business actually does (in plain terms)
 

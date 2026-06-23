@@ -3,43 +3,38 @@ note_type: dossier
 ticker: SCHNEIDER
 company: "Schneider Electric Infrastructure Ltd"
 sector: "Power T&D Equipment (Transformers, Switchgear, MV) / Digital Energy"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: watching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 107
-iv_base: 142
-iv_high: 193
-intrinsic_value_estimate: 142
-buy_below: 107
-sell_target: 193
-current_price: 1312.7
-margin_of_safety_pct: -819.3
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
+intrinsic_value_estimate: 142.8
+current_price: 1089.0
+margin_of_safety_pct: -663.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[owner-earnings-are-key-metric]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-owner-earnings-not-accounting-manipulation]]"
+  - "[[recognize-industry-structure-before-investing]]"
+  - "[[build-margin-of-safety-against-liabilities]]"
+  - "[[avoid-undue-leverage-and-accounting-gimmicks]]"
+  - "[[averse-to-change-in-businesses]]"
+kill_criteria:
+  - "Order-to-revenue conversion fails for 2+ consecutive years — the entire thesis rests on backlog translating; if it chronically doesn't, re-rate is permanent not temporary."
+  - "FY26 margin compression (OPM 13% vs 15% FY25) accelerates — if EBITDA margin trends below 11% on a full-year basis while revenue grows, it signals structural project-mix deterioration, not cyclical timing."
+  - "Data-center / semiconductor capex cycle peaks and reverses in India — the four-theme thesis collapses if even two of the four demand drivers stall simultaneously."
+  - "Parent (Schneider Electric SE) alters India strategy — a pivot to serving India only as export-assembly hub (not domestic deployment) would de-rate the listed subsidiary's addressable order pool."
+  - "Working-capital blowout — net debt already Rs 548 Cr; if project receivables bloat CCC beyond 90 days structurally, FCF conversion stays negative at scale and the equity story breaks."
+created: 2026-06-11
 ---
 
 # Schneider Electric Infrastructure Ltd (SCHNEIDER)
@@ -53,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Schneider Electric Infrastructure is India's best-positioned digital-energy equipment platform riding four structural tailwinds (data centres, renewables, EV/rail, semiconductors) — but at 117x P/E wi
-
+Schneider Electric Infrastructure is India's best-positioned digital-energy equipment platform riding four structural tailwinds (data centres, renewables, EV/rail, semiconductors) — but at 117x P/E with FY26 PAT already falling 20% YoY, the market has priced in flawless execution for years; the correct posture is admiration from the sidelines until Mr Market gifts a drastic correction.
 
 ## What the business actually does (in plain terms)
 

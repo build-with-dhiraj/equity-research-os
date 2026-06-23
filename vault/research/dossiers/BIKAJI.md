@@ -3,45 +3,39 @@ note_type: dossier
 ticker: BIKAJI
 company: "Bikaji Foods International Ltd"
 sector: "FMCG — Ethnic snacks / namkeen / sweets"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 368
-iv_base: 490
-iv_high: 662
 intrinsic_value_estimate: 490
-buy_below: 368
-sell_target: 662
-current_price: 660.75
+current_price: 672
 margin_of_safety_pct: -27.1
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
-- "Founder-death succession risk: "family fragmentation or strategic disagreement among Agarwal heirs erodes operational focus — watch for executive attrition or promoter entity complexity."
-- "Governance deterioration: "MD penalty for insider trading (minor, already occurred) escalates to SEBI enforcement action / promoter pledge / significant related-party abuse."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[measure-your-own-risk-tolerance]]"
+  - "[[invest-in-strong-brands-with-moats]]"
+  - "[[own-high-quality-businesses-with-pricing-power]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
+  - "[[durable-competitive-advantage]]"
+  - "[[moats-drive-long-term-value]]"
+  - "[[brands-as-inflation-protection]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[moats]]"
+  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[adapt-to-local-tastes]]"
+kill_criteria:
+  - "Sustained market-share loss to Haldiram's or regional incumbents in Bikaji's core states (Rajasthan, Bihar) — the geographic concentration is the moat's foundation."
+  - "EBITDA margins structurally falling below 12% as distribution costs/raw material inflation outpace pricing power — the moat depends on premium-over-commodity, not scale alone."
+  - "Governance deterioration: MD penalty for insider trading (minor, already occurred) escalates to SEBI enforcement action / promoter pledge / significant related-party abuse."
+  - "Founder-death succession risk: family fragmentation or strategic disagreement among Agarwal heirs erodes operational focus — watch for executive attrition or promoter entity complexity."
+  - "Volume growth persistently below 8% as distribution expansion stalls — Bikaji's growth story is a distribution-led volume narrative, not a pricing story."
+created: 2026-06-12
 ---
 
 # Bikaji Foods International Ltd (BIKAJI)
@@ -56,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Bikaji is a genuinely good regional-to-national ethnic-snacks compounder — clean FCF, improving distribution, authentic brand equity in Bikaneri bhujia — but at 63× P/E and Rs 672 it is priced as a ce
-
+Bikaji is a genuinely good regional-to-national ethnic-snacks compounder — clean FCF, improving distribution, authentic brand equity in Bikaneri bhujia — but at 63× P/E and Rs 672 it is priced as a certain outcome; the vault insists on quality before price and the price test fails badly today.
 
 ## What the business actually does (in plain terms)
 

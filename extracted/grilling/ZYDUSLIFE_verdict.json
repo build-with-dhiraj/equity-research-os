@@ -1,5 +1,5 @@
 {
-  "company": "Zydus Lifesciences Ltd",
+  "company": "Zydus Lifesciences",
   "model": "commodity-cyclical",
   "step": "verdict",
   "filters": [
@@ -8,7 +8,6 @@
     "opportunity-cost"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What qualifies a business like a commodity / cyclical business to be held forever, and what would justify selling it?",
@@ -76,7 +75,7 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.03175,
+      "rrf_score": 0.0315,
       "retrieved_by": [
         0,
         1
@@ -99,7 +98,7 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.03132,
+      "rrf_score": 0.0311,
       "retrieved_by": [
         0,
         1
@@ -120,7 +119,7 @@
       "applies_to_filter": [
         "moat"
       ],
-      "rrf_score": 0.03101,
+      "rrf_score": 0.03078,
       "retrieved_by": [
         0,
         1
@@ -143,52 +142,7 @@
         "opportunity-cost",
         "margin-of-safety"
       ],
-      "rrf_score": 0.03054,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
-      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
-      "slug": "avoid-easy-lending-bubbles",
-      "citation": "[[avoid-easy-lending-bubbles]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-cnbc-meeting-2005]]",
-      "applies_to_model": [
-        "bank",
-        "commodity-cyclical",
-        "general"
-      ],
-      "applies_to_filter": [
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.02964,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "When you find a truly wonderful business, hold it for the long term, as patience with such holdings can offset many mediocre decisions.",
-      "path": "vault/mentors/warren-buffett/atomic/patience-with-wonderful-businesses-pays.md",
-      "slug": "patience-with-wonderful-businesses-pays",
-      "citation": "[[patience-with-wonderful-businesses-pays]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-letter-2023]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.02797,
+      "rrf_score": 0.03031,
       "retrieved_by": [
         0,
         1

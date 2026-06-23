@@ -1,46 +1,37 @@
 ---
 note_type: dossier
 ticker: PAGEIND
-company: "Page Industries Ltd"
-sector: "Innerwear & athleisure (exclusive Jockey + Speedo licensee in India)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Page Industries Ltd
+sector: Innerwear & athleisure (exclusive Jockey + Speedo licensee in India)
 status: draft
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 21375
-iv_base: 28500
-iv_high: 38475
 intrinsic_value_estimate: 28500
-buy_below: 21375
-sell_target: 38475
-current_price: 40145.0
+current_price: 37740
 margin_of_safety_pct: -24.5
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
-- 'License non-renewal or materially adverse renegotiation by Jockey International (current term to 2030/2040): "the entire business model collapses without the Jockey brand.'"
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[moats-are-hard-to-maintain]]'
+- '[[seek-moats-and-owner-minded-management]]'
+- '[[wonderful-businesses-at-fair-prices]]'
+- '[[prefer-quality-businesses-at-fair-prices]]'
+- '[[wonderful-business-at-fair-price]]'
+- '[[quality-business-at-fair-price-beats-bargain-in-poor-business]]'
+- '[[focus-on-quality-over-cheapness]]'
+- '[[buy-good-businesses-at-fair-prices]]'
+kill_criteria:
+- 'License non-renewal or materially adverse renegotiation by Jockey International (current term to 2030/2040): the entire business model collapses without the Jockey brand.'
+- Sustained structural deceleration in revenue growth below 8% for 2+ years, signalling the India premiumisation wave has peaked for this brand.
+- Promoter (Genomal family) stake declining below 40% via block sales — signals loss of owner-operator alignment.
+- Entry of Jockey International direct (own subsidiary) into India after license expiry — the nuclear scenario.
+- EBITDA margin structurally breaking below 18% as cotton/input inflation and D2C competition squeeze both costs and pricing power simultaneously.
+- FCF turning persistently negative (as in FY24's -₹167 Cr) driven by working capital mismanagement, not just capex investment — signals the asset-light model is degrading.
+created: 2026-06-12
 ---
 
 # Page Industries Ltd (PAGEIND)
@@ -51,10 +42,6 @@ cites_principles:
 > Intrinsic value (owner-earnings DCF, conservative): Rs 23,000–28,500–34,000 range · Current price: Rs 37,740 (Jun 2026)
 > Margin of safety: **-24.5% vs iv_base** — significantly overpriced for conviction-3
 > **VERDICT: WATCH — wonderful execution, structurally capped moat, price does not work**
-
-## One-line thesis
-
-Page Industries is the exclusive manufacturer and distributor of Jockey-branded innerwear, loungewear, and athleisure products in India, Sri Lanka, Bangladesh, Nepal, and UAE — and Speedo-branded swim
 
 ---
 

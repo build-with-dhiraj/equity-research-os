@@ -3,47 +3,38 @@ note_type: dossier
 ticker: SANSERA
 company: "Sansera Engineering Limited"
 sector: "Auto & non-auto precision forged/machined components (capital goods)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+pitched_by: antifragilethinking
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1520
-iv_base: 2165
-iv_high: 3125
-intrinsic_value_estimate: 2165
 intrinsic_value_low: 1520
+intrinsic_value_estimate: 2165
 intrinsic_value_high: 3125
-buy_below: 1299
-sell_target: 3125
-current_price: 2939.6
+current_price: 2914
 margin_of_safety_pct: -25.7
 required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
-- "Re-rating reverses: "a 56x trailing multiple on ~13% ROCE compresses toward a normal capital-goods 20-25x, which alone is a ~50%+ de-rating even if earnings keep compounding."
-pitched_by: antifragilethinking
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[demand-margin-of-safety-in-price]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+kill_criteria:
+  - "Capex cycle never inflects to positive FCF — if the 4-yr negative-FCF growth phase extends another 3+ years without OCF overtaking capex, the 'capability compounding' story is just capital destruction in disguise."
+  - "Incremental ROCE on the xEV/aero/defence capex lands below cost of capital — the whole bull thesis is that new-vertical capex earns high incremental returns; if blended ROCE stays stuck ~12-13% as the capital base balloons, the reinvestment is value-neutral at best."
+  - "EV transition disrupts the ICE-linked component book faster than xEV/non-auto can replace it — structural (not cyclical) erosion of the legacy revenue base."
+  - "Re-rating reverses: a 56x trailing multiple on ~13% ROCE compresses toward a normal capital-goods 20-25x, which alone is a ~50%+ de-rating even if earnings keep compounding."
+created: 2026-06-13
 ---
 
 # Sansera Engineering Limited (SANSERA)
@@ -57,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Sansera is a competent precision-engineering compounder selling a transferable forging/machining capability into higher-value verticals (xEV, aerospace, defence, non-auto) — the writer's "compounding
-
+Sansera is a competent precision-engineering compounder selling a transferable forging/machining capability into higher-value verticals (xEV, aerospace, defence, non-auto) — the writer's "compounding capabilities, not diworsification" frame is plausible and the growth is real (~17% revenue / ~30% PAT CAGR FY23-26). But it is a ~13% ROCE, capital-hungry business that has burned cumulative FCF for four straight years, priced at ~56x trailing earnings as if it were a 20%+ ROCE franchise. The business may be good; the price is not. The vault's "reasonable returns are acceptable in essential industries" buys the *holding* logic, but [[demand-margin-of-safety-in-price]] and [[prefer-quality-businesses-at-fair-prices]] veto the *buy* here.
 
 ## What the business actually does (in plain terms)
 

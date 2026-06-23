@@ -12,8 +12,6 @@
 
 # NEXT: P3 — 14 unclear-moat names
 
-**Update 2026-06-19 (Track D held34):** KPRMILL, GODREJIND, PETRONET, SOMANYCERA, FINCABLES, KIRLOSBROS are on Action Dashboard with v2 dossiers. VMM dossiered in held34. Remaining P3 not dossiered: ITCHOTELS, DHARMAJ, VISHAL.
-
 **Source:** These are stocks where the moat type is unclear or contested — require deeper qualitative work before a confident FOREVER/COMPOUND verdict is possible.
 
 ## P3 ticker list (14 names)

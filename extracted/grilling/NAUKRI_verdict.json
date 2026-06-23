@@ -1,5 +1,5 @@
 {
-  "company": "NAUKRI",
+  "company": "Info Edge (India)",
   "model": "platform",
   "step": "verdict",
   "filters": [
@@ -8,7 +8,6 @@
     "opportunity-cost"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What qualifies a business like a platform / network-effects business to be held forever, and what would justify selling it?",
@@ -33,7 +32,7 @@
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02822,
+      "rrf_score": 0.02847,
       "retrieved_by": [
         0,
         1
@@ -55,10 +54,30 @@
         "moat",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02743,
+      "rrf_score": 0.0275,
       "retrieved_by": [
         0,
         1
+      ]
+    },
+    {
+      "claim": "The preferred holding period for a high-quality business with a durable competitive advantage is forever.",
+      "path": "vault/mentors/charlie-munger/atomic/hold-quality-businesses-long-term.md",
+      "slug": "hold-quality-businesses-long-term",
+      "citation": "[[hold-quality-businesses-long-term]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "circle"
+      ],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        0
       ]
     },
     {
@@ -80,29 +99,6 @@
       "rrf_score": 0.01667,
       "retrieved_by": [
         1
-      ]
-    },
-    {
-      "claim": "Make investment and business decisions as if you and your family will own the business for 50 years and cannot sell it, focusing on enduring value rather than short-term fluctuations.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-with-a-long-term-owner-mindset.md",
-      "slug": "invest-with-a-long-term-owner-mindset",
-      "citation": "[[invest-with-a-long-term-owner-mindset]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[warren-buffett-jamie-dimon-the-end-of-short-termism-june-6-2018]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat",
-        "management",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.01667,
-      "retrieved_by": [
-        0
       ]
     },
     {
@@ -128,65 +124,26 @@
       ]
     },
     {
-      "claim": "Concentrating investments in a few thoroughly understood, high-quality businesses can be safer and more rewarding than broad diversification.",
-      "path": "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-holdings.md",
-      "slug": "focus-on-few-high-quality-holdings",
-      "citation": "[[focus-on-few-high-quality-holdings]]",
-      "mentor": "charlie-munger",
+      "claim": "Make investment and business decisions as if you and your family will own the business for 50 years and cannot sell it, focusing on enduring value rather than short-term fluctuations.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-with-a-long-term-owner-mindset.md",
+      "slug": "invest-with-a-long-term-owner-mindset",
+      "citation": "[[invest-with-a-long-term-owner-mindset]]",
+      "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[i-got-rich-when-i-understood-this-charlie-munger-daily-journal-2017-c-c-m-ep-262]]",
+      "source_note": "[[warren-buffett-jamie-dimon-the-end-of-short-termism-june-6-2018]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
         "circle",
         "moat",
+        "management",
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.01613,
-      "retrieved_by": [
-        1
-      ]
-    },
-    {
-      "claim": "The preferred holding period for a high-quality business with a durable competitive advantage is forever.",
-      "path": "vault/mentors/charlie-munger/atomic/hold-quality-businesses-long-term.md",
-      "slug": "hold-quality-businesses-long-term",
-      "citation": "[[hold-quality-businesses-long-term]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.01613,
+      "rrf_score": 0.01639,
       "retrieved_by": [
         0
-      ]
-    },
-    {
-      "claim": "Concentrating investments in a handful of thoroughly understood businesses leads to better decisions and higher returns than broad diversification.",
-      "path": "vault/mentors/charlie-munger/atomic/concentrate-on-understood-businesses.md",
-      "slug": "concentrate-on-understood-businesses",
-      "citation": "[[concentrate-on-understood-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-how-to-invest-small-amounts-of-money]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.01587,
-      "retrieved_by": [
-        1
       ]
     }
   ]

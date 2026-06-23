@@ -3,43 +3,38 @@ note_type: dossier
 ticker: SAILIFE
 company: "Sai Life Sciences Ltd"
 sector: "Pharma CRDMO (contract research, development & manufacturing — small-molecule discovery→commercial)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 692
-iv_base: 923
-iv_high: 1246
-intrinsic_value_estimate: 923
-buy_below: 554
-sell_target: 1246
-current_price: 1228.2
+intrinsic_value_estimate: 923.0
+current_price: 1218.0
 margin_of_safety_pct: -32.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[demand-a-large-margin-of-safety]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[wait-for-opportunity]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[beware-pavlovian-association-bias]]"
+  - "[[seek-disconfirming-evidence]]"
+kill_criteria:
+  - "Incremental ROIC on the Rs 500-600 Cr/yr capacity capex fails to clear cost of capital — the entire thesis is that new capacity earns high returns; if the ramped plants run at low utilisation/margin, the reinvestment destroys value and the multiple collapses."
+  - "FCF stays negative through the build-out and the company has to raise equity or take on real leverage to fund growth — dilution/leverage breaks the owner-earnings case."
+  - "A CRDMO demand-cycle downturn (Western biotech funding freeze, pharma capex cut, molecule-pipeline air-pocket) hits during the capacity ramp, so fixed-cost-heavy new plants sit idle exactly when the leverage was supposed to show up."
+  - "Customer concentration shock — loss/de-prioritisation of a top molecule or top-handful client that the disclosure does not let an outsider see coming."
+  - "The 50-72x multiple compresses to a CRDMO-normal 25-35x faster than earnings grow into it — a de-rating that, on this base, costs more than the growth adds (the math already shows base-case 5y IRR ~4%)."
+created: 2026-06-13
 ---
 
 # Sai Life Sciences Ltd (SAILIFE)
@@ -53,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Sai Life is a credible best-in-class Indian small-molecule CRDMO (contract research, development & manufacturing) whose margins and PAT are inflecting hard as capacity utilisation rises — but it trade
-
+Sai Life is a credible best-in-class Indian small-molecule CRDMO (contract research, development & manufacturing) whose margins and PAT are inflecting hard as capacity utilisation rises — but it trades at ~72x trailing / ~50x forward earnings at a 52-week high, has burned free cash for two straight years funding the very capacity the bull case depends on, and earns a 15% ROE that is good-not-great for the price paid. The wonderful-business inflection is real; the fair price is not. This is a *watch-and-wait* name, not a buy.
 
 ## What the business actually does (in plain terms)
 

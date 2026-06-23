@@ -1,5 +1,5 @@
 {
-  "company": "Dr Lal PathLabs Ltd",
+  "company": "Dr Lal PathLabs",
   "model": "general",
   "step": "verdict",
   "filters": [
@@ -8,7 +8,6 @@
     "opportunity-cost"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "generic-rerank",
   "questions": [
     "What qualifies a business like a business to be held forever, and what would justify selling it?",
@@ -33,7 +32,7 @@
         "moat",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02769,
+      "rrf_score": 0.02786,
       "retrieved_by": [
         0,
         1
@@ -141,20 +140,22 @@
       ]
     },
     {
-      "claim": "Adopt a mindset of holding investments indefinitely, selling only when a compelling reason arises.",
-      "path": "vault/mentors/warren-buffett/atomic/hold-with-forever-mindset-unless-reason-to-sell.md",
-      "slug": "hold-with-forever-mindset-unless-reason-to-sell",
-      "citation": "[[hold-with-forever-mindset-unless-reason-to-sell]]",
+      "claim": "Make investment and business decisions as if you and your family will own the business for 50 years and cannot sell it, focusing on enduring value rather than short-term fluctuations.",
+      "path": "vault/mentors/warren-buffett/atomic/invest-with-a-long-term-owner-mindset.md",
+      "slug": "invest-with-a-long-term-owner-mindset",
+      "citation": "[[invest-with-a-long-term-owner-mindset]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[28-when-to-sell-stock-like-warren-buffett]]",
+      "source_note": "[[warren-buffett-jamie-dimon-the-end-of-short-termism-june-6-2018]]",
       "applies_to_model": [
         "general"
       ],
       "applies_to_filter": [
         "circle",
-        "opportunity-cost",
-        "margin-of-safety"
+        "moat",
+        "management",
+        "margin-of-safety",
+        "opportunity-cost"
       ],
       "rrf_score": 0.01613,
       "retrieved_by": [

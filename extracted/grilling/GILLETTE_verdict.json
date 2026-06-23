@@ -1,5 +1,5 @@
 {
-  "company": "Gillette India Ltd",
+  "company": "Gillette India",
   "model": "consumer-brand",
   "step": "verdict",
   "filters": [
@@ -8,7 +8,6 @@
     "opportunity-cost"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What qualifies a business like a consumer-brand business to be held forever, and what would justify selling it?",
@@ -58,7 +57,7 @@
         "moat",
         "circle"
       ],
-      "rrf_score": 0.0315,
+      "rrf_score": 0.03125,
       "retrieved_by": [
         0,
         1
@@ -80,7 +79,7 @@
         "circle",
         "moat"
       ],
-      "rrf_score": 0.03077,
+      "rrf_score": 0.03054,
       "retrieved_by": [
         0,
         1
@@ -104,29 +103,7 @@
         "owner-earnings",
         "management"
       ],
-      "rrf_score": 0.03016,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "A good location is essential for attracting customers and achieving business success.",
-      "path": "vault/mentors/warren-buffett/atomic/location-matters.md",
-      "slug": "location-matters",
-      "citation": "[[location-matters]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[webisode-1-lemons-to-lemonade-warren-buffett-s-secret-millionaires-club]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat"
-      ],
-      "rrf_score": 0.03012,
+      "rrf_score": 0.02996,
       "retrieved_by": [
         0,
         1
@@ -148,7 +125,7 @@
         "moat",
         "circle"
       ],
-      "rrf_score": 0.03008,
+      "rrf_score": 0.02986,
       "retrieved_by": [
         0,
         1
@@ -169,7 +146,29 @@
         "moat",
         "circle"
       ],
-      "rrf_score": 0.03002,
+      "rrf_score": 0.02983,
+      "retrieved_by": [
+        0,
+        1
+      ]
+    },
+    {
+      "claim": "A good location is essential for attracting customers and achieving business success.",
+      "path": "vault/mentors/warren-buffett/atomic/location-matters.md",
+      "slug": "location-matters",
+      "citation": "[[location-matters]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[webisode-1-lemons-to-lemonade-warren-buffett-s-secret-millionaires-club]]",
+      "applies_to_model": [
+        "consumer-brand",
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat"
+      ],
+      "rrf_score": 0.02967,
       "retrieved_by": [
         0,
         1
@@ -193,7 +192,7 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02955,
+      "rrf_score": 0.02938,
       "retrieved_by": [
         0,
         1

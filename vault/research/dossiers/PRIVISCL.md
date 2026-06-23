@@ -3,48 +3,46 @@ note_type: dossier
 ticker: PRIVISCL
 company: "Privi Speciality Chemicals Ltd"
 sector: "Specialty chemicals — synthetic aroma chemicals & fine fragrances (terpene/pine chemistry)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1215
-iv_base: 1620
-iv_high: 2187
 intrinsic_value_estimate: 1620
-buy_below: 972
-sell_target: 2187
-current_price: 3448.1
-margin_of_safety_pct: -112.8
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Capex never matures into durable FCF: "FCF has been lumpy (FY23 −91, FY24 +204, FY25 −18, FY26 +230cr). If the next capex leg (terpene/specialty expansion) pushes FCF back negative for multiple years while D/E (~0.71) climbs, the 'compounding' story is really a balance-sheet-financed capacity story."
-- "Customer concentration shock: "Privi is a contract supplier of aroma ingredients to a small set of global fragrance houses (Firmenich/dsm, Givaudan, IFF, Symrise). Loss or in-sourcing by one large customer, or a captive-supply pivot by a flavour-and-fragrance major, removes a chunk of volume with no brand to defend it."
-- "Raw-material / crude-sulphate-turpentine (CST) and gum-turpentine supply or price shock: "Privi's backward integration mitigates but does not remove exposure to a feedstock whose availability is tied to global pulp/paper and pine-tapping cycles; a sustained input squeeze compresses the spread that the whole thesis rests on."
-- "The FY24→FY26 PAT 3.5x proves CYCLICAL, not structural: "if EBIT margins and ROCE mean-revert toward the FY22-23 trough (ROCE was ~8% on FY23 EBIT/cap-employed) as aroma-chemical spreads normalise and the capex tonnes land into a soft market, then today's Rs 328cr PAT is a peak and the 24x forward multiple is being paid on the wrong number."
-- "The credentialed-but-paywalled thesis never produces a defensible valuation: "the only source is one paid post whose valuation section is gated and whose comment thread is empty. If no first-principles owner-earnings case ever materialises, conviction has no foundation to rise on."
+current_price: 3469.0
+margin_of_safety_pct: -114.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[measure-your-own-risk-tolerance]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[demand-a-margin-of-safety-in-valuations]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[buy-at-a-significant-discount]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[wait-for-opportunity]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "The FY24→FY26 PAT 3.5x proves CYCLICAL, not structural: if EBIT margins and ROCE mean-revert toward the FY22-23 trough (ROCE was ~8% on FY23 EBIT/cap-employed) as aroma-chemical spreads normalise and the capex tonnes land into a soft market, then today's Rs 328cr PAT is a peak and the 24x forward multiple is being paid on the wrong number."
+  - "Customer concentration shock: Privi is a contract supplier of aroma ingredients to a small set of global fragrance houses (Firmenich/dsm, Givaudan, IFF, Symrise). Loss or in-sourcing by one large customer, or a captive-supply pivot by a flavour-and-fragrance major, removes a chunk of volume with no brand to defend it."
+  - "Capex never matures into durable FCF: FCF has been lumpy (FY23 −91, FY24 +204, FY25 −18, FY26 +230cr). If the next capex leg (terpene/specialty expansion) pushes FCF back negative for multiple years while D/E (~0.71) climbs, the 'compounding' story is really a balance-sheet-financed capacity story."
+  - "Raw-material / crude-sulphate-turpentine (CST) and gum-turpentine supply or price shock: Privi's backward integration mitigates but does not remove exposure to a feedstock whose availability is tied to global pulp/paper and pine-tapping cycles; a sustained input squeeze compresses the spread that the whole thesis rests on."
+  - "The credentialed-but-paywalled thesis never produces a defensible valuation: the only source is one paid post whose valuation section is gated and whose comment thread is empty. If no first-principles owner-earnings case ever materialises, conviction has no foundation to rise on."
+created: 2026-06-16
 ---
 
 # Privi Speciality Chemicals Ltd (PRIVISCL)
@@ -60,8 +58,7 @@ cites_principles:
 
 ## One-line thesis
 
-Privi is a genuinely improving, globally-relevant specialty-chemicals business — the world's #2 maker of synthetic aroma chemicals — whose returns have inflected hard (ROCE ~25%, PAT FY23 Rs 22cr → FY
-
+Privi is a genuinely improving, globally-relevant specialty-chemicals business — the world's #2 maker of synthetic aroma chemicals — whose returns have inflected hard (ROCE ~25%, PAT FY23 Rs 22cr → FY26 Rs 328cr) on the back of backward integration, sustainability capex and a fine-fragrance product mix. But it is a **capital-intensive, customer-concentrated, feedstock-and-cycle-exposed manufacturer trading within 3.4% of its 52-week high at 24x forward earnings**, with free cash flow only just turning durably positive after a long capex cycle. The quality is real; the *price* embeds the optimistic case that the earnings ramp is structural. On the Munger/Buffett frame this is a quality business at an unwonderful price with no margin of safety — a **WATCH**, not a buy, until either the price corrects materially or the through-cycle earnings power is proven.
 
 ## What the business actually does (in plain terms)
 

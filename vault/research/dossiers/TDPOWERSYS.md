@@ -3,34 +3,17 @@ note_type: dossier
 ticker: TDPOWERSYS
 company: "TD Power Systems Ltd"
 sector: "Capital goods — engineered-to-order AC generators & electric motors (1–250 MVA)"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 236
-iv_base: 315
-iv_high: 425
-intrinsic_value_estimate: 315
-buy_below: 189
-sell_target: 425
-current_price: 1277.1
+intrinsic_value_estimate: 315.0
+current_price: 1170.0
 margin_of_safety_pct: -73.1
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
-- "Margin compression becomes structural: "if EBIT margins fall below 10% on the growth ramp-up, the operating leverage thesis breaks and owner earnings shrink even as revenue scales."
-- "Working capital trap deepens: "if OCF remains negative or deeply below PAT for 2+ more years post the FY25 drag, accrual quality is genuinely deteriorated, not just a timing artifact."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
@@ -40,8 +23,19 @@ cites_principles:
   - "[[capital-allocation-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[focus-on-intrinsic-business-value]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[thoughtful-analysis-trumps-automated-calculators]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+kill_criteria:
+  - "Order book collapses or large orders are cancelled due to project deferrals — the business is a pure order-backlog story and a de-booking event directly impairs the revenue runway."
+  - "Margin compression becomes structural: if EBIT margins fall below 10% on the growth ramp-up, the operating leverage thesis breaks and owner earnings shrink even as revenue scales."
+  - "Working capital trap deepens: if OCF remains negative or deeply below PAT for 2+ more years post the FY25 drag, accrual quality is genuinely deteriorated, not just a timing artifact."
+  - "The AI data-center demand wave proves shorter-lived than anticipated, and the US export order pipeline dries up — the current 79% export share makes TDPS unusually dependent on a single macro narrative."
+  - "Promoter holding falls below 20% through further secondary dilution, reducing skin-in-the-game and signalling loss of alignment."
+  - "A credible competitor (ABB, Siemens, or a cost-competitive Chinese player) enters the 100–250 MVA engineered-to-order generator space and wins pricing on TDPS's core export accounts."
+created: 2026-06-18
 ---
 
 # TD Power Systems Ltd (TDPOWERSYS)
@@ -57,8 +51,7 @@ cites_principles:
 
 ## One-line thesis
 
-TD Power Systems is a niche, engineer-to-order generator and motor manufacturer with genuine technical differentiation (6,000+ global installations, Siemens technology partnership, 104-country export
-
+TD Power Systems is a niche, engineer-to-order generator and motor manufacturer with genuine technical differentiation (6,000+ global installations, Siemens technology partnership, 104-country export reach), riding a structural tailwind from AI data-centre power demand and India's infrastructure buildout — but it trades at ~3.7× conservative owner-earnings intrinsic value, making it a wonderful business at a terrible price at current levels.
 
 ## What the business actually does (in plain terms)
 

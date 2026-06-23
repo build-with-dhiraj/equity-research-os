@@ -3,47 +3,52 @@ note_type: dossier
 ticker: LALPATHLAB
 company: "Dr Lal PathLabs Ltd"
 sector: "Diagnostics / pathology lab-testing chain (B2C healthcare services)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1012
-iv_base: 1350
-iv_high: 1620
-intrinsic_value_estimate: 1350
-buy_below: 1012
-sell_target: 1620
-current_price: 1640.8
+intrinsic_value_estimate: 1350.0
+current_price: 1781.2
 margin_of_safety_pct: -31.9
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Capital mis-allocation: "the ₹1,526cr net-cash hoard sunk into over-priced empire-building acquisitions or a value-destructive Dubai/overseas expansion that earns below cost of capital."
-- "Multiple de-rating that the business cannot grow into: "paying ~55-60x earnings for a single-digit-PAT-growth year is the thesis-break for the BUYER, not the business — the price, not the franchise, is the kill criterion today."
-- "Structural loss of the trust/brand premium: "a quality/credibility lapse (wrong report, accreditation issue) or commoditisation of test results that lets a buyer treat a ₹120 Tata-1mg test as equivalent to a ₹600 LalPathLabs test — the day a doctor/patient stops paying up for the LPL stamp, the moat is gone."
-- "Sustained price-war-driven margin compression: "organized-player (Tata 1mg, Reliance, Amazon-Orange, PharmEasy-Thyrocare, Redcliffe) discounting erodes realisation per test faster than volume/mix can offset — watch EBITDA margin and revenue/sample, not headline revenue. FY26 already showed it (rev +12.2% but PAT +3.7%, EBITDA margin slipped)."
 cites_principles:
   - "[[invest-in-what-you-understand]]"
   - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[industry-context-matters]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
   - "[[circle-of-competence-and-selection]]"
   - "[[stick-to-circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[avoid-false-precision]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[wait-for-opportunity]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+  - "[[patience-with-wonderful-businesses-pays]]"
+  - "[[hold-quality-businesses-long-term]]"
+kill_criteria:
+  - "Sustained price-war-driven margin compression: organized-player (Tata 1mg, Reliance, Amazon-Orange, PharmEasy-Thyrocare, Redcliffe) discounting erodes realisation per test faster than volume/mix can offset — watch EBITDA margin and revenue/sample, not headline revenue. FY26 already showed it (rev +12.2% but PAT +3.7%, EBITDA margin slipped)."
+  - "Structural loss of the trust/brand premium: a quality/credibility lapse (wrong report, accreditation issue) or commoditisation of test results that lets a buyer treat a ₹120 Tata-1mg test as equivalent to a ₹600 LalPathLabs test — the day a doctor/patient stops paying up for the LPL stamp, the moat is gone."
+  - "Capital mis-allocation: the ₹1,526cr net-cash hoard sunk into over-priced empire-building acquisitions or a value-destructive Dubai/overseas expansion that earns below cost of capital."
+  - "Multiple de-rating that the business cannot grow into: paying ~55-60x earnings for a single-digit-PAT-growth year is the thesis-break for the BUYER, not the business — the price, not the franchise, is the kill criterion today."
+created: 2026-06-16
 ---
 
 # Dr Lal PathLabs Ltd (LALPATHLAB)
@@ -57,8 +62,7 @@ cites_principles:
 
 ## One-line thesis
 
-Dr Lal PathLabs is India's premier branded diagnostics chain — a real brand-plus-scale moat (NABL-accredited national lab network, the trusted "LPL stamp" that doctors and patients pay up for) throwin
-
+Dr Lal PathLabs is India's premier branded diagnostics chain — a real brand-plus-scale moat (NABL-accredited national lab network, the trusted "LPL stamp" that doctors and patients pay up for) throwing off 25%+ ROCE and clean cash on a net-cash balance sheet. But it is **a wonderful business being attacked**: deep-pocketed disruptors (Tata 1mg, Reliance, Amazon-Orange Health, PharmEasy-Thyrocare, Redcliffe) are running a structural price war in a still-50%-unorganized market, and FY26 already shows the bite — revenue +12.2% but PAT only +3.7% with EBITDA margin slipping. At a +10% one-day spike to a 52-week-high ₹1,781 — **above** the 25-analyst consensus target of ₹1,700 and ~55-60× earnings for single-digit profit growth — there is **no margin of safety**. Great franchise, heroic price: a textbook WATCH.
 
 ## What the business actually does (in plain terms)
 

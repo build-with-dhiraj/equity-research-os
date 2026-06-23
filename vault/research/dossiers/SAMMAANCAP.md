@@ -3,43 +3,37 @@ note_type: dossier
 ticker: SAMMAANCAP
 company: "Sammaan Capital Ltd (formerly Indiabulls Housing Finance)"
 sector: "Housing finance / NBFC (mortgage + CRE + business lending)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: fail
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-iv_low: 120
-iv_base: 160
-iv_high: 216
-intrinsic_value_estimate: 160
-buy_below: 96
-sell_target: 216
-current_price: 176.37
+intrinsic_value_estimate: 160.0
+current_price: 174.42
 margin_of_safety_pct: -9.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
   - "[[prioritize-corporate-culture-and-morality]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
   - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[skin-in-the-game-in-lending]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
   - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[leverage-increases-risk-and-expected-returns]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
+  - "[[yield-curve-shape-signals-economic-cycle]]"
+  - "[[align-incentives-with-downside-risk]]"
+kill_criteria:
+  - "Credit cost breaks during the proof phase — the single 'truth variable' both the bull and the model agree decides everything; rising stress while AUM grows = thesis dead ('bad growth looks good first')."
+  - "Same incumbent management (Banga/Chaudhary) presides over a fresh asset-quality event — Buffett's 'turnaround seldom turns' confirmed; lending DNA proven unchanged."
+  - "The opaque ~47% CRE/business book springs a loss the nil-GNPA reset did not capture — confirming the clean-up was cosmetic, not curative."
+  - "FY27 milestones (₹70,700 Cr AUM / ₹1,400 Cr PAT / 1.8% ROA) missed materially, OR growth funded only by high-cost/small partners because Tier-1 banks sit out the proof phase."
+  - "Any recurrence of the historical accounting games (expenses charged directly to reserves bypassing P&L) — a single forensic cockroach kills the file."
+created: 2026-06-13
 ---
 
 # Sammaan Capital Ltd (SAMMAANCAP)
@@ -54,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Sammaan Capital is the renamed Indiabulls Housing Finance — a stressed mortgage NBFC that, after Abu Dhabi's IHC took control via Avenir, performed open-heart surgery on its loan book (₹7,151.95 Cr cl
-
+Sammaan Capital is the renamed Indiabulls Housing Finance — a stressed mortgage NBFC that, after Abu Dhabi's IHC took control via Avenir, performed open-heart surgery on its loan book (₹7,151.95 Cr clean-up loss, GNPA/NNPA reset to nil, ₹53,160 Cr new opening AUM) and now trades at ~1.1x its *post-surgery* book while it tries to prove the cleaned book can compound. The bull (udaychandak) is honest that this is "a cleaned-up lender entering its proof phase, not yet a proven compounder"; the bear lens (firstprinciples, who exited) says a turnaround in the *quality* of a lending franchise — run by the same management that built the mess, atop a 47% book it won't disclose — is structurally unlikely. Through a Munger/Buffett lens this is a leveraged, opaque, sub-cost-of-equity turnaround with no demonstrated culture moat: a WATCH, not a buy, and not at a premium to book.
 
 ## What the business actually does (in plain terms)
 

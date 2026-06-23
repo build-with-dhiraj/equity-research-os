@@ -3,49 +3,39 @@ note_type: dossier
 ticker: DABUR
 company: "Dabur India Ltd"
 sector: "FMCG — Ayurveda/herbal consumer staples (HPC, Foods/beverages, Healthcare)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 300
-iv_base: 360
-iv_high: 500
 intrinsic_value_estimate: 360
 intrinsic_value_low: 300
 intrinsic_value_high: 500
-buy_below: 270
-sell_target: 500
-current_price: 425.65
+current_price: 433.3
 margin_of_safety_pct: -20.4
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Capital misallocation: "international (MENA/Africa/US) or acquisition-led growth (e.g. Badshah, Sesa) consumes cash at low incremental ROIC, dragging consolidated ROCE below the ~20% it earns today."
-- "Category-specific moat erosion: "Ayurveda/'natural' positioning gets commoditised as every FMCG major (HUL, Patanjali, ITC, Marico) floods the natural shelf — Dabur's heritage stops commanding a premium (the food-industry 'lacks certainty/dominance' risk Buffett names)."
-- "Channel disruption: "modern trade + quick commerce restructure FMCG distribution so Dabur's traditional general-trade distribution-reach moat (its historic edge) loses relevance, and the company has to spend ever more on trade margins/ads just to hold shelf."
-- "Structural growth de-rating: "India FMCG volume growth stays mid-single-digit while quick-commerce/D2C private labels and disruptor brands (e.g. in honey, juices, oral care) keep eroding Dabur's pricing power and share-of-mind — revenue CAGR stuck <8% for years, breaking the compounding case the ~40x multiple still embeds."
 cites_principles:
   - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[location-matters]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
   - "[[invest-in-strong-brands-with-moats]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
   - "[[seek-businesses-with-inevitability]]"
-  - "[[align-incentives-for-franchise-success]]"
+  - "[[brand-moat-is-emotional-real-estate]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[seek-businesses-with-sticky-products-and-customer-loyalty]]"
+  - "[[seek-moats-and-owner-minded-management]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[quality-vs-price-value-proposition]]"
+kill_criteria:
+  - "Structural growth de-rating: India FMCG volume growth stays mid-single-digit while quick-commerce/D2C private labels and disruptor brands (e.g. in honey, juices, oral care) keep eroding Dabur's pricing power and share-of-mind — revenue CAGR stuck <8% for years, breaking the compounding case the ~40x multiple still embeds."
+  - "Channel disruption: modern trade + quick commerce restructure FMCG distribution so Dabur's traditional general-trade distribution-reach moat (its historic edge) loses relevance, and the company has to spend ever more on trade margins/ads just to hold shelf."
+  - "Category-specific moat erosion: Ayurveda/'natural' positioning gets commoditised as every FMCG major (HUL, Patanjali, ITC, Marico) floods the natural shelf — Dabur's heritage stops commanding a premium (the food-industry 'lacks certainty/dominance' risk Buffett names)."
+  - "Capital misallocation: international (MENA/Africa/US) or acquisition-led growth (e.g. Badshah, Sesa) consumes cash at low incremental ROIC, dragging consolidated ROCE below the ~20% it earns today."
+created: 2026-06-16
 ---
 
 # Dabur India Ltd (DABUR)
@@ -58,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-Dabur is one of India's most enduring branded-staples franchises — a 140-year Ayurveda/"natural" portfolio (Chyawanprash, Dabur Honey, Hajmola, Real juices, Vatika, Dabur Red/Meswak oral care) with de
-
+Dabur is one of India's most enduring branded-staples franchises — a 140-year Ayurveda/"natural" portfolio (Chyawanprash, Dabur Honey, Hajmola, Real juices, Vatika, Dabur Red/Meswak oral care) with deep rural distribution, clean ~90% FCF conversion and a debt-light, ~20% ROCE balance sheet — but its growth has structurally slowed to high-single-digits while it still trades at ~40× earnings, so on owner-earnings discipline the price (Rs 433) sits ~20% *above* a conservative fair value (~Rs 360); it is a wonderful-ish business at a demanding price — a WATCH to own on a real drawdown, not a buy today, and not a strictly-lifelong FOREVER.
 
 ## What the business actually does (in plain terms)
 

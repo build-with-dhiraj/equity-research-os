@@ -1,46 +1,41 @@
 ---
 note_type: dossier
 ticker: NESTLEIND
-company: "Nestle India Ltd"
-sector: "Packaged foods (instant noodles, infant nutrition, beverages, confectionery)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 4
-understanding: in
+company: Nestle India Ltd
+sector: Packaged foods (instant noodles, infant nutrition, beverages, confectionery)
 status: watch
+conviction_level: 4
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 355
-iv_base: 473
-iv_high: 639
 intrinsic_value_estimate: 473
-buy_below: 402
-sell_target: 639
-current_price: 1406.0
+current_price: 1422
 margin_of_safety_pct: -66.7
-required_mos_pct: 15
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
-- 'Royalty extraction structurally accelerates: "if parent Nestle SA succeeds in lifting royalty above 4.5% of sales, minority shareholders bear the full cost — watch any fresh proposal.'"
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+- '[[seek-businesses-with-durable-competitive-advantages]]'
+- '[[insist-on-margin-of-safety-in-price]]'
+- '[[demand-a-margin-of-safety]]'
+- '[[demand-margin-of-safety-in-valuations]]'
+- '[[seek-enduring-moats]]'
+- '[[seek-economic-franchises-with-moats]]'
+- '[[brands-as-inflation-protection]]'
+- '[[moats-brand-power-differentiation]]'
+- '[[moats-drive-long-term-value]]'
+- '[[moats-are-key-to-long-term-success]]'
+- '[[reevaluate-moats-over-time]]'
+- '[[widen-moats-for-durable-advantage]]'
+- '[[focus-on-long-term-business-health]]'
+- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
+kill_criteria:
+- Maggi brand permanently impaired — a repeat of the 2015 ban (MSG/lead scare destroyed 80% market share overnight) that does not recover. Trust is the whole asset in infant nutrition.
+- 'Royalty extraction structurally accelerates: if parent Nestle SA succeeds in lifting royalty above 4.5% of sales, minority shareholders bear the full cost — watch any fresh proposal.'
+- Volume growth turns negative for two+ consecutive years, signalling that premium pricing has finally outrun Indian consumer willingness-to-pay at scale.
+- Category disruption in instant noodles from healthier/Korean-style formats that erode Maggi's 60%+ share below ~45% structurally.
+- Infant nutrition regulatory crackdown (baby food sugar scandal already surfaced in Africa; India could follow) that forces reformulation and reputational damage.
+created: 2026-06-12
 ---
 
 # Nestle India Ltd (NESTLEIND)
@@ -54,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Nestle India is India's most impregnable packaged-food franchise — a multi-brand toll-booth on Indian household consumption with near-100% ROCE, negative working capital, and brand moats that survived
-
+Nestle India is India's most impregnable packaged-food franchise — a multi-brand toll-booth on Indian household consumption with near-100% ROCE, negative working capital, and brand moats that survived an existential 2015 crisis — but at 79x earnings and a 1.54% FCF yield it is priced for perfection at roughly 3x the conservative owner-earnings DCF value, leaving no margin of safety and everything priced in.
 
 ## What the business actually does (in plain terms)
 

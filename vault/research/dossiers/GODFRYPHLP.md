@@ -1,45 +1,41 @@
 ---
 note_type: dossier
 ticker: GODFRYPHLP
-company: "Godfrey Phillips India Ltd"
-sector: "Tobacco (cigarettes) + FMCG retail (24Seven)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Godfrey Phillips India Ltd
+sector: Tobacco (cigarettes) + FMCG retail (24Seven)
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 945
-iv_base: 1260
-iv_high: 1701
 intrinsic_value_estimate: 1260
-buy_below: 945
-sell_target: 1701
-current_price: 2252.7
+current_price: 2193
 margin_of_safety_pct: -52.1
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+- '[[invest-in-strong-brands-with-moats]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[moats-are-hard-to-maintain]]'
+- '[[be-alert-to-major-industry-changes]]'
+- '[[decline-legal-but-unethical-business]]'
+- '[[seek-moats-and-owner-minded-management]]'
+- '[[price-matters-even-for-wonderful-businesses]]'
+- '[[quality-vs-price-overpaying-risk]]'
+- '[[quality-over-price]]'
+- '[[wonderful-business-at-fair-price]]'
+- '[[wonderful-businesses-at-fair-prices]]'
+- '[[avoid-business-with-moral-risk]]'
+- '[[seek-economic-franchises-with-moats]]'
+- '[[patience-with-wonderful-businesses-pays]]'
+kill_criteria:
+- Marlboro license is not renewed or PMI restructures the JV/license — GPI does not own Marlboro, it is merely the licensee; PMI holds ~25% and can restructure.
+- Family governance collapse — Bina Modi vs Samir vs Lalit dispute goes from boardroom noise to operational paralysis or contested share transfers.
+- Sustained volume destruction from GST/regulatory escalation that outpaces pricing power — the January 2026 GST hike (28%→40%) already caused 5-20% volume declines.
+- Illicit trade crosses 35%+ of market share, structurally eroding the addressable legal volume base for organized players.
+- Capital allocation deteriorates — if Samir Modi's 24Seven dispute or family court battles lead to cash being deployed in non-earning assets or legal costs rather than returned to shareholders.
+created: 2026-06-12
 ---
 
 # Godfrey Phillips India Ltd (GODFRYPHLP)
@@ -53,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Godfrey Phillips is a high-quality tobacco franchise with real pricing power, decent ROCE, and a rising share of ITC's market — but it is a Marlboro licensee (not the owner), faces governance risk fro
-
+Godfrey Phillips is a high-quality tobacco franchise with real pricing power, decent ROCE, and a rising share of ITC's market — but it is a Marlboro licensee (not the owner), faces governance risk from a live promoter family dispute, navigates a GST/regulatory spiral that is destroying legal volumes, and trades at ~₹2,193 — roughly double what a conservative owner-earnings DCF can justify. Quality is not in question; price is catastrophically wrong.
 
 ## What the business actually does (in plain terms)
 

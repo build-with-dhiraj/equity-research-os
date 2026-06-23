@@ -1,6 +1,6 @@
 {
-  "company": "Vijaya Diagnostic Centre Ltd",
-  "model": "consumer-brand",
+  "company": "Vijaya Diagnostic Centre",
+  "model": "general",
   "step": "verdict",
   "filters": [
     "moat",
@@ -8,184 +8,125 @@
     "opportunity-cost"
   ],
   "entities": [],
-  "corpus": "binding",
-  "route": "scoped",
+  "route": "generic-rerank",
   "questions": [
-    "What qualifies a business like a consumer-brand business to be held forever, and what would justify selling it?",
+    "What qualifies a business like a business to be held forever, and what would justify selling it?",
     "Why concentrate in a handful of wonderful businesses and act rarely instead of building a long buy-list?"
   ],
-  "azure_calls": 0,
+  "azure_calls": 2,
   "degraded": false,
   "principles": [
     {
-      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
-      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
-      "slug": "seek-moats-and-owner-minded-management",
-      "citation": "[[seek-moats-and-owner-minded-management]]",
-      "mentor": "charlie-munger",
+      "claim": "When you find a truly wonderful business, hold it for the long term, as patience with such holdings can offset many mediocre decisions.",
+      "path": "vault/mentors/warren-buffett/atomic/patience-with-wonderful-businesses-pays.md",
+      "slug": "patience-with-wonderful-businesses-pays",
+      "citation": "[[patience-with-wonderful-businesses-pays]]",
+      "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
+      "source_note": "[[berkshire-letter-2023]]",
       "applies_to_model": [
-        "general",
-        "consumer-brand"
+        "general"
       ],
       "applies_to_filter": [
-        "moat",
-        "owner-earnings",
-        "management",
         "circle",
-        "margin-of-safety"
+        "moat",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.0328,
+      "rrf_score": 0.02769,
       "retrieved_by": [
         0,
         1
       ]
     },
     {
-      "claim": "Invest in businesses whose core products possess a high degree of inevitability and enduring dominance.",
-      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-inevitability.md",
-      "slug": "seek-businesses-with-inevitability",
-      "citation": "[[seek-businesses-with-inevitability]]",
-      "mentor": "warren-buffett",
+      "claim": "Why do both Buffett and Munger argue concentration beats broad diversification for the knowledgeable investor?",
+      "path": "vault/_synthesis/concentration-beats-diversification-for-the-knowledgeable-investor.md",
+      "slug": "concentration-beats-diversification-for-the-knowledgeable-investor",
+      "citation": "[[concentration-beats-diversification-for-the-knowledgeable-investor#^ts-1]]",
+      "mentor": "synthesis",
+      "note_type": "synthesis",
+      "source_note": null,
+      "applies_to_model": [],
+      "applies_to_filter": [],
+      "rrf_score": 0.01667,
+      "retrieved_by": [
+        1
+      ]
+    },
+    {
+      "claim": "The preferred holding period for a high-quality business with a durable competitive advantage is forever.",
+      "path": "vault/mentors/charlie-munger/atomic/hold-quality-businesses-long-term.md",
+      "slug": "hold-quality-businesses-long-term",
+      "citation": "[[hold-quality-businesses-long-term]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2002-berkshire-hathaway-an]]",
       "applies_to_model": [
-        "consumer-brand",
         "general"
       ],
       "applies_to_filter": [
         "moat",
         "circle"
       ],
-      "rrf_score": 0.0315,
+      "rrf_score": 0.01667,
       "retrieved_by": [
-        0,
-        1
+        0
       ]
     },
     {
-      "claim": "Understand that some industries, like food, inherently lack the certainty and dominance found in others, such as soft drinks or shaving products.",
-      "path": "vault/mentors/warren-buffett/atomic/recognize-industry-differences-in-moats.md",
-      "slug": "recognize-industry-differences-in-moats",
-      "citation": "[[recognize-industry-differences-in-moats]]",
-      "mentor": "warren-buffett",
+      "claim": "Owning a small number of wonderful, well-protected businesses is safer and more profitable than diversifying across many average companies.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-few-wonderful-businesses.md",
+      "slug": "focus-on-few-wonderful-businesses",
+      "citation": "[[focus-on-few-wonderful-businesses]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[warren-buffett-on-mcdonald-s-vs-gillette-vs-coca-c--PgrQEKOMhc]]",
+      "source_note": "[[charlie-munger-explains-why-you-only-need-three-stocks-to-get-rich]]",
       "applies_to_model": [
-        "consumer-brand",
         "general"
       ],
       "applies_to_filter": [
         "circle",
-        "moat"
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
       ],
-      "rrf_score": 0.03077,
+      "rrf_score": 0.01639,
       "retrieved_by": [
-        0,
         1
       ]
     },
     {
-      "claim": "The long-term success of a parent company depends on ensuring that its franchisees are able to build valuable, profitable businesses.",
-      "path": "vault/mentors/charlie-munger/atomic/align-incentives-for-franchise-success.md",
-      "slug": "align-incentives-for-franchise-success",
-      "citation": "[[align-incentives-for-franchise-success]]",
-      "mentor": "charlie-munger",
+      "claim": "Select investments with the intention of holding them indefinitely, focusing on enduring quality and value.",
+      "path": "vault/mentors/warren-buffett/atomic/buy-to-hold-forever.md",
+      "slug": "buy-to-hold-forever",
+      "citation": "[[buy-to-hold-forever]]",
+      "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[everything-warren-buffett-charlie-munger-ever-said-about-mcdonalds-mcdonald-s]]",
+      "source_note": "[[berkshire-cnbc-meeting-1998]]",
       "applies_to_model": [
-        "consumer-brand",
         "general"
       ],
       "applies_to_filter": [
         "circle",
         "moat",
         "owner-earnings",
+        "margin-of-safety",
         "management"
       ],
-      "rrf_score": 0.03016,
+      "rrf_score": 0.01639,
       "retrieved_by": [
-        0,
-        1
+        0
       ]
     },
     {
-      "claim": "A good location is essential for attracting customers and achieving business success.",
-      "path": "vault/mentors/warren-buffett/atomic/location-matters.md",
-      "slug": "location-matters",
-      "citation": "[[location-matters]]",
+      "claim": "Concentrating investments in a few understandable, high-quality businesses with durable competitive advantages is safer and more rewarding than broad diversification.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-few-wonderful-businesses.md",
+      "slug": "focus-on-few-wonderful-businesses",
+      "citation": "[[focus-on-few-wonderful-businesses]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[webisode-1-lemons-to-lemonade-warren-buffett-s-secret-millionaires-club]]",
+      "source_note": "[[1996-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
       "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
-        "moat"
-      ],
-      "rrf_score": 0.03012,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Deliver superior quality at a compelling price point to create lasting customer loyalty and competitive advantage.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
-      "slug": "focus-on-quality-and-value",
-      "citation": "[[focus-on-quality-and-value]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[what-it-s-like-working-with-warren-buffett-there-s-nobody-like-him-says-see-s-ca]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "general"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.03008,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Investors should look beyond spreadsheets and price, focusing instead on businesses embedded in enduring consumer habits and emotional loyalty.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-beyond-numbers-in-enduring-consumer-habits.md",
-      "slug": "invest-beyond-numbers-in-enduring-consumer-habits",
-      "citation": "[[invest-beyond-numbers-in-enduring-consumer-habits]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[marketing-class-with-warren-buffett-the-true-value-WPgVm_JbyK4]]",
-      "applies_to_model": [
-        "consumer-brand"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "circle"
-      ],
-      "rrf_score": 0.03002,
-      "retrieved_by": [
-        0,
-        1
-      ]
-    },
-    {
-      "claim": "Favor investing in businesses whose long-term economics are predictable and unlikely to be disrupted by technological or other major change.",
-      "path": "vault/mentors/warren-buffett/atomic/seek-predictable-businesses.md",
-      "slug": "seek-predictable-businesses",
-      "citation": "[[seek-predictable-businesses]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[1999-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "utility-psu",
         "general"
       ],
       "applies_to_filter": [
@@ -193,9 +134,51 @@
         "moat",
         "margin-of-safety"
       ],
-      "rrf_score": 0.02955,
+      "rrf_score": 0.01613,
       "retrieved_by": [
-        0,
+        1
+      ]
+    },
+    {
+      "claim": "Adopt a mindset of holding investments indefinitely, selling only when a compelling reason arises.",
+      "path": "vault/mentors/warren-buffett/atomic/hold-with-forever-mindset-unless-reason-to-sell.md",
+      "slug": "hold-with-forever-mindset-unless-reason-to-sell",
+      "citation": "[[hold-with-forever-mindset-unless-reason-to-sell]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[28-when-to-sell-stock-like-warren-buffett]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "opportunity-cost",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.01613,
+      "retrieved_by": [
+        0
+      ]
+    },
+    {
+      "claim": "Concentrating investments in a few thoroughly understood, high-quality businesses can be safer and more rewarding than broad diversification.",
+      "path": "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-holdings.md",
+      "slug": "focus-on-few-high-quality-holdings",
+      "citation": "[[focus-on-few-high-quality-holdings]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[i-got-rich-when-i-understood-this-charlie-munger-daily-journal-2017-c-c-m-ep-262]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "circle",
+        "moat",
+        "margin-of-safety",
+        "opportunity-cost"
+      ],
+      "rrf_score": 0.01587,
+      "retrieved_by": [
         1
       ]
     }

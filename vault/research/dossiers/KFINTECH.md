@@ -3,46 +3,44 @@ note_type: dossier
 ticker: KFINTECH
 company: "KFin Technologies Ltd"
 sector: "Capital-markets infrastructure / multi-asset investor-solutions registrar & transfer agent (RTA)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 465
-iv_base: 620
-iv_high: 2
 intrinsic_value_estimate: 620
-buy_below: 465
-sell_target: 2
-current_price: 905.0
+current_price: 852.9
 margin_of_safety_pct: -27.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "KFin loses a large AMC mandate, or fails to defend its issuer-solutions / international book, breaking the duopoly's pricing discipline. The challenger position cuts both ways: "it can WIN share, but it is also the more vulnerable seat if discipline breaks."
-- "Regulatory disintermediation: "SEBI/AMFI extends MF Central or an exchange-owned/interoperable investor-record utility (UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
-- "SEBI/regulatory RTA fee compression: "the Apr-2026 expense-ratio overhaul (BER framework) flows lower TER caps downhill into RTA per-bps yields faster than AUM growth offsets — structural, not cyclical, fee deflation. As the #2 with ~32% MF AUM share, KFin has LESS pricing power in a price war than CAMS."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
+  - "[[industry-context-matters]]"
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[prioritize-quality-and-moats]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[align-incentives-for-franchise-success]]"
   - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[opportunity-cost-central]]"
+  - "[[be-cautious-when-uncertainty-is-high]]"
+  - "[[avoid-false-precision-in-analysis]]"
+  - "[[be-alert-to-major-industry-changes]]"
+  - "[[seek-businesses-with-durable-moats]]"
+  - "[[incentive-caused-bias-distorts-judgment]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+kill_criteria:
+  - "SEBI/regulatory RTA fee compression: the Apr-2026 expense-ratio overhaul (BER framework) flows lower TER caps downhill into RTA per-bps yields faster than AUM growth offsets — structural, not cyclical, fee deflation. As the #2 with ~32% MF AUM share, KFin has LESS pricing power in a price war than CAMS."
+  - "KFin loses a large AMC mandate, or fails to defend its issuer-solutions / international book, breaking the duopoly's pricing discipline. The challenger position cuts both ways: it can WIN share, but it is also the more vulnerable seat if discipline breaks."
+  - "Regulatory disintermediation: SEBI/AMFI extends MF Central or an exchange-owned/interoperable investor-record utility (UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
+  - "General Atlantic (the ~32% controlling-ish PE owner, post-IPO) overhangs the stock with block sells, OR the absence of an aligned long-term promoter lets capital allocation drift as GA exits."
+created: 2026-06-16
 ---
 
 # KFin Technologies Ltd (KFINTECH)
@@ -56,8 +54,7 @@ cites_principles:
 
 ## One-line thesis
 
-KFinTech is the #2 toll-booth on India's mutual-fund flow and the dominant multi-asset investor-solutions platform (issuer/corporate registry, AIF/PMS, international, NPS, pension) — a ~31% ROCE, asse
-
+KFinTech is the #2 toll-booth on India's mutual-fund flow and the dominant multi-asset investor-solutions platform (issuer/corporate registry, AIF/PMS, international, NPS, pension) — a ~31% ROCE, asset-light, net-cash, regulated-duopoly business riding the same financialisation wave as CAMS — but at Rs 853 it trades at ~42× earnings with growth decelerating to low-single-digits TTM, so it clears every quality filter and **decisively fails the margin-of-safety and opportunity-cost filters**; it is a watchlist compounder to revisit on a deeper drawdown, not a buy here, and not a strictly-lifelong FOREVER hold.
 
 ## What the business actually does (in plain terms)
 

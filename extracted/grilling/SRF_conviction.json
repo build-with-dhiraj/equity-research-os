@@ -8,7 +8,6 @@
     "owner-earnings"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of a commodity / cyclical business durable — lowest-cost-producer position, balance-sheet strength through the cycle?",
@@ -173,7 +172,7 @@
         "margin-of-safety",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04501,
+      "rrf_score": 0.0448,
       "retrieved_by": [
         0,
         1,

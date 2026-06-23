@@ -3,43 +3,38 @@ note_type: dossier
 ticker: ASTRAMICRO
 company: "Astra Microwave Products Ltd"
 sector: "Defence electronics — RF/microwave subsystems (missile, radar, space)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 750
-iv_base: 900
-iv_high: 1150
 intrinsic_value_estimate: 900
-buy_below: 675
-sell_target: 1150
-current_price: 1689.9
+current_price: 1396
 margin_of_safety_pct: -35.5
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[sell-when-competitive-advantage-erodes]]"
+  - "[[account-for-political-risk-in-foreign-investments]]"
+  - "[[recognize-unsustainable-conditions]]"
+  - "[[use-filters-to-narrow-opportunities]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[insist-on-margin-of-safety]]"
+  - "[[demand-a-margin-of-safety-in-valuations]]"
+  - "[[intrinsic-value-discount-to-value]]"
+  - "[[margin-of-safety-in-risk-assessment]]"
+  - "[[demand-a-margin-of-safety]]"
+kill_criteria:
+  - "Order book shrinks two consecutive years — signals loss of DRDO/HAL design-win pipeline or competition from BEL/Data Patterns in core RF segments."
+  - "FCF reverts to negative for two years — FY26 is the first real positive year; if working capital re-expands (debtor days back above 200), the cash-conversion thesis breaks."
+  - "Post-demerger, rump defence PAT margin falls below 18% — would indicate the high-margin ISRO/space work was subsidising the headline blended margin."
+  - "Promoter holding falls below 5% or founding family exits entirely — already at ~6.5%; further dilution removes the founder-alignment anchor."
+  - "A public-sector rival (BEL, HAL) is allocated a missile-electronics program Astra previously dominated, or DRDO in-sources a design family — monopsony risk cuts both ways."
+  - "Demerger execution fails or ASTPL lists at a valuation that reveals the space segment was overpriced — would re-rate the rump defence business sharply."
+created: 2026-06-12
 ---
 
 # Astra Microwave Products Ltd (ASTRAMICRO)
@@ -55,8 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-Astra is India's most capable private-sector RF/microwave subsystem designer, embedded in every major missile and radar programme; the business quality is real but the price already prices perfection
+Astra is India's most capable private-sector RF/microwave subsystem designer, embedded in every major missile and radar programme; the business quality is real but the price already prices perfection and then some.
 
+---
 
 ## What the business actually does (in plain terms)
 

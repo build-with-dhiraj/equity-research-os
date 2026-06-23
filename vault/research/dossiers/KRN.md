@@ -3,51 +3,47 @@ note_type: dossier
 ticker: KRN
 company: "KRN Heat Exchanger and Refrigeration Ltd"
 sector: "Capital goods — HVAC&R / heat-exchanger components (fin-and-tube coils, condensers, evaporators)"
-brain_model: capital-goods
-model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 520
-iv_base: 856
-iv_high: 1250
-intrinsic_value_estimate: 856
+intrinsic_value_estimate: 856.0
 intrinsic_value_low: 520.0
 intrinsic_value_high: 1250.0
-buy_below: 514
-sell_target: 1250
-current_price: 1234.2
+current_price: 1256.0
 margin_of_safety_pct: -46.7
 required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Cash burn never inverts: "FCF stays deeply negative (worsened −9 → −53 → −130 → −361 cr FY23–26) as growth capex perpetually outruns operating cash, so the 'compounder' never actually returns owner cash — a growth trap, not a compounder."
-- "Customer concentration / commoditisation: "fin-and-tube heat-exchanger coils are a buildable, competable component; a large OEM customer in-sources or a competitor adds capacity and the 18% operating margin compresses."
-- "The data-centre / AI-cooling demand narrative that justifies the ~102x multiple proves thinner than priced (the writer's own probable exit-note thesis: "Acemoglu ~5% of tasks automated/decade, 60% of firms see little benefit) → multiple compresses violently from 'priced for perfection.'"
+sell_target: 1250.0
 pitched_by: antifragilethinking
-source_capture: /Users/pw/invest/extracted/research/source_captures/KRN.md
+model: capital-goods
+source_capture: "/Users/pw/invest/extracted/research/source_captures/KRN.md"
 cites_principles:
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[invest-only-when-value-is-obvious]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[quality-over-cheapness]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[capital-allocation-matters]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-central]]"
+  - "[[play-in-your-circle-of-competence]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+  - "[[be-alert-to-major-industry-changes]]"
+kill_criteria:
+  - "Cash burn never inverts: FCF stays deeply negative (worsened −9 → −53 → −130 → −361 cr FY23–26) as growth capex perpetually outruns operating cash, so the 'compounder' never actually returns owner cash — a growth trap, not a compounder."
+  - "ROCE keeps falling as post-IPO equity is deployed at sub-cost-of-capital incremental returns (62%→38%→15.5%→18%); if incremental ROCE settles below ~15% the value-creation story is dead even with revenue growth."
+  - "The data-centre / AI-cooling demand narrative that justifies the ~102x multiple proves thinner than priced (the writer's own probable exit-note thesis: Acemoglu ~5% of tasks automated/decade, 60% of firms see little benefit) → multiple compresses violently from 'priced for perfection.'"
+  - "Customer concentration / commoditisation: fin-and-tube heat-exchanger coils are a buildable, competable component; a large OEM customer in-sources or a competitor adds capacity and the 18% operating margin compresses."
+created: 2026-06-16
 ---
 
 # KRN Heat Exchanger and Refrigeration Ltd (KRN)
@@ -62,8 +58,7 @@ cites_principles:
 
 ## One-line thesis
 
-KRN is a fast-growing, promoter-owned (71%) maker of fin-and-tube heat-exchanger coils — condensers and evaporators that sit inside air-conditioners, refrigeration, and increasingly data-centre coolin
-
+KRN is a fast-growing, promoter-owned (71%) maker of fin-and-tube heat-exchanger coils — condensers and evaporators that sit inside air-conditioners, refrigeration, and increasingly data-centre cooling systems — compounding revenue and PAT at ~33–34% off a real HVAC&R and data-centre capex wave; but it is being offered at ~102x trailing earnings with FCF that is **deeply negative and getting worse** (−₹361 cr in FY26) and ROCE that has been **falling as post-IPO equity swells**, so the price embeds a perfection that even heroic growth assumptions cannot underwrite — a wonderful-ish growth story at an unforgiving price, not a wonderful business at a fair price.
 
 ## What the business actually does (in plain terms)
 

@@ -89,8 +89,7 @@ STEP_ALIASES = {
 }
 
 MODELS = ["bank", "insurance", "consumer-brand", "commodity-cyclical",
-          "utility-psu", "capital-goods", "platform",
-          "passive-etf", "commodity-etf", "reit", "invit", "general"]
+          "utility-psu", "capital-goods", "platform", "general"]
 
 # ---------------------------------------------------------------------------
 # Model-aware query formulation
@@ -104,10 +103,6 @@ MODEL_PHRASE = {
     "capital-goods": "a capital-goods / industrial business",
     "platform": "a platform / network-effects business",
     "utility-psu": "a regulated utility or government-owned business",
-    "passive-etf": "a passive index ETF or fund",
-    "commodity-etf": "a commodity ETF (e.g. gold or silver)",
-    "reit": "a real-estate investment trust (REIT)",
-    "invit": "an infrastructure / real-estate investment trust (InvIT)",
     "general": "a business",
 }
 MOAT_HINT = {
@@ -118,10 +113,6 @@ MOAT_HINT = {
     "capital-goods": "installed base, service economics, engineering reputation, switching costs",
     "platform": "network effects, switching costs, winner-take-most economics",
     "utility-psu": "regulated returns, monopoly franchise, capital intensity",
-    "passive-etf": "lowest expense ratio, tight index tracking, deep liquidity/AUM, sound fund structure, tax efficiency",
-    "commodity-etf": "physical backing, lowest expense ratio, liquidity, faithful spot tracking, tax treatment",
-    "reit": "asset/lease durability, tenant diversification, lease-expiry staircase, cap-rate lock-in, location/quality, refinancing risk through the cycle",
-    "invit": "irreplaceable assets, long non-cancellable contracts with inflation escalators, sponsor governance, regulatory moat, refinancing discipline",
     "general": "durable competitive advantage, pricing power, low-cost position",
 }
 MGMT_HINT = {
@@ -132,10 +123,6 @@ MGMT_HINT = {
     "capital-goods": "capital allocation across the order cycle, return discipline on new capacity",
     "platform": "founder incentives, reinvestment discipline, willingness to forgo growth-at-any-price",
     "utility-psu": "alignment with minority shareholders under a government owner, allocation under regulation",
-    "passive-etf": "fee discipline, tracking-error control, dividend/distribution handling, fund-house integrity and transparency",
-    "commodity-etf": "fee discipline, custody/storage integrity, tracking control, fund-house integrity",
-    "reit": "capital allocation (dividend vs acquisition), lease/tenant management, debt management through cycles, distribution sustainability",
-    "invit": "sponsor incentives aligned with unitholders, OpEx/capex discipline, distribution sustainability (return-ON vs return-OF capital), refinancing horizon",
     "general": "integrity, owner-orientation, incentives, capital-allocation record",
 }
 

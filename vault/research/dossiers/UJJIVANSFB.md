@@ -1,46 +1,43 @@
 ---
 note_type: dossier
 ticker: UJJIVANSFB
-company: "Ujjivan Small Finance Bank Ltd"
-sector: "Small Finance Bank (microfinance → secured retail banking transition)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
+company: Ujjivan Small Finance Bank Ltd
+sector: Small Finance Bank (microfinance → secured retail banking transition)
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 26
-iv_base: 34
-iv_high: 47
-intrinsic_value_estimate: 34
-buy_below: 21
-sell_target: 47
-current_price: 57.98
+intrinsic_value_estimate: 34.6
+current_price: 53.6
 margin_of_safety_pct: -35.4
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- 'Microfinance asset-quality stress re-accelerates: "GNPA reverses up, PAR climbs, credit cost fails to settle to the guided 1.0-1.5% steady state — the unsecured book (~41% of loans) is the part that kills a lender.'"
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[understand-statistics-behind-ratings]]"
+- '[[avoid-leverage-to-prevent-catastrophic-loss]]'
+- '[[limit-leverage-and-complexity-in-banking]]'
+- '[[charlie-munger-on-banks-and-derivatives]]'
+- '[[avoid-leverage-and-complexity]]'
+- '[[margin-of-safety-in-capital-allocation]]'
+- '[[demand-a-margin-of-safety]]'
+- '[[define-what-is-enough]]'
+- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
+- '[[return-on-equity-is-key-to-realistic-valuation]]'
+- '[[avoid-low-or-declining-return-on-equity]]'
+- '[[leverage-increases-risk-and-expected-returns]]'
+- '[[intrinsic-value-tracks-book-value-growth]]'
+- '[[focus-on-intrinsic-value-not-book-value]]'
+- '[[always-account-for-preferred-stock-in-book-value-calculation]]'
+- '[[distinguish-accounting-vs-economic-goodwill]]'
+- '[[focus-on-operating-earnings-not-short-term-market-fluctuations]]'
+kill_criteria:
+- Trailing ROE stays durably below Ke (10.8% vs 12.68%). If the Q4 17.2% run-rate proves to be a low-base/one-quarter artefact and full-year ROE does not climb to/through ~13% within 4-6 quarters, the bank is structurally destroying economic value and the 1.55x P/B is unsupported — this is the dominant kill.
+- 'Microfinance asset-quality stress re-accelerates: GNPA reverses up, PAR climbs, credit cost fails to settle to the guided 1.0-1.5% steady state — the unsecured book (~41% of loans) is the part that kills a lender.'
+- Secured-mix growth dilutes underwriting quality — fast housing/MSME book growth that later shows up as a second NPA wave (growing into a new asset class the bank has not underwritten through a full cycle).
+- QIP (~Rs 2,000cr) priced at or below book, materially diluting BVPS for existing holders while ROE is still below Ke — raising equity cheap to fund a sub-cost-of-equity business is value-destructive.
+- Universal-banking-license is denied or stalls indefinitely, removing the cheap-deposit / re-rating optionality the bull case leans on.
+created: 2026-06-11
 ---
 
 # Ujjivan Small Finance Bank Ltd (UJJIVANSFB)
@@ -55,8 +52,7 @@ cites_principles:
 
 ## One-line thesis
 
-Ujjivan is a credible, well-capitalised small-finance bank executing a genuine pivot from unsecured microfinance to secured retail lending — but at ~1.55x book it is being priced as if that transition
-
+Ujjivan is a credible, well-capitalised small-finance bank executing a genuine pivot from unsecured microfinance to secured retail lending — but at ~1.55x book it is being priced as if that transition is *already complete and proven*, while the hard fact is that **its trailing return on equity (10.8%) sits below its cost of equity (~12.68%)**, which means that on the numbers in hand the bank is *destroying* economic value, not creating it. The India-2026 ≈ US-1970s growth lens does **not** rescue this: a sub-cost-of-equity lender is a real quality problem, not a "give it time, India is early" footnote. This is a WATCH, not a COMPOUND — interesting at the right price (near or below book), expensive here.
 
 ## What the business actually does (in plain terms)
 

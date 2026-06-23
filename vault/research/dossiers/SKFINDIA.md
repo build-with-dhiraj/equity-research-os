@@ -3,43 +3,34 @@ note_type: dossier
 ticker: SKFINDIA
 company: "SKF India Ltd"
 sector: "Bearings & motion technology (auto-component / industrial, post-demerger AUTOMOTIVE entity)"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: graded
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1088
-iv_base: 1450
-iv_high: 1958
 intrinsic_value_estimate: 1450
-buy_below: 1088
-sell_target: 1958
-current_price: 1643.4
+current_price: 1638.8
 margin_of_safety_pct: -13.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+  - "[[invest-in-what-you-understand]]"
   - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+kill_criteria:
+  - "Post-demerger SKFINDIA is now the AUTOMOTIVE pure-play — EV transition structurally lowers bearing content per vehicle in some drivetrains; if SKF cannot offset with e-axle/wheel-hub content the runway erodes."
+  - "Parent SKF AB (Sweden) related-party extraction (royalty, raw-material/imported-component transfer pricing, technical-know-how fees) escalating and quietly taxing minority owners."
+  - "Multiple re-rates down to a normal auto-ancillary 18-22x once the market digests that the high-multiple 'industrial' optionality left with the demerged entity."
+  - "Sustained ROCE drift below ~18% as the capex cycle (Rs 410-510 cr automotive investment to 2030) front-loads before revenue catches up."
+created: 2026-06-16
 ---
 
 # SKF India Ltd (SKFINDIA)
@@ -53,8 +44,7 @@ cites_principles:
 
 ## One-line thesis
 
-SKF India is the Indian arm of SKF AB (Sweden), the global #1 bearings maker — a genuinely understandable, capital-light, high-ROCE essential-component business with brand + OEM-designed-in stickiness
-
+SKF India is the Indian arm of SKF AB (Sweden), the global #1 bearings maker — a genuinely understandable, capital-light, high-ROCE essential-component business with brand + OEM-designed-in stickiness. But after the Oct-2025 demerger the listed entity is now a pure-play AUTOMOTIVE bearing supplier (more cyclical, exposed to the EV content-mix question), the bearings market is competitive (Schaeffler, Timken, NEI, NRB), the Swedish parent has the usual related-party levers over minorities, and the stock trades at a heroic multiple of its post-demerger earnings with no margin of safety. A quality business — not at this price.
 
 ## What the business actually does (in plain terms)
 

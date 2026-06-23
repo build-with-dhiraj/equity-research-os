@@ -3,44 +3,40 @@ note_type: dossier
 ticker: TARIL
 company: "Transformers & Rectifiers (India) Ltd"
 sector: "Power transformers (high-voltage capital goods / grid infrastructure)"
-brain_model: utility-psu
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 169
-iv_base: 225
-iv_high: 304
 intrinsic_value_estimate: 225
-buy_below: 135
-sell_target: 304
-current_price: 336.0
+current_price: 321.0
 margin_of_safety_pct: -29.9
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "WC cycle breaks: "debtor days expand beyond 160 days (currently 130d) or inventory days beyond 150d (currently 121d), signalling execution stress or working-capital-as-permanent-capital trap."
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[circle-of-competence-and-moat-filter]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[recognize-extraordinary-execution-in-difficult-industries]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[owners-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
+  - "[[focus-on-long-term-business-value]]"
+  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
+  - "[[invert-and-prevent-bad-decisions]]"
+  - "[[demand-a-margin-of-safety]]"
+kill_criteria:
+  - "Industry EBITDA margins compress below 10% on a sustained basis (the universal exit signal per the author — exit even if TARIL itself holds margin, because multiple compression across the sector is guaranteed once the downcycle begins)."
+  - "Order-book growth stalls or reverses — order book was Rs 5,005 Cr at FY26 end vs mgmt target of Rs 8,000 Cr; failure to reach that range by Q2 FY27 signals demand absorption risk."
+  - "Solid-state transformer (SST) technology gains commercial traction at grid scale — currently speculative but a commenter flag; monitor concall commentary and utility capex plans."
+  - "WC cycle breaks: debtor days expand beyond 160 days (currently 130d) or inventory days beyond 150d (currently 121d), signalling execution stress or working-capital-as-permanent-capital trap."
+  - "Promoter pledge appears or QIP dilution recurs without proportionate revenue-generating capex — any sign that capital allocation is financing overhead or related-party benefit."
+created: 2026-06-11
 ---
 
 # Transformers & Rectifiers (India) Ltd (TARIL)
@@ -54,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-TARIL is India's only mid-cap proven high-voltage transformer maker (up to 765 kV, including HVDC repair) riding a genuine 7-8 year infrastructure supercycle — but at Rs 321 the market is pricing in 5
-
+TARIL is India's only mid-cap proven high-voltage transformer maker (up to 765 kV, including HVDC repair) riding a genuine 7-8 year infrastructure supercycle — but at Rs 321 the market is pricing in 53.5% revenue CAGR when the business has demonstrated 20%; buy only below Rs 200, where the implied-growth premium becomes reasonable, and exit the moment industry EBITDA margins begin a sustained decline.
 
 ## What the business actually does (in plain terms)
 

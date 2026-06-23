@@ -3,47 +3,39 @@ note_type: dossier
 ticker: ATLANTAELE
 company: "Atlanta Electricals Ltd"
 sector: "Power transmission / power, auto & inverter-duty transformers (220kV→400/765kV)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 482
-iv_base: 642
-iv_high: 867
-intrinsic_value_estimate: 642
-buy_below: 385
-sell_target: 867
-current_price: 1881.0
+intrinsic_value_estimate: 642.0
+current_price: 1856.0
 margin_of_safety_pct: -65.4
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "MPS dilution overhang: "promoter 87.28% must fall to ≤75% (SEBI minimum public shareholding) within the stipulated window — a structural ~12% supply overhang into a thin float, at a rich price."
-- "SHORT TRACK RECORD: "listed only 29-Sep-2025 — <1 year of public reporting, FY26 is the first full year as a listed company. A single restated/normalised year would void the 29% 'demonstrated' CAGR the whole bull case leans on."
-- "Sector overcapacity: "Atlanta is ~4x-ing capacity (16,000→63,000 MVA) at the same time as every peer (T&R, Shilchar, Voltamp, etc.). Synchronised capex in a cyclical commodity-adjacent business is the textbook setup for margin collapse 2-3 years out."
-- "Transmission-capex super-cycle rolls over: "transformer demand is cyclical and the entire sector is racing to add capacity. If industry-wide order inflow slows or order/sales ratio compresses, a 72x P/E de-rates violently — the author's own exit rule is 'when industry margins start falling.'"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[scale-creates-self-reinforcing-moats]]"
+  - "[[defend-and-improve-your-moat]]"
+  - "[[moats-drive-long-term-business-value]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[prioritize-durable-competitive-advantage]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[intrinsic-value-discount-to-value]]"
+  - "[[insist-on-margin-of-safety]]"
+  - "[[demand-a-margin-of-safety-in-valuations]]"
+  - "[[margin-of-safety-is-essential]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[margin-of-safety-through-undervaluation]]"
+kill_criteria:
+  - "SHORT TRACK RECORD: listed only 29-Sep-2025 — <1 year of public reporting, FY26 is the first full year as a listed company. A single restated/normalised year would void the 29% 'demonstrated' CAGR the whole bull case leans on."
+  - "Transmission-capex super-cycle rolls over: transformer demand is cyclical and the entire sector is racing to add capacity. If industry-wide order inflow slows or order/sales ratio compresses, a 72x P/E de-rates violently — the author's own exit rule is 'when industry margins start falling.'"
+  - "Sector overcapacity: Atlanta is ~4x-ing capacity (16,000→63,000 MVA) at the same time as every peer (T&R, Shilchar, Voltamp, etc.). Synchronised capex in a cyclical commodity-adjacent business is the textbook setup for margin collapse 2-3 years out."
+  - "MPS dilution overhang: promoter 87.28% must fall to ≤75% (SEBI minimum public shareholding) within the stipulated window — a structural ~12% supply overhang into a thin float, at a rich price."
+  - "765kV/400kV prototype execution slips or PGCIL/utility approvals stall — the entire 'moving up the value chain' margin-expansion thesis is unproven at this voltage class."
+created: 2026-06-11
 ---
 
 # Atlanta Electricals Ltd (ATLANTAELE)
@@ -57,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Atlanta is a genuinely excellent business — a debt-free, 47% ROCE high-voltage transformer maker riding India's transmission-capex super-cycle and migrating up the value chain from 220kV into the high
-
+Atlanta is a genuinely excellent *business* — a debt-free, 47% ROCE high-voltage transformer maker riding India's transmission-capex super-cycle and migrating up the value chain from 220kV into the high-barrier 400/765kV segment — wrapped in a **terrible price**: at ~72x earnings and ~16.6x book the market is already paying for ~69% perpetual growth, roughly 2.4x what the business has demonstrated, so the wonderful operations come with a deeply negative margin of safety. The India-2026≈US-1970s lens earns it a serious look rather than a reflexive AVOID, but a sub-one-year listing history plus synchronised sector overcapacity caps the verdict at **WATCH**, not COMPOUND.
 
 ## What the business actually does (in plain terms)
 

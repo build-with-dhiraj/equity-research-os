@@ -3,43 +3,40 @@ note_type: dossier
 ticker: KIRLOSENG
 company: "Kirloskar Oil Engines Ltd"
 sector: "Capital goods — diesel/gas engines, gensets & fuel-agnostic energy solutions (with an Arka Fincap NBFC arm in consol)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: watchlist
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 740
-iv_base: 987
-iv_high: 1332
-intrinsic_value_estimate: 987
-buy_below: 740
-sell_target: 1332
-current_price: 1988.3
-margin_of_safety_pct: -101.4
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
+intrinsic_value_estimate: 987.0
+current_price: 1933.8
+margin_of_safety_pct: -95.9
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[capital-allocation-matters]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[invest-only-when-value-is-obvious]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[play-in-your-circle-of-competence]]"
+  - "[[reevaluate-holdings-as-facts-change]]"
+  - "[[be-alert-to-major-industry-changes]]"
+  - "[[avoid-businesses-with-inherent-conflicts-and-immorality]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+kill_criteria:
+  - "Arka Fincap NBFC arm growing from sideshow to the value driver — unrelated diversification that turns a clean engine compounder into a leveraged spread business; the consolidated all-negative OCF is the early tell, watch the Arka loan-book as a share of consol assets."
+  - "The publicly-stated '$2B by 2030' target chased via inorganic 'jiggery-pokery' that compromises post-2030 terminal value — Sajal's own low-probability-but-named risk."
+  - "Loss of standalone net-cash balance sheet — if the ~₹448-450 cr standalone cushion is consumed funding the NBFC or a value-destructive acquisition, the barbell/antifragility thesis breaks."
+  - "Structural margin/ROCE erosion in the core engine-genset franchise (ROCE falling durably below ~12-13%), signalling the installed-base/service moat is being competed away rather than a cyclical dip."
+created: 2026-06-16
 ---
 
 # Kirloskar Oil Engines Ltd (KIRLOSENG)
@@ -54,8 +51,7 @@ cites_principles:
 
 ## One-line thesis
 
-Kirloskar Oil Engines is a durable, owner-minded capital-goods franchise — a diesel/gas-engine and genset maker reinventing itself as a "fuel-agnostic energy solutions provider" — that the single sour
-
+Kirloskar Oil Engines is a durable, owner-minded capital-goods franchise — a diesel/gas-engine and genset maker reinventing itself as a "fuel-agnostic energy solutions provider" — that the single source (Sajal Kapoor / antifragilethinking) endorses as **antifragile on a standalone basis but explicitly NOT a clean lifelong hold**, because the consolidated entity carries an unrelated NBFC (Arka Fincap) he "struggles to endorse." The quality bar is met; the price (49× earnings, −2.9% off the 52-wk high) is not, and Munger's margin-of-safety and opportunity-cost filters both say WATCH, not buy.
 
 ## What the business actually does (in plain terms)
 

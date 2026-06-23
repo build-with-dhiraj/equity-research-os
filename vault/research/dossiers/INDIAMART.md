@@ -3,55 +3,50 @@ note_type: dossier
 ticker: INDIAMART
 company: "IndiaMART InterMESH Ltd"
 sector: "B2B online marketplace / classifieds (supplier-subscription platform)"
-brain_model: platform
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 4
-understanding: in
-forensic_verdict: CLEAN
 status: reviewed
+conviction_level: 4
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: pass
-iv_low: 2080
-iv_base: 2500
-iv_high: 3040
-intrinsic_value_estimate: 2500
 intrinsic_value_low: 2080
+intrinsic_value_estimate: 2500
 intrinsic_value_high: 3040
-buy_below: 2125
-sell_target: 3040
 current_price: 2084.1
 margin_of_safety_pct: 16.6
 required_mos_pct: 15
 clears_bar: true
-kill_criteria: 
-created: 2026-06-16
-- "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: "even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
+buy_below: 2125
 sell: 3040
+verdict: COMPOUND
+forensic_verdict: CLEAN
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[buybacks-only-when-significantly-undervalued]]"
-  - "[[avoid-low-or-declining-return-on-equity]]"
-  - "[[value-of-owner-aligned-capital-allocation]]"
-  - "[[systematic-capital-allocation]]"
-  - "[[beware-excessive-stock-compensation-dilution]]"
-  - "[[view-stocks-as-businesses]]"
-  - "[[industry-context-matters]]"
   - "[[invest-in-your-circle-of-competence]]"
+  - "[[stay-within-circle-of-competence]]"
+  - "[[circle-of-competence-in-technology]]"
+  - "[[industry-context-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[incentives-distort-decision-making]]"
+kill_criteria:
+  - "Sustained decline in paying suppliers (the core monetized unit) — collections/paying-supplier-adds going negative for several quarters, not one, signals the network effect is leaking."
+  - "Structural margin compression that does NOT reverse — FY26 already showed EBIT ₹713→₹651 Cr and PAT ₹551→₹475 Cr YoY; if the reinvestment/competition spend never converts back to operating leverage, the quality thesis breaks."
+  - "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
+  - "Capital-allocation drift — the large net-cash treasury redeployed into value-destructive M&A or minority stakes (Busy/other bets) that earn below cost of capital, rather than buybacks/dividends or core reinvestment."
+created: 2026-06-16
 ---
 
 # IndiaMART InterMESH (INDIAMART) — v2 dossier
-## One-line thesis
-
-Dated re-grill. Forensic verdict = CLEAN; grade unchanged: COMPOUND, conviction 4, buy-below ₹2,125, in buy-zone. The screen confirmed the prior grade rather than altering it.
-
 
 ## What the business is (circle gate: PASS)
 India's dominant **B2B online marketplace / classifieds platform**: it connects buyers (free) with

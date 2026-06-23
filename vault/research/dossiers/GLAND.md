@@ -3,43 +3,44 @@ note_type: dossier
 ticker: GLAND
 company: "Gland Pharma Ltd"
 sector: "Pharmaceuticals — sterile/complex injectables, B2B generic-injectables CDMO/CMO"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: weak
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1073
-iv_base: 1431
-iv_high: 1932
-intrinsic_value_estimate: 1431
-buy_below: 859
-sell_target: 1932
-current_price: 2186.6
+intrinsic_value_estimate: 1431.0
+current_price: 2213.0
 margin_of_safety_pct: -54.7
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[quality-over-price-in-investing]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[wait-for-opportunity]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "US generic-injectable price erosion accelerates faster than volume/new-ANDA launches can offset — the toll on the core franchise structurally de-rates (watch revenue/product and gross margin, not headline revenue)."
+  - "ROE/ROCE stays stuck at or below the ~9-11% cost-of-capital band for another 2-3 years — confirming the 'capex-heavy business that earns its keep but does not compound' read, which caps conviction at 2 permanently."
+  - "Fosun / Shanghai Pharma (Chinese parent) overhang converts into a US regulatory/geopolitical impairment (FDA scrutiny, customer flight, forced divestment) that breaks the B2B relationships the model rests on."
+  - "Customer/ANDA concentration shock — loss of a top partner or a major facility 483/warning letter, given the B2B model funnels through a handful of large relationships and US-filed dossiers."
+created: 2026-06-16
 ---
 
 # Gland Pharma Ltd (GLAND)
@@ -55,8 +56,7 @@ cites_principles:
 
 ## One-line thesis
 
-Gland Pharma is a competent, net-cash, capex-heavy generic-injectables manufacturer/CDMO whose returns on capital (ROE/ROCE ~9-11%) sit at, not above, the cost of capital — so even though it can grow
-
+Gland Pharma is a competent, net-cash, capex-heavy generic-injectables manufacturer/CDMO whose returns on capital (ROE/ROCE ~9-11%) sit *at*, not above, the cost of capital — so even though it can grow revenue at a healthy clip, it does not yet compound owner wealth like a wonderful business, and at ~23x earnings and within 8% of its all-time high it offers **no margin of safety and a sub-Nifty expected return**. The right action is to watch — which is precisely the patience the pitching writer signals with his "Waiting by the Tree" title.
 
 ## What the business actually does (in plain terms)
 

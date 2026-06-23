@@ -3,44 +3,34 @@ note_type: dossier
 ticker: AARTIDRUGS
 company: "Aarti Drugs Ltd"
 sector: "API / bulk-drug manufacturing (B2B active pharmaceutical ingredients + intermediates; small formulations & specialty chem)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-iv_low: 270
-iv_base: 360
-iv_high: 486
 intrinsic_value_estimate: 360
-buy_below: 216
-sell_target: 486
-current_price: 373.45
+current_price: 371.7
 margin_of_safety_pct: -3.2
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
-- "Margin reversion fails: "EBITDA margin does not climb from ~12% back toward 15-16% over 4-6 quarters even as Sayakha/Tarapur utilisation rises — the new-plant fixed-cost-absorption story is the WHOLE bet, and if margins stay at trough the IV collapses below the current price."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-enduring-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[demand-a-large-margin-of-safety]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
   - "[[demand-margin-of-safety-in-price]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[beware-inconsistency-avoidance]]"
+  - "[[actively-counter-biases]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "Margin reversion fails: EBITDA margin does not climb from ~12% back toward 15-16% over 4-6 quarters even as Sayakha/Tarapur utilisation rises — the new-plant fixed-cost-absorption story is the WHOLE bet, and if margins stay at trough the IV collapses below the current price."
+  - "Chinese API dumping intensifies structurally (not cyclically), permanently compressing realisations on the commodity-API book where ADL has no patent or formulation protection — the unhedgeable risk the writer himself names."
+  - "A USFDA import alert / warning letter at Tarapur (which has prior history) shuts a regulated-market revenue stream — a single facility event can impair a chunk of the export book."
+  - "ROCE stays stuck at ~11-12% (or falls) through the ramp — confirming this is a fair commodity business, not a wonderful high-return one, and removing any case for a re-rate."
+created: 2026-06-13
 ---
 
 # Aarti Drugs Ltd (AARTIDRUGS)
@@ -54,8 +44,7 @@ cites_principles:
 
 ## One-line thesis
 
-Aarti Drugs is a 4-decade, low-cost B2B API maker (world's largest in several anti-protozoal / anti-inflammatory molecules) whose reported profits convert to real cash — but it earns only ~12% ROCE on
-
+Aarti Drugs is a 4-decade, low-cost B2B API maker (world's largest in several anti-protozoal / anti-inflammatory molecules) whose reported profits convert to real cash — but it earns only ~12% ROCE on a commodity book exposed to unhedgeable Chinese dumping, and at Rs 372 the *entire* bull case rests on a margin reversion from a 12% trough back to 15-16% that management *guides* but has *not yet proven*. It is, in Buffett's framing, **a fair business at a fair price**, not a wonderful business with a margin of safety — which is the wrong side of the trade he prefers.
 
 ## What the business actually does (in plain terms)
 

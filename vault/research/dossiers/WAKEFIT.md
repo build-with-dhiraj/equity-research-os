@@ -3,43 +3,39 @@ note_type: dossier
 ticker: WAKEFIT
 company: "Wakefit Innovations Limited"
 sector: "Consumer / D2C home furnishings & mattresses (omnichannel)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watching
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 130.34
-margin_of_safety_pct: -71.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
+intrinsic_value_estimate: "~Rs 34 (base) / ~Rs 54 (bull) per EV/EBITDA 5-yr DCF on normalized 7.5% op margin; pipeline g6 FV Rs 0.5 (model clamped, Heroic 1.0/5)"
+current_price: 116.0
+margin_of_safety_pct: -71
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[circle-of-competence-admit-what-you-dont-know]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[scale-creates-self-reinforcing-moats]]"
+  - "[[invest-in-strong-brands-with-moats]]"
+  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[owner-earnings-are-key-metric]]"
+  - "[[owner-earnings-matter]]"
+  - "[[accept-missed-opportunities]]"
+kill_criteria:
+  - "Normalized operating margin fails to expand beyond 8-9% by FY29 — if 7.5% is the structural ceiling, the business cannot justify its current valuation multiple even on an optimistic revenue trajectory."
+  - "Offline channel expansion lifts DSO materially (>40 days) and working-capital drag turns FCF negative again — the D2C advantage that keeps capital light would be structurally impaired."
+  - "Incumbent offline players (Sheela Foam / Sleepwell / Kurlon) launch credible own-D2C or cut prices aggressively enough to compress Wakefit's online pricing power — a fragmented market can reprice fast."
+  - "Promoter holding (currently 37%) drops below 30% via further institutional sell-down — the founders' already-modest post-IPO stake is the clearest alignment signal available."
+  - "Revenue CAGR decelerates below 12% for two consecutive years — confirms the 15-20% growth assumption embedded even in a bear-case valuation was wrong."
+created: 2026-06-11
 ---
 
 # Wakefit Innovations Limited (WAKEFIT)
@@ -53,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Wakefit is India's best-executed D2C mattress brand and a genuine omnichannel business, but it operates in a structurally fragmented, non-winner-take-all market with a moderate (not wide) moat, thin n
-
+Wakefit is India's best-executed D2C mattress brand and a genuine omnichannel business, but it operates in a structurally fragmented, non-winner-take-all market with a moderate (not wide) moat, thin normalized margins (~7.5% operating EBITDA), and a current price ~2.7× EV/Sales that demands growth and margin expansion outcomes the business has not yet demonstrated at scale — making it a WATCH, not a buy, at current levels.
 
 ## What the business actually does (in plain terms)
 

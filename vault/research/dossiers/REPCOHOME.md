@@ -3,51 +3,42 @@ note_type: dossier
 ticker: REPCOHOME
 company: "Repco Home Finance Ltd"
 sector: "Housing Finance (affordable/self-employed segment, South India-anchored)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CAUTION
 status: draft
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: caution
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: partial
-iv_low: 555
-iv_base: 740
-iv_high: 925
-intrinsic_value_estimate: 740
 intrinsic_value_low: 555
-intrinsic_value_high: 925
-buy_below: 444
-sell_target: 925
-current_price: 393.05
-margin_of_safety_pct: 47.7
-required_mos_pct: 40
-clears_bar: true
-kill_criteria: 
-created: 2026-06-18
-- "CBI 2016 cheating case (MD, ED): "RESOLVED — FIR CLOSED Feb-2018 as 'Mistake of Fact' (court-accepted, concerned Repco Bank individuals not RHFL's books — exculpatory; see Re-grill 2026-06-18). This kill-criterion is NO LONGER ACTIVE. Only a NEW/reinstated case against CURRENT management would re-trigger an AVOID."
-- "GNPA reversal: "any sequential rise above 3.5% without a one-time cycle explanation signals the 'self-employed underwriting edge' is deteriorating."
-- "NIM collapse below 4.0%: "the entire value proposition rests on maintaining the yield premium for self-employed borrowers; if competition forces yields below that threshold, the business loses its pricing edge and ROE drops below cost of equity."
-- "Promoter (Repco Bank) overreach confirmed: "any removal of independent directors through blocking resolutions or evidence of directed lending at below-arm's-length terms would structurally impair governance — already flagged as CAUTION from 2022 Moneylife disclosures."
 intrinsic_value_base: 740
+intrinsic_value_high: 925
+current_price: 388
+margin_of_safety_pct: 47.7
+forensic_verdict: CAUTION
 cites_principles:
   - "[[skin-in-the-game-mortgage-lending]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[avoid-fads-and-bad-loans-in-banking]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[capital-allocation-matters]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[align-incentives-with-downside-risk]]"
+  - "[[culture-controls-risk]]"
   - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[seek-companies-with-strong-capital-return]]"
   - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[leverage-increases-risk-and-expected-returns]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[understand-statistics-behind-ratings]]"
+kill_criteria:
+  - "Promoter (Repco Bank) overreach confirmed: any removal of independent directors through blocking resolutions or evidence of directed lending at below-arm's-length terms would structurally impair governance — already flagged as CAUTION from 2022 Moneylife disclosures."
+  - "CBI 2016 cheating case (MD, ED): RESOLVED — FIR CLOSED Feb-2018 as 'Mistake of Fact' (court-accepted, concerned Repco Bank individuals not RHFL's books — exculpatory; see Re-grill 2026-06-18). This kill-criterion is NO LONGER ACTIVE. Only a NEW/reinstated case against CURRENT management would re-trigger an AVOID."
+  - "NIM collapse below 4.0%: the entire value proposition rests on maintaining the yield premium for self-employed borrowers; if competition forces yields below that threshold, the business loses its pricing edge and ROE drops below cost of equity."
+  - "Loan-book growth sustained below 12% pa for two consecutive years with no credible turnaround path — at sub-12% growth and ROE already at 12.7%, the justified P/B stays near 1.0× and the current sub-1× discount evaporates as a thesis without a re-rating catalyst."
+  - "GNPA reversal: any sequential rise above 3.5% without a one-time cycle explanation signals the 'self-employed underwriting edge' is deteriorating."
+  - "RBI/NHB enforcement action of material size (above the token Rs 70,000 fine of June 2026) — the June 2026 penalty was trivial; a meaningful action on credit-related practices would be a hard stop."
+created: 2026-06-18
 ---
 
 # Repco Home Finance Ltd (REPCOHOME)
@@ -61,8 +52,7 @@ cites_principles:
 
 ## One-line thesis
 
-Repco Home Finance is a niche affordable-housing lender with a genuine, if narrow, underwriting edge in the self-employed, informal-income segment — trading at a 37% discount to book value and ~48% be
-
+Repco Home Finance is a niche affordable-housing lender with a genuine, if narrow, underwriting edge in the self-employed, informal-income segment — trading at a 37% discount to book value and ~48% below conservative IV — but the thesis is gated by a structural government-cooperative-bank promoter overhang and below-Ke ROE that mean the moat must widen, not just hold, before this becomes a compounder rather than a value trap. The 2016 CBI cheating case against former management is now CLOSED/resolved-favourably — the FIR was closed Feb-2018 as "Mistake of Fact" (court-accepted, concerned Repco Bank individuals not RHFL's books — exculpatory; see the Re-grill 2026-06-18 section) — so the earlier "open/unresolved CBI" framing no longer holds; the residual governance question is the cooperative-bank promoter's character, not an open criminal case.
 
 ## What the business actually does (in plain terms)
 

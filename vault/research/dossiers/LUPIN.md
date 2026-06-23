@@ -3,46 +3,45 @@ note_type: dossier
 ticker: LUPIN
 company: "Lupin Ltd"
 sector: "Pharmaceuticals (US + India generics, specialty / inhalation, API)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1538
-iv_base: 2050
-iv_high: 2768
 intrinsic_value_estimate: 2050
-buy_below: 1538
-sell_target: 2768
-current_price: 2328.3
+current_price: 2273.0
 margin_of_safety_pct: -10.9
 required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 beats_index_hurdle: false
 pitched_by: antifragilethinking
-source_capture: extracted/research/source_captures/LUPIN.md
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "A USFDA warning letter / import alert on a major revenue-generating plant — for a US-generics exporter this is the dominant structural risk; one OAI/WL can wipe out a year of earnings and re-rate the multiple down."
+  - "The normalized (ex-one-off) earnings base proves to be materially below the FY25 ~Rs 3,300cr run-rate once US exclusivity windfalls (gRevlimid-type) roll off — i.e. FY26's Rs 5,333cr PAT was a peak, not a base."
+  - "ROCE relapses back toward the FY23 single-digit trough (7.0%) as US generic price erosion outruns new launches — confirming the moat is not durable and the 2023-2026 inflection was cyclical, not structural."
+  - "Management resumes value-destructive capital allocation (the 'past mistakes' the writer's own deep-dive opens with) — overpriced US M&A or chasing low-return generic capacity."
+source_capture: "extracted/research/source_captures/LUPIN.md"
+created: 2026-06-16
 ---
 
 # Lupin Ltd (LUPIN)
@@ -57,8 +56,7 @@ cites_principles:
 
 ## One-line thesis
 
-Lupin is a genuinely recovered quality pharma — a once-stumbling large-cap that fixed its balance sheet and tripled returns on capital — but it is a US-generics-exposed business whose moat is the hard
-
+Lupin is a genuinely *recovered* quality pharma — a once-stumbling large-cap that fixed its balance sheet and tripled returns on capital — but it is a US-generics-exposed business whose moat is the hardest kind to keep ([[moats-are-hard-to-maintain]]), and at ~Rs 2,273 the market is paying full price for a record FY26 that was partly inflated by one-off US exclusivity windfalls. Wonderful-business-at-a-fair-price ([[wonderful-businesses-at-fair-prices]]) requires the *fair price*; this is a fair-to-good business at a full price, so it is a **WATCH**, not a buy, until a fade or drawdown restores the margin of safety the writer's own deep-dive (Part 2: "future and margin of safety in current valuations") treats as the crux.
 
 ## What the business actually does (in plain terms)
 

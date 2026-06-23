@@ -3,44 +3,36 @@ note_type: dossier
 ticker: TARSONS
 company: "Tarsons Products Ltd"
 sector: "Plastic labware / life-sciences consumables (picks-and-shovels for pharma, biotech, diagnostics)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 166
-iv_base: 221
-iv_high: 413
 intrinsic_value_estimate: 221
-buy_below: 133
-sell_target: 413
-current_price: 261.75
+current_price: 205.35
 margin_of_safety_pct: 7.1
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[focus-on-sustained-high-return-on-capital]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[owner-earnings-focus]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[beware-inconsistency-avoidance]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "Debt rises (or stays flat) for two more quarters instead of trending DOWN — this is the writer's OWN explicit thesis-break trigger, and it is currently flashing (debt ₹111→269→339→393 Cr, still climbing into FY26; deleveraging has NOT begun)."
+  - "Gross-margin compression from the ~70% raw-material super-cycle proves structural, not transient — the Q4-FY26 concall confirms RM cost cannot be passed on directly, only gradually over quarters; if GM does not recover as RM normalises the margin-moat thesis is broken."
+  - "Cell-culture / bioprocess revenue (the TAM-doubling catalyst) slips beyond FY29-30 or arrives at lower margin than guided — the entire forward IV rests on this; the concall already pushed first meaningful revenue to FY28-29."
+  - "ROCE/ROIC fails to climb back above the cost of capital (~12-13%) within the utilisation ramp — if the ₹700 Cr asset base never earns an adequate return, the capex was value-destructive, not a J-curve."
+forensic_verdict: CLEAN
+created: 2026-06-13
 ---
 
 # Tarsons Products Ltd (TARSONS)
@@ -55,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Tarsons is a genuinely moated picks-and-shovels labware monopoly (sole listed Indian plastic-labware maker) trading at an optically terrifying ~76x PE that is, as the writer correctly argues, a mathem
-
+Tarsons is a genuinely moated picks-and-shovels labware monopoly (sole listed Indian plastic-labware maker) trading at an optically terrifying ~76x PE that is, as the writer correctly argues, a mathematical illusion created by a deliberate ₹700 Cr capex cycle — but the recovery is entirely forward-leveraged on a not-yet-shipping cell-culture pivot, debt is still *rising* (the writer's own thesis-break trigger), ROCE sits at ~4%, and the Q4-FY26 concall confirms single-digit PAT and gross-margin pain persisting through FY27. A wonderful-ish business, but not yet at a fair price — and even the bull (rtomar) explicitly wants another 30-50% drop.
 
 ## What the business actually does (in plain terms)
 

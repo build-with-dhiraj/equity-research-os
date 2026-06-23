@@ -1,6 +1,6 @@
 {
-  "company": "Aeroflex Industries Ltd",
-  "model": "commodity-cyclical",
+  "company": "Aeroflex Industries",
+  "model": "capital-goods",
   "step": "conviction",
   "filters": [
     "moat",
@@ -8,124 +8,56 @@
     "owner-earnings"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
-    "What makes the moat of a commodity / cyclical business durable — lowest-cost-producer position, balance-sheet strength through the cycle?",
-    "How should I judge the management of a commodity / cyclical business — capital discipline at the cycle top, cost control, honesty about the cycle?",
-    "What do returns on capital and owner earnings reveal about whether a commodity / cyclical business is a truly high-quality business?"
+    "What makes the moat of a capital-goods / industrial business durable — installed base, service economics, engineering reputation, switching costs?",
+    "How should I judge the management of a capital-goods / industrial business — capital allocation across the order cycle, return discipline on new capacity?",
+    "What do returns on capital and owner earnings reveal about whether a capital-goods / industrial business is a truly high-quality business?"
   ],
   "azure_calls": 0,
   "degraded": false,
   "principles": [
     {
-      "claim": "In commodity businesses, technological improvements often benefit customers rather than owners, so investing in such businesses rarely produces lasting value for shareholders.",
-      "path": "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
-      "slug": "technology-can-destroy-commodity-businesses",
-      "citation": "[[technology-can-destroy-commodity-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-lecture-elementary-worldly-wisdom-as-it-relates-to-investing-busi]]",
-      "applies_to_model": [
-        "commodity-cyclical"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.04973,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.",
-      "path": "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
-      "slug": "underappreciated-moats-in-commodity-businesses",
-      "citation": "[[underappreciated-moats-in-commodity-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[buffett-munger-banks-can-be-surprisingly-profitabl-KNjmQofYBa4]]",
-      "applies_to_model": [
-        "bank",
-        "commodity-cyclical"
-      ],
-      "applies_to_filter": [
-        "moat"
-      ],
-      "rrf_score": 0.04893,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "It is very hard and dangerous to make money in commoditized businesses, even if they were once highly advantaged.",
-      "path": "vault/mentors/charlie-munger/atomic/avoid-commoditized-businesses.md",
-      "slug": "avoid-commoditized-businesses",
-      "citation": "[[avoid-commoditized-businesses]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[timesaver-edit-2015-daily-journal-annual-meeting-full-charlie-munger-q-a-no-gaps]]",
-      "applies_to_model": [
-        "commodity-cyclical"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.04815,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "In commodity industries with persistent overcapacity, only companies with a wide and sustainable cost advantage can achieve superior profitability.",
-      "path": "vault/mentors/warren-buffett/atomic/moats-matter-in-commodity-industries.md",
-      "slug": "moats-matter-in-commodity-industries",
-      "citation": "[[moats-matter-in-commodity-industries]]",
+      "claim": "A business with a growing competitive advantage, such as railroads benefiting from rising fuel prices, will see its value and earnings power increase over time.",
+      "path": "vault/mentors/warren-buffett/atomic/competitive-advantages-increase-value-over-time.md",
+      "slug": "competitive-advantages-increase-value-over-time",
+      "citation": "[[competitive-advantages-increase-value-over-time]]",
       "mentor": "warren-buffett",
       "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1982]]",
+      "source_note": "[[2011-berkshire-hathaway-annual-meeting-full-version]]",
       "applies_to_model": [
-        "commodity-cyclical"
-      ],
-      "applies_to_filter": [
-        "moat",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.04788,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Being the low-cost producer is a powerful and enduring competitive advantage, especially when selling essential items.",
-      "path": "vault/mentors/charlie-munger/atomic/low-cost-producer-as-strong-moat.md",
-      "slug": "low-cost-producer-as-strong-moat",
-      "citation": "[[low-cost-producer-as-strong-moat]]",
-      "mentor": "charlie-munger",
-      "note_type": "atomic",
-      "source_note": "[[charlie-munger-why-elon-musk-is-an-idiot]]",
-      "applies_to_model": [
-        "consumer-brand",
-        "commodity-cyclical",
+        "capital-goods",
         "general"
       ],
       "applies_to_filter": [
         "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.05,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "In complex or capital-intensive businesses, the quality and durability of management become critical to long-term success.",
+      "path": "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+      "slug": "superior-management-matters-more-in-complex-businesses",
+      "citation": "[[superior-management-matters-more-in-complex-businesses]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[timesaver-edit-full-q-a-warren-buffett-charlie-munger-2016-berkshire-hathaway-an]]",
+      "applies_to_model": [
+        "capital-goods",
+        "utility-psu",
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
         "margin-of-safety"
       ],
-      "rrf_score": 0.04714,
+      "rrf_score": 0.04918,
       "retrieved_by": [
         0,
         1,
@@ -149,7 +81,7 @@
         "opportunity-cost",
         "margin-of-safety"
       ],
-      "rrf_score": 0.04569,
+      "rrf_score": 0.04788,
       "retrieved_by": [
         0,
         1,
@@ -157,49 +89,112 @@
       ]
     },
     {
-      "claim": "Be wary of asset bubbles fueled by easy lending, as they can lead to serious negative consequences.",
-      "path": "vault/mentors/warren-buffett/atomic/avoid-easy-lending-bubbles.md",
-      "slug": "avoid-easy-lending-bubbles",
-      "citation": "[[avoid-easy-lending-bubbles]]",
-      "mentor": "warren-buffett",
+      "claim": "Invest in businesses with durable competitive advantages, high margins, recurring revenue, and owner-minded management who act as if all their wealth is tied to the business.",
+      "path": "vault/mentors/charlie-munger/atomic/seek-moats-and-owner-minded-management.md",
+      "slug": "seek-moats-and-owner-minded-management",
+      "citation": "[[seek-moats-and-owner-minded-management]]",
+      "mentor": "charlie-munger",
       "note_type": "atomic",
-      "source_note": "[[berkshire-cnbc-meeting-2005]]",
+      "source_note": "[[charlie-munger-changed-my-life-8-lessons]]",
       "applies_to_model": [
-        "bank",
-        "commodity-cyclical",
-        "general"
+        "general",
+        "consumer-brand"
       ],
       "applies_to_filter": [
-        "margin-of-safety",
-        "opportunity-cost"
-      ],
-      "rrf_score": 0.04501,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "claim": "Superior investment results come from purchasing businesses with good underlying economics, run by honest and able people, at sensible prices.",
-      "path": "vault/mentors/warren-buffett/atomic/invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr.md",
-      "slug": "invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr",
-      "citation": "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[berkshire-letter-1994]]",
-      "applies_to_model": [
-        "general"
-      ],
-      "applies_to_filter": [
-        "circle",
         "moat",
         "owner-earnings",
         "management",
-        "margin-of-safety",
+        "circle",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.03016,
+      "retrieved_by": [
+        0,
+        2
+      ]
+    },
+    {
+      "claim": "Management quality should be assessed by how well they allocate capital and how fairly they treat shareholders.",
+      "path": "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+      "slug": "judge-management-by-capital-allocation-and-owner-treatment",
+      "citation": "[[judge-management-by-capital-allocation-and-owner-treatment]]",
+      "mentor": "charlie-munger",
+      "note_type": "atomic",
+      "source_note": "[[1994-berkshire-hathaway-annual-meeting-warren-buffett-charlie-munger-bill-ackman]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "management",
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02996,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Investors should analyze businesses as if they are owners, focusing on long-term earnings and prudent capital allocation.",
+      "path": "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
+      "slug": "owner-oriented-analysis",
+      "citation": "[[owner-oriented-analysis]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1980]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "management",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.02862,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Superior capital allocation—deploying retained earnings into high-return opportunities—is crucial for long-term shareholder value creation.",
+      "path": "vault/mentors/warren-buffett/atomic/capital-allocation-matters.md",
+      "slug": "capital-allocation-matters",
+      "citation": "[[capital-allocation-matters]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[berkshire-letter-1977]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "management",
         "opportunity-cost"
       ],
-      "rrf_score": 0.02985,
+      "rrf_score": 0.0284,
+      "retrieved_by": [
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Favor businesses that have durable competitive advantages and generate substantial, sustainable earnings.",
+      "path": "vault/mentors/warren-buffett/atomic/seek-businesses-with-wide-moats-and-strong-earnings.md",
+      "slug": "seek-businesses-with-wide-moats-and-strong-earnings",
+      "citation": "[[seek-businesses-with-wide-moats-and-strong-earnings]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[warren-buffett-apple-is-an-amazing-business-may-3-2018]]",
+      "applies_to_model": [
+        "general"
+      ],
+      "applies_to_filter": [
+        "moat",
+        "owner-earnings"
+      ],
+      "rrf_score": 0.02703,
       "retrieved_by": [
         0,
         2

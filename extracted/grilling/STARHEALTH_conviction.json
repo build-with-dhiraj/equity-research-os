@@ -1,5 +1,5 @@
 {
-  "company": "Star Health & Allied Insurance Company Ltd",
+  "company": "Star Health & Allied Insurance",
   "model": "insurance",
   "step": "conviction",
   "filters": [
@@ -8,7 +8,6 @@
     "owner-earnings"
   ],
   "entities": [],
-  "corpus": "binding",
   "route": "scoped",
   "questions": [
     "What makes the moat of an insurance business durable — float economics, underwriting discipline, pricing rationality?",
@@ -57,7 +56,7 @@
         "owner-earnings",
         "moat"
       ],
-      "rrf_score": 0.04674,
+      "rrf_score": 0.04744,
       "retrieved_by": [
         0,
         1,
@@ -79,7 +78,7 @@
         "owner-earnings",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04646,
+      "rrf_score": 0.04622,
       "retrieved_by": [
         0,
         1,
@@ -101,7 +100,7 @@
         "margin-of-safety",
         "management"
       ],
-      "rrf_score": 0.0459,
+      "rrf_score": 0.0461,
       "retrieved_by": [
         0,
         1,
@@ -124,7 +123,7 @@
         "owner-earnings",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04562,
+      "rrf_score": 0.04599,
       "retrieved_by": [
         0,
         1,
@@ -154,28 +153,6 @@
       ]
     },
     {
-      "claim": "Prioritize profitability and underwriting discipline over growth or premium volume in insurance and similar businesses.",
-      "path": "vault/mentors/warren-buffett/atomic/focus-on-underwriting-profit-not-growth.md",
-      "slug": "focus-on-underwriting-profit-not-growth",
-      "citation": "[[focus-on-underwriting-profit-not-growth]]",
-      "mentor": "warren-buffett",
-      "note_type": "atomic",
-      "source_note": "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
-      "applies_to_model": [
-        "insurance"
-      ],
-      "applies_to_filter": [
-        "owner-earnings",
-        "margin-of-safety"
-      ],
-      "rrf_score": 0.04509,
-      "retrieved_by": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
       "claim": "Effectively managing and investing insurance float can be a significant driver of long-term returns.",
       "path": "vault/mentors/warren-buffett/atomic/insurance-float-as-an-investment-advantage.md",
       "slug": "insurance-float-as-an-investment-advantage",
@@ -190,7 +167,29 @@
         "owner-earnings",
         "opportunity-cost"
       ],
-      "rrf_score": 0.04496,
+      "rrf_score": 0.04515,
+      "retrieved_by": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "claim": "Prioritize profitability and underwriting discipline over growth or premium volume in insurance and similar businesses.",
+      "path": "vault/mentors/warren-buffett/atomic/focus-on-underwriting-profit-not-growth.md",
+      "slug": "focus-on-underwriting-profit-not-growth",
+      "citation": "[[focus-on-underwriting-profit-not-growth]]",
+      "mentor": "warren-buffett",
+      "note_type": "atomic",
+      "source_note": "[[2012-berkshire-hathaway-annual-meeting-afternoon-session-warren-buffett-charlie]]",
+      "applies_to_model": [
+        "insurance"
+      ],
+      "applies_to_filter": [
+        "owner-earnings",
+        "margin-of-safety"
+      ],
+      "rrf_score": 0.04511,
       "retrieved_by": [
         0,
         1,

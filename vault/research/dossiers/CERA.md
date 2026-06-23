@@ -1,45 +1,38 @@
 ---
 note_type: dossier
 ticker: CERA
-company: "Cera Sanitaryware Ltd"
-sector: "Sanitaryware & bath fittings (asset-light, branded, outsourced manufacturing)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Cera Sanitaryware Ltd
+sector: Sanitaryware & bath fittings (asset-light, branded, outsourced manufacturing)
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 3750
-iv_base: 5000
-iv_high: 6750
 intrinsic_value_estimate: 5000
-buy_below: 3750
-sell_target: 6750
-current_price: 6373.5
+current_price: 5855
 margin_of_safety_pct: -14.5
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
+- '[[invest-in-strong-brands-with-moats]]'
+- '[[seek-businesses-with-sticky-products-and-wide-moats]]'
+- '[[focus-on-durable-competitive-advantage]]'
+- '[[seek-businesses-with-durable-competitive-advantages]]'
+- '[[prefer-businesses-resistant-to-change-and-competition]]'
+- '[[seek-businesses-with-wide-moats-and-strong-earnings]]'
+- '[[owner-oriented-analysis]]'
+- '[[capital-allocation-matters]]'
+- '[[seek-businesses-with-sticky-products-and-customer-loyalty]]'
+- '[[operate-with-integrity-and-long-term-orientation]]'
+- '[[real-return-must-exceed-inflation-and-tax]]'
+kill_criteria:
+- EBITDA margins structurally compress below 13% for more than two consecutive years — would signal the brand moat cannot pass through input costs and competition is winning on price.
+- Hindware or a deep-pocketed MNC (ROCA, Grohe, Lixil) wins material sanitaryware market share in Cera's heartland (Gujarat, Rajasthan, MP) — geographic dominance is the defensible part of the moat.
+- Management pivots to value-destruction M&A outside the core bath franchise (tiles, wellness at scale beyond asset-light outsourcing) that bloats the balance sheet or dilutes ROCE materially.
+- Promoter pledges shares or engages in related-party transactions at the expense of minority shareholders — currently clean (zero pledge, 54% stake) but bears monitoring.
+- Revenue growth falls below 8% for three consecutive years without a clear temporary cause — would indicate the real estate / premiumisation tailwind is structurally stalling.
+created: 2026-06-12
 ---
 
 # Cera Sanitaryware Ltd (CERA)
@@ -54,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Cera is India's #2 sanitaryware brand with a lean asset-light model, clean FCF, and a founder-owner; the moat is real but narrower and more replicable than it looks — at ₹5,855 the stock prices in 15%
-
+Cera is India's #2 sanitaryware brand with a lean asset-light model, clean FCF, and a founder-owner; the moat is real but narrower and more replicable than it looks — at ₹5,855 the stock prices in 15%+ growth without an adequate margin of safety.
 
 ## What the business actually does (in plain terms)
 

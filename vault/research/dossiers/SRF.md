@@ -3,51 +3,35 @@ note_type: dossier
 ticker: SRF
 company: "SRF Ltd"
 sector: "Specialty & fluorochemicals + packaging films + technical textiles (diversified chemicals, cyclical)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
 status: candidate
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1819
-iv_base: 2425
-iv_high: 2890
 intrinsic_value_estimate: 2425
-buy_below: 1819
-sell_target: 2890
-current_price: 2702.0
+current_price: 2744.0
 margin_of_safety_pct: -13.2
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Capital indiscipline: "redeploying record cycle-top cash into low-return commodity capacity (packaging films / BOPP) rather than specialty — the BOPP Indore deferral was the right call; reversing it would be a red flag."
 cites_principles:
   - "[[technology-can-destroy-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[industry-context-matters]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[industry-context-matters]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+kill_criteria:
+  - "Specialty/fluorochemicals EBITDA margin (currently >25%) compresses structurally as China rebuilds capacity and the China+1 tailwind fades — the specialty leg is the ONLY thing lifting SRF above a commodity rerating."
+  - "HFO refrigerant ramp disappoints or HFC pricing rolls over — the fluorochemicals franchise is the durable-moat core; if its returns normalize toward commodity, the whole thesis is a cyclical mirage."
+  - "Capital indiscipline: redeploying record cycle-top cash into low-return commodity capacity (packaging films / BOPP) rather than specialty — the BOPP Indore deferral was the right call; reversing it would be a red flag."
+  - "ROCE fails to sustain back above the ~15-18% mid-cycle band and settles near the ~12% cost-of-capital line, confirming the business is more commodity than specialty."
+created: 2026-06-16
 ---
 
 # SRF Ltd — Dossier (v2 machinery)
-## One-line thesis
-
-SRF Ltd — v2 head-window grade: AVOID, conviction 3/5, MoS -13.2%.
-
 
 ## One-line
 A genuinely good diversified chemicals company with a *real* specialty/fluorochemicals moat bolted onto two structurally commodity legs (packaging films, technical textiles) — but trading at a recovery-priced ~44x trailing earnings, which leaves no margin of safety and cannot clear the Nifty IRR hurdle from here.

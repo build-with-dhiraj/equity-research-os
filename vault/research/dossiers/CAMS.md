@@ -3,45 +3,44 @@ note_type: dossier
 ticker: CAMS
 company: "Computer Age Management Services Ltd"
 sector: "Capital-markets infrastructure / mutual-fund registrar & transfer agent (RTA)"
-brain_model: platform
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 273
-iv_base: 363
-iv_high: 491
-intrinsic_value_estimate: 363
-buy_below: 273
-sell_target: 491
-current_price: 821.2
+intrinsic_value_estimate: 363.36
+current_price: 761.0
 margin_of_safety_pct: -52.3
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "Regulatory disintermediation: "SEBI/AMFI mandating an interoperable, AMC-agnostic or exchange-owned investor-record utility (MF Central taken further, or a UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
-- "SEBI/regulatory RTA fee compression: "TER unbundling (BER framework, effective Apr-2026) flowing through to RTA per-bps yields faster than AUM growth can offset — structural, not cyclical, fee deflation."
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[seek-enduring-moats]]"
+  - "[[focus-on-durable-moats]]"
+  - "[[seek-businesses-with-wide-moats]]"
+  - "[[scale-creates-self-reinforcing-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[sell-when-competitive-advantage-erodes]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-earnings-matter-more-than-reported-earnings]]"
   - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[whole-worldview-rational-lifelong-wealth-building-r3]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[quality-vs-price]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[focus-on-intrinsic-value-and-margin-of-safety]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[opportunity-cost-as-investment-filter]]"
+  - "[[circle-of-competence-and-simplicity]]"
+  - "[[respect-the-boundaries-of-your-competence]]"
+  - "[[beware-of-believing-your-own-projections]]"
+  - "[[do-not-outsource-your-investment-judgment]]"
+kill_criteria:
+  - "SEBI/regulatory RTA fee compression: TER unbundling (BER framework, effective Apr-2026) flowing through to RTA per-bps yields faster than AUM growth can offset — structural, not cyclical, fee deflation."
+  - "Sustained MF AUM market-share loss to KFin (CAMS 68% → trending toward parity), or KFin winning the next wave of large AMC mandates / NFOs, breaking the duopoly's pricing discipline into a price war."
+  - "Regulatory disintermediation: SEBI/AMFI mandating an interoperable, AMC-agnostic or exchange-owned investor-record utility (MF Central taken further, or a UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
+  - "Non-MF diversification (CAMSPay / CAMSRep / KRA / AA) consumes capital at low returns for years without scaling to real profit — destroying the 'spawner' optionality the price is partly paying for."
+created: 2026-06-11
 ---
 
 # Computer Age Management Services Ltd (CAMS)
@@ -55,8 +54,7 @@ cites_principles:
 
 ## One-line thesis
 
-CAMS is the dominant toll-booth on India's mutual-fund transaction flow — a 68%-AUM-share, ~49%-ROCE, debt-free regulated duopoly with a real switching-cost-plus-scale moat — but at Rs 761 the market
-
+CAMS is the dominant toll-booth on India's mutual-fund transaction flow — a 68%-AUM-share, ~49%-ROCE, debt-free regulated duopoly with a real switching-cost-plus-scale moat — but at Rs 761 the market is asking it to compound owner-earnings at ~37% for five years against a demonstrated ~16%, so the business clears every quality filter and decisively *fails* the margin-of-safety filter; it is a watchlist compounder to own on a drawdown, not a buy at this price.
 
 ## What the business actually does (in plain terms)
 

@@ -3,47 +3,40 @@ note_type: dossier
 ticker: SHARDA
 company: "Sharda Cropchem Limited"
 sector: "Agrochemicals (generic, asset-light, registration-led global distribution)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: researching
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: partial
-iv_low: 758
-iv_base: 1010
-iv_high: 1364
-intrinsic_value_estimate: 1010
-buy_below: 606
-sell_target: 1364
+intrinsic_value_estimate: 1010.0
 current_price: 893.0
 margin_of_safety_pct: 11.6
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "China sourcing shock: "a tariff, export ban, or 25%+ sustained rise in Chinese technical prices that Sharda cannot pass through, given ~95% single-country dependence with no domestic alternative."
-- "Governance/related-party leakage: "promoter-group related-party transactions, encumbrance, or capital misallocation that breaks the currently-clean (0% pledge, 74.82% promoter) signal."
-- "Registration moat commoditises: "a year where the active-registration count grows but per-registration revenue/profit keeps falling because too many generic players hold the same dossiers — the paperwork stops earning a premium."
-- "Working-capital blow-up: "debtor + inventory days re-inflate back toward 160-180+ and operating cash flow decouples from PAT for two+ years, i.e. reported profit stops converting to owner cash."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[circle-of-competence]]"
+  - "[[avoid-complexity-and-invest-only-in-understandable-assets]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[invert-to-identify-risks]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[avoid-businesses-requiring-constant-reinvestment]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[account-for-political-risk-in-foreign-investments]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[accept-inherent-business-volatility]]"
+  - "[[prefer-businesses-resistant-to-change-and-competition]]"
+kill_criteria:
+  - "A multi-year agrochemical down-cycle (not one weak quarter) where gross margin breaks below ~30% and stays there — confirms the FY26 'reset' was a cyclical bounce, not a structural step-up."
+  - "Registration moat commoditises: a year where the active-registration count grows but per-registration revenue/profit keeps falling because too many generic players hold the same dossiers — the paperwork stops earning a premium."
+  - "Working-capital blow-up: debtor + inventory days re-inflate back toward 160-180+ and operating cash flow decouples from PAT for two+ years, i.e. reported profit stops converting to owner cash."
+  - "China sourcing shock: a tariff, export ban, or 25%+ sustained rise in Chinese technical prices that Sharda cannot pass through, given ~95% single-country dependence with no domestic alternative."
+  - "Governance/related-party leakage: promoter-group related-party transactions, encumbrance, or capital misallocation that breaks the currently-clean (0% pledge, 74.82% promoter) signal."
+created: 2026-06-11
 ---
 
 # Sharda Cropchem Limited (SHARDA)
@@ -57,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Sharda is a genuinely asset-light, debt-free global generic-agrochemical distributor whose registration dossiers are a narrow regulatory moat layered on top of an undeniably commodity-cyclical, ~95%-C
-
+Sharda is a genuinely asset-light, debt-free global generic-agrochemical distributor whose registration dossiers are a *narrow* regulatory moat layered on top of an undeniably commodity-cyclical, ~95%-China-sourced product — so the honest question is not "is it cheap?" (at 11.8x it clearly is) but "is the cheap multiple compensation for a real moat trading off a trough, or the market correctly pricing a price-taker whose record FY26 is a cyclical peak dressed as a structural reset?" — and the truthful answer today is *we don't yet know*, which is why this is a study name, not a buy.
 
 ## What the business actually does (in plain terms)
 

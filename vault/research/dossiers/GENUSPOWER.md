@@ -3,43 +3,31 @@ note_type: dossier
 ticker: GENUSPOWER
 company: "Genus Power Infrastructures Ltd"
 sector: "Smart electricity meters (AMISP / EPC / metering infrastructure)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 285
-iv_base: 380
-iv_high: 513
 intrinsic_value_estimate: 380
-buy_below: 228
-sell_target: 513
-current_price: 326.45
+current_price: 310
 margin_of_safety_pct: -19.4
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[prefer-businesses-resistant-to-change-and-competition]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[owner-earnings-focus]]"
+  - "[[averse-to-change-in-businesses]]"
+  - "[[customer-love-as-moat]]"
+kill_criteria:
+  - "Government delays/cancels RDSS Phase 2 or slashes the ₹25,173 Cr order book — entire thesis collapses since there is no private demand to fall back on."
+  - "Promoter pledge (currently ~69% of promoter shares) triggers forced selling on any meaningful price decline — governance fragility becomes existential."
+  - "FCF does not turn positive by end of FY28 — managements own promise; continued negative FCF past FY28 would invalidate the entire working-capital-will-normalise thesis."
+  - "EBITDA margins fall below 15% on sustained basis — structural margin compression from competition (HPL, Secure, Itron) or discom bargaining power."
+  - "Technology standard shift (e.g. government mandates a new communication protocol incompatible with current hardware) that strands the installed base and resets the order queue."
+created: 2026-06-12
 ---
 
 # Genus Power Infrastructures Ltd (GENUSPOWER)
@@ -53,8 +41,7 @@ cites_principles:
 
 ## One-line thesis
 
-Genus Power is a well-positioned execution machine in India's mandated smart-meter rollout, but it is NOT a franchise business — it is a government-dependent EPC/AMISP with chronically negative FCF, a
-
+Genus Power is a well-positioned execution machine in India's mandated smart-meter rollout, but it is NOT a franchise business — it is a government-dependent EPC/AMISP with chronically negative FCF, a dangerously high promoter pledge, a five-year ROCE average below the cost of capital, and no pricing power against the sovereign monopsony customer. The opportunity is real; the quality of the underlying business does not yet justify paying today's price.
 
 ## What the business actually does (in plain terms)
 

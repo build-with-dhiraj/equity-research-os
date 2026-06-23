@@ -3,43 +3,27 @@ note_type: dossier
 ticker: SONACOMS
 company: "Sona BLW Precision Forgings Ltd (Sona Comstar)"
 sector: "Auto components — EV driveline / differential gears, forgings, motors (capital-goods)"
-brain_model: platform
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 305
-iv_base: 407
-iv_high: 549
-intrinsic_value_estimate: 407
-buy_below: 244
-sell_target: 549
-current_price: 609.1
+intrinsic_value_estimate: 407.0
+current_price: 596.35
 margin_of_safety_pct: -46.5
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+kill_criteria:
+  - "Customer / EV-OEM concentration shock — a top-customer programme loss or an EV-adoption air-pocket at a key OEM that the order book cannot backfill; the moat is a designed-in supplier position, and designed-in positions break when the platform breaks."
+  - "ROCE stays structurally sub-15% — the FY24→FY25 equity doubling already diluted returns to ~14%; if the capex now being deployed does not earn back to mid-/high-teens ROCE, this is a fair business, not a wonderful one, and the 58x multiple is unsupportable."
+  - "FCF does not inflect — FY26 FCF fell to ~Rs 167cr as capex ran ahead of operating cash; if the 'cash-flow flywheel' never converts the RFQ pipeline into rising free cash, the thesis is broken on its own terms."
+  - "RFQ pipeline converts at LOW incremental margins/returns — winning 3x the order book at thin economics is volume, not value; watch incremental ROCE on the new business, not headline order wins."
+created: 2026-06-16
 ---
 
 # Sona BLW Precision Forgings Ltd (Sona Comstar) (SONACOMS)
@@ -54,8 +38,7 @@ cites_principles:
 
 ## One-line thesis
 
-Sona Comstar is a well-run, designed-in supplier of differential gears and EV-driveline components riding a real structural tailwind (record RFQ order book, ~3x YoY by management's own account) — but
-
+Sona Comstar is a well-run, designed-in supplier of differential gears and EV-driveline components riding a real structural tailwind (record RFQ order book, ~3x YoY by management's own account) — but at ~58x trailing earnings the market has already priced the flywheel in full, while FY26 free cash flow *fell* and returns on capital have been *diluted* by a large equity raise, so the price offers no margin of safety and a conservative long-term IRR that does not beat the index.
 
 ## What the business actually does (in plain terms)
 

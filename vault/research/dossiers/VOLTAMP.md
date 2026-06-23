@@ -1,45 +1,38 @@
 ---
 note_type: dossier
 ticker: VOLTAMP
-company: "Voltamp Transformers Ltd"
-sector: "Power & distribution transformers (capital goods / industrial)"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Voltamp Transformers Ltd
+sector: Power & distribution transformers (capital goods / industrial)
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 5888
-iv_base: 7850
-iv_high: 10598
 intrinsic_value_estimate: 7850
-buy_below: 5888
-sell_target: 10598
-current_price: 10175.0
+current_price: 9532
 margin_of_safety_pct: -17.7
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+- '[[advantages-of-scale-and-moats]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[focus-on-durable-competitive-advantage]]'
+- '[[moats-drive-long-term-business-value]]'
+- '[[defend-and-improve-your-moat]]'
+- '[[seek-enduring-moats]]'
+- '[[seek-durable-moats-and-quality-management]]'
+- '[[focus-on-durable-moats]]'
+- '[[moats-are-key-to-long-term-success]]'
+- '[[moats-and-predictability]]'
+- '[[focus-on-moats-and-hold-long-term]]'
+kill_criteria:
+- Sustained ROCE collapse below 15% for two or more years — signals the moat thesis is broken, not a cycle.
+- Promoter holding falls below 20% — alignment has deteriorated to a point where the family skin-in-the-game argument no longer holds.
+- New EHV greenfield plant fails to win orders at acceptable margins — means the expansion into the higher-MVA segment (competing vs BHEL/CG Power) is a capital-destroying misadventure.
+- Margin reversion to the 10-12% EBITDA range for 2+ years due to industry over-capacity — historical cycle (pre-FY20) showed this is possible; if it returns, the business is fairly valued at much lower multiples.
+- A major governance event (related-party transactions, unexplained promoter pledging, audit qualifications) — the entire investment case rests on the Patel family's integrity; breach ends it.
+created: 2026-06-12
 ---
 
 # Voltamp Transformers Ltd (VOLTAMP)
@@ -54,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Voltamp is India's most disciplined private-sector transformer manufacturer — 24 years debt-free, ~40% share in organized dry-type transformers, and a compounding PAT track record — but the moat is mo
-
+Voltamp is India's most disciplined private-sector transformer manufacturer — 24 years debt-free, ~40% share in organized dry-type transformers, and a compounding PAT track record — but the moat is more "preferred vendor with switching inertia" than a true intangible-asset franchise, ROCE is decent rather than exceptional, promoter alignment has been quietly diluting, and at Rs 9,532 the price is ahead of conservative intrinsic value. Watch for a meaningful correction.
 
 ## What the business actually does (in plain terms)
 

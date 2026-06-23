@@ -3,43 +3,40 @@ note_type: dossier
 ticker: AETHER
 company: "Aether Industries Limited"
 sector: "Specialty chemicals / CDMO (fine & advanced intermediates)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 533
-iv_base: 711
-iv_high: 960
-intrinsic_value_estimate: 711
-buy_below: 427
-sell_target: 960
-current_price: 1147.6
+intrinsic_value_estimate: 711.0
+current_price: 1142.9
 margin_of_safety_pct: -60.7
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
   - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
+  - "[[seek-enduring-moats]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[measure-investments-against-alternatives]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "Capex never matures into high-ROCE revenue — if ROCE stays sub-cost-of-capital (~10-11%) for another 2-3 years while FCF stays negative, the entire 'growth runway' thesis is falsified and the ~40-69x multiple has nothing to grow into."
+  - "Forward earnings growth disappoints the multiple — at ~40x forward, a single year of growth deceleration (China price war, CDMO destocking, customer loss) triggers severe multiple compression with no valuation floor."
+  - "Debt-funded capex outruns cash generation — D/E has already gone 0.2% → ~19%; if leverage keeps climbing to fund a build that doesn't generate FCF, the equity story becomes a balance-sheet-risk story."
+  - "Owner earnings stay negative — a fifth straight year of FCF burn would confirm this is a capital-consuming, not capital-compounding, business and remove it from the buy-for-life universe entirely."
+created: 2026-06-13
 ---
 
 # Aether Industries Limited (AETHER)
@@ -54,8 +51,7 @@ cites_principles:
 
 ## One-line thesis
 
-Aether is a fast-growing Indian specialty-chemicals / CDMO business in the middle of a heavy "build now, harvest later" capex phase — the bull case (the pitching writer's "growth runway / cost of conv
-
+Aether is a fast-growing Indian specialty-chemicals / CDMO business in the middle of a heavy "build now, harvest later" capex phase — the bull case (the pitching writer's "growth runway / cost of conviction") is that today's depressed returns and negative free cash flow are the price of admission for a long, high-return reinvestment runway. The vault CIO and the numbers push back hard: four straight years of negative owner earnings, ROE/ROCE below the cost of capital *today*, and a ~69x trailing / ~40x forward multiple that prices in a successful future as if it were already certain — leaving no margin of safety and a base-case IRR below the index hurdle. This is a faith-on-execution capex story, not yet a demonstrated high-quality compounder.
 
 ## What the business actually does (in plain terms)
 

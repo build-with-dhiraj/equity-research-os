@@ -1,47 +1,18 @@
 ---
 ticker: HERITGFOOD
-company: "Heritage Foods Ltd"
+company: Heritage Foods Ltd
 nse_symbol: HERITGFOOD
-sector: "Dairy / FMCG (perishables)"
-brain_model: consumer-brand
-model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 331.0
-margin_of_safety_pct: -99.0
-required_mos_pct: 40
-clears_bar: false
-conviction: 2
-data_quality: SOURCED
 exchange: NSE
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+model: consumer-brand
+sector: Dairy / FMCG (perishables)
+verdict: WATCH
+conviction: 2
+graded: 2026-06-16
+data_quality: SOURCED
+tags: [dossier, consumer-brand, dairy, watch]
 ---
 
 # Heritage Foods Ltd (HERITGFOOD)
-## One-line thesis
-
-Heritage Foods Ltd — v2 head-window grade: WATCH, conviction 2/5, MoS -9999.0%.
-
 
 ## Business — what it is
 South-India-anchored **dairy** company (founded by the Naidu/Chandrababu Naidu family, Andhra/Telangana

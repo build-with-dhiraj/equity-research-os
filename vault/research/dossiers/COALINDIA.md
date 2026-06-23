@@ -3,33 +3,17 @@ note_type: dossier
 ticker: COALINDIA
 company: "Coal India Ltd"
 sector: "Coal mining (commodity-cyclical, state-owned)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CAUTION
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: fail
 filter_5_margin_of_safety: watch
 filter_6_opportunity_cost: fail
-iv_low: 292
-iv_base: 390
-iv_high: 526
-intrinsic_value_estimate: 390
-buy_below: 234
-sell_target: 526
-current_price: 451.45
+intrinsic_value_estimate: 390.0
+current_price: 455.0
 margin_of_safety_pct: -16.5
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 cites_principles:
   - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
@@ -37,10 +21,17 @@ cites_principles:
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
   - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
   - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+kill_criteria:
+  - "India's thermal power additions slow structurally below the government's own plan — Coal India's volume-growth story collapses if power-sector offtake plateaus."
+  - "E-auction premium falls to zero (parity with FSA) — the entire margin-above-cost buffer disappears; blended realization locks to the regulated notified price, permanently capping ROE."
+  - "Government mandates an FSA price cut or freezes notified prices during a period of cost inflation — a negative spread between notified price and cost-of-production is not impossible for a Maharatna."
+  - "Private-sector coal allotments (captive mines) expand aggressively into the merchant segment, eroding Coal India's e-auction volumes — the structural volume-moat is the one thing that cannot be price-competed away."
+  - "Renewables achieve 24x7 despatchable parity (storage + solar at grid cost) and thermal backing demand falls structurally — the business terminal value approaches zero on this path."
+created: 2026-06-18
+forensic_verdict: CAUTION
 ---
 
 # Coal India Ltd (COALINDIA)
@@ -55,8 +46,7 @@ cites_principles:
 
 ## One-line thesis
 
-Coal India is the world's largest coal miner, supplying >80% of India's commercial coal and holding a de-facto volume monopoly in an economy that still depends on coal for ~75% of electricity — but th
-
+Coal India is the world's largest coal miner, supplying >80% of India's commercial coal and holding a de-facto volume monopoly in an economy that still depends on coal for ~75% of electricity — but the moat is a government licence, not a brand or cost-structure, the "owner" is a politician with short incentive horizons, and the commodity sets the price ceiling, not the company. On the Buffett/Munger frame this is a "too-hard" or "accept-low-returns" business, not a forever hold.
 
 ## What the business actually does (in plain terms)
 

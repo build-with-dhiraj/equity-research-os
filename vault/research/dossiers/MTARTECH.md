@@ -1,45 +1,40 @@
 ---
 note_type: dossier
 ticker: MTARTECH
-company: "MTAR Technologies Ltd"
-sector: "Precision engineering — civil nuclear, fuel cells, aerospace/defence, space"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
+company: MTAR Technologies Ltd
+sector: Precision engineering — civil nuclear, fuel cells, aerospace/defence, space
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 8442.5
-margin_of_safety_pct: -90.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
+intrinsic_value_estimate: ~260–950 (bear–bull owner-earnings DCF); probability-weighted IV ~600; base-case DCF 627
+current_price: 6306
+margin_of_safety_pct: -90
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+- '[[recognize-the-limits-of-moats]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[defend-and-improve-your-moat]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[advantages-of-scale-and-moats]]'
+- '[[moats-drive-long-term-business-value]]'
+- '[[owner-earnings-focus]]'
+- '[[stability-required-for-intrinsic-value-estimation]]'
+- '[[retained-earnings-drive-compounding-and-value]]'
+- '[[focus-on-intrinsic-value-not-accounting-numbers]]'
+- '[[circle-of-competence-stay-inside]]'
+- '[[buy-patiently-at-prices-below-intrinsic-value]]'
+- '[[long-term-compounding]]'
+kill_criteria:
+- Bloom Energy — MTAR's single largest revenue driver — loses market share to PEM electrolysers, cuts India orders, or experiences its own financial distress. The fuel-cell vertical is MTAR's largest order-book segment (55.5%) and is effectively a bilateral concentration risk.
+- Nuclear order pipeline from Kaiga 5&6 and reactor refurbishments is delayed beyond FY28, keeping the revenue trough extended and the balance sheet under further strain from inventory/WIP accumulation.
+- 3Y PAT CAGR stays negative or single-digit as the cycle turns; FCF never materialises because the 'lumpy capex + high WC' model continues consuming operating cash — confirming the working-capital trap rather than resolving it.
+- Promoter holding falls below ~25% or promoters resume pledge creation, reversing the current (positive) pledge-release trend.
+- A credible competitor (e.g. Godrej Aerospace, BEL, L&T heavy engineering) wins NPCIL nuclear supply qualification for the same precision assemblies, removing MTAR's quasi-monopoly on specific nuclear reactor components.
+created: 2026-06-11
 ---
 
 # MTAR Technologies Ltd (MTARTECH)
@@ -53,8 +48,7 @@ cites_principles:
 
 ## One-line thesis
 
-MTAR is India's most credentialed precision-engineering house for nuclear reactors, ISRO launch vehicles, and fuel-cell hot boxes — a niche-moat contractor with a structurally growing order book — but
-
+MTAR is India's most credentialed precision-engineering house for nuclear reactors, ISRO launch vehicles, and fuel-cell hot boxes — a niche-moat contractor with a structurally growing order book — but the current P/E of ~206 requires the FCF inflection to arrive imminently, and five years of lumpy working-capital consumption and negative 3Y PAT CAGR provide no evidence it has.
 
 ## What the business actually does (in plain terms)
 

@@ -1,45 +1,46 @@
 ---
 note_type: dossier
 ticker: IKS
-company: "Inventurus Knowledge Solutions Ltd (IKS Health)"
-sector: "US healthcare revenue-cycle-management (RCM) / physician care-enablement BPO + health-IT"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
+company: Inventurus Knowledge Solutions Ltd (IKS Health)
+sector: US healthcare revenue-cycle-management (RCM) / physician care-enablement BPO + health-IT
 status: owned
+conviction_level: 3
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 939
-iv_base: 1251
-iv_high: 1690
-intrinsic_value_estimate: 1251
-buy_below: 939
-sell_target: 1690
-current_price: 1678.4
+intrinsic_value_estimate: 1251.99
+current_price: 1659.0
 margin_of_safety_pct: -24.5
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+- '[[seek-enduring-moats]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[recognize-the-limits-of-moats]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[widen-moats-for-durable-advantage]]'
+- '[[owner-earnings-vs-accounting-earnings]]'
+- '[[owner-earnings-matter-more-than-reported-earnings]]'
+- '[[owner-earnings-focus]]'
+- '[[judge-management-by-capital-allocation-and-owner-treatment]]'
+- '[[capital-allocation-matters]]'
+- '[[keep-promises-to-acquired-owners]]'
+- '[[use-inversion-to-avoid-adverse-outcomes]]'
+- '[[beware-of-believing-your-own-projections]]'
+- '[[do-not-outsource-your-investment-judgment]]'
+- '[[culture-and-management-matter-most]]'
+- '[[sell-when-competitive-advantage-erodes]]'
+- '[[discipline-over-growth]]'
+- '[[demand-a-margin-of-safety]]'
+- '[[focus-on-intrinsic-value-and-margin-of-safety]]'
+- '[[opportunity-cost-as-investment-filter]]'
+kill_criteria:
+- A TruBridge goodwill/intangibles writedown (goodwill $172.6m + intangibles $64.5m vs equity only $178.0m) — the deal's accounting cushion is paper-thin; an impairment confirms the adverse-audit-opinion risk was real.
+- Agentic AI disintermediating RCM — 'no-touch coding' and a McKinsey-cited 30–60% cut in cost-to-collect would compress the human-in-the-loop labour-arbitrage that IKS's margins partly rest on, turning AI from the claimed tailwind into a structural headwind.
+- Material US client concentration loss — large-logo single-client churn in a USD-denominated, US-payer-concentrated book; near-zero churn is a thesis pillar, so one big-logo defection breaks it.
+- Post-acquisition leverage stress — ~3x EBITDA debt (up to ~$670m / ~Rs 5,600cr term loan at SOFR+275bps) plus the Viewgol earnout (up to $31.5m, only $5.0m accrued) consuming owner earnings if integration disappoints or US rates stay high.
+created: 2026-06-11
 ---
 
 # Inventurus Knowledge Solutions Ltd (IKS Health) (IKS)
@@ -52,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-IKS is a genuinely high-quality, switching-cost-protected outsourcer of the entire US physician administrative burden (650+ client orgs, ~150,000 physicians, 95%+ recurring revenue, near-zero churn) —
-
+IKS is a genuinely high-quality, switching-cost-protected outsourcer of the entire US physician administrative burden (650+ client orgs, ~150,000 physicians, 95%+ recurring revenue, near-zero churn) — but the price already demands flawless perpetual land-and-expand, and the debt-funded TruBridge acquisition (carrying a KPMG adverse internal-control opinion and an unresolved earnout lawsuit) converts a clean compounder into a leveraged integration bet, so the honest verdict is *wonderful-ish business, demanding price, asterisked management* — own it, but don't add here.
 
 ## What the business actually does (in plain terms)
 

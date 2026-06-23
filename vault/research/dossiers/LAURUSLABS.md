@@ -1,46 +1,41 @@
 ---
 note_type: dossier
 ticker: LAURUSLABS
-company: "Laurus Labs Ltd"
-sector: "Pharma API / CDMO (ARV antiretrovirals + diversifying to CDMO/bio)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Laurus Labs Ltd
+sector: Pharma API / CDMO (ARV antiretrovirals + diversifying to CDMO/bio)
 status: watch
+conviction_level: 3
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 611
-iv_base: 815
-iv_high: 1100
 intrinsic_value_estimate: 815
-buy_below: 611
-sell_target: 1100
-current_price: 1398.8
+current_price: 1391
 margin_of_safety_pct: -41.4
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
-- 'Customer concentration: "any single innovator partner (Merck, AstraZeneca, etc.) represents >20% of CDMO revenue — loss of that relationship would crater the CDMO thesis.'"
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+- '[[seek-durable-competitive-advantage]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[focus-on-durable-competitive-advantage]]'
+- '[[invest-in-businesses-with-enduring-competitive-advantages]]'
+- '[[advantages-of-scale-and-moats]]'
+- '[[buy-what-you-understand-at-a-sensible-price]]'
+- '[[recognize-extraordinary-execution-in-difficult-industries]]'
+- '[[capital-allocation-matters]]'
+- '[[retained-earnings-drive-compounding-and-value]]'
+- '[[long-term-compounding]]'
+- '[[power-of-compounding-over-time]]'
+- '[[apply-same-criteria-to-all-businesses]]'
+- '[[focus-on-capital-allocation-over-operations]]'
+kill_criteria:
+- PEPFAR / Global Fund procurement shock — ARV still ~41% of revenue; a cut analogous to the FY23-25 trough re-occurs at greater scale.
+- CDMO transition stalls — late-stage NCE pipeline fails phase transitions, reducing CDMO revenue visibility and validating the 'science fiction' bear case.
+- FCF stays negative two consecutive years after FY27 — indicates capex is not generating returns, not just a growth-cycle timing issue.
+- Net debt/EBITDA rises above 2.5x — the Rs 3,000 Cr two-year capex plan at 1.3x leverage means limited headroom; any revenue miss tips balance-sheet health.
+- 'Customer concentration: any single innovator partner (Merck, AstraZeneca, etc.) represents >20% of CDMO revenue — loss of that relationship would crater the CDMO thesis.'
+- Management credibility break — Chava has been candid about cycle troughs; any guidance miss on CDMO ramp timeline would erode the trust premium already priced in.
+created: 2026-06-12
 ---
 
 # Laurus Labs Ltd (LAURUSLABS)
@@ -54,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Laurus is a genuine CDMO transition story — ARV leadership funding a high-capex pivot into complex molecules — but the current price embeds a successful CDMO future that has not yet happened, and the
-
+Laurus is a genuine CDMO transition story — ARV leadership funding a high-capex pivot into complex molecules — but the current price embeds a successful CDMO future that has not yet happened, and the lumpy FCF history means the "wonderful business" verdict must be earned, not assumed.
 
 ## What the business actually does (in plain terms)
 

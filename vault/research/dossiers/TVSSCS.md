@@ -3,44 +3,39 @@ note_type: dossier
 ticker: TVSSCS
 company: "TVS Supply Chain Solutions Ltd"
 sector: "Logistics / Integrated Supply Chain (3PL + Global Forwarding)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CAUTION
 status: watching
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: fail
-iv_low: 135
-iv_base: 180
-iv_high: 243
-intrinsic_value_estimate: 180
-buy_below: 108
-sell_target: 243
-current_price: 136.09
+intrinsic_value_estimate: 180.0
+current_price: 120.24
 margin_of_safety_pct: 33.2
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[allocate-capital-to-high-return-opportunities]]"
-  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
-  - "[[opportunity-cost-shapes-capital-allocation-r3]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[focus-on-quality-businesses-not-cigar-butts]]"
+  - "[[low-price-to-book-can-indicate-poor-business]]"
+  - "[[focus-on-sustained-high-return-on-capital]]"
+  - "[[focus-on-intrinsic-value-and-margin-of-safety]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[owners-earnings-vs-accounting-earnings]]"
+  - "[[capital-allocation-requires-patience-and-value-discipline]]"
+  - "[[invest-in-quality-assets-with-durable-cash-flows]]"
+  - "[[focus-on-owners-earnings]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
+kill_criteria:
+  - "EBITDA margin fails to sustain above 7% or retreats to 5-6% range — operating leverage thesis broken."
+  - "PBT margin stays below 2% through FY28, indicating the 4% management target is aspirational not achievable — the whole normalization thesis fails."
+  - "Promoter pledge (31.9% of a 43% holding) triggers forced selling — governance catastrophe."
+  - "Large European / global contract cancellations recur (insourcing risk) shrinking ISCS base before India growth compensates."
+  - "Debt (Rs 2,755 cr) refinancing stress or rising interest rates compressing thin spread between EBITDA and interest — net earnings go negative again."
+  - "A better capital-efficiency compounder (ROCE >20%) becomes available at similar or lower price — opportunity cost kills the case outright."
+forensic_verdict: CAUTION
+created: 2026-06-11
 ---
 
 # TVS Supply Chain Solutions Ltd (TVSSCS)
@@ -54,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-TVS SCS is a margin-normalisation + pipeline-monetisation turnaround: a large global 3PL that just returned to profit after an FY25 loss, with a Rs 6,300 crore order pipeline and real operating levera
-
+TVS SCS is a margin-normalisation + pipeline-monetisation turnaround: a large global 3PL that just returned to profit after an FY25 loss, with a Rs 6,300 crore order pipeline and real operating leverage potential — but today it is a thin-margin, high-debt, low-ROCE logistics operator with a pledged-promoter overhang, and the investment case rests entirely on a future state (4% PBT) that hasn't been earned yet.
 
 ## What the business actually does (in plain terms)
 

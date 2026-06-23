@@ -3,46 +3,44 @@ note_type: dossier
 ticker: AADHARHFC
 company: "Aadhar Housing Finance Ltd"
 sector: "Affordable housing finance (HFC) — low-income segment"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: watch
-iv_low: 340
-iv_base: 405
-iv_high: 540
-intrinsic_value_estimate: 405
 intrinsic_value_low: 340
-intrinsic_value_high: 540
-buy_below: 243
-sell_target: 540
-current_price: 489.0
-margin_of_safety_pct: 12.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 intrinsic_value_base: 440
+intrinsic_value_high: 540
+current_price: 500
+margin_of_safety_pct: 12
 cites_principles:
   - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
   - "[[skin-in-the-game-in-lending]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
   - "[[culture-controls-risk]]"
   - "[[avoid-fads-and-bad-loans-in-banking]]"
+  - "[[understand-statistics-behind-ratings]]"
+  - "[[leverage-increases-risk-and-expected-returns]]"
+  - "[[avoid-easy-lending-bubbles]]"
   - "[[debt-as-raw-material-diagnostic]]"
-  - "[[regulatory-capital-constraint-check]]"
+  - "[[loan-loss-provision-conservatism-test]]"
+  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[calculate-intrinsic-value-using-discounted-earnings]]"
+kill_criteria:
+  - "100% of promoter holding (65.19%) is pledged to NHB as of April 2026 — any NHB covenant breach or regulatory restructuring of this facility is a hard exit trigger."
+  - "Promoter (Blackstone/BCP Asia) distributes or divests a material block into a rising market before the NHB lien covenant expires — signals de-prioritization of the listed entity."
+  - "GNPA crosses 2% or collection efficiency drops below 98% for two consecutive quarters — structural underwriting deterioration in the low-income segment where borrowers have no alternative recourse."
+  - "NIM compression below 5.5% spread (yield minus cost of funds) sustained over two quarters — signals repricing inability vs. banks entering the affordable segment."
+  - "NHB or RBI imposes supervisory corrective action, restricts lending growth, or flags ALM concerns — HFC-specific regulatory tail risk."
+  - "Any SEBI enforcement action against Blackstone/BCP entities on governance grounds in any portfolio company — character read per Munger's [[prioritize-corporate-culture-and-morality]]."
+created: 2026-06-18
 ---
 
 # Aadhar Housing Finance Ltd (AADHARHFC)
@@ -58,8 +56,9 @@ cites_principles:
 
 ## One-line thesis
 
-Aadhar is India's largest pure-play affordable HFC with 20% AUM compounding, 4.4% ROA, and near-zero NPAs — but at ~3× book and no margin of safety, the price already reflects the quality; watch for r
+Aadhar is India's largest pure-play affordable HFC with 20% AUM compounding, 4.4% ROA, and near-zero NPAs — but at ~3× book and no margin of safety, the price already reflects the quality; watch for re-entry below Rs 360–380.
 
+---
 
 ## What the business actually does (in plain terms)
 

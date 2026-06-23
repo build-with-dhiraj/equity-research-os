@@ -3,43 +3,31 @@ note_type: dossier
 ticker: CARBORUNIV
 company: "Carborundum Universal Ltd (CUMI)"
 sector: "Diversified materials — abrasives, ceramics, refractories, electrominerals, composites (industrial picks-and-shovels)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: watch
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+intrinsic_value_estimate: 682
 iv_low: 462
 iv_base: 682
 iv_high: 1024
-intrinsic_value_estimate: 682
-buy_below: 512
-sell_target: 1024
-current_price: 1249.4
+current_price: 1053.0
 margin_of_safety_pct: -54.3
 required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[invest-only-when-value-is-obvious]]"
+kill_criteria:
+  - "ROCE/ROE fail to normalize back toward the historic ~20%+ (writer's claimed 25-30%) within 3-4 years — i.e. the 'one-off year' becomes the new normal and 7% ROCE is structural, not cyclical. Then this is a mediocre capital-intensive compounder being valued as a great one."
+  - "The '2/3 inorganic' growth model produces a value-destroying acquisition — goodwill write-off, integration drag, or a deal done at a price that permanently lowers group ROCE. The model itself is the risk."
+  - "Russia (Volzhsky) exposure crystallizes into a sanctions/FX/asset-impairment event that wipes a chunk of the electrominerals/abrasives base."
+  - "The abrasives duopoly with Grindwell Norton breaks — a global major (3M, Saint-Gobain ex-GNO, Tyrolit) buys distribution scale in India and competes the local-manufacturing moat away on price."
+created: 2026-06-13
 ---
 
 # Carborundum Universal Ltd (CUMI) (CARBORUNIV)
@@ -53,8 +41,7 @@ cites_principles:
 
 ## One-line thesis
 
-CUMI is a 70-year-old Murugappa-group, vertically-integrated "mines-to-market" materials company with a real, narrow-but-durable moat (a ~65-70% abrasives duopoly with Grindwell Norton, raw-material s
-
+CUMI is a 70-year-old Murugappa-group, vertically-integrated "mines-to-market" materials company with a real, narrow-but-durable moat (a ~65-70% abrasives duopoly with Grindwell Norton, raw-material self-sufficiency via electrominerals, and decades of distribution + applications engineering that a newcomer cannot build organically) — but its returns have collapsed (ROCE 19%→7%, PAT −58% from the FY24 peak) and the market is paying 102x trailing / 35x forward / 5.1x book for a *recovery that is priced as already-achieved*, leaving no margin of safety and an expected long-term IRR that does not clear the ~10% Nifty hurdle at today's ₹1,053.
 
 ## What the business actually does (in plain terms)
 

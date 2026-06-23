@@ -1,48 +1,42 @@
 ---
 note_type: dossier
 ticker: ASIANPAINT
-company: "Asian Paints Ltd"
-sector: "Decorative paints — India market leader (~50% organized share)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 3
-understanding: in
+company: Asian Paints Ltd
+sector: Decorative paints — India market leader (~50% organized share)
 status: watchlist
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1600
-iv_base: 2175
-iv_high: 2900
-intrinsic_value_estimate: 2175
 intrinsic_value_low: 1600
-intrinsic_value_high: 2900
-buy_below: 1631
-sell_target: 2900
-current_price: 2733.2
-margin_of_safety_pct: -40.5
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-12
 intrinsic_value_base: 2200
+intrinsic_value_high: 2900
+current_price: 2691
+margin_of_safety_pct: -40.5
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+- '[[advantages-of-scale-and-moats]]'
+- '[[scale-creates-self-reinforcing-moats]]'
+- '[[recognize-the-limits-of-moats]]'
+- '[[moats-are-hard-to-maintain]]'
+- '[[do-not-be-charmed-by-moats-alone]]'
+- '[[prioritize-durable-competitive-advantage]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[wonderful-business-at-fair-price]]'
+- '[[quality-over-price]]'
+- '[[focus-on-quality-over-cheapness]]'
+- '[[prefer-quality-businesses-at-fair-prices]]'
+- '[[wonderful-businesses-at-fair-prices]]'
+- '[[prefer-quality-businesses-over-full-ownership-of-mediocre-ones]]'
+kill_criteria:
+- Birla Opus sustains >12% organized market share AND dealer-margin arbitrage persists — structural (not cyclical) share loss signals the distribution moat is permanently cracked.
+- ROCE fails to recover toward 30%+ within 2-3 years as competition normalizes — ROCE at 24-26% and stuck there means the pricing power that justified premium multiples is gone.
+- Asian Paints matches Birla Opus dealer margins to defend share — this would compress EBITDA margins to sub-15%, fundamentally re-rating the earnings power.
+- Volume growth structurally below industry (i.e., Asian Paints loses share every year, not just during disruption); or JSW-AkzoNobel combined entity (29,000 dealers) accelerates the distribution assault.
+- Management pursues unrelated diversification or capital-destructive M&A to offset domestic headwinds.
+created: 2026-06-12
 ---
 
 # Asian Paints Ltd (ASIANPAINT)
@@ -56,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Asian Paints is one of India's finest consumer franchises — 50% market share, strong brand, ~₹5,600 Cr FCF, and decades of high-ROCE compounding — but the first genuine competitive disruption in its h
-
+Asian Paints is one of India's finest consumer franchises — 50% market share, strong brand, ~₹5,600 Cr FCF, and decades of high-ROCE compounding — but the first genuine competitive disruption in its history (Birla Opus's dealer-margin assault) has cracked the moat's distribution edge at exactly the moment the stock trades at ~58x trailing earnings with negative margin of safety. The right action is patient watching, not buying.
 
 ## What the business actually does (in plain terms)
 

@@ -3,44 +3,40 @@ note_type: dossier
 ticker: TATATECH
 company: "Tata Technologies Ltd"
 sector: "Engineering R&D (ER&D) & digital-engineering services — automotive / aerospace OEMs"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: researched
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 322
-iv_base: 430
-iv_high: 580
-intrinsic_value_estimate: 430
-buy_below: 258
-sell_target: 580
-current_price: 748.35
+intrinsic_value_estimate: 430.0
+current_price: 766.55
 margin_of_safety_pct: -78.3
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Multiple de-rating: "a ~57x P/E on shrinking earnings is the whole risk; if FY27 double-digit growth fails to materialise, the price re-rates toward the Street's Rs 535 fair value (-30%)."
 cites_principles:
-  - "[[industry-context-matters]]"
   - "[[invest-in-your-circle-of-competence]]"
-  - "[[warren-buffett-charlie-munger-circle-of-competence]]"
   - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[circle-of-competence-in-technology]]"
-  - "[[circle-of-competence-invest-only-where-you-understand]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[be-cautious-when-uncertainty-is-high]]"
+  - "[[adapt-to-change-and-question-assumptions]]"
   - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[be-alert-to-major-industry-changes]]"
+  - "[[focus-on-few-wonderful-businesses]]"
+kill_criteria:
+  - "JLR / Tata-Motors anchor-client shock — a budget cut, in-sourcing decision, or repeat of the FY26 JLR cybersecurity incident disproportionately hits the top line (JLR ~20%+, top-5 clients ~64% of revenue)."
+  - "AI-driven engineering automation compresses the billable man-hour — if generative-design / autonomous-CAE tools structurally shrink the ER&D services man-hour pool, this people-leveraged business loses its growth and its margin together."
+  - "ROCE/ROE continue the FY26 slide (27%->16% / 21%->14%) below the ~12% cost-of-capital line — the returns signature that justifies any premium is already eroding."
+  - "Multiple de-rating: a ~57x P/E on shrinking earnings is the whole risk; if FY27 double-digit growth fails to materialise, the price re-rates toward the Street's Rs 535 fair value (-30%)."
+created: 2026-06-16
 ---
 
 # Tata Technologies Ltd (TATATECH)
@@ -54,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Tata Technologies is a competent, asset-light engineering-services house that designs cars (and, increasingly, planes and digital factories) for global OEMs — a real business with clean cash flow and
-
+Tata Technologies is a competent, asset-light engineering-services house that designs cars (and, increasingly, planes and digital factories) for global OEMs — a real business with clean cash flow and a privileged Tata-ecosystem seat, but it is a **people-leveraged services firm, not a network-effects platform**, its returns are *falling* (ROCE 27%→16%, PAT −19% in FY26), it leans on one anchor client (JLR/Tata Motors), and it trades at ~57× earnings while the entire sell-side is rated SELL. Wonderful is the wrong word; the price is the wrong number. This is a WATCH, not a buy, and not a forever hold.
 
 ## What the business actually does (in plain terms)
 

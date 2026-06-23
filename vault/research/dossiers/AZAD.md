@@ -3,43 +3,38 @@ note_type: dossier
 ticker: AZAD
 company: "Azad Engineering Ltd"
 sector: "Capital goods — precision-machined aero / energy / oil-&-gas turbine components"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: pass
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1125
-iv_base: 1500
-iv_high: 2025
-intrinsic_value_estimate: 1500
-buy_below: 900
-sell_target: 2025
-current_price: 2087.7
+intrinsic_value_estimate: 1500.0
+current_price: 2150.0
 margin_of_safety_pct: -43.3
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
   - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[avoid-speculation-and-stick-to-understandable-businesses]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[play-in-your-circle-of-competence]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+  - "[[systematic-filtering-and-inversion]]"
+  - "[[integrity-and-discipline-create-moats]]"
+kill_criteria:
+  - "Order book stops converting to revenue/cash — the ₹6,500 Cr book is the entire bull anchor; if execution slips or customers defer, the 104x multiple has nothing to stand on."
+  - "Capex never turns to free cash flow — if the heavy capacity buildout (-₹691 Cr FCF FY26) does not flip to sustained positive owner-earnings within 2-3 years, this is a perpetual cash-incinerating growth story, not a franchise."
+  - "Multiple de-rating from 104x toward a normal capital-goods multiple (25-35x) while growth decelerates — the double-compression that breaks the thesis (price already fell post a record-PAT beat)."
+  - "Customer concentration shock — loss or insourcing by one of the few global turbine-OEM customers materially impairs the order book and the moat narrative."
+created: 2026-06-13
 ---
 
 # Azad Engineering Ltd (AZAD)
@@ -54,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Azad is a real precision-engineering moat — hard-to-make turbine blades and airfoils for global aerospace, energy and oil-&-gas OEMs, with a ₹6,500 Cr order book giving 5-6 years of revenue visibility
-
+Azad is a real precision-engineering moat — hard-to-make turbine blades and airfoils for global aerospace, energy and oil-&-gas OEMs, with a ₹6,500 Cr order book giving 5-6 years of revenue visibility — wrapped in a 104x earnings, 9x book valuation and *negative, worsening* free cash flow. It is a quality business at an unfair price: the franchise is a forward bet (heavy capex, ~9% ROE, owner-earnings deeply negative) that the market has already paid for in full. WATCH, not BUY.
 
 ## What the business actually does (in plain terms)
 

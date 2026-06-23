@@ -3,43 +3,42 @@ note_type: dossier
 ticker: IRIS
 company: "IRIS Business Services Ltd (IRIS RegTech Solutions Ltd)"
 sector: "RegTech SaaS — XBRL / regulatory-disclosure management & compliance technology"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 166
-iv_base: 222
-iv_high: 300
-intrinsic_value_estimate: 222
-buy_below: 133
-sell_target: 300
-current_price: 264.4
+intrinsic_value_estimate: 222.0
+current_price: 237.0
 margin_of_safety_pct: -6.8
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[measure-investments-against-alternatives]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "IRIS CARBON (the SaaS growth engine) ARR growth decelerates structurally below ~15% as AI-native disclosure tools commoditise XBRL tagging — the niche moat is software, and software moats erode fastest (Munger's technological-change warning)."
+  - "Per-quarter core operating PAT (strip the FY26 ₹126cr deferred-tax/exceptional write-back) fails to compound — the QoQ PAT decline (Q4 FY26 −21.9%) becomes a trend, confirming the recurring-revenue mix isn't translating into operating leverage."
+  - "Reported ROIC/ROCE stays stuck below ~12% for multiple years as the post-raise ₹200cr cash hoard sits idle — capital allocation fails to convert the balance sheet into returns, validating the cash-drag thesis."
+  - "Premium multiple (35x core P/E) compresses while earnings disappoint — the dual de-rating that the negative IRR build warns about — and the thesis becomes a permanent value trap rather than a re-rate candidate."
+created: 2026-06-13
 ---
 
 # IRIS Business Services Ltd / IRIS RegTech Solutions Ltd (IRIS)
@@ -54,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-IRIS is India's only listed pure-play RegTech SaaS — it sells the plumbing that lets companies and regulators file machine-readable regulatory disclosures (XBRL), with a genuine global SaaS growth eng
-
+IRIS is India's only listed pure-play RegTech SaaS — it sells the plumbing that lets companies and regulators file machine-readable regulatory disclosures (XBRL), with a genuine global SaaS growth engine in IRIS CARBON (ARR +32%) and a rising recurring-revenue mix (54%). But the moat is a *software-niche* moat in a category AI-native entrants are actively attacking, the reported returns on capital are mediocre (~9% ROCE, dragged by a post-raise cash hoard), the headline earnings are distorted by a one-time ₹126cr write-back (real core PAT is ~₹14cr), and the stock trades at ~35x clean core earnings — leaving **no margin of safety and a long-term IRR that does not clear the index hurdle.** A wonderful-ish business, but emphatically *not* at a fair price.
 
 ## What the business actually does (in plain terms)
 

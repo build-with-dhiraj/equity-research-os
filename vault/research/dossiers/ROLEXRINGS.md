@@ -3,43 +3,36 @@ note_type: dossier
 ticker: ROLEXRINGS
 company: "Rolex Rings Ltd"
 sector: "Auto Components / Precision Forged & Machined Bearing Rings (cyclical)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 142.74
-margin_of_safety_pct: -25.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
+intrinsic_value_estimate: "~Rs 100-110 (mid-cycle normalized; see IV section)"
+current_price: 136.78
+margin_of_safety_pct: -25
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[prioritize-durable-competitive-advantage]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[invest-in-businesses-with-durable-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[owner-earnings-focus]]"
+  - "[[capital-allocation-matters]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
+  - "[[invest-in-understandable-and-stable-businesses]]"
+kill_criteria:
+  - "US tariff normalisation does not materialise by FY28, trapping revenue near FY23-26 flat levels — the entire recovery thesis collapses."
+  - "EBITDA margins structurally erode below 17% (OEM pricing pressure + raw-material squeeze) — the margin spine that justifies paying any premium to book breaks."
+  - "Promoter holding falls meaningfully below 50% while pledge rises (currently 52.24%, pledge 2.68%) — alignment signal deteriorates."
+  - "ROR (Right-of-Recompense) bank settlement re-opens or new litigation surfaces around the Rs 101 Cr settlement."
+  - "Auto end-market shifts to EVs faster than modelled and Rolex's ~7-10% EV revenue share cannot compensate for structurally lower content-per-vehicle in pure-EV drivetrains."
+created: 2026-06-11
 ---
 
 # Rolex Rings Ltd (ROLEXRINGS)
@@ -53,8 +46,7 @@ cites_principles:
 
 ## One-line thesis
 
-Rolex Rings is a disciplined, debt-free, top-5 Indian precision forger with genuine operational quality — but FY26 revenue has gone nowhere for three years, the stock has already priced in the FY27 ta
-
+Rolex Rings is a disciplined, debt-free, top-5 Indian precision forger with genuine operational quality — but FY26 revenue has gone nowhere for three years, the stock has already priced in the FY27 tariff-recovery, and there is no margin of safety at Rs 137; it is a **WATCH** — buy the business, not the current price.
 
 ## What the business actually does (in plain terms)
 

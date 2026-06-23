@@ -3,47 +3,47 @@ note_type: dossier
 ticker: TRITURBINE
 company: "Triveni Turbine Ltd"
 sector: "Capital goods — industrial steam turbines (up to 100 MW)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: draft
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: caution
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 672.0
-margin_of_safety_pct: -99.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-17
-- "InPractise — Triveni Turbine: "Indian Steam Turbine Market"
 dossier_date: 2026-06-17
 last_close: 677.0
-source_articles: 
+source_articles:
+  - "Screener.in TRITURBINE consolidated financials (Jun 2026)"
+  - "InvestyWise Q4 FY26 earnings call transcript (May 2026)"
+  - "FundsIndia alpha equity research (2025)"
+  - "InPractise — Triveni Turbine: Indian Steam Turbine Market"
+  - "Business Standard — TRITURBINE surges after Q4 FY26 PAT Rs 102 cr (May 2026)"
+  - "ScanX — FY26 audited results, final dividend of Rs 2/share"
+  - "MoneyWorks4Me — 5-year CFO/PAT analysis"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[capital-allocation-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[intrinsic-value-over-formulas]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[focus-on-intrinsic-business-value]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+kill_criteria:
+  - "OCF/PAT stays below 0.60x for a third consecutive year — signals structural revenue recognition gaming, not a cyclical export-receivables lag."
+  - "Debtor days exceed 140 days without a disclosed factoring/LCs arrangement — at that point, the 'receivables are export orders with long collection cycles' explanation breaks down."
+  - "A global or domestic capex slowdown that structurally shrinks the addressable industrial steam turbine pool — not a one-quarter dip but a two-year order-book contraction."
+  - "Shin Nippon or a new entrant (e.g., Siemens re-entering the <30 MW segment) wins sustained market share, breaking the duopoly pricing floor."
+  - "Aftermarket business does not reach 25–30% of revenue within 3 years — without that high-margin annuity, the growth story reverts to pure project-cycle lumpy earnings."
+  - "Promoter holding drops below 50% through secondary block sales without a clear governance reason — skin-in-the-game at 55.84% is the single biggest alignment anchor."
+created: 2026-06-17
 ---
 
 # Triveni Turbine Ltd (TRITURBINE)
@@ -59,8 +59,7 @@ cites_principles:
 
 ## One-line thesis
 
-Triveni Turbine is India's dominant industrial steam turbine maker — a quasi-duopoly (60%+ domestic market share, ~85-90% combined with Shin Nippon) with a 6,000+ installed-base moat, 374 global paten
-
+Triveni Turbine is India's dominant industrial steam turbine maker — a quasi-duopoly (60%+ domestic market share, ~85-90% combined with Shin Nippon) with a 6,000+ installed-base moat, 374 global patents, ~24% EBITDA margins, near-zero debt, and powerful export momentum (58% of FY26 revenue) — but the business is being priced at roughly 60× earnings and 4–5× a conservative owner-earnings DCF, meaning the market is pricing in near-perfect execution of ~35% growth for the next five years. The business quality is genuine; the entry price is not.
 
 ## Business
 

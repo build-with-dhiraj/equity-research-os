@@ -1,5 +1,5 @@
 {
-  "company": "Gillette India Ltd",
+  "company": "Gillette India",
   "model": "consumer-brand",
   "step": "conviction",
   "filters": [
@@ -7,8 +7,12 @@
     "management",
     "owner-earnings"
   ],
-  "entities": [],
-  "corpus": "binding",
+  "entities": [
+    "godrejcp",
+    "asianpaint",
+    "nestleindia",
+    "hindustan-unilever"
+  ],
   "route": "scoped",
   "questions": [
     "What makes the moat of a consumer-brand business durable — brand strength, pricing power, share of mind, repeat purchase?",
@@ -85,7 +89,7 @@
         "moat",
         "owner-earnings"
       ],
-      "rrf_score": 0.04763,
+      "rrf_score": 0.04713,
       "retrieved_by": [
         0,
         1,
@@ -109,7 +113,7 @@
         "moat",
         "owner-earnings"
       ],
-      "rrf_score": 0.04596,
+      "rrf_score": 0.04599,
       "retrieved_by": [
         0,
         1,
@@ -199,7 +203,7 @@
       "applies_to_filter": [
         "moat"
       ],
-      "rrf_score": 0.04336,
+      "rrf_score": 0.04383,
       "retrieved_by": [
         0,
         1,

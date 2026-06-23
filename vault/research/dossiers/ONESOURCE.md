@@ -3,45 +3,37 @@ note_type: dossier
 ticker: ONESOURCE
 company: "OneSource Specialty Pharma Ltd"
 sector: "GLP-1 / sterile-injectable & biologics CDMO (drug-device, semaglutide pens/cartridges)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 888
-iv_base: 1184
-iv_high: 1598
 intrinsic_value_estimate: 1184
-buy_below: 710
-sell_target: 1598
-current_price: 1628.8
+current_price: 1623.4
 margin_of_safety_pct: -37.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Customer concentration: "loss or in-sourcing by any one of the few large GLP-1 programs that drive revenue."
-- "Returns on capital never inflect: "ROCE stays sub-cost-of-capital past FY28 despite the capacity coming online — proof the capability is not a moat that protects returns."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[beware-inconsistency-avoidance]]"
+  - "[[moats-are-hard-to-maintain]]"
+kill_criteria:
+  - "FY28 $500m / ~40% EBITDA guidance is the entire thesis — a sustained miss (revenue tracking <$350m, or EBITDA margin stuck <30%) removes the only number that could ever justify the price."
+  - "Oral-GLP-1 substitution (Novo/Lilly oral programs) erodes demand for injectable pens/cartridges — the device-fill moat is built on a delivery format that may be technologically displaced."
+  - "Customer concentration: loss or in-sourcing by any one of the few large GLP-1 programs that drive revenue."
+  - "Prestige Biopharma ~$136.3m arbitration resolves materially against the company, on top of net debt ₹1,241 Cr and −₹5.6k Cr FCF — a balance-sheet/liquidity squeeze during the capex build."
+  - "Returns on capital never inflect: ROCE stays sub-cost-of-capital past FY28 despite the capacity coming online — proof the capability is not a moat that protects returns."
+created: 2026-06-16
 ---
 
 # OneSource Specialty Pharma Ltd (ONESOURCE)
@@ -54,10 +46,12 @@ cites_principles:
 > 5-yr IRR: bear −15.5% / base +4.4% / bull +13.0% → probability-center **below the ~10% Nifty hurdle** → `beats_index_hurdle = false`
 > Verdict: **WATCH** — a possibility story (GLP-1 TAM, rare drug-device capability, BIOSECURE tailwind) without proof (returns on capital, FCF, durable margins), priced as if the FY28 outcome is already certain.
 
-## One-line thesis
+## One-line thesis (the writer's, reconstructed honestly)
 
-OneSource is a demerged Strides/Stelis-lineage CDMO positioned at the centre of the GLP-1 manufacturing wave — one of few players globally able to do biologics drug-substance + drug-product on one sit
+OneSource is a demerged Strides/Stelis-lineage CDMO positioned at the centre of the GLP-1 manufacturing wave — one of few players globally able to do biologics drug-substance + drug-product on one site and fill semaglutide pens/cartridges at scale — and the bull case is that "today's cash buys tomorrow's medicines": a ₹5.7k Cr capex build converts, by FY28, into $500m revenue at ~40% EBITDA, making today's ~12x EV/FY28-EBITDA look cheap against proven CDMO peers. **The strict-Buffett/Munger read inverts this:** it is a pre-profit, capex-bleeding, sub-1%-ROCE business whose price already capitalises the FY28 guidance in full — *possibility priced as proof*, with a litigation overhang and a delivery-format (injectable device) that oral GLP-1 may disrupt.
 
+> [!warning] Provenance caveat — the writer's *specific* OneSource pitch is not in hand
+> No publicly readable antifragilethinking post names "OneSource." The full visible archive (23 posts, 2026-05-14 → 06-14) was enumerated: title/subtitle/Substack-search for "OneSource"/"Strides"/"Stelis" returned **0 hits**; paid bodies return **teaser-only** text that does not name the company; the two FREE full bodies contain **no** OneSource/GLP-1/semaglutide mention; and **every post returns an empty comment array** — this writer has no public comment community, so there is **no comment-signal layer** to read. The pitch, if it exists, sits in a paywalled body whose teaser omits the name. This dossier grades the company on its fundamentals and the writer's *framework arc*, not a thesis his accessible text states. See capture for full enumeration: `/Users/pw/invest/extracted/research/source_captures/ONESOURCE.md`.
 
 ## Author's voice (antifragilethinking — the framework the pitch sits inside)
 

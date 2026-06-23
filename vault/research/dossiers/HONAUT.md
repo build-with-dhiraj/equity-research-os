@@ -1,46 +1,18 @@
 ---
 ticker: HONAUT
-company: "Honeywell Automation India Ltd"
+company: Honeywell Automation India Ltd
 nse_symbol: HONAUT
-sector: "Industrial Automation / Capital Goods"
-brain_model: capital-goods
+sector: Industrial Automation / Capital Goods
 model: capital-goods
-machinery: v2
-graded: 2026-06-19
 verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 37410.0
-margin_of_safety_pct: -99.0
-required_mos_pct: 25
-clears_bar: false
 conviction: 3
+graded: 2026-06-16
+machinery: v2
 data_quality: GOOD
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+tags: [stock-dossier, capital-goods, mnc-subsidiary, watch]
 ---
 
 # Honeywell Automation India Ltd (HONAUT)
-## One-line thesis
-
-Honeywell Automation India Ltd — v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.
-
 
 ## What the business is (understanding gate — IN circle)
 Indian listed subsidiary (~75% owned by Honeywell parent) supplying process automation,

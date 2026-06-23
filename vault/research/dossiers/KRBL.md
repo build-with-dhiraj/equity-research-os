@@ -3,46 +3,34 @@ note_type: dossier
 ticker: KRBL
 company: "KRBL Ltd"
 sector: "Branded basmati rice & agri-FMCG (consumer-brand with commodity input)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
 status: candidate
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 263
-iv_base: 351
-iv_high: 432
 intrinsic_value_estimate: 351
-buy_below: 211
-sell_target: 432
-current_price: 384.6
-margin_of_safety_pct: -45.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Export-policy / Iran shock: "MEP re-imposition, an Iran/Iraq payment freeze, or loss of a key market — the unpredictable-economics leg that fails Buffett's predictability test."
-- "Governance: "the ED/PMLA (AgustaWestland/Embraer) money-laundering case against the joint MD, plus the Sept-2025 independent-director resignation alleging board dissent was suppressed — a management-honesty failure that on its own bars a FOREVER/COMPOUND rating. Resolution, recurrence, or escalation is the gate."
-- "Working-capital / paddy-cycle blow-up: "aged-rice inventory was ~₹3,600 Cr (~60% of sales); a bad monsoon + paddy-price spike turns FCF negative again (as in FY23)."
+current_price: 382
+margin_of_safety_pct: -45
 cites_principles:
   - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[seek-predictable-businesses]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[location-matters]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[brand-moat-is-emotional-real-estate]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[business-model-matters-in-capital-returns]]"
   - "[[invest-in-strong-brands-with-moats]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+kill_criteria:
+  - "Governance: the ED/PMLA (AgustaWestland/Embraer) money-laundering case against the joint MD, plus the Sept-2025 independent-director resignation alleging board dissent was suppressed — a management-honesty failure that on its own bars a FOREVER/COMPOUND rating. Resolution, recurrence, or escalation is the gate."
+  - "Returns drifting below the ~12% cost of capital for a sustained stretch (FY25 ROCE already dipped to ~11.6%) — confirms the franchise is a fair business, not a wonderful one."
+  - "Working-capital / paddy-cycle blow-up: aged-rice inventory was ~₹3,600 Cr (~60% of sales); a bad monsoon + paddy-price spike turns FCF negative again (as in FY23)."
+  - "Export-policy / Iran shock: MEP re-imposition, an Iran/Iraq payment freeze, or loss of a key market — the unpredictable-economics leg that fails Buffett's predictability test."
+created: 2026-06-16
 ---
 
 # KRBL Ltd (KRBL)
@@ -55,8 +43,7 @@ cites_principles:
 
 ## One-line thesis
 
-KRBL owns India Gate, the leading premium basmati-rice brand, with genuine brand equity, decades-long paddy-aging know-how, an 80+-country distribution network, and a near-debt-free balance sheet. But
-
+KRBL owns **India Gate**, the leading premium basmati-rice brand, with genuine brand equity, decades-long paddy-aging know-how, an 80+-country distribution network, and a near-debt-free balance sheet. But it is a *fair business wearing a consumer-brand costume*: a low-loyalty food staple whose economics swing with paddy prices, the monsoon, and export policy (Iran/MEP), returns on capital that have drifted down to ~12–15% (right at the cost of capital), single-digit revenue growth, and — decisively for a FOREVER hunt — a serious, live management-governance overhang (ED/PMLA case against the joint MD; an independent director's 2025 resignation alleging suppressed board dissent). At ₹382 it trades at/above fair value with no margin of safety.
 
 ## What the business actually does (in plain terms)
 

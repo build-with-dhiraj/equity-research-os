@@ -3,44 +3,45 @@ note_type: dossier
 ticker: NEOGEN
 company: "Neogen Chemicals Ltd"
 sector: "Specialty bromine/lithium chemicals + battery-electrolyte optionality (capex-heavy)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 1930.9
-margin_of_safety_pct: -110.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "Promoter pledge cascade: "Dr Kanani has pledged ~7.65% of paid-up capital (via Cadamba Solutions); a Cadamba default triggers share invocation and could structurally impair promoter alignment."
+intrinsic_value_estimate: "750-900 (base-case, base business only; battery-optionality value unmodelable until FY28 FCF materialises)"
+current_price: 1883.0
+margin_of_safety_pct: -110
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[focus-on-knowable-businesses]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[prioritize-durable-competitive-advantage]]"
+  - "[[seek-durable-competitive-advantage]]"
+  - "[[invest-in-businesses-with-essential-products]]"
+  - "[[moats-drive-long-term-business-value]]"
+  - "[[focus-on-durable-competitive-advantage]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-macroeconomic-predictions]]"
+  - "[[owner-earnings-focus]]"
+  - "[[focus-on-owners-earnings]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-earnings-are-key-metric]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[use-cash-flow-trends-to-identify-strong-vs-risky-companies]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[focus-on-long-term-intrinsic-value]]"
+  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
+  - "[[financing-cash-flow-direction-matters]]"
+kill_criteria:
+  - "Neogen Ionics capex continues to inflate (already revised to Rs 1,795 Cr) while revenue ramp is delayed beyond FY28 — the base business cannot service that debt at 3-4% net margin."
+  - "Promoter pledge cascade: Dr Kanani has pledged ~7.65% of paid-up capital (via Cadamba Solutions); a Cadamba default triggers share invocation and could structurally impair promoter alignment."
+  - "Battery-electrolyte technology is superseded (sodium-ion for BESS, solid-state for NMC premium EVs) before LiPF6/LiFSI capex pays back."
+  - "GFL or a Chinese FEOC-exempt player wins the US/Indian electrolyte qualification race before Neogen Ionics reaches commercial scale."
+  - "Net debt exceeds Rs 1,500 Cr with EBITDA still sub-Rs 200 Cr — debt/EBITDA > 7.5x triggers refinancing risk."
+created: 2026-06-11
 ---
 
 # Neogen Chemicals Ltd (NEOGEN)
@@ -55,8 +56,7 @@ cites_principles:
 
 ## One-line thesis
 
-Neogen is a well-run specialty bromine/lithium chemistry platform with an audacious and potentially transformative bet on India's battery-electrolyte supply chain (Neogen Ionics, Rs 1,795 Cr capex, Mo
-
+Neogen is a well-run specialty bromine/lithium chemistry platform with an audacious and potentially transformative bet on India's battery-electrolyte supply chain (Neogen Ionics, Rs 1,795 Cr capex, Morita JV for LiPF6) — but the price already prices in the bull case in full, the balance sheet is stretched dangerously thin, the optionality is unmodelable for another 2-3 years, and the promoter is pledging shares to fund a group entity: this is a WATCH, not a buy.
 
 ## What the business actually does (in plain terms)
 

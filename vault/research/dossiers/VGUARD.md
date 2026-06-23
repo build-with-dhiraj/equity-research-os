@@ -3,47 +3,41 @@ note_type: dossier
 ticker: VGUARD
 company: "V-Guard Industries Ltd"
 sector: "Consumer Electricals & Electronics (brand-led, multi-category)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
-iv_low: 260
-iv_base: 307
-iv_high: 410
-intrinsic_value_estimate: 307
 intrinsic_value_low: 260
-intrinsic_value_high: 410
-buy_below: 184
-sell_target: 410
-current_price: 313.3
-margin_of_safety_pct: -7.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 intrinsic_value_base: 330
+intrinsic_value_high: 410
+current_price: 306
+margin_of_safety_pct: -7
+forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
   - "[[earn-customer-trust-every-day]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+kill_criteria:
+  - "Sustained market-share loss in stabilisers (40-45% share is the fortress; erosion below 30% signals moat rupture)."
+  - "Non-South geographic expansion stalls structurally — if the share stays pinned below 40% of revenue after FY28, the TAM story breaks."
+  - "EBITDA margin fails to reach double-digit range in 3 years; the company's own medium-term target implies 10%+ is achievable — failure means the branded-consumer thesis is wrong."
+  - "Promoter Kochouseph/Mithun family reduces holding below 45% (loss-of-control risk) or pledges emerge above 10% of promoter holding."
+  - "New large-scale capex cycle funded by debt that structurally changes the FCF profile — the debt-free balance sheet is load-bearing for the quality thesis."
+  - "A new dominant Chinese or private-label competitor undercuts stabiliser/wire pricing by 25%+ and V-Guard is unable to respond without margin collapse."
+created: 2026-06-18
 ---
 
 # V-Guard Industries Ltd (VGUARD)
@@ -59,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-V-Guard is India's most recognisable mid-market consumer electricals brand — a Kerala-founded franchise that owns 40-45% of the stabiliser market, a strong wiring/cables position, and is executing a c
-
+V-Guard is India's most recognisable mid-market consumer electricals brand — a Kerala-founded franchise that owns 40-45% of the stabiliser market, a strong wiring/cables position, and is executing a credible non-South geographic expansion — but EBITDA margins are sub-10%, the moat is brand-and-distribution rather than pricing-power, and the current price leaves no margin of safety.
 
 ## What the business actually does (in plain terms)
 

@@ -1,47 +1,41 @@
 ---
 note_type: dossier
 ticker: HSCL
-company: "Himadri Speciality Chemical Ltd"
-sector: "Speciality carbon / coal-tar derivatives (carbon black, pitch, advanced carbon materials) with EV/BESS battery-anode optionality"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
+company: Himadri Speciality Chemical Ltd
+sector: Speciality carbon / coal-tar derivatives (carbon black, pitch, advanced carbon materials) with EV/BESS battery-anode optionality
 status: watch
+conviction_level: 3
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 242
-iv_base: 322
-iv_high: 435
-intrinsic_value_estimate: 322
-buy_below: 242
-sell_target: 435
-current_price: 676.95
+intrinsic_value_estimate: 322.0
+current_price: 685.0
 margin_of_safety_pct: -53.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- 'Earnings-quality drift: "the Q4 FY26 ₹62cr other-income spike (vs ₹13.5cr) recurs as a habit, meaning reported PAT growth is financial-engineering, not operating cash.'"
-- 'Mid-cycle margin reversion: "FY26 OPM 21% (vs ~10% four years ago) is part-aluminium/coal-tar cycle, not all moat — a cyclical drop back toward 14–16% on a flat top line collapses the earnings the 46x P/E is capitalising.'"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
+- '[[advantages-of-scale-and-moats]]'
+- '[[focus-on-durable-competitive-advantage]]'
+- '[[invest-in-businesses-with-durable-moats]]'
+- '[[defend-and-improve-your-moat]]'
+- '[[moats-drive-long-term-business-value]]'
+- '[[recognize-the-limits-of-moats]]'
+- '[[technology-can-destroy-commodity-businesses]]'
+- '[[owner-earnings-vs-accounting-earnings]]'
+- '[[owner-earnings-focus]]'
+- '[[think-like-an-owner]]'
+- '[[demand-a-margin-of-safety-in-valuations]]'
+- '[[demand-a-margin-of-safety]]'
+- '[[margin-of-safety-through-undervaluation]]'
+- '[[retained-earnings-increase-equity-and-margin-of-safety]]'
+- '[[patience-as-advantage]]'
+kill_criteria:
+- The EV/BESS anode-cathode optionality fails to convert to real, margined revenue on the guided ~25% capex schedule — battery materials stay an R&D line item while ₹963cr/yr of capex burns owner cash, leaving only a flat-revenue commodity carbon business priced at 46x.
+- Sodium-ion (or another chemistry) takes BESS share faster than the author's 5–7yr lithium-ion window assumes, structurally shrinking the anode TAM before HSCL has scaled it — the technology-can-destroy-commodity-businesses risk made literal.
+- 'Mid-cycle margin reversion: FY26 OPM 21% (vs ~10% four years ago) is part-aluminium/coal-tar cycle, not all moat — a cyclical drop back toward 14–16% on a flat top line collapses the earnings the 46x P/E is capitalising.'
+- 'Earnings-quality drift: the Q4 FY26 ₹62cr other-income spike (vs ₹13.5cr) recurs as a habit, meaning reported PAT growth is financial-engineering, not operating cash.'
+created: 2026-06-11
 ---
 
 # Himadri Speciality Chemical Ltd (HSCL)
@@ -56,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-Himadri is India's largest coal-tar / speciality-carbon maker (carbon black, coal-tar pitch, advanced carbon materials) that has bolted on a genuinely interesting EV/BESS option — it is, per The Megat
-
+Himadri is India's largest coal-tar / speciality-carbon maker (carbon black, coal-tar pitch, advanced carbon materials) that has bolted on a genuinely interesting EV/BESS option — it is, per The Megatrend Investor, "the clear leader in cathode manufacturing in India" and "the strongest player right now" in anode, with a real R&D head start. But the market has already capitalised that option: at ₹685 (46× earnings, 7.3× book) the reverse-DCF says you must believe ~55% revenue growth against a 4% demonstrated 3-year CAGR. The core carbon business is partly commodity-cyclical (aluminium / coal-tar linkage), the battery revenue is not yet on the income statement, and the right discipline here is Buffett's — [[demand-a-margin-of-safety]] — which this price does not offer. A wonderful narrative bought at a heroic price.
 
 ## What the business actually does (in plain terms)
 

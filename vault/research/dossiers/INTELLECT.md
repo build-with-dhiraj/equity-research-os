@@ -3,44 +3,39 @@ note_type: dossier
 ticker: INTELLECT
 company: "Intellect Design Arena Ltd"
 sector: "BFSI enterprise software / fintech products (core banking, transaction banking, treasury, insurance)"
-brain_model: bank
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: researched
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 450
-iv_base: 600
-iv_high: 810
-intrinsic_value_estimate: 600
-buy_below: 360
-sell_target: 810
-current_price: 743.85
+intrinsic_value_estimate: 600.0
+current_price: 743.0
 margin_of_safety_pct: -23.8
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
-- "Per-deal economics deteriorate: "license realization and NPS-driven repeat revenue (~85-90% of total) slip, exposing churn dependency on high LTV that the whole thesis rests on."
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[owner-earnings-focus]]"
+  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "ROCE/ROE stay stuck in low-teens (below or barely above Ke ~13%) for another 2-3 years — the 'value scales exponentially, cost linearly' thesis is then falsified and this is a sub-cost-of-capital compounder dressed as a SaaS story."
+  - "SaaS/subscription transition fails to convert into recurring high-margin revenue — license-linked revenue spikes (FY26 +34%) but PAT keeps stalling, proving the operating leverage never arrives."
+  - "Technology-obsolescence / whale-vendor + hyperscaler-and-fintech competition compresses the intangible-heavy moat (the author's own named risk) — a core-banking platform's lead erodes via a generational tech shift it cannot fund."
+  - "Per-deal economics deteriorate: license realization and NPS-driven repeat revenue (~85-90% of total) slip, exposing churn dependency on high LTV that the whole thesis rests on."
+created: 2026-06-13
 ---
 
 # Intellect Design Arena Ltd (INTELLECT)
@@ -54,8 +49,7 @@ cites_principles:
 
 ## One-line thesis
 
-Intellect is a credible, comprehensible BFSI product company — cloud-native, API-first banking/insurance software sold across 97 countries as the "picks and shovels" of bank digital transformation — b
-
+Intellect is a credible, comprehensible BFSI product company — cloud-native, API-first banking/insurance software sold across 97 countries as the "picks and shovels" of bank digital transformation — but the business has stalled exactly where the bull thesis needs it to inflect: profit has been flat for two years while returns on capital have slid into the low teens (ROCE 13.7%, ROE 10.9%), barely clearing the cost of equity, and at ~₹743 the market is paying ~30x trailing for a sub-cost-of-capital compounder whose "value scales exponentially, cost linearly" promise the income statement is not yet confirming. Understandable business, real moat claims, but no margin of safety and a stalled-returns profile — this is a WATCH, not a buy.
 
 ## What the business actually does (in plain terms)
 

@@ -3,44 +3,44 @@ note_type: dossier
 ticker: INDGN
 company: "Indegene Ltd"
 sector: "Life-sciences commercialization & operations services (digital-first pharma BPO/ITES)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 305
-iv_base: 407
-iv_high: 549
-intrinsic_value_estimate: 407
-buy_below: 244
-sell_target: 549
-current_price: 523.05
+intrinsic_value_estimate: 407.0
+current_price: 515.65
 margin_of_safety_pct: -26.6
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Client concentration breaks (top 10 = 51%, top 3 'Strategic' = 24% of revenue): "loss or in-sourcing by one large pharma account is a direct earnings shock."
 cites_principles:
-  - "[[industry-context-matters]]"
   - "[[invest-in-your-circle-of-competence]]"
   - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence]]"
   - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
+  - "[[industry-context-matters]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[prioritize-quality-and-moats]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
+  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[be-cautious-when-uncertainty-is-high]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[incentive-caused-bias-distorts-judgment]]"
+  - "[[systematic-filtering-and-inversion]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+kill_criteria:
+  - "GenAI commoditizes the domain-content / regulatory-ops / omnichannel work that is the bulk of revenue — pricing power evaporates as clients in-source or pay per-token, turning a services markup into a race to the bottom. Watch revenue-per-employee and EBITDA margin, not headline revenue."
+  - "Structural margin compression continues (EBITDA margin already fell to ~17-19% and Q4 FY26 PAT dropped ~32% YoY) — confirming the work is becoming commoditized rather than a temporary mix issue."
+  - "ROCE keeps falling (26% FY23 → 16.6% FY26 as IPO equity diluted returns). If incremental capital cannot earn well above ~12% cost of capital, this is a fair business, not a wonderful one."
+  - "Client concentration breaks (top 10 = 51%, top 3 'Strategic' = 24% of revenue): loss or in-sourcing by one large pharma account is a direct earnings shock."
+  - "PE / founder block-selling (Carlyle ~10%, Brighton Park ~9.5%) turns from overhang into sustained distribution; no single owner-operator controls the company."
+created: 2026-06-16
 ---
 
 # Indegene Ltd (INDGN)
@@ -54,8 +54,7 @@ cites_principles:
 
 ## One-line thesis
 
-Indegene is the largest pure-play "digital-first commercialization" partner to global pharma — it runs the medical content, regulatory operations, omnichannel marketing and analytics that the world's
-
+Indegene is the largest pure-play "digital-first commercialization" partner to global pharma — it runs the medical content, regulatory operations, omnichannel marketing and analytics that the world's top 20 drugmakers prefer to outsource. It is understandable, asset-light, cash-generative and net-cash, and it has compounded revenue ~15-25%/yr by embedding deep in big-pharma workflows. But the moat is "domain expertise + switching cost," not a structural toll-booth, and the **same GenAI wave management sells as a tailwind is also the most credible commoditizer of its labour-arbitrage content/ops work** — and that tension is already showing up as falling margins, flat profit and a declining ROCE. At ~Rs 516 the market is pricing ~18% sustained owner-earnings growth into a business whose returns are *deteriorating*, so there is **negative margin of safety**. Right business to keep on the watchlist; wrong price and an unresolved disruption question to buy today.
 
 ## What the business actually does (in plain terms)
 

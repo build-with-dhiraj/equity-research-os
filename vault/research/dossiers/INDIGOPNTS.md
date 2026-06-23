@@ -3,47 +3,44 @@ note_type: dossier
 ticker: INDIGOPNTS
 company: "Indigo Paints Ltd"
 sector: "Decorative paints & coatings (consumer-brand, manufacturing)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: draft
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 700
-iv_base: 825
-iv_high: 1100
-intrinsic_value_estimate: 825
 intrinsic_value_low: 700
-intrinsic_value_high: 1100
-buy_below: 495
-sell_target: 1100
-current_price: 1028.65
-margin_of_safety_pct: -12.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 intrinsic_value_base: 900
+intrinsic_value_high: 1100
+current_price: 1005
+margin_of_safety_pct: -12
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
   - "[[earn-customer-trust-every-day]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
   - "[[quality-vs-price-value-proposition]]"
+  - "[[seek-predictable-businesses]]"
+  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[recognize-industry-differences-in-moats]]"
+  - "[[business-model-matters-in-capital-returns]]"
   - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+kill_criteria:
+  - "Sustained market-share loss to Birla Opus and/or Asian Paints in Tier-2/3 cities — if Indigo's core differentiated-product wedge (cement paint, floor coatings, differential-coloring) gets commoditised at the dealer level, the growth story collapses."
+  - "EBITDA margins falling below 15% on a sustained basis — the business becomes a volume game with no pricing power, not a compounder."
+  - "Apple Chemie acquisition proving a capital trap — management distracted from the core, margins compressed, and ₹200 Cr target missed by wide margin in 3 years."
+  - "Hemant Jalan stepping back or selling a meaningful block of his ~18% personal stake — the thesis is founder-led; any succession uncertainty is a conviction-reset event."
+  - "Birla Opus or JSW Paints running the industry at structurally lower margins long-term, preventing Indigo from recovering returns to 20%+ ROCE."
+forensic_verdict: CLEAN
+created: 2026-06-18
 ---
 
 # Indigo Paints Ltd (INDIGOPNTS)
@@ -57,8 +54,7 @@ cites_principles:
 
 ## One-line thesis
 
-Indigo Paints is a founder-bootstrapped, brand-differentiated #5 player in Indian decorative paints that disrupted the industry via unconventional product innovation (cement paints, floor coatings, di
-
+Indigo Paints is a founder-bootstrapped, brand-differentiated #5 player in Indian decorative paints that disrupted the industry via unconventional product innovation (cement paints, floor coatings, differential coloring) and aggressive Tier-2/3 distribution — but the Birla Opus entry has structurally compressed the industry's pricing power and returns, and the stock at ~₹1,005 is priced for a recovery that is not yet in the numbers, with no margin of safety at the current level.
 
 ## What the business actually does (in plain terms)
 

@@ -3,44 +3,42 @@ note_type: dossier
 ticker: STYRENIX
 company: "Styrenix Performance Materials Ltd"
 sector: "Specialty styrenics — ABS / SAN / Polystyrene (commodity-converter / import-substitution)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
-forensic_verdict: CLEAN
 status: watch
+conviction_level: 2
+forensic_verdict: CLEAN
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1854
-iv_base: 2472
-iv_high: 3337
-intrinsic_value_estimate: 2472
-buy_below: 1483
-sell_target: 3337
-current_price: 2273.5
+intrinsic_value_estimate: 2472.0
+current_price: 2236.0
 margin_of_safety_pct: 9.5
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[seek-enduring-moats]]"
+  - "[[prioritize-quality-and-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[demand-a-margin-of-safety]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[measure-investments-against-alternatives]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[wait-for-opportunity]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+kill_criteria:
+  - "ABS-styrene spread normalises DOWN (not up) — the thesis needs a spread recovery; if the 2021-22 spread was the cycle PEAK rather than a mid-point, mid-cycle PAT sits nearer the ₹180cr trough than the ₹300cr base, and the IV halves."
+  - "Capacity doubling delivers volume but NOT margin — import competition from Taiwan/Korea/China (which keeps ~55% of the Indian market) caps realisations so the 2x volume converts to far less than 2x PAT; watch revenue/tonne and gross spread, not tonnes."
+  - "Thailand unit fails to stabilise or the '$20M — what are we missing' question resolves badly (legacy liabilities, captive-supply dependence on INEOS, or a structurally loss-making asset)."
+  - "Capex phase extends / FCF stays negative across the cycle — a capital-intensive converter that cannot fund its own growth from owner earnings is the opposite of the businesses the vault prizes."
+  - "Auto + white-goods demand rolls over (the writer's own 'achilles heel') — a cyclical down-leg arrives before the new capacity is absorbed, leaving idle assets and trough margins simultaneously."
+created: 2026-06-13
 ---
 
 # Styrenix Performance Materials Ltd (STYRENIX)
@@ -55,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-Styrenix is India's #1 ABS/SAN producer running a genuine, well-executed capacity-doubling and import-substitution story with credible smart-money holders — but it is a commodity-spread-driven, auto-c
-
+Styrenix is India's #1 ABS/SAN producer running a genuine, well-executed capacity-doubling and import-substitution story with credible smart-money holders — but it is a **commodity-spread-driven, auto-cyclical, capital-intensive converter** whose profit does not compound (PAT flat ₹180-234cr across four years), whose ROE has collapsed from the cited 25% to ~14%, and which at ₹2,133 / 20.5x / 3x book offers **no margin of safety** on any earnings-power read that doesn't already assume the cyclical spread recovers. A good business to *track*, not a wonderful business to *own* at this price.
 
 ## What the business actually does (in plain terms)
 

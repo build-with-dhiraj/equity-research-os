@@ -3,43 +3,47 @@ note_type: dossier
 ticker: MARKSANS
 company: "Marksans Pharma Ltd"
 sector: "Pharmaceuticals — OTC & generic formulations (US/UK/Australia regulated markets, store-brand OTC)"
-brain_model: consumer-brand
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: watchlist
+conviction_level: 3
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 111
-iv_base: 148
-iv_high: 200
 intrinsic_value_estimate: 148
-buy_below: 111
-sell_target: 200
-current_price: 259.73
+current_price: 248.0
 margin_of_safety_pct: -40.4
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
   - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[know-your-circle-of-competence]]"
   - "[[stick-to-circle-of-competence]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[margin-of-safety-against-uncertainty]]"
+  - "[[measure-investments-against-alternatives]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[recognize-the-limits-of-moats]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+kill_criteria:
+  - "USFDA / MHRA regulatory action on a core site (Goa/Tevapharm, Time-Cap NY, Southport UK). For an OTC/generics exporter to regulated markets, a warning letter or import alert on a top site directly impairs the revenue base — this is the single largest binary tail risk and the thesis-breaker."
+  - "Sustained OTC/generic price erosion outrunning volume + new launches. The model leans on US store-brand OTC (>Rs 2,000 Cr, ~52% of revenue from US/NA) where pricing falls structurally; if erosion compresses EBITDA margin below the ~18% it took years to reach, the 'differentiated low-cost OTC manufacturer' thesis is falsified and it reverts to a price-taker."
+  - "Acquisition-led capital misallocation. Growth has leaned on bolt-on M&A (Time-Cap, Tevapharm-Goa); if the founder redeploys cash into dilutive or low-return deals rather than on-moat organic capacity, owner-earnings quality erodes (already visible in the FY24-25 FCF dip during the capex/working-capital build)."
+  - "Founder/promoter key-man or governance shock. Mark Saldanha is Founder-Chairman-MD — concentrated control is a strength while aligned, but any related-party, succession, or governance event in a founder-dominated small-cap is a structural kill, not a wobble."
+created: 2026-06-16
 ---
 
 # Marksans Pharma Ltd (MARKSANS)
@@ -53,8 +57,7 @@ cites_principles:
 
 ## One-line thesis
 
-Marksans Pharma is a founder-led (Mark Saldanha), India-based maker of OTC and generic pharmaceutical formulations that it sells largely into regulated Western markets — the US/North America (~52% of
-
+Marksans Pharma is a founder-led (Mark Saldanha), India-based maker of **OTC and generic pharmaceutical formulations** that it sells largely into *regulated* Western markets — the US/North America (~52% of revenue, big in **store-brand OTC** — the unbranded analgesics/cough-cold/GI products that sit on Walgreens/CVS shelves under the retailer's own label), the UK/Europe, and Australia/NZ — and it has compounded revenue ~17% and PAT ~16% over four years to a record FY26 (Rev ~Rs 2,951 Cr, PAT ~Rs 418 Cr, EBIT margin ~20%, ROCE ~17%, modest net cash). The business is *real and well-run*, but it is a **scale-and-execution low-cost OTC/generic manufacturer**, not a wide-moat consumer franchise: its advantages are cost position, regulatory track record across multiple agencies, and a deepening OTC product pipeline — durable enough to earn a fair price, but **exposed to permanent generic price erosion and binary USFDA/MHRA site risk**, and at ~Rs 248 (≈27× trailing, ~92% of the 52-week high) it offers **no margin of safety** against either. Good business, wrong price — and not a FOREVER.
 
 ## What the business actually does (in plain terms)
 

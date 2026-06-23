@@ -3,47 +3,44 @@ note_type: dossier
 ticker: JYOTHYLAB
 company: "Jyothy Labs Ltd"
 sector: "FMCG — fabric care, dishwash, household insecticides, personal care"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
-forensic_verdict: CLEAN
 status: draft
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: caution
-iv_low: 200
-iv_base: 247
-iv_high: 330
-intrinsic_value_estimate: 247
 intrinsic_value_low: 200
-intrinsic_value_high: 330
-buy_below: 186
-sell_target: 330
-current_price: 202.09
-margin_of_safety_pct: 24.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-18
 intrinsic_value_base: 270
+intrinsic_value_high: 330
+current_price: 205
+margin_of_safety_pct: 24
+forensic_verdict: CLEAN
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[capital-allocation-matters]]"
   - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[seek-companies-with-strong-capital-return]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[earn-customer-trust-every-day]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[quality-vs-price-value-proposition]]"
+  - "[[seek-predictable-businesses]]"
   - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[align-incentives-for-franchise-success]]"
+  - "[[business-model-matters-in-capital-returns]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[preserve-culture-and-low-markup-for-moat]]"
+  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[complexity-scorecard-financial-statements]]"
+kill_criteria:
+  - "Ujala fabric-whitener volume share falls structurally (market-share data 3 consecutive quarters below 60% in the category) — the thesis rests on Ujala's dominance; erosion there is a thesis breach, not a cycle."
+  - "Exo liquid dishwash fails to compensate for Pril volume within 4 quarters of the Henkel exit — if the switch rate to Exo is below 50%, the Henkel loss is a permanent revenue hole."
+  - "EBITDA margins compress below 12% on a sustained basis — signals FMCG pricing power is genuinely impaired, not just cost-cycle pressure."
+  - "Promoter family succession fractures — MP Ramachandran Family Trust structure creates complexity; a dispute between trust beneficiaries would impair management continuity."
+  - "Debt taken on for acquisitions in non-adjacents at premium multiples — today's cash pile is a virtue; destroy it through undisciplined M&A and the balance-sheet quality thesis evaporates."
+created: 2026-06-18
 ---
 
 # Jyothy Labs Ltd (JYOTHYLAB)
@@ -56,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-Jyothy Labs is a second-tier FMCG compounder built on one genuinely dominant brand (Ujala fabric whitener, near-monopoly in its category) and three solid challenger brands (Exo, Henko, Margo), run by
-
+Jyothy Labs is a second-tier FMCG compounder built on one genuinely dominant brand (Ujala fabric whitener, near-monopoly in its category) and three solid challenger brands (Exo, Henko, Margo), run by a founder family with skin-in-the-game, zero debt, and Rs 1,000 cr cash — but the thesis is clouded by sub-par revenue growth (3.5% value, FY26), margin pressure from commodity inputs, and the just-crystallised Pril license loss that removes a growth engine. At ~Rs 205 (near 52-week low), the stock is approximately at fair value on base-case owner-earnings — not the margin of safety a lifetime hold demands.
 
 ## What the business actually does (in plain terms)
 

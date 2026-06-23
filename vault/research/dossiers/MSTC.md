@@ -3,46 +3,40 @@ note_type: dossier
 ticker: MSTC
 company: "MSTC Limited"
 sector: "PSU e-commerce / e-auction & e-procurement platform; recycling (ferrous scrap, end-of-life vehicles) & emerging EPR-certificate exchange"
-brain_model: platform
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 275
-iv_base: 366
-iv_high: 495
-intrinsic_value_estimate: 366
-buy_below: 275
-sell_target: 495
+intrinsic_value_estimate: 366.77
 current_price: 555.75
 margin_of_safety_pct: -34.0
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
-- "EPR/ETP optionality fails to convert: "if the 7x-take-rate CPCB exchange doesn't ramp into real P&L by FY28, the only thing justifying a price above demonstrated-growth fair value evaporates and the stock de-rates to a low-growth ~8% legacy compounder."
-- "Government policy reversal: "the e-auction monopoly is court/policy-mandated, not contractual — a change in GoI procurement rules or a captive-portal (GeM-style) substitution removes the moat overnight."
-- "PSU capital allocation drift: "the just-announced web-based travel/tour-agency diversification is the textbook 'PSU di-worsification' signal; if cash is steered into non-core ventures instead of dividends/core platform, the owner-earnings thesis breaks."
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[recognize-and-avoid-negative-lollapalooza]]"
+  - "[[use-inversion-to-avoid-adverse-outcomes]]"
+  - "[[do-not-outsource-your-investment-judgment]]"
+  - "[[avoid-businesses-with-inherent-conflicts-and-immorality]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[owner-earnings-matter-more-than-reported-earnings]]"
+  - "[[focus-on-owners-earnings]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
   - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[whole-worldview-rational-lifelong-wealth-building-r3]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[focus-on-durable-moats]]"
+  - "[[seek-enduring-moats]]"
+  - "[[widen-moats-for-durable-advantage]]"
+  - "[[focus-on-long-term-business-health]]"
+kill_criteria:
+  - "Government policy reversal: the e-auction monopoly is court/policy-mandated, not contractual — a change in GoI procurement rules or a captive-portal (GeM-style) substitution removes the moat overnight."
+  - "PSU capital allocation drift: the just-announced web-based travel/tour-agency diversification is the textbook 'PSU di-worsification' signal; if cash is steered into non-core ventures instead of dividends/core platform, the owner-earnings thesis breaks."
+  - "EPR/ETP optionality fails to convert: if the 7x-take-rate CPCB exchange doesn't ramp into real P&L by FY28, the only thing justifying a price above demonstrated-growth fair value evaporates and the stock de-rates to a low-growth ~8% legacy compounder."
+  - "Standard Chartered contingent liability (~Rs 143.6 cr, FY08-09 export bills) crystallises against MSTC after the adverse DRAT/limitation rulings."
+created: 2026-06-11
 ---
 
 # MSTC Limited (MSTC)
@@ -56,8 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-MSTC is a genuinely high-quality, asset-light, net-cash PSU monopoly on government e-auctions earning ~59% margins and 30% ROCE — a wonderful business — but after a scrappage-policy rally to ~Rs 556 t
-
+MSTC is a genuinely high-quality, asset-light, net-cash PSU monopoly on government e-auctions earning ~59% margins and 30% ROCE — a wonderful *business* — but after a scrappage-policy rally to ~Rs 556 the *price* has run ~52% above the pipeline's reverse-DCF fair value, so it fails the only filter that was ever going to gate it: margin of safety. The entire bull case now rests on un-demonstrated EPR-exchange optionality, which is a bet, not a margin of safety.
 
 ## What the business actually does (in plain terms)
 

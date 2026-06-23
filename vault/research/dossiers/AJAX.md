@@ -3,43 +3,38 @@ note_type: dossier
 ticker: AJAX
 company: "Ajax Engineering Ltd"
 sector: "Specialty Mfg & Capital Goods — mechanised concrete equipment (Self-Loading Concrete Mixers, boom/concrete pumps)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: researching
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 321
-iv_base: 428
-iv_high: 578
-intrinsic_value_estimate: 428
-buy_below: 321
-sell_target: 578
+intrinsic_value_estimate: 428.0
 current_price: 570.0
 margin_of_safety_pct: -33.2
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[scale-creates-self-reinforcing-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[defend-and-improve-your-moat]]"
+  - "[[moats-drive-long-term-business-value]]"
+  - "[[reevaluate-moats-over-time]]"
+  - "[[seek-enduring-moats]]"
+  - "[[focus-on-durable-moats]]"
+  - "[[widen-moats-for-durable-advantage]]"
+  - "[[owner-earnings-focus]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-long-term-business-health]]"
+  - "[[preserve-culture-and-management-quality]]"
+  - "[[intrinsic-value-discount-to-value]]"
+kill_criteria:
+  - "A deep-pocketed multinational (Schwing Stetter, Putzmeister/XCMG, KYB-Conmat) or a low-cost domestic challenger takes durable SLCM share — the slide from 86% (FY22) to ~73.5% (FY26) becomes a trend, not a transition artefact, proving the lead was contestable rather than a true moat."
+  - "A multi-year construction/government-capex downturn (not the FY26 emission-norm air-pocket) collapses SLCM volumes — demand is ~70% tied to government-funded projects and is genuinely cyclical."
+  - "The CFO transition (Ketan Pendse, eff. 2 Jun 2026, after the interim-CFO churn) surfaces governance or earnings-quality problems, OR promoter conduct (80% holding) turns owner-unfriendly (pledging, related-party leakage, selling into the float)."
+created: 2026-06-11
 ---
 
 # Ajax Engineering Ltd (AJAX)
@@ -52,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-Ajax created India's self-loading-concrete-mixer (SLCM) category in 1992 and still dominates it (~73.5% domestic share) behind an asset-light assembly model, dealer/service network and installed-base
-
+Ajax created India's self-loading-concrete-mixer (SLCM) category in 1992 and still dominates it (~73.5% domestic share) behind an asset-light assembly model, dealer/service network and installed-base flywheel that throws off 24% ROCE with zero debt — a genuinely good, understandable business whose FY26 profit dip is a one-off emission-norm transition, **but whose share is visibly eroding from its peak and whose price (Heroic, ~25–33% above a reverse-DCF fair value) offers no margin of safety today.** A wonderful-ish business at a demanding price: Bench, not Buy.
 
 ## What the business actually does (in plain terms)
 

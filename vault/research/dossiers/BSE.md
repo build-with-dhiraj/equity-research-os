@@ -3,47 +3,47 @@ note_type: dossier
 ticker: BSE
 company: "BSE Ltd"
 sector: "Market infrastructure / listed stock exchange (transaction-charge toll-booth)"
-brain_model: platform
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: researching
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 1305
-iv_base: 1740
-iv_high: 2349
 intrinsic_value_estimate: 1740
-buy_below: 2300
-sell_target: 2349
-current_price: 4041.9
+current_price: 4041
 margin_of_safety_pct: -57.0
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-13
-- "NSE IPO (DRHP ~Jun 2026, listing eyed pre-Dec 2026) de-rates the whole exchange complex: "a larger, more dominant listed comparable compresses BSE's scarcity premium and re-anchors exchange multiples — the multiple-reversion risk that already dominates the IRR math."
-- "SEBI F&O suppression escalates from redistributive to destructive: "the next regulatory turn (further weekly-expiry cuts, larger lot-size hikes, a derivatives turnover tax, or curbs that hit PREMIUM turnover not just notional) finally shrinks BSE's fee base rather than reshuffling share toward it. The fastest-growing revenue line is policy-hostage — watch premium-turnover share AND absolute premium turnover, not headline contract counts."
-beats_index_hurdle: false
 expected_irr_pct: 4.0
+beats_index_hurdle: false
+buy_below: 2300
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[stick-to-circle-of-competence]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[owner-earnings-focus]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[demand-a-large-margin-of-safety]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[wait-for-opportunity]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+  - "[[beware-pavlovian-association-bias]]"
+  - "[[hold-quality-businesses-long-term]]"
+  - "[[focus-on-few-wonderful-businesses]]"
+kill_criteria:
+  - "SEBI F&O suppression escalates from redistributive to destructive: the next regulatory turn (further weekly-expiry cuts, larger lot-size hikes, a derivatives turnover tax, or curbs that hit PREMIUM turnover not just notional) finally shrinks BSE's fee base rather than reshuffling share toward it. The fastest-growing revenue line is policy-hostage — watch premium-turnover share AND absolute premium turnover, not headline contract counts."
+  - "NSE re-takes Sensex-options share via a fee cut. NSE retains the liquidity-network advantage and the pricing power to defend; if it chooses to compete BSE's cheap-fee strategy away, BSE's clawback reverses off a low base."
+  - "NSE IPO (DRHP ~Jun 2026, listing eyed pre-Dec 2026) de-rates the whole exchange complex: a larger, more dominant listed comparable compresses BSE's scarcity premium and re-anchors exchange multiples — the multiple-reversion risk that already dominates the IRR math."
+  - "Governance/control failure at the clearing/SRO layer escalates from the Rs 5.05 cr ICCL fine (2025) to a systemic risk-management or settlement-integrity event — for a market-infrastructure institution, a clearing failure is existential, not a fine."
+created: 2026-06-13
 ---
 
 # BSE Ltd (BSE)
@@ -59,8 +59,7 @@ cites_principles:
 
 ## One-line thesis
 
-BSE is a genuinely high-quality, asset-light, near-debt-free toll-booth on Indian capital markets (ROE ~37%, ROCE ~45%, ~22% payout) — but it is the #2 player in a network-effect business where scale
-
+BSE is a genuinely high-quality, asset-light, near-debt-free toll-booth on Indian capital markets (ROE ~37%, ROCE ~45%, ~22% payout) — but it is the **#2 player in a network-effect business where scale favours the leader (NSE)**, its fastest-growing revenue line (Sensex index options) is the exact thing SEBI is actively suppressing, and after a violent 2024-25 re-rating to ~65× trailing earnings the price has already paid for the bull case twice over; the conservative expected long-term IRR from Rs 4,041 is ~3-5%, which does **not** clear the ~10% index hurdle, so this is a watchlist name to revisit on a ~40%+ drawdown, not a buy.
 
 ## What the business actually does (in plain terms)
 

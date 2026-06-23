@@ -1,49 +1,26 @@
 ---
 ticker: DODLA
-company: "Dodla Dairy Ltd"
+company: Dodla Dairy Ltd
 nse_symbol: DODLA
-sector: "Dairy / Branded consumer staples (South India)"
-brain_model: consumer-brand
 model: consumer-brand
-machinery: v2
-graded: 2026-06-19
+sector: Dairy / Branded consumer staples (South India)
 verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
+conviction_v2: 3
 iv_low: 676
 iv_base: 803
 iv_high: 930
-intrinsic_value_estimate: 803
+live_price: 1091.9
 buy_below: 602
-sell_target: 930
-current_price: 1114.9
-margin_of_safety_pct: -36.0
+mos_pct: -36
 required_mos_pct: 25
 clears_bar: false
 beats_index: false
-conviction_v2: 3
 data_quality: SOURCED
-live_price: 1091.9
-mos_pct: -36
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
+graded: 2026-06-16
+machinery: v2
 ---
 
 # Dodla Dairy (DODLA) — v2 dossier
-## One-line thesis
-
-Dodla Dairy Ltd — v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.
-
 
 ## 1. Business / understanding gate
 Dodla Dairy is a South-India-centric (Andhra Pradesh, Telangana, Karnataka, plus

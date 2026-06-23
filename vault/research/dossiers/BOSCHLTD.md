@@ -3,44 +3,43 @@ note_type: dossier
 ticker: BOSCHLTD
 company: "Bosch Ltd"
 sector: "Auto components (powertrain / fuel-injection, mobility electronics, industrial & consumer goods)"
-brain_model: capital-goods
-machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
-understanding: in
 status: study
+conviction_level: 3
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 20445
-iv_base: 27260
-iv_high: 36801
 intrinsic_value_estimate: 27260
-buy_below: 20445
-sell_target: 36801
-current_price: 40040.0
+current_price: 39045.0
 margin_of_safety_pct: -43.2
-required_mos_pct: 25
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Multiple de-rating: "bought at ~41x trailing / ~43% above conservative fair value, a reversion to a normal 25-30x band is a permanent ~30-40% capital loss even if the business does fine."
 cites_principles:
+  - "[[invest-in-your-circle-of-competence]]"
+  - "[[invest-in-what-you-understand]]"
+  - "[[stick-to-your-circle-of-competence]]"
+  - "[[industry-context-matters]]"
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[capital-allocation-matters]]"
+  - "[[owner-oriented-analysis]]"
   - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[invest-only-when-value-is-obvious]]"
+  - "[[be-willing-to-walk-away-from-bad-deals]]"
+  - "[[systematic-filtering-and-inversion]]"
+  - "[[first-conclusion-bias-and-inconsistency-avoidance]]"
+kill_criteria:
+  - "EV transition hollows out the powertrain/fuel-injection cash cow faster than the new mobility-electronics + JV businesses can replace it — diesel/ICE injection is the segment with the deepest moat AND the most disruption exposure."
+  - "Multiple de-rating: bought at ~41x trailing / ~43% above conservative fair value, a reversion to a normal 25-30x band is a permanent ~30-40% capital loss even if the business does fine."
+  - "Royalty / related-party leakage from the German parent escalating, or the Indian listco relegated to a low-value-add assembly/distribution arm while the parent keeps the high-IP EV powertrain economics."
+  - "Indian auto-production stagnation (the named structural risk) compressing volumes through a cycle without the EV pivot maturing."
+created: 2026-06-16
 ---
 
 # Bosch Ltd (BOSCHLTD)
@@ -54,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-Bosch Ltd is the Indian listed arm of Robert Bosch GmbH — a genuinely high-quality, net-cash, ~20-24%-ROCE auto-components franchise with a real technology/scale moat in powertrain, fuel-injection, mo
-
+Bosch Ltd is the Indian listed arm of Robert Bosch GmbH — a genuinely high-quality, net-cash, ~20-24%-ROCE auto-components franchise with a real technology/scale moat in powertrain, fuel-injection, mobility electronics and braking. But two things keep it off the buy-list: the deepest part of its moat (ICE/diesel fuel-injection) sits squarely in the path of the EV transition, and at ~Rs 39,045 (~41x trailing earnings) the market is paying ~43% ABOVE a conservative fair value — there is no margin of safety, only a margin of danger. A wonderful business at an unwonderful price.
 
 ## What the business actually does (in plain terms)
 

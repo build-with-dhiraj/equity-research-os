@@ -3,47 +3,56 @@ note_type: dossier
 ticker: RPGLIFE
 company: "RPG Life Sciences Ltd"
 sector: "Pharmaceuticals — domestic formulations + API (specialty & generic)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watch
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: weak
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 2000
-iv_base: 2350
-iv_high: 2650
-intrinsic_value_estimate: 2350
 intrinsic_value_low: 2000
+intrinsic_value_estimate: 2350
 intrinsic_value_high: 2650
-buy_below: 1410
-sell_target: 2650
-current_price: 2276.7
+current_price: 2297.7
 margin_of_safety_pct: 2.2
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "The thesis was the jockey, and the jockey already left — if the new team's first full 1-2 years confirm sub-IPM sales and flat/declining normalized PAT, the 'leadership = margin of safety' story is dead, not paused. (Tripped early: "FY26 rev +8.3% vs the IPM-beating ~18% under Sikri.)"
 required_margin_of_safety_pct: 40
+sell_target: 2650
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[owner-earnings-focus]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
+  - "[[insist-on-margin-of-safety-in-price]]"
+  - "[[circle-of-competence-and-margin-of-safety]]"
+  - "[[focus-on-quality-over-cheapness]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[opportunity-cost-and-capital-allocation]]"
+  - "[[opportunity-cost-new-investment-versus-cash-or-holding]]"
+  - "[[opportunity-cost-shapes-capital-allocation-r3]]"
+  - "[[opportunity-cost-as-cost-of-capital]]"
+  - "[[overdiversification-dilutes-returns]]"
+  - "[[play-in-your-circle-of-competence]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[beware-inconsistency-avoidance]]"
+  - "[[actively-counter-biases]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[beware-pavlovian-association-bias]]"
+  - "[[seek-disconfirming-evidence]]"
+kill_criteria:
+  - "The thesis was the jockey, and the jockey already left — if the new team's first full 1-2 years confirm sub-IPM sales and flat/declining normalized PAT, the 'leadership = margin of safety' story is dead, not paused. (Tripped early: FY26 rev +8.3% vs the IPM-beating ~18% under Sikri.)"
+  - "FCF stays negative or barely positive while capex rises — a sub-₹750cr-revenue pharma that cannot self-fund growth AND compound owner-earnings is not the high-ROIC, low-reinvestment machine the multiple assumes."
+  - "Multiple stays above ~4× sales / 30× earnings while growth decelerates — paying a premium-execution price for sub-execution is the inverse of margin of safety; the de-rating risk alone can cost years of return."
+  - "A quality-of-earnings repeat — another one-off (land, other income) flattering a year where the operating business did not actually grow."
+created: 2026-06-16
 ---
 
 # RPG Life Sciences Ltd (RPGLIFE)
@@ -55,10 +64,9 @@ cites_principles:
 > 52-wk ₹1,733–2,725 → only **~15.7% off the high** (no margin of safety) · P/E 33.0 (fwd **80**) · P/B 6.3 · P/S **~5.4×** · net cash (cash ₹275cr vs debt ₹20cr)
 > Pitched by **antifragilethinking** (free dedicated pitch, 2026-01-30) — but **the author himself has NOT re-entered and is explicitly waiting for the new team to re-prove execution.** That single fact governs this entire grade.
 
-## One-line thesis
+## One-line thesis (and why it is on WATCH, not BUY)
 
-RPG Life Sciences is a genuinely high-quality, net-cash, high-ROCE small-cap pharma that executed a real 2018→2025 turnaround — but the entire bull case was the jockey, not the horse, and the jockey (
-
+RPG Life Sciences is a genuinely high-quality, net-cash, high-ROCE small-cap pharma that executed a real 2018→2025 turnaround — but the entire bull case was *the jockey, not the horse*, and the jockey (Yugal Sikri) has left. The pitching author's own closing words are that, absent Sikri's "visible, repeatable execution," fair value sits **below 4× sales** and he has not re-entered. The numbers now confirm his caution — sales growth has slowed sharply (FY26 ~8% vs the ~18% IPM-beating pace under Sikri), normalized PAT is flat, ROCE compressed 43%→24%, FY26 FCF turned *negative*, and the stock trades **above** the author's own 4× ceiling at ~5.4× sales, only ~16% off its 52-week high. Wonderful-ish business, demonstrably *not* a fair price, with the one variable the thesis depended on now removed. That is the textbook definition of a **watch**, not a buy.
 
 ## Author's voice (antifragilethinking) — grounded in the capture
 

@@ -3,43 +3,37 @@ note_type: dossier
 ticker: JTLIND
 company: "JTL Industries Ltd"
 sector: "Structural Steel / ERW Pipes & Tubes (Infra, Solar, Defence, non-ferrous transition)"
-brain_model: commodity-cyclical
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watchlist
+conviction_level: 2
 filter_1_circle: partial
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 0
-iv_base: 0
-iv_high: 0
-intrinsic_value_estimate: 0
-buy_below: 0
-sell_target: 0
-current_price: 79.69
+intrinsic_value_estimate: "63 (20x FY27E EPS 3.17) — mid-cycle normalized; bull case 88 (22x FY28E)"
+current_price: 71.3
 margin_of_safety_pct: -11.2
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[do-not-be-charmed-by-moats-alone]]"
+  - "[[prioritize-durable-competitive-advantage]]"
+  - "[[focus-on-durable-competitive-advantage]]"
+  - "[[evaluate-business-quality-and-moat]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[owner-earnings-vs-accounting-earnings]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[owner-earnings-focus]]"
   - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[focus-on-intrinsic-value-not-accounting-noise]]"
+  - "[[focus-on-intrinsic-value-not-accounting-numbers]]"
+kill_criteria:
+  - "Steel HRC-Patra spread compresses below Rs 5/kg structurally — the entire margin thesis rests on a Rs 6-7/kg processing spread."
+  - "Value-added mix (DFT/API/defence) stalls below 40% by FY28 — the 'commodity-to-speciality' transition is the entire investment thesis; if it doesn't materialise, this is just a cyclical steel pipe stock at a 20x P/E."
+  - "Working capital days rise beyond 180 from the current 147 — capital intensity could erode whatever owner-earnings the P&L shows."
+  - "Promoter holding drops below 45% without a disclosed reason — already down from 56% (Mar 2023) to 49% (Dec 2025) and the trajectory matters."
+  - "RCI (brass/defence) fails to contribute meaningful revenue by FY28 — the defence foil story is optionality, not a funded thesis; any write-down or capacity underutilisation here kills the diversification narrative."
+created: 2026-06-11
 ---
 
 # JTL Industries Ltd (JTLIND)
@@ -53,8 +47,7 @@ cites_principles:
 
 ## One-line thesis
 
-JTL is a mid-sized ERW steel-pipe manufacturer genuinely shifting from commodity volume to value-added (DFT structural pipes, API-grade, power-transmission towers) and making a credible but unproven f
-
+JTL is a mid-sized ERW steel-pipe manufacturer genuinely shifting from commodity volume to value-added (DFT structural pipes, API-grade, power-transmission towers) and making a credible but unproven foray into defence-grade brass foils — a real operational improvement story, but at the current Rs 71 price it trades at a premium to mid-cycle normalized earnings, leaving no margin of safety for a cyclical business with no structural moat.
 
 ## What the business actually does (in plain terms)
 

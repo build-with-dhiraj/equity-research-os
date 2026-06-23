@@ -3,44 +3,43 @@ note_type: dossier
 ticker: MAHLOG
 company: "Mahindra Logistics Ltd"
 sector: "Integrated freight & logistics (3PL — contract logistics, warehousing, last-mile, freight forwarding)"
-brain_model: general
-machinery: v2
-graded: 2026-06-19
-verdict: AVOID
-verdict_v2: AVOID
-conviction_level: 2
-understanding: in
 status: watching
+conviction_level: 2
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 150
-iv_base: 200
-iv_high: 270
-intrinsic_value_estimate: 200
-buy_below: 120
-sell_target: 270
-current_price: 356.1
+intrinsic_value_estimate: 200.0
+current_price: 348.2
 margin_of_safety_pct: -74.1
-required_mos_pct: 40
-clears_bar: false
-kill_criteria: 
-created: 2026-06-16
-- "Q4 FY26 profit proves to be a one-off: "PAT relapses to break-even or loss for 2+ of the next 4 quarters — the 'return to profitability' narrative was a restructuring blip, not a durable margin step-up."
 cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[seek-moats-and-owner-minded-management]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[owner-oriented-analysis]]"
+  - "[[capital-allocation-matters]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[demand-margin-of-safety-in-price]]"
+  - "[[quality-over-price-in-investing]]"
+  - "[[invest-only-when-value-is-obvious]]"
+  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[opportunity-cost-in-investing]]"
+  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
+  - "[[play-in-your-circle-of-competence]]"
+  - "[[vaguely-right-beats-precisely-wrong]]"
+  - "[[systematic-filtering-and-inversion]]"
+kill_criteria:
+  - "Q4 FY26 profit proves to be a one-off: PAT relapses to break-even or loss for 2+ of the next 4 quarters — the 'return to profitability' narrative was a restructuring blip, not a durable margin step-up."
+  - "Consolidated ROCE fails to climb toward ~12% (cost of capital) over FY27-FY28 and stays stuck at 6-8% — confirms a structurally sub-economic 3PL that destroys value while it grows."
+  - "FCF turns negative or collapses as lease-funded warehousing capex outruns operating cash — the one thing currently holding the thesis together (cash > GAAP) breaks."
+  - "Mahindra-group captive volume share rises (re-concentration) or a major non-captive client is lost — the business is revealed as a captive cost-centre, not an independent franchise with pricing power."
+  - "A genuinely capital-efficient compounder (ROCE >18%, real moat) becomes available at a comparable or lower price — opportunity cost kills a no-moat 3PL outright."
+created: 2026-06-16
 ---
 
 # Mahindra Logistics Ltd (MAHLOG)
@@ -54,8 +53,7 @@ cites_principles:
 
 ## One-line thesis
 
-Mahindra Logistics is a structurally low-margin third-party-logistics (3PL) operator that just printed its first clearly profitable quarter after two years of GAAP losses — the bull case is an early-i
-
+Mahindra Logistics is a structurally low-margin third-party-logistics (3PL) operator that just printed its first clearly profitable quarter after two years of GAAP losses — the bull case is an early-innings operating-leverage turnaround, but the business has no durable moat, earns a return on capital below its cost of capital, and trades at ~21x forward and *above* the high end of any cash-based intrinsic value, so the market is paying for a recovery that is exactly one quarter old. Wonderful it is not; even "fair price" it is not.
 
 ## Source — what the writer actually said (and the honest gap)
 
