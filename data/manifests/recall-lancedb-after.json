@@ -8,23 +8,23 @@
   "per_question": [
     {
       "question": "How can focusing on a limited number of investment opportunities lead to superior results?",
-      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-few-great-opportunities.md",
+      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-few-high-conviction-opportunities.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 3,
       "matched": [
-        "vault/mentors/charlie-munger/atomic/focus-on-few-great-opportunities.md"
+        "vault/mentors/charlie-munger/atomic/focus-on-few-high-conviction-opportunities.md"
       ],
       "topk": [
-        "vault/mentors/charlie-munger/atomic/focus-on-few-great-opportunities.md",
-        "vault/mentors/warren-buffett/atomic/temperament-and-patience-outperform-activity.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-opportunities.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-few-high-conviction-opportunities.md",
-        "vault/mentors/warren-buffett/atomic/concentrate-capital-in-best-ideas.md",
-        "vault/mentors/warren-buffett/atomic/capital-allocation-flexibility.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-decisions.md",
-        "vault/mentors/charlie-munger/atomic/concentrate-not-diversify.md",
         "vault/mentors/charlie-munger/atomic/avoid-illusion-of-expertise-in-many-fields.md",
-        "vault/mentors/charlie-munger/atomic/concentrate-on-understood-businesses.md"
+        "vault/mentors/warren-buffett/atomic/concentration-over-diversification-for-outperformance.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-few-high-conviction-opportunities.md",
+        "vault/mentors/warren-buffett/atomic/temperament-and-patience-outperform-activity.md",
+        "vault/mentors/warren-buffett/atomic/systematic-capital-allocation.md",
+        "vault/mentors/charlie-munger/atomic/concentrated-bets-over-diversification.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-decisions.md",
+        "vault/mentors/warren-buffett/atomic/concentrate-capital-in-best-ideas.md",
+        "vault/mentors/charlie-munger/atomic/lean-operations-avoid-bureaucracy.md",
+        "vault/mentors/charlie-munger/atomic/avoid-overdiversification.md"
       ]
     },
     {
@@ -37,15 +37,15 @@
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/seek-inefficiently-priced-securities.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/warren-buffett/atomic/ignore-short-term-earnings-fluctuations.md",
         "vault/mentors/charlie-munger/atomic/focus-on-inefficient-small-markets.md",
-        "vault/mentors/warren-buffett/atomic/margin-of-safety-through-purchase-price.md",
         "vault/mentors/warren-buffett/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
         "vault/mentors/warren-buffett/atomic/market-inefficiency-creates-opportunity.md",
-        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
-        "vault/mentors/warren-buffett/atomic/market-efficiency-but-not-perfection.md",
-        "vault/mentors/warren-buffett/atomic/maintain-margin-of-safety.md",
-        "vault/mentors/charlie-munger/atomic/market-is-fairly-efficient-but-not-perfect.md"
+        "vault/mentors/charlie-munger/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/warren-buffett/atomic/margin-of-safety-through-purchase-price.md",
+        "vault/mentors/warren-buffett/atomic/avoid-excessive-activity-and-short-termism-in-investing.md",
+        "vault/mentors/warren-buffett/atomic/demand-a-margin-of-safety-in-valuations.md",
+        "vault/mentors/warren-buffett/atomic/market-efficiency-but-not-perfection.md"
       ]
     },
     {
@@ -58,14 +58,14 @@
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/minimize-share-issuance.md",
-        "vault/mentors/warren-buffett/atomic/form-of-consideration-is-secondary-to-economic-value.md",
+        "vault/mentors/charlie-munger/atomic/buybacks-only-when-stock-is-below-intrinsic-value.md",
         "vault/mentors/warren-buffett/atomic/prefer-cash-acquisitions-over-stock.md",
         "vault/mentors/charlie-munger/atomic/avoid-dilution-by-valuing-what-you-give-vs-get.md",
-        "vault/mentors/warren-buffett/atomic/shareholder-value-dilution-must-be-weighed-carefully.md",
-        "vault/mentors/charlie-munger/atomic/form-of-consideration-is-secondary-to-value.md",
-        "vault/mentors/warren-buffett/atomic/buybacks-only-when-undervalued.md",
-        "vault/mentors/charlie-munger/atomic/beware-dilution-from-bad-deals.md",
+        "vault/mentors/warren-buffett/atomic/form-of-consideration-is-secondary-to-economic-value.md",
         "vault/mentors/warren-buffett/atomic/beware-of-dilution-from-overpaying.md",
+        "vault/mentors/warren-buffett/atomic/shareholder-value-dilution-must-be-weighed-carefully.md",
+        "vault/mentors/charlie-munger/atomic/beware-dilution-from-bad-deals.md",
+        "vault/mentors/warren-buffett/atomic/form-of-currency-should-match-seller-needs-but-value-must-be-equal.md",
         "vault/mentors/charlie-munger/atomic/value-received-over-form-of-payment.md"
       ]
     },
@@ -73,21 +73,21 @@
       "question": "How does customer loyalty contribute to a company's competitive advantage?",
       "source_note": "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md",
       "hit": true,
-      "first_hit_rank": 8,
+      "first_hit_rank": 10,
       "matched": [
         "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md"
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/customer-love-as-indicator-of-moat.md",
-        "vault/mentors/charlie-munger/atomic/seek-businesses-with-sticky-products-and-wide-moats.md",
-        "vault/mentors/warren-buffett/atomic/superior-customer-service-creates-advantage.md",
         "vault/mentors/warren-buffett/atomic/focus-on-quality-and-value.md",
-        "vault/mentors/warren-buffett/atomic/businesses-need-quality-and-service.md",
-        "vault/mentors/warren-buffett/atomic/seek-businesses-with-sticky-products-and-customer-loyalty.md",
-        "vault/mentors/charlie-munger/atomic/seek-durable-competitive-advantage.md",
-        "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md",
+        "vault/mentors/warren-buffett/atomic/superior-customer-service-creates-advantage.md",
+        "vault/mentors/charlie-munger/atomic/seek-businesses-with-sticky-products-and-wide-moats.md",
         "vault/mentors/warren-buffett/atomic/brand-affinity-as-moat.md",
-        "vault/mentors/charlie-munger/atomic/seek-businesses-with-durable-competitive-advantages.md"
+        "vault/mentors/warren-buffett/atomic/seek-businesses-with-sticky-products-and-customer-loyalty.md",
+        "vault/perspectives/prashant-khemka/atomic/durable-advantage-through-operational-excellence.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-source-identification.md",
+        "vault/mentors/warren-buffett/atomic/businesses-need-quality-and-service.md",
+        "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md"
       ]
     },
     {
@@ -101,56 +101,56 @@
       "topk": [
         "vault/mentors/warren-buffett/atomic/practice-patience-and-independent-thinking.md",
         "vault/mentors/charlie-munger/atomic/think-independently-avoid-herd-behavior.md",
-        "vault/mentors/charlie-munger/atomic/beware-social-proof-in-investing.md",
+        "vault/mentors/charlie-munger/atomic/avoid-fomo-and-the-crowd.md",
         "vault/mentors/charlie-munger/atomic/beware-psychological-bias-in-investment-decisions.md",
-        "vault/mentors/charlie-munger/atomic/independent-thinking-incentives.md",
-        "vault/mentors/charlie-munger/atomic/avoid-the-crowd-and-trust-your-process.md",
+        "vault/mentors/charlie-munger/atomic/beware-social-proof-in-investing.md",
         "vault/mentors/charlie-munger/atomic/understand-and-counteract-human-nature.md",
-        "vault/mentors/warren-buffett/atomic/do-not-talk-up-your-investments.md",
-        "vault/mentors/warren-buffett/atomic/think-independently-and-avoid-groupthink.md",
-        "vault/mentors/charlie-munger/atomic/time-richness-over-early-retirement.md"
+        "vault/mentors/warren-buffett/atomic/stick-to-what-is-important-and-knowable.md",
+        "vault/mentors/warren-buffett/atomic/avoid-rear-view-mirror-investing.md",
+        "vault/mentors/charlie-munger/atomic/avoid-speculation-and-frenzy.md",
+        "vault/mentors/charlie-munger/atomic/independent-thinking-incentives.md"
       ]
     },
     {
       "question": "Why is compounding considered so important for long-term investors like Buffett and Munger?",
       "source_note": "vault/_moc/themes/compounding.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 2,
       "matched": [
         "vault/_moc/themes/compounding.md"
       ],
       "topk": [
+        "vault/_synthesis/shareholder-letters-on-patience-and-the-compounding-machine.md",
         "vault/_moc/themes/compounding.md",
-        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
         "vault/mentors/charlie-munger/atomic/minimize-catastrophic-losses-to-enable-compounding.md",
-        "vault/mentors/charlie-munger/atomic/compound-knowledge-through-reading.md",
+        "vault/_synthesis/insurance-float-and-disciplined-capital-allocation-compounding.md",
+        "vault/perspectives/motilal-wcs/atomic/focus-on-compounding-stocks.md",
         "vault/mentors/charlie-munger/raw/why-buffett-cuban-and-munger-all-hate-diversification-world-s-greatest-investors.md",
-        "vault/mentors/warren-buffett/atomic/power-of-compounding-over-time.md",
-        "vault/mentors/charlie-munger/atomic/invest-for-the-long-term-by-caring-for-assets.md",
-        "vault/mentors/warren-buffett/atomic/long-term-compounding.md",
-        "vault/mentors/charlie-munger/atomic/discipline-and-patience-beat-brilliance.md",
-        "vault/mentors/warren-buffett/atomic/long-term-relationships.md"
+        "vault/mentors/charlie-munger/atomic/compound-knowledge-through-reading.md",
+        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
+        "vault/_synthesis/opportunity-cost-patience-capital-allocation-compounding-r3.md",
+        "vault/_synthesis/competence-temperament-safety-market-patience-through-crash-r3.md"
       ]
     },
     {
       "question": "Why is it important to choose simple investments or business decisions over complex ones?",
-      "source_note": "vault/mentors/charlie-munger/atomic/focus-on-simplicity-and-avoid-complexity.md",
+      "source_note": "vault/mentors/charlie-munger/atomic/embrace-simplicity-and-avoid-complexity.md",
       "hit": true,
       "first_hit_rank": 3,
       "matched": [
-        "vault/mentors/charlie-munger/atomic/focus-on-simplicity-and-avoid-complexity.md"
+        "vault/mentors/charlie-munger/atomic/embrace-simplicity-and-avoid-complexity.md"
       ],
       "topk": [
-        "vault/mentors/charlie-munger/atomic/avoid-complexity-embrace-simplicity.md",
-        "vault/mentors/charlie-munger/atomic/simplicity-beats-complexity.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-simplicity-and-avoid-complexity.md",
-        "vault/mentors/charlie-munger/atomic/keep-it-simple-and-robust.md",
         "vault/mentors/charlie-munger/atomic/humility-trumps-complexity-in-investing.md",
         "vault/mentors/charlie-munger/atomic/simplicity-as-an-edge.md",
-        "vault/mentors/warren-buffett/atomic/simplicity-over-complexity.md",
+        "vault/mentors/charlie-munger/atomic/embrace-simplicity-and-avoid-complexity.md",
         "vault/mentors/charlie-munger/atomic/keep-it-simple-and-avoid-bureaucracy.md",
-        "vault/mentors/charlie-munger/atomic/simplicity-outperforms-complexity.md",
-        "vault/mentors/charlie-munger/atomic/concentrate-on-understood-businesses.md"
+        "vault/mentors/warren-buffett/atomic/simplicity-over-complexity.md",
+        "vault/mentors/charlie-munger/atomic/simplicity-beats-complexity.md",
+        "vault/mentors/warren-buffett/atomic/seek-simple-opportunities.md",
+        "vault/mentors/charlie-munger/atomic/avoid-complexity-and-invest-only-in-understandable-assets.md",
+        "vault/mentors/charlie-munger/atomic/keep-it-simple-and-robust.md",
+        "vault/mentors/charlie-munger/raw/why-charlie-munger-believed-simplicity-is-the-ultimate-advantage-in-money.md"
       ]
     },
     {
@@ -167,53 +167,53 @@
         "vault/mentors/charlie-munger/atomic/focus-on-own-goals-not-comparisons.md",
         "vault/mentors/charlie-munger/atomic/compounding-requires-patience.md",
         "vault/mentors/charlie-munger/atomic/actively-counter-biases.md",
-        "vault/mentors/warren-buffett/atomic/inflation-is-the-enemy-of-the-investor.md",
-        "vault/mentors/charlie-munger/atomic/temperament-over-iq.md",
-        "vault/mentors/warren-buffett/atomic/do-not-overpay-for-investments.md",
+        "vault/mentors/charlie-munger/atomic/avoid-envy-driven-decisions.md",
+        "vault/perspectives/vishal-khandelwal/atomic/self-honesty-as-foundation-for-investing.md",
+        "vault/mentors/charlie-munger/atomic/prepare-for-volatility-and-manage-risk.md",
         "vault/mentors/charlie-munger/atomic/define-success-on-your-own-terms.md",
-        "vault/mentors/charlie-munger/atomic/prepare-for-volatility-and-manage-risk.md"
+        "vault/mentors/charlie-munger/raw/charlie-munger-how-i-beat-envy-greed-and-fomo.md"
       ]
     },
     {
       "question": "How can I benefit from market downturns when investing in stocks?",
       "source_note": "vault/mentors/charlie-munger/atomic/take-advantage-of-volatility-with-patience.md",
       "hit": true,
-      "first_hit_rank": 2,
+      "first_hit_rank": 3,
       "matched": [
         "vault/mentors/charlie-munger/atomic/take-advantage-of-volatility-with-patience.md"
       ],
       "topk": [
+        "vault/_synthesis/when-to-sell-versus-hold-through-a-steep-decline.md",
         "vault/mentors/charlie-munger/atomic/do-not-panic-sell-in-downturns.md",
         "vault/mentors/charlie-munger/atomic/take-advantage-of-volatility-with-patience.md",
         "vault/mentors/warren-buffett/raw/buffett-partnership-letter-1958.md",
-        "vault/mentors/charlie-munger/atomic/systematically-invest-via-dollar-cost-averaging.md",
-        "vault/mentors/warren-buffett/atomic/adjust-criteria-to-market-conditions.md",
+        "vault/perspectives/sageone-vartak/atomic/timing-markets-vs-downside-protection.md",
         "vault/mentors/charlie-munger/atomic/build-a-war-chest-for-opportunity.md",
-        "vault/mentors/warren-buffett/atomic/market-serves-you-not-instructs-you.md",
-        "vault/mentors/warren-buffett/atomic/prioritize-share-repurchase-over-dividends-when-stock-undervalued.md",
-        "vault/mentors/charlie-munger/atomic/beware-overconfidence-and-herd-mentality.md",
-        "vault/mentors/warren-buffett/atomic/retain-cash-only-if-you-can-create-more-value-than-distributing-it.md"
+        "vault/mentors/warren-buffett/atomic/be-patient-and-wait-for-opportunity.md",
+        "vault/mentors/warren-buffett/atomic/adjust-criteria-to-market-conditions.md",
+        "vault/perspectives/bogle-index-funds/atomic/stay-the-course-temperament.md",
+        "vault/mentors/charlie-munger/atomic/hold-cash-for-opportunity-and-safety.md"
       ]
     },
     {
       "question": "Why is it better to invest in high-quality companies even if their prices aren't the lowest?",
-      "source_note": "vault/mentors/warren-buffett/atomic/prioritize-quality-over-price.md",
+      "source_note": "vault/mentors/warren-buffett/atomic/quality-over-price.md",
       "hit": true,
       "first_hit_rank": 3,
       "matched": [
-        "vault/mentors/warren-buffett/atomic/prioritize-quality-over-price.md"
+        "vault/mentors/warren-buffett/atomic/quality-over-price.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/quality-over-price.md",
         "vault/mentors/warren-buffett/atomic/quality-vs-price-value-proposition.md",
-        "vault/mentors/warren-buffett/atomic/prioritize-quality-over-price.md",
         "vault/mentors/charlie-munger/atomic/quality-over-price.md",
+        "vault/mentors/warren-buffett/atomic/quality-over-price.md",
         "vault/mentors/warren-buffett/atomic/buy-quality-at-fair-price.md",
-        "vault/mentors/charlie-munger/atomic/prefer-great-businesses-over-cheap-mediocre-ones.md",
+        "vault/mentors/warren-buffett/atomic/quality-vs-price-in-investment-decisions.md",
         "vault/mentors/warren-buffett/atomic/quality-vs-price-in-acquisitions.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-quality-businesses.md",
-        "vault/mentors/warren-buffett/atomic/require-margin-of-safety.md",
-        "vault/mentors/charlie-munger/atomic/quality-vs-price-mispriced-gambles.md"
+        "vault/mentors/warren-buffett/atomic/quality-business-at-fair-price-beats-bargain-in-poor-business.md",
+        "vault/mentors/warren-buffett/atomic/quality-matters-more-than-price.md",
+        "vault/research/watchlist.md",
+        "vault/_synthesis/concentration-beats-diversification-for-the-knowledgeable-investor.md"
       ]
     },
     {
@@ -227,14 +227,14 @@
       "topk": [
         "vault/mentors/charlie-munger/atomic/emotional-detachment-in-investing.md",
         "vault/mentors/warren-buffett/atomic/avoid-emotional-investing-decisions.md",
-        "vault/mentors/charlie-munger/atomic/avoid-emotional-decisions-in-investing.md",
+        "vault/_synthesis/competence-temperament-safety-market-patience-through-crash-r3.md",
         "vault/mentors/warren-buffett/atomic/avoid-emotional-investing.md",
-        "vault/mentors/charlie-munger/atomic/avoid-emotional-investment-decisions.md",
-        "vault/mentors/warren-buffett/atomic/avoid-emotional-investment-decisions.md",
-        "vault/mentors/charlie-munger/atomic/avoid-emotional-investing.md",
         "vault/mentors/charlie-munger/atomic/systematic-process-over-impulse.md",
+        "vault/mentors/warren-buffett/atomic/avoid-emotional-investment-decisions.md",
+        "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
+        "vault/mentors/charlie-munger/atomic/avoid-emotional-investing.md",
         "vault/mentors/warren-buffett/atomic/temperament-over-emotion.md",
-        "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md"
+        "vault/mentors/charlie-munger/atomic/avoid-emotional-investment-decisions.md"
       ]
     },
     {
@@ -249,12 +249,12 @@
         "vault/mentors/warren-buffett/atomic/avoid-creating-unrealistic-expectations.md",
         "vault/mentors/warren-buffett/atomic/read-certificate-of-designation.md",
         "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
-        "vault/mentors/charlie-munger/atomic/avoid-hot-ipo-markets.md",
+        "vault/perspectives/rajeev-thakkar/atomic/due-diligence-importance.md",
         "vault/mentors/charlie-munger/atomic/do-your-own-research.md",
-        "vault/mentors/warren-buffett/atomic/understand-risks-before-investing.md",
-        "vault/mentors/warren-buffett/atomic/repurchase-shares-below-intrinsic-value.md",
-        "vault/mentors/charlie-munger/atomic/require-clear-rationale-for-purchase.md",
         "vault/mentors/charlie-munger/atomic/repurchase-only-below-intrinsic-value.md",
+        "vault/mentors/charlie-munger/atomic/avoid-buying-ipos.md",
+        "vault/mentors/warren-buffett/atomic/invest-in-businesses-not-stocks.md",
+        "vault/mentors/warren-buffett/atomic/demand-a-margin-of-safety-in-valuations.md",
         "vault/mentors/warren-buffett/atomic/temperament-over-emotion-in-market-fluctuations.md"
       ]
     },
@@ -262,63 +262,63 @@
       "question": "Why is it important for investors to care about the business itself rather than just the profits?",
       "source_note": "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 4,
       "matched": [
         "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md",
         "vault/mentors/charlie-munger/atomic/invest-for-the-long-term-by-caring-for-assets.md",
-        "vault/mentors/charlie-munger/atomic/technology-can-destroy-commodity-businesses.md",
-        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
         "vault/mentors/charlie-munger/atomic/responsible-risk-management.md",
-        "vault/mentors/charlie-munger/atomic/quality-over-bargain.md",
+        "vault/mentors/warren-buffett/atomic/index-fund-low-cost-broad-diversification.md",
+        "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md",
         "vault/mentors/charlie-munger/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
+        "vault/mentors/charlie-munger/atomic/do-not-outsource-your-investment-judgment.md",
+        "vault/perspectives/anand-sridharan-nalanda/atomic/margin-of-safety-focus-on-business-not-just-valuation.md",
         "vault/mentors/charlie-munger/atomic/focus-on-big-picture-not-detail.md",
-        "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-business-fundamentals-not-macro-predictions.md"
+        "vault/perspectives/ravi-dharamshi/atomic/circle-of-competence-focus.md"
       ]
     },
     {
       "question": "What should I look for when choosing businesses to invest in for long-term success?",
       "source_note": "vault/mentors/charlie-munger/atomic/focus-on-durable-competitive-advantage.md",
       "hit": true,
-      "first_hit_rank": 4,
+      "first_hit_rank": 10,
       "matched": [
         "vault/mentors/charlie-munger/atomic/focus-on-durable-competitive-advantage.md"
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/choose-the-right-partner.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-durable-competitive-advantage.md",
+        "vault/mentors/charlie-munger/atomic/keep-expectations-reasonable.md",
         "vault/mentors/warren-buffett/atomic/invest-in-businesses-you-understand.md",
         "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-durable-competitive-advantage.md",
-        "vault/mentors/warren-buffett/atomic/invest-in-essential-and-durable-businesses.md",
-        "vault/mentors/charlie-munger/atomic/invest-for-the-long-term-not-short-term-news.md",
         "vault/mentors/warren-buffett/atomic/invest-in-high-quality-companies-for-the-long-term.md",
-        "vault/mentors/charlie-munger/atomic/keep-expectations-reasonable.md",
-        "vault/mentors/charlie-munger/atomic/invest-in-businesses-with-enduring-competitive-advantages.md",
-        "vault/mentors/charlie-munger/atomic/invest-with-integrity-and-fluency.md"
+        "vault/mentors/warren-buffett/atomic/work-with-people-you-admire.md",
+        "vault/mentors/warren-buffett/atomic/seek-durable-competitive-advantage.md",
+        "vault/mentors/charlie-munger/atomic/invest-with-integrity-and-fluency.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-durable-competitive-advantage.md"
       ]
     },
     {
       "question": "Why is it important for investors to prioritize long-term earning power over short-term market changes when making investment decisions?",
       "source_note": "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md",
       "hit": true,
-      "first_hit_rank": 10,
+      "first_hit_rank": 4,
       "matched": [
         "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/focus-on-business-fundamentals-not-headlines.md",
+        "vault/mentors/warren-buffett/atomic/stocks-are-pieces-of-businesses.md",
         "vault/mentors/warren-buffett/atomic/focus-on-long-term-intrinsic-value.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-look-through-earnings.md",
         "vault/mentors/warren-buffett/atomic/align-with-long-term-owners.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-earnings.md",
         "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-accounting-noise.md",
-        "vault/mentors/warren-buffett/atomic/avoid-short-term-earnings-guidance.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
-        "vault/mentors/warren-buffett/atomic/quality-vs-price-in-acquisitions.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-reported-earnings.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md"
+        "vault/_synthesis/when-to-sell-versus-hold-through-a-steep-decline.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-business-fundamentals-not-headlines.md"
       ]
     },
     {
@@ -332,14 +332,14 @@
       "topk": [
         "vault/mentors/warren-buffett/atomic/avoid-holding-excess-cash-long-term.md",
         "vault/mentors/charlie-munger/atomic/intrinsic-value-determines-long-term-returns.md",
-        "vault/mentors/warren-buffett/atomic/intrinsic-value-determines-long-term-returns.md",
         "vault/mentors/charlie-munger/atomic/own-high-quality-businesses-with-pricing-power.md",
+        "vault/mentors/warren-buffett/atomic/intrinsic-value-determines-long-term-returns.md",
         "vault/mentors/warren-buffett/atomic/focus-on-business-performance-not-market-noise.md",
         "vault/mentors/warren-buffett/atomic/value-companies-by-present-value-of-future-cash-flows.md",
-        "vault/mentors/charlie-munger/atomic/business-returns-drive-investment-returns.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-owner-earnings-not-accounting-profits.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-durable-moats.md",
-        "vault/mentors/charlie-munger/atomic/hold-cash-for-opportunity-and-resilience.md"
+        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-market-quotes.md",
+        "vault/research/dossiers/GODREJIND.md",
+        "vault/perspectives/mohnish-pabrai/atomic/micro-trumps-macro.md",
+        "vault/research/dossiers/PTC.md"
       ]
     },
     {
@@ -352,15 +352,15 @@
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/avoid-business-with-moral-risk.md",
-        "vault/mentors/charlie-munger/atomic/wide-berth-to-crooks-and-crazies.md",
-        "vault/mentors/charlie-munger/atomic/decline-legal-but-unethical-business.md",
+        "vault/mentors/charlie-munger/atomic/structure-incentives-to-avoid-perverse-behavior.md",
+        "vault/perspectives/vishal-khandelwal/atomic/price-as-separate-and-critical-judgment.md",
         "vault/mentors/charlie-munger/atomic/align-incentives-to-minimize-misconduct.md",
         "vault/mentors/charlie-munger/atomic/avoid-businesses-with-inherent-conflicts-and-immorality.md",
-        "vault/mentors/charlie-munger/atomic/avoid-envy-and-competitive-mimicry.md",
-        "vault/mentors/warren-buffett/atomic/honesty-and-transparency-build-trust.md",
-        "vault/mentors/charlie-munger/atomic/tight-accounting-prevents-bad-behavior.md",
-        "vault/mentors/charlie-munger/atomic/integrity-builds-long-term-trust.md",
-        "vault/mentors/charlie-munger/atomic/structure-incentives-to-prevent-misbehavior.md"
+        "vault/mentors/charlie-munger/atomic/wide-berth-to-crooks-and-crazies.md",
+        "vault/mentors/charlie-munger/atomic/beware-of-false-or-superficial-reasons.md",
+        "vault/mentors/warren-buffett/atomic/avoid-unnecessary-risk-and-leverage.md",
+        "vault/mentors/charlie-munger/atomic/decline-legal-but-unethical-business.md",
+        "vault/mentors/charlie-munger/atomic/tight-accounting-prevents-bad-behavior.md"
       ]
     },
     {
@@ -373,57 +373,58 @@
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md",
-        "vault/mentors/charlie-munger/atomic/question-conventional-wisdom.md",
-        "vault/mentors/charlie-munger/atomic/first-conclusion-bias-and-inconsistency-avoidance.md",
         "vault/mentors/charlie-munger/atomic/question-conventional-wisdom-and-authority.md",
+        "vault/mentors/charlie-munger/atomic/first-conclusion-bias-and-inconsistency-avoidance.md",
+        "vault/mentors/warren-buffett/atomic/true-conservatism-requires-knowledge-and-reason-not-conventionality.md",
         "vault/mentors/charlie-munger/atomic/understand-and-counter-psychological-tendencies.md",
-        "vault/mentors/warren-buffett/atomic/public-opinion-is-no-substitute-for-thought.md",
-        "vault/mentors/charlie-munger/atomic/proper-education-requires-independent-thinking.md",
+        "vault/_synthesis/inversion-thinking-backward-to-avoid-stupidity.md",
+        "vault/mentors/warren-buffett/atomic/invest-in-yourself-first.md",
         "vault/mentors/warren-buffett/atomic/learn-from-mistakes-and-remove-ignorance.md",
-        "vault/mentors/charlie-munger/atomic/proper-education-means-independent-thinking.md",
-        "vault/mentors/charlie-munger/atomic/acknowledge-mistakes-to-learn.md"
+        "vault/mentors/charlie-munger/atomic/proper-education-requires-independent-thinking.md",
+        "vault/mentors/charlie-munger/atomic/admit-ignorance-over-false-certainty.md"
       ]
     },
     {
       "question": "How did Warren Buffett's investment philosophy shift from focusing on cheap prices to prioritizing business quality, and what role did Charlie Munger play in this change?",
       "source_note": "vault/_moc/themes/quality-vs-price.md",
       "hit": true,
-      "first_hit_rank": 8,
+      "first_hit_rank": 2,
       "matched": [
-        "vault/_moc/themes/quality-vs-price.md"
+        "vault/mentors/warren-buffett/atomic/buy-quality-at-fair-price.md",
+        "vault/mentors/charlie-munger/atomic/quality-over-price.md"
       ],
       "topk": [
-        "vault/mentors/charlie-munger/atomic/focus-on-quality-businesses.md",
-        "vault/mentors/warren-buffett/atomic/quality-over-cigar-butts.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-quality-over-cheapness.md",
-        "vault/mentors/charlie-munger/raw/charlie-munger-on-how-warren-buffett-has-changed-daily-journal-2017-c-c-m-ep-253.md",
         "vault/mentors/charlie-munger/raw/charlie-munger-the-moment-he-outgrew-warren-buffett.md",
-        "vault/mentors/charlie-munger/raw/charlie-munger-s-brutal-truth-on-investing-daily-journal-2023-insights-restful-i.md",
+        "vault/mentors/warren-buffett/atomic/buy-quality-at-fair-price.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-on-how-warren-buffett-has-changed-daily-journal-2017-c-c-m-ep-253.md",
+        "vault/mentors/charlie-munger/atomic/quality-over-price.md",
+        "vault/_synthesis/opportunity-cost-new-investment-versus-cash-or-holding.md",
+        "vault/_synthesis/unified-buffett-munger-philosophy-r3.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-quality-businesses-not-cigar-butts.md",
+        "vault/_synthesis/whole-worldview-rational-lifelong-wealth-building-r3.md",
         "vault/mentors/charlie-munger/atomic/prefer-quality-businesses-over-cigar-butts.md",
-        "vault/_moc/themes/quality-vs-price.md",
-        "vault/mentors/warren-buffett/raw/charlie-munger-and-warren-buffett-s-legacy-of-value-investing.md",
-        "vault/mentors/charlie-munger/atomic/pay-for-quality-not-just-price.md"
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-brutal-truth-on-investing-daily-journal-2023-insights-restful-i.md"
       ]
     },
     {
       "question": "How do market prices relate to fundamentals versus people's perception of those fundamentals?",
       "source_note": "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md",
       "hit": true,
-      "first_hit_rank": 2,
+      "first_hit_rank": 1,
       "matched": [
         "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/price-moves-on-perception-not-fundamentals.md",
         "vault/mentors/warren-buffett/atomic/price-reflects-perception-not-fundamentals.md",
-        "vault/mentors/charlie-munger/atomic/recognize-relative-satisfaction-bias.md",
+        "vault/mentors/charlie-munger/raw/buffett-munger-how-to-invest-in-banks-why-buffett--Kb-6FH-q_as.md",
         "vault/mentors/warren-buffett/atomic/price-vs-value-distinction.md",
-        "vault/mentors/charlie-munger/atomic/business-model-matters-in-capital-returns.md",
-        "vault/mentors/warren-buffett/atomic/intrinsic-value-converges-with-price.md",
-        "vault/mentors/warren-buffett/atomic/analyze-both-bands-for-context.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-over-market-prices.md",
-        "vault/mentors/warren-buffett/atomic/require-margin-of-safety.md",
-        "vault/mentors/charlie-munger/atomic/lollapalooza-effects-of-multiple-biases.md"
+        "vault/mentors/warren-buffett/raw/warren-buffett-why-you-must-own-bank-stocks-qmpVABboOKQ.md",
+        "vault/perspectives/howard-marks/atomic/market-cycle-psychology-intrinsic-value.md",
+        "vault/mentors/charlie-munger/atomic/recognize-relative-satisfaction-bias.md",
+        "vault/perspectives/vishal-khandelwal/atomic/market-as-mirror-of-temperament.md",
+        "vault/_synthesis/temperament-in-the-shareholder-letters-holding-through-panics.md",
+        "vault/perspectives/sageone-vartak/atomic/sentiment-vs-fundamentals-divergence.md",
+        "vault/_synthesis/when-to-sell-versus-hold-through-a-steep-decline.md"
       ]
     },
     {
@@ -436,15 +437,15 @@
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/intense-interest-drives-excellence.md",
-        "vault/mentors/warren-buffett/atomic/prefer-quality-businesses-over-full-ownership-of-mediocre-ones.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-on-how-he-became-a-modern-day-guru-final-interview-with-cnbc-2023.md",
         "vault/mentors/warren-buffett/atomic/temperament-over-intellect.md",
         "vault/mentors/charlie-munger/atomic/use-multiple-mental-models.md",
-        "vault/mentors/warren-buffett/atomic/right-temperament-matters-more-than-intellect.md",
+        "vault/mentors/charlie-munger/atomic/play-in-your-circle-of-competence.md",
+        "vault/mentors/charlie-munger/raw/why-is-charlie-munger-investing-in-redlands-redlands-forum-2020-c-c-m-ep-174.md",
+        "vault/mentors/charlie-munger/atomic/rationality-and-objectivity.md",
         "vault/mentors/charlie-munger/atomic/invest-within-your-competitive-advantage.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-valuing-businesses.md",
-        "vault/mentors/warren-buffett/atomic/invest-in-inevitable-companies.md",
-        "vault/mentors/charlie-munger/atomic/proper-attitude-toward-market-movements.md",
-        "vault/mentors/charlie-munger/raw/charlie-munger-on-how-he-became-a-modern-day-guru-final-interview-with-cnbc-2023.md"
+        "vault/mentors/charlie-munger/atomic/integrity-builds-long-term-trust.md",
+        "vault/mentors/warren-buffett/atomic/prefer-quality-businesses-over-full-ownership-of-mediocre-ones.md"
       ]
     },
     {
@@ -458,14 +459,14 @@
       "topk": [
         "vault/mentors/warren-buffett/atomic/understand-key-financial-statements.md",
         "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
-        "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-alignment.md",
+        "vault/canon/damodaran-forensic/atomic/volume-of-disclosure-as-complexity-proxy.md",
+        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
         "vault/mentors/warren-buffett/raw/26-what-is-a-cash-flow-statement.md",
-        "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
         "vault/mentors/charlie-munger/atomic/evaluate-multiple-business-factors.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-main-street-not-wall-street.md",
-        "vault/mentors/charlie-munger/atomic/evaluate-business-quality-and-moat.md",
+        "vault/mentors/charlie-munger/raw/buffett-munger-how-to-invest-in-banks-and-financia-GvpVRVJlemg.md",
+        "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
         "vault/mentors/warren-buffett/atomic/board-should-focus-on-long-term-success.md",
-        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        "vault/mentors/warren-buffett/atomic/apply-multiple-financial-criteria-to-narrow-candidates.md"
       ]
     },
     {
@@ -478,15 +479,15 @@
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/avoid-bureaucracy-to-improve-decisions.md",
-        "vault/mentors/warren-buffett/atomic/tax-efficiency-in-transactions-is-crucial.md",
+        "vault/research/dossiers/NHPC.md",
         "vault/mentors/charlie-munger/atomic/lean-operations-avoid-bureaucracy.md",
-        "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
-        "vault/mentors/charlie-munger/atomic/lean-management-outperforms-bureaucracy.md",
-        "vault/mentors/charlie-munger/atomic/systematically-invest-via-dollar-cost-averaging.md",
+        "vault/research/dossiers/GAIL.md",
         "vault/mentors/charlie-munger/atomic/incentive-effects-and-signaling.md",
-        "vault/mentors/charlie-munger/atomic/market-is-fairly-efficient-but-not-perfect.md",
-        "vault/mentors/charlie-munger/atomic/beware-institutional-dysfunction.md",
-        "vault/mentors/charlie-munger/atomic/align-management-and-owner-interests.md"
+        "vault/mentors/warren-buffett/atomic/frictional-costs-and-active-trading-diminish-investor-returns.md",
+        "vault/mentors/charlie-munger/atomic/reduce-problems-to-fundamental-disciplines.md",
+        "vault/mentors/warren-buffett/atomic/tax-efficiency-in-transactions-is-crucial.md",
+        "vault/canon/malkiel-ellis/atomic/arbitrage-self-destruction-check.md",
+        "vault/research/dossiers/PETRONET.md"
       ]
     },
     {
@@ -501,13 +502,13 @@
         "vault/_moc/themes/corporate-governance.md",
         "vault/mentors/warren-buffett/atomic/define-your-circle-of-competence.md",
         "vault/mentors/warren-buffett/atomic/focus-on-capital-allocation-over-operations.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-understandable-businesses.md",
-        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
         "vault/mentors/warren-buffett/atomic/culture-as-competitive-advantage.md",
-        "vault/mentors/warren-buffett/atomic/judge-management-by-capital-allocation-and-owner-alignment.md",
-        "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
-        "vault/mentors/warren-buffett/atomic/business-savvy-and-shareholder-orientation.md",
-        "vault/mentors/charlie-munger/atomic/psychology-of-human-misjudgment-lollapalooza.md"
+        "vault/_synthesis/unified-buffett-munger-philosophy-r3.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-understandable-businesses.md",
+        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-understandable-businesses.md",
+        "vault/mentors/charlie-munger/atomic/superior-management-matters-more-in-complex-businesses.md",
+        "vault/_synthesis/inversion-and-circle-of-competence-as-paired-risk-reducers.md"
       ]
     },
     {
@@ -519,16 +520,16 @@
         "vault/mentors/warren-buffett/atomic/buybacks-only-below-intrinsic-value.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders.md",
+        "vault/mentors/warren-buffett/atomic/buybacks-only-when-undervalued.md",
         "vault/mentors/warren-buffett/atomic/price-matters-in-share-repurchases.md",
+        "vault/mentors/warren-buffett/atomic/repurchase-shares-only-below-intrinsic-value.md",
+        "vault/mentors/warren-buffett/atomic/repurchase-when-price-below-intrinsic-value.md",
+        "vault/mentors/warren-buffett/atomic/buybacks-only-below-intrinsic-value.md",
+        "vault/mentors/warren-buffett/atomic/repurchase-shares-below-intrinsic-value-benefits-remaining-shareholders.md",
         "vault/mentors/warren-buffett/atomic/buy-back-shares-below-intrinsic-value.md",
         "vault/mentors/warren-buffett/atomic/prioritize-share-repurchase-over-dividends-when-stock-undervalued.md",
-        "vault/mentors/warren-buffett/atomic/buybacks-only-below-intrinsic-value.md",
-        "vault/mentors/warren-buffett/atomic/repurchase-shares-only-below-intrinsic-value.md",
-        "vault/mentors/charlie-munger/atomic/only-buy-back-shares-below-intrinsic-value.md",
         "vault/mentors/warren-buffett/atomic/require-margin-of-safety-in-buybacks.md",
-        "vault/mentors/warren-buffett/atomic/buybacks-must-be-tied-to-intrinsic-value.md",
-        "vault/mentors/warren-buffett/atomic/issue-shares-only-for-equal-value.md"
+        "vault/mentors/charlie-munger/atomic/only-buy-back-shares-below-intrinsic-value.md"
       ]
     },
     {
@@ -540,98 +541,98 @@
       "topk": [
         "vault/mentors/warren-buffett/atomic/invest-with-long-term-horizon.md",
         "vault/mentors/warren-buffett/atomic/buy-with-margin-of-safety-using-intrinsic-value.md",
-        "vault/mentors/charlie-munger/atomic/master-multiple-mental-models.md",
+        "vault/_synthesis/insurance-float-and-disciplined-capital-allocation-compounding.md",
         "vault/mentors/warren-buffett/raw/28-when-to-sell-stock-like-warren-buffett.md",
-        "vault/mentors/warren-buffett/atomic/buy-when-prices-are-low.md",
+        "vault/mentors/charlie-munger/atomic/use-multidisciplinary-mental-models.md",
         "vault/mentors/warren-buffett/atomic/hold-with-forever-mindset-unless-reason-to-sell.md",
+        "vault/mentors/warren-buffett/atomic/buy-when-prices-are-low.md",
+        "vault/mentors/warren-buffett/atomic/think-before-you-act.md",
         "vault/mentors/charlie-munger/atomic/business-risk-over-market-risk.md",
-        "vault/mentors/warren-buffett/atomic/circle-of-competence-and-edge.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-business-risk-not-market-volatility.md",
-        "vault/mentors/warren-buffett/atomic/start-young-and-read-everything.md"
+        "vault/mentors/warren-buffett/raw/warren-buffett-i-don-t-know-when-to-buy-stocks-august-30-2018.md"
       ]
     },
     {
       "question": "Why is intrinsic value important when assessing margin of safety in investing?",
       "source_note": "vault/_moc/themes/intrinsic-value.md",
       "hit": true,
-      "first_hit_rank": 3,
+      "first_hit_rank": 5,
       "matched": [
         "vault/_moc/themes/intrinsic-value.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/build-margin-of-safety-against-liabilities.md",
-        "vault/mentors/charlie-munger/atomic/margin-of-safety-is-essential.md",
-        "vault/_moc/themes/intrinsic-value.md",
-        "vault/mentors/warren-buffett/atomic/margin-of-safety-is-essential.md",
-        "vault/_moc/themes/margin-of-safety.md",
-        "vault/mentors/warren-buffett/atomic/margin-of-safety-through-undervaluation.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-intrinsic-value-and-margin-of-safety.md",
-        "vault/mentors/charlie-munger/atomic/buy-below-intrinsic-value.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-book-value.md",
         "vault/mentors/charlie-munger/atomic/demand-a-margin-of-safety.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-over-book-value.md"
+        "vault/mentors/warren-buffett/atomic/build-margin-of-safety-against-liabilities.md",
+        "vault/mentors/warren-buffett/atomic/demand-a-margin-of-safety.md",
+        "vault/_moc/themes/intrinsic-value.md",
+        "vault/mentors/charlie-munger/atomic/margin-of-safety-against-uncertainty.md",
+        "vault/mentors/warren-buffett/atomic/intrinsic-value-estimation-is-imprecise.md",
+        "vault/mentors/warren-buffett/atomic/return-on-equity-is-key-to-realistic-valuation.md",
+        "vault/mentors/charlie-munger/atomic/margin-of-safety-is-essential.md",
+        "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md"
       ]
     },
     {
       "question": "Why is it important to focus on the decision-making process rather than just the results when evaluating investment decisions?",
       "source_note": "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 4,
       "matched": [
         "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md"
       ],
       "topk": [
-        "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
-        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-few-high-quality-decisions.md",
         "vault/mentors/charlie-munger/atomic/filter-signal-from-noise.md",
-        "vault/mentors/warren-buffett/atomic/act-while-thinking-is-clear.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-value-not-macro-forecasts.md",
-        "vault/mentors/charlie-munger/atomic/systematic-process-over-impulse.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-economic-reality-not-accounting-conventions.md",
-        "vault/mentors/charlie-munger/atomic/checklist-approach.md",
-        "vault/mentors/charlie-munger/atomic/opportunity-cost-central.md",
-        "vault/mentors/charlie-munger/atomic/contrast-misreaction-tendency-distorts-value-perception.md"
+        "vault/research/dossiers/DLF.md",
+        "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
+        "vault/research/dossiers/SUNTECK.md",
+        "vault/mentors/warren-buffett/atomic/stick-to-what-is-important-and-knowable.md",
+        "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
+        "vault/perspectives/ppfas-thakkar/atomic/market-outlook-secondary-to-business-analysis.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/charlie-munger/atomic/opportunity-cost-central.md"
       ]
     },
     {
       "question": "What are the main types of economic moats that can protect a business from competition, and why are they important for investors to consider?",
       "source_note": "vault/_moc/themes/moats.md",
       "hit": true,
-      "first_hit_rank": 3,
+      "first_hit_rank": 4,
       "matched": [
         "vault/_moc/themes/moats.md"
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/advantages-of-scale-and-moats.md",
-        "vault/mentors/charlie-munger/atomic/seek-durable-moats.md",
-        "vault/_moc/themes/moats.md",
+        "vault/mentors/warren-buffett/atomic/quality-and-value-first.md",
         "vault/mentors/charlie-munger/atomic/invest-in-businesses-with-durable-moats.md",
-        "vault/mentors/warren-buffett/atomic/seek-businesses-with-wide-and-growing-moats.md",
+        "vault/_moc/themes/moats.md",
         "vault/mentors/warren-buffett/atomic/seek-enduring-moats.md",
+        "vault/mentors/warren-buffett/atomic/seek-businesses-with-wide-and-growing-moats.md",
+        "vault/_synthesis/whole-worldview-rational-lifelong-wealth-building-r3.md",
         "vault/mentors/warren-buffett/atomic/seek-businesses-with-wide-moats.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-quality-businesses-with-durable-competitive-advantages.md",
-        "vault/mentors/warren-buffett/atomic/assess-long-term-business-durability.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-durable-moats.md"
+        "vault/_synthesis/moat-pricing-power-and-inflation-protection.md",
+        "vault/mentors/charlie-munger/atomic/recognize-the-limits-of-moats.md"
       ]
     },
     {
       "question": "Why do some investors recommend staying away from speculative assets with no intrinsic value?",
       "source_note": "vault/mentors/charlie-munger/atomic/avoid-assets-with-no-intrinsic-value.md",
       "hit": true,
-      "first_hit_rank": 2,
+      "first_hit_rank": 1,
       "matched": [
         "vault/mentors/charlie-munger/atomic/avoid-assets-with-no-intrinsic-value.md"
       ],
       "topk": [
-        "vault/mentors/charlie-munger/atomic/avoid-worthless-and-speculative-assets.md",
         "vault/mentors/charlie-munger/atomic/avoid-assets-with-no-intrinsic-value.md",
-        "vault/mentors/charlie-munger/atomic/avoid-follies-to-improve-investment-outcomes.md",
-        "vault/mentors/charlie-munger/atomic/avoid-speculation-in-non-productive-assets.md",
         "vault/mentors/charlie-munger/atomic/recognize-and-avoid-negative-lollapalooza.md",
+        "vault/mentors/charlie-munger/atomic/avoid-speculation-in-non-productive-assets.md",
+        "vault/mentors/charlie-munger/atomic/avoid-follies-to-improve-investment-outcomes.md",
         "vault/mentors/warren-buffett/atomic/avoid-unrealistic-expectations-and-speculation.md",
-        "vault/mentors/charlie-munger/atomic/exploit-mispricings-created-by-fear.md",
+        "vault/_synthesis/competence-temperament-safety-market-patience-through-crash-r3.md",
         "vault/mentors/charlie-munger/atomic/beware-of-greater-fool-theory.md",
-        "vault/mentors/warren-buffett/atomic/intrinsic-value-over-market-hype.md",
-        "vault/mentors/warren-buffett/atomic/never-risk-financial-strength-for-extra-returns.md"
+        "vault/mentors/charlie-munger/atomic/exploit-mispricings-created-by-fear.md",
+        "vault/mentors/charlie-munger/atomic/avoid-speculative-frenzies.md",
+        "vault/_moc/themes/quality-vs-price.md"
       ]
     },
     {
@@ -645,14 +646,14 @@
       "topk": [
         "vault/mentors/charlie-munger/atomic/speculation-creates-wealth-transfer-not-wealth-creation.md",
         "vault/mentors/warren-buffett/atomic/distinguish-investing-from-speculation.md",
-        "vault/mentors/charlie-munger/atomic/understand-and-counteract-human-nature.md",
+        "vault/perspectives/motilal-wcs/atomic/intrinsic-value-and-margin-of-safety.md",
         "vault/mentors/warren-buffett/atomic/focus-on-productive-assets-over-speculation.md",
-        "vault/mentors/charlie-munger/atomic/positioning-trumps-effort.md",
-        "vault/mentors/warren-buffett/atomic/purchase-price-drives-bond-return.md",
-        "vault/mentors/warren-buffett/atomic/avoid-speculation-and-stick-to-understandable-businesses.md",
-        "vault/mentors/warren-buffett/atomic/intrinsic-value-over-book-value.md",
+        "vault/perspectives/motilal-wcs/atomic/intrinsic-value-margin-of-safety.md",
         "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-market-quotes.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-book-value-growth-per-share.md"
+        "vault/mentors/charlie-munger/atomic/understand-and-counteract-human-nature.md",
+        "vault/mentors/warren-buffett/atomic/quantification-as-antidote-to-market-irrationality.md",
+        "vault/perspectives/motilal-wcs/atomic/no-upper-limit-to-financial-wealth.md",
+        "vault/mentors/charlie-munger/atomic/beware-of-greater-fool-theory.md"
       ]
     },
     {
@@ -665,15 +666,15 @@
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/accumulate-knowledge-early-and-continually.md",
-        "vault/mentors/warren-buffett/atomic/start-young-and-read-everything.md",
+        "vault/mentors/charlie-munger/atomic/read-and-learn-daily.md",
+        "vault/mentors/warren-buffett/atomic/read-and-learn-constantly.md",
         "vault/mentors/charlie-munger/atomic/life-beyond-wealth.md",
         "vault/mentors/warren-buffett/atomic/build-cumulative-knowledge.md",
-        "vault/mentors/charlie-munger/atomic/read-and-learn-daily.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-timeless-principles-not-trends.md",
-        "vault/_moc/themes/compounding.md",
-        "vault/mentors/warren-buffett/atomic/read-and-learn-constantly.md",
         "vault/mentors/charlie-munger/atomic/study-successful-long-term-players.md",
-        "vault/mentors/charlie-munger/atomic/continuous-learning-improves-investing.md"
+        "vault/_moc/themes/compounding.md",
+        "vault/mentors/charlie-munger/atomic/continuous-learning-improves-investing.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-timeless-principles-not-trends.md",
+        "vault/mentors/charlie-munger/atomic/invest-in-yourself-for-compounding-returns.md"
       ]
     },
     {
@@ -688,13 +689,13 @@
         "vault/_moc/themes/lollapalooza-effects.md",
         "vault/mentors/charlie-munger/atomic/lollapalooza-effects-multidisciplinary.md",
         "vault/mentors/charlie-munger/atomic/recognize-and-counter-lollapalooza-effects.md",
+        "vault/perspectives/ray-dalio/atomic/cause-effect-first-then-data.md",
         "vault/mentors/charlie-munger/atomic/psychology-of-human-misjudgment-lollapalooza.md",
+        "vault/perspectives/sanjay-bakshi/atomic/lollapalooza-effects-combinatorial-mental-models.md",
+        "vault/_synthesis/psychology-of-human-misjudgment-in-real-investing-mistakes.md",
         "vault/mentors/charlie-munger/atomic/negative-lollapalooza-effects-cause-market-crises.md",
         "vault/_moc/themes/mental-models.md",
-        "vault/mentors/warren-buffett/atomic/avoid-fashion-investing-and-speculation.md",
-        "vault/mentors/charlie-munger/atomic/beware-influence-from-mere-association.md",
-        "vault/_moc/themes/moats.md",
-        "vault/mentors/charlie-munger/atomic/avoid-investing-in-things-you-dont-understand.md"
+        "vault/perspectives/ray-dalio/atomic/identify-paradigm-and-test-for-unsustainability.md"
       ]
     },
     {
@@ -703,62 +704,61 @@
       "hit": true,
       "first_hit_rank": 1,
       "matched": [
-        "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
-        "vault/mentors/warren-buffett/raw/14-what-is-the-s-p-rating.md"
+        "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md"
       ],
       "topk": [
         "vault/mentors/warren-buffett/atomic/understand-statistics-behind-ratings.md",
         "vault/mentors/charlie-munger/atomic/focus-on-understandable-businesses.md",
-        "vault/mentors/charlie-munger/atomic/base-decisions-on-objective-analysis.md",
-        "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
-        "vault/mentors/warren-buffett/atomic/use-stock-screeners-as-initial-filter-not-final-decision.md",
-        "vault/mentors/warren-buffett/raw/14-what-is-the-s-p-rating.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-metrics.md",
-        "vault/_moc/themes/compounding.md",
         "vault/mentors/charlie-munger/atomic/do-not-rely-on-faulty-accounting-or-ratings.md",
-        "vault/mentors/warren-buffett/atomic/public-opinion-is-no-substitute-for-thought.md"
+        "vault/mentors/warren-buffett/atomic/focus-on-understandable-businesses.md",
+        "vault/mentors/charlie-munger/atomic/filter-signal-from-noise.md",
+        "vault/mentors/warren-buffett/atomic/assess-company-financial-health-before-buying.md",
+        "vault/mentors/charlie-munger/atomic/do-not-outsource-your-investment-judgment.md",
+        "vault/_synthesis/shareholder-letters-on-patience-and-the-compounding-machine.md",
+        "vault/mentors/warren-buffett/atomic/use-stock-screeners-as-initial-filter-not-final-decision.md",
+        "vault/_moc/themes/compounding.md"
       ]
     },
     {
       "question": "How does Warren Buffett define owner earnings, and why is maintenance capital expenditure important in this calculation?",
       "source_note": "vault/_moc/themes/owner-earnings.md",
       "hit": true,
-      "first_hit_rank": 2,
+      "first_hit_rank": 4,
       "matched": [
         "vault/_moc/themes/owner-earnings.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/subtract-capex-to-calculate-owners-earnings.md",
+        "vault/mentors/warren-buffett/atomic/capital-expenditure-analysis-for-owner-earnings.md",
+        "vault/_synthesis/owner-earnings-versus-reported-accounting-earnings.md",
+        "vault/_synthesis/owner-earnings-and-capital-allocation-as-intrinsic-value-engine.md",
         "vault/_moc/themes/owner-earnings.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-owners-earnings.md",
+        "vault/mentors/warren-buffett/atomic/subtract-capex-to-calculate-owners-earnings.md",
+        "vault/mentors/warren-buffett/raw/warren-buffett-beware-of-companies-that-must-spend-bKEdTrRU8jw.md",
         "vault/mentors/warren-buffett/raw/34-warren-bufett-s-owner-s-earnings-calculation.md",
-        "vault/mentors/warren-buffett/atomic/define-your-circle-of-competence.md",
-        "vault/mentors/warren-buffett/atomic/owner-earnings-matter.md",
-        "vault/mentors/warren-buffett/atomic/book-value-growth-and-dividends-matter-most.md",
-        "vault/mentors/warren-buffett/atomic/owners-earnings-vs-accounting-earnings.md",
-        "vault/mentors/warren-buffett/atomic/owner-earnings-vs-accounting-earnings.md",
-        "vault/mentors/charlie-munger/atomic/beware-of-pretentious-expenditure.md"
+        "vault/_synthesis/full-theory-of-business-value-r3.md",
+        "vault/mentors/warren-buffett/atomic/think-like-an-owner.md",
+        "vault/mentors/warren-buffett/atomic/define-your-circle-of-competence.md"
       ]
     },
     {
       "question": "Why is it important to focus on a company's long-term potential rather than short-term performance when making investment decisions?",
       "source_note": "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
       "hit": true,
-      "first_hit_rank": 7,
+      "first_hit_rank": 4,
       "matched": [
         "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md"
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/view-stocks-as-businesses.md",
-        "vault/mentors/warren-buffett/atomic/prioritize-long-term-performance-over-short-term-results.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-earnings.md",
-        "vault/mentors/warren-buffett/atomic/invest-in-businesses-not-stocks.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-market-prices.md",
-        "vault/mentors/warren-buffett/atomic/invest-in-businesses-with-durable-advantages-and-quality-management.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-long-term-value-not-market-forecasts.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-accounting-numbers.md",
         "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
-        "vault/mentors/warren-buffett/atomic/judge-performance-over-long-term-not-single-years.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-long-term-not-short-term-fluctuations.md",
-        "vault/mentors/warren-buffett/atomic/value-over-market-timing.md"
+        "vault/mentors/warren-buffett/atomic/long-term-orientation-over-short-term-results.md",
+        "vault/mentors/warren-buffett/atomic/prioritize-long-term-performance-over-short-term-results.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-look-through-earnings.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-intrinsic-value-not-market-prices.md"
       ]
     },
     {
@@ -770,80 +770,80 @@
         "vault/mentors/warren-buffett/atomic/natural-workings-of-capitalism-drive-recovery.md"
       ],
       "topk": [
-        "vault/mentors/warren-buffett/atomic/quality-and-value-first.md",
-        "vault/mentors/warren-buffett/atomic/natural-workings-of-capitalism-drive-recovery.md",
         "vault/mentors/warren-buffett/atomic/yield-curve-shape-signals-economic-cycle.md",
+        "vault/mentors/warren-buffett/atomic/natural-workings-of-capitalism-drive-recovery.md",
+        "vault/mentors/warren-buffett/atomic/quality-and-value-first.md",
         "vault/mentors/warren-buffett/atomic/be-patient-through-adversity.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-earning-power-not-book-value.md",
-        "vault/mentors/charlie-munger/atomic/prevention-over-cure.md",
-        "vault/mentors/warren-buffett/atomic/focus-on-productivity-growth.md",
         "vault/mentors/charlie-munger/raw/the-2020-recession-how-to-prepare-for-the-next-market-crash.md",
+        "vault/mentors/charlie-munger/atomic/prevention-over-cure.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-earning-power-not-book-value.md",
         "vault/mentors/warren-buffett/atomic/focus-on-main-street-not-wall-street.md",
+        "vault/perspectives/ray-dalio/atomic/productivity-and-indebtedness-as-primary-drivers.md",
         "vault/mentors/warren-buffett/atomic/focus-on-fundamentals-not-macroeconomic-forecasts.md"
       ]
     },
     {
       "question": "Why is it important to consider multiple causes when analyzing extraordinary results in social sciences?",
-      "source_note": "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
+      "source_note": "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-lollapalooza-results.md",
       "hit": true,
-      "first_hit_rank": 2,
+      "first_hit_rank": 1,
       "matched": [
-        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
+        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-lollapalooza-results.md",
         "vault/_moc/themes/lollapalooza-effects.md"
       ],
       "topk": [
         "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-lollapalooza-results.md",
-        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes-for-powerful-results.md",
-        "vault/mentors/charlie-munger/atomic/seek-confluence-of-causes.md",
+        "vault/_moc/themes/lollapalooza-effects.md",
+        "vault/mentors/charlie-munger/atomic/lollapalooza-effects.md",
         "vault/mentors/charlie-munger/atomic/prioritize-risk-avoidance-before-return.md",
         "vault/mentors/charlie-munger/atomic/lollapalooza-effects-multidisciplinary.md",
-        "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md",
-        "vault/mentors/charlie-munger/atomic/lollapalooza-effects.md",
-        "vault/_moc/themes/lollapalooza-effects.md",
-        "vault/mentors/charlie-munger/atomic/two-track-analysis.md",
-        "vault/mentors/charlie-munger/atomic/lollapalooza-effects-are-nonlinear.md"
+        "vault/mentors/charlie-munger/raw/i-read-psychology-books-to-find-one-answer-charlie-munger-caltech-2008-c-c-m-ep.md",
+        "vault/mentors/charlie-munger/atomic/lollapalooza-effects-are-nonlinear.md",
+        "vault/canon/tren-griffin-moats/atomic/moat-durability-inversion-check.md",
+        "vault/mentors/charlie-munger/atomic/lollapalooza-effect.md",
+        "vault/mentors/charlie-munger/atomic/cross-disciplinary-thinking.md"
       ]
     },
     {
       "question": "Why is capital allocation considered such a critical responsibility for CEOs, and how can poor decisions in this area impact shareholder value?",
       "source_note": "vault/_moc/themes/capital-allocation.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 2,
       "matched": [
         "vault/_moc/themes/capital-allocation.md"
       ],
       "topk": [
+        "vault/mentors/warren-buffett/atomic/capital-allocation-is-key.md",
         "vault/_moc/themes/capital-allocation.md",
         "vault/mentors/warren-buffett/atomic/focus-on-capital-allocation-over-operations.md",
-        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
-        "vault/mentors/warren-buffett/atomic/tax-efficiency-in-transactions-is-crucial.md",
+        "vault/_synthesis/full-theory-of-business-value-r3.md",
+        "vault/_synthesis/whole-worldview-rational-lifelong-wealth-building-r3.md",
         "vault/mentors/charlie-munger/atomic/align-incentives-with-shareholders.md",
-        "vault/mentors/charlie-munger/atomic/ceo-must-be-chief-risk-officer.md",
-        "vault/_moc/themes/owner-earnings.md",
-        "vault/mentors/warren-buffett/atomic/capital-allocation-matters.md",
-        "vault/mentors/warren-buffett/atomic/buy-within-circle-of-competence.md",
-        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md"
+        "vault/mentors/warren-buffett/raw/berkshire-letter-2024.md",
+        "vault/mentors/charlie-munger/atomic/judge-management-by-capital-allocation-and-owner-treatment.md",
+        "vault/_synthesis/owner-earnings-and-capital-allocation-as-intrinsic-value-engine.md",
+        "vault/mentors/charlie-munger/atomic/avoid-permanent-capital-loss.md"
       ]
     },
     {
       "question": "Why is it important to evaluate the management team when considering an investment in a business?",
       "source_note": "vault/mentors/warren-buffett/atomic/quality-of-management-matters.md",
       "hit": true,
-      "first_hit_rank": 1,
+      "first_hit_rank": 2,
       "matched": [
         "vault/mentors/warren-buffett/atomic/quality-of-management-matters.md"
       ],
       "topk": [
+        "vault/mentors/charlie-munger/atomic/evaluate-multiple-business-factors.md",
         "vault/mentors/warren-buffett/atomic/quality-of-management-matters.md",
         "vault/mentors/charlie-munger/atomic/cut-losses-objectively.md",
-        "vault/mentors/warren-buffett/atomic/seek-enduring-competitive-advantage.md",
-        "vault/mentors/charlie-munger/atomic/psychology-of-human-misjudgment-lollapalooza.md",
         "vault/mentors/charlie-munger/atomic/culture-and-management-matter-most.md",
-        "vault/mentors/charlie-munger/atomic/focus-on-business-intrinsic-value-not-market-price.md",
-        "vault/mentors/warren-buffett/atomic/evaluate-performance-objectively.md",
         "vault/mentors/charlie-munger/atomic/seek-disconfirming-evidence.md",
-        "vault/mentors/warren-buffett/atomic/owner-oriented-analysis.md",
-        "vault/mentors/warren-buffett/atomic/circle-of-competence-stay-inside.md"
+        "vault/mentors/charlie-munger/atomic/industry-context-matters.md",
+        "vault/mentors/warren-buffett/atomic/quality-and-value-first.md",
+        "vault/mentors/warren-buffett/atomic/evaluate-performance-objectively.md",
+        "vault/mentors/warren-buffett/atomic/know-your-competence.md",
+        "vault/mentors/warren-buffett/atomic/circle-of-competence-and-manager-quality.md"
       ]
     }
   ]

@@ -1,6 +1,7 @@
 ---
 note_type: dossier
-ticker: ZOMATO
+ticker: ETERNAL
+aliases: [ZOMATO]
 company: "Eternal Ltd (formerly Zomato)"
 sector: "Platform — food delivery + quick commerce (Blinkit)"
 brain_model: platform
