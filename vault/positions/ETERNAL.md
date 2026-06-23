@@ -25,7 +25,7 @@ cites_principles:
   - "[[price-paid-does-not-increase-earnings]]"
   - "[[patience-as-advantage]]"
 verdict: "HOLD remainder (trimmed 25/69) — Blinkit-breakeven + Zepto-IPO optionality; profitless-growth caveat dominates"
-status: draft
+status: owned
 created: 2026-06-10
 ---
 

@@ -100,7 +100,7 @@ WRITER_SEEDS = {
     "FINCABLES": "PUBLISH_NEXT P3 cables",
 }
 
-NSE_OVERRIDES = {"M&M": "M&M.NS", "ZOMATO": "ETERNAL.NS"}
+NSE_OVERRIDES = {"M&M": "M&M.NS"}  # ZOMATO override dropped: ETERNAL not in HELD34_TICKERS, override was dead
 
 
 def fetch_sheet_tickers() -> set[str]:

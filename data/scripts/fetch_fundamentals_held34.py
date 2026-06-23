@@ -11,7 +11,7 @@ ROOT = Path("/Users/pw/invest")
 SCOPE = ROOT / "extracted/portfolio/stage0_scope_held34.json"
 OUT = ROOT / "extracted/portfolio/fundamentals_held34.json"
 
-NSE_OVERRIDES = {"M&M": "M&M.NS", "ZOMATO": "ETERNAL.NS"}
+NSE_OVERRIDES = {"M&M": "M&M.NS"}  # ZOMATO override dropped: not in stage0_scope_held34 scope, override was dead
 
 
 def roce_roe_fcf(ticker: str) -> dict:
