@@ -66,17 +66,15 @@ SNAPSHOT = MANIFEST_DIR / "held_universe.json"
 # this map only with a verified ticker — never guess.
 ALIAS_MAP = {
     "Billionbrains Garage Ventures Ltd": "GROWW",
-    # Zomato→Eternal rename: the held INDmoney name is "Eternal Ltd" but the REAL graded
-    # dossier lives at vault/research/dossiers/ZOMATO.md (ticker ZOMATO, company "Eternal Ltd
-    # (formerly Zomato)", status owned). We deliberately point the holding at ZOMATO (not the
-    # dossier-less ETERNAL) because the LIVE dashboard-publish path is keyed on ticker ZOMATO:
-    # sync_dashboard_extras.js reads "ZOMATO" from the LOCKED Sheet's column B and opens
-    # dossiers/ZOMATO.md, and build_consolidation_publish.py maps ZOMATO→ETERNAL only as a
-    # display symbol. Renaming the dossier to ETERNAL.md would silently blank ZOMATO's "Why"
-    # on the next publish, so the dossier stays under ZOMATO (cosmetic follow-up) and the
-    # Eternal holding is swept against the existing ZOMATO.md grade. (positions/ETERNAL.md is
-    # a separate position note and is not the loop's grade authority.)
-    "Eternal Ltd": "ZOMATO",
+    # Zomato→Eternal rename (canonical migration complete): the dossier now lives at
+    # vault/research/dossiers/ETERNAL.md (ticker ETERNAL, company "Eternal Ltd (formerly
+    # Zomato)", aliases:[ZOMATO]). The held INDmoney name is "Eternal Ltd", which normalizes
+    # to `eternal` and does NOT match the dossier company `eternalformerlyzomato`, so the
+    # dossier-authority path misses it — this ALIAS_MAP fallback bridges "Eternal Ltd"→ETERNAL.
+    # The LOCKED dashboard's col-B still reads "ZOMATO"; sync_dashboard_extras.js is now
+    # alias-aware (resolves ZOMATO→ETERNAL.md via the dossier `aliases` field) so the Why
+    # still publishes. (positions/ETERNAL.md is a separate position note, not the grade authority.)
+    "Eternal Ltd": "ETERNAL",
     "Federal Bank Ltd": "FEDERALBNK",
     "Inventurus Knowledge Solutions Ltd": "IKS",
     "NMDC Ltd": "NMDC",
