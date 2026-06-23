@@ -10,7 +10,7 @@ verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 1
 understanding: in
-status: owned
+status: not_owned
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: pass
