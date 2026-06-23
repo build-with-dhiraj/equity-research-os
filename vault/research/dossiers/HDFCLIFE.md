@@ -61,7 +61,7 @@ created: 2026-06-16
 
 ## One-line thesis
 
-HDFC Life is the premium private life insurer in India — a Buffett-style float business where policyholders fund the balance sheet in advance, the HDFC brand + HDFC Bank bancassurance give it a real distribution moat, and disciplined underwriting turns that float into shareholder value via the value of new business (VNB). But the moat is narrower than it looks (regulator-shaped, bancassurance-dependent), embedded value is an actuarial estimate that demands extra skepticism, and at ~2.0× EV with ~11% ROE the stock offers no margin of safety today. Wonderful business traits, non-heroic-but-not-cheap price → WATCH, not a buy.
+HDFC Life is the premium private life insurer in India — a Buffett-style float business where the HDFC brand + HDFC Bank bancassurance give it a real distribution moat, and disciplined underwriting turns that float into shareholder value via the value of new business (VNB). But the moat is narrower than it looks (regulator-shaped, bancassurance-dependent), embedded value is an actuarial estimate demanding extra skepticism, and at ~2.0× EV with ~11% ROE the stock offers no margin of safety today. Wonderful business traits, fair-to-full price → WATCH, not a buy.
 
 ## What the business actually does (in plain terms)
 
