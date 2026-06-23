@@ -77,6 +77,14 @@ ALIAS_MAP = {
     "Tata Communications Ltd": "TATACOMM",
     "Time Technoplast Ltd": "TIMETECHNO",
     "Titagarh Rail Systems Ltd": "TITAGARH",
+    # Vedanta demerger: INDmoney lists the parent + 4 one-unit demerger stubs as separate
+    # rows; the VEDL dossier covers the consolidated entity, so all map to VEDL. (Generic
+    # normalization can't resolve these — each stub name is genuinely distinct.)
+    "Vedanta Ltd": "VEDL",
+    "Vedanta Aluminium Metal Ltd": "VEDL",
+    "Vedanta Iron & Steel Ltd": "VEDL",
+    "Vedanta Oil and Gas Ltd": "VEDL",
+    "Vedanta Power Ltd": "VEDL",
 }
 
 _SUFFIXES = (" ltd", " limited", " ltd.", " corporation", " corp", " company",
