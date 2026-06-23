@@ -68,6 +68,7 @@ VALID_STATES = {"stamped", "new", "applied", "applied-L1", "queued-L2"}
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from v2_grade_schema import validate_grade  # mechanical gate only
+from held_universe import held_tickers  # snapshot-backed, degrade-safe (shared with 71)
 
 
 # ---------------------------------------------------------------------------
@@ -86,18 +87,22 @@ def _fm(text: str) -> dict[str, str]:
     return out
 
 
-def _head_window(text: str) -> str:
-    """The first HEAD_LIMIT chars — what the brain embeds and apply_head edits."""
-    return text[:HEAD_LIMIT]
+def _to_num(v) -> float:
+    """Coerce a possibly-string/None numeric field to float (0.0 on failure)."""
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return 0.0
 
 
 def held_dossiers() -> dict[str, tuple[Path, dict, str]]:
-    """ticker -> (path, fm, text) for the held universe (positions ∪ status:owned/held)."""
-    held: set[str] = set()
-    if POSITIONS_DIR.exists():
-        for fp in POSITIONS_DIR.glob("*.md"):
-            held.add((_fm(fp.read_text(encoding="utf-8", errors="ignore")).get("ticker")
-                      or fp.stem).upper())
+    """ticker -> (path, fm, text) for the held universe.
+
+    Membership comes from the shared snapshot-backed resolver (held_tickers), so the
+    checker verifies the SAME ~90-name held set the maker sweeps — not the legacy ~10.
+    Only held names that have a dossier file appear here (the loop can only verify a name
+    it has a grade for); held-but-un-researched names live in the snapshot's "net_new"."""
+    held = held_tickers()
     out: dict[str, tuple[Path, dict, str]] = {}
     for fp in DOSSIER_DIR.glob("*.md"):
         text = fp.read_text(encoding="utf-8", errors="ignore")
@@ -130,15 +135,27 @@ def gate_mechanical(pending: list[dict], dossiers: dict, con: sqlite3.Connection
                 and "cites_principles present but no grill" not in e]
         if hard:
             fails.append(f"{tk}: head_patch schema: {'; '.join(hard)}")
+        # Defense-in-depth (mirrors 71's build_head_patch refusal): validate_grade only
+        # rejects None/missing, not zeros, so a no-IV patch (iv_base/buy_below/sell_target
+        # all 0) would otherwise slip the gate. A zero intrinsic value is never a real
+        # grade — FAIL it here too.
+        if _to_num(hp.get("iv_base")) == 0:
+            fails.append(f"{tk}: head_patch iv_base==0 (no usable IV — bogus zero grade)")
 
-    # 1b. every held dossier's head window ≤ HEAD_LIMIT.
+    # 1b. every held dossier's edited region (frontmatter + one-line-thesis CONTENT,
+    # exactly what apply_head_window_grade.py writes) ends within HEAD_LIMIT. We assert
+    # the END of the thesis SECTION, not just the heading position: apply_head's
+    # _patch_one_line_thesis defines the section as `## One-line thesis ... (?=\n## |\Z)`
+    # — heading through the next `## ` heading or EOF — and that whole span is the region
+    # the brain embeds. A missing thesis heading is an explicit FAIL, not a silent pass.
     for tk, (fp, _fm_, text) in dossiers.items():
-        # The head window is the first HEAD_LIMIT chars by construction; we assert that
-        # the frontmatter + one-line thesis (what edits touch) fits inside it.
-        m = re.search(r"## One-line thesis", text)
-        edited_region_end = m.end() if m else len(_head_window(text))
-        if edited_region_end > HEAD_LIMIT and m:
-            fails.append(f"{tk}: one-line thesis sits beyond HEAD_LIMIT ({edited_region_end})")
+        m = re.search(r"## One-line thesis(?:[^\n]*)?\s*\n+[\s\S]*?(?=\n## |\Z)", text)
+        if not m:
+            fails.append(f"{tk}: no '## One-line thesis' heading (edited region undefined)")
+            continue
+        edited_region_end = m.end()
+        if edited_region_end > HEAD_LIMIT:
+            fails.append(f"{tk}: one-line thesis section ends beyond HEAD_LIMIT ({edited_region_end})")
 
     # 1c. every routed event row has a dated source.
     rows = con.execute(
@@ -244,12 +261,16 @@ def load_pending(pending_dir: Path) -> list[dict]:
 
 
 def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
-             strict_slugs: bool) -> dict:
+             strict_slugs: bool,
+             dossiers: dict[str, tuple[Path, dict, str]] | None = None) -> dict:
     today_iso = date.today().isoformat()
     con = sqlite3.connect(str(db_path))
     con.row_factory = sqlite3.Row
 
-    dossiers = held_dossiers()
+    # Real runs resolve the held universe via the shared snapshot-backed resolver. Tests may
+    # inject an isolated fixture so the synthetic invariants don't couple to live dossier
+    # content (e.g. one held dossier whose head window legitimately exceeds HEAD_LIMIT).
+    dossiers = held_dossiers() if dossiers is None else dossiers
     pending = load_pending(pending_dir)
 
     # (a) every held ticker last_event_checked == today (cursor of record = swept table).
@@ -314,7 +335,7 @@ def print_report(rep: dict) -> None:
         print(f"        - {r['ticker']} {r['event_date']} state={r['applied_state']}")
     print(f"  [{'PASS' if not rep['mech_fails'] else 'FAIL'}] mechanical (schema / head≤"
           f"{HEAD_LIMIT} / dated source)  ({len(rep['mech_fails'])} fails)")
-    for f in rep["mech_fails"][:10]:
+    for f in rep["mech_fails"]:        # show ALL fails (count above); never truncate a verification list
         print(f"        - {f}")
     rs = rep["recall_status"]
     tag = "PASS" if rs in ("PASS", "NOT-EXERCISED") else "FAIL"
@@ -345,7 +366,18 @@ def test_mode() -> int:
     print("=" * 64)
     tmp = Path(tempfile.mkdtemp(prefix="verify72_test_"))
 
-    # throwaway db with all held tickers stamped today + a queued-L2 event.
+    # Isolated held-dossier fixture: ONE synthetic AWL dossier whose head window fits
+    # HEAD_LIMIT. Decouples the synthetic stop-condition invariants from live dossier
+    # content (a real held dossier whose head legitimately overflows must not break this
+    # unit test; the real-state checker still flags it — see --no-test run).
+    fix_fp = tmp / "AWL.md"
+    fix_fp.write_text(
+        "---\nticker: AWL\ncompany: AWL Agri Business Ltd\n---\n\n## One-line thesis\nx\n",
+        encoding="utf-8")
+    fixture = {"AWL": (fix_fp, {"ticker": "AWL", "company": "AWL Agri Business Ltd"},
+                       fix_fp.read_text(encoding="utf-8"))}
+
+    # throwaway db with the fixture's held tickers stamped today + a queued-L2 event.
     db = tmp / "event_index.sqlite"
     con = sqlite3.connect(str(db))
     con.executescript(
@@ -354,7 +386,7 @@ def test_mode() -> int:
         "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
         "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
     today = date.today().isoformat()
-    for tk in held_dossiers():
+    for tk in fixture:
         con.execute("INSERT INTO swept VALUES(?,?)", (tk, today))
     con.execute("INSERT INTO events VALUES(?,?,?,?,?,?,?,?,?,?)",
                 ("AWL", "2099-01-01", "RESULTS", "MATERIAL", "indmoney", None,
@@ -380,7 +412,7 @@ def test_mode() -> int:
     }))
 
     ok = True
-    rep = evaluate(db, pend, skip_citation=True, strict_slugs=False)
+    rep = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
     cond = rep["stop_done"] is False and "AWL" in rep["pending_l2"]
     print(f"[{'PASS' if cond else 'FAIL'}] PENDING L2 ⇒ STOP CONDITION NOT DONE")
     ok &= cond
@@ -389,7 +421,7 @@ def test_mode() -> int:
     (pend / "AWL.json").unlink()
     con = sqlite3.connect(str(db)); con.execute(
         "UPDATE events SET applied_state='applied-L1' WHERE ticker='AWL'"); con.commit(); con.close()
-    rep2 = evaluate(db, pend, skip_citation=True, strict_slugs=False)
+    rep2 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
     cond = rep2["stop_done"] is True and rep2["pending_l2"] == []
     print(f"[{'PASS' if cond else 'FAIL'}] empty queue + all stamped + valid states ⇒ DONE "
           f"(empty = success, not a bug)")
@@ -398,9 +430,43 @@ def test_mode() -> int:
     # mechanical gate catches a malformed head_patch.
     (pend / "BAD.json").write_text(json.dumps({"ticker": "BAD", "status": "PENDING",
                                                "head_patch": {"ticker": "BAD"}}))
-    rep3 = evaluate(db, pend, skip_citation=True, strict_slugs=False)
+    rep3 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
     cond = any("schema" in f for f in rep3["mech_fails"]) and rep3["stop_done"] is False
     print(f"[{'PASS' if cond else 'FAIL'}] malformed head_patch ⇒ mechanical FAIL")
+    ok &= cond
+
+    # FIX 1 defense-in-depth: a schema-shaped head_patch with iv_base==0 (no usable IV)
+    # must still FAIL the mechanical gate (validate_grade alone would pass it).
+    (pend / "BAD.json").unlink()
+    zero_hp = dict(head_patch)
+    zero_hp.update({"ticker": "ZIV", "iv_low": 0, "iv_base": 0, "iv_high": 0,
+                    "buy_below": 0, "sell_target": 0})
+    (pend / "ZIV.json").write_text(json.dumps({"ticker": "ZIV", "status": "PENDING",
+                                               "cites_principles": [], "head_patch": zero_hp}))
+    rep4 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
+    cond = any("iv_base==0" in f for f in rep4["mech_fails"]) and rep4["stop_done"] is False
+    print(f"[{'PASS' if cond else 'FAIL'}] zero-IV head_patch ⇒ mechanical FAIL (FIX 1 guard)")
+    ok &= cond
+
+    # FIX gate-1b: a dossier whose thesis HEADING lands under HEAD_LIMIT but whose thesis
+    # SECTION CONTENT overflows past 4000 (next `## ` heading sits beyond 4000) must FAIL
+    # gate 1b. The old logic checked only the heading offset and passed this incorrectly.
+    # The well-formed AWL fixture (heading + short content, no next heading) must PASS.
+    (pend / "ZIV.json").unlink()
+    of_fp = tmp / "OVERFLOW.md"
+    of_fp.write_text(
+        "---\nticker: OVERFLOW\ncompany: Overflow Test Ltd\n---\n\n"
+        "## One-line thesis\n\n" + ("y" * 4100) + "\n\n## Business\n\ntail\n",
+        encoding="utf-8")
+    of_fix = {"AWL": fixture["AWL"],
+              "OVERFLOW": (of_fp, {"ticker": "OVERFLOW", "company": "Overflow Test Ltd"},
+                           of_fp.read_text(encoding="utf-8"))}
+    rep5 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=of_fix)
+    overflow_flagged = any("OVERFLOW" in f and "HEAD_LIMIT" in f for f in rep5["mech_fails"])
+    awl_clean = not any(f.startswith("AWL:") for f in rep5["mech_fails"])
+    cond = overflow_flagged and awl_clean
+    print(f"[{'PASS' if cond else 'FAIL'}] thesis content past 4000 ⇒ gate-1b FAIL; "
+          f"well-formed dossier ⇒ PASS")
     ok &= cond
 
     shutil.rmtree(tmp, ignore_errors=True)
