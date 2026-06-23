@@ -76,7 +76,7 @@ def load_dossier_grades(skip_missing_verdict: bool = False, universe: list[str] 
             "sell_target": iv_high or iv_base or 0,
             "current_price": current,
             "why": why or f"{company} — v2 graded {verdict} conv{conv}.",
-            "symbol": ticker if ticker != "ZOMATO" else "ETERNAL",
+            "symbol": ticker,  # dossier ticker is now ETERNAL (live NSE symbol); ZOMATO shim removed
             "exch": "NSE",
         }
     return grades, missing_verdict
