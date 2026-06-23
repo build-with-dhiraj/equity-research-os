@@ -53,7 +53,7 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Metropolis is one of India's top-tier pathology brands — strong in *specialty / esoteric* testing, NABL/CAP-accredited, trusted by doctors and hospitals — but diagnostics is a fragmenting, increasingly price-competitive market where the moat is **brand + scale, not a toll-booth**, returns on capital sit in the low-to-mid teens (not the 25%+ of a wonderful business), growth is a pedestrian ~10-13%, and at ~60× earnings / ~36× FCF the market is pricing in a re-acceleration the numbers do not support. It is a *quality-adjacent* compounder available only at a **demanding** price — a WATCH, not a FOREVER and not a buy.
+Metropolis is one of India's top-tier pathology brands — strong in *specialty / esoteric* testing, NABL/CAP-accredited, trusted by doctors — but diagnostics is a fragmenting, price-competitive market where the moat is **brand + scale, not a toll-booth**, returns on capital sit in the low-to-mid teens, growth is a pedestrian ~10-13%, and at ~60× earnings / ~36× FCF the market is pricing in a re-acceleration the numbers do not support. It is a *quality-adjacent* compounder at a **demanding** price — a WATCH, not a FOREVER and not a buy.
 
 ## What the business actually does (in plain terms)
 

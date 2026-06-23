@@ -35,6 +35,10 @@ cites_principles:
 
 # Sundram Fasteners Ltd (SUNDRMFAST) — v2 dossier
 
+## One-line thesis
+
+A quality, well-run, understandable TVS-group industrial — but a narrower-moat, single-digit-growth, capital-intensive auto-ancillary (ROCE ~17%, lumpy FCF) priced at ~30x with negative margin of safety and below-index forward IRR; not FOREVER (loseable moat, good-not-great economics), not AVOID (genuinely good business). **Verdict: WATCH** (conviction 3/5); IV range ₹504 / **₹588** / ₹672; buy-below ₹441 (25% MoS).
+
 ## 1. Business / understanding gate (PASS — in circle)
 Sundram Fasteners is a TVS-group auto-components manufacturer: high-tensile fasteners,
 precision-forged & machined components, powder-metal parts, hubs/shafts, radiator caps,
