@@ -1,0 +1,22 @@
+node_modules/
+
+# Live secrets — NEVER commit. See RESTORE-CREDENTIALS.md to regenerate.
+credentials.json
+credentials.json.*
+gcp-oauth.keys.json
+gcp-oauth.keys.json.*
+token*.json
+*.key
+*.env
+.env
+
+# ...but DO commit the redacted restore templates.
+!credentials.json.EXAMPLE
+!gcp-oauth.keys.json.EXAMPLE
+!*.env.EXAMPLE
+
+# Runtime-generated scratch helpers written by the Python publishers
+# (e.g. _fetch_dash_tickers.mjs, _read_col_b.mjs) — never source, never commit.
+_*.mjs
+
+.DS_Store

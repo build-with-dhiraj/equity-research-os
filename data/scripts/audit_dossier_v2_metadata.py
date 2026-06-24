@@ -10,7 +10,7 @@ DOSSIER_DIR = ROOT / "vault/research/dossiers"
 OUT = ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
 
 VALID_VERDICTS = {"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"}
-GDRIVE = Path("/Users/pw/.cursor/mcp-servers/google-drive")
+GDRIVE = Path("/Users/pw/invest/tools/sheets-bridge")
 
 # Fields required for automated v2 rank (build_consolidation_publish.py)
 RANK_REQUIRED = [

@@ -87,7 +87,7 @@ def fetch_dashboard_tickers():
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
 import path from "node:path";
-const ROOT="/Users/pw/.cursor/mcp-servers/google-drive";
+const ROOT="/Users/pw/invest/tools/sheets-bridge";
 const SS="1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY";
 const TAB="🎯 Action Dashboard";
 const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
@@ -105,11 +105,11 @@ for (const row of (r.data.values||[])) {
 }
 console.log(JSON.stringify(out));
 """
-    p = Path("/Users/pw/.cursor/mcp-servers/google-drive/_fetch_dash_tickers.mjs")
+    p = Path("/Users/pw/invest/tools/sheets-bridge/_fetch_dash_tickers.mjs")
     p.write_text(node)
     return json.loads(
         subprocess.check_output(
-            ["node", str(p)], cwd="/Users/pw/.cursor/mcp-servers/google-drive", text=True
+            ["node", str(p)], cwd="/Users/pw/invest/tools/sheets-bridge", text=True
         )
     )
 
