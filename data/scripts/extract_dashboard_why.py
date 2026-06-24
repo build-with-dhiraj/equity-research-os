@@ -26,7 +26,7 @@ def _skip_boilerplate(line: str) -> bool:
     return False
 
 
-def extract_why_from_dossier(text: str, max_len: int = 120) -> str:
+def extract_why_from_dossier(text: str, max_len: int = 320) -> str:
     """Return the one-line thesis — same shape as legacy onboarded rows."""
     if not text:
         return ""
