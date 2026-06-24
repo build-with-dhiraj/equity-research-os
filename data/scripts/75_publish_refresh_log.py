@@ -40,8 +40,10 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import subprocess
 import sys
-from datetime import date
+import tempfile
+from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -49,6 +51,14 @@ REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 REFRESH_LOG = STATE_DIR / "refresh_log.jsonl"
 PENDING_DIR = STATE_DIR / "pending_reviews"
+
+# Headless OAuth Sheets writer (Node helper; shares credentials.json + node_modules with
+# the canonical google-drive helper dir). It auths via the saved refresh_token (no browser),
+# resolves the 🔄 tab BY TITLE, hard-guards the gid (≠ dashboard), auto-backs-up, and
+# snapshots a before/after checksum of the LOCKED dashboard as the untouched-backstop.
+NODE_BIN = os.environ.get("NODE_BIN", "node")
+NODE_WRITER = Path("/Users/pw/.cursor/mcp-servers/google-drive/publish_refresh_log.mjs")
+BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
 
 # ---------------------------------------------------------------------------
 # LOCKED Action Dashboard identity — the gid-guard's forbidden target.
@@ -187,8 +197,18 @@ def publish(rows: list[list], *, apply_sheet: bool, target_gid: str | None,
             sheet_writer=None) -> dict:
     """Print rows always; write to Sheet ONLY when apply_sheet and gid-guard passes.
 
-    sheet_writer(rows, target_gid) is the injected live-write callback (agent/MCP side).
-    In dry-run it is NEVER called — that invariant is asserted by the --test."""
+    sheet_writer(rows, target_gid) is the injected live-write callback. The real CLI path
+    wires the headless Node writer (_node_sheet_writer); the --test injects a spy. In
+    dry-run the writer is NEVER called — that invariant is asserted by the --test.
+
+    GID-GUARD DESIGN
+      * When target_gid IS given explicitly → assert_safe_target enforces it ≠ dashboard
+        BEFORE any write (unchanged guarantee).
+      * When target_gid is NOT given and apply_sheet is on → gid resolution is DELEGATED to
+        the Node writer, which resolves the 🔄 tab BY TITLE, hard-guards the resolved gid
+        (create-if-missing → re-guard), and snapshots a before/after dashboard checksum.
+        Python then re-checks the RETURNED targetGid ≠ dashboard after the fact. The
+        dashboard can still never be written — the Node checksum is the backstop."""
     print(f"\n=== {REFRESH_TAB_TITLE} — {len(rows) - 1} row(s) "
           f"({'LIVE WRITE' if apply_sheet else 'DRY-RUN (no Sheet call)'}) ===")
     widths = [max(len(str(r[i])) for r in rows) for i in range(len(COLUMNS))]
@@ -202,18 +222,94 @@ def publish(rows: list[list], *, apply_sheet: bool, target_gid: str | None,
         print("\n[75_publish] DRY-RUN: no Sheet client constructed, no write performed.")
         return {"wrote": False, "rows": len(rows) - 1, "target_gid": None}
 
-    # ---- GATED live path (NOT exercised in this build) ----
-    assert_safe_target(target_gid)        # hard refusal before ANY write
+    # ---- GATED live path ----
+    # gid resolution may be DELEGATED only to the headless Node writer (it resolves the 🔄
+    # tab BY TITLE and hard-guards the gid internally). For ANY other writer — including the
+    # --test spy — an explicit non-dashboard target_gid is REQUIRED up-front (assert_safe_target
+    # rejects both an unset gid and the dashboard gid), preserving the original guarantee.
+    delegates_gid = sheet_writer is _node_sheet_writer
+    if not delegates_gid or target_gid is not None:
+        assert_safe_target(target_gid)
     if sheet_writer is None:
         raise RuntimeError(
             "--apply-sheet requested but no sheet_writer wired. The live Sheet write is "
-            "delegated to the google-drive MCP (agent-side); this CLI does not embed a "
-            "Sheets client. Provide a writer or perform the write via MCP after this build "
-            "emits the validated rows.")
-    sheet_writer(rows, target_gid)
-    print(f"\n[75_publish] LIVE: wrote {len(rows) - 1} rows to gid {target_gid} "
+            "delegated to the headless Node helper; provide a writer (the CLI wires "
+            "_node_sheet_writer automatically when apply_sheet is on).")
+    result = sheet_writer(rows, target_gid)
+    # The writer (Node) resolves+guards the gid itself when target_gid is None. Re-check the
+    # returned gid here so python ALSO refuses if the writer ever resolved the dashboard.
+    resolved_gid = (result or {}).get("target_gid") if isinstance(result, dict) else target_gid
+    if resolved_gid is not None and str(resolved_gid) == DASHBOARD_GID:
+        raise DashboardGidGuardError(
+            f"writer resolved gid {resolved_gid} == LOCKED dashboard gid {DASHBOARD_GID}; "
+            f"refusing. (This should be impossible — the Node helper guards internally.)")
+    print(f"\n[75_publish] LIVE: wrote {len(rows) - 1} rows to gid {resolved_gid} "
           f"(asserted ≠ dashboard gid {DASHBOARD_GID}).")
-    return {"wrote": True, "rows": len(rows) - 1, "target_gid": target_gid}
+    return {"wrote": True, "rows": len(rows) - 1, "target_gid": resolved_gid}
+
+
+# ---------------------------------------------------------------------------
+# Headless Node Sheets writer (the real CLI path's sheet_writer)
+# ---------------------------------------------------------------------------
+def _node_sheet_writer(rows: list[list], target_gid: str | None) -> dict:
+    """Write the 🔄 tab via the headless Node helper and return its parsed result.
+
+    rows[0] is the header; rows[1:] are data rows. Writes a temp payload JSON, shells out
+    to publish_refresh_log.mjs, parses its stdout JSON, and RAISES if it failed or if the
+    dashboard was (impossibly) touched (dashboardUnchanged != true)."""
+    if not NODE_WRITER.exists():
+        raise RuntimeError(f"Node writer not found at {NODE_WRITER}")
+    header = rows[0] if rows else list(COLUMNS)
+    data_rows = [list(map(_cellstr, r)) for r in rows[1:]] if len(rows) > 1 else []
+
+    ts = datetime.now().strftime("%Y%m%d-%H%M%S")
+    backup_dir = BACKUP_ROOT / f"backup_refreshlog_{ts}"
+    backup_dir.mkdir(parents=True, exist_ok=True)
+
+    payload = {
+        "spreadsheetId": DASHBOARD_FILE_ID,
+        "tabTitle": REFRESH_TAB_TITLE,
+        "columns": list(map(_cellstr, header)),
+        "rows": data_rows,
+        "dashboardGid": DASHBOARD_GID,
+        "backupDir": str(backup_dir),
+    }
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False,
+                                     encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False)
+        payload_path = fh.name
+
+    try:
+        proc = subprocess.run(
+            [NODE_BIN, str(NODE_WRITER), payload_path],
+            capture_output=True, text=True, timeout=180)
+    finally:
+        try:
+            os.unlink(payload_path)
+        except OSError:
+            pass
+
+    if proc.returncode != 0:
+        raise RuntimeError(
+            f"Node sheet writer failed (rc={proc.returncode}).\n"
+            f"STDOUT: {proc.stdout}\nSTDERR: {proc.stderr}")
+    try:
+        out = json.loads(proc.stdout.strip().splitlines()[-1])
+    except (json.JSONDecodeError, IndexError) as exc:
+        raise RuntimeError(
+            f"Node writer returned unparseable stdout: {proc.stdout!r}") from exc
+    if not out.get("wrote") or out.get("dashboardUnchanged") is not True:
+        raise RuntimeError(
+            f"Node writer did not confirm a safe write: {out!r}\nSTDERR: {proc.stderr}")
+    print(f"[75_publish] node writer OK: tab '{out.get('tabTitle')}' gid "
+          f"{out.get('targetGid')} (created={out.get('created')}), "
+          f"dashboard checksum {out.get('dashboardChecksumBefore')} == "
+          f"{out.get('dashboardChecksumAfter')} (unchanged), backups → {backup_dir}")
+    return {"target_gid": out.get("targetGid"), "raw": out, "backup_dir": str(backup_dir)}
+
+
+def _cellstr(v) -> str:
+    return "" if v is None else str(v)
 
 
 # ---------------------------------------------------------------------------
@@ -326,10 +422,12 @@ def main(argv: list[str]) -> int:
     apply_sheet = args.apply_sheet or os.environ.get("PUBLISH_SHEET", "") not in ("", "0", "false", "False")
     rows = build_rows(log_path=Path(args.log), pending_dir=Path(args.pending))
     try:
-        # No sheet_writer is wired in the CLI: a live write here intentionally raises, so the
-        # default scheduled run can NEVER write a Sheet from python. Live publishing is an
-        # explicit agent/MCP step performed on these emitted rows.
-        publish(rows, apply_sheet=apply_sheet, target_gid=args.target_gid, sheet_writer=None)
+        # In dry-run NO sheet_writer is wired (and it is never invoked anyway). When
+        # apply_sheet is on, wire the headless Node writer, which resolves the 🔄 tab BY
+        # TITLE, hard-guards the gid (≠ dashboard), auto-backs-up, and snapshots a
+        # before/after dashboard checksum. The LOCKED dashboard can never be written.
+        writer = _node_sheet_writer if apply_sheet else None
+        publish(rows, apply_sheet=apply_sheet, target_gid=args.target_gid, sheet_writer=writer)
     except (DashboardGidGuardError, RuntimeError) as exc:
         print(f"[75_publish] REFUSED: {exc}", file=sys.stderr)
         return 2

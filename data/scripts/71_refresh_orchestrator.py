@@ -610,6 +610,63 @@ def test_mode() -> int:
     print(f"[{'PASS' if cond else 'FAIL'}] kill-switch detects active line, ignores documented one")
     ok &= cond
 
+    # (5) GATING HOLDS UNDER --apply: an L2-tier delta must STILL be queued (NOT applied)
+    #     even with apply=True. This proves "auto-everything-EXCEPT-verdict-flips": L2 is
+    #     routed to pending and the dossier stays byte-identical regardless of the apply flag.
+    #     (Code-level invariant: run()'s L2 branch never calls _apply_l1; _apply_l1 is only
+    #      reachable inside the L1 branch under `if apply:`.)
+    db2 = tmp / "event_index_apply.sqlite"
+    if DB_FILE.exists():
+        shutil.copy(DB_FILE, db2)
+    else:
+        c0 = connect(db2)
+        c0.executescript(
+            "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+            "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+            "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+            "UNIQUE(ticker,event_date,headline));"
+            "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+        c0.commit(); c0.close()
+    c2 = connect(db2)
+    c2.execute(
+        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+        (tk, "2099-02-02", "RESULTS", "MATERIAL", "indmoney", None,
+         "SYNTHETIC TEST EVENT — forced verdict delta UNDER --apply", "test fixture",
+         datetime.now().isoformat(timespec="seconds")),
+    )
+    c2.commit(); c2.close()
+
+    before_apply_bytes = dpath.read_bytes()
+    test_pending2 = tmp / "pending_reviews_apply"
+    test_log2 = tmp / "refresh_log_apply.jsonl"
+    pending_path2 = test_pending2 / f"{tk}.json"
+
+    # apply=True — the head-edit gate is OPEN, yet an L2 delta must NOT be applied.
+    summary2 = run(db2, apply=True, apply_sheet=False, injected=injected, only_ticker=tk,
+                   pending_dir=test_pending2, log_path=test_log2)
+
+    # (5a) proposal landed PENDING even though apply=True.
+    cond = pending_path2.exists()
+    if cond:
+        prop2 = json.loads(pending_path2.read_text())
+        cond = (prop2["status"] == "PENDING"
+                and prop2["proposed"]["verdict_v2"] == forced)
+    print(f"[{'PASS' if cond else 'FAIL'}] L2 under --apply STILL queued PENDING (not applied)")
+    ok &= cond
+
+    # (5b) dossier byte-identical despite apply=True (the verdict flip was NOT written).
+    cond = dpath.read_bytes() == before_apply_bytes
+    print(f"[{'PASS' if cond else 'FAIL'}] dossier {tk}.md byte-identical under --apply (verdict NOT auto-applied)")
+    ok &= cond
+
+    # (5c) the L2 event was queued, NOT recorded as applied-L1, in the throwaway db.
+    cap = summary2.get("queued_l2", [])
+    cond = (any(t == tk for t, _ in cap)
+            and not any(t == tk for t, _ in summary2.get("applied_l1", [])))
+    print(f"[{'PASS' if cond else 'FAIL'}] summary shows {tk} in queued_l2, NOT applied_l1 (under --apply)")
+    ok &= cond
+
     # ---- publish ONE documented example proposal (the only intentional real-state write;
     # the README references it as the live schema example). The test ticker's live proposal
     # stayed in the throwaway dir, so real pending_reviews/<TICKER>.json is never created. ----
