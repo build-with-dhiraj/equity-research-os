@@ -1,0 +1,252 @@
+/**
+ * Phase 5 unit test harness — LOCAL ONLY, zero Sheets API calls.
+ *
+ * Asserts on pure functions from lib/dashboard-format.js using mock data.
+ *
+ * Run: node test/phase5.test.mjs
+ */
+import { strict as assert } from "node:assert";
+import {
+  DATA_MAX_ROWS,
+  HEADER_ROWS,
+  valueFor,
+  buildRowCells,
+  assertNoTooHard,
+} from "../lib/dashboard-format.js";
+
+let passed = 0;
+let failed = 0;
+
+function test(name, fn) {
+  try {
+    fn();
+    console.log(`  PASS  ${name}`);
+    passed++;
+  } catch (err) {
+    console.error(`  FAIL  ${name}`);
+    console.error(`         ${err.message}`);
+    failed++;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// E3 — exchange-aware GOOGLEFINANCE formula in col 6
+// ---------------------------------------------------------------------------
+console.log("\n--- E3: exchange-aware formula ---");
+
+test("buildNewRow with exch=BOM produces BOM:TECHNVI in GOOGLEFINANCE formula", () => {
+  const p = {
+    rank: 1,
+    row: 4,
+    ticker: "TECHNVI",
+    symbol: "TECHNVI",
+    company: "Techno Electric & Engineering",
+    verdict: "WATCH",
+    buyBelow: 100,
+    avgCost: null,
+    sell: 200,
+    maxSize: "<=4%",
+    conv: 3,
+    why: "test",
+    priceFallback: 150,
+    exch: "BOM",            // BSE-only ticker
+    colBFormula: null,
+  };
+  const col6 = valueFor(6, p);
+  assert.ok(col6.formulaValue, "col 6 should produce a formulaValue");
+  assert.ok(
+    col6.formulaValue.includes("BOM:TECHNVI"),
+    `formula should contain BOM:TECHNVI but got: ${col6.formulaValue}`
+  );
+  assert.ok(
+    !col6.formulaValue.includes("NSE:TECHNVI"),
+    "formula must NOT contain NSE:TECHNVI for a BOM ticker"
+  );
+});
+
+test("buildNewRow with exch=NSE (default) produces NSE: prefix", () => {
+  const p = {
+    rank: 2, row: 5, ticker: "HDFCBANK", symbol: "HDFCBANK", company: "HDFC Bank",
+    verdict: "WATCH", buyBelow: 1500, avgCost: null, sell: 2200, maxSize: "<=10%",
+    conv: 5, why: "test", priceFallback: 1800, exch: "NSE", colBFormula: null,
+  };
+  const col6 = valueFor(6, p);
+  assert.ok(col6.formulaValue.includes("NSE:HDFCBANK"), `got: ${col6.formulaValue}`);
+});
+
+test("sparkline (col 11) also uses exch field for BOM ticker", () => {
+  const p = {
+    rank: 1, row: 4, ticker: "TECHNVI", symbol: "TECHNVI", company: "Test",
+    verdict: "WATCH", buyBelow: 100, avgCost: null, sell: 200, maxSize: "<=4%",
+    conv: 3, why: "test", priceFallback: 150, exch: "BOM", colBFormula: null,
+  };
+  const col11 = valueFor(11, p);
+  assert.ok(col11.formulaValue.includes("BOM:TECHNVI"), `sparkline got: ${col11.formulaValue}`);
+});
+
+// ---------------------------------------------------------------------------
+// E2 — preserve existing HYPERLINK formula in col B
+// ---------------------------------------------------------------------------
+console.log("\n--- E2: preserve HYPERLINK formula ---");
+
+test("col B with colBFormula set outputs formulaValue (not stringValue)", () => {
+  const formula = '=HYPERLINK("https://example.com/article","IGI")';
+  const p = {
+    rank: 1, row: 4, ticker: "IGI", symbol: "IGI", company: "IGI Ltd",
+    verdict: "FOREVER", buyBelow: 500, avgCost: 400, sell: "DON'T SELL", maxSize: "<=20%",
+    conv: 7, why: "test", priceFallback: 600, exch: "NSE", colBFormula: formula,
+  };
+  const col1 = valueFor(1, p);
+  assert.ok(col1.formulaValue, "should produce formulaValue when colBFormula is set");
+  assert.equal(col1.formulaValue, formula, "formulaValue should be the original HYPERLINK formula");
+  assert.equal(col1.stringValue, undefined, "stringValue should NOT be set");
+});
+
+test("col B with no colBFormula outputs stringValue (plain ticker)", () => {
+  const p = {
+    rank: 1, row: 4, ticker: "CAMS", symbol: "CAMS", company: "CAMS Ltd",
+    verdict: "FOREVER", buyBelow: 2000, avgCost: 1800, sell: "DON'T SELL", maxSize: "<=20%",
+    conv: 7, why: "test", priceFallback: 2100, exch: "NSE", colBFormula: null,
+  };
+  const col1 = valueFor(1, p);
+  assert.equal(col1.stringValue, "CAMS", `should be plain ticker, got: ${JSON.stringify(col1)}`);
+  assert.equal(col1.formulaValue, undefined, "formulaValue should NOT be set for plain ticker");
+});
+
+test("col B with colBFormula that is a plain string (no = prefix) outputs stringValue", () => {
+  const p = {
+    rank: 1, row: 4, ticker: "XYZ", symbol: "XYZ", company: "XYZ Ltd",
+    verdict: "WATCH", buyBelow: 100, avgCost: null, sell: 200, maxSize: "<=4%",
+    conv: 3, why: "test", priceFallback: 150, exch: "NSE",
+    colBFormula: "XYZ", // not a formula (no = prefix)
+  };
+  const col1 = valueFor(1, p);
+  // "XYZ" doesn't start with "=" so it should fall through to plain ticker
+  assert.equal(col1.stringValue, "XYZ");
+});
+
+// ---------------------------------------------------------------------------
+// E5 — dashboard-order TOO_HARD guard
+// ---------------------------------------------------------------------------
+console.log("\n--- E5: TOO_HARD guard ---");
+
+test("assertNoTooHard throws when order contains a TOO_HARD row", () => {
+  const order = [
+    { ticker: "AAPL", verdict: "WATCH" },
+    { ticker: "TECHNVI", verdict: "TOO_HARD" },
+    { ticker: "CAMS", verdict: "FOREVER" },
+  ];
+  assert.throws(
+    () => assertNoTooHard(order),
+    (err) => {
+      assert.ok(
+        err.message.includes("TOO_HARD"),
+        `error should mention TOO_HARD, got: ${err.message}`
+      );
+      assert.ok(
+        err.message.includes("TECHNVI"),
+        `error should name the offending ticker, got: ${err.message}`
+      );
+      return true;
+    },
+    "should throw when a TOO_HARD row is present"
+  );
+});
+
+test("assertNoTooHard does NOT throw for clean order", () => {
+  const order = [
+    { ticker: "AAPL", verdict: "WATCH" },
+    { ticker: "CAMS", verdict: "FOREVER" },
+    { ticker: "HDFCBANK", verdict: "COMPOUND" },
+    { ticker: "AVOID_ME", verdict: "AVOID" },
+  ];
+  assert.doesNotThrow(() => assertNoTooHard(order));
+});
+
+test("assertNoTooHard is case-insensitive for verdict check", () => {
+  const order = [{ ticker: "XYZ", verdict: "too_hard" }];
+  assert.throws(() => assertNoTooHard(order), /TOO_HARD/);
+});
+
+// ---------------------------------------------------------------------------
+// E1 — widened constants are >= data extent (static check)
+// ---------------------------------------------------------------------------
+console.log("\n--- E1: widened range constants ---");
+
+test("DATA_MAX_ROWS >= 200 (covers 124-row extent with headroom)", () => {
+  assert.ok(DATA_MAX_ROWS >= 200, `DATA_MAX_ROWS=${DATA_MAX_ROWS}, expected >= 200`);
+});
+
+test("BUFFER_END_INDEX in lock-dashboard-style.js >= 200 (static source check)", () => {
+  // We read the source file and extract the constant — pure static parse, no API calls
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../lock-dashboard-style.js", import.meta.url),
+      "utf8"
+    );
+    const m = src.match(/const BUFFER_END_INDEX\s*=\s*(\d+)/);
+    assert.ok(m, "BUFFER_END_INDEX constant not found in lock-dashboard-style.js");
+    const val = Number(m[1]);
+    assert.ok(val >= 200, `BUFFER_END_INDEX=${val}, expected >= 200`);
+  }).catch((e) => {
+    // If this async check fails, mark it as a failure
+    console.error(`  FAIL  (async BUFFER_END_INDEX check): ${e.message}`);
+    failed++;
+  });
+});
+
+test("legend rowIndex is dynamic in link-authors.js (not hardcoded 71)", () => {
+  // Static parse: ensure rowIndex 71 is NOT used for the legend start call
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../link-authors.js", import.meta.url),
+      "utf8"
+    );
+    // The old hardcoded value was rowIndex: 71 for the legend label
+    // Verify the legend uses a dynamic variable, not the literal 71
+    const hasHardcoded71 = /rowIndex:\s*71/.test(src);
+    assert.ok(
+      !hasHardcoded71,
+      "link-authors.js must not have hardcoded rowIndex: 71 for the legend"
+    );
+    const hasLegendLabelIndex = /legendLabelIndex/.test(src);
+    assert.ok(
+      hasLegendLabelIndex,
+      "link-authors.js should use legendLabelIndex variable for dynamic legend placement"
+    );
+  }).catch((e) => {
+    console.error(`  FAIL  (async legend dynamic check): ${e.message}`);
+    failed++;
+  });
+});
+
+test("republish.js read range uses DATA_MAX_ROWS (not hardcoded P75)", () => {
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../republish.js", import.meta.url),
+      "utf8"
+    );
+    const hasOldRange = /A4:P75/.test(src);
+    assert.ok(!hasOldRange, "republish.js must not have hardcoded A4:P75 range");
+    const hasDataMaxRows = /DATA_MAX_ROWS/.test(src);
+    assert.ok(hasDataMaxRows, "republish.js should use DATA_MAX_ROWS for the read range");
+  }).catch((e) => {
+    console.error(`  FAIL  (async republish range check): ${e.message}`);
+    failed++;
+  });
+});
+
+// Give async checks a tick to settle
+await new Promise((r) => setTimeout(r, 200));
+
+// ---------------------------------------------------------------------------
+// Summary
+// ---------------------------------------------------------------------------
+console.log(`\n${"─".repeat(50)}`);
+console.log(`Results: ${passed} passed, ${failed} failed`);
+if (failed > 0) {
+  console.error("\nSome tests FAILED. Review output above.");
+  process.exit(1);
+} else {
+  console.log("\nAll tests PASSED. Zero Sheets API calls were made.");
+}

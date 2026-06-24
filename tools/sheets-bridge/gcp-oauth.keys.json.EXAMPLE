@@ -1,0 +1,12 @@
+{
+  "_comment": "REDACTED TEMPLATE — do NOT use as-is. This is the OAuth *client* file you download from Google Cloud Console (APIs & Services -> Credentials -> OAuth client ID -> application type 'Desktop app' -> Download JSON). Save the real download as gcp-oauth.keys.json (no .EXAMPLE) in this same directory. auth.js reads raw.installed || raw.web || raw and requires client_id + client_secret. A Desktop-app client uses the 'installed' wrapper shown below.",
+  "installed": {
+    "client_id": "REPLACE_ME-xxxxxxxxxxxx.apps.googleusercontent.com",
+    "project_id": "REPLACE_ME-your-gcp-project-id",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_secret": "REPLACE_ME-your-oauth-client-secret",
+    "redirect_uris": ["http://localhost"]
+  }
+}

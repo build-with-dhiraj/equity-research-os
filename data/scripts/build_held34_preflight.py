@@ -106,7 +106,7 @@ NSE_OVERRIDES = {"M&M": "M&M.NS"}  # ZOMATO override dropped: ETERNAL not in HEL
 def fetch_sheet_tickers() -> set[str]:
     script = r"""
 import { google } from 'googleapis'; import { promises as fs } from 'node:fs';
-const ROOT='/Users/pw/.cursor/mcp-servers/google-drive'; const SS='1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY'; const TAB='\uD83C\uDFAF Action Dashboard';
+const ROOT='/Users/pw/invest/tools/sheets-bridge'; const SS='1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY'; const TAB='\uD83C\uDFAF Action Dashboard';
 const c=JSON.parse(await fs.readFile(path.join(ROOT,'credentials.json'),'utf8'));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret); auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:'v4',auth});
@@ -115,7 +115,7 @@ console.log(JSON.stringify((r.data.values||[]).map(x=>x[0]).filter(Boolean)));
 """
     out = subprocess.check_output(
         ["node", "--input-type=module", "-e", script],
-        cwd="/Users/pw/.cursor/mcp-servers/google-drive",
+        cwd="/Users/pw/invest/tools/sheets-bridge",
         text=True,
     )
     return set(json.loads(out))
