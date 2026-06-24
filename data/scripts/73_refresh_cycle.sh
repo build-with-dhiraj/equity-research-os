@@ -32,6 +32,17 @@ set -uo pipefail   # NOT -e: we want every stage to run and be logged, then roll
 REPO_ROOT="/Users/pw/invest"
 PY="${REPO_ROOT}/.venv/bin/python"
 SCRIPTS="${REPO_ROOT}/data/scripts"
+
+# Resolve an absolute `node` for 75's headless Sheets writer. Under launchd PATH is minimal,
+# so a bare `node` would not resolve; 75 honours the NODE_BIN env override. Prefer a node on
+# PATH, else fall back to the common Homebrew / /usr/local locations.
+if command -v node >/dev/null 2>&1; then
+  export NODE_BIN="$(command -v node)"
+elif [ -x /opt/homebrew/bin/node ]; then
+  export NODE_BIN="/opt/homebrew/bin/node"
+elif [ -x /usr/local/bin/node ]; then
+  export NODE_BIN="/usr/local/bin/node"
+fi
 STATE_DIR="${REPO_ROOT}/data/state"
 LOG="${STATE_DIR}/news_refresh.cron.log"
 STATUS_FILE="${STATE_DIR}/news_refresh.last_status"
@@ -107,16 +118,106 @@ APPLY_FLAG=""
 if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ]; then
   APPLY_FLAG="--apply"
 fi
+# Capture the refresh_log line count BEFORE orchestrate so we can detect rows written by
+# THIS run only (the log is append-only). This is the robust "≥1 L1 applied" signal below.
+REFRESH_LOG_FILE="${STATE_DIR}/refresh_log.jsonl"
+LOG_LINES_PRE=0
+if [ -f "${REFRESH_LOG_FILE}" ]; then
+  LOG_LINES_PRE=$(wc -l < "${REFRESH_LOG_FILE}" 2>/dev/null | tr -d ' ')
+fi
 "${PY}" "${SCRIPTS}/71_refresh_orchestrator.py" ${APPLY_FLAG} >> "${LOG}" 2>&1
 ORCH=$?
 log "[stage 3] 71 orchestrate (${APPLY_FLAG:-dry-run}) exit=${ORCH}"
 
 # ---------------------------------------------------------------------------
-# (4) PUBLISH — Refresh Log tab. dry-run unless PUBLISH_SHEET is set (gid-guarded).
+# (3b) REINDEX + RECALL GATE — only when REFRESH_APPLY is on AND 71 actually applied ≥1
+#      L1 head edit THIS run. An L1 head edit mutates a dossier's one-line-thesis /
+#      head-window, which is embedded in the brain; we must rebuild the LanceDB index and
+#      re-prove retrieval quality before publishing. If Recall@10 < 0.95 we DO NOT publish
+#      (skip stage 4) — a degraded brain is a stop condition.
+#
+#      "≥1 L1 applied" SIGNAL (most reliable): 71 appends one JSON row per action to
+#      refresh_log.jsonl. A REAL applied L1 row has status exactly "applied-L1" (the
+#      dry-run variant is "applied-L1(dry-run)"). We inspect ONLY the rows 71 appended
+#      this run (tail past LOG_LINES_PRE) and grep for that exact status. Belt-and-braces:
+#      we also require REFRESH_APPLY to be on (so the reindex can only ever matter then).
+#
+#      NOTE ON THE RECALL ARTIFACT: 26_build_lancedb_index.py rebuilds the index but does
+#      NOT itself emit data/manifests/recall-lancedb-after.json. That artifact (the same one
+#      72_verify_refresh.py gates on) is produced by the obsidian-brain-eval `score` CLI
+#      against the committed gold-set. So this stage runs BOTH: 26 (rebuild) then the eval
+#      (regenerate the recall manifest), then reads recall_at_k from it.
 # ---------------------------------------------------------------------------
+REINDEX_DONE=0
+SKIP_PUBLISH=0
+APPLIED_L1_THIS_RUN=0
+if [ -f "${REFRESH_LOG_FILE}" ]; then
+  # New rows appended this run = everything past the pre-run line count.
+  APPLIED_L1_THIS_RUN=$(tail -n "+$((LOG_LINES_PRE + 1))" "${REFRESH_LOG_FILE}" 2>/dev/null \
+    | grep -c '"status": "applied-L1"' 2>/dev/null || true)
+  APPLIED_L1_THIS_RUN=${APPLIED_L1_THIS_RUN:-0}
+fi
+
+if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ]; then
+  log "[stage 3b] ${APPLIED_L1_THIS_RUN} L1 head edit(s) applied this run — reindexing brain"
+  VAULT="${REPO_ROOT}/vault"
+  LANCEDB="${VAULT}/.lancedb"
+  SIDECAR="${LANCEDB}/.content_hashes.json"
+  GOLD="${REPO_ROOT}/data/manifests/vault-gold.jsonl"
+  RECALL_ARTIFACT="${REPO_ROOT}/data/manifests/recall-lancedb-after.json"
+
+  "${PY}" "${SCRIPTS}/26_build_lancedb_index.py" --vault "${VAULT}" --db "${LANCEDB}" --sidecar "${SIDECAR}" >> "${LOG}" 2>&1
+  REIDX=$?
+  log "[stage 3b] 26 reindex exit=${REIDX}"
+
+  # Regenerate the recall manifest via the obsidian-brain-eval score CLI (same artifact 72
+  # gates on). Use the venv-absolute console script — under launchd PATH is minimal, so a
+  # bare `obsidian-brain-eval` would not resolve.
+  BRAIN_EVAL="${REPO_ROOT}/.venv/bin/obsidian-brain-eval"
+  "${BRAIN_EVAL}" score --vault "${VAULT}" --gold "${GOLD}" --backend lancedb --db "${LANCEDB}" --k 10 --json-out "${RECALL_ARTIFACT}" >> "${LOG}" 2>&1
+  EVAL=$?
+  log "[stage 3b] obsidian-brain-eval score exit=${EVAL}"
+
+  # Read recall_at_k and enforce the ≥0.95 floor (mirrors 72's RECALL_FLOOR).
+  RECALL=$("${PY}" - "${RECALL_ARTIFACT}" <<'PYEOF'
+import json, sys
+try:
+    d = json.load(open(sys.argv[1]))
+    print(f"{float(d.get('recall_at_k')):.4f}")
+except Exception:
+    print("ERR")
+PYEOF
+)
+  REINDEX_DONE=1
+  log "[stage 3b] Recall@10=${RECALL} (floor 0.95)"
+  if [ "${RECALL}" = "ERR" ]; then
+    log "[stage 3b] recall artifact unreadable — SKIPPING publish (stage 4)"
+    SKIP_PUBLISH=1
+  else
+    BELOW=$("${PY}" -c "import sys; print('1' if float('${RECALL}') < 0.95 else '0')" 2>/dev/null || echo 1)
+    if [ "${BELOW}" = "1" ]; then
+      log "[stage 3b] Recall@10=${RECALL} < 0.95 — brain DEGRADED. SKIPPING publish (stage 4)."
+      SKIP_PUBLISH=1
+    else
+      log "[stage 3b] Recall@10=${RECALL} >= 0.95 — brain healthy, proceeding to publish."
+    fi
+  fi
+else
+  log "[stage 3b] reindex skipped (apply=${REFRESH_APPLY:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN})"
+fi
+
+# ---------------------------------------------------------------------------
+# (4) PUBLISH — Refresh Log tab. dry-run unless PUBLISH_SHEET is set (gid-guarded).
+#     SKIPPED if stage 3b found a degraded brain (Recall < 0.95) after an L1 apply.
+# ---------------------------------------------------------------------------
+if [ "${SKIP_PUBLISH}" = "1" ]; then
+  PUBLISH=0
+  log "[stage 4] 75 publish SKIPPED (brain degraded post-reindex; not publishing this cycle)"
+else
 "${PY}" "${SCRIPTS}/75_publish_refresh_log.py" >> "${LOG}" 2>&1
 PUBLISH=$?
 log "[stage 4] 75 publish ($([ -n "${PUBLISH_SHEET:-}" ] && [ "${PUBLISH_SHEET:-0}" != "0" ] && echo live || echo dry-run)) exit=${PUBLISH}"
+fi
 
 # ---------------------------------------------------------------------------
 # (5) VERIFY — independent checker; boolean stop condition via exit code (0=done/1=incomplete).
