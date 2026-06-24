@@ -28,6 +28,8 @@ data/manifests/scope-c-run.DONE
 data/manifests/scope-c-run.FAILED
 # Empty working stub (not a committed manifest)
 data/manifests/youtube-india-candidates.json
+# Regenerated every brain-reindex/refresh cycle (Recall canary result); not a committed baseline
+data/manifests/recall-lancedb-after.json
 # Obsidian per-session UI layout — pure churn (graph.json view-config stays tracked)
 vault/.obsidian/workspace.json
 
