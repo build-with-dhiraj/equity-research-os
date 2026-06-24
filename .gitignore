@@ -46,3 +46,8 @@ WhatsApp Chat - The Wealth Compass - Unified.zip
 # One-off scratch helpers (hardcoded local paths / sheet IDs; not reusable tools)
 data/scripts/_split_etf_reit_vs_stocks.py
 extracted/dengine/_pnlclean_build_requests.py
+
+# Local backup kit (stays on disk for Google Drive upload, never pushed) + local tool artifacts
+_SURVIVAL/
+.local/
+.playwright-mcp/
