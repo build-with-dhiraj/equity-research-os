@@ -41,6 +41,8 @@ extracted/dengine/backup_*.md
 extracted/dengine/event_index_backup_*.sqlite
 # Raw MCP holdings dumps (source snapshots, not deliverables)
 extracted/portfolio/_mcp_holdings_raw_*.json
+# col-N synthesis engine — per-run synthesis output/state (regenerable each run, not a deliverable)
+extracted/portfolio/why_synthesis/
 # Source chat export (large binary dump, not committed)
 WhatsApp Chat - The Wealth Compass - Unified.zip
 # One-off scratch helpers (hardcoded local paths / sheet IDs; not reusable tools)

@@ -1,5 +1,17 @@
 """Extract dashboard col-N 'Why (1-line)' from dossier markdown."""
+import os
 import re
+import sys
+
+# The canonical structured-block contract (shared with 77/78/sync_dashboard_extras).
+# Imported lazily/defensively so this module keeps working even if the helper is
+# unavailable (e.g. on a checkout without it) — the structured first-path is then
+# simply skipped and the legacy fallbacks below take over.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import coln_verdict_word as _cvw
+except Exception:  # noqa: BLE001
+    _cvw = None
 
 
 def _strip_md(s: str) -> str:
@@ -35,6 +47,22 @@ def extract_why_from_dossier(text: str, max_len: int = 320) -> str:
         r"## One-line thesis(?:[^\n]*)?\s*\n+([\s\S]+?)(?:\n## |\Z)",
         text,
     )
+
+    # FIRST PATH (structured quick-read): if the `## One-line thesis` body is the
+    # canonical **Verdict:**/**Best:**/**Worst:** block written by
+    # 77_synthesize_dashboard_why, render col-N as
+    #   VERDICT · ✅ best: <best> · ⚠️ worst: <worst>
+    # (plain verdict word, [[slug]] cites stripped, clamped to max_len). All the
+    # legacy fallbacks below are kept untouched for un-migrated dossiers.
+    if m and _cvw is not None:
+        body = m.group(1)
+        if _cvw.has_structured_block(body):
+            parsed = _cvw.parse_structured_block("## One-line thesis\n\n" + body)
+            if parsed:
+                rendered = _cvw.render_col_n(parsed, max_len=max_len)
+                if rendered:
+                    return rendered
+
     if m:
         body = m.group(1)
         mg = re.search(r"\*\*My grade:\*\*\s*(.+?)(?:\n\n|\n\*\*|\Z)", body, re.S)
