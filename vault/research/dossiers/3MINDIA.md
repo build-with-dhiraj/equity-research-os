@@ -38,6 +38,7 @@ cites_principles:
 
 # 3M India Limited (3MINDIA)
 ## One-line thesis
+<!-- live-autocommit-proof (will be reverted) -->
 
 3M India Limited — v2 head-window grade: WATCH, conviction 4/5, MoS -9999.0%.
 
