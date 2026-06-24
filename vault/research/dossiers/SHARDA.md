@@ -27,23 +27,14 @@ current_price: 893.0
 margin_of_safety_pct: 11.6
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "China sourcing shock: "a tariff, export ban, or 25%+ sustained rise in Chinese technical prices that Sharda cannot pass through, given ~95% single-country dependence with no domestic alternative."
 - "Governance/related-party leakage: "promoter-group related-party transactions, encumbrance, or capital misallocation that breaks the currently-clean (0% pledge, 74.82% promoter) signal."
 - "Registration moat commoditises: "a year where the active-registration count grows but per-registration revenue/profit keeps falling because too many generic players hold the same dossiers — the paperwork stops earning a premium."
 - "Working-capital blow-up: "debtor + inventory days re-inflate back toward 160-180+ and operating cash flow decouples from PAT for two+ years, i.e. reported profit stops converting to owner cash."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Sharda Cropchem Limited (SHARDA)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sharda is a genuinely asset-light, debt-free global generic-agrochemical distributor whose registration dossiers are a narrow regulatory moat layered on top of an undeniably commodity-cyclical, ~95%-C
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** The regulatory registration library can create a durable moat in a commodity market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** If registrations fail to protect margins, the business is just another risky commodity trader [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

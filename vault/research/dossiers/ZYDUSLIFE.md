@@ -27,21 +27,12 @@ current_price: 1074.9
 margin_of_safety_pct: -10.1
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 beats_index_hurdle: false
 data_quality: GOOD
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Zydus Lifesciences Ltd (ZYDUSLIFE)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Zydus is a genuinely good Indian pharma franchise — a durable ~14%-growing India branded business plus a large, cash-generative but structurally commoditized US generics export engine — but at ~Rs 1,0
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** India branded formulations enjoy prescription stickiness and real pricing power [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** US generics profits are temporary windfalls in a brutal, commoditized business [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

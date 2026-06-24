@@ -27,19 +27,11 @@ current_price: 244.17
 margin_of_safety_pct: -293.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-19
 - "Other-income dependency returns (FY25: "Rs 1,095cr; FY26: Rs 869cr was ~63% of PBT) while PAT keeps falling — earnings quality is mirage, not operations."
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Rail Vikas Nigam Ltd (RVNL)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-RVNL is the government's railway-infrastructure execution arm with a mammoth Rs 99,262cr order book — but it earns 4% operating margins, FY26 PAT collapsed 32–47% depending on basis, other income prop
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Large order book offers strong revenue visibility for years ahead [[seek-predictable-businesses]]
+**Worst:** Profit depends on other income as core margins stay structurally weak [[margin-of-safety-essential-in-utility-and-investment-decisions]]
 
 
 ## What the business actually does (in plain terms)

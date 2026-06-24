@@ -27,20 +27,11 @@ current_price: 57.98
 margin_of_safety_pct: -35.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Microfinance asset-quality stress re-accelerates: "GNPA reverses up, PAR climbs, credit cost fails to settle to the guided 1.0-1.5% steady state — the unsecured book (~41% of loans) is the part that kills a lender.'"
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
   - "[[align-incentives-with-downside-risk]]"
-  - "[[understand-statistics-behind-ratings]]"
 ---
 
 # Ujjivan Small Finance Bank Ltd (UJJIVANSFB)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Ujjivan is a credible, well-capitalised small-finance bank executing a genuine pivot from unsecured microfinance to secured retail lending — but at ~1.55x book it is being priced as if that transition
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Shifting toward secured lending makes earnings steadier and less explosive [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** Unsecured loans and leverage mean a credit shock can quickly wipe out equity [[align-incentives-with-downside-risk]]
 
 
 ## What the business actually does (in plain terms)

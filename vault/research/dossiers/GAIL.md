@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.5
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[beware-institutional-monopolies]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # GAIL (India) Ltd (GAIL)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-GAIL (India) Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹174, base IV ~₹122, MoS -42.5% vs required 55%. Returns ~8.4% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Provides essential utility services in a capital-intensive industry [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade far above intrinsic value with a negative margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+
 
 ## What the business actually does (in plain terms)
 

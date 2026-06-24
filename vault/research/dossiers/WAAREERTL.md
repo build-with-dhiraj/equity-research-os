@@ -27,21 +27,12 @@ current_price: 987.3
 margin_of_safety_pct: -26.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Waaree 2.0 fails to monetise: "ASPL transmission integration stalls or BESS/data-centre stays sub-scale, so the ''infra re-rating'' optionality the price already pays for never arrives.'"
 - 'Working-capital reversal: "debtor days re-expand (the 114→80-day collection win unwinds) and the receivables-to-revenue gap forces fresh debt/dilution as revenue scales — owner earnings stay far below reported PAT.'"
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[advantages-of-scale-and-moats]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Waaree Renewable Technologies Ltd (WAAREERTL)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-A genuinely exceptional operator — ROCE 83.6%, revenue and PAT both +~109% in FY26, near-debt-free — trapped in a structurally low-moat business (solar EPC contracting), now telling an ambitious "Waar
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Parent guarantees module supply and credibility, supporting high returns on capital [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Margins and working capital are fragile in a low-moat, price-competitive EPC business [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

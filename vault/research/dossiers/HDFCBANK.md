@@ -3,8 +3,10 @@ note_type: dossier
 ticker: HDFCBANK
 company: "HDFC Bank Ltd"
 sector: "Private sector banking (retail, corporate, mortgage, MSME)"
-status: watch
+verdict: WATCH
 conviction_level: 2
+forensic_verdict: CAUTION
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -12,32 +14,14 @@ filter_4_management: caution
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
 intrinsic_value_low: 552
-intrinsic_value_base: 762
 intrinsic_value_high: 1074
+buy_below: 457
 current_price: 787
 margin_of_safety_pct: -3.3
 required_mos_pct: 40
-buy_below: 457
+created: 2026-06-18
+intrinsic_value_base: 762
 sell: 1074
-verdict: WATCH
-forensic_verdict: CAUTION
-cites_principles:
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[culture-controls-risk]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[capital-allocation-matters]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "External law firm findings (from chairman resignation investigation) reveal a material compliance failure beyond Dubai FSA sanction — escalates forensic to RED, forces AVOID."
   - "GNPA exceeds 2.0% in any future quarter without proportionate provisioning — signals hidden NPA or credit culture breakdown."
@@ -45,7 +29,10 @@ kill_criteria:
   - "CASA ratio falls below 34% in two consecutive quarters — deposit franchise erosion, the moat's only hard quantitative signal."
   - "New chairman appointed from inside the group (not independent) and MD reappointment delayed past Q1 FY27 — governance resolution fails, CAUTION cap persists indefinitely."
   - "ROE fails to reach 14.5% by FY28 — confirms merger ROE dilution is permanent, triggers IV downgrade and AVOID re-grade."
-created: 2026-06-18
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[culture-controls-risk]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # HDFC Bank Ltd (HDFCBANK)
@@ -60,7 +47,10 @@ created: 2026-06-18
 
 ## One-line thesis
 
-HDFC Bank is India's largest private sector bank with a 30-year deposit franchise and historically disciplined credit culture, but it is currently in a post-merger ROE/NIM trough, trading at a slight premium to its base intrinsic value, with an active governance investigation (independent chairman resigned citing ethics), and a conviction hard-capped at 2 — meaning a 40% margin of safety is required before any buy, implying a buy-below price of Rs 457, which is 72% below the current price of Rs 787.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** The deposit franchise gives a stable funding edge over most rivals [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Governance failures could erode the moat and trigger lasting damage [[culture-controls-risk]] [[prioritize-corporate-culture-and-morality]]
+
 
 ## What the business actually does (in plain terms)
 

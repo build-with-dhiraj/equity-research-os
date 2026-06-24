@@ -27,19 +27,11 @@ current_price: 820.95
 margin_of_safety_pct: -11.2
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Marico Ltd (MARICO)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Marico is India's dominant branded coconut-oil and hair-care franchise — Parachute at 62% market share, Saffola at 41% in oats — with near-50% ROCE, clean FCF, and a credible digital-first transformat
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Dominant brands like Parachute and Saffola command strong customer loyalty and market share [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Stock price is above intrinsic value, leaving no margin of safety for investors [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

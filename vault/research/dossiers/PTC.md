@@ -27,19 +27,10 @@ current_price: 187.85
 margin_of_safety_pct: 20.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
 ---
 
 # PTC India Ltd (PTC)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-PTC India is India's #1 power trader for 24 straight years and the sole government nodal agency for Bhutan cross-border power — an indispensable credit-bridge intermediary in a structurally growing po
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** PTC's government-backed role creates a durable toll-booth in India's power trade [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** A value-destroying acquisition or regulatory change could kill the cash and margin moat [[complexity-increases-risk-of-error-and-fraud]]
 
 
 ## What the business actually does (in plain terms)

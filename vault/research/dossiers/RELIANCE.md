@@ -3,8 +3,10 @@ note_type: dossier
 ticker: RELIANCE
 company: "Reliance Industries Ltd"
 sector: "Conglomerate — O2C/Petrochemicals, Telecom/Digital (Jio), Retail, New Energy"
-status: watch
+verdict: WATCH
 conviction_level: 2
+forensic_verdict: CAUTION
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
@@ -12,37 +14,14 @@ filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
 intrinsic_value_low: 854
-intrinsic_value_base: 995
 intrinsic_value_high: 1221
+buy_below: 597
 current_price: 1330.90
 margin_of_safety_pct: -33.8
 required_mos_pct: 40
-buy_below: 597
+created: 2026-06-18
+intrinsic_value_base: 995
 sell: 1221
-verdict: WATCH
-forensic_verdict: CAUTION
-cites_principles:
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[complexity-scorecard-financial-statements]]"
-  - "[[earnings-quality-gap-analysis]]"
 kill_criteria:
   - "ROCE consolidates below 8% for two consecutive years as new energy and retail capex fails to earn above cost of capital — the empire is destroying value."
   - "Jio ARPU growth reverses or a third entrant (BSNL 5G revival, new spectrum entrant) meaningfully erodes subscriber or pricing trajectory."
@@ -51,7 +30,11 @@ kill_criteria:
   - "New Energy capex accelerates beyond Rs 75,000cr total commitment with no visible revenue path within 5 years — becomes a permanent capital sink."
   - "Jio or Retail IPO prices the subsidiary at a valuation that structurally disadvantages the RELIANCE parent minority shareholder."
   - "O2C margin cycle turns structurally negative (not cyclical) due to a sustained collapse in refinery margins — the cash-cow segment disappears."
-created: 2026-06-18
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Reliance Industries Ltd (RELIANCE)
@@ -67,7 +50,10 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Three different-quality businesses in one opaque mega-cap: Jio (genuine narrow moat, duopoly economics), a commodity O2C refiner (no moat), and a scale-chasing retailer (contestable moat) — funded by Rs 1.17L cr net debt and Rs 1.31L cr capex that has driven ROCE to 7.9%, below cost of capital. At Rs 1,331 the price sits above a conservative SOP IV of Rs 995: no margin of safety.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Jio's scale and switching costs give it a narrow moat in a duopoly market [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** The group earns below its cost of capital and its moats are eroding or under threat [[moats-are-hard-to-maintain]] [[moats-are-constantly-under-threat]]
+
 
 ## Business / What Reliance Actually Does
 

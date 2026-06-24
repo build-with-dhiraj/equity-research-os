@@ -27,22 +27,13 @@ current_price: 905.0
 margin_of_safety_pct: -27.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "KFin loses a large AMC mandate, or fails to defend its issuer-solutions / international book, breaking the duopoly's pricing discipline. The challenger position cuts both ways: "it can WIN share, but it is also the more vulnerable seat if discipline breaks."
 - "Regulatory disintermediation: "SEBI/AMFI extends MF Central or an exchange-owned/interoperable investor-record utility (UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
 - "SEBI/regulatory RTA fee compression: "the Apr-2026 expense-ratio overhaul (BER framework) flows lower TER caps downhill into RTA per-bps yields faster than AUM growth offsets — structural, not cyclical, fee deflation. As the #2 with ~32% MF AUM share, KFin has LESS pricing power in a price war than CAMS."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
+  - "[[margin-of-safety]]"
 ---
 
 # KFin Technologies Ltd (KFINTECH)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-KFinTech is the #2 toll-booth on India's mutual-fund flow and the dominant multi-asset investor-solutions platform (issuer/corporate registry, AIF/PMS, international, NPS, pension) — a ~31% ROCE, asse
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Earns high returns as a key player in a two-firm mutual fund registrar duopoly [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Stock trades far above a safe estimate of intrinsic value, leaving no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

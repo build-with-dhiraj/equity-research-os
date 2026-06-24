@@ -27,21 +27,12 @@ current_price: 296.95
 margin_of_safety_pct: 0.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Cost-of-funds squeeze: "loss of the AA- rating or a funding-market tightening that erodes the 8.6-8.7% incremental cost of funds, compressing the spread that is the only real edge."
 - "Credit-cycle blow-up: "GNPA / credit cost breaking materially above the ~2.7-2.8% guided band (e.g. back toward FY25's 3.2% and rising), revealing that the 'fortress' asset quality was cycle-flattered, not structural. For a 3x-levered lender this is the permanent-loss path."
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[understand-statistics-behind-ratings]]"
 ---
 
 # Northern Arc Capital Ltd (NORTHARC)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Northern Arc is a well-run, diversified financial-inclusion debt platform with genuinely fortress asset quality for now (GNPA 1.2%, CAR 22.6%) — but it is a 3x-levered lender earning an 11.1% ROE that
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Fee income from placements and fund management grows without needing more capital [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** 3x leverage means a credit cycle miss can cause permanent capital loss [[limit-leverage-and-complexity-in-banking]]
 
 
 ## What the business actually does (in plain terms)

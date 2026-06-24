@@ -27,20 +27,13 @@ current_price: 1398.8
 margin_of_safety_pct: -41.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 - 'Customer concentration: "any single innovator partner (Merck, AstraZeneca, etc.) represents >20% of CDMO revenue — loss of that relationship would crater the CDMO thesis.'"
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Laurus Labs Ltd (LAURUSLABS)
@@ -54,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Laurus is a genuine CDMO transition story — ARV leadership funding a high-capex pivot into complex molecules — but the current price embeds a successful CDMO future that has not yet happened, and the
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Global scale and regulatory approvals give a moat in ARV APIs and sticky CDMO relationships [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** ARV API business faces ongoing price competition and risk of moat erosion [[moats-are-hard-to-maintain]] [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

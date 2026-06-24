@@ -27,22 +27,13 @@ current_price: 125.82
 margin_of_safety_pct: 2.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Client concentration shock: "loss of a top-25 client (top 25 = ~46% of revenue) or escalation of the litigated ~Rs 8cr account into broader receivables/doubtful-debt problems — recurring ''one-time'' provisions become structural.'"
 - 'Margin spiral continues: "EBITDA margin stays at/below ~11.5% for another 2-3 quarters with no operating-leverage inflection at the promised Rs 1,000-1,200cr revenue run-rate — confirms the cheapness is a value trap, not an opportunity.'"
 - 'Ride-hailing/tech encroachment commoditizes ETS: "Uber''s new India ETS vertical (launched early 2026 in the 6 metros = 92% of GCCs), MoveInSync, Routematic or Lithium take share or force a price war ECOS cannot win without further margin loss.'"
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # ECOS (India) Mobility & Hospitality Limited (ECOS)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-ECOS is India's largest asset-light corporate car-rental and employee-transport operator — genuinely understandable, 30%+ ROCE, near debt-free, 67.8% promoter-owned, and one of the only "Undemanding"
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** ECOS earns steady fees with little capital tied up by orchestrating a vast vendor fleet [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Ride-hailing tech giants or price wars could erode ECOS's margins and moat [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

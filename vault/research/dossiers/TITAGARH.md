@@ -3,44 +3,36 @@ note_type: dossier
 ticker: TITAGARH
 company: "Titagarh Rail Systems Ltd"
 sector: "Rail equipment OEM — freight wagons, passenger/metro coaches, shipbuilding"
-status: avoid
+brain_model: capital-goods
+verdict: AVOID
 conviction_level: 2
+status: avoid
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 333
 iv_low: 260
 iv_base: 333
 iv_high: 520
+intrinsic_value_estimate: 333
+buy_below: 200
+sell_target: 520
 current_price: 937.0
 margin_of_safety_pct: -64.5
 required_mos_pct: 40
-buy_below: 200
-sell_target: 520
-verdict: AVOID
-brain_model: capital-goods
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
+created: 2026-06-19
+- "Passenger-rail execution slips: "FY27 coach deliveries miss the 200-unit guide or margins stay below 10% OPM despite Rs 10,600cr passenger backlog — the growth engine is narrative, not economics."
+- "Wagon cycle downturn plus order-book cancellation: "monthly dispatches fall sustainably below 600 units with no offset from passenger — cyclical double-hit on already-weak FY26 owner earnings."
 kill_criteria:
   - "ROCE fails to recover above 15% for two consecutive years while the order book converts — capital is being deployed into passenger/metro without earning its keep ([[owner-oriented-analysis]], [[capital-allocation-matters]])."
   - "Passenger-rail execution slips: FY27 coach deliveries miss the 200-unit guide or margins stay below 10% OPM despite Rs 10,600cr passenger backlog — the growth engine is narrative, not economics."
   - "Wagon cycle downturn plus order-book cancellation: monthly dispatches fall sustainably below 600 units with no offset from passenger — cyclical double-hit on already-weak FY26 owner earnings."
   - "Promoter stake falls below 35% via sustained selling without a strategic rationale — skin-in-the-game erosion in a capital-intensive, execution-heavy business."
-created: 2026-06-19
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Titagarh Rail Systems Ltd (TITAGARH)
@@ -55,7 +47,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-Titagarh is India's largest private wagon builder pivoting hard into passenger rail (Vande Bharat, metro, naval) with a headline Rs 27,544cr consolidated order book — but it remains a **cyclical, low-ROCE capital-goods OEM without a durable moat**, FY26 consolidated revenue fell **18%** and PAT **55%**, ROCE is **10.6%**, and at **~Rs 937** the stock prices in a passenger-rail re-rating that owner earnings have not yet delivered; this is the opposite of a margin-of-safety buy.
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Supplying essential rail and metro stock to India's long-term infrastructure buildout [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Returns on capital stay weak despite heavy investment in higher-risk passenger projects [[superior-management-matters-more-in-complex-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

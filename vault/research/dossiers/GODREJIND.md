@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.8
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Godrej Industries Ltd (GODREJIND)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Godrej Industries Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹1122, base IV ~₹786, MoS -42.8% vs required 55%. Returns ~7.0% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Holding company structure offers exposure to multiple industrial businesses [[seek-enduring-moats]]
+**Worst:** Shares trade far above fair value with a large negative margin of safety [[actively-seek-disconfirming-evidence]]
+
 
 ## What the business actually does (in plain terms)
 

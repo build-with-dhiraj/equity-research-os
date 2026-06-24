@@ -29,26 +29,20 @@ current_price: 289.55
 margin_of_safety_pct: -14.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 intrinsic_value_base: 290
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # ITC Ltd (ITC)
 
 ## One-line thesis
 
-ITC is a durable but regulatorily-capped franchise: an near-unassailable cigarette moat generating ~₹16,000 cr of owner earnings annually, now taxed more aggressively and priced at fair-to-full value;
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Cigarette business enjoys near-total pricing power and lasting market dominance [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Group profits rely almost entirely on one product with little margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
 
 
 ## What the business actually does (in plain terms)

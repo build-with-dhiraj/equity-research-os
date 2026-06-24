@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: VMM
 company: "Vishal Mega Mart Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: consumer-brand
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,11 @@ margin_of_safety_pct: -81.3
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[location-matters]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Vishal Mega Mart Ltd (VMM)
@@ -53,7 +44,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Vishal Mega Mart Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹118, base IV ~₹65, MoS -81.3% vs required 40%. Returns ~12.2% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Operates in the essential consumer cyclical sector serving everyday needs [[seek-moats-and-owner-minded-management]]
+**Worst:** Shares trade far above conservative intrinsic value with a large negative margin of safety [[seek-moats-and-owner-minded-management]]
+
 
 ## What the business actually does (in plain terms)
 

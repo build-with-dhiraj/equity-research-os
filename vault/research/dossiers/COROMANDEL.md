@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: COROMANDEL
 company: "Coromandel International Ltd"
-sector: Basic Materials
+sector: "Basic Materials"
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -53.9
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Coromandel International Ltd (COROMANDEL)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Coromandel International Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹2017, base IV ~₹1311, MoS -53.9% vs required 40%. Returns ~15.4% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Provides essential materials in a basic industry where reasonable returns can be sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade far above fair value in a tough commoditized business [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

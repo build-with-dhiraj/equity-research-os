@@ -3,8 +3,9 @@ note_type: dossier
 ticker: ASTRAL
 company: "Astral Ltd"
 sector: "Building materials — CPVC/PVC pipes & fittings + adhesives/paints (consumer-brand + cyclical)"
-status: candidate
+verdict: WATCH
 conviction_level: 3
+status: candidate
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,30 +15,22 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 430.0
 intrinsic_value_low: 345.0
 intrinsic_value_high: 510.0
+buy_below: 322.0
 current_price: 1568.1
 margin_of_safety_pct: -264.7
 required_mos_pct: 25.0
-buy_below: 322.0
-verdict: WATCH
+created: 2026-06-16
+- "Price stays heroic: "at Rs 1,568 the reverse-DCF prices in ~31% owner-earnings growth for a decade; the business has delivered ~8.5% revenue CAGR and FLAT PAT over FY24-FY26. There is no margin of safety — the gap, not the business, is why this is a WATCH not a BUY."
+- "The second leg (paints & adhesives) is a competitive cash-drain, not yet a moat: "Q4 FY26 segment EBITDA margin collapsed 13.3% -> 8.7% on brand-building spend. If it never earns its keep, it is empire-building dressed as diversification."
 beats_index: false
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[brand-moat-is-emotional-real-estate]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
 kill_criteria:
   - "Price stays heroic: at Rs 1,568 the reverse-DCF prices in ~31% owner-earnings growth for a decade; the business has delivered ~8.5% revenue CAGR and FLAT PAT over FY24-FY26. There is no margin of safety — the gap, not the business, is why this is a WATCH not a BUY."
   - "Returns on capital are drifting DOWN (ROCE 22.5% FY23 -> ~18% FY26 on operating income; ex-cash ~22%), and FCF is weak/lumpy (cumulative FCF/PAT only ~0.61 over 4 years; FY25 FCF near zero) because the model is capex-heavy. A wonderful business throws off cash; this one reinvests most of it at falling marginal returns."
   - "The second leg (paints & adhesives) is a competitive cash-drain, not yet a moat: Q4 FY26 segment EBITDA margin collapsed 13.3% -> 8.7% on brand-building spend. If it never earns its keep, it is empire-building dressed as diversification."
   - "Construction/real-estate cyclicality + raw-material (PVC/crude) swings mean the 'consumer-brand' framing oversells durability — this is a building-materials cyclical with a brand, not a See's Candies."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Astral Ltd (ASTRAL)
@@ -51,7 +44,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Astral is a genuinely good, well-managed Indian building-materials franchise — a #1/#2 brand in CPVC/PVC plumbing with real share-gain momentum, a clean net-cash balance sheet, and an owner-operator who behaves like an owner — **but it is priced as a 31%-a-decade compounder while delivering ~8.5% revenue growth and flat profit, so there is no margin of safety and no path to beat the index from today's price.** It is a textbook "wonderful-ish business, wrong price" — a WATCH, not a buy, and not a FOREVER.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Brand and switching-costs give pipes a real moat in a commodity market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Returns are falling and the price demands growth the business has never delivered [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

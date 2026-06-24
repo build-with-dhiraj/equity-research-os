@@ -30,7 +30,6 @@ current_price: 393.05
 margin_of_safety_pct: 47.7
 required_mos_pct: 40
 clears_bar: true
-kill_criteria: 
 created: 2026-06-18
 - "CBI 2016 cheating case (MD, ED): "RESOLVED — FIR CLOSED Feb-2018 as 'Mistake of Fact' (court-accepted, concerned Repco Bank individuals not RHFL's books — exculpatory; see Re-grill 2026-06-18). This kill-criterion is NO LONGER ACTIVE. Only a NEW/reinstated case against CURRENT management would re-trigger an AVOID."
 - "GNPA reversal: "any sequential rise above 3.5% without a one-time cycle explanation signals the 'self-employed underwriting edge' is deteriorating."
@@ -38,16 +37,7 @@ created: 2026-06-18
 - "Promoter (Repco Bank) overreach confirmed: "any removal of independent directors through blocking resolutions or evidence of directed lending at below-arm's-length terms would structurally impair governance — already flagged as CAUTION from 2022 Moneylife disclosures."
 intrinsic_value_base: 740
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[capital-allocation-matters]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Repco Home Finance Ltd (REPCOHOME)
@@ -61,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-Repco Home Finance is a niche affordable-housing lender with a genuine, if narrow, underwriting edge in the self-employed, informal-income segment — trading at a 37% discount to book value and ~48% be
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Longstanding field-based underwriting discipline for informal borrowers supports stable returns [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

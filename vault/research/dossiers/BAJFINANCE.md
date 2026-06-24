@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: BAJFINANCE
 company: "Bajaj Finance Ltd"
-sector: Financial Services
+sector: "Financial Services"
 brain_model: bank
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,11 @@ margin_of_safety_pct: -42.9
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[yield-curve-shape-signals-economic-cycle]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
 ---
 
 # Bajaj Finance Ltd (BAJFINANCE)
@@ -53,7 +44,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Bajaj Finance Ltd — held position under v2 review: WATCH at conv 2/5; live ~₹963, base IV ~₹674, MoS -42.9% vs required 40%. Returns ~17.9% on capital.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Disciplined lending and capital ratios support strong long-term returns [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** NEEDS_REVIEW
+
 
 ## What the business actually does (in plain terms)
 

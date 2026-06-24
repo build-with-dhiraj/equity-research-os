@@ -27,19 +27,11 @@ current_price: 326.45
 margin_of_safety_pct: -19.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Genus Power Infrastructures Ltd (GENUSPOWER)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Genus Power is a well-positioned execution machine in India's mandated smart-meter rollout, but it is NOT a franchise business — it is a government-dependent EPC/AMISP with chronically negative FCF, a
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Large national market share and long-term government contracts support a durable moat [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Any halt or change in the government scheme could erase future earnings overnight [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

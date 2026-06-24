@@ -36,13 +36,9 @@ kill_criteria:
   - "Wilmar-related-party terms turn extractive (sourcing/royalty/transfer-pricing that leaks minority value) OR any pledge/auditor/forensic RED flag — immediate AVOID re-grade."
   - "Price runs to / above iv_high ₹230 with no structural ROCE improvement — sell into the commodity-peak optimism (Rule 8 sell target)."
 cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # AWL Agri Business Ltd (AWL)
@@ -55,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-AWL Agri Business (ex-Adani Wilmar) is India's No.1 edible-oil company (Fortune) plus a scaling foods/FMCG arm — a thin-margin (2–4% OPM) commodity processor with an FMCG option, not a clean compounder; the record Q4 FY26 PAT ₹292cr is a quarterly rebound inside a year where full-year PAT actually FELL 15% to ₹1,045cr on the edible-oil cycle. Through-cycle ROCE ~10–13% (barely cost of capital) and lumpy, working-capital-driven FCF (negative in FY24) cap conviction at 2/5. Reformed IV on NORMALISED mid-cycle earnings (P/E 15–26× cross-checked vs 10–12× EV/EBITDA, 2030 guidance discounted not capitalised) = ₹130/178/230, replacing the skeleton's unsupported ₹132. At live ~₹188 the stock is roughly FAIRLY VALUED (MoS −5.8% vs required 40% at conv2) — so WATCH/KEEP, not AVOID/sell: no margin of safety for NEW capital (buy-below ₹107), but no reason to force a sell at fair value. Governance CLEAN: Adani fully exited 2025, Wilmar now ~64% sole parent (low-cost palm sourcing), removing the old Adani-overhang.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Wilmar's control secures low-cost palm sourcing and a vast distribution network moat [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
+**Worst:** Core edible-oil profits swing with global commodity prices and stay stuck at low margins [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

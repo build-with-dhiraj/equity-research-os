@@ -27,19 +27,11 @@ current_price: 339.5
 margin_of_safety_pct: -61.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
   - "[[advantages-of-scale-and-moats]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Praj Industries Ltd (PRAJIND)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Praj is India's only at-scale biorefinery engineer — a genuine near-monopoly on the distillery-EPC layer of the ethanol value chain — but FY26 delivered an earnings collapse (PAT −89%, OPM 2.8%, ROCE
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Praj owns proprietary biorefinery technology and dominates India's ethanol plant engineering market [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** A credible competitor or faster EV adoption could destroy Praj's moat and stall order inflows [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

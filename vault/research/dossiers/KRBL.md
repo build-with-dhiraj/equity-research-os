@@ -27,22 +27,13 @@ current_price: 384.6
 margin_of_safety_pct: -45.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Export-policy / Iran shock: "MEP re-imposition, an Iran/Iraq payment freeze, or loss of a key market — the unpredictable-economics leg that fails Buffett's predictability test."
 - "Governance: "the ED/PMLA (AgustaWestland/Embraer) money-laundering case against the joint MD, plus the Sept-2025 independent-director resignation alleging board dissent was suppressed — a management-honesty failure that on its own bars a FOREVER/COMPOUND rating. Resolution, recurrence, or escalation is the gate."
 - "Working-capital / paddy-cycle blow-up: "aged-rice inventory was ~₹3,600 Cr (~60% of sales); a bad monsoon + paddy-price spike turns FCF negative again (as in FY23)."
 cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[location-matters]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # KRBL Ltd (KRBL)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-KRBL owns India Gate, the leading premium basmati-rice brand, with genuine brand equity, decades-long paddy-aging know-how, an 80+-country distribution network, and a near-debt-free balance sheet. But
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Aging and branding let KRBL earn premium margins in a tough commodity business [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Profits depend on the volatile spread between paddy cost and basmati rice price [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

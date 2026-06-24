@@ -27,19 +27,11 @@ current_price: 7833.0
 margin_of_safety_pct: 15.0
 required_mos_pct: 15
 clears_bar: true
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[location-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[quality-vs-price-value-proposition]]"
 ---
 
 # Gillette India Ltd (GILLETTE)
@@ -52,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Gillette India is a genuinely wonderful, predictable, sticky consumer-staple franchise — the dominant razors-and-blades brand in India with a P&G parent, pristine ~50%+ returns on capital, clean cash
+**Verdict:** AVOID (AVOID, conviction 4/5)
+**Best:** The razor-and-blades model creates repeat sales from loyal, habitual buyers [[seek-moats-and-owner-minded-management]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Overpaying for shares is the main risk, as price not business quality drives loss [[quality-vs-price-value-proposition]]
 
 
 ## What the business actually does (in plain terms)

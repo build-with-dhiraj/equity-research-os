@@ -3,8 +3,9 @@ note_type: dossier
 ticker: METROPOLIS
 company: "Metropolis Healthcare Ltd"
 sector: "Diagnostics / pathology-laboratory chain (specialty + routine testing)"
-status: researched
+verdict: WATCH
 conviction_level: 3
+status: researched
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -14,32 +15,16 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 312.0
 current_price: 549.0
 margin_of_safety_pct: -76.0
-verdict: WATCH
-cites_principles:
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[owner-earnings-focus]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[intrinsic-value-must-account-for-future-competitive-pressures]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
+created: 2026-06-16
+- "Multiple-compression risk crystallising: "the thesis only works at today's ~60x P/E if growth re-accelerates to 18%+; if growth stays ~10-13% the stock de-rates regardless of business performance."
 kill_criteria:
   - "Sustained gross-margin / realisation-per-test erosion from online aggregator price wars (Tata 1mg, PharmEasy, Orange Health, regional discount labs) — the narrow brand moat being out-competed on price, showing up in revenue/test, not just headline revenue."
   - "ROCE staying stuck in the low-to-mid teens (≤16%) while the equity base keeps expanding on goodwill-heavy M&A — i.e. capital deployed at returns that barely clear the cost of capital."
   - "A clinical-quality / accreditation lapse (false-positive or false-negative reporting scandal, NABL/CAP de-accreditation) — in diagnostics the brand IS the asset; a credibility failure structurally impairs it."
   - "Multiple-compression risk crystallising: the thesis only works at today's ~60x P/E if growth re-accelerates to 18%+; if growth stays ~10-13% the stock de-rates regardless of business performance."
-created: 2026-06-16
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[focus-on-long-term-brand-value]]"
 ---
 
 # Metropolis Healthcare Ltd (METROPOLIS)
@@ -53,7 +38,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Metropolis is one of India's top-tier pathology brands — strong in *specialty / esoteric* testing, NABL/CAP-accredited, trusted by doctors — but diagnostics is a fragmenting, price-competitive market where the moat is **brand + scale, not a toll-booth**, returns on capital sit in the low-to-mid teens, growth is a pedestrian ~10-13%, and at ~60× earnings / ~36× FCF the market is pricing in a re-acceleration the numbers do not support. It is a *quality-adjacent* compounder at a **demanding** price — a WATCH, not a FOREVER and not a buy.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Specialty testing moat relies on clinical credibility and accreditation [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Routine test volumes face severe price competition eroding margins [[seek-moats-and-owner-minded-management]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -29,23 +29,15 @@ current_price: 425.65
 margin_of_safety_pct: -20.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Capital misallocation: "international (MENA/Africa/US) or acquisition-led growth (e.g. Badshah, Sesa) consumes cash at low incremental ROIC, dragging consolidated ROCE below the ~20% it earns today."
 - "Category-specific moat erosion: "Ayurveda/'natural' positioning gets commoditised as every FMCG major (HUL, Patanjali, ITC, Marico) floods the natural shelf — Dabur's heritage stops commanding a premium (the food-industry 'lacks certainty/dominance' risk Buffett names)."
 - "Channel disruption: "modern trade + quick commerce restructure FMCG distribution so Dabur's traditional general-trade distribution-reach moat (its historic edge) loses relevance, and the company has to spend ever more on trade margins/ads just to hold shelf."
 - "Structural growth de-rating: "India FMCG volume growth stays mid-single-digit while quick-commerce/D2C private labels and disruptor brands (e.g. in honey, juices, oral care) keep eroding Dabur's pricing power and share-of-mind — revenue CAGR stuck <8% for years, breaking the compounding case the ~40x multiple still embeds."
 cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[location-matters]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Dabur India Ltd (DABUR)
@@ -58,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-Dabur is one of India's most enduring branded-staples franchises — a 140-year Ayurveda/"natural" portfolio (Chyawanprash, Dabur Honey, Hajmola, Real juices, Vatika, Dabur Red/Meswak oral care) with de
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Trusted brands with deep rural reach drive habitual repeat purchases across India [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Shares trade at a price far above intrinsic value, leaving no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)
