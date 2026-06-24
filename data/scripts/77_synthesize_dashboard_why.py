@@ -495,7 +495,8 @@ def _board_check(ticker: str, verdict_word: str, *, fm: dict, model: str,
 def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
                    dossiers: dict | None = None,
                    board: dict[str, dict] | None = None,
-                   panel_runner=None) -> dict:
+                   panel_runner=None,
+                   out_dir: Path | None = None) -> dict:
     alld = dossiers if dossiers is not None else dossier_fm.load_all_dossiers()
     if ticker not in alld:
         raise FileNotFoundError(f"No dossier for {ticker}")
@@ -597,8 +598,9 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
         patch_thesis_and_cites(fp, text, block, all_slugs)
         record["written"] = None
 
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / f"{ticker}.json").write_text(
+    target_dir = out_dir if out_dir is not None else OUT_DIR
+    target_dir.mkdir(parents=True, exist_ok=True)
+    (target_dir / f"{ticker}.json").write_text(
         json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
     return record
 
@@ -696,7 +698,8 @@ def _test() -> int:
 
     rec = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
                          apply=False, dossiers=fixture,
-                         board=_empty_board, panel_runner=_panel_neutral)
+                         board=_empty_board, panel_runner=_panel_neutral,
+                         out_dir=tmp)
     check("dry-run did NOT write the dossier",
           "Legacy run-on thesis" in fp.read_text())
     check("verdict word maps WATCH->WATCH", rec["verdict_word"] == "WATCH")
@@ -706,12 +709,13 @@ def _test() -> int:
     check("rendered col-N <= 320", rec["rendered_len"] <= 320)
     check("col-N has best + worst",
           "✅ best:" in rec["rendered_col_n"] and "⚠️ worst:" in rec["rendered_col_n"])
-    check("emitted JSON exists", (OUT_DIR / "TST.json").exists())
+    check("emitted JSON exists", (tmp / "TST.json").exists())
 
     # APPLY mode: structured block replaces legacy; verdict/iv/kill preserved
     rec2 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
                           apply=True, dossiers=fixture,
-                          board=_empty_board, panel_runner=_panel_neutral)
+                          board=_empty_board, panel_runner=_panel_neutral,
+                          out_dir=tmp)
     written = fp.read_text()
     check("apply wrote structured block", "**Verdict:** WATCH (WATCH, conviction 4/5)" in written)
     check("apply replaced legacy thesis", "Legacy run-on thesis" not in written)
@@ -741,7 +745,8 @@ def _test() -> int:
                         fp.read_text(encoding="utf-8"))}
     rec3 = synthesize_one("TST", consult_brain=empty_worst_consult, chat=chat_tries_worst,
                           apply=False, dossiers=fixture2,
-                          board=_empty_board, panel_runner=_panel_neutral)
+                          board=_empty_board, panel_runner=_panel_neutral,
+                          out_dir=tmp)
     check("worst -> NEEDS_REVIEW when ungrounded", "worst" in rec3["needs_review"])
     check("NEEDS_REVIEW clause surfaced verbatim (not fabricated)",
           rec3["worst"] == cvw.NEEDS_REVIEW)
@@ -752,7 +757,8 @@ def _test() -> int:
                            "worst": "real risk", "worst_slugs": ["price-matters-even-for-quality"]})
     rec4 = synthesize_one("TST", consult_brain=fake_consult, chat=chat_hallucinates,
                           apply=False, dossiers=fixture2,
-                          board=_empty_board, panel_runner=_panel_neutral)
+                          board=_empty_board, panel_runner=_panel_neutral,
+                          out_dir=tmp)
     check("hallucinated slug dropped -> best NEEDS_REVIEW",
           "best" in rec4["needs_review"] and rec4["best_slugs"] == [])
 
@@ -809,7 +815,8 @@ def _test() -> int:
 
     rec_pd = synthesize_one("PRD", consult_brain=pd_consult, chat=pd_chat,
                             apply=False, dossiers=pd_fix,
-                            board=_empty_board, panel_runner=_panel_neutral)
+                            board=_empty_board, panel_runner=_panel_neutral,
+                            out_dir=tmp)
     check("price-driven flag recorded in JSON", rec_pd.get("price_driven_worst") is True)
     check("price directive sent to the LLM",
           "PRICE, NOT THE BUSINESS" in captured.get("user", ""))
@@ -839,7 +846,8 @@ def _test() -> int:
     fixture3 = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
                         fp.read_text(encoding="utf-8"))}
     rec_b1 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
-                            apply=False, dossiers=fixture3, board=exit_board)
+                            apply=False, dossiers=fixture3, board=exit_board,
+                            out_dir=tmp)
     check("board EXIT + WATCH -> board_aligned True (no panel needed)",
           rec_b1["board_aligned"] is True and rec_b1["board_source"] == "democratic_board")
     check("aligned name has no 'board' in needs_review",
@@ -869,7 +877,8 @@ def _test() -> int:
         return {"principles": [{"claim": "x", "slug": "return-on-capital", "citation": "y"}]}
 
     rec_b2 = synthesize_one("SELLW", consult_brain=any_consult, chat=any_chat,
-                            apply=False, dossiers=sell_fix, board=keep_board)
+                            apply=False, dossiers=sell_fix, board=keep_board,
+                            out_dir=tmp)
     check("verdict word maps AVOID/owned -> SELL", rec_b2["verdict_word"] == "SELL")
     check("board KEEP + SELL -> board_aligned False (contradiction)",
           rec_b2["board_aligned"] is False)
@@ -887,7 +896,7 @@ def _test() -> int:
                         fp.read_text(encoding="utf-8"))}
     rec_b3 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
                             apply=False, dossiers=fixture4, board={},
-                            panel_runner=_panel_contradict)
+                            panel_runner=_panel_contradict, out_dir=tmp)
     check("unvoted name uses the director_panel source",
           rec_b3["board_source"] == "director_panel")
     check("panel contradiction -> board_aligned False + NR",
