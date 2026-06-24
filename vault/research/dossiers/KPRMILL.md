@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: KPRMILL
 company: "K P R Mill Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -53.8
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[industry-context-matters]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # K P R Mill Ltd (KPRMILL)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-K P R Mill Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹1140, base IV ~₹741, MoS -53.8% vs required 40%. Returns ~18.8% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Potential to pivot from textiles to FMCG could create new competitive advantages [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Shares trade far above intrinsic value with no margin of safety [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -27,23 +27,13 @@ current_price: 1333.9
 margin_of_safety_pct: -69.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Capital-allocation drift: "the hub-and-spoke + M&A build-out (Medinova MRI/EEG/NCV buy, eastern-India ambition, genomics) turns from on-moat densification into empire-building / overpaying, and ROCE drifts below the ~12% cost of capital."
 - "Governance/promoter overhang: "any related-party or promoter-conduct issue that impairs the trust component of a healthcare-services brand."
 - "Margin-of-safety case never arrives: "the stock is held at a heroic ~63-76x P/E; if growth decelerates toward ~15% while the multiple stays rich, total returns compress below the index regardless of business quality (the central reason this is a WATCH not a BUY)."
 - "Regional concentration breaks the wrong way: "a well-capitalised national entrant (Dr Lal / Metropolis / Tata 1mg / Agilus) wins material share in the Telangana/AP core on price + convenience, and per-test realisation erodes — the moat is a regional brand, not a structural one."
 cites_principles:
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[industry-context-matters]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
 ---
 
 # Vijaya Diagnostic Centre Ltd (VIJAYA)
@@ -57,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Vijaya is a high-quality, fast-growing regional diagnostics franchise (the dominant integrated pathology-plus-radiology brand in Hyderabad / Telangana / coastal Andhra) earning consistent ~19-20% ROCE
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Radiology-heavy mix makes its local moat harder for asset-light rivals to copy [[seek-moats-and-owner-minded-management]]
+**Worst:** Regional moat can be breached by national chains eroding price and returns [[seek-moats-and-owner-minded-management]]
 
 
 ## What the business actually does (in plain terms)

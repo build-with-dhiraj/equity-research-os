@@ -27,19 +27,11 @@ current_price: 1678.4
 margin_of_safety_pct: -24.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Inventurus Knowledge Solutions Ltd (IKS Health) (IKS)
@@ -52,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-IKS is a genuinely high-quality, switching-cost-protected outsourcer of the entire US physician administrative burden (650+ client orgs, ~150,000 physicians, 95%+ recurring revenue, near-zero churn) —
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Deep workflow integration creates painful switching costs for US healthcare clients [[seek-enduring-moats]]
+**Worst:** AI-driven automation threatens to erode the labour-based moat [[moats-are-constantly-under-threat]] [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

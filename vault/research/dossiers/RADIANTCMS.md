@@ -28,18 +28,9 @@ current_price: 40.0
 margin_of_safety_pct: 46.3
 required_mos_pct: 40
 clears_bar: true
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[per-share-value-optimization]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Radiant is India's #1 retail cash-management operator (~40% share, 70,000+ pickup points across 14,095 PIN codes) whose route-density-plus-regulatory moat is genuinely real and whose price embeds a se
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Route-density and regulatory licences create a narrow but real moat [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Margin compression and governance risks threaten long-term value [[prioritize-corporate-culture-and-morality]]
 
 
 ## What the business actually does (in plain terms)

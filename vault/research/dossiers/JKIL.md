@@ -28,20 +28,11 @@ margin_of_safety_pct: -43.0
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # J Kumar Infraprojects Ltd (JKIL)
@@ -53,7 +44,10 @@ kill_criteria:
 
 ## One-line thesis
 
-J Kumar Infraprojects Ltd — held position under v2 review: WATCH at conv 2/5; live ~₹491, base IV ~₹343, MoS -43.0% vs required 40%. Returns ~16.3% on capital.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Operates in an essential, capital-intensive industry with steady demand [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade well above conservative intrinsic value with no margin of safety [[reasonable-returns-are-acceptable-in-essential-industries]]
+
 
 ## What the business actually does (in plain terms)
 

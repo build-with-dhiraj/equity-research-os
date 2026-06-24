@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: M&M
 company: "Mahindra & Mahindra Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: consumer-brand
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.8
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[location-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Mahindra & Mahindra Ltd (M&M)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Mahindra & Mahindra Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹3078, base IV ~₹2155, MoS -42.8% vs required 55%. Returns ~11.6% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Consumer cyclical sector offers potential for long-term brand value building [[focus-on-long-term-brand-value]]
+**Worst:** Shares trade far above intrinsic value with a negative margin of safety [[seek-moats-and-owner-minded-management]]
+
 
 ## What the business actually does (in plain terms)
 

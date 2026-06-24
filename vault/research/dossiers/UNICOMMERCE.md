@@ -30,7 +30,6 @@ current_price: 89.1
 margin_of_safety_pct: 49.0
 required_mos_pct: 25
 clears_bar: true
-kill_criteria: 
 created: 2026-06-13
 - "AI-native disruption (strong form): "agentic AI makes bespoke integrations near-free to build and maintain, collapsing the integration-breadth + institutional-knowledge moat that is the core defense."
 - "FBM migration becomes structural: "Amazon/Flipkart push brands off dropship into fulfilled-by-marketplace at scale — the CEO himself names Uniware as 'most aligned to dropship', so this directly shrinks the event stream the whole moat feeds on."
@@ -39,16 +38,8 @@ beats_index_hurdle: true
 expected_irr_pct: 15.3
 required_margin_of_safety_pct: 25.0
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[full-theory-of-business-value-r3]]"
-  - "[[moat-owner-earnings-float-patience-compounding-engine-r3]]"
-  - "[[capital-discipline-drives-earnings-growth]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[first-conclusion-bias-and-inconsistency-avoidance]]"
 ---
 
 # Unicommerce eSolutions Ltd (UNIECOM)
@@ -62,7 +53,9 @@ cites_principles:
 
 ## One-line thesis
 
-Unicommerce is the "Intel Inside" operating system of Indian e-commerce — a rare profitable B2B vertical-SaaS monopoly that taxes the rising volume of multi-channel commerce regardless of which brand
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Switching costs and deep integrations keep customers loyal and recurring revenue strong [[seek-moats-and-owner-minded-management]]
+**Worst:** A shift to fulfilled-by-marketplace could shrink the core business and break the moat [[first-conclusion-bias-and-inconsistency-avoidance]]
 
 
 ## What the business actually does (in plain terms)

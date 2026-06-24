@@ -33,16 +33,8 @@ kill_criteria:
   - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[circle-of-competence-discipline]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
 # Bharat Electronics Ltd (BEL)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Defence-electronics PSU (radar/EW/avionics, ~debt-free, ROE ~27.6%) riding a record ₹73,882cr order book + ₹55,000cr FY27 inflow target; Q4 FY26 PAT +4.6%. Business reality is strong — but the verdict stays AVOID on valuation, not order intake: live ~₹427 vs conservative base IV ~₹235 (P/E ~52, P/B ~13) leaves MoS -81.8% vs required 25% at conv 3/5; the order book is already more than priced in after the PSU re-rating.
+**Verdict:** SELL (AVOID, conviction 3/5)
+**Best:** Operates in an essential industry where reasonable returns are sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade far above intrinsic value, leaving no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
 
 
 ## What the business actually does (in plain terms)

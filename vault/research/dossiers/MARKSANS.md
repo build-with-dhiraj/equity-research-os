@@ -27,19 +27,9 @@ current_price: 259.73
 margin_of_safety_pct: -40.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
 ---
 
 # Marksans Pharma Ltd (MARKSANS)
@@ -53,7 +43,9 @@ cites_principles:
 
 ## One-line thesis
 
-Marksans Pharma is a founder-led (Mark Saldanha), India-based maker of OTC and generic pharmaceutical formulations that it sells largely into regulated Western markets — the US/North America (~52% of
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Entrenched US store-brand OTC position with regulatory credentials and high margins [[seek-moats-and-owner-minded-management]]
+**Worst:** Regulatory action on a core site could break the business's moat overnight [[seek-moats-and-owner-minded-management]]
 
 
 ## What the business actually does (in plain terms)

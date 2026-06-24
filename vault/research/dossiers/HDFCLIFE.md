@@ -3,8 +3,9 @@ note_type: dossier
 ticker: HDFCLIFE
 company: "HDFC Life Insurance Company Ltd"
 sector: "Private life insurance (protection + savings; float economics)"
-status: studied
+verdict: WATCH
 conviction_level: 3
+status: studied
 filter_1_circle: partial
 filter_2_moat: pass
 filter_3_owner_earnings: partial
@@ -16,38 +17,17 @@ intrinsic_value_low: 506.0
 intrinsic_value_high: 654.0
 current_price: 574.4
 margin_of_safety_pct: -2.2
-verdict: WATCH
-cites_principles:
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[value-of-insurance-float]]"
-  - "[[cost-of-float-over-size]]"
-  - "[[use-float-for-compounding]]"
-  - "[[use-insurance-float-for-capital-allocation]]"
-  - "[[insurance-float-as-an-investment-advantage]]"
-  - "[[capital-allocation-from-insurance-float]]"
-  - "[[underwriting-discipline-trumps-growth-in-insurance]]"
-  - "[[discipline-over-volume-in-insurance]]"
-  - "[[focus-on-underwriting-profit-not-growth]]"
-  - "[[profitable-float-over-growth]]"
-  - "[[conservative-reserving-in-insurance]]"
-  - "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]"
-  - "[[discipline-over-growth]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[culture-controls-risk]]"
-  - "[[beware-risky-derivatives]]"
-  - "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[stay-within-circle-of-competence]]"
+created: 2026-06-16
+- "Persistency / lapse deterioration or aggressive reserving assumptions surface — EV is an actuarial estimate built on management's own persistency, mortality and discount assumptions (Munger: "precise knowledge of a financial's condition is impossible)."
+- "VNB margin keeps eroding below ~24% (regulatory: "surrender-value rules, GST, distribution-commission caps) so the engine that converts premium float into shareholder value de-rates structurally, not cyclically."
 kill_criteria:
   - "VNB margin keeps eroding below ~24% (regulatory: surrender-value rules, GST, distribution-commission caps) so the engine that converts premium float into shareholder value de-rates structurally, not cyclically."
   - "Bancassurance dependence breaks — HDFC Bank (50.21% promoter AND the dominant distribution channel) is forced by regulator (open-architecture mandate) to push competitor products, or the captive channel saturates."
   - "Persistency / lapse deterioration or aggressive reserving assumptions surface — EV is an actuarial estimate built on management's own persistency, mortality and discount assumptions (Munger: precise knowledge of a financial's condition is impossible)."
   - "A mis-selling / product-suitability scandal in the savings-heavy book impairs the brand and invites tighter regulation."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # HDFC Life Insurance Company Ltd (HDFCLIFE)
@@ -61,7 +41,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-HDFC Life is the premium private life insurer in India — a Buffett-style float business where the HDFC brand + HDFC Bank bancassurance give it a real distribution moat, and disciplined underwriting turns that float into shareholder value via the value of new business (VNB). But the moat is narrower than it looks (regulator-shaped, bancassurance-dependent), embedded value is an actuarial estimate demanding extra skepticism, and at ~2.0× EV with ~11% ROE the stock offers no margin of safety today. Wonderful business traits, fair-to-full price → WATCH, not a buy.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Customer premiums provide float that can be invested for long-term value creation [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** The stock is priced above intrinsic value, so the margin of safety is inadequate [[align-incentives-with-downside-risk]]
+
 
 ## What the business actually does (in plain terms)
 

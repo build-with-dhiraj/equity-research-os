@@ -36,14 +36,6 @@ kill_criteria:
   - "Order-book conversion stalls (book-to-bill <1, revenue keeps declining YoY) while the stock holds a >20x P/E on tax-flattered EPS — the cyclical-peak-on-narrative setup; sell into it (Rule 8)."
   - "Promoter pledge re-appears or rises, related-party / JV (Touax/TrinityRail, Adventz group) terms turn extractive, or debtor days blow past ~130 — governance / working-capital break, demote and exit."
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
 ---
 
 # Texmaco Rail & Engineering Ltd (TEXRAIL)
@@ -54,7 +46,10 @@ cites_principles:
 
 ## One-line thesis
 
-Texmaco Rail is India's largest freight-wagon maker + rail-EPC/electrification/Kavach + steel-foundry + hydro-mechanical play (Adventz/Saroj Poddar), riding the Indian-Railways wagon-capex cycle. The POST-grade catalysts do NOT re-rate it: the Q4 FY26 PAT +45% (₹57.7cr) is LOW-QUALITY — driven by a tax-rate collapse (46%→20%, +2,626bps) and lower interest, NOT order execution (operating profit ex-other-income grew only +9%); and it sits inside a DOWN year (FY26 revenue −14% to ₹4,377cr, full-year PAT −22% to ₹194cr, order book DOWN to ₹5,408cr from ₹7,053cr at Q1). The ₹253cr JSW South Rail order is normal-course cyclical demand. Through-cycle ROCE ~10% / ROE 5-yr median ~6% are AT-OR-BELOW the ~11-12% cost of capital — a cyclical capex-cycle play, not a compounder. Reformed IV on NORMALISED mid-cycle earnings (P/E 14-20x on ₹160-210cr norm PAT, cross-checked 8-12x EV/EBITDA on ₹450cr FY26 EBITDA net of ₹444cr debt) = ₹55/75/103 — and live ₹114 sits ABOVE even the bull-case iv_high ₹103. So MoS −52% vs required 40% at conv2: AVOID, and explicit SELL the loss-making 30-unit stub (avg ₹145.97). Forensic CAUTION: FY26 carries a QUALIFIED AUDIT OPINION over a ₹700cr 'geopolitical/economic-risk' contingency provision the auditor could not validate (timing/quantum) — a real governance flag that caps conviction at 2. Net debt low (₹444cr, ND/E 0.18x) is the one genuine positive.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
+
 
 ## What the business actually does (in plain terms)
 

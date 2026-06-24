@@ -27,19 +27,10 @@ current_price: 373.0
 margin_of_safety_pct: 22.8
 required_mos_pct: 15
 clears_bar: true
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
 ---
 
 # International Gemological Institute (India) Ltd (IGI)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-IGI is one of two globally-trusted diamond and jewellery certification authorities — a trust-intermediary where the brand is the asset, competitors cannot manufacture credibility, and the pipeline sti
+**Verdict:** WATCH (WATCH, conviction 4/5)
+**Best:** IGI's trusted brand lets it earn high margins in a commodity-like business others can't enter easily [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** A single credibility scandal could destroy the trust moat and kill the business [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

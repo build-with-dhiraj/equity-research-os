@@ -27,19 +27,11 @@ current_price: 1890.1
 margin_of_safety_pct: 3.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # VA Tech Wabag Ltd (WABAG)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-WABAG is India's only large-cap pure-play water-technology company riding a multi-decade, policy-mandated infrastructure wave — but at Rs 1,600 the stock prices in 20%+ growth with almost no margin of
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Recurring O&M contracts provide multi-year revenue visibility and an asset-light model [[seek-enduring-moats]]
+**Worst:** A global competitor entering India could erase Wabag's scarcity premium and moat [[moats-are-constantly-under-threat]] [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

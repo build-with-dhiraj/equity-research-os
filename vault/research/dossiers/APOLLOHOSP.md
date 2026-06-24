@@ -3,47 +3,34 @@ note_type: dossier
 ticker: APOLLOHOSP
 company: "Apollo Hospitals Enterprise Ltd"
 sector: "Healthcare delivery (multi-specialty hospitals + diagnostics + digital pharmacy / Apollo HealthCo)"
-status: not_owned
+verdict_v2: WATCH
 conviction_level: 2
+status: not_owned
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_low: 4054
 intrinsic_value_estimate: 5135
+intrinsic_value_low: 4054
 intrinsic_value_high: 6080
+buy_below: 6300
+sell_target: 6080
 current_price: 8468.5
 margin_of_safety_pct: -64.9
 required_mos_pct: 40
-buy_below: 6300
-sell_target: 6080
-expected_irr_pct: 7.4
+created: 2026-06-16
 beats_index_hurdle: false
-verdict_v2: WATCH
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-enduring-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[beware-pavlovian-association-bias]]"
+expected_irr_pct: 7.4
 kill_criteria:
   - "Apollo HealthCo (24/7 digital pharmacy) cash burn fails to inflect to profitability and keeps consuming group FCF — the 'industrialise' arm of the thesis becomes a permanent drag rather than the optionality the bull case assumes."
   - "ROCE rolls back over (FY26 19.8% reverses) as the next capex leg of bed expansion enters its J-curve, returning the group to the low-incremental-return trap that defines NH."
   - "A clinical-quality / pricing / regulatory-trust failure (NPPA caps, state price controls, a high-profile quality scandal) — the writer's own 'industrialise without losing trust' risk firing, which structurally compresses the brand premium and the multiple together."
   - "Leverage (D/E ~85%) climbs further to fund growth while FCF conversion stays sub-35% of OCF — reported PAT keeps rising but owner cash does not, and the balance sheet, not the income statement, becomes the story."
-created: 2026-06-16
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Apollo Hospitals Enterprise Ltd (APOLLOHOSP)
@@ -55,9 +42,12 @@ created: 2026-06-16
 > Pitched by: **antifragilethinking** — "Apollo Hospitals: Beyond Beds and Buildings" (2026-05-23, PAID/teaser). A quality/moat/industrialisation compounder framing — explicitly **not** a value pitch.
 > **Verdict: WATCH (AVOID at this price).** Best-in-class version of the same trade NH failed — a genuinely improving healthcare compounder priced at ~63x TTM at its 52-week high. Conservative IRR ~7% < ~10% Nifty hurdle. Buy-below ≈ **₹6,300** (~46x, near 52w low).
 
-## One-line thesis (the writer's, and where it breaks on price)
+## One-line thesis
 
-antifragilethinking's question is genuinely interesting: **can high-quality healthcare be industrialised at scale without losing trust?** A moat-and-execution thesis (brand trust + operating frameworks + the digital/pharmacy/diagnostics flywheel), explicitly *not* a value pitch. On the business the quality is real and improving (ROCE 13.1%→19.8% over four years, PAT +34% in FY26, strongest moat in listed Indian hospitals). On price it hits a wall: the build-out still eats most operating cash (FY26 FCF ~31% of OCF), yet the market pays ~63x trailing, ~13x book, at the high. [[insist-on-margin-of-safety-in-price]] unmet — margin of *danger*.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Apollo is an essential healthcare provider with understandable, durable core hospital operations [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Heavy capital needs and cash-burning digital arm risk low returns if expansion fails [[superior-management-matters-more-in-complex-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

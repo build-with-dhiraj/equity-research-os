@@ -28,20 +28,12 @@ margin_of_safety_pct: -81.7
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Kirloskar Brothers Ltd (KIRLOSBROS)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Kirloskar Brothers Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹1914, base IV ~₹1053, MoS -81.7% vs required 40%. Returns ~17.4% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Operates in an essential industrial sector where reasonable returns can be sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade far above intrinsic value with a large negative margin of safety [[moats-are-constantly-under-threat]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,8 +3,9 @@ note_type: dossier
 ticker: RATEGAIN
 company: "RateGain Travel Technologies Ltd"
 sector: "Travel & hospitality SaaS — distribution, pricing intelligence & travel-intent data"
-status: graded
+verdict_v2: AVOID
 conviction_level: 2
+status: graded
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -16,37 +17,17 @@ intrinsic_value_low: 175
 intrinsic_value_high: 810
 current_price: 824.55
 margin_of_safety_pct: -101.3
+created: 2026-06-16
 required_margin_of_safety_pct: 40
-verdict_v2: AVOID
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[beware-pavlovian-association-bias]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
 kill_criteria:
   - "Gen-AI disintermediation of OTAs/hotels/airlines compresses demand for distribution + pricing SaaS — the thesis IS the kill criterion; watch organic (ex-M&A) revenue growth and DAUs of the OTA customer base, not headline revenue."
   - "ROCE fails to recover back above the ~12-13% cost of capital within 2-3 years of the Adara/Sojern integration — confirming the M&A destroyed, not created, per-rupee returns."
   - "Net debt (₹739cr) rises or fails to de-lever while integration synergies slip — a leveraged roll-up that stops compounding organically."
   - "Organic revenue growth (stripping the acquired ₹ base) settles below ~12% — meaning the ₹824 price, which embeds earnings ~doubling, was paying for M&A optics not durable compounding."
-created: 2026-06-16
+cites_principles:
+  - "[[owner-oriented-analysis]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # RateGain Travel Technologies Ltd (RATEGAIN)
@@ -59,11 +40,12 @@ created: 2026-06-16
 > Pitched by **antifragilethinking** ("RateGain and Ixigo: Travel Goes AI", 2026-02-23, PAID — preview only)
 > **Verdict: AVOID** — a deteriorating, M&A-levered SaaS roll-up priced for the bull, no margin of safety, unresolved AI thesis-risk.
 
-## One-line thesis (the writer's, then mine)
+## One-line thesis
 
-**Writer (antifragilethinking):** an AI-era *survivor* — as Gen AI commoditises trip discovery and bookings, RateGain becomes the "execution layer" and travel-intent-data backbone AI assistants must route through. A Taleb-style optionality bet.
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** The SaaS model is asset-light and easy to understand for owners [[owner-oriented-analysis]]
+**Worst:** Gen AI could disintermediate OTAs and compress demand for its core SaaS [[moats-are-constantly-under-threat]] [[actively-seek-disconfirming-evidence]]
 
-**My grade:** the 2026 fundamentals are not a "wonderful compounder": a +70% revenue year from debt-funded acquisitions (Adara, Sojern) in which **PAT fell** (₹209→₹194cr) and **ROCE collapsed 16.0%→9.8%**, below cost of capital. The market pays ~50× TTM / ~25× forward, pricing earnings to roughly *double* next year — yet even my bull-case DCF (20% organic for a decade) yields an IV *below* the price. No margin of safety, quality down, and the bull-case moat is what Gen AI threatens.
 
 ## What the business actually does (in plain terms)
 

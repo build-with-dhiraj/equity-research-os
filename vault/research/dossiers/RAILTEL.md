@@ -27,18 +27,10 @@ current_price: 320.85
 margin_of_safety_pct: -49.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-19
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # RailTel Corporation of India Ltd (RAILTEL)
@@ -52,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-RailTel is a debt-free Navratna PSU with a pan-India railway ROW fibre network, record order book, and genuine execution momentum — but the government is simultaneously the 73% promoter, the dominant
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Pan-India optic-fibre network gives durable advantage in railway telecom services [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Heavy government control risks RailTel being sidelined or used as a cash cow [[beware-of-unsustainable-government-dependency]]
 
 
 ## What the business actually does (in plain terms)

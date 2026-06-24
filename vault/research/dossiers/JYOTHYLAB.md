@@ -30,20 +30,11 @@ current_price: 202.09
 margin_of_safety_pct: 24.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 270
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[capital-allocation-matters]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Jyothy Labs Ltd (JYOTHYLAB)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Jyothy Labs is a second-tier FMCG compounder built on one genuinely dominant brand (Ujala fabric whitener, near-monopoly in its category) and three solid challenger brands (Exo, Henko, Margo), run by
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Ujala's brand moat keeps its near-monopoly and pricing power in fabric whiteners [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Most brands face tough competition in commoditized categories with limited pricing power [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

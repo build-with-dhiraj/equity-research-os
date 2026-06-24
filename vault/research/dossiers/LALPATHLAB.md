@@ -27,23 +27,15 @@ current_price: 1640.8
 margin_of_safety_pct: -31.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Capital mis-allocation: "the ₹1,526cr net-cash hoard sunk into over-priced empire-building acquisitions or a value-destructive Dubai/overseas expansion that earns below cost of capital."
 - "Multiple de-rating that the business cannot grow into: "paying ~55-60x earnings for a single-digit-PAT-growth year is the thesis-break for the BUYER, not the business — the price, not the franchise, is the kill criterion today."
 - "Structural loss of the trust/brand premium: "a quality/credibility lapse (wrong report, accreditation issue) or commoditisation of test results that lets a buyer treat a ₹120 Tata-1mg test as equivalent to a ₹600 LalPathLabs test — the day a doctor/patient stops paying up for the LPL stamp, the moat is gone."
 - "Sustained price-war-driven margin compression: "organized-player (Tata 1mg, Reliance, Amazon-Orange, PharmEasy-Thyrocare, Redcliffe) discounting erodes realisation per test faster than volume/mix can offset — watch EBITDA margin and revenue/sample, not headline revenue. FY26 already showed it (rev +12.2% but PAT +3.7%, EBITDA margin slipped)."
 cites_principles:
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[industry-context-matters]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Dr Lal PathLabs Ltd (LALPATHLAB)
@@ -57,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Dr Lal PathLabs is India's premier branded diagnostics chain — a real brand-plus-scale moat (NABL-accredited national lab network, the trusted "LPL stamp" that doctors and patients pay up for) throwin
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Patients and doctors pay more for trusted, accurate test results across a simple, asset-light network [[seek-enduring-moats]] [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Paying 55-60× earnings for single-digit growth risks overpaying despite a strong brand [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

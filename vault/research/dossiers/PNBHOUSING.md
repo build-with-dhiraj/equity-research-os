@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: PNBHOUSING
 company: "PNB Housing Finance Ltd"
-sector: Financial Services
+sector: "Financial Services"
 brain_model: bank
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.8
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[industry-context-matters]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # PNB Housing Finance Ltd (PNBHOUSING)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-PNB Housing Finance Ltd — held position under v2 review: WATCH at conv 2/5; live ~₹1002, base IV ~₹702, MoS -42.8% vs required 40%. Returns ~12.7% on capital.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Mortgage lending aligns lender and borrower interests for sounder loans [[skin-in-the-game-mortgage-lending]]
+**Worst:** Shares trade far above justified value with a large negative margin of safety [[align-incentives-with-downside-risk]]
+
 
 ## What the business actually does (in plain terms)
 

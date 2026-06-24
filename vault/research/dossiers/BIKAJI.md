@@ -27,21 +27,12 @@ current_price: 660.75
 margin_of_safety_pct: -27.1
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 - "Founder-death succession risk: "family fragmentation or strategic disagreement among Agarwal heirs erodes operational focus — watch for executive attrition or promoter entity complexity."
 - "Governance deterioration: "MD penalty for insider trading (minor, already occurred) escalates to SEBI enforcement action / promoter pledge / significant related-party abuse."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[measure-your-own-risk-tolerance]]"
 ---
 
 # Bikaji Foods International Ltd (BIKAJI)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Bikaji is a genuinely good regional-to-national ethnic-snacks compounder — clean FCF, improving distribution, authentic brand equity in Bikaneri bhujia — but at 63× P/E and Rs 672 it is priced as a ce
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** The Bikaji brand lets them charge a premium for a daily staple snack [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Big FMCG rivals could erode Bikaji's growth in its core markets [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

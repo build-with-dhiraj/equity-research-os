@@ -28,20 +28,11 @@ current_price: 258.0
 margin_of_safety_pct: -37.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-19
 yfinance_symbol: ETERNAL.NS
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Eternal Ltd (ZOMATO)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Eternal (Zomato) is a genuine platform with network effects in food delivery — now dominated by Blinkit quick-commerce — but the market capitalises hypergrowth revenue (Rs 54,364cr FY26) while owner e
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** India's leading food-delivery platform with strong revenue growth and scale advantages [[seek-moats-and-owner-minded-management]]
+**Worst:** Persistently low margins and rising competition threaten long-term profitability [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

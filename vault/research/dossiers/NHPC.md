@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.0
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[beware-institutional-monopolies]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # NHPC Ltd (NHPC)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-NHPC Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹75, base IV ~₹53, MoS -42.0% vs required 55%. Returns ~3.1% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Utilities are essential and can offer steady, reasonable returns over time [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Margin of safety is deeply negative, making the investment unattractive now [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: WELSPUNLIV
 company: "Welspun Living Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -53.4
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[industry-context-matters]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Welspun Living Ltd (WELSPUNLIV)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Welspun Living Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹160, base IV ~₹104, MoS -53.4% vs required 40%. Returns ~5.5% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Could benefit if it becomes the low-cost producer in a commodity industry [[low-cost-producer-as-strong-moat]]
+**Worst:** Negative margin of safety signals high risk in a tough commoditized business [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 
