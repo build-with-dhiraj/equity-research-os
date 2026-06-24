@@ -29,6 +29,18 @@ GATES (per synthesized ticker)
      the JSON. Synthesis must never have drifted the word from the live verdict_v2.
   5. Render budget — the rendered col-N string is <=320 chars and is not cut
      mid-word (no trailing partial token before an ellipsis).
+  7. Board alignment — the verdict WORD must not CONTRADICT the democratic-board
+     consensus. RE-DERIVED here independently: the checker re-loads
+     democratic_decisions.json and re-runs coln_board_align.word_vs_directive on
+     the word re-derived in Gate 4 (it does NOT trust the maker's emitted
+     board_aligned — it recomputes it, exactly like Gate 4 recomputes the word).
+     * voted name (has a consensus row): contradiction (board EXIT + BUY, or
+       board KEEP + SELL/AVOID) => FAIL.
+     * unvoted name (3-director panel): the checker cannot cheaply re-run the
+       panel (LanceDB), so it CONFIRMS the maker did not publish a contradiction —
+       i.e. the JSON's board_aligned must be True (a maker that recorded
+       board_aligned False here would already have routed 'board' to NEEDS_REVIEW).
+     A FAIL marks the name for human review (never silently published).
 
 GATE (global)
   6. Recall canary — if a reindex artifact exists, recall_at_k >= 0.95; else
@@ -71,6 +83,7 @@ RECALL_FLOOR = 0.95         # independent constant; mirrors the skill's hard flo
 
 sys.path.insert(0, str(SCRIPT_DIR))
 import coln_verdict_word as cvw     # shared MECHANICAL contract (like 72's v2_grade_schema)
+import coln_board_align as cba      # shared MECHANICAL board contract (re-derived here)
 import dossier_fm                   # frontmatter read only
 
 
@@ -95,6 +108,26 @@ def _load_syn(syn_dir: Path, only: str | None) -> list[dict]:
             continue
         out.append(rec)
     return out
+
+
+# ---------------------------------------------------------------------------
+# Independent board-consensus load (NOT imported from 77; re-read from disk)
+# ---------------------------------------------------------------------------
+_board_cache: dict[str, dict] | None = None
+
+
+def _board_map(board: dict[str, dict] | None = None) -> dict[str, dict]:
+    """The democratic-board consensus, RE-LOADED here (independent of the maker).
+
+    Injectable for the self-test; cached in production. Empty dict if the file is
+    absent (then voted-name checks become no-ops and every name relies on the
+    maker's recorded panel alignment — the checker never fabricates a consensus)."""
+    global _board_cache
+    if board is not None:
+        return board
+    if _board_cache is None:
+        _board_cache = cba.load_board()
+    return _board_cache
 
 
 # ---------------------------------------------------------------------------
@@ -188,7 +221,8 @@ def _has_midword_cut(s: str) -> bool:
 
 def verify_one(rec: dict, *, skip_citation: bool,
                dossiers: dict | None = None,
-               resolver=None) -> list[str]:
+               resolver=None,
+               board: dict[str, dict] | None = None) -> list[str]:
     """Return a list of failure strings for one synthesized ticker ([] = pass)."""
     fails: list[str] = []
     tk = rec.get("ticker", "?")
@@ -248,6 +282,32 @@ def verify_one(rec: dict, *, skip_citation: bool,
     if _has_midword_cut(target):
         fails.append(f"{tk}: col-N appears cut mid-word (no clean clamp)")
 
+    # Gate 7: board alignment — RE-DERIVED independently from the board file.
+    # The checker does NOT trust the maker's emitted board_aligned; it recomputes
+    # it for voted names (re-load consensus + re-run word_vs_directive on word_re),
+    # exactly as Gate 4 recomputes the verdict word.
+    bmap = _board_map(board)
+    bres = cba.board_aligned(tk, word_re, bmap)
+    if bres["has_decision"]:
+        # voted name: a direct contradiction is a hard FAIL (route to human review)
+        if not bres["aligned"]:
+            fails.append(f"{tk}: verdict word {word_re} CONTRADICTS board "
+                         f"({bres['board_basis']}) — {bres['reason']}")
+        # and the maker must have recorded the same alignment it now re-derives
+        if rec.get("board_aligned") is not None and \
+                bool(rec.get("board_aligned")) != bool(bres["aligned"]):
+            fails.append(f"{tk}: maker board_aligned={rec.get('board_aligned')} != "
+                         f"re-derived {bres['aligned']} (board-gate drift)")
+    else:
+        # unvoted name: the checker can't cheaply re-run the LanceDB 3-director
+        # panel, so it CONFIRMS the maker did not publish a contradiction. A maker
+        # that found a panel contradiction records board_aligned False (and routes
+        # 'board' to NEEDS_REVIEW) — publishing that without review is the failure.
+        if rec.get("board_aligned") is False:
+            fails.append(f"{tk}: 3-director panel found a contradiction "
+                         f"(board_aligned False: {rec.get('board_basis')}) — "
+                         f"must go to human review, not be published")
+
     # Gate 3: citation resolvability (skipped offline)
     if not skip_citation:
         company = fm.get("company") or tk
@@ -282,12 +342,14 @@ def verify_one(rec: dict, *, skip_citation: bool,
 
 def evaluate(syn_dir: Path, *, only: str | None, skip_citation: bool,
              dossiers: dict | None = None, resolver=None,
-             records: list[dict] | None = None) -> dict:
+             records: list[dict] | None = None,
+             board: dict[str, dict] | None = None) -> dict:
     recs = records if records is not None else _load_syn(syn_dir, only)
     per_ticker: dict[str, list[str]] = {}
     for rec in recs:
         per_ticker[rec.get("ticker", "?")] = verify_one(
-            rec, skip_citation=skip_citation, dossiers=dossiers, resolver=resolver)
+            rec, skip_citation=skip_citation, dossiers=dossiers, resolver=resolver,
+            board=board)
     recall_status, recall_detail = gate_recall()
     all_fails = [f for fl in per_ticker.values() for f in fl]
     stop_done = (not all_fails) and recall_status != "FAIL"
@@ -299,6 +361,9 @@ def evaluate(syn_dir: Path, *, only: str | None, skip_citation: bool,
         "recall_detail": recall_detail,
         "needs_review": {r["ticker"]: r.get("needs_review", [])
                          for r in recs if r.get("needs_review")},
+        "board_contradictions": {
+            r["ticker"]: r.get("board_basis")
+            for r in recs if r.get("board_aligned") is False},
         "stop_done": stop_done,
     }
 
@@ -318,9 +383,14 @@ def print_report(rep: dict) -> None:
     print(f"  [{tag}] Recall canary: {rs} — {rep['recall_detail']}")
     if rep["needs_review"]:
         print("-" * 72)
-        print("NEEDS_REVIEW (ungrounded clauses — expected, gated, not a bug):")
+        print("NEEDS_REVIEW (ungrounded/contradicting clauses — expected, gated, not a bug):")
         for tk, angs in rep["needs_review"].items():
             print(f"        - {tk}: {angs}")
+    if rep.get("board_contradictions"):
+        print("-" * 72)
+        print("BOARD CONTRADICTIONS (verdict word vs board — route to human review):")
+        for tk, basis in rep["board_contradictions"].items():
+            print(f"        - {tk}: {basis}")
     print("-" * 72)
     print(f"STOP CONDITION: {'DONE ✅' if rep['stop_done'] else 'NOT DONE ⏳'}")
     print("=" * 72)
@@ -373,12 +443,19 @@ def _test() -> int:
     def good_resolver(company, model):
         return {"return-on-capital", "price-matters"}
 
-    fails = verify_one(rec_good, skip_citation=False, dossiers=dossiers, resolver=good_resolver)
+    # Phase 3: inject an EMPTY board into every legacy test so the board gate is a
+    # no-op for these synthetic tickers (they have no consensus row); dedicated
+    # board-gate tests follow below.
+    NB = {}  # empty board map
+
+    fails = verify_one(rec_good, skip_citation=False, dossiers=dossiers,
+                       resolver=good_resolver, board=NB)
     check("well-formed grounded ticker passes all gates", fails == [])
 
     # FAIL: verdict drift — JSON says BUY but frontmatter WATCH -> WATCH
     rec_drift = dict(rec_good); rec_drift["verdict_word"] = "BUY"
-    fails = verify_one(rec_drift, skip_citation=False, dossiers=dossiers, resolver=good_resolver)
+    fails = verify_one(rec_drift, skip_citation=False, dossiers=dossiers,
+                       resolver=good_resolver, board=NB)
     check("verdict drift -> FAIL", any("verdict drift" in f for f in fails))
 
     # FAIL: unresolvable citation (slug not in resolver AND not on disk)
@@ -400,7 +477,7 @@ def _test() -> int:
     rec_bad_cite["ticker"] = "BAD"; rec_bad_cite["company"] = "Bad Co"
     rec_bad_cite["rendered_col_n"] = cvw.render_col_n(cvw.parse_structured_block("## One-line thesis\n\n"+bad_block))
     fails = verify_one(rec_bad_cite, skip_citation=False, dossiers=d2,
-                       resolver=lambda c, m: {"price-matters"})  # made-up slug NOT resolvable
+                       resolver=lambda c, m: {"price-matters"}, board=NB)  # made-up slug NOT resolvable
     check("unresolvable citation -> FAIL", any("UNRESOLVABLE" in f for f in fails))
 
     # PASS: NEEDS_REVIEW worst with no slugs is allowed
@@ -422,13 +499,13 @@ def _test() -> int:
               "best_slugs": ["return-on-capital"], "worst_slugs": [],
               "needs_review": ["worst"], "rendered_col_n": cvw.render_col_n(parsed_nr)}
     fails = verify_one(rec_nr, skip_citation=False, dossiers=d3,
-                       resolver=lambda c, m: {"return-on-capital"})
+                       resolver=lambda c, m: {"return-on-capital"}, board=NB)
     check("NEEDS_REVIEW worst (no slugs) passes", fails == [])
 
     # FAIL: NEEDS_REVIEW but carries slugs (inconsistent)
     rec_nr_bad = dict(rec_nr); rec_nr_bad["worst_slugs"] = ["sneaky-slug"]
     fails = verify_one(rec_nr_bad, skip_citation=False, dossiers=d3,
-                       resolver=lambda c, m: {"return-on-capital", "sneaky-slug"})
+                       resolver=lambda c, m: {"return-on-capital", "sneaky-slug"}, board=NB)
     check("NEEDS_REVIEW + slugs -> FAIL", any("NEEDS_REVIEW but carries slugs" in f for f in fails))
 
     # FAIL: legacy (un-migrated) dossier has no structured block
@@ -440,29 +517,104 @@ def _test() -> int:
     rec_leg = {"ticker": "LEG", "company": "Legacy Co", "verdict_word": "WATCH",
                "best": "x", "worst": "y", "best_slugs": [], "worst_slugs": [],
                "needs_review": [], "rendered_col_n": "WATCH"}
-    fails = verify_one(rec_leg, skip_citation=True, dossiers=d4)
+    fails = verify_one(rec_leg, skip_citation=True, dossiers=d4, board=NB)
     check("legacy dossier (no block) -> FAIL", any("not a structured" in f for f in fails))
 
     # FAIL: col-N over 320
     rec_long = dict(rec_good); rec_long["rendered_col_n"] = "WATCH · " + "x" * 400
-    fails = verify_one(rec_long, skip_citation=True, dossiers=dossiers)
+    fails = verify_one(rec_long, skip_citation=True, dossiers=dossiers, board=NB)
     check("col-N > 320 -> FAIL (stored render mismatch caught)",
           any(("> 320" in f) or ("re-render" in f) for f in fails))
 
     # evaluate(): empty set is DONE (success)
-    rep_empty = evaluate(tmp, only=None, skip_citation=True, dossiers={}, records=[])
+    rep_empty = evaluate(tmp, only=None, skip_citation=True, dossiers={}, records=[], board=NB)
     check("empty synthesis set -> stop_done True (empty = success)",
           rep_empty["stop_done"] is True and rep_empty["n"] == 0)
 
     # evaluate(): one good record -> DONE
     rep_good = evaluate(tmp, only=None, skip_citation=False, dossiers=dossiers,
-                        resolver=good_resolver, records=[rec_good])
+                        resolver=good_resolver, records=[rec_good], board=NB)
     check("one all-pass record -> stop_done True", rep_good["stop_done"] is True)
 
     # evaluate(): one failing record -> NOT DONE
     rep_bad = evaluate(tmp, only=None, skip_citation=False, dossiers=dossiers,
-                       resolver=good_resolver, records=[rec_drift])
+                       resolver=good_resolver, records=[rec_drift], board=NB)
     check("one failing record -> stop_done False", rep_bad["stop_done"] is False)
+
+    # -----------------------------------------------------------------------
+    # Phase 3 — board-alignment gate (Gate 7), RE-DERIVED independently here
+    # -----------------------------------------------------------------------
+    # Build a dossier whose word maps to SELL (AVOID + owned) and a board that says
+    # KEEP -> the checker must FAIL on contradiction even if the maker JSON lied.
+    bw_block = cvw.render_structured_block(
+        verdict_v2="AVOID", status="owned", conviction=2,
+        best="durable franchise", worst="overpriced vs IV",
+        best_slugs=["return-on-capital"], worst_slugs=["price-matters"])
+    bw_fp = tmp / "BRDSELL.md"
+    bw_fp.write_text(
+        "---\nticker: BRDSELL\ncompany: Board Sell Co\nbrain_model: general\n"
+        "verdict_v2: AVOID\nconviction_level: 2\nstatus: owned\n"
+        "required_mos_pct: 40\n---\n\n## One-line thesis\n\n" + bw_block + "\n\n## X\n\nx\n",
+        encoding="utf-8")
+    bw_parsed = cvw.parse_structured_block("## One-line thesis\n\n" + bw_block)
+    bw_dossiers = {"BRDSELL": (bw_fp, dossier_fm.parse_frontmatter(bw_fp.read_text()),
+                              bw_fp.read_text())}
+    bw_rec = {"ticker": "BRDSELL", "company": "Board Sell Co", "verdict_word": "SELL",
+              "verdict_v2": "AVOID", "conviction": 2,
+              "best": "durable franchise", "worst": "overpriced vs IV",
+              "best_slugs": ["return-on-capital"], "worst_slugs": ["price-matters"],
+              "needs_review": ["board"], "board_aligned": False,
+              "board_basis": "democratic_board consensus tier=D_hold ballot=HOLD",
+              "rendered_col_n": cvw.render_col_n(bw_parsed)}
+    keep_board = {"BRDSELL": {"ticker": "BRDSELL", "tier": "D_hold",
+                              "final_ballot": "HOLD", "action": "HOLD",
+                              "vote_counts": {"HOLD": 40, "SELL_100": 5}}}
+    fails = verify_one(bw_rec, skip_citation=False, dossiers=bw_dossiers,
+                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                       board=keep_board)
+    check("board KEEP + SELL word -> Gate 7 FAIL (contradiction)",
+          any("CONTRADICTS board" in f for f in fails))
+
+    # Same dossier+word but board says EXIT (D_execute) -> SELL is aligned -> PASS
+    exit_board = {"BRDSELL": {"ticker": "BRDSELL", "tier": "D_execute",
+                              "final_ballot": "SELL_100", "action": "SELL",
+                              "vote_counts": {"SELL_100": 40, "HOLD": 5}}}
+    bw_rec_ok = dict(bw_rec); bw_rec_ok["needs_review"] = []; bw_rec_ok["board_aligned"] = True
+    bw_rec_ok["board_basis"] = "democratic_board consensus tier=D_execute ballot=SELL_100"
+    fails = verify_one(bw_rec_ok, skip_citation=False, dossiers=bw_dossiers,
+                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                       board=exit_board)
+    check("board EXIT + SELL word -> Gate 7 PASS (aligned)",
+          not any("CONTRADICTS board" in f for f in fails))
+
+    # board-gate DRIFT: maker recorded board_aligned True but it actually contradicts
+    bw_rec_lie = dict(bw_rec); bw_rec_lie["board_aligned"] = True
+    bw_rec_lie["needs_review"] = []
+    fails = verify_one(bw_rec_lie, skip_citation=False, dossiers=bw_dossiers,
+                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                       board=keep_board)
+    check("maker lied board_aligned True on a contradiction -> FAIL (drift + contradiction)",
+          any("CONTRADICTS board" in f for f in fails)
+          and any("board-gate drift" in f for f in fails))
+
+    # unvoted name: maker recorded a panel contradiction (board_aligned False) but
+    # published anyway -> Gate 7 FAIL (must go to human review).
+    uv_rec = dict(bw_rec_ok); uv_rec["ticker"] = "BRDSELL"; uv_rec["board_aligned"] = False
+    uv_rec["board_basis"] = "3-director panel [...] EXIT contradiction"
+    fails = verify_one(uv_rec, skip_citation=False, dossiers=bw_dossiers,
+                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                       board={})  # empty board -> unvoted path
+    check("unvoted panel contradiction published -> Gate 7 FAIL",
+          any("panel found a contradiction" in f for f in fails))
+
+    # evaluate() surfaces board contradictions + flips stop_done to False
+    rep_board = evaluate(tmp, only=None, skip_citation=False, dossiers=bw_dossiers,
+                         resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                         records=[bw_rec], board=keep_board)
+    check("evaluate() board contradiction -> stop_done False",
+          rep_board["stop_done"] is False)
+    check("evaluate() records the board_contradiction basis",
+          "BRDSELL" in rep_board["board_contradictions"])
 
     shutil.rmtree(tmp, ignore_errors=True)
     print("=" * 64)

@@ -59,6 +59,8 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 import dossier_fm
 import coln_verdict_word as cvw
+import coln_board_align as cba          # Phase 3: deterministic board-alignment contract
+import coln_director_panel as cdp       # Phase 3: 3-director panel for unvoted names
 from apply_head_window_grade import (
     HEAD_LIMIT,
     _patch_one_line_thesis,
@@ -127,6 +129,82 @@ def _kill_criteria_text(fm_raw: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# Phase 3 — price-driven WORST detection (faithfulness fix)
+# ---------------------------------------------------------------------------
+
+def _filter_status(fm: dict, *keys: str) -> str | None:
+    """First present filter value among `keys`, lowercased (or None)."""
+    for k in keys:
+        v = fm.get(k)
+        if v is not None and str(v).strip() != "":
+            return str(v).strip().lower()
+    return None
+
+
+def is_price_driven_worst(fm: dict, mos, req) -> bool:
+    """True when a name's WATCH/AVOID is driven by PRICE/VALUATION, not business
+    quality — so the WORST clause should call out OVERVALUATION, not a secondary
+    business risk.
+
+    Condition (all must hold):
+      * the margin-of-safety filter and/or the opportunity-cost filter FAIL
+        (filter_5_margin_of_safety / filter_6_opportunity_cost), AND
+      * the core quality/moat filters PASS — i.e. the business is NOT the problem
+        (moat passes AND owner-earnings/quality is not itself failing), AND
+      * MoS is MATERIALLY below required MoS (a real price gap, not a rounding miss).
+
+    This deliberately EXCLUDES names where moat/quality also fail (e.g. AWL: moat
+    fail; ETERNAL: moat partial + owner-earnings fail) — there the business IS
+    (part of) the worst, so we don't force a price narrative onto it."""
+    f5 = _filter_status(fm, "filter_5_margin_of_safety")
+    f6 = _filter_status(fm, "filter_6_opportunity_cost")
+    price_filter_fails = (f5 == "fail") or (f6 == "fail")
+    if not price_filter_fails:
+        return False
+
+    # moat must PASS (not fail, not partial) — the moat is intact
+    moat = _filter_status(fm, "filter_2_moat", "filter_2_moat_pricing_power")
+    if moat != "pass":
+        return False
+
+    # owner-earnings / quality must NOT be failing (pass or partial is fine — the
+    # franchise economics are not the binding problem)
+    oe = _filter_status(fm, "filter_3_owner_earnings", "filter_3_management",
+                        "filter_4_quality")
+    if oe == "fail":
+        return False
+
+    # the price gap must be material: MoS meaningfully short of required MoS
+    m = cvw._to_float(mos)
+    r = cvw._to_float(req)
+    if m is None or r is None:
+        return False
+    # "materially below" = at least 5 percentage points short of the required MoS
+    return m < (r - 5.0)
+
+
+# A standing fallback margin-of-safety / price-discipline principle slug for the
+# price-driven worst clause. Used ONLY if the inversion consult surfaces no
+# price/valuation principle of its own AND this slug genuinely resolves in the
+# vault (verified by the maker before use — never fabricated). Buffett/Graham
+# margin-of-safety is the canonical price-discipline principle.
+_PRICE_DISCIPLINE_CANDIDATES = (
+    "margin-of-safety",
+    "price-is-what-you-pay-value-is-what-you-get",
+    "margin-of-safety-essential-in-utility-and-investment-decisions",
+    "be-fearful-when-others-are-greedy",
+    "avoid-overpaying-even-for-quality",
+)
+# keywords that mark a returned principle as price/valuation-relevant
+_PRICE_PRINCIPLE_RE = re.compile(
+    r"\b(margin of safety|overpay|overvalu|over.?priced|price you pay|"
+    r"intrinsic value|valuation|too expensive|pay up|rich (price|valuation)|"
+    r"discount to|fair value|cheap)\b",
+    re.I,
+)
+
+
+# ---------------------------------------------------------------------------
 # Brain grounding
 # ---------------------------------------------------------------------------
 
@@ -149,6 +227,67 @@ def _ground(consult_brain, company: str, model: str, step: str, k: int = 6) -> l
             "source_note": p.get("source_note"),
         })
     return out
+
+
+def _slug_resolves(slug: str) -> bool:
+    """True if `slug` names a real vault note file (belt-and-suspenders before we
+    offer a fallback price-discipline principle for grounding). NEVER fabricate a
+    cite — a fallback slug is only usable if it genuinely resolves on disk."""
+    s = (slug or "").strip("[]").split("|")[0].strip()
+    if not s:
+        return False
+    vault = REPO_ROOT / "vault"
+    try:
+        return any(vault.rglob(f"{s}.md"))
+    except OSError:
+        return False
+
+
+def _has_price_principle(principles: list[dict]) -> bool:
+    """Does the worst-principle set already carry a price/valuation principle?"""
+    return any(_PRICE_PRINCIPLE_RE.search(p.get("claim", "") or "")
+               or _PRICE_PRINCIPLE_RE.search(p.get("slug", "") or "")
+               for p in principles)
+
+
+def ensure_price_principle(worst_principles: list[dict],
+                           consult_brain, company: str, model: str) -> list[dict]:
+    """For a PRICE-DRIVEN name, make sure a margin-of-safety / price-discipline
+    principle is available to ground the WORST clause — so the model can phrase
+    'priced above intrinsic value' and still cite a real vault slug.
+
+    Order of preference (all grounded, never fabricated):
+      1. a price/valuation principle the inversion consult already returned;
+      2. a margin-of-safety re-consult (step='sizing'/'inversion' bias) that
+         surfaces one;
+      3. a known price-discipline slug that genuinely RESOLVES on disk.
+    If none can be found, we return the set unchanged — the clause then either
+    grounds on whatever exists or becomes NEEDS_REVIEW (the maker never invents)."""
+    if _has_price_principle(worst_principles):
+        return worst_principles
+
+    # (2) a focused re-consult for a price-discipline principle
+    for step in ("sizing", "inversion"):
+        try:
+            extra = _ground(consult_brain, company, model, step)
+        except Exception:  # noqa: BLE001
+            extra = []
+        for p in extra:
+            if (_PRICE_PRINCIPLE_RE.search(p.get("claim", "") or "")
+                    or _PRICE_PRINCIPLE_RE.search(p.get("slug", "") or "")):
+                return worst_principles + [p]
+
+    # (3) a guaranteed-on-disk price-discipline fallback
+    for cand in _PRICE_DISCIPLINE_CANDIDATES:
+        if _slug_resolves(cand):
+            return worst_principles + [{
+                "claim": ("Price discipline: do not overpay even for a wonderful "
+                          "business — demand a margin of safety to intrinsic value."),
+                "slug": cand,
+                "citation": f"[[{cand}]]",
+                "source_note": None,
+            }]
+    return worst_principles
 
 
 # ---------------------------------------------------------------------------
@@ -188,13 +327,34 @@ def _principle_listing(principles: list[dict]) -> str:
 
 def _synthesize_llm(chat, *, company: str, verdict_v2: str, conviction: int,
                     best_prose: str, worst_prose: str, kill_text: str,
-                    best_principles: list[dict], worst_principles: list[dict]) -> dict:
+                    best_principles: list[dict], worst_principles: list[dict],
+                    price_driven: bool = False) -> dict:
     """ONE Azure call. Returns {best,best_slugs,worst,worst_slugs}.
 
     Enforces grounding: any returned slug not in the supplied principle sets is
-    dropped; a clause left with no valid slug becomes NEEDS_REVIEW."""
+    dropped; a clause left with no valid slug becomes NEEDS_REVIEW.
+
+    When `price_driven` is True (the dossier's margin-of-safety / opportunity-cost
+    filter fails while moat+quality pass), the WORST clause is STEERED to the
+    binding reason — OVERVALUATION / 'priced above intrinsic value' — grounded in a
+    margin-of-safety price-discipline principle, instead of a secondary business
+    risk. The BEST clause is unchanged (still the genuine business strength)."""
     best_slugset = {p["slug"] for p in best_principles}
     worst_slugset = {p["slug"] for p in worst_principles}
+
+    price_directive = ""
+    if price_driven:
+        price_directive = (
+            "\n\nIMPORTANT — THIS NAME'S PROBLEM IS PRICE, NOT THE BUSINESS:\n"
+            "The analyst's margin-of-safety / opportunity-cost test FAILS while the "
+            "moat and quality tests PASS. The single WORST thing is therefore that "
+            "the stock is OVERVALUED — priced above a generous estimate of intrinsic "
+            "value, so the margin of safety is inadequate. Write the WORST clause "
+            "about OVERVALUATION / price being above intrinsic value (quality is not "
+            "the question, price is). Ground it in one of the margin-of-safety / "
+            "price-discipline principles in the WORST list. Do NOT make the WORST a "
+            "secondary business/product risk for this name."
+        )
 
     user = (
         f"COMPANY: {company}\n"
@@ -205,7 +365,8 @@ def _synthesize_llm(chat, *, company: str, verdict_v2: str, conviction: int,
         f"PRINCIPLES FOR THE BEST CLAUSE (cite slugs from here):\n"
         f"{_principle_listing(best_principles)}\n\n"
         f"PRINCIPLES FOR THE WORST CLAUSE (cite slugs from here):\n"
-        f"{_principle_listing(worst_principles)}\n\n"
+        f"{_principle_listing(worst_principles)}"
+        f"{price_directive}\n\n"
         "Write the BEST and WORST clauses now, as strict JSON."
     )
     raw = chat(
@@ -276,11 +437,65 @@ def patch_thesis_and_cites(fp: Path, text: str, thesis_block: str,
 
 
 # ---------------------------------------------------------------------------
+# Phase 3 — board-alignment orchestration (consensus first, panel for new names)
+# ---------------------------------------------------------------------------
+
+def _board_check(ticker: str, verdict_word: str, *, fm: dict, model: str,
+                 mos, conviction: int, verdict_v2: str, company: str,
+                 board: dict[str, dict] | None = None,
+                 panel_runner=None) -> dict:
+    """Resolve board alignment for ONE ticker.
+
+    1. If the democratic board has a consensus row for the ticker, check the
+       verdict word against it (coln_board_align.board_aligned).
+    2. Otherwise (no prior vote) run the cheap 3-director panel
+       (coln_director_panel.run_panel) and check against its directive.
+
+    Returns {aligned, board_basis, source, directive}. `board` and `panel_runner`
+    are injectable for the offline self-test (no board file / no LanceDB)."""
+    bmap = board if board is not None else cba.load_board()
+    res = cba.board_aligned(ticker, verdict_word, bmap)
+    if res["has_decision"]:
+        return {
+            "aligned": bool(res["aligned"]),
+            "board_basis": res["board_basis"],
+            "source": "democratic_board",
+            "directive": res["directive"],
+        }
+
+    # No board row -> 3-director panel.
+    runner = panel_runner if panel_runner is not None else cdp.run_panel
+    try:
+        pan = runner(
+            ticker, verdict_word, company=company, brain_model=model,
+            verdict_v2=verdict_v2, conviction=conviction,
+            mos_pct=cvw._to_float(mos))
+    except Exception as exc:  # noqa: BLE001
+        # panel infra unavailable -> do NOT fabricate alignment; mark aligned True
+        # only because we cannot refute (NEUTRAL semantics) but record the failure.
+        print(f"  [warn] 3-director panel failed for {ticker}: {exc}", file=sys.stderr)
+        return {
+            "aligned": True,
+            "board_basis": f"3-director panel unavailable ({exc}); no contradiction asserted",
+            "source": "panel_unavailable",
+            "directive": cba.NEUTRAL,
+        }
+    return {
+        "aligned": bool(pan["aligned"]),
+        "board_basis": pan["board_basis"],
+        "source": "director_panel",
+        "directive": pan["directive"],
+    }
+
+
+# ---------------------------------------------------------------------------
 # Per-ticker synthesis
 # ---------------------------------------------------------------------------
 
 def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
-                   dossiers: dict | None = None) -> dict:
+                   dossiers: dict | None = None,
+                   board: dict[str, dict] | None = None,
+                   panel_runner=None) -> dict:
     alld = dossiers if dossiers is not None else dossier_fm.load_all_dossiers()
     if ticker not in alld:
         raise FileNotFoundError(f"No dossier for {ticker}")
@@ -305,10 +520,19 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
     best_principles = _ground(consult_brain, company, model, "conviction")
     worst_principles = _ground(consult_brain, company, model, "inversion")
 
+    # Phase 3 — price-driven WORST: when MoS/opportunity-cost fail but moat+quality
+    # pass, the binding worst reason is OVERVALUATION. Steer the clause AND make a
+    # margin-of-safety price-discipline principle available to ground it.
+    price_driven = is_price_driven_worst(fm, mos, req)
+    if price_driven:
+        worst_principles = ensure_price_principle(
+            worst_principles, consult_brain, company, model)
+
     syn = _synthesize_llm(
         chat, company=company, verdict_v2=verdict_v2, conviction=conviction,
         best_prose=best_prose, worst_prose=worst_prose, kill_text=kill_text,
-        best_principles=best_principles, worst_principles=worst_principles)
+        best_principles=best_principles, worst_principles=worst_principles,
+        price_driven=price_driven)
 
     word = cvw.verdict_word(verdict_v2, status=status,
                             margin_of_safety_pct=mos, required_mos_pct=req)
@@ -331,6 +555,16 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
     if syn["worst"] == cvw.NEEDS_REVIEW:
         needs_review.append("worst")
 
+    # Phase 3 — board-alignment check (lightweight): the verdict WORD must not
+    # contradict the democratic-board consensus; unvoted names get a 3-director
+    # panel. A contradiction -> board_aligned False -> 78 routes to NEEDS_REVIEW.
+    board_res = _board_check(
+        ticker, word, fm=fm, model=model, mos=mos, conviction=conviction,
+        verdict_v2=verdict_v2, company=company, board=board,
+        panel_runner=panel_runner)
+    if not board_res["aligned"]:
+        needs_review.append("board")
+
     record = {
         "ticker": ticker,
         "company": company,
@@ -346,6 +580,11 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
         "rendered_len": len(rendered),
         "structured_block": block,
         "brain_model": model,
+        "price_driven_worst": price_driven,
+        "board_aligned": board_res["aligned"],
+        "board_basis": board_res["board_basis"],
+        "board_source": board_res["source"],
+        "board_directive": board_res["directive"],
         "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
 
@@ -372,8 +611,14 @@ def _print_record(rec: dict, *, dry: bool) -> None:
     print(rec["structured_block"])
     print("-" * 72)
     print(f"col-N ({rec['rendered_len']} chars): {rec['rendered_col_n']}")
+    if rec.get("price_driven_worst"):
+        print("  price-driven WORST: ON (MoS/opportunity-cost fail, moat+quality pass "
+              "→ worst = overvaluation)")
+    ba = rec.get("board_aligned")
+    flag = "✅ aligned" if ba else "❌ CONTRADICTS BOARD"
+    print(f"  board: {flag}  [{rec.get('board_source')}] {rec.get('board_basis')}")
     if rec["needs_review"]:
-        print(f"  ⚠ NEEDS_REVIEW: {rec['needs_review']} (no grounding principle)")
+        print(f"  ⚠ NEEDS_REVIEW: {rec['needs_review']}")
     print()
 
 
@@ -439,8 +684,19 @@ def _test() -> int:
             "worst_slugs": ["price-matters-even-for-quality"],
         })
 
+    # Phase 3: keep the board gate OFFLINE in every existing test — inject an empty
+    # board (so it falls to the panel) and a fake panel runner that always aligns
+    # (NEUTRAL). Board-gate behaviour gets its own dedicated tests below.
+    _empty_board: dict[str, dict] = {}
+
+    def _panel_neutral(ticker, verdict_word, **kw):
+        return {"aligned": True, "directive": cba.NEUTRAL,
+                "reason": "fake neutral panel", "board_basis": "fake 3-director panel (neutral)",
+                "ballots": ["Charlie Munger=ABSTAIN"]}
+
     rec = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
-                         apply=False, dossiers=fixture)
+                         apply=False, dossiers=fixture,
+                         board=_empty_board, panel_runner=_panel_neutral)
     check("dry-run did NOT write the dossier",
           "Legacy run-on thesis" in fp.read_text())
     check("verdict word maps WATCH->WATCH", rec["verdict_word"] == "WATCH")
@@ -454,7 +710,8 @@ def _test() -> int:
 
     # APPLY mode: structured block replaces legacy; verdict/iv/kill preserved
     rec2 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
-                          apply=True, dossiers=fixture)
+                          apply=True, dossiers=fixture,
+                          board=_empty_board, panel_runner=_panel_neutral)
     written = fp.read_text()
     check("apply wrote structured block", "**Verdict:** WATCH (WATCH, conviction 4/5)" in written)
     check("apply replaced legacy thesis", "Legacy run-on thesis" not in written)
@@ -483,7 +740,8 @@ def _test() -> int:
     fixture2 = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
                         fp.read_text(encoding="utf-8"))}
     rec3 = synthesize_one("TST", consult_brain=empty_worst_consult, chat=chat_tries_worst,
-                          apply=False, dossiers=fixture2)
+                          apply=False, dossiers=fixture2,
+                          board=_empty_board, panel_runner=_panel_neutral)
     check("worst -> NEEDS_REVIEW when ungrounded", "worst" in rec3["needs_review"])
     check("NEEDS_REVIEW clause surfaced verbatim (not fabricated)",
           rec3["worst"] == cvw.NEEDS_REVIEW)
@@ -493,9 +751,147 @@ def _test() -> int:
         return json.dumps({"best": "made-up greatness", "best_slugs": ["totally-invented-slug"],
                            "worst": "real risk", "worst_slugs": ["price-matters-even-for-quality"]})
     rec4 = synthesize_one("TST", consult_brain=fake_consult, chat=chat_hallucinates,
-                          apply=False, dossiers=fixture2)
+                          apply=False, dossiers=fixture2,
+                          board=_empty_board, panel_runner=_panel_neutral)
     check("hallucinated slug dropped -> best NEEDS_REVIEW",
           "best" in rec4["needs_review"] and rec4["best_slugs"] == [])
+
+    # -----------------------------------------------------------------------
+    # Phase 3a — price-driven WORST refinement
+    # -----------------------------------------------------------------------
+    # A price-driven fixture: MoS far below required, moat+owner-earnings PASS,
+    # opportunity-cost FAILS. is_price_driven_worst must fire; the price directive
+    # must steer the worst to overvaluation and ground it on a price-discipline slug.
+    pd_fp = tmp / "PRD.md"
+    pd_fp.write_text(
+        "---\nnote_type: dossier\nticker: PRD\ncompany: Priced Rich Ltd\n"
+        "brain_model: consumer-brand\nverdict_v2: AVOID\nverdict: AVOID\n"
+        "conviction_level: 3\nstatus: watch\nmargin_of_safety_pct: -11.2\n"
+        "required_mos_pct: 25\niv_base: 720\n"
+        "filter_1_circle: pass\nfilter_2_moat: pass\nfilter_3_owner_earnings: pass\n"
+        "filter_4_management: partial\nfilter_5_margin_of_safety: fail\n"
+        "filter_6_opportunity_cost: fail\n---\n\n"
+        "## One-line thesis\n\nlegacy\n\n"
+        "## Conviction\n\nWide brand moat, strong ROCE, durable pricing power.\n\n"
+        "## Margin of safety\n\nTrades ~30% above a generous IV.\n",
+        encoding="utf-8")
+    pd_fix = {"PRD": (pd_fp, dossier_fm.parse_frontmatter(pd_fp.read_text()),
+                      pd_fp.read_text())}
+    pd_fm = dossier_fm.parse_frontmatter(pd_fp.read_text())
+    check("is_price_driven_worst fires (MoS fail, moat+OE pass, MoS<<req)",
+          is_price_driven_worst(pd_fm, -11.2, 25) is True)
+
+    # the brain returns NO inherently-price principle on inversion; ensure_price_principle
+    # must inject a price-discipline one via the sizing re-consult so the clause grounds.
+    def pd_consult(company, model, step, k=6, corpus="binding"):
+        if step == "conviction":
+            return {"principles": [
+                {"claim": "Durable brand pricing power.", "slug": "pricing-power-from-brand",
+                 "citation": "x"}]}
+        if step == "sizing":
+            return {"principles": [
+                {"claim": "Demand a margin of safety; never overpay vs intrinsic value.",
+                 "slug": "demand-margin-of-safety", "citation": "x"}]}
+        return {"principles": [   # inversion: a non-price business risk only
+            {"claim": "Distribution execution risk in new categories.",
+             "slug": "execution-risk", "citation": "x"}]}
+
+    captured = {}
+
+    def pd_chat(messages, temperature=0.1, max_tokens=500):
+        captured["user"] = messages[-1]["content"]
+        # a well-behaved model: WORST is overvaluation, cites the price-discipline slug
+        return json.dumps({
+            "best": "wide brand moat with durable pricing power",
+            "best_slugs": ["pricing-power-from-brand"],
+            "worst": "priced ~30% above a generous estimate of intrinsic value",
+            "worst_slugs": ["demand-margin-of-safety"]})
+
+    rec_pd = synthesize_one("PRD", consult_brain=pd_consult, chat=pd_chat,
+                            apply=False, dossiers=pd_fix,
+                            board=_empty_board, panel_runner=_panel_neutral)
+    check("price-driven flag recorded in JSON", rec_pd.get("price_driven_worst") is True)
+    check("price directive sent to the LLM",
+          "PRICE, NOT THE BUSINESS" in captured.get("user", ""))
+    check("worst clause grounded on a price-discipline slug",
+          rec_pd["worst_slugs"] == ["demand-margin-of-safety"])
+    check("worst clause is about overvaluation/price (not a business risk)",
+          ("intrinsic value" in rec_pd["worst"].lower()
+           or "priced" in rec_pd["worst"].lower()))
+    check("best clause stays the genuine business strength",
+          "moat" in rec_pd["best"].lower())
+
+    # a NON-price-driven name (moat FAILS) must NOT fire the price path
+    np_fm = dict(pd_fm); np_fm["filter_2_moat"] = "fail"
+    check("moat-fail name is NOT price-driven",
+          is_price_driven_worst(np_fm, -11.2, 25) is False)
+    # an in-the-money name (MoS >= req) must NOT fire even with a price filter quirk
+    check("cheap name (MoS>=req) is NOT price-driven",
+          is_price_driven_worst(pd_fm, 30.0, 25) is False)
+
+    # -----------------------------------------------------------------------
+    # Phase 3b — board-alignment gate in the maker emit
+    # -----------------------------------------------------------------------
+    # Board says EXIT (D_execute). TST's word is WATCH -> aligned, no 'board' in NR.
+    exit_board = {"TST": {"ticker": "TST", "tier": "D_execute",
+                          "final_ballot": "SELL_100", "action": "SELL",
+                          "vote_counts": {"SELL_100": 40, "HOLD": 8}}}
+    fixture3 = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
+                        fp.read_text(encoding="utf-8"))}
+    rec_b1 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
+                            apply=False, dossiers=fixture3, board=exit_board)
+    check("board EXIT + WATCH -> board_aligned True (no panel needed)",
+          rec_b1["board_aligned"] is True and rec_b1["board_source"] == "democratic_board")
+    check("aligned name has no 'board' in needs_review",
+          "board" not in rec_b1["needs_review"])
+    check("board_basis names the consensus tier", "D_execute" in rec_b1["board_basis"])
+
+    # Board says KEEP (D_hold) but the verdict word would be SELL -> contradiction.
+    # Build a fixture whose word maps to SELL: AVOID + owned -> SELL.
+    sell_fp = tmp / "SELLW.md"
+    sell_fp.write_text(
+        "---\nnote_type: dossier\nticker: SELLW\ncompany: Sell Word Ltd\n"
+        "brain_model: general\nverdict_v2: AVOID\nverdict: AVOID\n"
+        "conviction_level: 2\nstatus: owned\nrequired_mos_pct: 40\n---\n\n"
+        "## One-line thesis\n\nlegacy\n\n## Conviction\n\nx\n\n## Risks\n\ny\n",
+        encoding="utf-8")
+    sell_fix = {"SELLW": (sell_fp, dossier_fm.parse_frontmatter(sell_fp.read_text()),
+                          sell_fp.read_text())}
+    keep_board = {"SELLW": {"ticker": "SELLW", "tier": "D_hold",
+                            "final_ballot": "HOLD", "action": "HOLD",
+                            "vote_counts": {"HOLD": 45, "SELL_100": 5}}}
+
+    def any_chat(messages, temperature=0.1, max_tokens=500):
+        return json.dumps({"best": "ok moat", "best_slugs": ["return-on-capital"],
+                           "worst": "ok risk", "worst_slugs": ["return-on-capital"]})
+
+    def any_consult(company, model, step, k=6, corpus="binding"):
+        return {"principles": [{"claim": "x", "slug": "return-on-capital", "citation": "y"}]}
+
+    rec_b2 = synthesize_one("SELLW", consult_brain=any_consult, chat=any_chat,
+                            apply=False, dossiers=sell_fix, board=keep_board)
+    check("verdict word maps AVOID/owned -> SELL", rec_b2["verdict_word"] == "SELL")
+    check("board KEEP + SELL -> board_aligned False (contradiction)",
+          rec_b2["board_aligned"] is False)
+    check("contradiction routes 'board' into needs_review",
+          "board" in rec_b2["needs_review"])
+
+    # Unvoted name -> 3-director panel; injected panel that CONTRADICTS the word.
+    def _panel_contradict(ticker, verdict_word, **kw):
+        return {"aligned": False, "directive": cba.EXIT,
+                "reason": "panel says exit but word is buy",
+                "board_basis": "fake panel EXIT contradiction",
+                "ballots": ["Charlie Munger=SELL_100"]}
+
+    fixture4 = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
+                        fp.read_text(encoding="utf-8"))}
+    rec_b3 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
+                            apply=False, dossiers=fixture4, board={},
+                            panel_runner=_panel_contradict)
+    check("unvoted name uses the director_panel source",
+          rec_b3["board_source"] == "director_panel")
+    check("panel contradiction -> board_aligned False + NR",
+          rec_b3["board_aligned"] is False and "board" in rec_b3["needs_review"])
 
     shutil.rmtree(tmp, ignore_errors=True)
     print("=" * 64)
@@ -528,6 +924,16 @@ def main(argv: list[str]) -> int:
     cb = _load("consult_brain", "32_consult_brain.py")
     import azure_llm
 
+    # Load the democratic-board consensus ONCE (Phase 3); empty dict if absent ->
+    # every name then falls through to the 3-director panel.
+    board = cba.load_board()
+    if board:
+        print(f"[board] loaded {len(board)} consensus decisions from "
+              f"{cba.BOARD_DECISIONS}")
+    else:
+        print(f"[board] no consensus file at {cba.BOARD_DECISIONS} "
+              f"-> all names use the 3-director panel")
+
     alld = dossier_fm.load_all_dossiers()
     if args.ticker:
         targets = [args.ticker]
@@ -538,10 +944,11 @@ def main(argv: list[str]) -> int:
 
     n_ok = 0
     n_nr = 0
+    n_board_fail = 0
     for tk in targets:
         try:
             rec = synthesize_one(tk, consult_brain=cb.consult_brain, chat=azure_llm.chat,
-                                 apply=apply, dossiers=alld)
+                                 apply=apply, dossiers=alld, board=board)
         except Exception as exc:  # noqa: BLE001
             print(f"[skip] {tk}: {exc}", file=sys.stderr)
             continue
@@ -549,9 +956,11 @@ def main(argv: list[str]) -> int:
         n_ok += 1
         if rec["needs_review"]:
             n_nr += 1
+        if not rec.get("board_aligned"):
+            n_board_fail += 1
 
     print(f"\nsynthesized {n_ok} ticker(s); {n_nr} with a NEEDS_REVIEW clause; "
-          f"mode={'DRY-RUN' if dry else 'APPLY'}")
+          f"{n_board_fail} contradicting the board; mode={'DRY-RUN' if dry else 'APPLY'}")
     print(f"JSON -> {OUT_DIR}")
     return 0
 
