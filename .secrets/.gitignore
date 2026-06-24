@@ -1,0 +1,5 @@
+# Everything in .secrets/ is private — never commit live secrets.
+# Only the redacted .EXAMPLE template(s) and this .gitignore are tracked.
+*
+!.gitignore
+!*.EXAMPLE

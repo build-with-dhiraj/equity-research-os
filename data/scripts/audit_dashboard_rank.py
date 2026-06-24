@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path("/Users/pw/invest")
 DOSSIER = ROOT / "vault/research/dossiers"
-GDRIVE = Path("/Users/pw/.cursor/mcp-servers/google-drive")
+GDRIVE = Path("/Users/pw/invest/tools/sheets-bridge")
 
 VERDICT_ORDER = {"FOREVER": 0, "COMPOUND": 1, "WATCH": 2, "AVOID": 3, "TOO_HARD": 4}
 REQ_MOS = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
