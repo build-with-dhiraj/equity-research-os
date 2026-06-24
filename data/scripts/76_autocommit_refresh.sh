@@ -104,11 +104,15 @@ export GH_TOKEN
 # ---------------------------------------------------------------------------
 # List dossiers that differ from HEAD (modified/added). Restrict the pathspec to
 # the dossiers dir so nothing else can ever be picked up.
-mapfile -t CHANGED < <(git status --porcelain -- "${DOSSIER_GLOB_DIR}" \
-  | awk '{print $2}' \
-  | grep -E "^${DOSSIER_GLOB_DIR}/[^/]+\.md$" || true)
+# NOTE: macOS ships bash 3.2 (no `mapfile`). Use a newline-delimited string +
+# `while read` loop so this runs identically under bash 3.2 (how 73 invokes it)
+# and bash 4+. The porcelain "XY path" prefix is stripped with sed (handles
+# renames/spaces conservatively: we only ever match the dossier glob anyway).
+CHANGED="$(git status --porcelain -- "${DOSSIER_GLOB_DIR}" \
+  | sed -E 's/^...//' \
+  | grep -E "^${DOSSIER_GLOB_DIR}/[^/]+\.md$" || true)"
 
-if [ "${#CHANGED[@]}" -eq 0 ]; then
+if [ -z "${CHANGED}" ]; then
   log "no changed dossiers — no-op exit 0"
   exit 0
 fi
@@ -124,9 +128,9 @@ fi
 
 # Reset the index so we start from a clean stage, then add ONLY the dossiers.
 git reset -q -- . 2>/dev/null || true
-for f in "${CHANGED[@]}"; do
-  git add -- "${f}"
-done
+while IFS= read -r f; do
+  [ -n "${f}" ] && git add -- "${f}"
+done <<< "${CHANGED}"
 
 STAGED="$(git diff --cached --name-only -- "${DOSSIER_GLOB_DIR}")"
 if [ -z "${STAGED}" ]; then
