@@ -234,6 +234,23 @@ GUARD_POST=$?
 log "[stage 6] 74 token-guard post exit=${GUARD_POST}"
 
 # ---------------------------------------------------------------------------
+# (6b) AUTO-COMMIT — ZERO-TOUCH GitHub sync of the L1 head-window edits.
+#      Fires ONLY when this run actually applied >=1 L1 head edit (same signal
+#      stage 3b used) AND the post-reindex brain stayed healthy (SKIP_PUBLISH=0)
+#      — we never push a degraded brain to a PR. 76 stages ONLY dossiers, runs
+#      the graded-field safety assert, branches/commits/pushes, opens a PR, and
+#      enables GitHub-native auto-merge (merges when brain-gate CI is green).
+#      Fire-and-forget: never blocks the loop; its exit code is logged, not gated.
+# ---------------------------------------------------------------------------
+if [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
+  bash "${SCRIPTS}/76_autocommit_refresh.sh" >> "${LOG}" 2>&1
+  AUTOCOMMIT=$?
+  log "[stage 6b] 76 autocommit exit=${AUTOCOMMIT} (0=noop/ok, 1=safety-abort, 2=auth, 3=git/PR)"
+else
+  log "[stage 6b] autocommit skipped (applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+fi
+
+# ---------------------------------------------------------------------------
 # (7) ROLLUP — final status keyed on 72's stop condition.
 # ---------------------------------------------------------------------------
 if [ "${VERIFY}" -eq 0 ]; then
