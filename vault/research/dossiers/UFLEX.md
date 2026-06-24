@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: UFLEX
 company: "Uflex Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -53.9
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Uflex Ltd (UFLEX)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Uflex Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹425, base IV ~₹276, MoS -53.9% vs required 40%. Returns ~4.9% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Reasonable returns are possible in essential, capital-intensive industries like packaging [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Shares trade far above intrinsic value with no margin of safety [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

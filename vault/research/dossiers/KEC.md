@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.8
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # KEC International Ltd (KEC)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-KEC International Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹531, base IV ~₹372, MoS -42.8% vs required 55%. Returns ~11.9% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Operates in an essential industrial sector where reasonable returns can be sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Margin of safety is deeply negative, making the stock overpriced and risky to own [[moats-are-constantly-under-threat]]
+
 
 ## What the business actually does (in plain terms)
 

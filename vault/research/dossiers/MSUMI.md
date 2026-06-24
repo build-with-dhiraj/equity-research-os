@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: MSUMI
 company: "Motherson Sumi Wiring India Ltd"
-sector: Consumer Cyclical
+sector: "Consumer Cyclical"
 brain_model: capital-goods
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -79.0
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[circle-of-competence-discipline]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
 # Motherson Sumi Wiring India Ltd (MSUMI)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Motherson Sumi Wiring India Ltd — held position under v2 review: AVOID at conv 3/5; live ~₹38, base IV ~₹21, MoS -79.0% vs required 25%. Returns ~35.4% on capital.
+**Verdict:** SELL (AVOID, conviction 3/5)
+**Best:** Business passes moat and quality tests for long-term value [[competitive-advantages-increase-value-over-time]]
+**Worst:** Stock trades far above intrinsic value with no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,41 +3,35 @@ note_type: dossier
 ticker: PARADEEP
 company: "Paradeep Phosphates Ltd"
 sector: "Phosphatic fertilizers (commodity-cyclical, backward-integrated)"
-status: owned
 model: commodity-cyclical
+verdict: WATCH
 conviction_level: 2
+status: owned
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 125.0
 iv_low: 95
 iv_base: 125
 iv_high: 155
+intrinsic_value_estimate: 125.0
+buy_below: 75
+sell_target: 155
 current_price: 137.0
 margin_of_safety_pct: -9.6
 required_mos_pct: 40
-buy_below: 75
-sell_target: 155
-verdict: WATCH
-cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[measure-your-own-risk-tolerance]]"
+created: 2026-06-19
 kill_criteria:
   - "Government subsidy/NBS policy change that compresses phosphatic spreads for 2+ years — fertilizer economics are policy-set; a structural subsidy cut is an earnings cliff, not a wobble."
   - "FY27 FCF stays deeply negative after MCL merger integration — FY26 FCF was −Rs 1,878cr and CFO −Rs 1,012cr; if working-capital build persists, the 'turnaround' is accounting profit without owner cash."
   - "Q4-type margin compression (OPM 9%, PAT Rs 156cr) persists through FY27 — seasonal weakness is normal, but 4 weak quarters in a row at peak capacity utilisation signals cycle rollover."
   - "Backward-integration capex (phos acid 0.5→1.0 MMTPA) fails to lift margins — the Rs 350cr+ EBITDA synergy thesis from MCL merger and phos-acid expansion is the bull case; if ROCE stays below 15% through FY28, the moat thesis fails."
-created: 2026-06-19
+cites_principles:
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Paradeep Phosphates Ltd (PARADEEP)
@@ -51,7 +45,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-Paradeep Phosphates is India's #2 private phosphatic fertilizer company — a **commodity-cyclical** now scaled up via the MCL merger and backward-integration capex (phos acid, sulphuric acid) with a genuine **low-cost-producer** angle via OCP (Morocco) promoter partnership — but FY26's headline PAT surge (+50%) masks **deeply negative free cash flow** (−Rs 1,878cr) and policy-dependent economics; at Rs 137 the trailing P/E of 13.9× *looks* cheap, yet on mid-cycle earnings with a cyclical haircut the stock sits **slightly above** conservative IV — a **hold-the-recovery** cyclical for an existing position, not a forever compounder and not a fresh high-conviction buy.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Backward integration and scale can give a cost edge in essential fertilizers [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Government subsidy changes can crush profits for years in this commodity business [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

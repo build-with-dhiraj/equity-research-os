@@ -3,46 +3,36 @@ note_type: dossier
 ticker: FEDERALBNK
 company: "Federal Bank Ltd"
 sector: "Private-sector commercial banking (Kerala-origin, no promoter group)"
-status: watch
+brain_model: bank
+verdict: WATCH
 conviction_level: 2
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 287
 iv_low: 236
 iv_base: 287
 iv_high: 337
+intrinsic_value_estimate: 287
+buy_below: 172
+sell_target: 337
 current_price: 320.6
 margin_of_safety_pct: -10.5
 required_mos_pct: 40
-buy_below: 172
-sell_target: 337
-verdict: WATCH
-brain_model: bank
-cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[prefer-strong-counterparties-and-avoid-cheap-risk-transfer]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
+created: 2026-06-19
 kill_criteria:
   - "GNPA reverses above 2.0% for two consecutive quarters without a disclosed one-off — credit culture breach ([[avoid-fads-and-bad-loans-in-banking]], [[culture-controls-risk]])."
   - "Core NIM (ex one-offs) falls below 3.0% while loan growth stays double-digit — growth funded by expensive liabilities, ROE slides back below 11%."
   - "CASA ratio drops below 30% — remittance/deposit franchise moat eroding; the Kerala-Gulf corridor advantage is the main differentiator."
   - "Any material governance event (related-party lending, RBI PCA, or restatement) in a leveraged balance sheet — [[complexity-increases-risk-of-error-and-fraud]] forces AVOID."
   - "ROE fails to sustain above 13% through FY28 while P/B stays > 1.8× — paying for improvement that did not stick."
-created: 2026-06-19
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[culture-controls-risk]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
 ---
 
 # Federal Bank Ltd (FEDERALBNK)
@@ -58,7 +48,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-Federal Bank is a well-run, widely held private bank with improving asset quality (GNPA **1.62%**), a distinctive Kerala–Gulf remittance deposit franchise, and Q4 FY26 RoE rebounding to **13.7%** — but it is **not** HDFC/ICICI tier on franchise width, historical ROE averaged **~11–12%**, and at **~1.9× book** the stock sits **slightly above** a conservative justified-P/B intrinsic value with **no margin of safety**; a WATCH, not a buy, until price or returns clear the hurdle.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Decades-long NRI deposit franchise gives a durable moat in a commodity business [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** A credit culture break or governance lapse can quickly destroy value in a leveraged bank [[culture-controls-risk]] [[complexity-increases-risk-of-error-and-fraud]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,46 +3,31 @@ note_type: dossier
 ticker: TRENT
 company: "Trent Ltd"
 sector: "Value & fast-fashion retail (Westside / Zudio / Star) — Tata Group"
-status: researched
+verdict: WATCH
 conviction_level: 4
+status: researched
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_low: 760
 intrinsic_value_estimate: 1150
+intrinsic_value_low: 760
 intrinsic_value_high: 2214
 current_price: 2904.0
 margin_of_safety_pct: -152.6
-verdict: WATCH
-cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[location-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[brand-moat-is-emotional-real-estate]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
+created: 2026-06-16
+- "Fast-fashion fashion-risk: "a sustained collection-miss / inventory-write-down cycle (the structural fragility of apparel vs a Coca-Cola-style 'inevitable' product the vault explicitly warns about)."
+- "Multiple de-rating: "the thesis is ~90x earnings; even flawless execution can lose money if the P/E normalizes. The valuation IS the dominant risk, not the business."
 kill_criteria:
   - "Zudio unit economics break — like-for-like (SSSG) turns negative or the new-store payback stretches, exposing that the growth was store-count, not a per-store moat."
   - "Fast-fashion fashion-risk: a sustained collection-miss / inventory-write-down cycle (the structural fragility of apparel vs a Coca-Cola-style 'inevitable' product the vault explicitly warns about)."
   - "Margin compression from competitive intensity (Reliance Trends, Zara, Shein-style entrants, D2C) eroding the value-fashion price umbrella."
   - "Multiple de-rating: the thesis is ~90x earnings; even flawless execution can lose money if the P/E normalizes. The valuation IS the dominant risk, not the business."
-created: 2026-06-16
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Trent Ltd (TRENT)
@@ -57,7 +42,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Trent is one of India's best-run consumer franchises — Tata's value-fashion engine (Westside premium private-label + Zudio's sub-₹999 fast-fashion juggernaut) compounding revenue at ~35% and PAT at ~57% over three years on 25-38% ROCE — but the market already knows it, pricing the stock at ~90× earnings and ~21× book, leaving **no margin of safety**: even a generous intrinsic-value-high of ₹2,214 sits below the ~₹2,904 live price. This is a textbook *quality-vs-price* WATCH: own the business at a sane price, not this one.
+**Verdict:** WATCH (WATCH, conviction 4/5)
+**Best:** Private-label fast fashion and rapid store rollout create a strong, hard-to-match value moat [[seek-moats-and-owner-minded-management]]
+**Worst:** The stock price far exceeds a reasonable margin of safety, exposing buyers to valuation risk [[margin-of-safety]]
+
 
 ## What the business actually does (in plain terms)
 

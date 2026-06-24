@@ -27,21 +27,12 @@ current_price: 1395.5
 margin_of_safety_pct: -45.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Margin structurally deteriorates below 20% OPM as raw-material cost spikes (Q3 FY26: "+93% RM costs) become permanent, not cyclical — kills the owner-earnings case."
 - "Order-book-to-revenue conversion breaks down — Paras keeps winning orders but can't execute; watch: "order book growth rate vs actual revenue recognition quarterly."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Paras Defence and Space Technologies (PARAS)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Paras Defence has a genuine, narrow moat built on rare-know-how in Indian defence optics and electronics — but at P/E 88x / P/B 10.7x with only 12.6% ROE, the stock prices in heroic growth that has no
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Paras is the only credible Indian supplier for specialised defence sub-systems [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** A new competitor or failed order execution could erase its niche advantage [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

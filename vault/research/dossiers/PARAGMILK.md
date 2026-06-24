@@ -3,8 +3,9 @@ note_type: dossier
 ticker: PARAGMILK
 company: "Parag Milk Foods Ltd"
 sector: "Dairy & dairy-based FMCG (cheese, ghee, liquid milk, whey protein)"
-status: studied
+verdict_v2: WATCH
 conviction_level: 2
+status: studied
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,27 +15,16 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 191.4
 current_price: 230.5
 margin_of_safety_pct: -20.4
-cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[brand-affinity-as-moat]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
-verdict_v2: WATCH
+created: 2026-06-16
+- "Promoter governance: "any renewed pledging (promoters pledged stake in FY20 to fund a stake hike) or capital-allocation that does not deleverage / fund the value-added shift."
 kill_criteria:
   - "New-Age premium mix (Pride of Cows, Avvatar whey) stalls or stops out-growing the commodity dairy base — the entire bull thesis is the mix-shift toward value-added; without it this is a low-ROCE milk processor."
   - "ROCE/ROE stay stuck below the ~12-13% cost of capital — a business earning at or below its cost of capital destroys or treads value no matter how fast revenue grows."
   - "FCF stays lumpy/thin (FY26 ~Rs 40cr FCF vs Rs 135cr PAT = 0.30x conversion); working-capital-hungry dairy that cannot convert profit to cash is not a compounder."
   - "Promoter governance: any renewed pledging (promoters pledged stake in FY20 to fund a stake hike) or capital-allocation that does not deleverage / fund the value-added shift."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Parag Milk Foods Ltd (PARAGMILK)
@@ -46,11 +36,12 @@ created: 2026-06-16
 > Verdict: **WATCH** — understandable, real business with genuine premium-brand pockets, but a commodity-leaning dairy moat, returns at/below cost of capital, lumpy FCF, and a price above fair value. Sell/target = Rs 239 (IV-high); upside only +3.8%.
 > Source: Neel Chhabra (neelchhabra-note, Tambade-method writer) — "Asia's largest private cheese plant turning whey byproduct into India's most interesting dairy compounder."
 
-## One-line thesis (the bull case, then the CIO's answer)
+## One-line thesis
 
-**Neel Chhabra's thesis:** Parag owns Asia's largest private cheese plant; the byproduct whey competitors discard becomes high-margin whey protein (the Avvatar brand), and the market dislikes "dairy" as a category and therefore misprices a genuine value-added consumer play. A mix-shift toward value-added products re-rates a cheap, disliked stock.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Premium brands like Pride of Cows and Avvatar show real pricing power in a commodity market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Most revenue comes from low-margin dairy where Amul sets prices and returns barely cover capital [[avoid-commoditized-businesses]]
 
-**The vault's answer (binding CIO):** the bull case is real but it runs straight into Buffett's category warning — [[recognize-industry-differences-in-moats]]: "some industries, like food, inherently lack the certainty and dominance found in others, such as soft drinks or shaving products." Dairy is the textbook example. The value-added pockets are genuine brands ([[invest-in-strong-brands-with-moats]], [[brand-affinity-as-moat]]) but they are still a *minority* of a revenue base dominated by semi-commodity liquid milk, cheese and ghee competing against Amul (cooperative, structurally lower cost), Nestlé, Britannia and regional dairies. The financials confirm the category, not the exception (ROCE ~12.5%, net margin ~3.5%, lumpy FCF): a **WATCH**, not a compounder.
 
 ## What the business actually does (in plain terms)
 

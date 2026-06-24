@@ -3,44 +3,38 @@ note_type: dossier
 ticker: LEMONTREE
 company: "Lemon Tree Hotels Limited"
 sector: "Consumer Cyclical / Lodging (mid-scale & upscale hotels; owned + managed)"
-status: owned
+verdict_v2: AVOID
 conviction_level: 2
+status: owned
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_low: 68.7
 intrinsic_value_estimate: 95.7
+intrinsic_value_low: 68.7
 intrinsic_value_high: 124.2
+buy_below: 57.4
+sell_target: 124.2
 current_price: 112.85
 margin_of_safety_pct: -15.6
 required_mos_pct: 40
-buy_below: 57.4
-sell_target: 124.2
-expected_irr_pct: 1.6
+created: 2026-06-16
+- "Capital-cycle/asset-inflation: "Blackstone/Brookfield bid up the same distressed standing hotels, Fleur is forced to overpay (~₹1.2 Cr/key), and the buy-vs-build arbitrage that IS the second moat evaporates. The 'Pac-Man' eats nothing."
+- "Leverage spiral: "the +₹2,500 Cr debt expansion lands on a cyclical hotel balance sheet (D/E already ~96%) just as occupancy rolls over, so interest eats the fee income and the equity is structurally subordinated. The re-leveraging U-turn becomes the thing that kills it, not the thing that compounds it."
+- "The renovation J-curve (Pune→Aerocity 'change-of-use arbitrage') opens corroded plumbing/HVAC and ROCE drops toward 8% instead of rising — the author's own 'Lynch Risk.' Watch ROCE quarterly: "it must keep climbing off 13.7%, not stall, for the entire bull case to hold."
 beats_index_hurdle: false
-verdict_v2: AVOID
-cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[invert-and-seek-failure-first]]"
+expected_irr_pct: 1.6
 kill_criteria:
   - "The renovation J-curve (Pune→Aerocity 'change-of-use arbitrage') opens corroded plumbing/HVAC and ROCE drops toward 8% instead of rising — the author's own 'Lynch Risk.' Watch ROCE quarterly: it must keep climbing off 13.7%, not stall, for the entire bull case to hold."
   - "Capital-cycle/asset-inflation: Blackstone/Brookfield bid up the same distressed standing hotels, Fleur is forced to overpay (~₹1.2 Cr/key), and the buy-vs-build arbitrage that IS the second moat evaporates. The 'Pac-Man' eats nothing."
   - "Agency conflict post-demerger fires for real — LTH (fee-maximising manager) slashes ADR to fill beds and keep its 5-7% top-line fee while Fleur (the leveraged asset owner you do NOT own much of) bleeds EBITDA. The 'show me the incentive' risk Munger names."
   - "Leverage spiral: the +₹2,500 Cr debt expansion lands on a cyclical hotel balance sheet (D/E already ~96%) just as occupancy rolls over, so interest eats the fee income and the equity is structurally subordinated. The re-leveraging U-turn becomes the thing that kills it, not the thing that compounds it."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[avoid-easy-lending-bubbles]]"
 ---
 
 # Lemon Tree Hotels Limited (LEMONTREE)
@@ -52,9 +46,12 @@ created: 2026-06-16
 > Pitched by: **udaychandak** — "The Theory of Counter-Positioning" (2026-01-16, FREE), a Hamilton-Helmer counter-positioning pitch the author himself flags as biased (he holds it).
 > **Verdict: AVOID.** 5yr IRR ≈ **1.6%** vs the ~10% Nifty hurdle. A levered (D/E ~96%, +₹2,500 Cr debt) turnaround whose margin of safety rests *entirely* on an unproven FY28 J-curve; even ~39% off its 52w high it offers no margin of safety.
 
-## One-line thesis (the writer's, and why it misses *this* book's bar)
+## One-line thesis
 
-The argument is clever: Lemon Tree has *counter-positioned* the industry — it hires the "unhireable" and *owns* ~60% of its rooms, the inverse of the asset-light Marriott/IHCL model. The catalyst is the Fleur demerger + Warburg Pincus ₹960 Cr injection, giving a "three-paycheck" structure. But by the author's framing this is **a Special Situation / Turnaround bet, not a Coffee Can compounder**, arriving the week management U-turned from "de-leveraging" to "re-leveraging." For a FOREVER mandate it is the wrong bet at the wrong price — value rests on a levered cycle holding 24 months and on no holdco discount on the Fleur stake. Hope dressed as a moat.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Owns most hotels and can earn steady fees as a specialised real-estate asset manager [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Heavy debt and asset inflation risk make profits fragile in a commoditised hotel market [[avoid-commoditized-businesses]] [[avoid-easy-lending-bubbles]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,8 +3,9 @@ note_type: dossier
 ticker: HAVELLS
 company: "Havells India Ltd"
 sector: "Consumer electricals / electrical goods (cables & wires, switchgear, lighting, fans, appliances, Lloyd ACs)"
-status: studied
+verdict: WATCH
 conviction_level: 2
+status: studied
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,29 +15,16 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 600.0
 current_price: 1177.4
 margin_of_safety_pct: -69.4
-verdict: WATCH
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[invest-in-strong-brands-with-moats]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[seek-businesses-with-sticky-products-and-wide-moats]]"
-  - "[[brand-moat-is-emotional-real-estate]]"
+created: 2026-06-16
 kill_criteria:
   - "Permanent margin compression / share loss to lower-cost or faster channel rivals (Polycab, Crompton, Orient, new D2C brands) — the moat is brand + distribution, not a hard barrier."
   - "Lloyd never reaches durable profitability — a structurally loss-making, working-capital-hungry, seasonal AC business that keeps consuming the group's free cash flow and dragging blended ROCE."
   - "Capex intensity stays permanently high (C&W + Lloyd expansion) so reported PAT keeps converting to <0.5x free cash flow for years — i.e. owner-earnings stay well below GAAP profit."
   - "Buying anywhere near today's ~44x trailing P/E — the dominant risk here is not the business, it is the PRICE; a multiple de-rate to a fair ~22-26x alone erases years of returns."
-created: 2026-06-16
+cites_principles:
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Havells India Ltd (HAVELLS)
@@ -50,7 +38,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Havells is one of India's strongest, most diversified electrical-goods franchises — cables & wires, switchgear, lighting, fans, kitchen/water appliances and Lloyd ACs — with a genuine brand-plus-distribution moat, a clean net-cash balance sheet, an owner-minded promoter (~59% holding, Qrg/Goel family) and high returns on capital (ROCE ~22-23%). But it is a *modest-margin (~10% EBIT), cyclical, capex-hungry* manufacturer whose free cash flow converts poorly (4-year cumulative FCF/PAT ~0.36), and it currently trades at ~44x trailing earnings for ~10-16% growth. The business clears the quality bar; the **price fails the margin-of-safety bar by a wide margin**, so the disciplined answer is WATCH, not buy.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** A trusted, safe brand with deep distribution earns lasting customer loyalty [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Paying a high price risks years of poor returns if valuation normalizes [[seek-moats-and-owner-minded-management]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,44 +3,34 @@ note_type: dossier
 ticker: TIMETECHNO
 company: "Time Technoplast Ltd"
 sector: "Industrial polymer packaging & composite cylinders (capital goods / industrial products)"
-status: owned
 model: capital-goods
+verdict: WATCH
 conviction_level: 3
+status: owned
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 195.0
 iv_low: 155
 iv_base: 195
 iv_high: 240
+intrinsic_value_estimate: 195.0
+buy_below: 146
+sell_target: 240
 current_price: 180.0
 margin_of_safety_pct: 7.7
 required_mos_pct: 25
-buy_below: 146
-sell_target: 240
-verdict: WATCH
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[invest-only-when-value-is-obvious]]"
-  - "[[evaluate-decisions-by-opportunity-cost-in-time]]"
+created: 2026-06-19
 kill_criteria:
   - "Market-share loss in domestic industrial packaging (IBCs/drums) to lower-cost regional competitors — the ~55% share is the moat; if it erodes below ~45% structurally, the thesis breaks."
   - "Composite-cylinder growth (CNG/LPG/hydrogen) stalls for 2+ years while capex continues — the value-added mix shift from 27% toward 35% is the growth engine; failure turns the capex into a capital sink."
   - "Working-capital days stay elevated (127+ days) and FCF remains negative through FY28 — growth consuming cash without payback inverts the owner-earnings read."
   - "Promoter holding falls below 40% via sustained secondary selling without a credible explanation — skin-in-the-game is already down ~4-5pp post-QIP."
-created: 2026-06-19
+cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[reevaluate-holdings-as-facts-change]]"
 ---
 
 # Time Technoplast Ltd (TIMETECHNO)
@@ -54,7 +44,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-Time Technoplast is India's dominant industrial-packaging player (~55% domestic share) and the world's #2 composite-cylinder manufacturer — a capital-goods business with a real (if contestable) scale-and-specialisation moat in IBCs and Type-IV CNG/LPG cylinders — now trading at a **Reasonable** multiple (P/E ~19 on record FY26 earnings) after a −17% drawdown, giving a modest but genuine margin of safety for a quality industrial at a fair price; not a wide-moat compounder, but one of the cleaner held names on valuation.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Strong domestic market share and growing composites drive durable earnings power [[competitive-advantages-increase-value-over-time]]
+**Worst:** Losing core packaging share or stalled composites growth breaks the investment case [[competitive-advantages-increase-value-over-time]] [[reevaluate-holdings-as-facts-change]]
+
 
 ## What the business actually does (in plain terms)
 

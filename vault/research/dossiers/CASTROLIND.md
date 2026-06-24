@@ -27,19 +27,10 @@ current_price: 185.5
 margin_of_safety_pct: -14.8
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
 ---
 
 # Castrol India Ltd (CASTROLIND)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Castrol India is a wonderful, asset-light, high-ROCE consumer franchise — brand + distribution moat in automotive lubricants — but it is a WATCH, not a FOREVER: the structural EV threat to the automot
+**Verdict:** WATCH (TOO_HARD, conviction 3/5)
+**Best:** Castrol's wide distribution and strong brand give it a moat in a tough commodity market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** EV adoption and longer oil-change intervals threaten long-term automotive lube demand [[technology-can-destroy-commodity-businesses]]
 
 
 ## What the business actually does (in plain terms)

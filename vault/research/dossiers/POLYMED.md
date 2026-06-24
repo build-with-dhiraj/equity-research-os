@@ -3,8 +3,9 @@ note_type: dossier
 ticker: POLYMED
 company: "Poly Medicure Ltd"
 sector: "Medical devices — consumable/disposable (infusion therapy, IV access, critical care)"
-status: reviewed
+verdict: WATCH
 conviction_level: 2
+status: reviewed
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
@@ -14,31 +15,17 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 1066
 current_price: 1516.0
 margin_of_safety_pct: -42.2
-verdict: WATCH
-cites_principles:
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[seek-enduring-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-quality-businesses-at-sensible-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
+created: 2026-06-16
+- "Owner-earnings never inflect positive: "capex stays > operating cash flow for years, so reported profit never converts to free cash an owner could take out — the FCF deficit becomes structural, not a one-cycle expansion phase."
 kill_criteria:
   - "Owner-earnings never inflect positive: capex stays > operating cash flow for years, so reported profit never converts to free cash an owner could take out — the FCF deficit becomes structural, not a one-cycle expansion phase."
   - "ROCE keeps sliding through the cost of capital (21.6%→15.8%→12.9% trend continues below ~12%), confirming the capacity build and M&A are destroying, not creating, return on capital."
   - "Acquisition integration (PendraCare, Citieffe, Medyneo/Medistream) drags margins and returns instead of lifting them — empire-building, not on-moat capital allocation; goodwill impairment risk."
   - "Margin/PAT decline (FY26 PAT −5.3%, Q4 PAT −28% YoY) proves to be structural pricing-power loss in commoditising IV-access lines, not a transient cost/mix headwind."
-created: 2026-06-16
+cites_principles:
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Poly Medicure Ltd (POLYMED)
@@ -52,7 +39,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Poly Medicure is India's largest exporter of consumable medical devices — a top-3 global maker of IV cannulas with patented safety-needle technology and a 300+ patent portfolio — riding a genuine structural tailwind (global infusion/IV-access demand, China+1 sourcing, a move up the value chain into critical care and cardiology). It is an understandable, founder-run manufacturing business with a real export niche. **But the FOREVER case fails on the two things that matter most to a buy-for-life owner: the business currently consumes more cash than it produces (free cash flow has been negative every year for four years as capex and acquisitions outrun operating cash), returns on capital are sliding toward the cost of capital (ROCE 21.6%→15.8%→12.9%), and the stock still trades at ~48× earnings — so even on optimistic assumptions there is negative, not positive, margin of safety.**
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Scale and regulatory approvals help defend share in high-volume hospital consumables exports [[advantages-of-scale-and-moats]]
+**Worst:** Owner earnings remain negative while returns and margins visibly erode despite growth [[moats-are-constantly-under-threat]] [[actively-seek-disconfirming-evidence]]
+
 
 ## What the business actually does (in plain terms)
 

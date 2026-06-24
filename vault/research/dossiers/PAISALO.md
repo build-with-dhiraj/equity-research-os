@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: PAISALO
 company: "Paisalo Digital Ltd"
-sector: Financial Services
+sector: "Financial Services"
 brain_model: bank
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -42.0
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[industry-context-matters]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Paisalo Digital Ltd (PAISALO)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Paisalo Digital Ltd — held position under v2 review: WATCH at conv 2/5; live ~₹58, base IV ~₹41, MoS -42.0% vs required 40%. Returns ~3.4% on capital.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Operates in financial services where discipline in lending can drive strong returns [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** Shares trade far above conservative value with no margin of safety [[align-incentives-with-downside-risk]]
+
 
 ## What the business actually does (in plain terms)
 

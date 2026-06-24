@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: PRESTIGE
 company: "Prestige Estates Projects Ltd"
-sector: Real Estate
+sector: "Real Estate"
 brain_model: general
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -81.9
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[invest-in-what-you-understand]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[circle-of-competence]]"
-  - "[[avoid-investments-you-cannot-understand]]"
-  - "[[know-the-edge-of-your-competency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Prestige Estates Projects Ltd (PRESTIGE)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Prestige Estates Projects Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹1486, base IV ~₹817, MoS -81.9% vs required 55%. Returns ~8.3% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Operates in a sector where strong local presence can create lasting advantages [[seek-enduring-moats]]
+**Worst:** Shares trade far above intrinsic value with a large negative margin of safety [[actively-seek-disconfirming-evidence]]
+
 
 ## What the business actually does (in plain terms)
 

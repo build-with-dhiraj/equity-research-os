@@ -3,44 +3,35 @@ note_type: dossier
 ticker: TATACOMM
 company: "Tata Communications Ltd"
 sector: "Global digital connectivity — subsea fibre, enterprise data, cloud/security"
-status: watch
+brain_model: utility-psu
+verdict: WATCH
 conviction_level: 2
+status: watch
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1282
 iv_low: 1026
 iv_base: 1282
 iv_high: 1540
+intrinsic_value_estimate: 1282
+buy_below: 769
+sell_target: 1540
 current_price: 1947.4
 margin_of_safety_pct: -34.2
 required_mos_pct: 40
-buy_below: 769
-sell_target: 1540
-verdict: WATCH
-brain_model: utility-psu
-cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
+created: 2026-06-19
 kill_criteria:
   - "Net debt/EBITDA reverses above 2.5× for two quarters — deleveraging thesis breaks; hard-asset leverage becomes the story ([[margin-of-safety-essential-in-utility-and-investment-decisions]])."
   - "Data EBITDA margin fails to reach the 23–25% FY28 target while capex stays at 9–10% of sales — growth capex without margin lift is value destruction."
   - "FY25-style one-time gains mask another year of declining continuing PAT — earnings comparability remains broken for three consecutive years."
   - "Major subsea cable outage or geopolitical closure of West Asia routes without adequate insurance/pricing power — infrastructure moat stress test failed."
   - "Tata Sons strategic actions (divestment, delisting prep, asset carve-out) disadvantage minority holders — alignment break under promoter control."
-created: 2026-06-19
+cites_principles:
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # Tata Communications Ltd (TATACOMM)
@@ -56,7 +47,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-Tata Communications owns irreplaceable global subsea fibre (**500,000+ km** network) and serves **~300 Fortune 500** enterprises — a **partial infrastructure moat** under Tata Sons — but FY26 headline PAT collapsed **46%** on prior asset-sale gains, continuing earnings grew only **~8%**, leverage remains material (**net debt Rs 9,601cr**), and at **~Rs 1,947** the market pays **~45× continuing earnings** with **no margin of safety**; wonderful hard assets, demanding price — WATCH until **Rs 769–1,050** zone or EBITDA margin inflects toward the 23–25% FY28 target.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Owns critical global data cables customers rely on for secure, reliable connectivity [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** High leverage and opaque earnings threaten margin of safety if growth stalls [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+
 
 ## What the business actually does (in plain terms)
 

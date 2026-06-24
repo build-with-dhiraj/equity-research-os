@@ -3,44 +3,35 @@ note_type: dossier
 ticker: NMDC
 company: "NMDC Ltd"
 sector: "Iron-ore mining (commodity-cyclical, PSU)"
-status: owned
+verdict: WATCH
 conviction_level: 3
+status: owned
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: partial
-intrinsic_value_estimate: 86.0
 iv_low: 72
 iv_base: 86
 iv_high: 105
+intrinsic_value_estimate: 86.0
+buy_below: 65
+sell_target: 105
 current_price: 89.0
 margin_of_safety_pct: -3.5
 required_mos_pct: 25
-buy_below: 65
-sell_target: 105
-verdict: WATCH
-cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[seek-value-in-low-pe-high-dividend-stocks]]"
-  - "[[low-price-to-book-indicates-margin-of-safety]]"
-  - "[[demand-a-margin-of-safety]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
+created: 2026-06-19
 kill_criteria:
   - "Iron-ore price cycle rolls over structurally — don't mistake FY26 peak-flavoured ROCE 28% for sustainable; through-cycle ROCE ~15–18% is the honest base."
   - "Export-duty or policy intervention compresses realisations below cost-plus — PSU pricing is a political variable, not purely economic."
   - "Steel/pellet capex (CWIP Rs 6,749cr) destroys ROIC — capital misallocation at the cycle top erodes the low-cost-miner advantage."
   - "Domestic iron-ore supply expands aggressively (private miners, captive blocks) — NMDC's volume share erodes even if it stays lowest-cost."
   - "Dividend cut below 3% yield while earnings remain elevated — signals government is harvesting surplus regardless of minority holders."
-created: 2026-06-19
+cites_principles:
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
 ---
 
 # NMDC Ltd (NMDC)
@@ -54,7 +45,10 @@ created: 2026-06-19
 
 ## One-line thesis
 
-NMDC is India's dominant low-cost PSU iron-ore miner trading at headline P/E ~11 and 3.7% yield — a rare cheap name in an expensive book — but the cheap multiple partly reflects **mid-cycle (not trough) commodity earnings**, so the honest hold is as a cyclical value position sized small, not a forever compounder; add only after a cycle reset, never on peak-margin extrapolation.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Cash-generative quasi-monopoly with low debt and essential industry role [[seek-businesses-with-durable-competitive-advantages]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Government policy or export duty can sharply cut profits and minority returns [[beware-of-unsustainable-government-dependency]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -3,8 +3,9 @@ note_type: dossier
 ticker: ASTERDM
 company: "Aster DM Healthcare Ltd"
 sector: "Hospitals (multi-specialty hospital chain, India — post-GCC-divestiture)"
-status: study
+verdict: WATCH
 conviction_level: 3
+status: study
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,24 +15,9 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 667
 current_price: 780.05
 margin_of_safety_pct: -17.0
-verdict: WATCH
 cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[industry-context-matters]]"
   - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[owner-earnings-focus]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[quality-over-price-in-investing]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[measure-investments-against-alternatives]]"
   - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[patience-with-wonderful-businesses-pays]]"
-  - "[[focus-on-few-wonderful-businesses]]"
 ---
 
 # Aster DM Healthcare (ASTERDM) — Dossier
@@ -40,9 +26,10 @@ cites_principles:
 
 ## One-line thesis
 
-A good, understandable, improving India hospital chain (net cash, ~22% ROCE, clean post-GCC-divestiture simplification) — but a narrow, regional, capital-hungry moat with thin free owner-earnings during the build-out and control passing to a PE fund, priced at negative margin of safety with an expected IRR at/below the Nifty. **Verdict: WATCH** (conviction 3/5); IV range ₹551 / **₹667** / ₹821; buy-below ~₹500 (25% MoS).
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Merger integration could unlock durable free cash flow and higher returns [[seek-enduring-moats]]
+**Worst:** Government price caps or failed merger could erode margins and returns [[moats-are-hard-to-maintain]]
 
-> Net-new name supplied directly by the Chairman — NOT sourced from the Substack writer corpus (`extracted/*` has zero Aster mentions). No "Author's voice" / "Comment-thread" sections; bull thesis assembled from company filings + sell-side + web. Flagged as data_quality MEDIUM for that reason.
 
 ## 1. What the business is (circle of competence)
 Aster DM Healthcare is now a **pure India multi-specialty hospital chain**. In April 2024 it completed a structural split: the Moopen family sold/retained the Gulf (GCC) clinics-and-pharmacy business (~US$1bn deal) and Aster DM Healthcare Ltd kept only the India hospitals. So the listed entity today is a **domestic acute-care hospital operator**, not the old Gulf-pharmacy-plus-hospital conglomerate. This matters enormously: most stale data (incl. yfinance's FY25 ₹5,377 cr "net income," which is the divestiture gain, vs an operating EBIT of only ₹578 cr) describes the *pre-split* group and is misleading.

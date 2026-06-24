@@ -3,8 +3,9 @@ note_type: dossier
 ticker: BHARTIARTL
 company: "Bharti Airtel Ltd"
 sector: "Telecom services / digital infrastructure (mobile, broadband, enterprise, Africa)"
-status: studied
+verdict: WATCH
 conviction_level: 3
+status: studied
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
@@ -18,36 +19,15 @@ current_price: 1853.0
 margin_of_safety_pct: 5.0
 required_mos_pct: 25
 clears_bar: false
-verdict: WATCH
-cites_principles:
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[buy-at-a-significant-discount]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[patience-with-wonderful-businesses-pays]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
+created: 2026-06-16
 kill_criteria:
   - "A return to destructive multi-player price wars in Indian mobile — the moat is the 2.5-player consolidated structure; if a deep-pocketed disruptor (or Jio's free-tier playbook) reignites ARPU competition, the pricing-power thesis breaks."
   - "AGR / regulatory shock — a fresh adverse Supreme Court / DoT levy (the 2019 AGR ruling cost the industry tens of thousands of crores) that re-levers a balance sheet still carrying ~₹1.95 lakh cr of debt."
   - "Capital-intensity ratchet — 6G / fibre / spectrum capex that resets ROCE structurally below the ~12-15% range without a matching ARPU offset, turning owner-earnings growth back into a treadmill."
   - "Africa (Airtel Africa) FX or sovereign shock — Nigeria/naira-style devaluations that wipe reported earnings and impair the segment that is supposed to be the second growth leg."
-created: 2026-06-16
+cites_principles:
+  - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # Bharti Airtel Ltd (BHARTIARTL)
@@ -61,7 +41,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Bharti Airtel is the highest-quality survivor of India's brutal telecom consolidation — a now-rational 2.5-player market with structural ARPU tailwinds, a deleveraging balance sheet, strong free cash flow, and an owner-operator (Sunil Mittal) with a clean capital-allocation record — but at ₹1,853 the price already embeds most of that good news, leaving no margin of safety, so it is a WATCH, not a buy.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Airtel benefits from a stable, consolidated market with recurring revenue and high customer stickiness [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** The stock is priced above a reasonable estimate of intrinsic value, leaving no margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+
 
 ## What the business actually does (in plain terms)
 

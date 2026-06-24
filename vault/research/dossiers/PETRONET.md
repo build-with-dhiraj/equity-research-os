@@ -28,20 +28,13 @@ margin_of_safety_pct: -42.7
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[beware-institutional-monopolies]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[seek-predictable-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # Petronet LNG Ltd (PETRONET)
@@ -53,7 +46,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Petronet LNG Ltd — held position under v2 review: AVOID at conv 2/5; live ~₹290, base IV ~₹203, MoS -42.7% vs required 40%. Returns ~18.6% on capital.
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Operates in essential energy infrastructure with stable, predictable demand [[seek-predictable-businesses]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Stock trades well above intrinsic value, leaving no margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+
 
 ## What the business actually does (in plain terms)
 

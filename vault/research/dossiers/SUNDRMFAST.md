@@ -3,8 +3,9 @@ note_type: dossier
 ticker: SUNDRMFAST
 company: "Sundram Fasteners Ltd"
 sector: "Auto components — precision fasteners, forgings, powder-metal & assemblies (TVS group)"
-status: study
+verdict: WATCH
 conviction_level: 3
+status: study
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,30 +15,19 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 588.0
 current_price: 856.2
 margin_of_safety_pct: -45.6
-verdict: WATCH
 cites_principles:
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[capital-allocation-matters]]"
-  - "[[quality-over-cheapness]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-  - "[[systematic-filtering-and-inversion]]"
 ---
 
 # Sundram Fasteners Ltd (SUNDRMFAST) — v2 dossier
 
 ## One-line thesis
 
-A quality, well-run, understandable TVS-group industrial — but a narrower-moat, single-digit-growth, capital-intensive auto-ancillary (ROCE ~17%, lumpy FCF) priced at ~30x with negative margin of safety and below-index forward IRR; not FOREVER (loseable moat, good-not-great economics), not AVOID (genuinely good business). **Verdict: WATCH** (conviction 3/5); IV range ₹504 / **₹588** / ₹672; buy-below ₹441 (25% MoS).
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Operates in an essential industry where reasonable returns are sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Thin dossier makes it hard to judge management quality or competitive edge [[superior-management-matters-more-in-complex-businesses]]
+
 
 ## 1. Business / understanding gate (PASS — in circle)
 Sundram Fasteners is a TVS-group auto-components manufacturer: high-tensile fasteners,

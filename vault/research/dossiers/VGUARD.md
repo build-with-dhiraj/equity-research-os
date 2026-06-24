@@ -30,20 +30,11 @@ current_price: 313.3
 margin_of_safety_pct: -7.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 330
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
 ---
 
 # V-Guard Industries Ltd (VGUARD)
@@ -59,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-V-Guard is India's most recognisable mid-market consumer electricals brand — a Kerala-founded franchise that owns 40-45% of the stabiliser market, a strong wiring/cables position, and is executing a c
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Dominant stabiliser market share and expanding brand beyond South India [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Stabiliser moat could erode if Chinese brands trigger a price war [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
 
 
 ## What the business actually does (in plain terms)

@@ -28,20 +28,12 @@ margin_of_safety_pct: -41.4
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Suzlon Energy Ltd (SUZLON)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Suzlon Energy Ltd — held position under v2 review: WATCH at conv 3/5; live ~₹59, base IV ~₹42, MoS -41.4% vs required 25%. Returns ~28.5% on capital.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Operates in an essential, capital-intensive industry with sustainable return potential [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Stock trades well above intrinsic value with no margin of safety [[margin-of-safety]]
+
 
 ## What the business actually does (in plain terms)
 

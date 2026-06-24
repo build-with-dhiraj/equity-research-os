@@ -27,19 +27,10 @@ current_price: 659.7
 margin_of_safety_pct: -119.9
 required_mos_pct: 55
 clears_bar: false
-kill_criteria: 
 created: 2026-06-19
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-durable-moats-and-quality-management]]"
 ---
 
 # Sterlite Technologies Ltd (STLTECH)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-STLTECH is an optical-fibre and OFC manufacturer riding an AI-datacentre narrative that has detached price from economics — P/E ~594, ROCE ~8%, FY25 was a loss, and OFC remains structurally commoditis
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Locked $1.11B hyperscaler contract supports stable long-term demand [[competitive-advantages-increase-value-over-time]]
+**Worst:** OFC commoditisation and weak ROCE show no durable moat or franchise [[seek-durable-moats-and-quality-management]]
 
 
 ## What the business actually does (in plain terms)

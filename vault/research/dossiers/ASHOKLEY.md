@@ -28,20 +28,11 @@ margin_of_safety_pct: -43.5
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Ashok Leyland Ltd (ASHOKLEY)
@@ -53,7 +44,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Ashok Leyland Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹156, base IV ~₹109, MoS -43.5% vs required 55%. Returns ~7.9% on capital.
+**Verdict:** SELL (AVOID, conviction 1/5)
+**Best:** Operates in an essential industrial sector where reasonable returns can be sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Margin of safety is deeply negative versus required threshold, signaling overpricing risk [[reasonable-returns-are-acceptable-in-essential-industries]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -28,19 +28,11 @@ current_price: 451.45
 margin_of_safety_pct: -16.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
 ---
 
 # Coal India Ltd (COALINDIA)
@@ -55,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Coal India is the world's largest coal miner, supplying >80% of India's commercial coal and holding a de-facto volume monopoly in an economy that still depends on coal for ~75% of electricity — but th
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Coal India is the essential supplier for most of India's power sector demand [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Government price controls and rising renewables threaten long-term earnings power [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
 
 
 ## What the business actually does (in plain terms)
