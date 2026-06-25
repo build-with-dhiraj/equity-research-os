@@ -261,6 +261,37 @@ else
 fi
 
 # ---------------------------------------------------------------------------
+# (3c) GUARDED WHOLE-SET RE-RANK — invoke 82_rerank_guard ONCE per cycle. This is the ONLY
+#      place the loop drives the Stage-6 re-rank of the LOCKED dashboard, and it is the right
+#      altitude: a whole-set re-rank runs once per cycle (NOT once per IV event — calling it
+#      inside 71's per-ticker loop would re-rank N times). 82 self-gates on RERANK_AUTO (default
+#      OFF → dry-run + assertions then STOP; =1 + clean → publish; =1 + abort → no write); we
+#      check the SAME gate here too (belt-and-braces) so an OFF loop never even invokes 82, keeping
+#      the cron a true no-op + 0 cost when OFF.
+#
+#      ALL of these must hold to invoke 82 (else skip + log):
+#        RERANK_AUTO=1               — the supervised toggle (DEFAULT OFF; never set in the plist).
+#        APPLIED_L1_THIS_RUN >= 1    — an IV/L1 re-grade actually changed a dossier this cycle
+#                                      (no point re-ranking on a no-op cycle; same signal 3b/6b use).
+#        SKIP_PUBLISH != 1           — brain healthy post-reindex (a degraded brain must NEVER
+#                                      trigger a publish/re-rank).
+#
+#      DEGRADE-SAFE: 82 returns non-zero on ABORT (e.g. a carried-cell mismatch vs the dossier
+#      oracle). The cycle LOGS the exit code and CONTINUES — it never crashes, never aborts the
+#      script (set -uo pipefail, NOT -e), never leaves a half-written sheet (82 does its own
+#      3-tab backup + dry-run-diff + pre/post carried-cell oracle + programmatic auto-revert).
+#      The rollup (stages 5/6) still runs regardless of 82's exit.
+# ---------------------------------------------------------------------------
+if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
+  log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy — invoking 82_rerank_guard --tag headwindow"
+  RERANK_AUTO="${RERANK_AUTO}" "${PY}" "${SCRIPTS}/82_rerank_guard.py" --tag headwindow >> "${LOG}" 2>&1
+  RERANK=$?
+  log "[stage 3c] 82 rerank-guard exit=${RERANK} (0=published/dry-run-ok, non-zero=aborted-or-reverted; cycle continues degrade-safe)"
+else
+  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+fi
+
+# ---------------------------------------------------------------------------
 # (4) PUBLISH — Refresh Log tab. dry-run unless PUBLISH_SHEET is set (gid-guarded).
 #     SKIPPED if stage 3b found a degraded brain (Recall < 0.95) after an L1 apply.
 # ---------------------------------------------------------------------------
