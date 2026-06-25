@@ -3,7 +3,7 @@
 // then writes the NEW order from the order file. Each output rank is either:
 //   - an EXISTING shifted row: source row carried BYTE-FOR-BYTE (col B hyperlink/plain,
 //     col D/E/F/H/M/O values+formats), with row-relative formulas (I/J/K/L) regenerated for
-//     the new row number and col A rank + col P view-link re-stamped.
+//     the new row number and col A rank + col O view-link re-stamped (P carried for sync to re-key).
 //   - a NEW row (is_new): built fresh from the newStocks file, with a COLORED col-B
 //     hyperlink (=HYPERLINK(url,ticker), author_rgb, underline, 9pt) and numeric E/G/H.
 // Only rows at/below the first insertion point are rewritten (rows above are untouched).
@@ -149,7 +149,7 @@ for (const o of order) {
     const verdict = (src[3] && src[3].userEnteredValue && src[3].userEnteredValue.stringValue) || "";
     rowValues = regenFormulas(src, sheetRow, verdict);
     rowValues[0] = { userEnteredFormat: (src[0] || {}).userEnteredFormat, userEnteredValue: { numberValue: o.rank } };
-    rowValues[15] = { userEnteredFormat: (src[15] || {}).userEnteredFormat, userEnteredValue: { formulaValue: `=HYPERLINK("#gid=508986127&range=A${o.rank + 1}","view")` } };
+    rowValues[14] = { userEnteredFormat: (src[14] || {}).userEnteredFormat, userEnteredValue: { formulaValue: `=HYPERLINK("#gid=508986127&range=A${o.rank + 1}","view")` } };
     label = `${o.ticker}: oldRank ${oldRank} -> ${o.rank}`;
   }
   requests.push({
