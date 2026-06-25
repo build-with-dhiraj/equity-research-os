@@ -21,6 +21,7 @@ from dossier_fm import (
     required_mos,
 )
 from extract_dashboard_why import extract_why_from_dossier
+from build_sweep_universe import build_dossier_authority
 
 DOSSIER_DIR = ROOT / "vault/research/dossiers"
 OUT = ROOT / "extracted/portfolio"
@@ -46,11 +47,18 @@ def load_dossier_grades(skip_missing_verdict: bool = False, universe: list[str] 
     grades = {}
     missing_verdict = []
     all_d = load_all_dossiers()
+    # alias→canonical map (e.g. live "ZOMATO" → dossier "ETERNAL"), same authority
+    # build_sweep_universe uses, so the live col-B label resolves to its dossier.
+    by_alias = build_dossier_authority(DOSSIER_DIR)["by_alias"]
     tickers = universe if universe is not None else list(all_d.keys())
     for ticker in tickers:
-        if ticker not in all_d:
+        # Resolve a live label not filed directly as a dossier (ZOMATO→ETERNAL) to its
+        # canonical dossier for the GRADE DATA, but keep the row keyed/labelled under the
+        # live universe ticker so the re-rank carries the EXISTING live row by ticker.
+        dossier_key = ticker if ticker in all_d else by_alias.get(ticker)
+        if dossier_key not in all_d:
             continue
-        fp, fm, text = all_d[ticker]
+        fp, fm, text = all_d[dossier_key]
         verdict = get_verdict(fm)
         if not verdict:
             missing_verdict.append(ticker)

@@ -79,6 +79,22 @@ TABS = {
     "deep": ("Buffett-Munger Deep Ranking", 508986127),
 }
 
+# Full-grid backup/restore range per tab — must COVER the whole data block each
+# multi_insert_*.js writes, so a restore can put every captured row back verbatim.
+#   dashboard: multi_insert_dashboard.js writes A4:P (HEADER_ROWS=4 → data row 4 = rowIndex 3),
+#              16 cols A..P, via updateCells (value+format).
+#   conviction: multi_insert_conv.js writes A2:U (data row 2 = rowIndex 1), 21 cols A..U.
+#   deep: multi_insert_deep.js writes A2:W (data row 2 = rowIndex 1), 23 cols A..W.
+# The read window is generously sized (covers the largest plausible data block); empty
+# trailing rows are simply skipped on capture (rows with a blank col A are not backed up
+# and never restored), so the upper bound only needs to be >= the real data block.
+FULL_GRID_RANGES = {
+    # key: (last_col_letter, first_data_row_1based, last_row_1based)
+    "dashboard": ("P", 4, 400),
+    "conviction": ("U", 2, 400),
+    "deep": ("W", 2, 400),
+}
+
 VERDICT_ORDER = {"FOREVER": 0, "COMPOUND": 1, "WATCH": 2, "AVOID": 3, "TOO_HARD": 4}
 
 
@@ -101,11 +117,32 @@ def build_expected_from_dossiers(tickers, dossiers) -> dict:
 
     `dossiers` is the load_all_dossiers() mapping {ticker:(path,fm,text)}. This is the
     oracle the proposed rows must MATCH per ticker. We read straight from frontmatter (no
-    decision code imported)."""
+    decision code imported).
+
+    Alias resolution: a live dashboard row may be labelled by an alias (e.g. col-B "ZOMATO")
+    whose dossier is filed under its canonical ticker ("ETERNAL", frontmatter aliases:[ZOMATO]).
+    We resolve such a row via the SAME alias authority the publish BUILDER uses
+    (build_sweep_universe.build_dossier_authority → by_alias, live-label→canonical), so the
+    guard's independent oracle and the builder agree on the ticker set (maker≠checker). The
+    grade VALUES come from the canonical dossier, but the oracle stays keyed under the LIVE
+    label so expected["ZOMATO"] matches the proposed/live ZOMATO row. Degrade-safe: if the
+    alias authority can't load, we fall back to no-alias resolution (never crash the guard)."""
     from dossier_fm import get_verdict, get_conviction, get_iv_triple
+    by_alias: dict = {}
+    try:  # same alias authority as build_consolidation_publish.py — one convention, not two.
+        from build_sweep_universe import build_dossier_authority
+        by_alias = build_dossier_authority().get("by_alias", {}) or {}
+    except Exception as exc:  # noqa: BLE001 — alias-map failure must NOT crash the guard.
+        print(f"[82][warn] alias authority unavailable ({exc}); "
+              f"oracle will not resolve aliases.", file=sys.stderr)
     out: dict = {}
     for t in tickers:
         rec = dossiers.get(t)
+        if rec is None:
+            # live label may be an alias (ZOMATO) -> canonical dossier (ETERNAL)
+            canon = by_alias.get(str(t).upper())
+            if canon:
+                rec = dossiers.get(canon)
         if not rec:
             continue
         _fp, fm, text = rec
@@ -196,6 +233,45 @@ def assert_rerank_safe(current_rows: list[dict], proposed_rows: list[dict],
     note = ("only row order + col-A rank change; every row matches its dossier oracle"
             if ok else f"{len(anomalies)} anomaly/anomalies — ABORT")
     return RerankCheck(ok=ok, anomalies=anomalies, rank_changes=rank_changes, note=note)
+
+
+def assert_after_matches_oracle(after_rows: list[dict], expected: dict) -> RerankCheck:
+    """POST-WRITE-ONLY check: assert the LIVE grid (after the write) matches the dossier oracle
+    per ticker, comparing the AFTER grid DIRECTLY against `expected` (NOT against the proposed
+    rows). This closes the blind spot in assert_rerank_safe, whose section (2) only checks
+    `proposed` vs the oracle and whose section (3) deliberately excludes verdict/conv/iv_base
+    from the after-vs-proposed diff. A live write that CORRUPTS a verdict/conv on the grid would
+    therefore slip past assert_rerank_safe; this check catches it so run_guard can auto-revert.
+
+    PURE (no I/O). Reuses _norm. Returns RerankCheck(ok, anomalies) — anomalies is empty on a
+    clean grid (so a clean reorder NEVER trips this).
+
+    SCOPE — verdict + conv ONLY (NOT iv_base): the thin live grid read by _read_live_grid maps
+    verdict<-col D (row[3]) and conv<-col M (row[12]) FAITHFULLY, but its `iv_base` field is
+    actually col E = BUY_BELOW (row[4]), NOT the dossier intrinsic value. There is no raw
+    iv_base column on the dashboard, so iv_base cannot be re-verified from the after-grid; it is
+    verified PRE-write against the order file via assert_rerank_safe (proposed-vs-oracle).
+    Asserting iv_base here would compare BUY_BELOW against the IV and abort on every write, so
+    we intentionally do NOT — keeping this check true and false-positive-free."""
+    anomalies: list[str] = []
+    after = {str(r["ticker"]).upper(): r for r in after_rows}
+    for t in sorted(after):
+        exp = expected.get(t)
+        if exp is None:
+            # No oracle for a live row: assert_rerank_safe already reports set/oracle gaps
+            # pre-write; here we stay silent to avoid duplicate post-write noise.
+            continue
+        for field_name in ("verdict", "conv"):
+            av = _norm(after.get(t, {}).get(field_name), field_name)
+            ev = _norm(exp.get(field_name), field_name)
+            if av != ev:
+                anomalies.append(
+                    f"{t}: live {field_name}={av!r} != dossier oracle {field_name}={ev!r} "
+                    f"(the write corrupted the grade on the grid)")
+    ok = not anomalies
+    note = ("post-write grid matches the dossier oracle (verdict+conv)"
+            if ok else f"{len(anomalies)} post-write grade anomaly/anomalies — ABORT+REVERT")
+    return RerankCheck(ok=ok, anomalies=anomalies, note=note)
 
 
 def _norm(v, field_name: str):
@@ -296,6 +372,98 @@ def _backup_tabs(backup_dir: Path, runner=subprocess.run) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# FULL-GRID backup (ALL columns + userEnteredValue + userEnteredFormat) — the
+# RESTORABLE backup. The thin _backup_tabs dump above is an 8-col projection used
+# only by the checksum oracle; restoring from it would destroy every other column
+# and all formatting. _auto_revert restores from THESE full-grid dumps instead.
+# ---------------------------------------------------------------------------
+def _read_full_grid(tab_title: str, last_col: str, first_row: int, last_row: int,
+                    runner=subprocess.run) -> list[dict]:
+    """Read a tab's FULL grid (every column, userEnteredValue + userEnteredFormat) via a
+    node helper, modeled on multi_insert_dashboard.js lines 48-66. Returns
+    [{rowIndex, values:[cell,...]}] where rowIndex is the ABSOLUTE 0-based sheet row and each
+    `cell` is the raw {userEnteredValue?, userEnteredFormat?} object (carried verbatim).
+    Rows whose col A is blank/None are SKIPPED (trailing/empty rows are not backed up and
+    never restored). Live-mode only; returns [] on any failure (caller treats as 'no
+    restorable backup' and STOPS — we never write without a complete restorable backup)."""
+    node = r"""
+import { google } from "googleapis";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+const ROOT="%ROOT%";
+const SS="%SS%";
+const TAB="%TAB%";
+const RANGE="%RANGE%";
+const FIRST=%FIRST%;
+const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
+const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
+auth.setCredentials({refresh_token:c.refresh_token});
+const sheets=google.sheets({version:"v4",auth});
+const got=await sheets.spreadsheets.get({
+  spreadsheetId:SS,
+  ranges:[`'${TAB}'!${RANGE}`],
+  includeGridData:true,
+  fields:"sheets.data.rowData.values(userEnteredValue,userEnteredFormat)",
+});
+const rd=((((got.data.sheets||[])[0]||{}).data||[])[0]||{}).rowData||[];
+const out=[];
+rd.forEach((row,i)=>{
+  const vals=row.values||[];
+  const a=vals[0] && vals[0].userEnteredValue;
+  // skip blank/empty leading-col rows (no rank in col A => not a data row)
+  if(!a || (a.numberValue==null && (a.stringValue==null||a.stringValue==="") && a.formulaValue==null)) return;
+  out.push({rowIndex:(FIRST-1)+i, values:vals});
+});
+console.log(JSON.stringify(out));
+"""
+    rng = f"A{first_row}:{last_col}{last_row}"
+    node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
+                .replace("%TAB%", tab_title).replace("%RANGE%", rng)
+                .replace("%FIRST%", str(first_row)))
+    helper = BRIDGE / "_rerank_read_fullgrid.mjs"
+    try:
+        helper.write_text(node)
+        out = runner(["node", str(helper)], cwd=str(BRIDGE), capture_output=True,
+                     text=True, timeout=180)
+        if getattr(out, "returncode", 1) != 0:
+            print(f"[82][warn] full-grid read of '{tab_title}' failed rc={out.returncode}: "
+                  f"{(out.stderr or '')[-300:]}", file=sys.stderr)
+            return []
+        return json.loads(out.stdout)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[82][warn] full-grid read of '{tab_title}' raised: {exc}", file=sys.stderr)
+        return []
+    finally:
+        try:
+            helper.unlink()
+        except OSError:
+            pass
+
+
+def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
+    """Dump ALL 3 tabs' FULL grids (values+formats, every column) to
+    backup_dir/<key>_before_grid.json BEFORE any write. This is the RESTORABLE backup
+    _auto_revert reads. Returns {key: rows}. On ANY failure/empty for ANY tab returns {}
+    (caller STOPS — never write without a complete restorable backup of all 3 tabs)."""
+    backup_dir.mkdir(parents=True, exist_ok=True)
+    dumps = {}
+    for key, (title, gid) in TABS.items():
+        last_col, first_row, last_row = FULL_GRID_RANGES[key]
+        rows = _read_full_grid(title, last_col, first_row, last_row, runner=runner)
+        if not rows:
+            print(f"[82][warn] FULL-GRID backup of '{title}' came back empty — refusing to "
+                  f"proceed (cannot guarantee a faithful restore).", file=sys.stderr)
+            return {}
+        (backup_dir / f"{key}_before_grid.json").write_text(json.dumps(
+            {"tab": title, "gid": gid, "last_col": last_col,
+             "first_row": first_row, "rows": rows}, ensure_ascii=False))
+        dumps[key] = rows
+        print(f"[82] full-grid backup '{title}': {len(rows)} rows "
+              f"-> {key}_before_grid.json")
+    return dumps
+
+
+# ---------------------------------------------------------------------------
 # Orchestration
 # ---------------------------------------------------------------------------
 def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
@@ -326,9 +494,19 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     # ---- 1. backup (live only) ----
     if read_current is None:
         bdir = backup_dir or (BACKUP_ROOT / tag)
+        # 1a. thin 8-col projection (the checksum oracle path may rely on it) — keep as-is.
         backups = _backup_tabs(bdir, runner=runner)
         if not backups:
             result["stopped_reason"] = "backup-failed (could not dump all 3 tabs) — STOP"
+            print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+            return result
+        # 1b. FULL-GRID dump (all cols + values + formats) — the RESTORABLE backup that
+        #     _auto_revert reads. If ANY of the 3 full dumps fails/empty, STOP: we never
+        #     write the live sheet without a complete restorable backup of all 3 tabs.
+        full = _backup_tabs_full(bdir, runner=runner)
+        if not full:
+            result["stopped_reason"] = ("full-grid-backup-failed (could not dump all 3 tabs "
+                                        "WITH values+formats) — STOP (no restorable backup)")
             print(f"[82] {result['stopped_reason']}", file=sys.stderr)
             return result
         result["backup_dir"] = str(bdir)
@@ -374,6 +552,22 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
 
     # ---- 5. assert ----
     check = assert_rerank_safe(current, proposed, expected)
+    # PRE-WRITE carried-cell check (symmetric to the post-write one): the Stage-6 writer
+    # (multi_insert_dashboard.js) CARRIES the LIVE col-D verdict / col-M conv byte-for-byte —
+    # it does NOT rewrite them from the order file. So if the LIVE grid's verdict/conv already
+    # disagree with the dossier oracle (the key the order was SORTED by), a re-rank would place
+    # the row in the wrong band while carrying a stale grade → an inconsistent sheet.
+    # assert_rerank_safe can't see this (its §2 compares proposed-vs-oracle — both dossier-
+    # sourced, so they agree — and its §3 excludes verdict/conv). We therefore also assert the
+    # LIVE grid's verdict/conv DIRECTLY against the oracle and ABORT BEFORE any write on a
+    # mismatch (so a live run aborts cleanly up front instead of write-then-revert).
+    carried = assert_after_matches_oracle(current, expected)
+    if carried.anomalies:
+        check = RerankCheck(
+            ok=False,
+            anomalies=check.anomalies + ["PRE-WRITE/CARRIED: " + a for a in carried.anomalies],
+            rank_changes=check.rank_changes,
+            note=check.note)
     result["ok"] = check.ok
     result["anomalies"] = check.anomalies
     result["rank_changes"] = check.rank_changes
@@ -404,22 +598,33 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
         print(f"[82] {result['stopped_reason']}", file=sys.stderr)
         return result
 
-    # re-read + re-assert ticker-keyed consistency after the write.
+    # re-read + re-assert ticker-keyed consistency after the write. TWO independent post-write
+    # checks (either failing aborts + reverts):
+    #   (a) assert_rerank_safe(after, proposed, ...) — set integrity + non-grade column drift.
+    #   (b) assert_after_matches_oracle(after, expected) — the AFTER grid's verdict+conv match
+    #       the dossier oracle DIRECTLY (closes the verdict/conv post-write blind spot that
+    #       (a) cannot see, since (a) compares after-vs-proposed and excludes the grades).
     after = (_read_live_grid(TABS["dashboard"][0], runner=runner)
              if read_current is None else read_current())
-    after_check = assert_rerank_safe(after, proposed, expected) if after else \
-        RerankCheck(ok=False, anomalies=["post-write grid unreadable"])
-    if not after_check.ok:
-        result["anomalies"] += ["POST-WRITE: " + a for a in after_check.anomalies]
+    if not after:
+        after_anoms = ["post-write grid unreadable"]
+    else:
+        after_check = assert_rerank_safe(after, proposed, expected)
+        oracle_check = assert_after_matches_oracle(after, expected)
+        after_anoms = after_check.anomalies + oracle_check.anomalies
+    if after_anoms:
+        result["anomalies"] += ["POST-WRITE: " + a for a in after_anoms]
         result["stopped_reason"] = ("POST-WRITE anomaly — AUTO-REVERT required from backup "
                                     f"{result.get('backup_dir')}")
         print(f"[82] {result['stopped_reason']}", file=sys.stderr)
-        _auto_revert(result.get("backup_dir"), runner=runner)
+        restored = _auto_revert(result.get("backup_dir"), runner=runner)
         result["reverted"] = True
+        result["revert_ok"] = bool(restored)
         result["ok"] = False
         return result
 
-    print("[82] LIVE publish OK; post-write ticker-keyed consistency re-asserted PASS.")
+    print("[82] LIVE publish OK; post-write ticker-keyed consistency re-asserted PASS "
+          "(set integrity + verdict/conv vs oracle).")
     return result
 
 
@@ -442,13 +647,126 @@ def _live_publish(tag: str, runner=subprocess.run) -> None:
             raise RuntimeError(f"{cmd[1]} rc={out.returncode}: {(out.stderr or '')[-300:]}")
 
 
-def _auto_revert(backup_dir, runner=subprocess.run) -> None:
-    """Best-effort revert from the backup grids. LOUD. (A full row-restore writer would live
-    here; for now we surface the backup path and the manual-restore instruction — never leave
-    the operator without a path back.)"""
-    print(f"[82][REVERT] restore the 3 tabs from {backup_dir}/*_before.json. "
-          f"This must be done immediately. (Backups were taken BEFORE the write.)",
-          file=sys.stderr)
+def _auto_revert(backup_dir, runner=subprocess.run) -> bool:
+    """PROGRAMMATIC 3-tab restore from the FULL-GRID backups (<key>_before_grid.json), run
+    unattended. For each tab it writes every captured row BACK to its ORIGINAL absolute row
+    position via a node batchUpdate(updateCells, fields="userEnteredValue,userEnteredFormat"),
+    mirroring multi_insert_dashboard.js's write mechanics exactly.
+
+    LOUD: prints what it is restoring, per-tab row counts, and a clear success/failure line.
+    On restore SUCCESS prints a confirmation. On restore FAILURE prints a LOUD manual-restore
+    fallback with the exact backup paths so the operator is never stranded.
+
+    NEVER raises (the caller — run_guard — does not expect an exception here). On any internal
+    error it catches, logs LOUDLY, prints the manual fallback, and returns False.
+    Returns True iff all 3 tabs were restored successfully."""
+    manual = (lambda: print(
+        f"[82][REVERT][MANUAL-FALLBACK] Programmatic restore did NOT fully succeed. "
+        f"Restore the 3 tabs MANUALLY, IMMEDIATELY, from the full-grid backups:\n"
+        f"    {backup_dir}/dashboard_before_grid.json  -> '🎯 Action Dashboard' (gid 1722681272)\n"
+        f"    {backup_dir}/conviction_before_grid.json -> '🔍 Conviction & MoS v2' (gid 1264181600)\n"
+        f"    {backup_dir}/deep_before_grid.json       -> 'Buffett-Munger Deep Ranking' (gid 508986127)\n"
+        f"(These were captured BEFORE the write, with values+formats, and are a faithful "
+        f"row-for-row snapshot.)", file=sys.stderr))
+
+    try:
+        if not backup_dir:
+            print("[82][REVERT] no backup_dir recorded — cannot auto-restore.",
+                  file=sys.stderr)
+            manual()
+            return False
+        bdir = Path(backup_dir)
+
+        # Load the 3 full-grid dumps; ALL must be present and non-empty to attempt a restore.
+        payloads = {}
+        for key in TABS:
+            fp = bdir / f"{key}_before_grid.json"
+            try:
+                data = json.loads(fp.read_text())
+            except (OSError, json.JSONDecodeError) as exc:
+                print(f"[82][REVERT] full-grid backup for '{key}' unreadable ({fp}): {exc}",
+                      file=sys.stderr)
+                manual()
+                return False
+            rows = data.get("rows") or []
+            if not rows:
+                print(f"[82][REVERT] full-grid backup for '{key}' is EMPTY ({fp}) — "
+                      f"refusing to restore from an empty snapshot.", file=sys.stderr)
+                manual()
+                return False
+            payloads[key] = data
+
+        print("[82][REVERT] AUTO-REVERT starting — restoring all 3 tabs from full-grid "
+              f"backup at {bdir}:", file=sys.stderr)
+        for key, (title, _gid) in TABS.items():
+            print(f"[82][REVERT]   '{title}': {len(payloads[key]['rows'])} rows to restore",
+                  file=sys.stderr)
+
+        # The node helper restores each captured row to its absolute rowIndex via updateCells.
+        node = r"""
+import { google } from "googleapis";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+const ROOT="%ROOT%";
+const SS="%SS%";
+const BDIR="%BDIR%";
+const KEYS=%KEYS%;          // [["dashboard", gid], ["conviction", gid], ["deep", gid]]
+const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
+const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
+auth.setCredentials({refresh_token:c.refresh_token});
+const sheets=google.sheets({version:"v4",auth});
+const report={};
+for(const [key,gid] of KEYS){
+  const data=JSON.parse(await fs.readFile(path.join(BDIR,`${key}_before_grid.json`),"utf8"));
+  const rows=data.rows||[];
+  const requests=rows.map(r=>({
+    updateCells:{
+      rows:[{values:r.values}],
+      fields:"userEnteredValue,userEnteredFormat",
+      start:{sheetId:gid, rowIndex:r.rowIndex, columnIndex:0},
+    },
+  }));
+  if(requests.length===0){ report[key]={written:0, replies:0}; continue; }
+  const res=await sheets.spreadsheets.batchUpdate({spreadsheetId:SS, requestBody:{requests}});
+  report[key]={written:requests.length, replies:(res.data.replies||[]).length};
+}
+console.log(JSON.stringify(report));
+"""
+        keys_json = json.dumps([[k, gid] for k, (_t, gid) in TABS.items()])
+        node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
+                    .replace("%BDIR%", str(bdir)).replace("%KEYS%", keys_json))
+        helper = BRIDGE / "_rerank_restore.mjs"
+        try:
+            helper.write_text(node)
+            out = runner(["node", str(helper)], cwd=str(BRIDGE), capture_output=True,
+                         text=True, timeout=300)
+        finally:
+            try:
+                helper.unlink()
+            except OSError:
+                pass
+
+        if getattr(out, "returncode", 1) != 0:
+            print(f"[82][REVERT] restore writer FAILED rc={out.returncode}: "
+                  f"{(out.stderr or '')[-400:]}", file=sys.stderr)
+            manual()
+            return False
+
+        try:
+            report = json.loads(out.stdout)
+        except (json.JSONDecodeError, TypeError):
+            report = {}
+        for key, (title, _gid) in TABS.items():
+            wrote = (report.get(key) or {}).get("written")
+            print(f"[82][REVERT]   restored '{title}': {wrote} rows written.",
+                  file=sys.stderr)
+        print(f"[82][REVERT] AUTO-REVERT SUCCEEDED — all 3 tabs restored from {bdir}. "
+              f"The dashboard is back to its pre-write state.", file=sys.stderr)
+        return True
+    except Exception as exc:  # noqa: BLE001 — _auto_revert must NEVER raise to its caller.
+        print(f"[82][REVERT] AUTO-REVERT raised unexpectedly: {exc}", file=sys.stderr)
+        manual()
+        return False
 
 
 def _print_order_diff(current, proposed, check: RerankCheck) -> None:
@@ -599,6 +917,106 @@ def test_mode() -> int:
     check("(v-b) RERANK_AUTO=1 safe -> wrote_live=True", res2["wrote_live"] is True)
     check("(v-b) RERANK_AUTO=1 safe -> ok=True (post-write re-assert passed)",
           res2["ok"] is True)
+    # the clean post-write grid (== current) must NOT trip the new direct-oracle check either.
+    check("(v-b) clean post-write grid does NOT trip the verdict/conv oracle check",
+          assert_after_matches_oracle(current, expected).ok is True)
+
+    # ---- (vi-oracle) assert_after_matches_oracle PURE unit tests (post-write blind-spot) ----
+    print("\n--- (vi-oracle) assert_after_matches_oracle: direct after-grid vs oracle ---")
+    # clean after-grid -> ok
+    check("(vi-oracle) clean after-grid matches oracle -> ok",
+          assert_after_matches_oracle(current, expected).ok is True
+          and not assert_after_matches_oracle(current, expected).anomalies)
+    # verdict corrupted ON THE GRID -> caught (this is the gap assert_rerank_safe missed)
+    after_vbad = [dict(x) for x in current]
+    after_vbad[1]["verdict"] = "FOREVER"        # BEL live verdict corrupted (oracle: AVOID)
+    rv = assert_after_matches_oracle(after_vbad, expected)
+    check("(vi-oracle) post-write VERDICT corruption -> caught",
+          (not rv.ok) and any("verdict" in a and "BEL" in a for a in rv.anomalies))
+    # conv corrupted ON THE GRID -> caught
+    after_cbad = [dict(x) for x in current]
+    after_cbad[0]["conv"] = 1                    # IGI live conv corrupted (oracle: 4)
+    rc = assert_after_matches_oracle(after_cbad, expected)
+    check("(vi-oracle) post-write CONV corruption -> caught",
+          (not rc.ok) and any("conv" in a and "IGI" in a for a in rc.anomalies))
+    # iv_base is NOT asserted here (the thin grid's iv_base field is col E = BUY_BELOW, not the
+    # dossier IV). A differing iv_base on the after-grid must NOT trip this check.
+    after_ivdiff = [dict(x) for x in current]
+    after_ivdiff[0]["iv_base"] = 99999          # would be a false positive if iv_base asserted
+    check("(vi-oracle) iv_base difference does NOT trip the oracle check (verdict+conv only)",
+          assert_after_matches_oracle(after_ivdiff, expected).ok is True)
+
+    # ---- (v-g) PRE-WRITE CARRIED-CELL blind spot: the LIVE grid's verdict/conv disagree with
+    #      the oracle (the writer would carry the stale cells), while the PROPOSED order is
+    #      internally oracle-consistent. run_guard (RERANK_AUTO unset) must ABORT BEFORE any
+    #      write with PRE-WRITE/CARRIED anomalies and NEVER call publish. Models the live
+    #      AWL (verdict AVOID != oracle WATCH) + AWL/TEXRAIL (conv 1 != oracle 2) finding. ----
+    print("\n--- (v-g) PRE-WRITE carried-cell mismatch vs oracle -> abort before any write ---")
+    live_carried = [
+        {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
+         "why": "trust moat"},
+        {"ticker": "AWL", "rank": 2, "verdict": "AVOID", "conv": 1, "iv_base": 260,
+         "why": "thin moat"},      # LIVE carries AVOID/conv1; oracle says WATCH/conv2
+        {"ticker": "TEXRAIL", "rank": 3, "verdict": "AVOID", "conv": 1, "iv_base": 150,
+         "why": "cyclical"},       # LIVE carries conv1; oracle says conv2
+    ]
+    oracle_dossiers = {
+        "IGI": (Path("/x/IGI.md"), {"verdict": "WATCH", "conviction_level": "4",
+                                    "iv_base": "400"}, ""),
+        "AWL": (Path("/x/AWL.md"), {"verdict": "WATCH", "conviction_level": "2",
+                                    "iv_base": "260"}, ""),
+        "TEXRAIL": (Path("/x/TEXRAIL.md"), {"verdict": "AVOID", "conviction_level": "2",
+                                            "iv_base": "150"}, ""),
+    }
+    # PROPOSED order is internally oracle-consistent (verdict/conv match the dossiers), same set.
+    proposed_consistent = [
+        {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
+         "why": "trust moat"},
+        {"ticker": "TEXRAIL", "rank": 2, "verdict": "AVOID", "conv": 2, "iv_base": 150,
+         "why": "cyclical"},
+        {"ticker": "AWL", "rank": 3, "verdict": "WATCH", "conv": 2, "iv_base": 260,
+         "why": "thin moat"},
+    ]
+    publish_called["hit"] = False
+    os.environ.pop("RERANK_AUTO", None)            # RERANK_AUTO unset (dry-run path)
+    res_g = run_guard(tag="selftest", dossiers=oracle_dossiers,
+                      read_current=lambda: live_carried,
+                      build_order=lambda tag: proposed_consistent,
+                      do_publish=fake_publish)
+    gan = res_g.get("anomalies", [])
+    check("(v-g) precheck: assert_rerank_safe ALONE passes (the pre-write blind spot)",
+          assert_rerank_safe(live_carried, proposed_consistent,
+                             build_expected_from_dossiers(
+                                 {"IGI", "AWL", "TEXRAIL"}, oracle_dossiers)).ok is True)
+    check("(v-g) run_guard -> ok=False (aborted on carried-cell mismatch)",
+          res_g["ok"] is False)
+    check("(v-g) anomaly names AWL verdict carried != oracle",
+          any("PRE-WRITE/CARRIED" in a and "AWL" in a and "verdict" in a for a in gan))
+    check("(v-g) anomaly names AWL conv carried != oracle",
+          any("PRE-WRITE/CARRIED" in a and "AWL" in a and "conv" in a for a in gan))
+    check("(v-g) anomaly names TEXRAIL conv carried != oracle",
+          any("PRE-WRITE/CARRIED" in a and "TEXRAIL" in a and "conv" in a for a in gan))
+    check("(v-g) publish NEVER called (aborted before any write)",
+          publish_called["hit"] is False)
+    check("(v-g) wrote_live=False", res_g["wrote_live"] is False)
+    # a CLEAN live grid (verdict/conv match the oracle) must NOT trip the pre-write check.
+    clean_live = [
+        {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
+         "why": "trust moat"},
+        {"ticker": "TEXRAIL", "rank": 2, "verdict": "AVOID", "conv": 2, "iv_base": 150,
+         "why": "cyclical"},
+        {"ticker": "AWL", "rank": 3, "verdict": "WATCH", "conv": 2, "iv_base": 260,
+         "why": "thin moat"},
+    ]
+    publish_called["hit"] = False
+    os.environ.pop("RERANK_AUTO", None)
+    res_g2 = run_guard(tag="selftest", dossiers=oracle_dossiers,
+                       read_current=lambda: clean_live,
+                       build_order=lambda tag: proposed_consistent,
+                       do_publish=fake_publish)
+    check("(v-g) clean live grid -> ok=True (no false-positive carried-cell anomaly)",
+          res_g2["ok"] is True
+          and not any("PRE-WRITE/CARRIED" in a for a in res_g2.get("anomalies", [])))
 
     # ---- (v-c) RERANK_AUTO=1 + UNSAFE proposed -> abort BEFORE publish (no live write) ----
     print("\n--- (v-c) RERANK_AUTO=1 + unsafe -> abort before publish ---")
@@ -615,6 +1033,207 @@ def test_mode() -> int:
     check("(v-c) RERANK_AUTO=1 unsafe -> publish NEVER called (aborted before write)",
           publish_called["hit"] is False)
     check("(v-c) RERANK_AUTO=1 unsafe -> wrote_live=False", res3["wrote_live"] is False)
+
+    # ---- (vi) PROGRAMMATIC _auto_revert restore path — direct, offline (fake runner) ----
+    print("\n--- (vi) _auto_revert: programmatic 3-tab restore (fake runner, fake grids) ---")
+    import tempfile
+
+    class _FakeProc:
+        def __init__(self, returncode=0, stdout="", stderr=""):
+            self.returncode = returncode
+            self.stdout = stdout
+            self.stderr = stderr
+
+    def _write_fake_full_grid_backups(bdir: Path):
+        """Simulate the full-grid backup files _backup_tabs_full would have written."""
+        bdir.mkdir(parents=True, exist_ok=True)
+        for key, (title, gid) in TABS.items():
+            last_col, first_row, _last = FULL_GRID_RANGES[key]
+            rows = [
+                {"rowIndex": first_row - 1,
+                 "values": [{"userEnteredValue": {"numberValue": 1}},
+                            {"userEnteredValue": {"stringValue": "IGI"}}]},
+                {"rowIndex": first_row,
+                 "values": [{"userEnteredValue": {"numberValue": 2}},
+                            {"userEnteredValue": {"stringValue": "BEL"}}]},
+            ]
+            (bdir / f"{key}_before_grid.json").write_text(json.dumps(
+                {"tab": title, "gid": gid, "last_col": last_col,
+                 "first_row": first_row, "rows": rows}, ensure_ascii=False))
+
+    # (vi-a) SUCCESS: fake runner returns a per-tab written-count report; expect True + 1 call.
+    revert_calls = {"restore": 0, "argv": []}
+
+    def fake_runner_revert_ok(cmd, **kw):
+        revert_calls["argv"].append(cmd)
+        if str(cmd[-1]).endswith("_rerank_restore.mjs"):
+            revert_calls["restore"] += 1
+            report = {k: {"written": 2, "replies": 2} for k in TABS}
+            return _FakeProc(0, json.dumps(report), "")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        bdir = Path(td) / "selftest"
+        _write_fake_full_grid_backups(bdir)
+        # all 3 full-grid backups must be present for a restore to be attempted
+        present = all((bdir / f"{k}_before_grid.json").exists() for k in TABS)
+        check("(vi-a) full-grid backup files present for all 3 tabs", present)
+        restored = _auto_revert(str(bdir), runner=fake_runner_revert_ok)
+        check("(vi-a) _auto_revert returns True on a clean restore", restored is True)
+        check("(vi-a) restore writer (_rerank_restore.mjs) invoked exactly once",
+              revert_calls["restore"] == 1)
+
+    # (vi-b) FAILURE: fake runner returns rc!=0 -> manual fallback, returns False, no raise.
+    def fake_runner_revert_fail(cmd, **kw):
+        if str(cmd[-1]).endswith("_rerank_restore.mjs"):
+            return _FakeProc(1, "", "boom: batchUpdate 500")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        bdir = Path(td) / "selftest"
+        _write_fake_full_grid_backups(bdir)
+        raised = False
+        try:
+            restored_fail = _auto_revert(str(bdir), runner=fake_runner_revert_fail)
+        except Exception:  # noqa: BLE001
+            raised = True
+            restored_fail = None
+        check("(vi-b) _auto_revert does NOT raise on restore failure", raised is False)
+        check("(vi-b) _auto_revert returns False on restore failure",
+              restored_fail is False)
+
+    # (vi-c) MISSING BACKUP: a full-grid dump absent -> refuse, manual fallback, False.
+    with tempfile.TemporaryDirectory() as td:
+        bdir = Path(td) / "selftest"
+        _write_fake_full_grid_backups(bdir)
+        (bdir / "deep_before_grid.json").unlink()   # simulate one tab's backup missing
+        restored_missing = _auto_revert(str(bdir), runner=fake_runner_revert_ok)
+        check("(vi-c) _auto_revert returns False when a full-grid backup is missing",
+              restored_missing is False)
+
+    # ---- (v-d) RERANK_AUTO=1 + safe pre-write but POST-WRITE grid != oracle -> run_guard
+    #      drives the REAL backup + REAL _auto_revert, all offline via a helper-keyed runner ----
+    print("\n--- (v-d) RERANK_AUTO=1 + post-write anomaly -> run_guard calls real _auto_revert ---")
+    flow = {"published": False, "restore_calls": 0, "fullgrid_reads": 0, "thin_reads": 0}
+
+    # thin-grid rows: clean BEFORE publish; CORRUPTED AFTER publish. Here the corruption is a
+    # ticker that DISAPPEARED (the write dropped a row) — assert_rerank_safe section (1) flags
+    # it, so the post-write re-assert FAILS and run_guard invokes the real _auto_revert. (A
+    # post-write verdict/conv flip is caught separately by assert_after_matches_oracle — see
+    # (v-e)/(v-f) below; a dropped row is the set-integrity case covered here.)
+    clean_thin = current
+    tampered_thin = [dict(x) for x in current if x["ticker"] != "BEL"]  # BEL row vanished
+
+    def fake_runner_vd(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            # full-grid backup read: return a tiny faithful grid for whichever tab
+            flow["fullgrid_reads"] += 1
+            rows = [{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}},
+                {"userEnteredValue": {"stringValue": "IGI"}}]}]
+            return _FakeProc(0, json.dumps(rows), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            # thin grid: pre-publish = clean; post-publish = tampered (the "after" read)
+            flow["thin_reads"] += 1
+            payload = tampered_thin if flow["published"] else clean_thin
+            return _FakeProc(0, json.dumps(payload), "")
+        if leaf.endswith("_rerank_restore.mjs"):
+            flow["restore_calls"] += 1
+            report = {k: {"written": 1, "replies": 1} for k in TABS}
+            return _FakeProc(0, json.dumps(report), "")
+        return _FakeProc(0, "[]", "")
+
+    def fake_publish_vd(tag, runner=None):
+        flow["published"] = True   # flips the post-write read to the tampered grid
+
+    os.environ["RERANK_AUTO"] = "1"
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            res4 = run_guard(tag="selftest", dossiers=fake_dossiers,
+                             runner=fake_runner_vd,
+                             read_current=None,                 # exercise REAL backup+read path
+                             build_order=lambda tag: pure_reorder,   # safe pre-write
+                             do_publish=fake_publish_vd,
+                             backup_dir=Path(td) / "selftest")
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+    check("(v-d) wrote_live=True (publish ran before the anomaly was detected)",
+          res4["wrote_live"] is True)
+    check("(v-d) post-write anomaly -> ok=False", res4["ok"] is False)
+    check("(v-d) post-write anomaly -> reverted=True (contract preserved)",
+          res4.get("reverted") is True)
+    check("(v-d) real _auto_revert ran the restore writer (via injected runner)",
+          flow["restore_calls"] == 1)
+    check("(v-d) revert_ok=True (programmatic restore reported success)",
+          res4.get("revert_ok") is True)
+    check("(v-d) full-grid backup was taken before the write (>=3 tab reads)",
+          flow["fullgrid_reads"] >= 3)
+    check("(v-d) POST-WRITE anomaly recorded in anomalies",
+          any("POST-WRITE" in a for a in res4.get("anomalies", [])))
+
+    # ---- (v-e)/(v-f) RERANK_AUTO=1 + safe pre-write but a POST-WRITE GRADE corruption
+    #      (verdict / conv) on the FULL ticker set -> assert_after_matches_oracle catches it
+    #      (assert_rerank_safe alone would NOT, since the set is intact and it excludes grades
+    #      from the after-vs-proposed diff). Proves the blind spot is closed end-to-end. ----
+    def _run_postwrite_grade_corruption(tampered_after):
+        """Drive run_guard with a safe pre-write reorder but a post-write thin grid whose grade
+        is corrupted. Returns (result, flow)."""
+        st = {"published": False, "restore_calls": 0, "fullgrid_reads": 0}
+
+        def _runner(cmd, **kw):
+            leaf = str(cmd[-1])
+            if leaf.endswith("_rerank_read_fullgrid.mjs"):
+                st["fullgrid_reads"] += 1
+                rows = [{"rowIndex": 3, "values": [
+                    {"userEnteredValue": {"numberValue": 1}},
+                    {"userEnteredValue": {"stringValue": "IGI"}}]}]
+                return _FakeProc(0, json.dumps(rows), "")
+            if leaf.endswith("_rerank_read_grid.mjs"):
+                payload = tampered_after if st["published"] else current
+                return _FakeProc(0, json.dumps(payload), "")
+            if leaf.endswith("_rerank_restore.mjs"):
+                st["restore_calls"] += 1
+                return _FakeProc(0, json.dumps({k: {"written": 1} for k in TABS}), "")
+            return _FakeProc(0, "[]", "")
+
+        def _pub(tag, runner=None):
+            st["published"] = True
+
+        os.environ["RERANK_AUTO"] = "1"
+        with tempfile.TemporaryDirectory() as td:
+            try:
+                res = run_guard(tag="selftest", dossiers=fake_dossiers, runner=_runner,
+                                read_current=None, build_order=lambda tag: pure_reorder,
+                                do_publish=_pub, backup_dir=Path(td) / "selftest")
+            finally:
+                os.environ.pop("RERANK_AUTO", None)
+        return res, st
+
+    print("\n--- (v-e) RERANK_AUTO=1 + post-write VERDICT corruption -> oracle check reverts ---")
+    after_v = [dict(x) for x in current]
+    after_v[1]["verdict"] = "FOREVER"      # BEL live verdict corrupted; full set intact
+    # sanity: assert_rerank_safe ALONE would NOT flag this (the blind spot), but the oracle does
+    check("(v-e) precheck: assert_rerank_safe alone misses the verdict flip (the blind spot)",
+          assert_rerank_safe(after_v, pure_reorder, expected).ok is True)
+    res_e, st_e = _run_postwrite_grade_corruption(after_v)
+    check("(v-e) post-write verdict corruption -> ok=False", res_e["ok"] is False)
+    check("(v-e) post-write verdict corruption -> reverted=True", res_e.get("reverted") is True)
+    check("(v-e) real _auto_revert ran the restore writer", st_e["restore_calls"] == 1)
+    check("(v-e) anomaly names the verdict grade corruption",
+          any("POST-WRITE" in a and "verdict" in a for a in res_e.get("anomalies", [])))
+
+    print("\n--- (v-f) RERANK_AUTO=1 + post-write CONV corruption -> oracle check reverts ---")
+    after_c = [dict(x) for x in current]
+    after_c[0]["conv"] = 1                  # IGI live conv corrupted; full set intact
+    check("(v-f) precheck: assert_rerank_safe alone misses the conv drift (the blind spot)",
+          assert_rerank_safe(after_c, pure_reorder, expected).ok is True)
+    res_f, st_f = _run_postwrite_grade_corruption(after_c)
+    check("(v-f) post-write conv corruption -> ok=False", res_f["ok"] is False)
+    check("(v-f) post-write conv corruption -> reverted=True", res_f.get("reverted") is True)
+    check("(v-f) real _auto_revert ran the restore writer", st_f["restore_calls"] == 1)
+    check("(v-f) anomaly names the conv grade corruption",
+          any("POST-WRITE" in a and "conv" in a for a in res_f.get("anomalies", [])))
 
     # ---- build_expected_from_dossiers reads the oracle from frontmatter independently ----
     exp = build_expected_from_dossiers(["IGI", "BEL"], fake_dossiers)
