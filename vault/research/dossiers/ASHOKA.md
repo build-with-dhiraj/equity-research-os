@@ -32,7 +32,8 @@ kill_criteria:
   - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
@@ -46,8 +47,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Operates in an essential industry where reasonable returns are sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Stock trades well above intrinsic value so margin of safety is inadequate [[prepare-for-disaster-with-cash-and-clarity]]
+**Best:** Has a growing competitive advantage in a capital-intensive industry [[competitive-advantages-increase-value-over-time]] [[superior-management-matters-more-in-complex-businesses]]
+**Worst:** Stock trades above intrinsic value with no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
+**News:** 2026-05-22 — Ashoka Buildcon Reports Mixed Financial Results and New…
 
 
 ## What the business actually does (in plain terms)

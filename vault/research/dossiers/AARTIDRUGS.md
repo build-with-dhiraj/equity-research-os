@@ -48,7 +48,8 @@ cites_principles:
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
 **Best:** ADL is the world's largest low-cost producer of key APIs with real customer switching costs [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
-**Worst:** Margins and returns are vulnerable to commodity cycles and Chinese dumping risk [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** Margins and returns are vulnerable to commodity cycles and intensified Chinese dumping [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**News:** 2026-03-31 — AARTIDRUGS FII stake -0.6pp to 1.57%
 
 
 ## What the business actually does (in plain terms)

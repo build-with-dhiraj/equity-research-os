@@ -46,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Sticky supplier status from tough qualification and high switching costs protects long-term value [[competitive-advantages-increase-value-over-time]]
-**Worst:** Negative free cash flow and high capex threaten long-term returns in a complex business [[superior-management-matters-more-in-complex-businesses]]
+**Best:** Once qualified, Azad is sticky for the life of turbine platforms due to certification and switching costs [[competitive-advantages-increase-value-over-time]]
+**Worst:** Negative free cash flow and depressed returns make future cash generation hard to estimate [[superior-management-matters-more-in-complex-businesses]]
+**News:** 2026-03-31 — AZAD DII stake +1pp to 11.71%
 
 
 ## What the business actually does (in plain terms)

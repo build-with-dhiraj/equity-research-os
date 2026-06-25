@@ -3,8 +3,14 @@ note_type: dossier
 ticker: BHARTIARTL
 company: "Bharti Airtel Ltd"
 sector: "Telecom services / digital infrastructure (mobile, broadband, enterprise, Africa)"
+brain_model: general
+machinery: v2
+graded: 2026-06-26
+last_event_checked: 2026-06-26
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
+understanding: in
 status: studied
 filter_1_circle: pass
 filter_2_moat: pass
@@ -12,9 +18,14 @@ filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 1650
+iv_base: 1950
+iv_high: 2300
 intrinsic_value_estimate: 1950
 intrinsic_value_low: 1650
 intrinsic_value_high: 2300
+buy_below: 1462
+sell_target: 2300
 current_price: 1853.0
 margin_of_safety_pct: 5.0
 required_mos_pct: 25
@@ -26,8 +37,9 @@ kill_criteria:
   - "Capital-intensity ratchet — 6G / fibre / spectrum capex that resets ROCE structurally below the ~12-15% range without a matching ARPU offset, turning owner-earnings growth back into a treadmill."
   - "Africa (Airtel Africa) FX or sovereign shock — Nigeria/naira-style devaluations that wipe reported earnings and impair the segment that is supposed to be the second growth leg."
 cites_principles:
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
+  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Bharti Airtel Ltd (BHARTIARTL)
@@ -42,8 +54,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Airtel benefits from a stable, consolidated market with recurring revenue and high customer stickiness [[seek-businesses-with-durable-competitive-advantages]]
-**Worst:** The stock is priced above a reasonable estimate of intrinsic value, leaving no margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**Best:** Industry consolidation gives Airtel a durable scale and cost-advantage moat [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** The stock is priced above intrinsic value, so margin of safety is inadequate [[margin-of-safety]]
+**News:** 2026-06-30 — BHARTIARTL FII stake -1.3pp to 26.52%
 
 
 ## What the business actually does (in plain terms)

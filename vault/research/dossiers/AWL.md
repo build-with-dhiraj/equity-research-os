@@ -36,8 +36,7 @@ kill_criteria:
   - "Wilmar-related-party terms turn extractive (sourcing/royalty/transfer-pricing that leaks minority value) OR any pledge/auditor/forensic RED flag — immediate AVOID re-grade."
   - "Price runs to / above iv_high ₹230 with no structural ROCE improvement — sell into the commodity-peak optimism (Rule 8 sell target)."
 cites_principles:
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[moats-matter-in-commodity-industries]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
 ---
 
@@ -52,8 +51,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Wilmar's control secures low-cost palm sourcing and a vast distribution network moat [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
-**Worst:** Core edible-oil profits swing with global commodity prices and stay stuck at low margins [[avoid-commoditized-businesses]]
+**Best:** Largest edible-oil brand with unmatched distribution reach across India [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Thin margins and profits swing with volatile global commodity prices [[avoid-commoditized-businesses]]
+**News:** 2026-05-27 — AWL Agri Business Sets Ambitious Revenue Goals
 
 
 ## What the business actually does (in plain terms)

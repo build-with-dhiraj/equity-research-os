@@ -16,8 +16,7 @@ intrinsic_value_estimate: 667
 current_price: 780.05
 margin_of_safety_pct: -17.0
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[moats-are-hard-to-maintain]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
 ---
 
 # Aster DM Healthcare (ASTERDM) — Dossier
@@ -27,8 +26,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Merger integration could unlock durable free cash flow and higher returns [[seek-enduring-moats]]
-**Worst:** Government price caps or failed merger could erode margins and returns [[moats-are-hard-to-maintain]]
+**Best:** NEEDS_REVIEW
+**Worst:** Negative margin of safety and PE co-control creates exit risk and uncertainty [[complexity-increases-risk-of-error-and-fraud]]
+**News:** 2026-03-31 — ASTERDM DII stake +1.4pp to 27.57%
 
 
 ## 1. What the business is (circle of competence)

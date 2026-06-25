@@ -30,6 +30,7 @@ kill_criteria:
   - "Construction/real-estate cyclicality + raw-material (PVC/crude) swings mean the 'consumer-brand' framing oversells durability — this is a building-materials cyclical with a brand, not a See's Candies."
 cites_principles:
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[avoid-commoditized-businesses]]"
 ---
 
@@ -45,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Brand and switching-costs give pipes a real moat in a commodity market [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Returns are falling and the price demands growth the business has never delivered [[avoid-commoditized-businesses]]
+**Best:** Brand and switching-cost moat lets Astral earn reasonable returns in essential pipes [[underappreciated-moats-in-commodity-businesses]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Returns are falling and price embeds growth the business has never delivered [[avoid-commoditized-businesses]]
+**News:** 2026-06-12 — acquisition / M&A
 
 
 ## What the business actually does (in plain terms)

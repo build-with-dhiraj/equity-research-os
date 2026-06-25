@@ -46,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** High-margin, sticky platform with unique fermentation and synthetic biology capabilities [[seek-enduring-moats]]
+**Best:** High-margin, sticky contracts from unique fermentation and synthetic biology capabilities [[seek-enduring-moats]]
 **Worst:** Stock trades far above intrinsic value with no margin of safety [[margin-of-safety]]
+**News:** 2026-03-31 — ANTHEM DII stake +4pp to 11.55%
 
 
 ## What the business actually does (in plain terms)

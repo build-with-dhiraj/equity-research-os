@@ -32,6 +32,7 @@ kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
+  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
@@ -45,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Operates in an essential industrial sector where reasonable returns can be sustainable [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Margin of safety is deeply negative versus required threshold, signaling overpricing risk [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Best:** Management quality is especially important in this capital-intensive business [[superior-management-matters-more-in-complex-businesses]]
+**Worst:** Shares trade well above intrinsic value with no margin of safety [[reasonable-returns-are-acceptable-in-essential-industries]]
+**News:** 2026-06-17 — Ashok Leyland Faces Challenges Amid Upgrades and MoUs
 
 
 ## What the business actually does (in plain terms)

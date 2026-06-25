@@ -44,8 +44,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Lowest-cost producer with scale and brand edge in a tough commodity industry [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
-**Worst:** If cost edge erodes, business reverts to pure commodity competition and profits collapse [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
+**Best:** Lowest-cost producer with scale and brand edge in a commodity industry [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
+**Worst:** If cost advantage erodes, business reverts to pure commodity competition [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
+**News:** 2026-03-31 — APLAPOLLO DII stake -3.9pp to 16.05%
 
 
 ## What the business actually does (in plain terms)

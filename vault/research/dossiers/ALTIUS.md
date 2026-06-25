@@ -41,7 +41,7 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Long-term inflation-protected rent stream from irreplaceable assets under a 30-year contract [[seek-enduring-moats]]
+**Best:** Long-term, inflation-protected rent stream secured by a 30-year non-cancelable contract [[seek-enduring-moats]]
 **Worst:** Unit trades above intrinsic value with no margin of safety at current price [[margin-of-safety]]
 
 

@@ -31,7 +31,6 @@ clears_bar: false
 created: 2026-06-18
 cites_principles:
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Bajaj Holdings & Investment Ltd (BAJAJHLDNG)
@@ -48,8 +47,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 1/5)
-**Best:** Underlying investees have real, stable moats in lending and two-wheelers [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Any permanent impairment at BAL or Bajaj Finance directly destroys BHIL's value [[align-incentives-with-downside-risk]]
+**Best:** The investee companies have durable moats in lending and two-wheelers [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** NEEDS_REVIEW
+**News:** 2026-03-31 — BAJAJHLDNG DII stake +0.8pp to 8.08%
 
 
 ## What the business actually does (in plain terms)

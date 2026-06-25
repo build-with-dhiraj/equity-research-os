@@ -31,7 +31,7 @@ kill_criteria:
   - "Price rises above ₹400 on no fundamental improvement — do not chase; log as a signal to re-examine regulatory environment."
 cites_principles:
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
 ---
 
 # Angel One Ltd (ANGELONE) — Dossier
@@ -40,7 +40,8 @@ cites_principles:
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
 **Best:** Client base is India's third largest and growing steadily [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Low promoter stake and net selling raise governance concerns [[prioritize-corporate-culture-and-morality]]
+**Worst:** Low pricing power and high leverage expose the business to capital destruction risk [[limit-leverage-and-complexity-in-banking]]
+**News:** 2026-03-31 — ANGELONE DII stake +0.8pp to 18.88%
 
 
 ## What the business actually does

@@ -46,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Complex-chemistry know-how and CDMO contracts offer a plausible moat-in-the-making [[seek-enduring-moats]]
-**Worst:** Returns on capital are below cost and specialty-chem moats erode under China price pressure [[moats-are-hard-to-maintain]]
+**Best:** Complex-chemistry know-how and customer contracts could build a durable moat over time [[seek-enduring-moats]]
+**Worst:** Returns remain below cost of capital and the price offers no margin of safety [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

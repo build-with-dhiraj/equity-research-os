@@ -30,6 +30,7 @@ clears_bar: false
 created: 2026-06-12
 cites_principles:
   - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[actively-seek-disconfirming-evidence]]"
 ---
 
@@ -47,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Design-in lock and scarce RF expertise create a hard-to-replace moat for defence electronics [[seek-enduring-moats]]
-**Worst:** Price is fully loaded and any growth miss could trigger a sharp de-rating [[actively-seek-disconfirming-evidence]]
+**Best:** Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Stock trades 55% above intrinsic value and faces severe de-rating risk if growth disappoints [[actively-seek-disconfirming-evidence]]
+**News:** 2026-03-31 — ASTRAMICRO DII stake +0.7pp to 15.42%
 
 
 ## What the business actually does (in plain terms)

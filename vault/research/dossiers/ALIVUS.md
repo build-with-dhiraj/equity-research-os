@@ -30,9 +30,7 @@ clears_bar: false
 created: 2026-06-16
 cites_principles:
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
 ---
 
 # Alivus Life Sciences Ltd (ALIVUS)
@@ -47,8 +45,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Consistent cash generation and low debt from cost advantage in essential APIs [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Returns are declining as API business faces margin erosion and customer concentration risk [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**Best:** Consistently earns high margins as a low-cost, process-driven API producer with strong cash conversion [[low-cost-producer-as-strong-moat]]
+**Worst:** Returns on capital are steadily declining in a highly competitive, commoditized API market [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

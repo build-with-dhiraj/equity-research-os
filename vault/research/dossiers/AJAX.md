@@ -29,7 +29,6 @@ required_mos_pct: 25
 clears_bar: false
 created: 2026-06-11
 cites_principles:
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
 ---
 
@@ -45,7 +44,7 @@ cites_principles:
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
 **Best:** NEEDS_REVIEW
-**Worst:** Rapid share loss shows the moat is contestable and not durable in a commoditized industry [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** Market share loss shows the moat is contestable and not a fortress [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)
