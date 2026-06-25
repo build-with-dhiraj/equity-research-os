@@ -27,39 +27,24 @@ current_price: 681.3
 margin_of_safety_pct: -30.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Buy-trigger, not kill: "through-cycle earnings power proven to STEP UP, not just recover. FY26 PAT Rs 158cr is a sharp rebound off the FY25 trough (Rs 88cr) but is still below the FY23 peak (Rs 205cr). Watch for a new peak that exceeds FY23 on a clean 12-month basis before underwriting growth — until then this is a recovering cyclical, not a compounder."
 - "Working-capital discipline breaks: "the WC ~Rs 586cr (inventory + receivables heavy, typical of export forging/machining) balloons faster than sales, FCF turns negative across a down-cycle, or the near-net-cash balance sheet (D/E ~0.18) is levered up to fund it. 4-yr FCF has been positive every year (Rs 221->164->149->144cr) but is DECLINING — that trend turning negative is the signature to kill on."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Uniparts India Ltd (UNIPARTS)
-
-> [!warning] Dossier snapshot
-> Status: **WATCH** (not owned) · Conviction: **2/5** (judgment, not formula — see below) · Sector: Off-highway vehicle components (3-point linkage + precision-machined parts), export-heavy capital-goods cyclical
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ✅ · 4 Management: ◐ partial · 5 MoS: ❌ · 6 OppCost: ❌
-> Conservative IV range: **Rs 360 (low) / Rs 460 (base) / Rs 560 (high)** · Current price: **Rs 663.65** (NSE, 16-Jun-2026) · Margin of safety: **negative (~ −31% to base)** — price is ABOVE even the high-case IV
-> Trailing P/E ~18.9 · P/B ~3.26 · EV/EBITDA ~11.7 · Div yield ~2.3% · Mcap ~Rs 2,993cr · ROE ~18% · Near net-cash (cash Rs 250cr > debt Rs 155cr, D/E ~0.18) · Only **~1.3% off the 52-wk high (Rs 672.6)**; +98% above the 52-wk low (Rs 335)
-> IRR gate: conservative through-cycle 5–10yr IRR does **not** clearly beat ~10% Nifty → **fails**
-> **Verdict: WATCH.** A genuinely decent, asset-light, FCF-positive, near-net-cash off-highway components maker with mid-cycle ROCE in the 20s — but a **cyclical, US/EU-export-dependent** business whose earnings have NOT reclaimed the FY23 peak, whose ROCE swings hard with the global capex cycle (FY25 trough ~13%), trading at the 52-week high with **no margin of safety**. Revisit only on a material pullback toward a conservative through-cycle IV AND evidence that earnings power has structurally stepped up past the prior peak.
 
 > [!danger] Source-capture integrity — NO PUBLIC PITCH FOUND
 > The pitch was attributed to **antifragilethinking**, but an exhaustive sweep of that Substack found **zero** public mention of Uniparts. The full `body_html` + teaser + subtitle of **all 173 unique posts** (archive offsets 0/50/100/150, 2026-02-20 → 2026-06-14) plus **every full comment thread** were screened with a case-insensitive `uni\s*-?\s*part` regex — no hits. Publication identity is confirmed valid (the Sansera post resolves correctly), so this is a true negative, not an API failure. **Caveat:** `only_paid` posts return only a ~4–7k-char teaser, so a mention buried in the *paid body* of a roundup (`9-companies-in-pf`, `4-unique-companies`, `three-quality-nano-caps`, `from-chips-to-missiles`) would be invisible to anonymous capture. There is **no writer thesis and no comment signal to ground this dossier in** — the grade below rests entirely on fundamentals + the binding vault, and the pitch attribution is treated as **unverified**. Capture provenance: `/Users/pw/invest/extracted/research/source_captures/UNIPARTS.md`.
 
 ## One-line thesis
 
-Uniparts India is a decent, asset-light, near-net-cash maker of off-highway-vehicle components (3-point linkage systems and precision-machined parts) for global agriculture and construction-equipment
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Certified precision metalworking earns repeat business from global OEMs [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Cyclical, export-dependent demand makes earnings volatile and risky [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

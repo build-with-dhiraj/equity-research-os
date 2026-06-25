@@ -60,6 +60,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 import dossier_fm
 import coln_verdict_word as cvw
+import coln_news_segment as cns         # Phase 2: latest-material-event 📰 segment (read-only)
 import coln_board_align as cba          # Phase 3: deterministic board-alignment contract
 import coln_director_panel as cdp       # Phase 3: 3-director panel for unvoted names
 from apply_head_window_grade import (
@@ -516,7 +517,9 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
                    dossiers: dict | None = None,
                    board: dict[str, dict] | None = None,
                    panel_runner=None,
-                   out_dir: Path | None = None) -> dict:
+                   out_dir: Path | None = None,
+                   news_polish: bool = False,
+                   news_fn=None) -> dict:
     alld = dossiers if dossiers is not None else dossier_fm.load_all_dossiers()
     if ticker not in alld:
         raise FileNotFoundError(f"No dossier for {ticker}")
@@ -541,6 +544,32 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
     best_principles = _ground(consult_brain, company, model, "conviction")
     worst_principles = _ground(consult_brain, company, model, "inversion")
 
+    # Phase 2 — latest material-event 📰 segment (DISPLAY only; never re-grades, never
+    # changes a verdict). Read-only against the event-index. Default polish=False:
+    # the deterministic clause is the shipping path. Degrade-safe: ANY failure ->
+    # news=None (synthesis must never break because of news).
+    news_seg = None      # (date, clause) for the renderers, or None
+    news_event = None    # the JSON record, or None
+    try:
+        _news_call = news_fn if news_fn is not None else cns.news_segment
+        _ns = _news_call(ticker, polish=news_polish,
+                         chat=(chat if news_polish else None))
+        if _ns is not None:
+            _date, _clause, _meta = _ns
+            news_seg = (_date, _clause)
+            news_event = {
+                "date": _date,
+                "text": _clause,
+                "event_id": _meta.get("event_id"),
+                "event_type": _meta.get("event_type"),
+                "severity": _meta.get("severity"),
+                "polished": _meta.get("polished", False),
+            }
+    except Exception as exc:  # noqa: BLE001 — news must never abort synthesis
+        print(f"  [warn] news segment failed for {ticker}: {exc}", file=sys.stderr)
+        news_seg = None
+        news_event = None
+
     # Phase 3 — price-driven WORST: when MoS/opportunity-cost fail but moat+quality
     # pass, the binding worst reason is OVERVALUATION. Steer the clause AND make a
     # margin-of-safety price-discipline principle available to ground it.
@@ -562,10 +591,14 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
         verdict_v2=verdict_v2, status=status, conviction=conviction,
         margin_of_safety_pct=mos, required_mos_pct=req,
         best=syn["best"], worst=syn["worst"],
-        best_slugs=syn["best_slugs"], worst_slugs=syn["worst_slugs"])
+        best_slugs=syn["best_slugs"], worst_slugs=syn["worst_slugs"],
+        news=news_seg)
 
+    # The parsed block carries news_date/news_text, so render_col_n(parsed) emits the
+    # 📰 segment automatically. Pass news= explicitly too as a belt-and-suspenders so
+    # the col-N carries it even if the block omitted the line (e.g. empty clause).
     parsed = cvw.parse_structured_block("## One-line thesis\n\n" + block)
-    rendered = cvw.render_col_n(parsed)
+    rendered = cvw.render_col_n(parsed, news=news_seg)
 
     # union of cited slugs goes into frontmatter cites_principles (deduped)
     all_slugs = list(dict.fromkeys(syn["best_slugs"] + syn["worst_slugs"]))
@@ -601,6 +634,7 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
         "rendered_len": len(rendered),
         "structured_block": block,
         "brain_model": model,
+        "news_event": news_event,        # Phase 2: latest material event, else None
         "price_driven_worst": price_driven,
         "board_aligned": board_res["aligned"],
         "board_basis": board_res["board_basis"],
@@ -652,6 +686,11 @@ def _print_record(rec: dict, *, dry: bool) -> None:
     print(rec["structured_block"])
     print("-" * 72)
     print(f"col-N ({rec['rendered_len']} chars): {rec['rendered_col_n']}")
+    ne = rec.get("news_event")
+    if ne:
+        print(f"  📰 news: {ne['date']} — {ne['text']}  "
+              f"[{ne['event_type']}/{ne['severity']}"
+              f"{', polished' if ne.get('polished') else ''}]")
     if rec.get("price_driven_worst"):
         print("  price-driven WORST: ON (MoS/opportunity-cost fail, moat+quality pass "
               "→ worst = overvaluation)")
@@ -941,6 +980,68 @@ def _test() -> int:
     check("panel contradiction -> board_aligned False + NR",
           rec_b3["board_aligned"] is False and "board" in rec_b3["needs_review"])
 
+    # -----------------------------------------------------------------------
+    # Phase 2 — news segment wired into synthesis (injected fake news_fn)
+    # -----------------------------------------------------------------------
+    # (1) a fixture ticker WITH a material event -> news_event recorded AND col-N
+    #     carries the 📰 segment, while the grade is untouched.
+    def _news_present(ticker, *, polish=False, chat=None):
+        return ("2026-05-26", "secures major defence order",
+                {"event_id": "TST|2026-05-26|hl", "event_type": "DEAL",
+                 "severity": "MATERIAL", "headline": "TST Secures Major Defence Orders",
+                 "source": "indmoney", "polished": False})
+
+    fixture_news = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
+                            fp.read_text(encoding="utf-8"))}
+    rec_n1 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
+                            apply=False, dossiers=fixture_news,
+                            board=_empty_board, panel_runner=_panel_neutral,
+                            news_fn=_news_present, out_dir=tmp)
+    check("news_event recorded when an event exists",
+          rec_n1.get("news_event") is not None
+          and rec_n1["news_event"]["date"] == "2026-05-26"
+          and rec_n1["news_event"]["event_type"] == "DEAL")
+    check("rendered col-N carries the 📰 segment", "📰" in rec_n1["rendered_col_n"])
+    check("📰 segment shows the dated clause",
+          "📰 2026-05-26: secures major defence order" in rec_n1["rendered_col_n"])
+    check("structured_block carries the **News:** line",
+          "**News:** 2026-05-26 — secures major defence order" in rec_n1["structured_block"])
+    check("verdict word UNCHANGED by news (still WATCH first)",
+          rec_n1["verdict_word"] == "WATCH"
+          and rec_n1["rendered_col_n"].startswith("WATCH · "))
+    check("news did not add a NEEDS_REVIEW", rec_n1["needs_review"] == [])
+    check("col-N still within 320 with news", rec_n1["rendered_len"] <= 320)
+
+    # (2) a fixture with NO material event -> news_event null AND no 📰 (regression:
+    #     best/worst-only behaviour preserved).
+    def _news_none(ticker, *, polish=False, chat=None):
+        return None
+
+    fixture_nonews = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
+                              fp.read_text(encoding="utf-8"))}
+    rec_n2 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
+                            apply=False, dossiers=fixture_nonews,
+                            board=_empty_board, panel_runner=_panel_neutral,
+                            news_fn=_news_none, out_dir=tmp)
+    check("news_event is null when no event", rec_n2.get("news_event") is None)
+    check("no 📰 in col-N when no event", "📰" not in rec_n2["rendered_col_n"])
+    check("no **News:** line when no event", "**News:**" not in rec_n2["structured_block"])
+    check("best/worst-only col-N preserved (has best + worst)",
+          "✅ best:" in rec_n2["rendered_col_n"] and "⚠️ worst:" in rec_n2["rendered_col_n"])
+
+    # (3) degrade-safe: a news_fn that RAISES must not abort synthesis -> news null.
+    def _news_raises(ticker, *, polish=False, chat=None):
+        raise RuntimeError("event index unavailable")
+
+    fixture_newserr = {"TST": (fp, dossier_fm.parse_frontmatter(fp.read_text()),
+                               fp.read_text(encoding="utf-8"))}
+    rec_n3 = synthesize_one("TST", consult_brain=fake_consult, chat=fake_chat,
+                            apply=False, dossiers=fixture_newserr,
+                            board=_empty_board, panel_runner=_panel_neutral,
+                            news_fn=_news_raises, out_dir=tmp)
+    check("news_fn raising degrades to news_event null (synthesis survives)",
+          rec_n3.get("news_event") is None and "📰" not in rec_n3["rendered_col_n"])
+
     shutil.rmtree(tmp, ignore_errors=True)
     print("=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
@@ -1014,6 +1115,10 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--limit", type=int, default=0,
                     help="cap the number of tickers synthesized this run (0 = no cap); "
                          "use to run a long sweep in durable batches")
+    ap.add_argument("--news-polish", dest="news_polish", action="store_true",
+                    help="let the LLM refine the 📰 news clause (degrade-safe; default "
+                         "OFF — the deterministic clause ships). Best/worst grounding "
+                         "is unaffected.")
     ap.add_argument("--test", action="store_true")
     args = ap.parse_args(argv)
 
@@ -1081,7 +1186,8 @@ def main(argv: list[str]) -> int:
     for tk in targets:
         try:
             rec = synthesize_one(tk, consult_brain=cb.consult_brain, chat=azure_llm.chat,
-                                 apply=apply, dossiers=alld, board=board)
+                                 apply=apply, dossiers=alld, board=board,
+                                 news_polish=args.news_polish)
         except Exception as exc:  # noqa: BLE001
             print(f"[skip] {tk}: {exc}", file=sys.stderr)
             continue

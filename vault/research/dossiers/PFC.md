@@ -3,9 +3,10 @@ note_type: dossier
 ticker: PFC
 company: "Power Finance Corporation Ltd"
 sector: "Power-sector NBFC / infrastructure financier (PSU, Govt of India majority-owned)"
-status: watchlist
 model: bank
+verdict: WATCH
 conviction_level: 3
+status: watchlist
 filter_1_circle: partial
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -13,47 +14,38 @@ filter_4_management: partial
 filter_5_margin_of_safety: partial
 filter_6_opportunity_cost: pass
 intrinsic_value_low: 382
-intrinsic_value_base: 483
 intrinsic_value_high: 584
+buy_below: 362
+sell_target: 584
 current_price: 413.55
 margin_of_safety_pct: 14.4
 required_mos_pct: 25
-buy_below: 362
-sell_target: 584
-expected_irr_pct: 14.5
+created: 2026-06-13
+- "DISCOM-default cycle returns: "a state-utility / power-sector counterparty default wave (as in 2018-20) re-spikes GNPA and forces large credit-cost provisions — leverage at ~7.6x magnifies even a small loss-rate shock into the equity."
+- "PSU-owner abuse: "Government of India (majority owner) directs lending toward uneconomic political projects, mandates a dilutive capital raise at <1x book, or strips capital via special dividends / OFS that breaks the compounding base — the owner's incentives are not the minority shareholder's (`align-incentives-with-downside-risk` fails for a PSU)."
+- "Re-rating reverses, not extends: "the 2023-24 re-rate from ~0.6x to ~1.0x book unwinds back toward PSU-discount 0.7-0.8x book on governance or asset-quality fears, turning the thin margin of safety into a loss."
+- "Spread compression: "a sustained rate-cycle move or loss of sovereign-linked cheap funding compresses NIM and collapses the ROE below the ~14% cost of equity — at which point near-book value is no longer cheap, it is fair-to-expensive."
 beats_index_hurdle: true
-verdict: WATCH
-cites_principles:
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[align-incentives-with-downside-risk]]"
+expected_irr_pct: 14.5
+intrinsic_value_base: 483
 kill_criteria:
   - "DISCOM-default cycle returns: a state-utility / power-sector counterparty default wave (as in 2018-20) re-spikes GNPA and forces large credit-cost provisions — leverage at ~7.6x magnifies even a small loss-rate shock into the equity."
   - "PSU-owner abuse: Government of India (majority owner) directs lending toward uneconomic political projects, mandates a dilutive capital raise at <1x book, or strips capital via special dividends / OFS that breaks the compounding base — the owner's incentives are not the minority shareholder's (`align-incentives-with-downside-risk` fails for a PSU)."
   - "Spread compression: a sustained rate-cycle move or loss of sovereign-linked cheap funding compresses NIM and collapses the ROE below the ~14% cost of equity — at which point near-book value is no longer cheap, it is fair-to-expensive."
   - "Re-rating reverses, not extends: the 2023-24 re-rate from ~0.6x to ~1.0x book unwinds back toward PSU-discount 0.7-0.8x book on governance or asset-quality fears, turning the thin margin of safety into a loss."
-created: 2026-06-13
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Power Finance Corporation Ltd (PFC)
 
-> [!info] Dossier snapshot
-> Status: watchlist · Model: **bank** (NBFC — judged on ROE-vs-CoE, not ROCE/FCF) · Conviction: **3/5**
-> Filters — 1 Circle: ◐ · 2 Moat: ◐ · 3 OwnerEarnings: ✅ · 4 Management: ◐ · 5 MoS: ◐ · 6 OppCost: ✅
-> IV range (justified P/B on BVPS ₹402.6): **low ₹382 / base ₹483 / high ₹584** · Current price: **₹413.55** (PFC.NS close 11-Jun-2026; tracking ~₹421 intraday) · MoS at base: **~14%** vs **25% required** for conviction-3
-> Expected long-term IRR: **~14-15%** (clears the ~9-10% Nifty hurdle) · Verdict: **WATCH** — quality compounder, but price is too close to fair value for the conviction level; buy-below **₹362**
-> Pitched by: **G. Agrawal (91capital)** · Source: https://91capital.substack.com/p/update-on-pfc-and-rec
-
 ## One-line thesis
 
-PFC is a cheap, high-ROE PSU power-sector financier — ~5x earnings, ~1x book, ~19-20% ROE, ~4% dividend yield — that funds India's power-capex super-cycle and compounds book at mid-teens. The IRR math works and clears the index hurdle. But it is a leveraged (~7.6x), sector-concentrated, government-controlled lender whose biggest risks (a DISCOM-default cycle, a PSU owner who can dictate lending and capital policy) are exactly the ones the Munger/Buffett vault says to fear most in financials. So it grades as a genuine COMPOUND candidate — but only with a real margin of safety, which today's price does not offer. **Watch, buy lower.**
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Sovereign-linked funding and scale give a durable edge in power-sector lending [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** PSU-owner incentives can force uneconomic lending and dilute shareholder value [[align-incentives-with-downside-risk]]
+
 
 ## What the business actually does (in plain terms)
 

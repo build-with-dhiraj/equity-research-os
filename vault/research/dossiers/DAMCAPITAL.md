@@ -28,7 +28,6 @@ current_price: 154.99
 margin_of_safety_pct: 15.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Key-man / culture failure: "the moat IS Dharmesh Mehta ('Mr. DAM') plus a small senior team and a low-politics, employee-owned culture. His departure, incapacitation, or a wave of senior-banker attrition to a bulge-bracket competitor would impair the franchise structurally — this is the dominant, named risk for an intangible people-moat ([[moats-are-constantly-under-threat]])."
 - "Reputation / mandate-integrity event: "a mis-priced or mis-marketed marquee IPO, a regulatory censure, or a 'Left Lead' deal that blows up would erode the trust that is the entire asset. For a promoter-driven bank, lost issuer trust is not a fine — it is the business."
@@ -37,32 +36,17 @@ created: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 3.5
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[capital-allocation-matters]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # DAM Capital Advisors Ltd (DAMCAPITAL)
 
-> [!info] Dossier snapshot
-> Status: researching (flagged, cycle-timing idea — NOT a buy candidate at this price) · Conviction: 3/5 · Sector: Promoter-driven merchant bank (IB + institutional equities)
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ◐ partial · 4 Management: ✅ · 5 MoS: ❌ · 6 OppCost: ❌
-> Intrinsic value (normalized-earnings × fair cyclical multiple): **Rs 126 (low) / Rs 182 (base) / Rs 278 (high)** · Current price: **Rs 153.56** (NSE, 15-Jun-2026) · Margin of safety vs base IV: **+15.7%**
-> **BINDING IRR GATE — FAILS.** Conservative through-cycle expected long-term IRR ≈ **2.5–3.5%** (re-rating toward base IV over 5-7y), clearly BELOW the ~9-10% Nifty hurdle. The index is the disciplined default. The IRR only clears the gate in the author's *bull* case (~Rs 200cr PAT by ~FY29 *if* the market turns buoyant: +23-41% IRR) — a conditional cycle bet, not a conservative base.
-> Valuation: P/E ~14.9x trailing, but on **cyclically-cooling** earnings (FY26 PAT Rs 72.7cr, down from FY25 Rs 103.8cr boom); meaningless on a soft quarter (Q1/Q4 FY26 near-zero PAT). Trading ~46% off its 52-wk high (Rs 286) and ~66% off the post-IPO Rs 445 where retail bought.
-> Author's voice (zennivesh / Ankit Kanodia, SEBI RIA): rates it *"a high-cash-generating engine… run by a capable promoter… available at a throwaway valuation"* — but **"No holding. No recommendation,"** has it on his watchlist *"for a long time,"* and **has not pulled the trigger**: *"Maybe, soon. Or not. 🙂"*
-> **Verdict: WATCH** — own-list candidate only on a confirmed cycle bottom (the author's "Don't Predict, React — look 2-3 months after the bottom" discipline) or a deeper drawdown. Buy-below ~**Rs 137** (where the 25% MoS the conviction-3 bar requires would begin to clear).
-
 ## One-line thesis
 
-DAM Capital is a genuinely high-quality, asset-light, ~debt-free promoter-driven merchant bank run by a credible owner-operator (Dharmesh Mehta, who bought the business in a 2018 management buyout) —
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Strong returns persist due to a narrow but real trust-based moat in a tough market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Key-man risk means the moat could vanish if senior leaders exit [[prioritize-corporate-culture-and-morality]]
 
 
 ## What the business actually does (in plain terms)
