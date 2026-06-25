@@ -78,6 +78,14 @@ TAXONOMY_FILE = CONFIG_DIR / "event_taxonomy.json"
 
 SOURCE = "indmoney"
 
+# Shared, snapshot-backed sweep universe (FULL Action Dashboard ∪ held). The detector
+# PROCESSES whatever news the dump carries; the sweep universe defines which names SHOULD be
+# covered (and is what 71/72 sweep/verify). Used for --universe coverage reporting and to tag
+# each ingested ticker as on/off the sweep set — never to filter out events (we record every
+# item we are handed; off-universe names are reported, not dropped).
+sys.path.insert(0, str(SCRIPT_DIR))
+from held_universe import sweep_tickers  # noqa: E402  (degrade-safe: dashboard→held→legacy)
+
 # Severity ordering for "max severity" logic.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
 
@@ -504,6 +512,20 @@ def print_ingest_report(con: sqlite3.Connection, summary: dict) -> None:
     print("=" * 78)
     print(f"70_detect_material_events — ingest complete  ({datetime.now():%Y-%m-%d %H:%M})")
     print("=" * 78)
+    # The sweep universe is the FULL Action Dashboard ∪ held (~241+). The dump may cover only
+    # a subset on any given run (the agent/scrapers populate it incrementally); report the
+    # universe size + dump coverage so a partial dump is visible, never silently mistaken for
+    # "nothing material happened across the dashboard".
+    try:
+        universe = sweep_tickers()
+        dump_tickers = {t.upper() for t in summary["tickers"].keys()}
+        covered = sorted(dump_tickers & universe)
+        uncovered = sorted(universe - dump_tickers)
+        print(f"sweep universe={len(universe)} (full dashboard ∪ held)  "
+              f"dump covered {len(covered)}/{len(universe)}  "
+              f"not-in-dump-this-run={len(uncovered)}")
+    except Exception as exc:  # universe reporting must never break ingest
+        print(f"[warn] sweep-universe coverage unavailable ({exc})")
     print(
         f"items={summary['total_items']}  new_rows={summary['new_rows']}  "
         f"dup_rows={summary['dup_rows']}  material_rows={summary['material_rows']}"
@@ -515,6 +537,39 @@ def print_ingest_report(con: sqlite3.Connection, summary: dict) -> None:
         )
         rows = all_rows_for(con, ticker)
         print(_fmt_rows(rows))
+    print()
+
+
+def print_universe(dump_path: Path | None = None) -> None:
+    """Report the sweep universe (FULL dashboard ∪ held) and, if a dump exists, its coverage.
+
+    READ-ONLY: resolves the universe via the shared snapshot-backed resolver and inspects the
+    dump file; touches NO database, NO dossier, and NEVER the LOCKED dashboard. This is the
+    'what does the detector sweep' proof — it now sweeps the full Action Dashboard, not just
+    the ~90 INDmoney holdings."""
+    universe = sweep_tickers()
+    print("=" * 78)
+    print(f"70_detect_material_events — SWEEP UNIVERSE  ({datetime.now():%Y-%m-%d %H:%M})")
+    print("=" * 78)
+    print(f"sweep universe size: {len(universe)}  (FULL Action Dashboard ∪ held; "
+          f"re-derived live each cycle by build_sweep_universe.py)")
+
+    if dump_path is not None and dump_path.exists():
+        try:
+            dump = json.loads(dump_path.read_text())
+            dump_tickers = {t.upper() for t in (dump.get("tickers") or {}).keys()}
+        except (json.JSONDecodeError, OSError) as exc:
+            print(f"[warn] dump unreadable ({exc}); coverage skipped.")
+            dump_tickers = set()
+        covered = sorted(dump_tickers & universe)
+        uncovered = sorted(universe - dump_tickers)
+        print(f"dump: {dump_path}")
+        print(f"  covered this run: {len(covered)}/{len(universe)}")
+        print(f"  NOT in dump this run ({len(uncovered)}): "
+              f"{', '.join(uncovered[:20])}{' …' if len(uncovered) > 20 else ''}")
+    else:
+        print(f"(no dump at {dump_path} — universe size only)" if dump_path
+              else "(coverage not requested)")
     print()
 
 
@@ -684,6 +739,19 @@ def test_mode() -> None:
     print("[PASS] --query material filter")
 
     con.close()
+
+    # ---- sweep universe wiring: detector knows the FULL dashboard ∪ held set ----
+    # The live universe is snapshot-backed and degrade-safe; here we just assert the detector
+    # is wired to it (callable, returns a non-trivial set) and that print_universe runs
+    # read-only against a fixture dump without error. We don't pin the exact count (it tracks
+    # the live dashboard), but a healthy wiring yields well more than the ~90 held names.
+    uni = sweep_tickers()
+    assert isinstance(uni, set) and len(uni) >= 90, ("sweep universe too small", len(uni))
+    fixture_dump = tmp / "uni_dump.json"
+    fixture_dump.write_text(json.dumps({"tickers": {"BEL": {"news": []}}}), encoding="utf-8")
+    print_universe(fixture_dump)  # must not raise; read-only
+    print(f"[PASS] detector wired to sweep universe ({len(uni)} names; ≥90; dashboard∪held)")
+
     import shutil
     shutil.rmtree(tmp)
 
@@ -709,6 +777,9 @@ def main(argv: list[str]) -> int:
                         help="Lower bound event_date for --query (e.g. 2026-06-19).")
     parser.add_argument("--show-all", action="store_true",
                         help="Print ALL stored rows (including INFO) and exit.")
+    parser.add_argument("--universe", action="store_true",
+                        help="Print the sweep universe (FULL dashboard ∪ held) + dump "
+                             "coverage and exit. READ-ONLY; never touches the dashboard.")
     parser.add_argument("--db", default=str(DB_FILE),
                         help=f"SQLite path (default: {DB_FILE}).")
     parser.add_argument("--test", action="store_true",
@@ -717,6 +788,11 @@ def main(argv: list[str]) -> int:
 
     if args.test:
         test_mode()
+        return 0
+
+    # Universe report (read-only; no DB needed). Uses the requested dump path for coverage.
+    if args.universe:
+        print_universe(Path(args.dump))
         return 0
 
     con = connect(Path(args.db))
