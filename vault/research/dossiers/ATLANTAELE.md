@@ -27,23 +27,12 @@ current_price: 1881.0
 margin_of_safety_pct: -65.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "MPS dilution overhang: "promoter 87.28% must fall to ≤75% (SEBI minimum public shareholding) within the stipulated window — a structural ~12% supply overhang into a thin float, at a rich price."
 - "SHORT TRACK RECORD: "listed only 29-Sep-2025 — <1 year of public reporting, FY26 is the first full year as a listed company. A single restated/normalised year would void the 29% 'demonstrated' CAGR the whole bull case leans on."
 - "Sector overcapacity: "Atlanta is ~4x-ing capacity (16,000→63,000 MVA) at the same time as every peer (T&R, Shilchar, Voltamp, etc.). Synchronised capex in a cyclical commodity-adjacent business is the textbook setup for margin collapse 2-3 years out."
 - "Transmission-capex super-cycle rolls over: "transformer demand is cyclical and the entire sector is racing to add capacity. If industry-wide order inflow slows or order/sales ratio compresses, a 72x P/E de-rates violently — the author's own exit rule is 'when industry margins start falling.'"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Atlanta Electricals Ltd (ATLANTAELE)
@@ -57,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Atlanta is a genuinely excellent business — a debt-free, 47% ROCE high-voltage transformer maker riding India's transmission-capex super-cycle and migrating up the value chain from 220kV into the high
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

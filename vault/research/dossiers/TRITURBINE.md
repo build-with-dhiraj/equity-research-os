@@ -27,23 +27,14 @@ current_price: 672.0
 margin_of_safety_pct: -99.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-17
 - "InPractise — Triveni Turbine: "Indian Steam Turbine Market"
 dossier_date: 2026-06-17
 last_close: 677.0
 source_articles: 
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Triveni Turbine Ltd (TRITURBINE)
@@ -59,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-Triveni Turbine is India's dominant industrial steam turbine maker — a quasi-duopoly (60%+ domestic market share, ~85-90% combined with Shin Nippon) with a 6,000+ installed-base moat, 374 global paten
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Duopoly market share and aftermarket flywheel create a durable moat in an essential industry [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Stock price offers no margin of safety above conservative intrinsic value estimates [[margin-of-safety]]
 
 
 ## Business

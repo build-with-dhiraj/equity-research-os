@@ -29,22 +29,13 @@ current_price: 405.65
 margin_of_safety_pct: 0.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 6.5
 required_margin_of_safety_pct: 40
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Cohance Lifesciences Ltd (COHANCE)
@@ -60,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-Cohance is a credibly-backed Indian CDMO with real complex-chemistry optionality (ADC, oligonucleotides) and a new heavyweight at the helm (ex-Cipla CEO Umang Vohra), pitched by Sajal Kapoor as the "s
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Switching costs keep clients sticky once a molecule is validated at their site [[seek-enduring-moats]]
+**Worst:** Revenue depends on a few large, lumpy contracts that can vanish or delay [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

@@ -30,20 +30,12 @@ current_price: 2617.7
 margin_of_safety_pct: 3.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 2800
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Ratnamani Metals & Tubes Ltd (RATNAMANI)
@@ -58,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-Ratnamani is India's best-in-class specialty pipe manufacturer — stainless steel and carbon steel tubes for oil/gas, refineries, nuclear, and petrochemicals — with a 40-year track record, debt-free ba
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Customer qualification and metallurgical expertise create a high barrier in stainless steel pipes [[underappreciated-moats-in-commodity-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** Loss of cost or quality edge exposes the business to brutal price competition [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

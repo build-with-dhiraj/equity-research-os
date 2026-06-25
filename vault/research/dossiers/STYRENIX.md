@@ -28,19 +28,10 @@ current_price: 2273.5
 margin_of_safety_pct: 9.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
+  - "[[moats-matter-in-commodity-industries]]"
 ---
 
 # Styrenix Performance Materials Ltd (STYRENIX)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Styrenix is India's #1 ABS/SAN producer running a genuine, well-executed capacity-doubling and import-substitution story with credible smart-money holders — but it is a commodity-spread-driven, auto-c
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** SKU-level switching costs create genuine customer lock-in for specialty grades [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Import competition and lack of cost advantage make profits vulnerable to spread compression [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

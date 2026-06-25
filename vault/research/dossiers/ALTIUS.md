@@ -1,41 +1,28 @@
 ---
 note_type: dossier
 ticker: ALTIUS
-company: Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)
-sector: Telecom tower infrastructure (InvIT — yield instrument)
-status: watchlist
+company: "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)"
+sector: "Telecom tower infrastructure (InvIT — yield instrument)"
+verdict: WATCH
 conviction_level: 2
+status: watchlist
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
+iv_high: 155
 intrinsic_value_estimate: 132.59
+buy_below: 80
+sell_target: 155
 current_price: 170.0
 margin_of_safety_pct: -22.0
 required_mos_pct: 40
-buy_below: 80
-iv_high: 155
-sell_target: 155
-verdict: WATCH
-cites_principles:
-- '[[margin-of-safety-avoid-excessive-leverage]]'
-- '[[never-risk-catastrophic-loss]]'
-- '[[avoid-permanent-capital-loss]]'
-- '[[evaluate-multiple-business-factors]]'
-- '[[concentrate-on-understood-businesses]]'
-- '[[margin-of-safety-is-the-difference-between-market-price-and-equity]]'
-- '[[intrinsic-value-discount-to-value]]'
-- '[[purchase-price-drives-bond-return]]'
-- '[[inflation-erodes-bond-returns]]'
-- '[[compare-expected-returns-across-asset-classes]]'
-kill_criteria:
-- Jio counterparty/MSA impairment — a single-tenant annuity is only as good as Reliance. Any renegotiation, default signal, or 30-year MSA dilution structurally breaks the thesis (the whole 'bond' is one credit).
-- Rate shock — a sustained rise in the Indian risk-free rate that pushes the required yield above the achievable distribution yield; with Net Debt/AUM ~45% the unit price is gravity-sensitive and re-prices DOWN as rates rise.
-- Distribution coverage break — NDCF payout already ~98%; if Cash EBITDA stops covering interest + maintenance and the return-ON-capital portion of DPU shrinks (more of the headline becomes return-OF-capital), the 'income' is quietly liquidation.
-- Leverage creep toward the 70% SEBI ceiling, or the IPO/debt-reduction plan failing — leverage is the one variable that turns a steady toll into a wipe-out.
 created: 2026-06-11
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Altius Telecom Infrastructure Trust (BSE 543225)
@@ -53,7 +40,10 @@ created: 2026-06-11
 
 ## One-line thesis
 
-Altius is a "digital toll bridge" — a AAA-rated, Brookfield-sponsored telecom-tower InvIT whose cash flows are a 30-year, non-cancelable, inflation-escalated annuity from Reliance Jio across 257,000+ sites, structurally one of the widest moats in Indian infrastructure. But it is an **income instrument, not a compounder**, and at ₹170 the unit trades AT its NAV (₹170.77) on a ~9.26% headline yield that *barely* clears the ~9.5% required yield — and ~₹5.36 of the ₹15.64 DPU is **return OF your capital, not return ON it**, so the real income yield is only ~6%. The buy case is real but the buy *price* is not here: this is a name to own for the coupon **well below ₹130**, not at NAV.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Long-term inflation-protected rent stream from irreplaceable assets under a 30-year contract [[seek-enduring-moats]]
+**Worst:** Unit trades above intrinsic value with no margin of safety at current price [[margin-of-safety]]
+
 
 ## What the business actually does (in plain terms)
 

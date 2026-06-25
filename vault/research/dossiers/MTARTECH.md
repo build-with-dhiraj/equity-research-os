@@ -27,19 +27,11 @@ current_price: 8442.5
 margin_of_safety_pct: -90.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # MTAR Technologies Ltd (MTARTECH)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-MTAR is India's most credentialed precision-engineering house for nuclear reactors, ISRO launch vehicles, and fuel-cell hot boxes — a niche-moat contractor with a structurally growing order book — but
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** MTAR is a qualified-vendor monopoly for mission-critical nuclear and aerospace assemblies [[seek-enduring-moats]]
+**Worst:** Bloom Energy order concentration exposes MTAR to major single-customer risk [[actively-seek-disconfirming-evidence]] [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

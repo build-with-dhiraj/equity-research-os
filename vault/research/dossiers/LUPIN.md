@@ -27,22 +27,14 @@ current_price: 2328.3
 margin_of_safety_pct: -10.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 beats_index_hurdle: false
 pitched_by: antifragilethinking
 source_capture: extracted/research/source_captures/LUPIN.md
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
 ---
 
 # Lupin Ltd (LUPIN)
@@ -57,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Lupin is a genuinely recovered quality pharma — a once-stumbling large-cap that fixed its balance sheet and tripled returns on capital — but it is a US-generics-exposed business whose moat is the hard
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** India branded and inhalation specialty franchises offer some durable moat against pure generics erosion [[seek-enduring-moats]]
+**Worst:** US generics profits are unpredictable and a single FDA warning can erase a year of earnings [[actively-seek-disconfirming-evidence]] [[accept-uncertainty-and-avoid-overconfidence]]
 
 
 ## What the business actually does (in plain terms)

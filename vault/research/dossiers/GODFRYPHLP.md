@@ -27,19 +27,10 @@ current_price: 2252.7
 margin_of_safety_pct: -52.1
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
 ---
 
 # Godfrey Phillips India Ltd (GODFRYPHLP)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Godfrey Phillips is a high-quality tobacco franchise with real pricing power, decent ROCE, and a rising share of ITC's market — but it is a Marlboro licensee (not the owner), faces governance risk fro
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Brand loyalty and addiction give strong pricing power and recurring revenue [[seek-moats-and-owner-minded-management]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Stock trades far above intrinsic value with major governance and license risks [[seek-moats-and-owner-minded-management]]
 
 
 ## What the business actually does (in plain terms)

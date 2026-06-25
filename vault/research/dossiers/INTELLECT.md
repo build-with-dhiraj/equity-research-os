@@ -27,20 +27,9 @@ current_price: 743.85
 margin_of_safety_pct: -23.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Per-deal economics deteriorate: "license realization and NPS-driven repeat revenue (~85-90% of total) slip, exposing churn dependency on high LTV that the whole thesis rests on."
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
 ---
 
 # Intellect Design Arena Ltd (INTELLECT)
@@ -54,7 +43,9 @@ cites_principles:
 
 ## One-line thesis
 
-Intellect is a credible, comprehensible BFSI product company — cloud-native, API-first banking/insurance software sold across 97 countries as the "picks and shovels" of bank digital transformation — b
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

@@ -3,47 +3,35 @@ note_type: dossier
 ticker: VAIBHAVGBL
 company: "Vaibhav Global Ltd"
 sector: "Omni-channel direct retail — fashion jewellery, gemstones & lifestyle (TV home-shopping + digital)"
-status: reviewed
+verdict: WATCH
 conviction_level: 3
+forensic_verdict: CLEAN
+status: reviewed
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: caution
 filter_6_opportunity_cost: partial
-intrinsic_value_low: 190
 intrinsic_value_estimate: 250
+intrinsic_value_low: 190
 intrinsic_value_high: 320
 current_price: 253.71
 margin_of_safety_pct: 1.5
 required_mos_pct: 25
 clears_bar: false
-verdict: WATCH
-forensic_verdict: CLEAN
-cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[business-model-matters-in-capital-returns]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[invest-in-strong-brands-with-moats]]"
+created: 2026-06-18
+- "EBITDA margin failing to expand toward 12%+ over 3 years: "the structural thesis rests on operating leverage from digital mix-shift and in-house manufacturing; flat-or-declining margin in a business with 8% revenue CAGR is not a compounder."
+- "Secular cord-cutting accelerating beyond the digital-sales offset: "if US/UK TV household reach declines materially and digital does not compensate, the distribution moat dissolves and unit economics collapse."
 kill_criteria:
   - "Secular cord-cutting accelerating beyond the digital-sales offset: if US/UK TV household reach declines materially and digital does not compensate, the distribution moat dissolves and unit economics collapse."
   - "EBITDA margin failing to expand toward 12%+ over 3 years: the structural thesis rests on operating leverage from digital mix-shift and in-house manufacturing; flat-or-declining margin in a business with 8% revenue CAGR is not a compounder."
   - "Promoter (Sunil Agrawal / Brett Enterprises) selling a material block of their 57% stake — founder-led ethos is the only management quality anchor; a large secondary sale changes the character of the business."
   - "Amazon Live / TikTok Shop / social commerce at scale displacing the TV-and-digital omni-channel model before the company completes its digital pivot to 50%+ — the disruption risk is real and the moat here is narrower than it appears."
   - "Revenue growth decelerating structurally below 8% for two consecutive years (i.e., the company stops growing) — at sub-10% EBITDA margins, a zero-growth business at 16x P/E has no margin of safety and limited owner-earnings growth."
-created: 2026-06-18
+cites_principles:
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-predictable-businesses]]"
 ---
 
 # Vaibhav Global Ltd (VAIBHAVGBL) — Stage-1 Dossier
@@ -58,7 +46,10 @@ created: 2026-06-18
 
 ## One-line thesis
 
-Vaibhav Global is an asset-light, vertically-integrated direct-to-consumer retailer of fashion jewellery — profitable, cash-generative, and founder-managed — but the moat rests on a TV-distribution channel in secular decline and margins that are structurally lower than world-class consumer brands; it is a good business at a fair price, not a wonderful business at a wonderful price, and at Rs 254 it carries no meaningful margin of safety against the correct intrinsic value range.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Owns both its TV channels and manufacturing, protecting margins and customer trust [[seek-moats-and-owner-minded-management]]
+**Worst:** TV home-shopping faces real disruption risk from cord-cutting and social commerce [[seek-predictable-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

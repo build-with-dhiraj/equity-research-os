@@ -27,7 +27,6 @@ current_price: 1670.2
 margin_of_safety_pct: -27.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Free Press Journal — CARE Ratings Q4 FY26: "Profit +23%, Revenue Rs 130.7 crore (May 2026)"
 - "Recurrence of governance/integrity failures: "the IL&FS forensic audit confirmed employee-level conflicts of interest. If the post-2022 management does not maintain clear separation, the moat is impaired from within."
@@ -36,16 +35,8 @@ dossier_date: 2026-06-18
 last_close: 1641
 source_articles: 
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # CARE Ratings Ltd (CARERATING)
@@ -61,7 +52,9 @@ cites_principles:
 
 ## One-line thesis
 
-CARE Ratings is India's third-largest SEBI-mandated credit rating agency — a regulatory toll-booth on the fixed-income market with a genuine (though narrower than CRISIL/ICRA) moat, asset-light econom
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Recurring rating fees with high returns and low capital needs support owner earnings [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** A major rating credibility failure would permanently damage trust and the business moat [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

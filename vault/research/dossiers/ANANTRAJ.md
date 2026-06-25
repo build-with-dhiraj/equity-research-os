@@ -27,21 +27,12 @@ current_price: 520.0
 margin_of_safety_pct: -84.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "DC execution fails: "leasing velocity slows materially, Manesar/Panchkula capacity utilisation stays below ~50% for 2+ years after commissioning."
 - "Policy reversal: "the 2047 data-centre tax-incentive framework is diluted or withdrawn — the entire annuity thesis rests on this pillar."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Anant Raj Limited (ANANTRAJ)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Anant Raj is a Delhi-NCR real-estate developer that owns brownfield land at Manesar and Panchkula and is converting it into AI data-center capacity ahead of India's 2047 data-centre policy tailwind —
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Shovel-ready brownfield sites give an early-mover advantage for data-centre leasing [[seek-enduring-moats]]
+**Worst:** Market price bakes in nearly double the demonstrated growth rate, margin of safety is negative [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

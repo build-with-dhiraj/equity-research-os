@@ -27,22 +27,15 @@ current_price: 3850.0
 margin_of_safety_pct: -9.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Capex up-cycle reverses: "order pipeline stops growing and utilisation drops below ~70%, exposing that ROCE 50% was a peak-cycle artefact, not a structural moat."
 - "Customer/geography concentration shock: "a sustained hit to the ~48% export book (notably the US ~18-19% under tariff volatility, or Middle East ~30%) without domestic offset."
 - "Margin normalisation: "EBITDA margin (29-31%) compresses toward the 15-18% industry average as the new 6,500 MVA capacity (and competitor capacity) floods the low/medium-voltage segment Shilchar competes in."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Shilchar Technologies Ltd (SHILCHAR)
@@ -55,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Shilchar is a genuinely excellent small-cap niche transformer maker — debt-free, ROCE ~50%, ~48% exports, riding a real multi-decade grid/renewable capex tailwind — but the financial signature is almo
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Premium margins from engineering and certification edge in essential transformer markets [[underappreciated-moats-in-commodity-businesses]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Returns likely unsustainable as overcapacity and margin compression threaten profits [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

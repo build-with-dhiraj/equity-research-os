@@ -29,20 +29,11 @@ current_price: 2733.2
 margin_of_safety_pct: -40.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 intrinsic_value_base: 2200
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Asian Paints Ltd (ASIANPAINT)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Asian Paints is one of India's finest consumer franchises — 50% market share, strong brand, ~₹5,600 Cr FCF, and decades of high-ROCE compounding — but the first genuine competitive disruption in its h
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Lowest-cost manufacturing network gives a durable edge in essential paints [[low-cost-producer-as-strong-moat]]
+**Worst:** Distribution moat is weakening as rivals buy dealer loyalty in a commoditized market [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

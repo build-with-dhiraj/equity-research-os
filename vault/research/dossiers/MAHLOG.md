@@ -27,20 +27,11 @@ current_price: 356.1
 margin_of_safety_pct: -74.1
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Q4 FY26 profit proves to be a one-off: "PAT relapses to break-even or loss for 2+ of the next 4 quarters — the 'return to profitability' narrative was a restructuring blip, not a durable margin step-up."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Mahindra Logistics Ltd (MAHLOG)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Mahindra Logistics is a structurally low-margin third-party-logistics (3PL) operator that just printed its first clearly profitable quarter after two years of GAAP losses — the bull case is an early-i
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** The business model is easy to understand and explain [[seek-enduring-moats]]
+**Worst:** Structurally low margins and no durable moat keep returns below cost of capital [[moats-are-hard-to-maintain]]
 
 
 ## Source — what the writer actually said (and the honest gap)

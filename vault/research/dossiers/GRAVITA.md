@@ -27,19 +27,10 @@ current_price: 1745.6
 margin_of_safety_pct: -55.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Gravita India Ltd (GRAVITA)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Gravita is India's largest and best-run lead recycler — a genuine scale-and-procurement advantage riding a real EPR-driven circular-economy megatrend — but it is a thin-margin, working-capital-heavy c
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Gravita has India's strongest scrap-procurement network benefiting from regulatory tailwinds [[seek-enduring-moats]]
+**Worst:** Thin margins and high working capital make earnings vulnerable to spread compression [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

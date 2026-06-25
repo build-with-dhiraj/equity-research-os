@@ -27,22 +27,12 @@ current_price: 3990.0
 margin_of_safety_pct: -41.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "ER&D moat proves cyclical-not-structural: "the FY26 PAT de-growth (-20%) and ROCE slide (40%→27%) continue for another 2-3 years, confirming the 'flywheel' was an up-cycle illusion rather than a durable franchise."
 beats_index_hurdle: false
 expected_irr_pct: 7.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[invest-only-when-value-is-obvious]]"
 ---
 
 # Tata Elxsi Ltd (TATAELXSI)
@@ -58,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Tata Elxsi is an elite-quality, near-debt-free Tata-pedigree design-and-engineering-services franchise (ROCE historically 30-40%, asset-light, clean owner-earnings) that Sajal Kapoor pitches as a self
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** NEEDS_REVIEW
+**Worst:** Earnings and margins fall sharply when client R&D budgets are cut [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

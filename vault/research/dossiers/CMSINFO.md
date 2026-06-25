@@ -3,8 +3,9 @@ note_type: dossier
 ticker: CMSINFO
 company: "CMS Info Systems Ltd"
 sector: "Cash logistics & managed business services (ATM cash management, retail cash, banking automation, AIoT remote monitoring)"
-status: studied
+verdict: WATCH
 conviction_level: 2
+status: studied
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: partial
@@ -14,36 +15,18 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 254.0
 intrinsic_value_low: 203.0
 intrinsic_value_high: 320.0
+buy_below: 152.4
 current_price: 299.6
 margin_of_safety_pct: -18.0
-buy_below: 152.4
-verdict: WATCH
-cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[margin-of-safety-against-uncertainty]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[avoid-false-precision]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[beware-pavlovian-association-bias]]"
+created: 2026-06-16
 kill_criteria:
   - "Cash-in-circulation finally rolls over structurally (not a quarter dip) — UPI/CBDC erodes the cash substrate the whole franchise tolls. Watch RBI CIC and ATM-deployment trends, not headline revenue."
   - "ROCE keeps sliding below the ~12% cost-of-capital line as the AIoT/remote-monitoring pivot absorbs capital at lower returns than the legacy cash-logistics route network."
   - "Price-war in organized cash logistics (Hitachi-Writer, AGS) compresses the per-route/per-ATM yield that is the cost-advantage moat; revenue-per-ATM turns structurally down."
   - "The HAWKAI/Securens AIoT diversification fails to earn its cost of capital — capex stays elevated and FCF stays negative for multiple years with no return payoff."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # CMS Info Systems Ltd (CMSINFO)
@@ -58,7 +41,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-CMS is India's dominant organized cash-logistics company — ~42% of the organized market and ~46% of all outsourced ATMs — a genuine scale/route-density/RBI-trust moat that throws off cash and pays a buyback floor, but it tolls a substrate (physical cash) that the long arc of UPI/digital payments is structurally thinning, its returns on capital are visibly compressing (ROCE 24%→16% in three years), FY26 free cash flow turned negative on an unproven AIoT pivot, and at ₹299.6 it trades *above* a conservative intrinsic value — a great franchise at the wrong price with a secular question mark, i.e. a WATCH, not a lifelong hold.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Scale and compliance create a durable cost-advantage moat in cash logistics [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** UPI and CBDC erode the cash substrate, shrinking the core business runway [[align-incentives-with-downside-risk]]
+
 
 ## What the business actually does (in plain terms)
 

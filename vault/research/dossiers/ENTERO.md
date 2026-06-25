@@ -28,19 +28,10 @@ current_price: 1094.5
 margin_of_safety_pct: -39.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[focus-on-sustained-high-return-on-capital]]"
-  - "[[avoid-low-or-declining-return-on-equity]]"
-  - "[[capital-allocation-requires-patience-and-value-discipline]]"
-  - "[[patience-in-capital-allocation]]"
-  - "[[buy-businesses-with-good-economics-great-managers-and-fair-prices]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Entero Healthcare Solutions Ltd (ENTERO)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Entero is executing a credible buy-and-build consolidation of India's hopelessly fragmented pharma and MedTech distribution market, but the economics have not yet demonstrated the margin inflection th
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Scale and ERP platform create some moderate pharmacy switching costs [[seek-moats-and-owner-minded-management]]
+**Worst:** Losing a major manufacturer can gut high-margin revenue and block moat durability [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

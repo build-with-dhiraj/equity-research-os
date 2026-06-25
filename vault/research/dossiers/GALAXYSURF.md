@@ -24,22 +24,17 @@ clears_bar: false
 conviction: 3
 data_quality: "SOURCED (yfinance statements FY23-FY26)"
 cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[avoid-investments-you-cannot-understand]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Galaxy Surfactants (GALAXYSURF) — v2 dossier
 ## One-line thesis
 
-Galaxy Surfactants is India's leading maker of surfactants and specialty care ingredients — the active chemicals that go into shampoos, body washes, skin creams, toothpaste, baby care and home-care fo
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Sticky customer relationships and specialty IP create a real but narrow moat [[seek-enduring-moats]]
+**Worst:** Returns on capital are falling and the moat is under constant threat [[moats-are-constantly-under-threat]] [[moats-are-hard-to-maintain]]
 
 
 ## What the business is

@@ -27,21 +27,13 @@ current_price: 598.05
 margin_of_safety_pct: -32.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Customer concentration bites: "loss or in-sourcing by one of the anchor clients (Cipla / Sun / Dr Reddy's / Alembic / Dabur) reveals the 'services everyone' scale story is actually fragile dependence."
 - "The thesis is unverifiable: "the writer's (Sajal Kapoor's) actual reasoning stays paywalled and no independent disconfirming read emerges — I would be buying on borrowed conviction, which is itself a kill per [[do-not-outsource-your-investment-judgment]]."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Akums Drugs & Pharmaceuticals Ltd (AKUMS)
@@ -55,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Akums is India's largest pharma CDMO — it manufactures roughly a quarter to a third of all integrated medicines sold in India by volume and supplies nearly every major Indian pharma brand — but it is
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Akums is the dominant, regulator-compliant toll-booth for Indian pharma manufacturing [[seek-enduring-moats]]
+**Worst:** Margins and returns are threatened by price controls, customer concentration, and regulatory risk [[actively-seek-disconfirming-evidence]] [[moats-are-constantly-under-threat]]
 
 
 ## Author's voice (what the writer actually said — and the honest gap)

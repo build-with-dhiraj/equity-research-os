@@ -27,19 +27,10 @@ current_price: 2087.7
 margin_of_safety_pct: -43.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Azad Engineering Ltd (AZAD)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Azad is a real precision-engineering moat — hard-to-make turbine blades and airfoils for global aerospace, energy and oil-&-gas OEMs, with a ₹6,500 Cr order book giving 5-6 years of revenue visibility
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Sticky supplier status from tough qualification and high switching costs protects long-term value [[competitive-advantages-increase-value-over-time]]
+**Worst:** Negative free cash flow and high capex threaten long-term returns in a complex business [[superior-management-matters-more-in-complex-businesses]]
 
 
 ## What the business actually does (in plain terms)

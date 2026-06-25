@@ -27,20 +27,12 @@ current_price: 495.6
 margin_of_safety_pct: -172.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Commodity/replicable engineering: "a competitor (domestic or Chinese) matches the stainless-steel flow-component spec at lower cost, compressing the value-added margin the bull case extrapolates."
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
   - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Aeroflex Industries Ltd (AEROFLEX)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Aeroflex makes stainless-steel braided/flexible hoses, bellows and expansion joints — the "invisible plumbing" of industrial flow systems, exported to 80+ countries — and is pivoting a slice of capaci
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Essential industrial products with process know-how and certifications support reasonable returns [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Narrow moat and commodity risk mean technology or customers can erode owner value [[technology-can-destroy-commodity-businesses]] [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

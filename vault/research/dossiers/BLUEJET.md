@@ -29,7 +29,6 @@ current_price: 512.95
 margin_of_safety_pct: -32.1
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Owner-earnings divergence: "reported PAT keeps printing while FCF stays thin/negative on perpetual greenfield capex — the business never actually converts profit to distributable cash across a full cycle."
 - "The CDMO 'optionality' fails to convert: "Bempedoic ramp stalls, Esperion further diversifies away from the supply chain, and the Phase-III pipeline does not graduate — leaving a richly-priced contrast-media-plus-saccharin core that no longer justifies a 30x+ multiple."
@@ -37,16 +36,8 @@ beats_index_hurdle: false
 expected_irr_pct: 6.9
 required_margin_of_safety_pct: 25
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Blue Jet Healthcare Ltd (BLUEJET)
@@ -62,7 +53,9 @@ cites_principles:
 
 ## One-line thesis
 
-Blue Jet is a genuinely moaty "invisible supplier" — the validated intermediates maker sitting inside the contrast-media oligopoly (GE, Bracco, Guerbet, Bayer) and the last non-Chinese pharma-grade sa
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Sells validated intermediates to all four global contrast-media giants, insulated by their moat [[seek-enduring-moats]]
+**Worst:** Stock trades above intrinsic value, leaving no margin of safety for execution risk [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

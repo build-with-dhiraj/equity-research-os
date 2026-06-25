@@ -27,18 +27,10 @@ current_price: 211.94
 margin_of_safety_pct: -40.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # RITES Ltd (Rail India Technical and Economic Service)
@@ -52,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-RITES is the government's own railway consultancy and export arm — competent, clean FCF, record order book — but the government is simultaneously the 72% promoter, the dominant customer, and the entit
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Statutory export monopoly and essential rail consultancy create a simple, understandable business [[seek-predictable-businesses]]
+**Worst:** Assignment volume and export orders depend on government policy that can shift or be withdrawn [[beware-of-unsustainable-government-dependency]]
 
 
 ## What the business actually does (in plain terms)

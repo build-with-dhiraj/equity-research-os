@@ -29,20 +29,12 @@ current_price: 1008.7
 margin_of_safety_pct: -70.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 intrinsic_value_base: 346
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Godrej Consumer Products Ltd (GODREJCP)
@@ -57,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-GCPL owns India's dominant household insecticides franchise (Goodknight/HIT, ~48% value share), a strong soaps position (#2 by volume), and the #1 volume position in hair colour — durable FMCG brands
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Trusted mass-market brands with strong repeat purchase habits and science-backed moat [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Shares trade far above intrinsic value, offering no margin of safety for new investors [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

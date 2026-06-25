@@ -24,22 +24,14 @@ clears_bar: false
 conviction: 3
 data_quality: GOOD
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
 ---
 
 # Honeywell Automation India Ltd (HONAUT)
 ## One-line thesis
 
-Honeywell Automation India Ltd — v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business is (understanding gate — IN circle)

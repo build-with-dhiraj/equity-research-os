@@ -3,8 +3,9 @@ note_type: dossier
 ticker: PERSISTENT
 company: "Persistent Systems Ltd"
 sector: "IT services / digital engineering & product engineering"
-status: watch
+verdict_v2: WATCH
 conviction_level: 3
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -14,43 +15,24 @@ filter_6_opportunity_cost: partial
 intrinsic_value_estimate: 3800.0
 intrinsic_value_low: 3000.0
 intrinsic_value_high: 4800.0
-current_price: 4890.5
-margin_of_safety_pct: -28.7
-required_margin_of_safety_pct: 25.0
-expected_irr_pct: 6.0
-beats_index_hurdle: false
 buy_below: 2850.0
 sell_target: 4800.0
-verdict_v2: WATCH
+current_price: 4890.5
+margin_of_safety_pct: -28.7
+created: 2026-06-16
+beats_index_hurdle: false
+expected_irr_pct: 6.0
 pitched_by: "antifragilethinking (Sajal Kapoor)"
-source_capture: "/Users/pw/invest/extracted/research/source_captures/PERSISTENT.md"
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[measure-investments-against-alternatives]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[beware-pavlovian-association-bias]]"
+required_margin_of_safety_pct: 25.0
+source_capture: /Users/pw/invest/extracted/research/source_captures/PERSISTENT.md
 kill_criteria:
   - "AI-native delivery structurally breaks the headcount-linked services model — revenue/employee and gross margin de-rate for years (not a quarter), proving the moat was a labour-arbitrage artifact rather than durable domain IP."
   - "Growth decelerates below ~12-14% while the multiple stays >28x — i.e. paying a product multiple for a services grower that has stopped growing like one; the de-rating then compounds the earnings miss."
   - "Capital allocation turns empire-building — a large, off-strategy, dilutive acquisition at a high multiple, or buybacks/issuance that signal management is no longer owner-minded."
   - "Client/vertical concentration shock (BFSI or Healthcare & Life Sciences) or a top-account loss that exposes the revenue base as less diversified than the headline suggests."
-created: 2026-06-16
+cites_principles:
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Persistent Systems Ltd (PERSISTENT)
@@ -65,7 +47,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Persistent is a high-quality, net-cash digital-engineering compounder — sustained ~28–29% ROCE, ~21% revenue / ~26% PAT CAGR over FY23→FY26, and FCF roughly tripled — but at **41× trailing / 28× forward and ~10× book** the market is already paying a product multiple for a services business, leaving **no margin of safety** and a conservative forward IRR that does not clearly beat the index. The bull case rests entirely on mid-20s% growth *holding* while the multiple *does not* compress toward IT-services norms — which is precisely the durability bet Munger's "moats are hard to maintain / constantly under threat" lens (here: AI disruption to a headcount-linked model) tells me to discount, not assume.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Sustained high returns on capital with minimal tangible asset base [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** AI-native delivery threatens to erode the moat and de-rate margins for years [[moats-are-constantly-under-threat]]
+
 
 ## Author's voice (what the writer actually said — grounded in the capture)
 

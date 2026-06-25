@@ -27,20 +27,11 @@ current_price: 40040.0
 margin_of_safety_pct: -43.2
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Multiple de-rating: "bought at ~41x trailing / ~43% above conservative fair value, a reversion to a normal 25-30x band is a permanent ~30-40% capital loss even if the business does fine."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
 # Bosch Ltd (BOSCHLTD)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Bosch Ltd is the Indian listed arm of Robert Bosch GmbH — a genuinely high-quality, net-cash, ~20-24%-ROCE auto-components franchise with a real technology/scale moat in powertrain, fuel-injection, mo
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Bosch is the embedded, hard-to-displace supplier of safety-critical auto parts in India [[competitive-advantages-increase-value-over-time]]
+**Worst:** The stock price is far above intrinsic value, so the margin of safety is inadequate [[prepare-for-disaster-with-cash-and-clarity]]
 
 
 ## What the business actually does (in plain terms)

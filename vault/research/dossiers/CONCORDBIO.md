@@ -27,21 +27,12 @@ current_price: 1335.2
 margin_of_safety_pct: -85.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Promoter (Vaid family) capital-allocation drift: "a large debt-funded or off-moat acquisition, or pledge creep, breaking the clean owner-operator setup."
 - "The FY26 earnings air-pocket proves structural, not cyclical: "a second consecutive year of falling API revenue / ROCE stuck near ~14% would mean the immunosuppressant cash engine is being competed away (price erosion in a generic API), not just timing — the 'delayed vs broken' test resolving to broken."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Concord Biotech Ltd (CONCORDBIO)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Concord Biotech is a genuinely-moated fermentation-API specialist — debt-free, owner-operated, zero-483, ~24% mid-cycle ROCE, making hard-to-replicate molecules where customers don't re-qualify suppli
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Buyers rarely switch from Concord due to high qualification costs and regulatory hurdles [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** The stock is priced above intrinsic value, so margin of safety is inadequate [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,21 +27,12 @@ current_price: 1195.5
 margin_of_safety_pct: -144.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Buy-trigger, not kill: "a price far below a conservative IV (a real margin of safety) rather than ~18% off the 52-week high — the writer's own 'plummeting price = MoS entry' has NOT arrived; entry today is above even the high-case IV."
 - "Permanent disqualifier if it fires: "equity raised to plug operating losses, or cumulative FCF stays negative across the next multi-year capex cycle — the signature of a business that consumes owner cash while growing the top line. 4-yr cumulative FCF is already ~ -Rs 19.5cr."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[accept-uncertainty-and-avoid-overconfidence]]"
 ---
 
 # Unimech Aerospace & Manufacturing Ltd (UNIMECH)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Unimech is a real, high-certification aerospace-and-defence precision-engineering CDMO with genuine operational strengths (build-to-print/build-to-spec tooling, jigs, fixtures and sub-assemblies, ~70%
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Certification barriers limit competition and support high-margin, repeatable precision work [[seek-enduring-moats]]
+**Worst:** Project lumpiness and unproven earnings make future cash flows highly unpredictable [[accept-uncertainty-and-avoid-overconfidence]]
 
 
 ## What the business actually does (in plain terms)

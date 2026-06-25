@@ -27,19 +27,10 @@ current_price: 4637.9
 margin_of_safety_pct: -23.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-17
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # AIA Engineering Ltd (AIAENG)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-AIA Engineering is India's pre-eminent — and globally the second-largest — producer of high-chrome grinding media, selling a mission-critical industrial consumable into mining and cement operations ac
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Indian manufacturing cost edge enables both quality and price advantage over global rivals [[low-cost-producer-as-strong-moat]]
+**Worst:** Export model is highly vulnerable to anti-dumping duties in key markets [[avoid-commoditized-businesses]]
 
 
 ## Business

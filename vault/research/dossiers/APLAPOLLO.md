@@ -3,8 +3,9 @@ note_type: dossier
 ticker: APLAPOLLO
 company: "APL Apollo Tubes Ltd"
 sector: "Structural steel tubes & hollow sections (steel converter / building material)"
-status: graded
+verdict: WATCH
 conviction_level: 3
+status: graded
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -16,23 +17,19 @@ intrinsic_value_low: 951.0
 intrinsic_value_high: 2326.0
 current_price: 1842.0
 margin_of_safety_pct: -10.0
-verdict: WATCH
-cites_principles:
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[industry-context-matters]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[quality-over-cheapness]]"
+created: 2026-06-16
+- "Loss of the low-cost-producer edge: "a competitor matches DFT (direct-forming) scale economics, or steel input access erodes the cost gap, turning the moat into pure commodity competition."
+- "Promoter (Sanjay Gupta family) capital-allocation drift: "empire-building acquisitions, related-party leakage, or pledge build-up against the currently clean balance sheet."
 kill_criteria:
   - "Loss of the low-cost-producer edge: a competitor matches DFT (direct-forming) scale economics, or steel input access erodes the cost gap, turning the moat into pure commodity competition."
   - "A steel-price down-cycle compresses spreads while inventory is high — the FY23 setup (negative FCF, margin squeeze) repeating but structurally rather than for one year."
   - "The volume-growth runway stalls (capacity ramp toward 5MT does not convert to volume / the building-material penetration thesis breaks) while the stock still carries a 40x+ multiple — multiple de-rating without earnings to catch it."
   - "Promoter (Sanjay Gupta family) capital-allocation drift: empire-building acquisitions, related-party leakage, or pledge build-up against the currently clean balance sheet."
-created: 2026-06-16
+cites_principles:
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
 ---
 
 # APL Apollo Tubes Ltd (APLAPOLLO)
@@ -46,7 +43,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-APL Apollo is India's dominant structural-steel-tube maker — a real low-cost-producer moat (DFT/direct-forming technology + national scale + the "Apollo" brand and distribution) sitting *inside* a fundamentally commodity industry, which is why it earns 29% ROCE on a 5.4% net margin and why Munger's vault simultaneously says "moats matter in commodity industries" **and** "it is very hard and dangerous to make money in commoditized businesses." The business is admirable; at ~42x trailing earnings the price already pays in full for the volume-growth runway, so it clears the quality bar but fails the margin-of-safety and index-hurdle gates. **WATCH, not FOREVER, not even a BUY today.**
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Lowest-cost producer with scale and brand edge in a tough commodity industry [[low-cost-producer-as-strong-moat]] [[moats-matter-in-commodity-industries]]
+**Worst:** If cost edge erodes, business reverts to pure commodity competition and profits collapse [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

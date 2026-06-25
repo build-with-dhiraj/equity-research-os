@@ -27,19 +27,10 @@ current_price: 6720.0
 margin_of_safety_pct: -37.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
 ---
 
 # Garware Hi-Tech Films Ltd (GRWRHITECH)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Garware is a genuinely good specialty-films business — debt-free, brand-led, quietly pivoting from exporter to consumer brand — but at Rs 6,298 the market is paying for a perfect execution of an ambit
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Brand trust and application ecosystem support premium pricing in specialty films [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
+**Worst:** US tariffs or Chinese price war could erode brand premium and export revenue [[focus-on-long-term-brand-value]]
 
 
 ## What the business actually does (in plain terms)
