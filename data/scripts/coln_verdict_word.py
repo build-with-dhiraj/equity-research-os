@@ -108,6 +108,13 @@ _SLUG_RE = re.compile(r"\s*\[\[([^\]|]+)(?:\|[^\]]+)?\]\]")
 _VERDICT_LINE = re.compile(r"^\*\*Verdict:\*\*\s*(.+?)\s*$", re.MULTILINE)
 _BEST_LINE = re.compile(r"^\*\*Best:\*\*\s*(.+?)\s*$", re.MULTILINE)
 _WORST_LINE = re.compile(r"^\*\*Worst:\*\*\s*(.+?)\s*$", re.MULTILINE)
+# Optional fourth labelled line carrying the latest material-event 📰 segment:
+#   **News:** 2026-05-26 — secures major defence order
+# The date is "YYYY-MM-DD"; the clause follows an em-dash separator. News is
+# OPTIONAL — a block without it is still a valid structured block (see
+# has_structured_block, which requires only Verdict/Best/Worst).
+_NEWS_LINE = re.compile(
+    r"^\*\*News:\*\*\s*(\d{4}-\d{2}-\d{2})\s*[—–-]\s*(.+?)\s*$", re.MULTILINE)
 # Inside the Verdict line: "HOLD (WATCH, conviction 4/5)" -> word=HOLD, raw=WATCH, conv=4
 _VERDICT_PARTS = re.compile(
     r"^([A-Z]+)\s*\(\s*([A-Z_]+)\s*(?:,\s*conviction\s*([0-9]+)\s*/\s*5)?\s*\)"
@@ -150,13 +157,19 @@ def render_structured_block(
     worst: str,
     best_slugs: list[str] | None = None,
     worst_slugs: list[str] | None = None,
+    news: tuple[str, str] | None = None,
 ) -> str:
     """Render the canonical `## One-line thesis` BODY (the text after the heading).
 
     The verdict line shows the plain WORD plus the underlying verdict_v2 word +
     conviction in parens, e.g. `HOLD (WATCH, conviction 4/5)`. best/worst are the
     plain clauses; each gets its grounding [[slug]]s appended (deduped, only those
-    not already inline in the clause)."""
+    not already inline in the clause).
+
+    When `news` is a (date, clause) pair, a FOURTH labelled line is appended:
+        **News:** <YYYY-MM-DD> — <clause>
+    so the block round-trips through parse_structured_block. News is OPTIONAL: a
+    block rendered without it is still a valid structured block."""
     word = verdict_word(
         verdict_v2,
         status=status,
@@ -177,15 +190,25 @@ def render_structured_block(
 
     bline = f"**Best:** {_with_slugs(best, best_slugs)}"
     wline = f"**Worst:** {_with_slugs(worst, worst_slugs)}"
-    return f"{vline}\n{bline}\n{wline}"
+    lines = [vline, bline, wline]
+    if news:
+        ndate, nclause = news
+        ndate = (ndate or "").strip()
+        nclause = strip_slugs(nclause or "").strip()
+        if ndate and nclause:
+            # 📰 reportage is verdict-neutral; the clause is NOT prefixed with the
+            # verdict word. Stored with an em-dash separator the parser expects.
+            lines.append(f"**News:** {ndate} — {nclause}")
+    return "\n".join(lines)
 
 
 def parse_structured_block(thesis_body: str) -> dict | None:
     """Parse a structured block back into its parts, or None if not structured.
 
     Returns {verdict_word, verdict_v2, conviction, best, worst,
-             best_slugs, worst_slugs} — clauses are returned RAW (slugs intact);
-    use strip_slugs() for display."""
+             best_slugs, worst_slugs, news_date, news_text} — clauses are returned
+    RAW (slugs intact); use strip_slugs() for display. news_date/news_text are
+    both None when the optional **News:** line is absent."""
     if not has_structured_block(thesis_body):
         return None
     vraw = _VERDICT_LINE.search(thesis_body).group(1).strip()
@@ -199,6 +222,9 @@ def parse_structured_block(thesis_body: str) -> dict | None:
         word = mp.group(1)
         verdict_v2 = mp.group(2)
         conviction = int(mp.group(3)) if mp.group(3) else None
+    nm = _NEWS_LINE.search(thesis_body)
+    news_date = nm.group(1).strip() if nm else None
+    news_text = nm.group(2).strip() if nm else None
     return {
         "verdict_word": word,
         "verdict_v2": verdict_v2,
@@ -207,6 +233,8 @@ def parse_structured_block(thesis_body: str) -> dict | None:
         "worst": worst,
         "best_slugs": slugs_in(best),
         "worst_slugs": slugs_in(worst),
+        "news_date": news_date,
+        "news_text": news_text,
     }
 
 
@@ -217,6 +245,35 @@ def parse_structured_block(thesis_body: str) -> dict | None:
 PLAIN_FROM_WORD = {  # display polish: the cell shows Title-case verbs
     "BUY": "BUY", "HOLD": "HOLD", "WATCH": "WATCH", "SELL": "SELL", "AVOID": "AVOID",
 }
+
+# The 📰 news segment is appended LAST and reserved its own char budget so it can
+# never eat the verdict word or the best/worst tail beyond its share. The full
+# `📰 <YYYY-MM-DD>: <clause>` prefix (emoji + date + ": ") is always preserved; only
+# the CLAUSE is clamped to fit the budget. ~80 leaves room for a meaningful clause
+# while keeping the whole cell within max_len (default 320).
+NEWS_BUDGET = 80
+_NEWS_SEP = " · "          # separator between best/worst and the news segment
+
+
+def _news_segment_str(news: tuple[str, str] | None) -> str:
+    """Build the `📰 <date>: <clause>` segment, word-safe-clamping ONLY the clause to
+    NEWS_BUDGET (the emoji + date + ': ' prefix is never cut). Returns "" if `news`
+    is None/empty."""
+    if not news:
+        return ""
+    date, clause = news
+    date = (date or "").strip()
+    clause = strip_slugs(clause or "").strip()
+    if not date or not clause:
+        return ""
+    prefix = f"📰 {date}: "
+    # the clause may use at most (NEWS_BUDGET - len(prefix)) chars; clamp word-safe.
+    room = NEWS_BUDGET - len(prefix)
+    if room < 1:                       # pathological; never cut the date prefix
+        return prefix.rstrip()
+    if len(clause) > room:
+        clause = _word_safe_clamp(clause, room)
+    return prefix + clause
 
 
 def _word_safe_clamp(s: str, max_len: int) -> str:
@@ -237,6 +294,7 @@ def render_col_n(
     worst: str | None = None,
     *,
     max_len: int = 320,
+    news: tuple[str, str] | None = None,
 ) -> str:
     """Render the col-N quick-read string.
 
@@ -244,26 +302,64 @@ def render_col_n(
       render_col_n(parsed_block_dict)            # from parse_structured_block()
       render_col_n(word, best, worst)            # explicit parts
 
-    Output: `VERDICT · ✅ best: <best> · ⚠️ worst: <worst>` — slugs stripped,
-    word mapped to plain, word-safe clamped to max_len.
+    Output (no news):    `VERDICT · ✅ best: <best> · ⚠️ worst: <worst>`
+    Output (with news):  `VERDICT · ✅ best: <best> · ⚠️ worst: <worst> · 📰 <YYYY-MM-DD>: <clause>`
+
+    Slugs stripped, word mapped to plain, total word-safe clamped to max_len.
+
+    `news` is a (date, clause) pair. When the dict call-shape carries `news_date`
+    and `news_text`, they are used unless an explicit `news=` overrides them — so
+    `render_col_n(parsed_block)` renders the 📰 segment automatically.
+
+    BUDGET (the invariant): the verdict WORD stays FIRST and is NEVER truncated;
+    the 📰 segment gets up to NEWS_BUDGET chars (its date prefix is never cut, only
+    the clause clamps); the verdict+best+worst portion is clamped FIRST to leave
+    room, so appending the news keeps the TOTAL <= max_len. Truncation, when
+    needed, eats the BEST/WORST tail — never the verdict word, never the news date.
     """
     if isinstance(verdict_word_or_block, dict):
         blk = verdict_word_or_block
         word = blk.get("verdict_word") or ""
         best = blk.get("best") or ""
         worst = blk.get("worst") or ""
+        # dict-carried news (from parse_structured_block) unless explicitly overridden
+        if news is None:
+            nd, nt = blk.get("news_date"), blk.get("news_text")
+            if nd and nt:
+                news = (nd, nt)
     else:
         word = verdict_word_or_block or ""
 
     word = PLAIN_FROM_WORD.get(str(word).upper(), str(word).upper())
     b = strip_slugs(best or "")
     w = strip_slugs(worst or "")
+
+    news_seg = _news_segment_str(news)
+
+    # Assemble verdict + best + worst FIRST.
     parts = [word]
     if b:
         parts.append(f"✅ best: {b}")
     if w:
         parts.append(f"⚠️ worst: {w}")
-    return _word_safe_clamp(" · ".join(parts), max_len)
+    head = " · ".join(parts)
+
+    if not news_seg:
+        # No news -> behave EXACTLY as before (byte-identical regression path).
+        return _word_safe_clamp(head, max_len)
+
+    # Reserve room for the news segment + its separator, clamp the head to fit,
+    # then append news LAST. The word is never cut (it's first in `head`, and the
+    # budget always leaves more than the word's length given a sane max_len), and
+    # the news date prefix is never cut (only the clause clamps inside the budget).
+    reserved = len(news_seg) + len(_NEWS_SEP)
+    head_budget = max_len - reserved
+    if head_budget < len(word):
+        # Degenerate (tiny max_len): protect the verdict word + full news segment,
+        # drop best/worst entirely rather than ever cutting the word or the date.
+        return f"{word}{_NEWS_SEP}{news_seg}"
+    head = _word_safe_clamp(head, head_budget)
+    return f"{head}{_NEWS_SEP}{news_seg}"
 
 
 # ---------------------------------------------------------------------------
@@ -382,6 +478,91 @@ def _test() -> int:
           not has_structured_block("IGI is a trust franchise where the brand is the asset."))
     check("parse legacy -> None",
           parse_structured_block("IGI is a trust franchise.") is None)
+
+    # -----------------------------------------------------------------------
+    # Phase 2 — news-aware col-N (the 📰 segment + char budget)
+    # -----------------------------------------------------------------------
+    # news ABSENT -> byte-identical to the old render (regression guard).
+    old_render = render_col_n("WATCH", "wide moat, net cash", "cyclical pricing")
+    new_render_no_news = render_col_n("WATCH", "wide moat, net cash", "cyclical pricing",
+                                      news=None)
+    check("news=None render byte-identical to old render",
+          new_render_no_news == old_render)
+
+    # news PRESENT -> col-N ends with `· 📰 <date>: ...`, verdict word still first.
+    cell_news = render_col_n("WATCH", "wide moat, net cash", "cyclical pricing",
+                             news=("2026-05-26", "secures major defence order"))
+    check("news render starts with the verdict word", cell_news.startswith("WATCH · "))
+    check("news render ends with · 📰 2026-05-26: ...",
+          " · 📰 2026-05-26: " in cell_news and cell_news.rstrip().split("📰")[-1].startswith(" 2026-05-26:"))
+    check("news render total <= 320", len(cell_news) <= 320)
+    print("--- col-N WITH news ---")
+    print(cell_news)
+
+    # TRUNCATION PROTECTS THE INVARIANT: very long best+worst + a news pair.
+    long_best2 = ("alpha bravo charlie delta echo foxtrot golf hotel india juliet "
+                  "kilo lima mike november oscar papa quebec romeo sierra tango "
+                  "uniform victor whiskey xray yankee zulu one two three four five")
+    long_worst2 = ("siege artillery bombard catapult trebuchet ballista mangonel "
+                   "onager scorpion springald culverin falconet mortar howitzer")
+    trunc = render_col_n("AVOID", long_best2, long_worst2,
+                         news=("2026-05-22", "secures $1.11 bn deal"))
+    check("(a) truncated total <= 320", len(trunc) <= 320)
+    check("(b) verdict word intact and first", trunc.startswith("AVOID · "))
+    check("(c) full 📰 <date>: prefix survives (date not cut)",
+          "📰 2026-05-22: " in trunc)
+    check("(d) it's the best/worst that got clamped (… before the · 📰)",
+          "…" in trunc.split("· 📰")[0] and trunc.split("· 📰")[0].rstrip().endswith("…"))
+    print("--- col-N truncation invariant ---")
+    print(trunc)
+
+    # NO-CONTRADICTION INVARIANT: a glowing news clause does NOT change the verdict.
+    contra = render_col_n("AVOID", "thin moat", "overpriced vs IV",
+                          news=("2026-05-22", "secures $1.11 bn deal"))
+    check("glowing news + AVOID still starts with AVOID", contra.startswith("AVOID · "))
+    check("news clause present but verdict unchanged",
+          "📰 2026-05-22: secures $1.11 bn deal" in contra)
+
+    # news CLAUSE itself over-budget -> clause word-safe-clamped, date prefix kept.
+    long_clause = ("secures a very large multi year framework supply agreement across "
+                   "several divisions and geographies worth a substantial sum")
+    clamp_news = render_col_n("WATCH", "moat", "risk",
+                              news=("2026-06-10", long_clause))
+    seg_only = clamp_news.split("· 📰")[-1]
+    check("clamped news segment within NEWS_BUDGET (+ leading space)",
+          len(seg_only.strip()) <= NEWS_BUDGET)
+    check("clamped news still carries full date prefix", "📰 2026-06-10: " in clamp_news)
+
+    # dict call-shape carries news via news_date/news_text.
+    blk_news = render_structured_block(
+        verdict_v2="WATCH", status="owned", conviction=4,
+        margin_of_safety_pct=22.8, required_mos_pct=15,
+        best="wide trust-franchise moat", worst="cyclical pricing pressure",
+        best_slugs=["economic-moats"], worst_slugs=["cyclicality-risk"],
+        news=("2026-05-26", "secures major defence order"))
+    check("block has **News:** line",
+          "**News:** 2026-05-26 — secures major defence order" in blk_news)
+    parsed_news = parse_structured_block(blk_news)
+    check("round-trip: news_date recovered", parsed_news["news_date"] == "2026-05-26")
+    check("round-trip: news_text recovered",
+          parsed_news["news_text"] == "secures major defence order")
+    cell_from_dict = render_col_n(parsed_news)
+    check("render_col_n(parsed dict) renders the 📰 segment",
+          "📰 2026-05-26: secures major defence order" in cell_from_dict)
+
+    # a block WITHOUT a News line still parses (news_date/text None) + is structured.
+    blk_no_news = render_structured_block(
+        verdict_v2="WATCH", status="owned", conviction=4,
+        best="moat", worst="risk", best_slugs=["economic-moats"],
+        worst_slugs=["cyclicality-risk"])
+    check("block without News still has_structured_block",
+          has_structured_block(blk_no_news))
+    parsed_no_news = parse_structured_block(blk_no_news)
+    check("no-News block: news_date None", parsed_no_news["news_date"] is None)
+    check("no-News block: news_text None", parsed_no_news["news_text"] is None)
+    check("**News:** absent from a no-news block", "**News:**" not in blk_no_news)
+    check("render_col_n(no-news dict) renders NO 📰",
+          "📰" not in render_col_n(parsed_no_news))
 
     print("=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
