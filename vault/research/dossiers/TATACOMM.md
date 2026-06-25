@@ -48,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Owns critical global data cables customers rely on for secure, reliable connectivity [[seek-businesses-with-durable-competitive-advantages]]
-**Worst:** High leverage and opaque earnings threaten margin of safety if growth stalls [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**Best:** Global subsea network and reliable routes create lasting customer dependence [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Rich valuation leaves little margin of safety for hard-asset tail risks [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**News:** 2026-06-24 — Tata Data Centre Fire Causes Major Disruptions
 
 
 ## What the business actually does (in plain terms)

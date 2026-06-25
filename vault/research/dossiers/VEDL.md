@@ -46,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 2/5)
-**Best:** Aluminium is an essential material with steady long-term demand [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Shares trade far above fair value with no margin of safety [[avoid-commoditized-businesses]]
+**Best:** Essential industry can deliver reasonable returns for patient owners [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Dangerous to make money in commoditized businesses with weak margin of safety [[avoid-commoditized-businesses]]
+**News:** 2026-06-24 — Vedanta Faces Governance Scrutiny Amid New Ventures
 
 
 ## What the business actually does (in plain terms)
