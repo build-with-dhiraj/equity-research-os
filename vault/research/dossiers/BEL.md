@@ -34,7 +34,6 @@ kill_criteria:
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
@@ -48,8 +47,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 3/5)
-**Best:** Has a growing competitive advantage in a complex, essential industry [[competitive-advantages-increase-value-over-time]] [[superior-management-matters-more-in-complex-businesses]]
-**Worst:** Stock price is far above intrinsic value, so margin of safety is inadequate [[prepare-for-disaster-with-cash-and-clarity]]
+**Best:** Growing competitive advantage supports long-term earnings power [[competitive-advantages-increase-value-over-time]]
+**Worst:** Stock price far exceeds intrinsic value, leaving no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
 **News:** 2026-06-22 — Bharat Electronics Secures ₹1,081 Crore in Orders
 
 

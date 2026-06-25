@@ -48,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Lowest-cost manufacturing network gives a durable edge in essential paints [[low-cost-producer-as-strong-moat]]
-**Worst:** Distribution moat is weakening as rivals buy dealer loyalty in a commoditized market [[avoid-commoditized-businesses]]
+**Best:** Lowest-cost manufacturing lets Asian Paints defend margins in a tough, essential industry [[low-cost-producer-as-strong-moat]]
+**Worst:** Distribution moat is eroding, making profits harder in a commoditized market [[avoid-commoditized-businesses]]
+**News:** 2026-03-31 — ASIANPAINT DII stake +0.7pp to 21.74%
 
 
 ## What the business actually does (in plain terms)

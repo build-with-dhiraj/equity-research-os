@@ -7,6 +7,7 @@ brain_model: capital-goods
 model: capital-goods
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-06-26
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
@@ -27,7 +28,7 @@ intrinsic_value_high: 1250.0
 buy_below: 514
 sell_target: 1250
 current_price: 1234.2
-margin_of_safety_pct: -46.7
+margin_of_safety_pct: -44.2
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-16
@@ -54,8 +55,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Supplying essential cooling components to growing HVAC&R and data-centre markets [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Persistent negative cash flow and low incremental returns threaten long-term value [[superior-management-matters-more-in-complex-businesses]]
+**Best:** Supplying essential components to growing HVAC and data-centre markets supports steady demand [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Persistent negative cash flow and low returns on new capital threaten long-term value creation [[superior-management-matters-more-in-complex-businesses]]
+**News:** 2026-06-30 — KRN DII stake +2.2pp to 8.64%
 
 
 ## What the business actually does (in plain terms)

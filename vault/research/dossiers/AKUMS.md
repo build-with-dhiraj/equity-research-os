@@ -32,8 +32,9 @@ created: 2026-06-16
 - "The thesis is unverifiable: "the writer's (Sajal Kapoor's) actual reasoning stays paywalled and no independent disconfirming read emerges — I would be buying on borrowed conviction, which is itself a kill per [[do-not-outsource-your-investment-judgment]]."
 cites_principles:
   - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[actively-seek-disconfirming-evidence]]"
-  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Akums Drugs & Pharmaceuticals Ltd (AKUMS)
@@ -48,8 +49,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Akums is the dominant, regulator-compliant toll-booth for Indian pharma manufacturing [[seek-enduring-moats]]
-**Worst:** Margins and returns are threatened by price controls, customer concentration, and regulatory risk [[actively-seek-disconfirming-evidence]] [[moats-are-constantly-under-threat]]
+**Best:** Akums dominates Indian pharma manufacturing with scale that is hard for rivals to match [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Margins and returns are at risk from price controls, customer concentration, and regulatory events [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
 
 
 ## Author's voice (what the writer actually said — and the honest gap)
