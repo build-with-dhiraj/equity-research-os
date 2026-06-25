@@ -29,19 +29,12 @@ current_price: 521.0
 margin_of_safety_pct: -35.1
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Margin-of-safety failure persists: "the price stays at/above the conservative IV-high (~Rs 475); a quality-but-overpriced PSU compounder that can't beat the ~10% Nifty hurdle from today's price is a WATCH, never a BUY."
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
+  - "[[beware-institutional-monopolies]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Indian Railway Catering & Tourism Corporation Ltd (IRCTC)
@@ -55,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-IRCTC is a government-mandated near-monopoly toll-collector on Indian rail travel (e-ticketing convenience fee, on-board + station catering, "Rail Neer" packaged water, and rail tourism) with stellar
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Exclusive right to sell rail e-tickets creates a captive, high-margin toll-booth business [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Government can cut the convenience fee anytime, wiping out profits overnight [[beware-institutional-monopolies]] [[beware-of-unsustainable-government-dependency]]
 
 
 ## What the business actually does (in plain terms)

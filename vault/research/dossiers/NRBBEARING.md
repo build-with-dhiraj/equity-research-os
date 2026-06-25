@@ -27,20 +27,11 @@ current_price: 422.6
 margin_of_safety_pct: -23.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Rs 500 cr capex programme destroys ROCE: "if ROCE falls below cost of capital (~12%) for two consecutive years post-capex, the reinvestment thesis is broken."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[industry-context-matters]]"
-  - "[[prioritize-business-and-management-quality]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # NRB Bearings Ltd (NRBBEARING)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-NRB Bearings is a technically capable, improving precision-bearings manufacturer with a genuine industrial moat in application-specific needle and roller bearings — but the promoter's share pledge (77
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** NRB holds a quasi-monopoly in needle bearings for two-wheeler OEMs with lifetime contracts [[competitive-advantages-increase-value-over-time]]
+**Worst:** Rapid EV adoption threatens NRB's highest-margin needle-bearing segment [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

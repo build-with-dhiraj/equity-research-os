@@ -27,19 +27,11 @@ current_price: 1249.4
 margin_of_safety_pct: -54.3
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[invest-only-when-value-is-obvious]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Carborundum Universal Ltd (CUMI) (CARBORUNIV)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-CUMI is a 70-year-old Murugappa-group, vertically-integrated "mines-to-market" materials company with a real, narrow-but-durable moat (a ~65-70% abrasives duopoly with Grindwell Norton, raw-material s
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Vertical integration and local duopoly give it a durable cost and distribution edge [[underappreciated-moats-in-commodity-businesses]] [[low-cost-producer-as-strong-moat]]
+**Worst:** The stock trades well above intrinsic value with no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

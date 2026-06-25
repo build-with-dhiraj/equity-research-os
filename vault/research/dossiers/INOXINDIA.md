@@ -3,47 +3,36 @@ note_type: dossier
 ticker: INOXINDIA
 company: "INOX India Limited"
 sector: "Cryogenic equipment & industrial-gas storage/transport (capital goods); extending into LNG / clean-energy / aerospace cryo"
-status: watch
+verdict: WATCH
 conviction_level: 2
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: partial
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 1111.0
 iv_low: 816.0
 iv_base: 1111.0
 iv_high: 1563.0
+intrinsic_value_estimate: 1111.0
+buy_below: 667.0
+sell_target: 1563.0
 current_price: 1808.0
 margin_of_safety_pct: -62.8
 required_mos_pct: 40.0
-buy_below: 667.0
-sell_target: 1563.0
-expected_irr_pct: 1.6
+created: 2026-06-16
+- "Margin structure breaks the wrong way: "PAT/EBITDA growth keeps lagging revenue (input-cost or mix pressure), so the high-ROCE signature that justifies the quality rating erodes below ~15% ROCE."
 beats_index_hurdle: false
-verdict: WATCH
-cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[capital-allocation-matters]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[measure-your-own-risk-tolerance]]"
-  - "[[opportunity-cost-and-capital-allocation]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[opportunity-cost-central]]"
-  - "[[moats-are-constantly-under-threat]]"
+expected_irr_pct: 1.6
 kill_criteria:
   - "Clean-energy / LNG / hydrogen optionality stays a narrative line in the order book and never converts to durable FCF — i.e. capex keeps absorbing all OCF and FCF stays thin/negative for several more years while the multiple is paid for growth that does not arrive in cash."
   - "Margin structure breaks the wrong way: PAT/EBITDA growth keeps lagging revenue (input-cost or mix pressure), so the high-ROCE signature that justifies the quality rating erodes below ~15% ROCE."
   - "Order book stalls — backlog growth flattens or aerospace/marine-LNG orders prove one-off rather than repeatable, removing the runway the bull case is paying for."
   - "A large debt-funded capacity or M&A move that converts the pristine debt-free balance sheet into leverage to chase the clean-energy story (capital-allocation discipline lost)."
-created: 2026-06-16
+cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[margin-of-safety]]"
 ---
 
 # INOX India Limited (INOXINDIA)
@@ -58,7 +47,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-INOX India is a genuinely high-quality, debt-free cryogenic-equipment franchise — the dominant Indian maker of the vacuum-insulated tanks and vessels that store and move industrial gases and LNG — now extending into LNG / clean-energy / aerospace cryo, which gives it real long-runway optionality. **But it is priced for perfection (P/E ~64, near all-time high), its free cash flow has been thin-to-negative for three of the last four years because the capacity build is absorbing nearly all operating cash, and even a generous decade of 18% profit growth only just matches the index from today's price.** It is a wonderful business at an unwonderful price — a WATCH, not a buy, exactly the discipline [[wonderful-businesses-at-fair-prices]] is meant to enforce.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Safety-critical engineering reputation and qualification moat protects long-term earnings power [[competitive-advantages-increase-value-over-time]]
+**Worst:** Current price is well above intrinsic value, so margin of safety is inadequate [[margin-of-safety]]
+
 
 ## What the business actually does (in plain terms)
 

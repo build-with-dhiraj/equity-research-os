@@ -30,20 +30,11 @@ current_price: 39.38
 margin_of_safety_pct: 7.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 required_margin_of_safety_pct: 40
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[capital-allocation-requires-patience-and-value-discipline]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Sagility India Ltd (SAGILITY)
@@ -58,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sagility is an asset-light, cash-generative (owner-earnings-vs-accounting-earnings: 4-yr FCF/PAT ~1.96×) healthcare-BPM outsourcer riding a real US-payer cost-containment tailwind, now ~31% off its hi
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Clients face real switching costs due to deep workflow integration [[seek-enduring-moats]]
+**Worst:** GenAI threatens to erode the labor-arbitrage moat and compress margins [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

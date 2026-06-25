@@ -29,20 +29,11 @@ current_price: 608.95
 margin_of_safety_pct: -13.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 540
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Elgi Equipments Ltd (ELGIEQUIP)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Elgi is a high-quality Indian industrial compounder — the Coimbatore family-run air-compressor maker pursuing a credible top-3 global ambition with a net-cash balance sheet, consistent ~27% ROCE, and
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Compressed air is an essential utility for nearly all manufacturing industries [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Leadership transition risk could threaten the family culture and long-term orientation [[superior-management-matters-more-in-complex-businesses]]
 
 
 ## What the business actually does (in plain terms)

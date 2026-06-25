@@ -24,16 +24,8 @@ clears_bar: false
 conviction_v2: 2
 data_quality: OK
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Linde India Ltd (LINDEINDIA)
@@ -43,7 +35,9 @@ cites_principles:
 
 ## One-line thesis
 
-Linde India makes and sells industrial & medical gases — oxygen, nitrogen, argon, hydrogen, CO2, specialty gases — plus project-engineering of air-separation units (ASUs). Two revenue legs: - Tonnage
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Oligopoly moat with long-term contracts and high switching costs protects earnings power [[competitive-advantages-increase-value-over-time]]
+**Worst:** Price is egregiously high, offering no margin of safety or index-beating return [[reasonable-returns-are-acceptable-in-essential-industries]]
 
 
 ## 1. The business (understanding gate — IN circle)

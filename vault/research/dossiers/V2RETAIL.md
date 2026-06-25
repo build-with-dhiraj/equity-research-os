@@ -27,19 +27,10 @@ current_price: 236.95
 margin_of_safety_pct: -32.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # V2 Retail Ltd (V2RETAIL)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-V2 Retail is a genuinely improving value-fashion operator run by a scar-tissue founder rebuilding the same listed shell he once blew up on debt — but it has no durable moat (only an execution-rhythm l
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Store-box economics are clear and owner earnings can be tracked in plain language [[owner-earnings-focus]]
+**Worst:** No durable moat protects returns, so competitors can easily erode the business's edge [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

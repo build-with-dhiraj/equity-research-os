@@ -29,19 +29,10 @@ current_price: 17260.0
 margin_of_safety_pct: -66.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Neuland Laboratories Ltd (NEULANDLAB)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Neuland is a real, improving business — a mid-sized Indian API maker mid-transition into a higher-margin CDMO/peptide platform, throwing off ROCE ~22% on a low-debt balance sheet — but it is being gra
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Peptide and commercial-stage CDMO work create stickier, higher-margin customer relationships [[seek-moats-and-owner-minded-management]]
+**Worst:** High price far above intrinsic value with moat durability still unproven [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

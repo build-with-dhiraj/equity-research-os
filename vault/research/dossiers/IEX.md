@@ -27,20 +27,11 @@ current_price: 122.79
 margin_of_safety_pct: -37.6
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Owner-earnings durability breaks: "FCF stays negative or PAT compounding turns negative for >1 year as the fee/volume scissor bites."
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-formulas]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Indian Energy Exchange Ltd (IEX)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-IEX is a near-perfect business — an asset-light electricity bourse with ~85% EBITDA margins, ~39% ROE, net cash, and 99% share of day-ahead/real-time power trading — wrapped around an uninvestable-at-
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Simple, asset-light toll model with dominant market share and clear revenue driver [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Regulatory changes could erase the moat and high returns almost overnight [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

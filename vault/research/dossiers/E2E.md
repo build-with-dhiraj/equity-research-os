@@ -27,19 +27,10 @@ current_price: 425.9
 margin_of_safety_pct: -15.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # E2E Networks Limited (NSE: E2E)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-E2E is India's leading listed neocloud — first-mover, NVIDIA-certified, sovereign-narrative beneficiary, 186% Q4 revenue growth, 60%+ EBITDA margins, L&T-backed — but trades at ~38x EV/FY26 Sales on a
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** High EBITDA margins from efficient GPU rental model with strong local customer ties [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Long-term economics are unpredictable due to rapid tech cycles and hyperscaler threats [[seek-predictable-businesses]]
 
 
 ## What the business actually does (in plain terms)

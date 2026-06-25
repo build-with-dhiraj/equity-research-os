@@ -27,23 +27,14 @@ current_price: 1362.0
 margin_of_safety_pct: -29.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Earnings cyclicality proves structural, not transient: "the FY26 PAT decline (-13.5%) extends into a multi-year de-growth as the FY24-25 demat-account / IPO / retail-trading boom unwinds. ~75% of revenue is geared to retail account activity and new-account additions, NOT to a sticky asset-value base — so a prolonged retail-participation winter (a bear market that stops new demat openings and slows transactions) shrinks the toll, not just its growth rate. Watch incremental demat-account adds AND per-account monetization, not the headline 18-crore account milestone."
 beats_index_hurdle: false
 expected_irr_pct: 4.5
 sell: 1206
 cites_principles:
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[know-the-edge-of-your-competency]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Central Depository Services (India) Ltd (CDSL)
@@ -58,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-CDSL is a genuinely wonderful, in-circle, capital-light regulated-duopoly depository — the dominant venue by retail demat-account count (~79-80% share, 18 cr accounts), near-zero debt, ROCE ~31-39%, R
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Dominant retail depository and KYC registry with capital-light, high-margin economics [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Stock trades well above intrinsic value with no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

@@ -4,46 +4,38 @@ ticker: RECLTD
 company: "REC Ltd"
 sector: "Power-sector financier (infrastructure-finance NBFC, PFC subsidiary)"
 model: bank
-status: watch
+verdict_v2: WATCH
 conviction_level: 3
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-intrinsic_value_low: 317.0
 intrinsic_value_estimate: 400.0
+intrinsic_value_low: 317.0
 intrinsic_value_high: 480.0
-current_price: 348.0
-margin_of_safety_pct: 13.0
-required_margin_of_safety_pct: 25.0
-expected_irr_pct: 12.0
-beats_index_hurdle: true
 buy_below: 300.0
 sell_target: 480.0
-verdict_v2: WATCH
+current_price: 348.0
+margin_of_safety_pct: 13.0
+created: 2026-06-13
+- "PFC merger swap ratio settles materially worse than the indicative ~9: "8 (REC holders short-changed), OR the merged entity's combined concentration/leverage profile is worse than standalone REC on a look-through basis."
 author: "G. Agrawal (91capital)"
+beats_index_hurdle: true
+expected_irr_pct: 12.0
+required_margin_of_safety_pct: 25.0
 source_url: "https://91capital.substack.com/p/update-on-pfc-and-rec"
-cites_principles:
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[beware-risky-derivatives]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
 kill_criteria:
   - "Net NPA re-accelerates materially (>1-1.5%) — the entire bull case rests on benign credit costs and provision write-backs; a DISCOM/state-utility default cycle breaks it."
   - "Loan-book growth stays stuck at the FY26 ~3% trough for another year — the 15-20% growth thesis is already cracking; sustained low-single-digit growth caps IRR below the Nifty hurdle."
   - "PFC merger swap ratio settles materially worse than the indicative ~9:8 (REC holders short-changed), OR the merged entity's combined concentration/leverage profile is worse than standalone REC on a look-through basis."
   - "Recurring hedge/derivative losses (not one-off) signal the liability book is being run with the kind of complexity the vault warns against — [[beware-risky-derivatives]], [[complexity-increases-risk-of-error-and-fraud]]."
-created: 2026-06-13
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[limit-leverage-and-complexity-in-banking]]"
 ---
 
 # REC Ltd (RECLTD)
@@ -57,7 +49,10 @@ created: 2026-06-13
 
 ## One-line thesis
 
-REC is a cheap (~5.6x earnings, ~1.1x book), high-dividend (~7%) PSU power-sector financier earning a ~20% ROE comfortably above its ~13-14% cost of equity — a value-creating lender by the vault's own bank rubric ([[discipline-in-lending-creates-extraordinary-returns]], [[underappreciated-moats-in-commodity-businesses]]) — but it is **not a wonderful private franchise**: the growth thesis is cracking (FY26 PAT +3%, loan book +3% vs the 15-20% pitch), it carries DISCOM/state-utility concentration and sovereign-directed-lending risk ([[align-incentives-with-downside-risk]]), Q4 took hedge/derivative losses ([[beware-risky-derivatives]]), and — decisively — **the company is being absorbed into parent PFC**, dissolving the standalone entity. Cheap and decent, but a WATCH, not a BUY.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Cheap, scaled funding and disciplined lending drive high returns in a simple model [[underappreciated-moats-in-commodity-businesses]] [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** Recurring derivative losses or rising leverage could quickly erode safety and returns [[limit-leverage-and-complexity-in-banking]]
+
 
 ## What the business actually does (in plain terms)
 

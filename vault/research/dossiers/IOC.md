@@ -27,18 +27,10 @@ current_price: 144.01
 margin_of_safety_pct: -16.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
-  - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
 ---
 
 # Indian Oil Corporation Ltd (IOC)
@@ -51,7 +43,9 @@ cites_principles:
 
 ## One-line thesis
 
-IOC is India's largest refiner and fuel retailer — but it is a government-controlled commodity price-taker with no durable pricing power, wildly lumpy FCF, and a capital allocation agenda driven by De
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** India's largest refiner is essential to the country's fuel supply chain [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Government price freezes can instantly wipe out profits and are impossible to predict [[beware-of-unsustainable-government-dependency]]
 
 
 ## What the business actually does (in plain terms)

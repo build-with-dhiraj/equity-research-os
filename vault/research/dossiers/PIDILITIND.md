@@ -29,20 +29,11 @@ current_price: 1587.8
 margin_of_safety_pct: -50.8
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 intrinsic_value_base: 1104
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Pidilite Industries Ltd (PIDILITIND)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Pidilite is India's Fevicol — a near-monopoly brand in consumer adhesives with genuinely impregnable habits embedded in the carpenter/contractor ecosystem, clean FCF, disciplined owner-managers, and a
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Carpenters and contractors specify Pidilite's brands by name, creating durable moat in essential jobs [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** The stock is priced far above intrinsic value, so margin of safety is absent [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

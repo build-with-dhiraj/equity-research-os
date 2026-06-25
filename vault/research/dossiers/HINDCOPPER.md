@@ -27,19 +27,10 @@ current_price: 504.5
 margin_of_safety_pct: -77.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Hindustan Copper Ltd (HINDCOPPER)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Hindustan Copper is a genuine strategic asset — India's only primary copper-ore miner, sitting on ~45% of the country's copper-ore reserves with a State-granted monopoly and a real energy-transition d
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** HCL holds all operating copper mining leases in India, securing a national monopoly [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Earnings depend entirely on unpredictable global copper prices and peak-cycle valuations [[seek-predictable-businesses]]
 
 
 ## What the business actually does (in plain terms)

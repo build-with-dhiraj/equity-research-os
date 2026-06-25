@@ -27,22 +27,12 @@ current_price: 389.5
 margin_of_safety_pct: 0.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Murugavel exits or reduces active involvement: "the founder is the product-vision anchor; succession is unclear."
 - "Network-effect collapse: "Jeevansathi (Info Edge-backed) or Shaadi.com materially closes the user-base gap and the ~55% market share begins structurally eroding."
 - "Social/dating app substitution accelerates: "if Bumble/Hinge/vernacular apps normalise marriage discovery for the 25-35 cohort and matrimony sites lose mindshare among new entrants to the marriage market."
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
 ---
 
 # Matrimony.com Ltd (MATRIMONY)
@@ -56,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Matrimony.com is India's dominant matchmaking platform with ~55% market share, a founder-led zero-debt business generating decent free cash flow — but it is a slow-growth subscriptions business where
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Community-specific portals create sticky regional monopolies with high switching friction [[seek-moats-and-owner-minded-management]]
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

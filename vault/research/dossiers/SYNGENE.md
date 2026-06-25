@@ -29,7 +29,6 @@ current_price: 440.0
 margin_of_safety_pct: -71.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Biocon parent governance / related-party drag: "any sign the captive-to-Biocon relationship or promoter-group capital needs subordinate Syngene minority interests."
 - "Earnings keep going backwards: "another year of flat/declining PAT and EBITDA-margin compression below ~28% confirms the toll-booth thesis is broken and the business is a price-taker, not a moat."
@@ -39,15 +38,6 @@ beats_index_hurdle: false
 expected_irr_pct: 6.4
 cites_principles:
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
 ---
 
 # Syngene International Ltd (SYNGENE)
@@ -62,7 +52,9 @@ cites_principles:
 
 ## One-line thesis
 
-Syngene is a genuinely high-quality, institutionally-credible Indian CRO/CDMO (Biocon-parented) that bulls frame as a beneficiary of the "WuXi moment" — global pharma capital fleeing Chinese CDMOs tow
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Clients face high switching costs once Syngene is validated for their molecules [[seek-enduring-moats]]
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

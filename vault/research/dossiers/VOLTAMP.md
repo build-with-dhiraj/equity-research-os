@@ -27,19 +27,10 @@ current_price: 10175.0
 margin_of_safety_pct: -17.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
 ---
 
 # Voltamp Transformers Ltd (VOLTAMP)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Voltamp is India's most disciplined private-sector transformer manufacturer — 24 years debt-free, ~40% share in organized dry-type transformers, and a compounding PAT track record — but the moat is mo
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Voltamp's dry-type transformer niche has durable customer relationships and technical leadership [[competitive-advantages-increase-value-over-time]]
+**Worst:** Earnings are highly cyclical and depend on unpredictable investment cycles [[reasonable-returns-are-acceptable-in-essential-industries]]
 
 
 ## What the business actually does (in plain terms)

@@ -30,27 +30,21 @@ current_price: 2084.1
 margin_of_safety_pct: 16.6
 required_mos_pct: 15
 clears_bar: true
-kill_criteria: 
 created: 2026-06-16
 - "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: "even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
 sell: 3040
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[buybacks-only-when-significantly-undervalued]]"
-  - "[[avoid-low-or-declining-return-on-equity]]"
-  - "[[value-of-owner-aligned-capital-allocation]]"
-  - "[[systematic-capital-allocation]]"
-  - "[[beware-excessive-stock-compensation-dilution]]"
-  - "[[view-stocks-as-businesses]]"
-  - "[[industry-context-matters]]"
-  - "[[invest-in-your-circle-of-competence]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # IndiaMART InterMESH (INDIAMART) — v2 dossier
 ## One-line thesis
 
-Dated re-grill. Forensic verdict = CLEAN; grade unchanged: COMPOUND, conviction 4, buy-below ₹2,125, in buy-zone. The screen confirmed the prior grade rather than altering it.
+**Verdict:** WATCH (WATCH, conviction 4/5)
+**Best:** Strong network-effect moat and owner-minded management drive high returns and clean cash flow [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Moat is contestable and vulnerable to technological disruption and supplier churn [[moats-are-hard-to-maintain]]
 
 
 ## What the business is (circle gate: PASS)

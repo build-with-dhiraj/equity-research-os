@@ -27,22 +27,13 @@ current_price: 1315.0
 margin_of_safety_pct: -47.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Customer concentration breaks: "loss or re-shoring by one of the top-10 (53-58% of revenue) OEMs — GE, Siemens, Hitachi — or a failed Sangli qualification audit that delays the multi-year global-OEM approval cycle.'"
 - 'Fixed-price contract margin blow-up: "98% of the ₹8,950cr book is fixed-price; a sustained copper/aluminium/silver spike (raw material locked only ~2 years out) compresses the 18-28% margin the whole multiple rests on.'"
 - 'Multiple compression to its own history: "the stock has paid 70-80x; at 90x a de-rate toward even 40-50x (the author''s own ''attractive'' band) is a >40% price loss with NO change in the business — the valuation itself is the kill risk.'"
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Quality Power Electrical Equipments Ltd (QPOWER)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-QPOWER is a niche, high-quality maker of the specialised "grid-stability" hardware (HVDC reactors, FACTS equipment, transformers, line traps) that the global transmission build-out structurally needs,
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Qualification audits and niche-scale moat make it hard for new entrants to displace QPOWER [[competitive-advantages-increase-value-over-time]]
+**Worst:** A 90× multiple means even one slow order conversion can trigger a major price collapse [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,20 +27,12 @@ current_price: 3884.0
 margin_of_safety_pct: -121.9
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Chinese fluoropolymer/electrolyte overcapacity compresses the very high-value FKM/PVDF/LiPF6 spreads GFL is building 4-7x capacity into — commodity overcapacity is the canonical way a fluorochemical 'moat' gets competed away (Munger: "technology benefits the customer, not the owner)."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
 ---
 
 # Gujarat Fluorochemicals Limited (FLUOROCHEM)
@@ -55,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Gujarat Fluorochemicals (GFL) is India's most vertically-integrated fluoropolymer / fluorochemical producer, now pivoting hard into high-value fluoropolymers (FKM, PVDF, PFA) and EV/battery-chemicals
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Deep fluorine-chemistry and low-cost production give a real moat in specialty fluoropolymers [[low-cost-producer-as-strong-moat]]
+**Worst:** Chinese overcapacity threatens margins and makes it dangerous to invest in commoditized businesses [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
 
 
 ## What the business actually does (in plain terms)

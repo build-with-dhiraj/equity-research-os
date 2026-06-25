@@ -27,19 +27,10 @@ current_price: 609.1
 margin_of_safety_pct: -46.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Sona BLW Precision Forgings Ltd (Sona Comstar) (SONACOMS)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sona Comstar is a well-run, designed-in supplier of differential gears and EV-driveline components riding a real structural tailwind (record RFQ order book, ~3x YoY by management's own account) — but
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Designed-in supplier status gives a durable edge as EV adoption grows [[seek-moats-and-owner-minded-management]]
+**Worst:** Returns on capital and cash flow may not justify the high price paid [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

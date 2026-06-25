@@ -27,19 +27,10 @@ current_price: 1689.9
 margin_of_safety_pct: -35.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Astra Microwave Products Ltd (ASTRAMICRO)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Astra is India's most capable private-sector RF/microwave subsystem designer, embedded in every major missile and radar programme; the business quality is real but the price already prices perfection
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Design-in lock and scarce RF expertise create a hard-to-replace moat for defence electronics [[seek-enduring-moats]]
+**Worst:** Price is fully loaded and any growth miss could trigger a sharp de-rating [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

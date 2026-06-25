@@ -27,19 +27,10 @@ current_price: 1147.6
 margin_of_safety_pct: -60.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Aether Industries Limited (AETHER)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Aether is a fast-growing Indian specialty-chemicals / CDMO business in the middle of a heavy "build now, harvest later" capex phase — the bull case (the pitching writer's "growth runway / cost of conv
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Complex-chemistry know-how and CDMO contracts offer a plausible moat-in-the-making [[seek-enduring-moats]]
+**Worst:** Returns on capital are below cost and specialty-chem moats erode under China price pressure [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

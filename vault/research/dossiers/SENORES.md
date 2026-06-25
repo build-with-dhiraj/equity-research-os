@@ -28,20 +28,11 @@ current_price: 1326.5
 margin_of_safety_pct: -49.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "FCF never inflects positive: "the company has burned free cash for four straight years (cumulative ~−532 cr FY23→FY26) funding capacity. If OpCF cannot outgrow maintenance+growth capex within ~2-3 years and the build-out keeps requiring fresh equity/debt, the owner-earnings case is structurally broken — growth is being bought, not earned."
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[systematic-capital-allocation]]"
-  - "[[per-share-value-optimization]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Senores Pharmaceuticals Ltd (SENORES)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Senores is a fast-scaling Indian pharma platform aimed at regulated markets (US-led differentiated generics plus API/CDMO), whose revenue has gone ~18× and PAT ~14× in three years (₹35→633 cr revenue,
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Regulatory and filing barriers make it hard for new entrants to compete [[seek-enduring-moats]]
+**Worst:** Negative free cash flow and low returns threaten long-term value creation [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,20 +27,11 @@ current_price: 1094.0
 margin_of_safety_pct: -155.2
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Chinese CNC dumping structurally compresses domestic pricing: "Macpower loses on price, not technology — which is the kill for a moderate-moat manufacturer.'"
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
 ---
 
 # Macpower CNC Machines Ltd (MACPOWER)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Macpower is a well-run, nearly debt-free Gujarat CNC machine-tool maker riding India's manufacturing decade — a real compounding business with good management and rising ROCE — but the current price o
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Macpower supplies essential CNC machines to India's manufacturing buildout with a simple, durable model [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Chinese CNC dumping or policy shifts could erase Macpower's price advantage overnight [[competitive-advantages-increase-value-over-time]]
 
 
 ## What the business actually does (in plain terms)

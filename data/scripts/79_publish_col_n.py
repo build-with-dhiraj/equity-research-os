@@ -77,11 +77,19 @@ class SkipReason:
     NEEDS_REVIEW_LIST = "needs_review[] non-empty"
     BOARD_UNALIGNED = "board_aligned==false"
     NO_RENDERED = "no rendered_col_n"
+    HEAD_OVERFLOW = "head_overflow (dossier block not written; col-N would not match 78 Gate 1)"
 
 
 def classify_record(rec: dict) -> tuple[bool, str | None]:
     """Return (publishable, skip_reason). A record is publishable ONLY if it is board-aligned,
-    not flagged NEEDS_REVIEW (verdict or list), and has a rendered col-N string."""
+    not flagged NEEDS_REVIEW (verdict or list), has a rendered col-N string, AND its dossier
+    `## One-line thesis` block was actually written (head_overflow is False).
+
+    The head_overflow gate keeps the maker/checker contract: a name whose dossier block
+    could NOT be written (its head region exceeds HEAD_LIMIT, so the legacy prose thesis
+    remains) would FAIL 78's Gate 1 (block disagrees with JSON). Publishing its col-N
+    would mean publishing a row the checker rejects. We hold it for follow-up instead —
+    the synthesis JSON is valid, only the in-dossier block placement is blocked."""
     verdict = str(rec.get("verdict_word") or rec.get("verdict_v2") or "").strip().upper()
     if verdict == "NEEDS_REVIEW":
         return False, SkipReason.NEEDS_REVIEW_VERDICT
@@ -89,6 +97,8 @@ def classify_record(rec: dict) -> tuple[bool, str | None]:
         return False, SkipReason.NEEDS_REVIEW_LIST
     if rec.get("board_aligned") is False:
         return False, SkipReason.BOARD_UNALIGNED
+    if rec.get("head_overflow") is True:
+        return False, SkipReason.HEAD_OVERFLOW
     if not (rec.get("rendered_col_n") or "").strip():
         return False, SkipReason.NO_RENDERED
     return True, None

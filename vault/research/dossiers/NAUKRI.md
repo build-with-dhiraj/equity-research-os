@@ -26,23 +26,16 @@ exchange: NSE
 live_price: 997.65
 name: "Info Edge (India) Ltd"
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[know-the-edge-of-your-competency]]"
-  - "[[circle-of-competence-discipline]]"
-  - "[[recognizing-great-businesses-is-hard-and-competitive]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
 ---
 
 # Info Edge (India) Ltd (NAUKRI)
 
 ## One-line thesis
 
-A genuinely wonderful, near-monopoly recruitment platform (Naukri.com) — high margin, recurring,
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Recruitment business enjoys a wide moat with strong recurring earnings and pricing power [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

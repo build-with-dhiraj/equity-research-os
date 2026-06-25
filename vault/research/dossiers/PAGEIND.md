@@ -27,20 +27,12 @@ current_price: 40145.0
 margin_of_safety_pct: -24.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 - 'License non-renewal or materially adverse renegotiation by Jockey International (current term to 2030/2040): "the entire business model collapses without the Jockey brand.'"
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[seek-predictable-businesses]]"
 ---
 
 # Page Industries Ltd (PAGEIND)
@@ -54,9 +46,10 @@ cites_principles:
 
 ## One-line thesis
 
-Page Industries is the exclusive manufacturer and distributor of Jockey-branded innerwear, loungewear, and athleisure products in India, Sri Lanka, Bangladesh, Nepal, and UAE — and Speedo-branded swim
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Jockey's brand strength drives repeat purchases and high margins across India [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
+**Worst:** Losing the Jockey license would destroy the core business overnight [[seek-predictable-businesses]]
 
----
 
 ## What the business actually does (in plain terms)
 

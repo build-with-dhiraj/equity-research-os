@@ -28,19 +28,10 @@ current_price: 261.75
 margin_of_safety_pct: 7.1
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[return-on-incremental-capital-is-key]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[focus-on-sustained-high-return-on-capital]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Tarsons Products Ltd (TARSONS)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Tarsons is a genuinely moated picks-and-shovels labware monopoly (sole listed Indian plastic-labware maker) trading at an optically terrifying ~76x PE that is, as the writer correctly argues, a mathem
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Switching costs and long-term customer relationships create a real but narrow moat [[seek-enduring-moats]]
+**Worst:** Stock trades well above intrinsic value with no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

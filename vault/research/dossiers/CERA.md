@@ -27,19 +27,11 @@ current_price: 6373.5
 margin_of_safety_pct: -14.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
+  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Cera Sanitaryware Ltd (CERA)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Cera is India's #2 sanitaryware brand with a lean asset-light model, clean FCF, and a founder-owner; the moat is real but narrower and more replicable than it looks — at ₹5,855 the stock prices in 15%
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Cera's brand and dealer network help command a premium over unbranded competitors [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
+**Worst:** Faucetware moat is thin since quality depends on third-party vendors, not engineering [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
 
 
 ## What the business actually does (in plain terms)

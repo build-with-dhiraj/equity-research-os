@@ -3,49 +3,37 @@ note_type: dossier
 ticker: MEDIASSIST
 company: "Medi Assist Healthcare Services Ltd"
 sector: "Health-insurance TPA (third-party administrator) — claims-processing intermediary"
-status: watch
+verdict_v2: WATCH
 conviction_level: 2
+status: watch
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
 filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 295.0
 iv_low: 212.0
 iv_base: 295.0
 iv_high: 400.0
+intrinsic_value_estimate: 295.0
+buy_below: 250.0
+sell_target: 400.0
 current_price: 346.9
 margin_of_safety_pct: -17.6
 required_mos_pct: 40
-expected_irr_pct: 10
-beats_index_hurdle: false
-buy_below: 250.0
-sell_target: 400.0
-verdict_v2: WATCH
+created: 2026-06-13
 author: "A. Kanodia (zennivesh)"
+beats_index_hurdle: false
+expected_irr_pct: 10
 source_url: "https://zennivesh.substack.com/p/medi-assist-healthcare-services-a"
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[owner-earnings-focus]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
 kill_criteria:
   - "A large client-insurer in-sources its TPA function (or pushes Medi Assist's per-claim economics below cost) — the toll-booth thesis dies if insurers decide claims-administration is core, not outsourced."
   - "Margins do not recover post-Paramount integration — EBITDA margin staying stuck near ~19-20% (vs prior low-20s) would confirm acquisitions permanently diluted the asset-light economics rather than scaling them."
   - "Promoter/founder stake stays negligible (~4-5%) and tech 'monetization' never shows up in segment revenue — the alignment hole and the narrative-vs-numbers gap both go unresolved."
   - "ROCE fails to climb back above ~15% as Paramount is absorbed — a permanent sub-15% return profile confirms this is a mediocre intermediary, not an asset-light compounder."
-created: 2026-06-13
+cites_principles:
+  - "[[prefer-businesses-with-customer-funding]]"
+  - "[[discipline-over-volume-in-insurance]]"
 ---
 
 # Medi Assist Healthcare Services Ltd (MEDIASSIST)
@@ -61,7 +49,10 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Medi Assist is India's largest health-insurance third-party administrator — an asset-light claims-processing toll-booth that *should* compound on insurance-penetration tailwinds, but the toll-booth is contestable (insurers can in-source it), returns are only mediocre (ROCE 14%), the founder has cashed out to a near-negligible 4.6% stake, and at ₹347 (~30x trailing) the price already pays for a margin recovery and a tech-monetization story that remain narrative, not numbers. A good business at a demanding price with a real alignment hole — **a WATCH, not a buy, until ~₹250.**
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Asset-light model earns steady fees without taking insurance risk [[prefer-businesses-with-customer-funding]]
+**Worst:** Large insurers can in-source claims, killing the outsourced toll-booth [[discipline-over-volume-in-insurance]]
+
 
 ## What the business actually does (in plain terms)
 

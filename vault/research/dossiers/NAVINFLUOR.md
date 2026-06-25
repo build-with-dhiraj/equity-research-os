@@ -29,22 +29,11 @@ current_price: 7407.0
 margin_of_safety_pct: -76.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "FY26's positive FCF (Rs 404cr) proves a one-off, not a turn: "a fresh capex super-cycle or a working-capital blow-out pushes owner-earnings back to zero/negative — the franchise never demonstrates that the FY23-25 capital actually earns its keep."
 - "Multiple compression alone: "at 56x trailing near a 52-wk high, a de-rate to a still-premium-but-sane multiple is a ~30-40% price hit even if the business executes — the valuation IS the risk."
 expected_irr_pct: 6.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[invest-only-when-value-is-obvious]]"
 ---
 
 # Navin Fluorine International Ltd (NAVINFLUOR)
@@ -59,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Navin Fluorine is a real specialty-fluorochemicals + CDMO franchise enjoying a sharp FY26 operating inflection (revenue +41%, PAT +130%, ROCE back to ~23%) as a heavy three-year capex cycle finally ra
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

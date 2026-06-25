@@ -29,22 +29,14 @@ current_price: 2220.0
 margin_of_safety_pct: -6.9
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "BKT's diversification into PCR/TBR (passenger car and truck bus radial) destroys capital: "these segments are hyper-competitive globally with established giants (Michelin, Bridgestone, MRF) — empire-building, not moat-extension."
 - "Rs 6,800 cr capex program delivers sub-optimal returns: "new OTR/PCR/TBR capacity idles for 2+ years post-commissioning, pushing ROCE below cost-of-capital structurally."
 intrinsic_value_base: 2050
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Balkrishna Industries Ltd (BALKRISIND)
@@ -59,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-BKT is the world's second-largest dedicated off-highway tire manufacturer, holding ~6% global OHT market share (20%+ in European agriculture), with a genuine cost moat built on backward integration (c
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Own carbon black production gives BKT a structural cost edge over most competitors [[moats-matter-in-commodity-industries]] [[low-cost-producer-as-strong-moat]]
+**Worst:** 85% of revenue depends on Europe, so any EU shock could devastate the business [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

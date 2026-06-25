@@ -27,21 +27,10 @@ current_price: 676.95
 margin_of_safety_pct: -53.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Earnings-quality drift: "the Q4 FY26 ₹62cr other-income spike (vs ₹13.5cr) recurs as a habit, meaning reported PAT growth is financial-engineering, not operating cash.'"
 - 'Mid-cycle margin reversion: "FY26 OPM 21% (vs ~10% four years ago) is part-aluminium/coal-tar cycle, not all moat — a cyclical drop back toward 14–16% on a flat top line collapses the earnings the 46x P/E is capitalising.'"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Himadri Speciality Chemical Ltd (HSCL)
@@ -56,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Himadri is India's largest coal-tar / speciality-carbon maker (carbon black, coal-tar pitch, advanced carbon materials) that has bolted on a genuinely interesting EV/BESS option — it is, per The Megat
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

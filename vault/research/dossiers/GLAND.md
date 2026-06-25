@@ -27,19 +27,10 @@ current_price: 2186.6
 margin_of_safety_pct: -54.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
   - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Gland Pharma Ltd (GLAND)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Gland Pharma is a competent, net-cash, capex-heavy generic-injectables manufacturer/CDMO whose returns on capital (ROE/ROCE ~9-11%) sit at, not above, the cost of capital — so even though it can grow
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Makes complex sterile injectables that are hard for most competitors to manufacture [[seek-enduring-moats]]
+**Worst:** US price erosion and weak returns mean little durable value is created for owners [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

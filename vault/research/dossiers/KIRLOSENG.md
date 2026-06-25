@@ -27,19 +27,10 @@ current_price: 1988.3
 margin_of_safety_pct: -101.4
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Kirloskar Oil Engines Ltd (KIRLOSENG)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Kirloskar Oil Engines is a durable, owner-minded capital-goods franchise — a diesel/gas-engine and genset maker reinventing itself as a "fuel-agnostic energy solutions provider" — that the single sour
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Sticky installed-base and service moat drives high returns in core engine business [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Stock trades above a conservative estimate of intrinsic value, leaving little margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

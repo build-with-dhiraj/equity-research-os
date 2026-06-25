@@ -27,20 +27,10 @@ current_price: 727.0
 margin_of_safety_pct: -48.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Working capital deterioration worsens: "inventory days above 700 and CCC above 500 are already alarming; any project-execution failure, cost overrun or client dispute extends these further and strains the Rs 705 cr net-debt balance sheet."
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # DEE Development Engineers Limited (DEEDEV)
@@ -54,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-DEE Development Engineers is a credible process-piping engineering business entering an operating-leverage inflection point — but at Rs 671 (P/E 59x on thin 6.7% net margins, ROCE 10.9%), the market i
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Order book grew 58% YoY, showing strong demand for essential industrial systems [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** ROCE remains below cost of capital, signaling ongoing value destruction risk [[reasonable-returns-are-acceptable-in-essential-industries]]
 
 
 ## What the business actually does (in plain terms)

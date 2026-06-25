@@ -27,20 +27,12 @@ current_price: 748.35
 margin_of_safety_pct: -78.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Multiple de-rating: "a ~57x P/E on shrinking earnings is the whole risk; if FY27 double-digit growth fails to materialise, the price re-rates toward the Street's Rs 535 fair value (-30%)."
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[warren-buffett-charlie-munger-circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[circle-of-competence-in-technology]]"
-  - "[[circle-of-competence-invest-only-where-you-understand]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-commoditized-businesses]]"
   - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Tata Technologies Ltd (TATATECH)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Tata Technologies is a competent, asset-light engineering-services house that designs cars (and, increasingly, planes and digital factories) for global OEMs — a real business with clean cash flow and
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** The business is understandable and bills skilled engineering to essential industries [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Anchor-client concentration and AI risk make it hard to earn lasting value in a commoditized business [[avoid-commoditized-businesses]] [[technology-can-destroy-commodity-businesses]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,18 +27,10 @@ current_price: 4900.0
 margin_of_safety_pct: -37.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[seek-predictable-businesses]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Data Patterns (India) Ltd (DATAPATTNS)
@@ -52,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Data Patterns is India's most vertically integrated private-sector defence electronics company — the "cognitive core" supplier for radars, EW, avionics and seekers — with a genuine technology moat pro
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Long-term government contracts create high switching costs and customer dependence [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Stock price far exceeds a reasonable estimate of intrinsic value, leaving no margin of safety [[seek-predictable-businesses]]
 
 
 ## What the business actually does (in plain terms)

@@ -2,7 +2,7 @@
 note_type: dossier
 ticker: SUNTECK
 company: "Sunteck Realty Ltd"
-sector: Real Estate
+sector: "Real Estate"
 brain_model: general
 machinery: v2
 graded: 2026-06-19
@@ -28,20 +28,12 @@ margin_of_safety_pct: -43.2
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
-cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stick-to-your-circle-of-competence]]"
-  - "[[industry-context-matters]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[stick-to-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
 kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
+cites_principles:
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Sunteck Realty Ltd (SUNTECK)
@@ -53,7 +45,10 @@ kill_criteria:
 
 ## One-line thesis
 
-Sunteck Realty Ltd — held position under v2 review: AVOID at conv 1/5; live ~₹324, base IV ~₹226, MoS -43.2% vs required 55%. Returns ~6.9% on capital.
+**Verdict:** AVOID (AVOID, conviction 1/5)
+**Best:** Management allocates capital and treats shareholders fairly [[judge-management-by-capital-allocation-and-owner-treatment]]
+**Worst:** Margin of safety is deeply negative versus required threshold [[actively-seek-disconfirming-evidence]]
+
 
 ## What the business actually does (in plain terms)
 

@@ -27,19 +27,10 @@ current_price: 794.75
 margin_of_safety_pct: -40.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Anthem Biosciences Ltd (ANTHEM)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Anthem is a genuinely high-quality Indian CRDMO — a differentiated fermentation-and-specialty-chemistry platform compounding 18-20%+ at ~43% EBITDA margins and ~27% ROCE, riding a real China+1/WuXi-de
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** High-margin, sticky platform with unique fermentation and synthetic biology capabilities [[seek-enduring-moats]]
+**Worst:** Stock trades far above intrinsic value with no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

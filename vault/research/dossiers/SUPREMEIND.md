@@ -29,22 +29,17 @@ live_price: 3566.70
 mos_pct: -39.9
 sell: 3250
 cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[invest-in-what-you-understand]]"
-  - "[[circle-of-competence-and-selection]]"
-  - "[[stick-to-circle-of-competence]]"
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Supreme Industries Ltd (SUPREMEIND)
 ## One-line thesis
 
-Supreme Industries Ltd — v2 head-window grade: WATCH, conviction 3/5, MoS -9999.0%.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Owner-minded management and fortress balance sheet support above-cost returns [[judge-management-by-capital-allocation-and-owner-treatment]]
+**Worst:** Moat is contestable and margins swing with commodity resin prices and tough rivals [[moats-are-hard-to-maintain]] [[moats-are-constantly-under-threat]]
 
 
 ## One-line

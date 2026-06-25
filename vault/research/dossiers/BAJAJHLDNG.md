@@ -28,19 +28,10 @@ current_price: 10761.0
 margin_of_safety_pct: -30.7
 required_mos_pct: 55
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[capital-allocation-matters]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Bajaj Holdings & Investment Ltd (BAJAJHLDNG)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Bajaj Holdings & Investment is the Bajaj Group's apex holding vehicle — a two-stock portfolio (36.68% Bajaj Auto + 41.56% Bajaj Finserv) trading at a chronic ~47% discount to net asset value, run by t
+**Verdict:** WATCH (WATCH, conviction 1/5)
+**Best:** Underlying investees have real, stable moats in lending and two-wheelers [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Any permanent impairment at BAL or Bajaj Finance directly destroys BHIL's value [[align-incentives-with-downside-risk]]
 
 
 ## What the business actually does (in plain terms)

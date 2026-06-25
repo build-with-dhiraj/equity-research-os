@@ -26,21 +26,15 @@ data_quality: SOURCED
 exchange: NSE
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
   - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Heritage Foods Ltd (HERITGFOOD)
 ## One-line thesis
 
-Heritage Foods Ltd — v2 head-window grade: WATCH, conviction 2/5, MoS -9999.0%.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Owner-minded management with a long operating history anchors the business [[seek-moats-and-owner-minded-management]]
+**Worst:** No margin of safety at current price and moat is narrow and vulnerable [[quality-vs-price-value-proposition]] [[seek-moats-and-owner-minded-management]]
 
 
 ## Business — what it is

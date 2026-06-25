@@ -29,20 +29,11 @@ current_price: 489.0
 margin_of_safety_pct: 12.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 440
 cites_principles:
   - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[debt-as-raw-material-diagnostic]]"
-  - "[[regulatory-capital-constraint-check]]"
+  - "[[imperfect-information-is-inherent-in-financials]]"
 ---
 
 # Aadhar Housing Finance Ltd (AADHARHFC)
@@ -58,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Aadhar is India's largest pure-play affordable HFC with 20% AUM compounding, 4.4% ROA, and near-zero NPAs — but at ~3× book and no margin of safety, the price already reflects the quality; watch for r
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Retain-and-hold lending keeps skin in the game and enforces underwriting discipline [[skin-in-the-game-mortgage-lending]]
+**Worst:** Aggressive growth could erode underwriting standards and spike bad loans [[imperfect-information-is-inherent-in-financials]]
 
 
 ## What the business actually does (in plain terms)

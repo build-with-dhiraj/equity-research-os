@@ -28,15 +28,7 @@ live_price_date: 2026-06-16
 sell: 1502
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
 ---
 
 # Grindwell Norton (GRINDWELL) — WATCH
@@ -47,7 +39,9 @@ cites_principles:
 
 ## One-line thesis
 
-Grindwell Norton (GNO) is the Indian listed arm of Saint-Gobain (parent holds 51.66%). It makes: - Abrasives — bonded, coated, super-abrasives (Norton brand). The cash engine; picks-and-shovels   to n
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Norton brand and Saint-Gobain tech give a durable edge in India's abrasives niche [[competitive-advantages-increase-value-over-time]]
+**Worst:** The stock trades at 54x earnings, far above any margin of safety for a cyclical business [[reasonable-returns-are-acceptable-in-essential-industries]]
 
 
 ## 1. The business (understanding gate — IN circle)

@@ -27,22 +27,17 @@ live_price: 521.75
 market_cap_cr: 31107
 price_date: 2026-06-16
 cites_principles:
-  - "[[underwrite-with-discipline-reserve-conservatively-and-limit-catastrophe-risk]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[greater-due-diligence-required-for-financials]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[industry-context-matters]]"
-  - "[[imperfect-information-is-inherent-in-financials]]"
-  - "[[yield-curve-shape-signals-economic-cycle]]"
   - "[[prefer-businesses-with-customer-funding]]"
-  - "[[cost-of-float-over-size]]"
   - "[[value-of-insurance-float]]"
+  - "[[discipline-over-volume-in-insurance]]"
 ---
 
 # Star Health & Allied Insurance (STARHEALTH)
 ## One-line thesis
 
-Star Health & Allied Insurance Company Ltd — v2 head-window grade: WATCH, conviction 2/5, MoS -9999.0%.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Customer float and renewal stickiness offer long-term value if underwriting improves [[prefer-businesses-with-customer-funding]] [[value-of-insurance-float]]
+**Worst:** ROE is below cost of equity and valuation offers no margin of safety [[discipline-over-volume-in-insurance]]
 
 
 ## Snapshot (sourced)

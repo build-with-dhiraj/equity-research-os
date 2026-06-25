@@ -27,20 +27,12 @@ current_price: 1406.0
 margin_of_safety_pct: -66.7
 required_mos_pct: 15
 clears_bar: false
-kill_criteria: 
 created: 2026-06-12
 - 'Royalty extraction structurally accelerates: "if parent Nestle SA succeeds in lifting royalty above 4.5% of sales, minority shareholders bear the full cost — watch any fresh proposal.'"
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Nestle India Ltd (NESTLEIND)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Nestle India is India's most impregnable packaged-food franchise — a multi-brand toll-booth on Indian household consumption with near-100% ROCE, negative working capital, and brand moats that survived
+**Verdict:** AVOID (AVOID, conviction 4/5)
+**Best:** Maggi and Cerelac brands anchor deep customer loyalty and recurring demand [[customer-love-as-indicator-of-moat]] [[focus-on-long-term-brand-value]]
+**Worst:** The stock trades far above intrinsic value, offering no margin of safety [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

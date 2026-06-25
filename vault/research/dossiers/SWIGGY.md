@@ -27,19 +27,10 @@ current_price: 253.6
 margin_of_safety_pct: -54.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-19
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-formulas]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Swiggy Ltd (SWIGGY)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Swiggy is a dual-engine platform — food delivery finally printing segment profit and record GOV growth, Instamart burning Rs 3,000cr+ a year to fight Blinkit — but consolidated owner earnings are stil
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Profitable food delivery segment shows network effects and scale in 129 cities [[seek-moats-and-owner-minded-management]]
+**Worst:** Instamart losses persist with no clear breakeven path and fierce competition [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

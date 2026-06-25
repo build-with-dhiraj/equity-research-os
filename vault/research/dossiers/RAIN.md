@@ -28,19 +28,10 @@ current_price: 190.2
 margin_of_safety_pct: 16.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[capital-allocation-matters]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
 ---
 
 # Rain Industries Ltd (NSE: RAIN)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Rain is the world's largest coal-tar distiller and second-largest CPC producer, recovering from a two-year loss cycle on the back of an aluminium-geography shift (China capacity-capped → incremental d
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Rain operates at global scale in essential commodity processing [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Leverage plus commodity cycle reversal risks catastrophic loss [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

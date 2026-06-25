@@ -27,19 +27,10 @@ current_price: 79.69
 margin_of_safety_pct: -11.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # JTL Industries Ltd (JTLIND)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-JTL is a mid-sized ERW steel-pipe manufacturer genuinely shifting from commodity volume to value-added (DFT structural pipes, API-grade, power-transmission towers) and making a credible but unproven f
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Management is investing in technology and value-added products to reduce earnings cyclicality [[moats-matter-in-commodity-industries]]
+**Worst:** Core business remains exposed to commodity price swings and margin compression risk [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

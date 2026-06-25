@@ -27,19 +27,10 @@ current_price: 1643.4
 margin_of_safety_pct: -13.0
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # SKF India Ltd (SKFINDIA)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-SKF India is the Indian arm of SKF AB (Sweden), the global #1 bearings maker — a genuinely understandable, capital-light, high-ROCE essential-component business with brand + OEM-designed-in stickiness
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Essential bearings with recurring aftermarket and high ROCE in a knowable industry [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Rich valuation and parent-related extraction risks erode margin of safety [[superior-management-matters-more-in-complex-businesses]]
 
 
 ## What the business actually does (in plain terms)
