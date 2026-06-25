@@ -23,7 +23,9 @@ kill_criteria:
   - "Oncology demand thesis is real but the cash never reaches the owner: revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
   - "Single-asset / key-doctor concentration or a clinical-quality / regulatory event in a trust-sensitive specialty (oncology) impairs the brand the moat rests on."
 cites_principles:
-  - "[[seek-enduring-moats]]"
+  - "[[focus-on-long-term-brand-value]]"
+  - "[[customer-love-as-indicator-of-moat]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # HealthCare Global Enterprises Ltd (HCG)
@@ -39,8 +41,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Brand and clinical reputation create patient loyalty in a trust-sensitive specialty [[seek-enduring-moats]]
-**Worst:** NEEDS_REVIEW
+**Best:** Trusted oncology brand and referral network keep patients loyal and revenue sticky [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Growth destroys value as returns on capital stay low and cash never reaches owners [[seek-moats-and-owner-minded-management]]
+**News:** 2026-03-31 — HCG DII stake +0.6pp to 18.91%
 
 
 ## What the business actually does (in plain terms)

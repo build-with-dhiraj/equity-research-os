@@ -29,7 +29,9 @@ required_mos_pct: 25
 clears_bar: false
 created: 2026-06-11
 cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Ajax Engineering Ltd (AJAX)
@@ -43,8 +45,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** NEEDS_REVIEW
-**Worst:** Market share loss shows the moat is contestable and not a fortress [[moats-matter-in-commodity-industries]]
+**Best:** Largest dealer and service network gives a real but contestable moat in a capital-goods niche [[underappreciated-moats-in-commodity-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** Market price bakes in much faster growth than delivered, leaving no margin of safety [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

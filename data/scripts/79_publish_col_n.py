@@ -19,9 +19,16 @@ SAFETY — THE WHOLE POINT
   * DEFAULT = DRY-RUN. A live Sheet write happens ONLY behind env COL_N_DASHBOARD_WRITE=1
     (mirrors how 71/75 gate on REFRESH_APPLY / PUBLISH_SHEET). Without it, the payload is
     printed and write_col_n.mjs is invoked with --dry-run (no write).
-  * NEVER PUBLISH AN UNSAFE ROW. Any synthesis JSON whose verdict is NEEDS_REVIEW, or whose
-    board_aligned is false, or that carries a non-empty needs_review[] list, is SKIPPED and
-    logged for human review. It is never written.
+  * COL-N FOR EVERY ROW (user directive 2026-06-26). col-N is published for EVERY dashboard
+    row — including AVOID / board-contradiction / grade-needs_review names — whenever a VALID
+    col-N can be synthesized. The binding Munger/Buffett CIO (vault) verdict is PRIMARY and is
+    what col-N shows; the 56-director board panel is ADVISORY and NEVER vetoes publication.
+    The ONLY rows SKIPPED + logged are: verdict==NEEDS_REVIEW, a genuinely THIN dossier whose
+    best AND worst are both NEEDS_REVIEW (no section to show), no rendered string, or a dossier
+    whose `## One-line thesis` block was never written (head_overflow → would fail 78 Gate 1).
+    A board contradiction / governance flag / within-tier needs_review does NOT skip — it is a
+    CONTESTED GRADE that still publishes the current verdict's col-N and is RECORDED for human
+    adjudication (78's board_contradictions + 81's report), never blocked.
   * Backup dir auto-created at extracted/dengine/backup_coln_<ts>/; write_col_n.mjs dumps col N
     + before/after checksums there.
   * --test runs self-contained on temp fixtures (no live sheet): proves the skip-gate and the
@@ -74,29 +81,70 @@ ENV_WRITE_FLAG = "COL_N_DASHBOARD_WRITE"
 # ---------------------------------------------------------------------------
 class SkipReason:
     NEEDS_REVIEW_VERDICT = "verdict==NEEDS_REVIEW"
-    NEEDS_REVIEW_LIST = "needs_review[] non-empty"
-    BOARD_UNALIGNED = "board_aligned==false"
+    THIN_SYNTHESIS = "thin dossier (best/worst is NEEDS_REVIEW — no valid col-N to synthesize)"
     NO_RENDERED = "no rendered_col_n"
     HEAD_OVERFLOW = "head_overflow (dossier block not written; col-N would not match 78 Gate 1)"
+    # RETAINED for back-compat (e.g. 81's known-held tagging imports these), but they are NO
+    # LONGER publish vetoes: the board panel is ADVISORY (user directive 2026-06-26).
+    BOARD_UNALIGNED = "board_aligned==false"
+    NEEDS_REVIEW_LIST = "needs_review[] non-empty"
+
+
+# The maker (77) emits the literal string "NEEDS_REVIEW" for a best/worst clause it could
+# not ground (cvw.NEEDS_REVIEW). A genuinely THIN dossier (BOTH clauses NEEDS_REVIEW) is the
+# only legitimate col-N skip besides verdict==NEEDS_REVIEW.
+_NR = "NEEDS_REVIEW"
+
+
+def _has_valid_synthesis(rec: dict) -> bool:
+    """True iff a VALID col-N can be synthesized: AT LEAST ONE of best / worst is a real
+    grounded clause (present and NOT the NEEDS_REVIEW sentinel). A genuinely THIN dossier —
+    BOTH best and worst NEEDS_REVIEW or empty, so there is no best/worst section to show — is
+    case (b) in the user directive and the ONLY legitimate reason to skip col-N.
+
+    A single NEEDS_REVIEW clause is fine: 78's Gate 2 explicitly allows it and render_col_n
+    still produces a valid `VERDICT · ✅ best: <clause>` (or worst). A grade that is merely
+    CONTESTED (board contradiction / governance / within-tier needs_review) still has a real
+    best/worst and therefore STILL publishes (case a)."""
+    best = str(rec.get("best") or "").strip().upper()
+    worst = str(rec.get("worst") or "").strip().upper()
+    best_ok = bool(best) and best != _NR
+    worst_ok = bool(worst) and worst != _NR
+    return best_ok or worst_ok
 
 
 def classify_record(rec: dict) -> tuple[bool, str | None]:
-    """Return (publishable, skip_reason). A record is publishable ONLY if it is board-aligned,
-    not flagged NEEDS_REVIEW (verdict or list), has a rendered col-N string, AND its dossier
-    `## One-line thesis` block was actually written (head_overflow is False).
+    """Return (publishable, skip_reason).
 
-    The head_overflow gate keeps the maker/checker contract: a name whose dossier block
-    could NOT be written (its head region exceeds HEAD_LIMIT, so the legacy prose thesis
-    remains) would FAIL 78's Gate 1 (block disagrees with JSON). Publishing its col-N
-    would mean publishing a row the checker rejects. We hold it for follow-up instead —
-    the synthesis JSON is valid, only the in-dossier block placement is blocked."""
+    col-N is published for EVERY dashboard row — including AVOID / board-contradiction /
+    grade-needs_review names — whenever a VALID col-N can be synthesized (user directive
+    2026-06-26). The binding Munger/Buffett CIO (vault) verdict is PRIMARY and is what col-N
+    shows; the 56-director board panel is ADVISORY and NEVER vetoes publication.
+
+    Two cases (per the directive):
+      (a) the GRADE is contested — board contradiction, governance flag, or within-tier
+          needs_review — but best/worst synthesize fine  -> STILL publish the CURRENT
+          verdict's col-N. (board_aligned False and a needs_review[] that contains only
+          'board' are NO LONGER skip reasons.)
+      (b) col-N CANNOT be validly synthesized — a genuinely thin dossier whose best AND
+          worst are both NEEDS_REVIEW, or no rendered string, or the dossier block was never
+          written (head_overflow) so it would fail 78's Gate 1 -> SKIP + report. This is the
+          ONLY legitimate skip.
+
+    The head_overflow gate keeps the maker/checker contract: a name whose dossier block could
+    NOT be written (head region exceeds HEAD_LIMIT, legacy prose thesis remains) would FAIL
+    78's Gate 1 (block disagrees with JSON); publishing its col-N would publish a row the
+    checker rejects. Held for follow-up — the synthesis JSON is valid, only the in-dossier
+    block placement is blocked."""
     verdict = str(rec.get("verdict_word") or rec.get("verdict_v2") or "").strip().upper()
     if verdict == "NEEDS_REVIEW":
         return False, SkipReason.NEEDS_REVIEW_VERDICT
-    if rec.get("needs_review"):  # non-empty list/truthy → human review
-        return False, SkipReason.NEEDS_REVIEW_LIST
-    if rec.get("board_aligned") is False:
-        return False, SkipReason.BOARD_UNALIGNED
+    # case (b): genuinely thin dossier — no valid best/worst to synthesize.
+    if not _has_valid_synthesis(rec):
+        return False, SkipReason.THIN_SYNTHESIS
+    # NOTE: board_aligned==False and a needs_review[] of only grade-contest tags (e.g.
+    # 'board') DO NOT skip — col-N publishes for the current verdict (case a). Only a
+    # best/worst both-NEEDS_REVIEW (handled above) or the structural blocks below skip.
     if rec.get("head_overflow") is True:
         return False, SkipReason.HEAD_OVERFLOW
     if not (rec.get("rendered_col_n") or "").strip():
@@ -360,40 +408,60 @@ def test_mode() -> int:
         base = {
             "ticker": name, "verdict_word": "WATCH", "rendered_col_n": f"{name} line",
             "needs_review": [], "board_aligned": True,
+            "best": "wide moat with high ROCE", "worst": "priced above a generous IV",
         }
         base.update(kw)
         (synth / f"{name}.json").write_text(json.dumps(base), encoding="utf-8")
 
-    # publishable
+    # publishable — clean
     write_rec("IGI", verdict_word="WATCH", rendered_col_n="WATCH · ✅ best: x · ⚠️ worst: y")
     write_rec("MARICO", verdict_word="AVOID", rendered_col_n="AVOID · ✅ best: a · ⚠️ worst: b")
-    # NOT publishable: board-contradiction NEEDS_REVIEW (RVNL-style)
+    # PUBLISHABLE (directive): board-contradiction / grade-contested name — the board is
+    # ADVISORY, never a publication veto. RVNL has board_aligned False + needs_review=['board']
+    # but a VALID best/worst -> it STILL publishes the current (AVOID) verdict's col-N (case a).
     write_rec("RVNL", verdict_word="AVOID", board_aligned=False, needs_review=["board"],
               rendered_col_n="AVOID · ✅ best: c · ⚠️ worst: d")
+    # PUBLISHABLE: a name with ONE NEEDS_REVIEW clause still has a valid col-N (78 Gate 2
+    # allows it; render shows the other clause). Only a name with BOTH NR is thin.
+    write_rec("ONENR", verdict_word="WATCH", worst="NEEDS_REVIEW", needs_review=["worst"],
+              rendered_col_n="WATCH · ✅ best: wide moat with high ROCE")
     # NOT publishable: verdict NEEDS_REVIEW
     write_rec("FOO", verdict_word="NEEDS_REVIEW", rendered_col_n="NEEDS_REVIEW · …")
     # NOT publishable: empty rendered string
     write_rec("BAR", verdict_word="WATCH", rendered_col_n="")
+    # NOT publishable (case b): genuinely THIN dossier — BOTH best and worst NEEDS_REVIEW,
+    # nothing to show. This is the ONLY legitimate col-N skip besides verdict==NEEDS_REVIEW.
+    write_rec("THIN", verdict_word="AVOID", best="NEEDS_REVIEW", worst="NEEDS_REVIEW",
+              needs_review=["best", "worst"], rendered_col_n="AVOID")
 
     recs = load_synthesis(synth, None)
     classified = {r["ticker"]: classify_record(r) for r in recs}
 
-    # (1) the skip-gate keeps exactly IGI + MARICO publishable.
+    # (1) board-contested names PUBLISH; only verdict-NR / empty / thin / head-overflow skip.
     pub = sorted(t for t, (okc, _) in classified.items() if okc)
-    cond = pub == ["IGI", "MARICO"]
-    print(f"[{'PASS' if cond else 'FAIL'}] skip-gate → publishable={pub} (RVNL/FOO/BAR skipped)")
+    cond = pub == ["IGI", "MARICO", "ONENR", "RVNL"]
+    print(f"[{'PASS' if cond else 'FAIL'}] col-N-for-every-row → publishable={pub} "
+          f"(RVNL+ONENR publish; FOO/BAR/THIN skip)")
     ok &= cond
 
-    # (2) RVNL is skipped for board-unalignment (and/or needs_review), NOT silently written.
+    # (2) REGRESSION (directive): a board-contradiction row WITH a valid synthesis PUBLISHES.
     rvnl_ok, rvnl_reason = classified["RVNL"]
-    cond = (rvnl_ok is False) and rvnl_reason in (SkipReason.NEEDS_REVIEW_LIST, SkipReason.BOARD_UNALIGNED)
-    print(f"[{'PASS' if cond else 'FAIL'}] RVNL skipped (reason={rvnl_reason})")
+    cond = (rvnl_ok is True) and rvnl_reason is None
+    print(f"[{'PASS' if cond else 'FAIL'}] RVNL (board_aligned False + needs_review[board]) "
+          f"PUBLISHES col-N — board is advisory, not a veto")
     ok &= cond
 
-    # (3) FOO skipped for NEEDS_REVIEW verdict; BAR for empty render.
+    # (3) FOO skipped for NEEDS_REVIEW verdict; BAR for empty render; THIN for both-NR.
     cond = (classified["FOO"][1] == SkipReason.NEEDS_REVIEW_VERDICT
-            and classified["BAR"][1] == SkipReason.NO_RENDERED)
-    print(f"[{'PASS' if cond else 'FAIL'}] FOO=NEEDS_REVIEW skipped, BAR=empty-render skipped")
+            and classified["BAR"][1] == SkipReason.NO_RENDERED
+            and classified["THIN"][1] == SkipReason.THIN_SYNTHESIS)
+    print(f"[{'PASS' if cond else 'FAIL'}] FOO=verdict-NR, BAR=empty-render, "
+          f"THIN=both-clauses-NEEDS_REVIEW skipped (the only legitimate skips)")
+    ok &= cond
+
+    # (3b) ONENR (one NEEDS_REVIEW clause, one valid) PUBLISHES — 78 Gate 2 allows it.
+    cond = classified["ONENR"][0] is True
+    print(f"[{'PASS' if cond else 'FAIL'}] ONENR (one NR clause, one valid) PUBLISHES")
     ok &= cond
 
     # (4) row resolution against a MOCK col B (alias bridge: ETERNAL synth → col-B 'ZOMATO').

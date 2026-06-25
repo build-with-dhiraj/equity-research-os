@@ -32,6 +32,7 @@ created: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 7.0
 cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
 ---
 
@@ -49,8 +50,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** NEEDS_REVIEW
-**Worst:** Earnings and margins fall sharply when client R&D budgets are cut [[avoid-commoditized-businesses]]
+**Best:** High returns on capital from asset-light engineering services and sticky client relationships [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Revenue is discretionary and exposed to cyclical R&D cuts by clients [[avoid-commoditized-businesses]]
+**News:** 2026-03-31 — TATAELXSI DII stake -0.9pp to 11.39%
 
 
 ## What the business actually does (in plain terms)

@@ -38,6 +38,9 @@ beats_index_hurdle: false
 expected_irr_pct: 6.4
 cites_principles:
   - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-disconfirming-evidence]]"
+  - "[[inversion-and-avoiding-stupidity]]"
 ---
 
 # Syngene International Ltd (SYNGENE)
@@ -53,8 +56,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Clients face high switching costs once Syngene is validated for their molecules [[seek-enduring-moats]]
-**Worst:** NEEDS_REVIEW
+**Best:** Biocon-backed credibility and regulatory quality create trusted vendor status for global pharma [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Market price far exceeds even optimistic intrinsic value, leaving no margin of safety [[seek-disconfirming-evidence]] [[inversion-and-avoiding-stupidity]]
+**News:** 2026-03-31 — SYNGENE DII stake +0.6pp to 26.44%
 
 
 ## What the business actually does (in plain terms)
