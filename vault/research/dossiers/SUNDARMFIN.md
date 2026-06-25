@@ -46,7 +46,7 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Decades of disciplined lending culture drive better loan performance than peers [[discipline-in-lending-creates-extraordinary-returns]] [[prioritize-corporate-culture-and-morality]]
+**Best:** Decades of disciplined lending culture drive reliable returns in tough cycles [[discipline-in-lending-creates-extraordinary-returns]] [[prioritize-corporate-culture-and-morality]]
 **Worst:** NEEDS_REVIEW
 
 

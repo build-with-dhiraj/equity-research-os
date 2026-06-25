@@ -17,6 +17,7 @@ current_price: 780.05
 margin_of_safety_pct: -17.0
 cites_principles:
   - "[[complexity-increases-risk-of-error-and-fraud]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Aster DM Healthcare (ASTERDM) — Dossier
@@ -27,7 +28,7 @@ cites_principles:
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
 **Best:** NEEDS_REVIEW
-**Worst:** Negative margin of safety and PE co-control creates exit risk and uncertainty [[complexity-increases-risk-of-error-and-fraud]]
+**Worst:** PE co-control and merger complexity raise risk of errors and misaligned incentives [[complexity-increases-risk-of-error-and-fraud]] [[align-incentives-with-downside-risk]]
 **News:** 2026-03-31 — ASTERDM DII stake +1.4pp to 27.57%
 
 

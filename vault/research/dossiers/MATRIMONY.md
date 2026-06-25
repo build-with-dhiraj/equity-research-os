@@ -47,8 +47,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Community-specific portals create sticky regional monopolies with high switching friction [[seek-moats-and-owner-minded-management]]
+**Best:** Dominant network of sticky, community-specific portals creates high switching costs [[seek-moats-and-owner-minded-management]]
 **Worst:** NEEDS_REVIEW
+**News:** 2026-03-31 — MATRIMONY FII stake -2.8pp to 19.28%
 
 
 ## What the business actually does (in plain terms)

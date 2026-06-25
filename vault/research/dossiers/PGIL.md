@@ -46,7 +46,8 @@ cites_principles:
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
 **Best:** NEEDS_REVIEW
-**Worst:** No durable moat and automation could erase the labour-cost advantage [[moats-are-constantly-under-threat]]
+**Worst:** No durable moat; automation and client loss could quickly erode margins and volume [[moats-are-constantly-under-threat]]
+**News:** 2026-03-31 — PGIL DII stake +2pp to 18.8%
 
 
 ## What the business actually does (in plain terms)

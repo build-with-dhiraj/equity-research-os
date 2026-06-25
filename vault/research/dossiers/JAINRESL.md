@@ -29,6 +29,7 @@ required_mos_pct: 40
 clears_bar: false
 created: 2026-06-11
 cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[avoid-commoditized-businesses]]"
 ---
 
@@ -45,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** NEEDS_REVIEW
-**Worst:** Thin margins and unpredictable spreads make profits hard to sustain [[avoid-commoditized-businesses]]
+**Best:** The asset-light recycling model enables reasonable returns in an essential industry [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Thin margins and unpredictable spreads make it dangerous to own a commoditized business [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)
