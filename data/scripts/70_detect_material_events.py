@@ -17,6 +17,27 @@ WHAT THIS IS
   scrapers (screener.in / BSE-NSE corporate announcements) to regenerate the dump.
   That is OUT OF SCOPE for this detector stage. This script only reads the dump.
 
+MULTI-DUMP INGESTION (degrade-safe)
+  70 can fold SEVERAL dump files into the SAME event index in one run, via the SAME
+  idempotent UPSERT (dedup on ticker+event_date+dedup_key). The primary positional dump
+  is ingested first; then each --extra-dump PATH (repeatable). An orchestrator can drop a
+  FRESH INDmoney news-segment dump next to the primary and have 70 fold in the newer
+  events; overlapping items re-ingest as 0 new rows. Each dump load is DEGRADE-SAFE: a
+  missing / unreadable / invalid-JSON dump is WARNED to stderr and SKIPPED, never crashing
+  the run — the others still ingest. A headless run whose only fresh dump is missing simply
+  re-ingests 0 rows = SUCCESS (return 0). The plain single-arg "missing primary dump ->
+  exit 2" contract is preserved when no --extra-dump/--ownership-dump is given.
+
+OWNERSHIP / SHAREHOLDING SIGNALS (DEFERRED stub, taxonomy-ready)
+  Ownership-DELTA data (FII/DII/MF stake changes, block/bulk deals, promoter buys) is NOT
+  available from the current INDmoney MCP, which exposes only the analyst+news segments.
+  So this is DEFERRED to a FUTURE shareholding source (BSE/NSE shareholding filings,
+  screener.in). The plumbing is ready: a shareholding dump would be ingested via the SAME
+  multi-dump path with --ownership-dump (source="indmoney:ownership"), and the taxonomy
+  (v1.2.0) already classifies such signals as FILING / MATERIAL (an ownership CHANGE is
+  informational; a promoter PLEDGE/SELL or a SEBI/insider probe stays GOVERNANCE / RED).
+  No fabrication: nothing is invented; this path only ingests dumps that actually exist.
+
 WHAT THIS IS NOT
   It does NOT touch the LOCKED Action Dashboard, does NOT write dossier frontmatter,
   does NOT reindex the brain, and does NOT mutate verdict/conviction/rank. Those are
@@ -42,6 +63,12 @@ EVENT INDEX  (data/state/event_index.sqlite)
 CLI
   python 70_detect_material_events.py                       # run on default dump
   python 70_detect_material_events.py <path/to/dump.json>   # run on a specific dump
+  python 70_detect_material_events.py <primary.json> --extra-dump <fresh.json>
+                                                            # fold a FRESH dump into the same
+                                                            # index (repeatable; degrade-safe)
+  python 70_detect_material_events.py <primary.json> --ownership-dump <holdings.json>
+                                                            # DEFERRED stub: ingest a shareholding
+                                                            # dump tagged source=indmoney:ownership
   python 70_detect_material_events.py --query STLTECH --since 2026-06-19
                                                             # print MATERIAL events since a date
   python 70_detect_material_events.py --show-all            # print ALL stored rows (incl INFO)
@@ -383,10 +410,20 @@ def migrate_schema(con: sqlite3.Connection) -> None:
 # ---------------------------------------------------------------------------
 # Ingest
 # ---------------------------------------------------------------------------
-def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict) -> dict:
+def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict,
+                source: str = SOURCE) -> dict:
     """
     Classify + UPSERT every news item in the dump.
     Returns a summary dict with counts and the per-ticker rows for reporting.
+
+    `source` tags every row's `source` column (default SOURCE="indmoney" for the
+    news-segment dump). The SAME idempotent UPSERT serves additional dumps folded in
+    via the multi-dump path in main() (see --extra-dump / --ownership-dump): a future
+    SHAREHOLDING dump would be ingested here with source="indmoney:ownership". That
+    ownership-DELTA data is NOT available from the current INDmoney MCP (analyst+news
+    segments only) and is therefore DEFERRED to a future source (BSE/NSE shareholding
+    filings, screener.in); the taxonomy (v1.2.0) is already READY to classify such
+    signals as FILING/MATERIAL. No fabrication: this path only ingests dumps that exist.
     """
     now_iso = datetime.now().isoformat(timespec="seconds")
     tickers = dump.get("tickers", {})
@@ -430,7 +467,7 @@ def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict) -> dict:
                      headline, description, first_seen, applied_state, dedup_key)
                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'new', ?)
                 """,
-                (ticker, event_date, event_type, severity, SOURCE, url,
+                (ticker, event_date, event_type, severity, source, url,
                  headline, description, now_iso, dedup_key),
             )
             if cur.rowcount == 1:
@@ -463,6 +500,74 @@ def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict) -> dict:
 
     con.commit()
     return summary
+
+
+# ---------------------------------------------------------------------------
+# Multi-dump ingestion (degrade-safe). Mirrors the fetch != process split: an
+# orchestrator can drop a FRESH INDmoney news dump (and, in future, a shareholding
+# dump) alongside the primary, and 70 folds each into the SAME event index via the
+# SAME idempotent UPSERT (dedup on ticker+event_date+dedup_key). No MCP/network here.
+# ---------------------------------------------------------------------------
+def _load_dump_safe(path: Path) -> dict | None:
+    """Load one dump JSON, degrade-safe. Returns the parsed dict, or None if the file
+    is missing / unreadable / invalid JSON / not a dict — logging a clear stderr warning
+    and NEVER raising. A missing fresh dump simply contributes 0 rows = success."""
+    try:
+        if not path.exists():
+            print(f"[70_detect][warn] dump not found / unreadable, skipping: {path}",
+                  file=sys.stderr)
+            return None
+        data = json.loads(path.read_text())
+        if not isinstance(data, dict):
+            print(f"[70_detect][warn] dump is not a JSON object, skipping: {path}",
+                  file=sys.stderr)
+            return None
+        return data
+    except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+        print(f"[70_detect][warn] dump not found / unreadable, skipping: {path} ({exc})",
+              file=sys.stderr)
+        return None
+
+
+def ingest_dumps(con: sqlite3.Connection, taxonomy: dict,
+                 dumps: list[tuple[Path, str]]) -> tuple[dict, int]:
+    """Ingest an ORDERED list of (path, source) dumps into the same open connection,
+    accumulating counts. Each dump is loaded degrade-safe: a missing/unreadable/bad-JSON
+    dump is warned + skipped and the remaining dumps still ingest. Returns
+    (combined_summary, ingested_count) where ingested_count = how many dumps actually
+    contributed (0 means nothing was ingestable -> the caller decides the exit code).
+
+    `dumps` order is meaningful (primary first, then --extra-dump, then --ownership-dump);
+    the idempotent UPSERT makes the order irrelevant to the FINAL row set, but the
+    per-dump report prints in this order. The ownership dumps carry source
+    "indmoney:ownership" (a DEFERRED stub today — see ingest_dump's docstring)."""
+    combined = {
+        "tickers": {},
+        "total_items": 0,
+        "new_rows": 0,
+        "dup_rows": 0,
+        "material_rows": 0,
+    }
+    ingested = 0
+    for path, source in dumps:
+        data = _load_dump_safe(path)
+        if data is None:
+            continue
+        s = ingest_dump(con, data, taxonomy, source=source)
+        ingested += 1
+        # Per-dump line so a partial multi-dump run is visible in the log.
+        tag = f" [{source}]" if source != SOURCE else ""
+        print(f"[70_detect] ingested{tag} {path}: "
+              f"{s['new_rows']} new / {s['dup_rows']} dup "
+              f"({s['total_items']} items, {s['material_rows']} material)")
+        # Accumulate. Later dumps overwrite a ticker's per-ticker snapshot in `combined`
+        # (the final DB state is authoritative and re-read by print_ingest_report anyway).
+        combined["tickers"].update(s["tickers"])
+        combined["total_items"] += s["total_items"]
+        combined["new_rows"] += s["new_rows"]
+        combined["dup_rows"] += s["dup_rows"]
+        combined["material_rows"] += s["material_rows"]
+    return combined, ingested
 
 
 # ---------------------------------------------------------------------------
@@ -752,6 +857,104 @@ def test_mode() -> None:
     print_universe(fixture_dump)  # must not raise; read-only
     print(f"[PASS] detector wired to sweep universe ({len(uni)} names; ≥90; dashboard∪held)")
 
+    # ---- v1.2.0 multi-dump ingestion: B adds new, no dup, re-ingest=0 new ----
+    # Drive the REAL --extra-dump code path: write two dumps to temp JSON files and run
+    # main([... primary, "--extra-dump", B]) so the ordered-ingest + flag handling is exercised.
+    md_db = tmp / "multidump.sqlite"
+    dumpA = {"tickers": {"MDT": {"news": [
+        {"title": "MDT Secures $3 Billion Deal - 01 Jun, 2026",
+         "description": "supply agreement worth $3 billion"},
+        {"title": "MDT Q4 Results - 02 Jun, 2026",
+         "description": "net profit rose 10% in Q4 FY26 on higher revenue"},
+    ]}}}
+    # Dump B: one item ALSO in A (the deal) + one NEW item not in A (an order win).
+    dumpB = {"tickers": {"MDT": {"news": [
+        {"title": "MDT Secures $3 Billion Deal - 01 Jun, 2026",
+         "description": "supply agreement worth $3 billion"},
+        {"title": "MDT Wins Order Worth Rs 500 Crore - 03 Jun, 2026",
+         "description": "bags order worth Rs 500 crore from a PSU"},
+    ]}}}
+    pathA = tmp / "dumpA.json"
+    pathB = tmp / "dumpB.json"
+    pathA.write_text(json.dumps(dumpA), encoding="utf-8")
+    pathB.write_text(json.dumps(dumpB), encoding="utf-8")
+    rc = main(["--db", str(md_db), str(pathA), "--extra-dump", str(pathB)])
+    assert rc == 0, ("multi-dump run rc", rc)
+    mcon = connect(md_db)
+    n_rows = mcon.execute("SELECT count(*) FROM events WHERE ticker='MDT'").fetchone()[0]
+    # A has 2 unique; B adds exactly 1 NEW (the order win); the shared deal does not dup.
+    assert n_rows == 3, ("multi-dump expected 3 unique rows", n_rows)
+    mcon.close()
+    # Re-ingest BOTH again -> 0 new rows (idempotent across the multi-dump path).
+    rc2 = main(["--db", str(md_db), str(pathA), "--extra-dump", str(pathB)])
+    assert rc2 == 0, ("multi-dump re-run rc", rc2)
+    mcon = connect(md_db)
+    n_rows2 = mcon.execute("SELECT count(*) FROM events WHERE ticker='MDT'").fetchone()[0]
+    assert n_rows2 == 3, ("multi-dump re-ingest must add 0 new rows", n_rows2)
+    mcon.close()
+    print("[PASS] multi-dump ingestion (B adds new, no dup, re-ingest=0 new)")
+
+    # ---- v1.2.0 degrade-safety: missing extra-dump is logged + skipped, no crash ----
+    # A real primary dump + a NON-EXISTENT --extra-dump path: must NOT raise, must return
+    # success, and the present primary dump's rows MUST still ingest.
+    ms_db = tmp / "missingextra.sqlite"
+    missing_path = tmp / "does_not_exist_extra.json"
+    assert not missing_path.exists()
+    rc3 = main(["--db", str(ms_db), str(pathA), "--extra-dump", str(missing_path)])
+    assert rc3 == 0, ("missing extra-dump should still succeed", rc3)
+    mcon = connect(ms_db)
+    n_present = mcon.execute("SELECT count(*) FROM events WHERE ticker='MDT'").fetchone()[0]
+    assert n_present == 2, ("primary dump rows missing after skipped extra-dump", n_present)
+    mcon.close()
+    print("[PASS] missing extra-dump skipped (no crash, other dumps still ingest)")
+
+    # ---- v1.2.0 keyword classification (Part-1 design decision) ----
+    et, sev, _ = classify(
+        "Reliance FII Stake Rises",
+        "FII stake increased to 12% and mutual fund stake up this quarter", tax)
+    assert et == "FILING" and sev == "MATERIAL" and sev != "RED", \
+        ("ownership change should be FILING/MATERIAL not RED", et, sev)
+
+    et, sev, _ = classify(
+        "Acme Promoter Pledges Shares",
+        "promoter pledged 4% of shares to lenders", tax)
+    assert (et, sev) == ("GOVERNANCE", "RED"), ("pledge should stay GOVERNANCE/RED", et, sev)
+
+    et, sev, _ = classify(
+        "Acme Q4 Results",
+        "net profit rose 4.61% in Q4 FY26 on higher revenue", tax)
+    assert (et, sev) == ("RESULTS", "MATERIAL"), ("results should be RESULTS/MATERIAL", et, sev)
+
+    et, sev, _ = classify(
+        "Acme Stock In Focus",
+        "Bajaj Broking recommends it as a top buy with target price 585", tax)
+    assert (et, sev) == ("NOISE", "INFO"), ("analyst noise should stay NOISE/INFO", et, sev)
+    print("[PASS] v1.2.0 keywords (FII/MF stake=FILING/MATERIAL, pledge=GOVERNANCE/RED, "
+          "results=MATERIAL, analyst=NOISE/INFO)")
+
+    # ---- v1.2.0 ownership source tag: ingest via --ownership-dump, tagged indmoney:ownership ----
+    # DEFERRED-ready stub: a shareholding dump folds in through the SAME idempotent path and
+    # its rows carry source="indmoney:ownership" with MATERIAL severity (FILING).
+    own_db = tmp / "ownership.sqlite"
+    own_dump = {"tickers": {"OWN": {"news": [
+        {"title": "OWN Block Deal Executed - 05 Jun, 2026",
+         "description": "a block deal saw FII stake increase by 2 percentage points"},
+    ]}}}
+    own_path = tmp / "ownership_dump.json"
+    own_path.write_text(json.dumps(own_dump), encoding="utf-8")
+    # Primary is missing on purpose; the ownership flag makes a missing primary degrade-safe.
+    rc4 = main(["--db", str(own_db), str(tmp / "no_primary.json"),
+                "--ownership-dump", str(own_path)])
+    assert rc4 == 0, ("ownership-only run should succeed (missing primary degrades)", rc4)
+    ocon = connect(own_db)
+    orow = ocon.execute(
+        "SELECT source, severity, event_type FROM events WHERE ticker='OWN'").fetchone()
+    assert orow is not None, "ownership dump produced no row"
+    assert orow["source"] == "indmoney:ownership", ("source tag wrong", orow["source"])
+    assert orow["severity"] == "MATERIAL", ("ownership severity wrong", orow["severity"])
+    ocon.close()
+    print("[PASS] ownership dump tagged indmoney:ownership (MATERIAL, deferred-ready)")
+
     import shutil
     shutil.rmtree(tmp)
 
@@ -769,7 +972,24 @@ def main(argv: list[str]) -> int:
     )
     parser.add_argument(
         "dump", nargs="?", default=str(DEFAULT_DUMP),
-        help=f"Path to the news dump JSON (default: {DEFAULT_DUMP})",
+        help=f"Path to the PRIMARY news dump JSON (default: {DEFAULT_DUMP})",
+    )
+    parser.add_argument(
+        "--extra-dump", action="append", default=None, metavar="PATH",
+        help="Ingest an ADDITIONAL dump into the SAME index via the same idempotent "
+             "UPSERT (repeatable). Lets an orchestrator drop a FRESH INDmoney news dump "
+             "alongside the primary and have 70 fold in the newer events. Degrade-safe: "
+             "a missing/unreadable/bad-JSON path is warned to stderr and SKIPPED, never "
+             "crashing the run.",
+    )
+    parser.add_argument(
+        "--ownership-dump", action="append", default=None, metavar="PATH",
+        help="Ingest an ADDITIONAL shareholding/ownership dump tagged source="
+             "'indmoney:ownership' via the SAME idempotent path (repeatable, degrade-safe). "
+             "DEFERRED STUB: ownership-DELTA data is NOT available from the current INDmoney "
+             "MCP (analyst+news segments only); this is ready for a future shareholding "
+             "source (BSE/NSE shareholding filings, screener.in). Taxonomy v1.2.0 already "
+             "classifies such signals as FILING/MATERIAL.",
     )
     parser.add_argument("--query", metavar="TICKER",
                         help="Print MATERIAL events (severity != INFO) for a ticker.")
@@ -836,17 +1056,49 @@ def main(argv: list[str]) -> int:
         con.close()
         return 0
 
-    # Ingest mode.
-    dump_path = Path(args.dump)
-    if not dump_path.exists():
-        print(f"[error] dump not found: {dump_path}", file=sys.stderr)
+    # Ingest mode (multi-dump, degrade-safe).
+    #
+    # Build an ORDERED list of (path, source) dumps: the primary positional dump first,
+    # then each --extra-dump (source="indmoney"), then each --ownership-dump
+    # (source="indmoney:ownership"). All are folded into the SAME open connection via the
+    # SAME idempotent UPSERT, so a fresh dump dropped alongside the primary just adds the
+    # newer events (re-ingesting overlapping items = 0 new rows).
+    #
+    # EXIT-CODE CONTRACT (degrade-safety):
+    #   * Plain single-arg invocation (no --extra-dump / --ownership-dump) with a MISSING
+    #     primary dump -> return 2 (preserves the original "missing primary dump is an
+    #     error" contract; do NOT regress it).
+    #   * If ANY --extra-dump / --ownership-dump was requested, a missing primary degrades
+    #     to a warning (not exit-2): the run ingests whatever dumps ARE present.
+    #   * Guiding principle: "ingest whatever dumps ARE present; only error if the user
+    #     asked for ingestion and literally NOTHING was ingestable." So we return 2 ONLY
+    #     when nothing was ingested AND no extra/ownership dumps were requested. A headless
+    #     run whose only fresh dump is missing simply re-ingests 0 rows = SUCCESS (return 0).
+    taxonomy = load_taxonomy()
+    extra = list(args.extra_dump or [])
+    ownership = list(args.ownership_dump or [])
+    has_secondary = bool(extra or ownership)
+
+    dumps: list[tuple[Path, str]] = [(Path(args.dump), SOURCE)]
+    dumps += [(Path(p), SOURCE) for p in extra]
+    dumps += [(Path(p), "indmoney:ownership") for p in ownership]
+
+    print(f"[70_detect] taxonomy v{taxonomy['version']}  "
+          f"dumps={len(dumps)} (primary + {len(extra)} extra + {len(ownership)} ownership)")
+    summary, ingested = ingest_dumps(con, taxonomy, dumps)
+
+    if ingested == 0 and not has_secondary:
+        # Original contract preserved: a plain run with a missing/unreadable primary dump
+        # and no secondary dumps is a hard error.
+        print(f"[error] dump not found: {args.dump}", file=sys.stderr)
         con.close()
         return 2
+    if ingested == 0:
+        # Secondary dumps were requested but nothing was ingestable -> degrade-safe success
+        # (0 new rows). The per-dump warnings already explain which paths were skipped.
+        print("[70_detect] no ingestable dumps this run (all skipped) — 0 new rows.",
+              file=sys.stderr)
 
-    taxonomy = load_taxonomy()
-    dump = json.loads(dump_path.read_text())
-    print(f"[70_detect] taxonomy v{taxonomy['version']}  dump={dump_path}")
-    summary = ingest_dump(con, dump, taxonomy)
     print_ingest_report(con, summary)
     con.close()
     return 0

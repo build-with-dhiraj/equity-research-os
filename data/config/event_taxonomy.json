@@ -1,12 +1,13 @@
 {
   "_meta": {
     "name": "event_taxonomy",
-    "version": "1.1.0",
-    "updated": "2026-06-21",
+    "version": "1.2.0",
+    "updated": "2026-06-25",
     "purpose": "Materiality keyword/category map for the News & Results Refresh Loop detector (70_detect_material_events.py). Classifies a news item (title+description) into an event_type and a severity. Data-driven + versioned so the rulebook can evolve without code changes.",
     "changelog": {
       "1.0.0": "Initial: GOVERNANCE/RESULTS/DEAL/FILING/NOISE categories with precedence + max-severity logic.",
-      "1.1.0": "Precision pass after the STLTECH+BEL MVP proof. (a) GOVERNANCE narrowed to integrity-NEGATIVE signals only (a routine CVO/auditor APPOINTMENT is not RED) + a negation guard so '...is NOT a related-party transaction' does not fire RED. (b) DEAL keyword precision: dropped bare 'acquire'/'stake' (matched 'acquired 36 lakh shares' by a mutual fund = market flow, not an M&A event); kept explicit M&A forms. (c) Added a title-noise demotion: a WEAK deal (DEAL matched only via a passing noun, with no monetary magnitude and no strong deal-action verb) inside a NOISE-titled item (e.g. 'profit booking', 'stock surge') is demoted to INFO, so price-commentary stays out of the material set while real announcements (value or action verb) stay MATERIAL."
+      "1.1.0": "Precision pass after the STLTECH+BEL MVP proof. (a) GOVERNANCE narrowed to integrity-NEGATIVE signals only (a routine CVO/auditor APPOINTMENT is not RED) + a negation guard so '...is NOT a related-party transaction' does not fire RED. (b) DEAL keyword precision: dropped bare 'acquire'/'stake' (matched 'acquired 36 lakh shares' by a mutual fund = market flow, not an M&A event); kept explicit M&A forms. (c) Added a title-noise demotion: a WEAK deal (DEAL matched only via a passing noun, with no monetary magnitude and no strong deal-action verb) inside a NOISE-titled item (e.g. 'profit booking', 'stock surge') is demoted to INFO, so price-commentary stays out of the material set while real announcements (value or action verb) stay MATERIAL.",
+      "1.2.0": "Added shareholding/ownership keywords (FII/DII/MF stake changes, block/bulk deals, promoter buys) to FILING (base_severity MATERIAL), NOT to GOVERNANCE(RED): an institutional/promoter ownership CHANGE is informational, not a red flag, so escalating routine FII/MF buying to RED would over-alert. GOVERNANCE/RED stays reserved for genuinely-bad governance signals (pledge, promoter SELL/offload, SEBI/insider/vigilance probe, auditor resignation/qualified opinion). Strengthened RESULTS keywords for profit/revenue growth signals embedded in news descriptions (net profit, revenue, profit rose/jumped, yoy, qN fy). Ownership-DELTA data is NOT available from the INDmoney MCP (analyst+news segments only); these keywords classify ownership signals IF/WHEN they arrive via a future shareholding source (BSE/NSE shareholding filings, screener.in). No fabrication."
     },
     "event_types": ["RESULTS", "DEAL", "FILING", "GOVERNANCE", "NOISE"],
     "severities": ["INFO", "MATERIAL", "RED"],
@@ -63,7 +64,7 @@
     "RESULTS": {
       "base_severity": "MATERIAL",
       "precedence": 2,
-      "rationale": "Quarterly/annual earnings, guidance, concall -- the core periodic fundamentals refresh.",
+      "rationale": "Quarterly/annual earnings, guidance, concall -- the core periodic fundamentals refresh. v1.2.0 broadened to catch profit/revenue GROWTH signals embedded in news descriptions (revenue, profit rose/jumped/rises, yoy/year-on-year, qN fy) so a results-driven headline classifies RESULTS even when phrased as a growth narrative.",
       "keywords": [
         "q1",
         "q2",
@@ -76,7 +77,18 @@
         "earnings call",
         "guidance",
         "quarterly",
-        "ebitda margin"
+        "ebitda margin",
+        "revenue",
+        "profit rose",
+        "profit jumped",
+        "profit rises",
+        "yoy",
+        "year-on-year",
+        "q1 fy",
+        "q2 fy",
+        "q3 fy",
+        "q4 fy",
+        "quarterly results"
       ]
     },
     "DEAL": {
@@ -110,7 +122,7 @@
     "FILING": {
       "base_severity": "MATERIAL",
       "precedence": 4,
-      "rationale": "Regulatory filings, rating actions, auditor matters. Material but lower-precedence than a deal/result; SEBI/rating/auditor items deserve eyes.",
+      "rationale": "Regulatory filings, rating actions, auditor matters. Material but lower-precedence than a deal/result; SEBI/rating/auditor items deserve eyes. v1.2.0 also covers institutional/promoter ownership-CHANGE signals (FII/DII/MF stake changes, block/bulk deals, promoter buys) as MATERIAL, not RED: an ownership change is informational, whereas a promoter PLEDGE/SELL or a SEBI/insider probe stays in GOVERNANCE/RED. NOTE: ownership-DELTA data is NOT available from the current INDmoney MCP (analyst+news segments only); these keywords are ready for a FUTURE shareholding source (BSE/NSE shareholding filings, screener.in).",
       "keywords": [
         "sebi",
         "exchange filing",
@@ -120,7 +132,22 @@
         "rating upgrade",
         "rating action",
         "auditor change",
-        "appoints auditor"
+        "appoints auditor",
+        "fii stake",
+        "fii holding",
+        "dii stake",
+        "mutual fund stake",
+        "mf stake",
+        "stake increase",
+        "stake increased",
+        "stake decrease",
+        "stake decreased",
+        "shareholding change",
+        "block deal",
+        "bulk deal",
+        "promoter buys",
+        "promoter acquires",
+        "promoter increases stake"
       ]
     },
     "NOISE": {
