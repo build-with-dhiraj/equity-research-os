@@ -289,13 +289,27 @@ def _known_held_skip(dossier_ticker: str, fm: dict, text: str, word_re: str,
 
     Mirrors the publish gate so the auditor can tag expected-skip drift separately:
       * verdict_v2 == NEEDS_REVIEW (verdict NEEDS_REVIEW)             -> 79 skips
+      * NEEDS_REVIEW best/worst clause in the structured block        -> 79 skips
       * board contradiction (coln_board_align.board_aligned False)   -> 79 skips
       * head_overflow (frontmatter marks the block was not written)  -> 79 skips
-    (NEEDS_REVIEW *list* and 'no rendered' are JSON-time states the auditor can't see from
-    the dossier; the three above are the ones recomputable from frontmatter + board.)"""
+    (The NEEDS_REVIEW *clause* case mirrors 79.classify_record's NEEDS_REVIEW_LIST skip:
+    77 populates needs_review[] exactly when a best/worst clause is NEEDS_REVIEW, so a
+    structured block carrying **Best:**/**Worst:** NEEDS_REVIEW is a name 79 deliberately
+    held with legacy col-N. 'no rendered' is a JSON-time state the auditor can't see; the
+    four above are recomputable from frontmatter + the current block + board.)"""
     verdict_v2 = (fm.get("verdict_v2") or fm.get("verdict") or "").upper().strip()
     if verdict_v2 == "NEEDS_REVIEW":
         return v79.SkipReason.NEEDS_REVIEW_VERDICT
+    # NEEDS_REVIEW clause INSIDE the current structured block (mirrors 79's
+    # NEEDS_REVIEW_LIST skip). Re-parse the block here the SAME way the rest of 81 does
+    # (maker≠checker; cheap; keeps this helper self-contained — do NOT thread in audit_row's
+    # later `parsed`).
+    parsed = cvw.parse_structured_block("## One-line thesis\n\n" + v78._thesis_body(text))
+    if parsed is not None and (
+        cvw.strip_slugs(parsed.get("best") or "") == cvw.NEEDS_REVIEW
+        or cvw.strip_slugs(parsed.get("worst") or "") == cvw.NEEDS_REVIEW
+    ):
+        return v79.SkipReason.NEEDS_REVIEW_LIST
     # board contradiction on the re-derived verdict word (voted names only).
     try:
         bres = cba.board_aligned(dossier_ticker, word_re, board)
@@ -1154,6 +1168,29 @@ def _test() -> int:
     check("(known-held) summary splits NEW vs known-held for class 1",
           rep_kh["summary"]["new_drift_counts"][1] == 0
           and rep_kh["summary"]["known_held_counts"][1] >= 1)
+
+    # =====================================================================
+    # KNOWN-HELD (NEEDS_REVIEW clause): a dossier whose structured block carries a
+    # **Worst:** NEEDS_REVIEW clause is a name 79 deliberately skips (NEEDS_REVIEW_LIST),
+    # so its legacy col-N cell is EXPECTED drift -> tagged known_held, does NOT gate.
+    # =====================================================================
+    khnr = make_dossier("KHNR", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                        worst=cvw.NEEDS_REVIEW, worst_slugs=())
+    live_khnr = [{"rank": 1, "ticker": "KHNR",
+                  "why": "WATCH is a legacy prose blurb without structure"}]
+    rep_khnr = run_audit(live_rows=live_khnr, dossiers={"KHNR": khnr}, check_citations=False,
+                         resolver=None, board=NB, event_db=n_db, stale_days=14,
+                         today=today)
+    khnr_c1 = rep_khnr["by_class"]["1"]
+    check("(known-held NR-clause) NEEDS_REVIEW worst clause -> class 1 tagged known_held",
+          any(f.get("known_held")
+              and f.get("skip_reason") == v79.SkipReason.NEEDS_REVIEW_LIST
+              for f in khnr_c1))
+    check("(known-held NR-clause) known-held class-1 does NOT gate by default -> exit 0",
+          exit_code_for(rep_khnr, strict=False) == 0)
+    check("(known-held NR-clause) summary counts it under known-held not new_drift",
+          rep_khnr["summary"]["new_drift_counts"][1] == 0
+          and rep_khnr["summary"]["known_held_counts"][1] >= 1)
 
     # =====================================================================
     # VERDICT-WORD drift (class 2) on a clean name -> gates. Build a live cell that leads
