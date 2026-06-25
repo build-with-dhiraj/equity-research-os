@@ -73,6 +73,10 @@ REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 FUND_HELD34 = REPO_ROOT / "extracted" / "portfolio" / "fundamentals_held34.json"
 FUND_T1 = REPO_ROOT / "extracted" / "portfolio" / "fundamentals_holdings_t1_20260619.json"
+# Sweep-wide dynamic enrichment (yfinance statements; EPS + BVPS + ROCE/ROE). Written by
+# fetch_fundamentals_sweep.py into gitignored state. HIGHEST precedence: it carries the EPS
+# and book_value_ps fields the older extracted snapshots lack, which the IV math needs.
+FUND_DYNAMIC = STATE_DIR / "fundamentals_dynamic.json"
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from dossier_fm import normalize_brain_model, parse_float  # noqa: E402  reuse, no dup
@@ -106,12 +110,18 @@ CYCLICAL_MODELS = frozenset({"commodity-cyclical", "utility-psu"})
 # Fundamentals loading (price-independent fields only ever USED in the IV math)
 # ---------------------------------------------------------------------------
 def _load_fund_store() -> dict:
-    """Merge the on-disk fundamentals snapshots, degrade-safe (missing -> {})."""
+    """Merge the on-disk fundamentals snapshots, degrade-safe (missing -> {}).
+
+    Precedence (later wins): legacy extracted snapshots -> the sweep-wide dynamic cache.
+    The dynamic cache (fetch_fundamentals_sweep.py) carries the EPS + book_value_ps fields
+    the older snapshots lack and that the IV math needs, so it must override. Its `_meta`
+    bookkeeping key is stripped so it can never be mistaken for a ticker record."""
     out: dict = {}
-    for fp in (FUND_HELD34, FUND_T1):
+    for fp in (FUND_HELD34, FUND_T1, FUND_DYNAMIC):
         try:
             data = json.loads(fp.read_text())
             if isinstance(data, dict):
+                data.pop("_meta", None)
                 out.update(data)
         except (OSError, json.JSONDecodeError):
             continue
