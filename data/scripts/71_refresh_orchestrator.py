@@ -72,7 +72,7 @@ STATE_MD = REPO_ROOT / "STATE.md"
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from dossier_fm import load_all_dossiers, parse_frontmatter  # noqa: E402
-from held_universe import held_tickers  # noqa: E402  (snapshot-backed, degrade-safe)
+from held_universe import sweep_tickers  # noqa: E402  (snapshot-backed, degrade-safe)
 
 # Severity ordering, mirrors 70_detect_material_events.py.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
@@ -119,10 +119,12 @@ def loop_paused(state_md: Path = STATE_MD) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# Held universe — resolved by the shared, snapshot-backed held_universe module
-# (data/manifests/held_universe.json, generated from the live INDmoney portfolio by
-# 73_refresh_held_universe.py). Imported above as `held_tickers`; degrades loudly to the
-# legacy positions∪owned set if the snapshot is missing/stale (never silently sweeps ~10).
+# Sweep universe — resolved by the shared, snapshot-backed held_universe module.
+# sweep_tickers() = data/manifests/dashboard_universe.json "resolved" (the FULL Action
+# Dashboard, re-derived live each cycle by build_sweep_universe.py) ∪ held_universe.json
+# "resolved" (owned names, by 73_refresh_held_universe.py). Imported above as `sweep_tickers`;
+# degrades loudly (dashboard → held → legacy) if a snapshot is missing/stale — it never
+# silently shrinks the sweep. A newly-onboarded dashboard row auto-joins next cycle.
 # ---------------------------------------------------------------------------
 
 
@@ -386,7 +388,7 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
 
     con = connect(db_path)
     dossiers = load_all_dossiers()
-    universe = held_tickers()
+    universe = sweep_tickers()
     if only_ticker:
         universe = {only_ticker.upper()} & universe or {only_ticker.upper()}
 
@@ -536,9 +538,9 @@ def test_mode() -> int:
             "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
         con0.commit(); con0.close()
 
-    # 2. pick a real held ticker that has a dossier (so byte-identical check is meaningful).
-    universe = sorted(held_tickers() & set(load_all_dossiers().keys()))
-    assert universe, "no held ticker with a dossier — cannot run forced L2 test"
+    # 2. pick a real swept ticker that has a dossier (so byte-identical check is meaningful).
+    universe = sorted(sweep_tickers() & set(load_all_dossiers().keys()))
+    assert universe, "no swept ticker with a dossier — cannot run forced L2 test"
     tk = universe[0]
     dpath, fm, _text = load_all_dossiers()[tk]
     before_bytes = dpath.read_bytes()

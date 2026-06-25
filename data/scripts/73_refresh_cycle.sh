@@ -2,9 +2,14 @@
 # =============================================================================
 # 73_refresh_cycle.sh — Phase-5 WRAPPER for the News & Results Refresh Loop.
 #
-# Drives one full cycle: kill-switch → token guard → detect → orchestrate →
-# publish → verify → token accounting. It is the single entry point the
-# LaunchAgent (com.invest.news-refresh) invokes once per day at 17:00.
+# Drives one full cycle: kill-switch → token guard → build-sweep-universe →
+# detect → orchestrate → publish → verify → token accounting. It is the single
+# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 17:00.
+#
+# The sweep universe is re-derived from the LIVE Action Dashboard (~241 names) at the start
+# of every cycle (stage 1b), so a newly-onboarded dashboard row auto-joins the sweep with no
+# manual step. That build is READ-ONLY on the dashboard and degrade-safe (keeps the last good
+# manifest on a failed read; the cycle still runs).
 #
 # ---------------------------------------------------------------------------
 # WRITE SAFETY — read this before flipping anything ON.
@@ -101,6 +106,25 @@ if [ "${GUARD_PRE}" -ne 0 ]; then
   set_status "budget-exhausted"
   log "[done] last_status=budget-exhausted"
   exit 3
+fi
+
+# ---------------------------------------------------------------------------
+# (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
+#      dashboard col B into data/manifests/dashboard_universe.json. This runs FIRST (before
+#      detect/orchestrate/verify) so a newly-onboarded dashboard row auto-joins the sweep
+#      THIS cycle. READ-ONLY on the dashboard — never writes a cell.
+#
+#      DEGRADE-SAFE: build_sweep_universe.py keeps the last good manifest and exits non-zero
+#      if the live read fails (network/auth/empty). We log that but DO NOT abort the cycle —
+#      detect→orchestrate→verify still run on the last good manifest (and sweep_tickers()
+#      itself degrades dashboard→held→legacy). The universe can never silently shrink.
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/build_sweep_universe.py" >> "${LOG}" 2>&1
+SWEEP_BUILD=$?
+if [ "${SWEEP_BUILD}" -eq 0 ]; then
+  log "[stage 1b] build_sweep_universe OK — dashboard_universe.json refreshed from live dashboard"
+else
+  log "[stage 1b] build_sweep_universe exit=${SWEEP_BUILD} (live read failed) — KEEPING last good manifest; cycle continues degrade-safe"
 fi
 
 # ---------------------------------------------------------------------------
