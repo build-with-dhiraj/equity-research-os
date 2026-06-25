@@ -44,14 +44,22 @@ function skipBoilerplate(line) {
 
 // ---------------------------------------------------------------------------
 // Structured quick-read contract — a faithful JS mirror of coln_verdict_word.py
-// (render_col_n / parse_structured_block / strip_slugs / _word_safe_clamp).
-// The Python MAKER (77_synthesize_dashboard_why) writes the block; this renders
-// the SAME col-N string so the manual JS sync and the Python extractor agree
-// byte-for-byte. Keep the separators (" · "), the ✅/⚠️ glyphs, and the
-// word-safe clamp identical to the Python side.
+// (render_col_n / parse_structured_block / strip_slugs / _word_safe_clamp /
+//  _news_segment_str). The Python MAKER (77_synthesize_dashboard_why) writes the
+// block; this renders the SAME col-N string so the manual JS sync and the Python
+// extractor agree byte-for-byte. Keep the separators (" · "), the ✅/⚠️/📰 glyphs
+// (📰 is U+1F4F0), the optional **News:** line (em-dash in the BLOCK, colon after
+// the date in the RENDERED cell), and the word-safe clamp identical to Python.
 // ---------------------------------------------------------------------------
 const NEEDS_REVIEW = "NEEDS_REVIEW";
 const SLUG_RE = /\s*\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g;
+
+// Mirrors coln_verdict_word.NEWS_BUDGET / _NEWS_SEP. The 📰 segment is appended
+// LAST and gets its own char budget so it never eats the verdict word or the
+// best/worst tail beyond its share; only the CLAUSE is clamped (the `📰 <date>: `
+// prefix is never cut).
+const NEWS_BUDGET = 80;
+const NEWS_SEP = " · ";
 
 function stripSlugs(clause) {
   return (clause || "").replace(SLUG_RE, "").replace(/\s+/g, " ").trim();
@@ -74,7 +82,15 @@ function parseStructuredBlock(body) {
   // "HOLD (WATCH, conviction 4/5)" -> word=HOLD
   const mp = vraw.match(/^([A-Z]+)\s*\(\s*([A-Z_]+)\s*(?:,\s*conviction\s*([0-9]+)\s*\/\s*5)?\s*\)/);
   const word = mp ? mp[1] : (vraw.split(/\s+/)[0] || "");
-  return { verdict_word: word, best, worst };
+  // OPTIONAL fourth line: `**News:** 2026-06-10 — <clause>` (EM-DASH separator in
+  // the BLOCK). Mirrors coln_verdict_word._NEWS_LINE: date is YYYY-MM-DD, then an
+  // em-/en-dash/hyphen separator, then the clause. Absent -> news_date/news_text null
+  // (hasStructuredBlock still requires only Verdict/Best/Worst, so a no-news block
+  // is still structured).
+  const nm = body.match(/^\*\*News:\*\*\s*(\d{4}-\d{2}-\d{2})\s*[—–-]\s*(.+?)\s*$/m);
+  const news_date = nm ? nm[1].trim() : null;
+  const news_text = nm ? nm[2].trim() : null;
+  return { verdict_word: word, best, worst, news_date, news_text };
 }
 
 function wordSafeClamp(s, maxLen) {
@@ -85,14 +101,64 @@ function wordSafeClamp(s, maxLen) {
   return cut.replace(/[ ,;.·]+$/, "") + "…";
 }
 
+// Mirror of coln_verdict_word._news_segment_str. Builds `📰 <date>: <clause>`,
+// word-safe-clamping ONLY the clause to NEWS_BUDGET (the `📰 <date>: ` prefix is
+// never cut). `news` is { date, clause }; returns "" when null/empty.
+// NOTE the BLOCK stores the date↔clause with an EM-DASH; the RENDERED cell here
+// uses a COLON after the date — matching Python exactly.
+// IMPORTANT: 📰 (U+1F4F0) is a surrogate pair in JS, so prefix.length (UTF-16
+// code units) is one MORE than Python's len() (code points). We measure the
+// prefix in CODE POINTS via [...prefix].length so `room` matches Python's, and
+// the clause clamp lands on the identical boundary.
+function newsSegmentStr(news) {
+  if (!news) return "";
+  const date = (news.date || "").trim();
+  let clause = stripSlugs(news.clause || "").trim();
+  if (!date || !clause) return "";
+  const prefix = `📰 ${date}: `;
+  const prefixLen = [...prefix].length; // code points, matching Python len()
+  const room = NEWS_BUDGET - prefixLen;
+  if (room < 1) return prefix.replace(/\s+$/, ""); // pathological; keep date prefix
+  if (clause.length > room) clause = wordSafeClamp(clause, room);
+  return prefix + clause;
+}
+
 function renderColN(parsed, maxLen = WHY_MAX) {
   const word = (parsed.verdict_word || "").toUpperCase();
   const b = stripSlugs(parsed.best || "");
   const w = stripSlugs(parsed.worst || "");
+
+  // dict-carried news (from parseStructuredBlock) -> the 📰 segment.
+  let news = null;
+  if (parsed.news_date && parsed.news_text) {
+    news = { date: parsed.news_date, clause: parsed.news_text };
+  }
+  const newsSeg = newsSegmentStr(news);
+
+  // Assemble verdict + best + worst FIRST (the `head`).
   const parts = [word];
   if (b) parts.push(`✅ best: ${b}`);
   if (w) parts.push(`⚠️ worst: ${w}`);
-  return wordSafeClamp(parts.join(" · "), maxLen);
+  const head = parts.join(" · ");
+
+  if (!newsSeg) {
+    // No news -> behave EXACTLY as before (byte-identical regression path).
+    return wordSafeClamp(head, maxLen);
+  }
+
+  // Reserve room for the news segment + its separator, clamp the head to fit,
+  // then append news LAST. The verdict word is never cut (first in `head`), and
+  // the 📰 date prefix is never cut (only the clause clamps inside the budget).
+  // Measure newsSeg in CODE POINTS (the 📰 surrogate pair would otherwise make
+  // `reserved` one too large vs Python and clamp the head a char early).
+  const reserved = [...newsSeg].length + NEWS_SEP.length;
+  const headBudget = maxLen - reserved;
+  if (headBudget < word.length) {
+    // Degenerate (tiny maxLen): protect verdict word + full news segment, drop
+    // best/worst rather than ever cutting the word or the date.
+    return `${word}${NEWS_SEP}${newsSeg}`;
+  }
+  return `${wordSafeClamp(head, headBudget)}${NEWS_SEP}${newsSeg}`;
 }
 
 function extractWhy(text) {

@@ -54,11 +54,20 @@ def extract_why_from_dossier(text: str, max_len: int = 320) -> str:
     #   VERDICT · ✅ best: <best> · ⚠️ worst: <worst>
     # (plain verdict word, [[slug]] cites stripped, clamped to max_len). All the
     # legacy fallbacks below are kept untouched for un-migrated dossiers.
+    #
+    # Phase 2: this path ALSO yields the trailing `· 📰 <date>: <clause>` segment
+    # with NO change here — parse_structured_block now carries news_date/news_text
+    # from the optional **News:** line, and render_col_n auto-renders the 📰
+    # segment (within NEWS_BUDGET) whenever the parsed dict has both. So a block
+    # with a **News:** line returns `… · 📰 <date>: <clause>` automatically; a
+    # block without one renders byte-identically to before (no 📰).
     if m and _cvw is not None:
         body = m.group(1)
         if _cvw.has_structured_block(body):
             parsed = _cvw.parse_structured_block("## One-line thesis\n\n" + body)
             if parsed:
+                # render_col_n reads parsed["news_date"]/["news_text"] off the dict
+                # and appends the 📰 segment itself (see coln_verdict_word.render_col_n).
                 rendered = _cvw.render_col_n(parsed, max_len=max_len)
                 if rendered:
                     return rendered
