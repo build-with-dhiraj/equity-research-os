@@ -932,6 +932,93 @@ def test_mode() -> None:
     print("[PASS] v1.2.0 keywords (FII/MF stake=FILING/MATERIAL, pledge=GOVERNANCE/RED, "
           "results=MATERIAL, analyst=NOISE/INFO)")
 
+    # ---- v1.3.0 governance: escalate real integrity-NEGATIVE events to GOVERNANCE/RED ----
+    # These use the REAL headlines from data/state/news_dump_live_20260626.json that v1.2.0
+    # mis-classified (SEBI fine -> FILING, ED probe -> FILING, going-concern -> DEAL) or
+    # dropped (the data-centre fire -> INFO). The fix is taxonomy-only (additive keywords).
+
+    # (1) SEBI FINE FOR MISCONDUCT must be GOVERNANCE/RED (was FILING because 'sebi' alone
+    #     is a routine FILING keyword). Real SUZLON #9 (29 May) and #8 (01 Jun).
+    et, sev, _ = classify(
+        "SEBI Fines Suzlon Energy for Financial Misconduct",
+        "SEBI has imposed penalties totaling ₹28.95 crore on Suzlon Energy and its "
+        "executives for misleading financial statements and irregularities in intra-group "
+        "transactions from FY14 to FY21.", tax)
+    assert (et, sev) == ("GOVERNANCE", "RED"), ("SEBI fine-for-misconduct must be RED", et, sev)
+
+    et, sev, _ = classify(
+        "Suzlon Faces SEBI Penalties Amid Leadership Changes",
+        "Suzlon Energy shares dropped 6% following a ₹28.6 crore SEBI fine for financial "
+        "misconduct. Despite this, the company reported strong Q4 earnings and appointed "
+        "Ashok Ramachandran as President.", tax)
+    # NOTE: also matches RESULTS ('q4'); GOVERNANCE has higher precedence + RED severity.
+    assert (et, sev) == ("GOVERNANCE", "RED"), ("SEBI penalties must stay RED over RESULTS", et, sev)
+
+    # (2) ED INVESTIGATION / searches must be GOVERNANCE/RED (was FILING). Real VEDL #11 (02 Jun).
+    et, sev, _ = classify(
+        "Vedanta Under ED Investigation Amid Royalty Payment Scrutiny",
+        "The Enforcement Directorate conducted searches at Vedanta Ltd's offices regarding "
+        "royalty payments to its parent company. The investigation has impacted investor "
+        "sentiment, causing stock fluctuations despite recent credit rating upgrades.", tax)
+    assert (et, sev) == ("GOVERNANCE", "RED"), ("ED investigation/searches must be RED", et, sev)
+
+    # (3) GOING-CONCERN / substantial doubt must be GOVERNANCE/RED (was DEAL via '$2.7 billion').
+    #     Real VEDL #9 (08 Jun).
+    et, sev, _ = classify(
+        "Vedanta Faces Going-Concern Doubts Ahead of Listing",
+        "Auditors have expressed substantial doubt regarding Vedanta Group's CopperTech "
+        "Metals' ability to continue as a going concern, impacting its planned NYSE listing "
+        "and $2.7 billion expansion.", tax)
+    assert (et, sev) == ("GOVERNANCE", "RED"), ("going-concern/substantial-doubt must be RED", et, sev)
+
+    # (4) OPERATIONAL data-centre FIRE must be MATERIAL but NOT RED (§1c OPTION A -> FILING).
+    #     Real TATACOMM #0 (24 Jun). This is a disruption, not a governance red flag.
+    et, sev, _ = classify(
+        "Tata Data Centre Fire Causes Major Disruptions",
+        "A significant fire at a Tata Communications data centre in Delhi has led to "
+        "extensive damage, affecting cloud services and raising concerns about data "
+        "recovery for clients.", tax)
+    assert sev == "MATERIAL", ("data-centre fire must be MATERIAL (surfaced)", et, sev)
+    assert sev != "RED", ("data-centre fire must NOT be a false RED", et, sev)
+    assert et == "FILING", ("§1c option A: fire lives in FILING", et, sev)
+
+    # (5) NEGATED EXONERATION must NOT be a false RED. Real VEDL #10 (04 Jun): 'announced no
+    #     penalties after the ED's FEMA search'. 'penalt' is negation-guarded ('no penalties'
+    #     suppresses it); bare 'ed search' was DELIBERATELY not added (the negator precedes
+    #     'penalties', not 'ed search', so it would fire a false RED). It surfaces as MATERIAL
+    #     via the benign 'fema search' FILING keyword — never RED.
+    et, sev, _ = classify(
+        "Vedanta Reports ED Search Conclusion and Sustainability Efforts",
+        "Vedanta announced no penalties after the ED's FEMA search, confirmed the renaming "
+        "of its power subsidiary, and highlighted significant carbon emission reductions in "
+        "its operations.", tax)
+    assert sev != "RED", ("negated ED exoneration must NOT be a false RED", et, sev)
+    assert (et, sev) == ("FILING", "MATERIAL"), ("exoneration surfaces as FILING/MATERIAL", et, sev)
+
+    # (6) ADDITIVE-SAFETY REGRESSION GUARD: prove v1.3.0 did NOT weaken any existing mapping.
+    #     A routine institutional ownership change stays FILING/MATERIAL (not RED), and a pure
+    #     analyst call stays NOISE/INFO. (The v1.2.0 block above asserts these too; repeated
+    #     here as the explicit additive-safety guard for this change.)
+    et, sev, _ = classify(
+        "Reliance FII Stake Rises",
+        "FII stake increased to 12% and mutual fund stake up this quarter", tax)
+    assert (et, sev) == ("FILING", "MATERIAL") and sev != "RED", \
+        ("REGRESSION: routine FII/MF stake must stay FILING/MATERIAL, not RED", et, sev)
+    et, sev, _ = classify(
+        "Acme Stock In Focus",
+        "Bajaj Broking recommends it as a top buy with target price 585", tax)
+    assert (et, sev) == ("NOISE", "INFO"), \
+        ("REGRESSION: pure analyst top-buy/target must stay NOISE/INFO", et, sev)
+    # And the canonical v1.1.0 negation guard still holds (a NON-related-party deal is not RED).
+    et, sev, _ = classify(
+        "Paras Defence Secures Order from Bharat Electronics",
+        "Rs 52.82 crore order for Electro-Optics ... is not a related-party transaction", tax)
+    assert sev != "RED" and (et, sev) == ("DEAL", "MATERIAL"), \
+        ("REGRESSION: v1.1.0 related-party negation guard must still hold", et, sev)
+    print("[PASS] v1.3.0 governance (SEBI-fine/ED-probe/going-concern=GOVERNANCE/RED, "
+          "fire=FILING/MATERIAL-not-RED, negated-exoneration not-false-RED, "
+          "additive-safety regression guards hold)")
+
     # ---- v1.2.0 ownership source tag: ingest via --ownership-dump, tagged indmoney:ownership ----
     # DEFERRED-ready stub: a shareholding dump folds in through the SAME idempotent path and
     # its rows carry source="indmoney:ownership" with MATERIAL severity (FILING).
