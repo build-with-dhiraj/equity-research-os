@@ -280,9 +280,29 @@ def _brain_slugs(fm: dict, step: str = "conviction") -> set[str] | None:
 SANE_IV_MAX_MULTIPLE = 12.0     # iv_base must be <= this × a price-free earnings/book anchor
 
 
-def _proposal_has_iv(prop: dict) -> bool:
-    hp = prop.get("head_patch") or {}
-    return bool(_to_num(hp.get("iv_base")) > 0) or bool(_to_num(prop.get("iv_base")) > 0)
+# An IV re-grade = the head_patch's iv_base DIFFERS from the dossier's current frontmatter
+# iv_base (or the proposal carries an explicit proposed.iv_base). 71's build_head_patch ALWAYS
+# carries the existing frontmatter IV forward, so a non-IV proposal (e.g. a GOVERNANCE-RED
+# conviction/verdict demotion) carries an UNCHANGED iv_base — that is NOT an IV re-grade and must
+# not be routed through the IV-grounding gate (whose --step intrinsic-value consult would
+# spuriously reject conviction-step slugs).
+def _proposal_has_iv(prop: dict, dossiers: dict) -> bool:
+    hp_iv = _to_num((prop.get("head_patch") or {}).get("iv_base"))
+    # An explicit proposed IV is always a genuine re-grade (the maker carried a NEW IV).
+    proposed_iv = _to_num((prop.get("proposed") or {}).get("iv_base")) or _to_num(prop.get("iv_base"))
+    if proposed_iv > 0:
+        return True
+    tk = prop.get("ticker")
+    if tk in dossiers:
+        _fp, fm, _t = dossiers[tk]
+        cur_iv = _to_num(fm.get("iv_base"))
+        # IV re-grade ONLY if the head_patch IV actually MOVED off the dossier's current IV.
+        # cur_iv == 0 (no comparable current IV) -> fall back to old behavior (fail-safe toward
+        # verifying: never SILENCE the gate when we cannot prove the IV is unchanged).
+        if cur_iv > 0:
+            return hp_iv > 0 and abs(hp_iv - cur_iv) > 0.5
+    # Ticker not in dossiers (cannot compare to current) -> fail-safe to old hp_iv > 0 behavior.
+    return hp_iv > 0
 
 
 def gate_iv_grounded(prop: dict, dossiers: dict,
@@ -463,7 +483,7 @@ def gate_iv_regrades(pending: list[dict], dossiers: dict, con: sqlite3.Connectio
     Injectables let the self-test run offline. skip_brain mirrors --skip-citation for the
     grounding gate (offline)."""
     flags: list[str] = []
-    iv_props = [p for p in pending if _proposal_has_iv(p)]
+    iv_props = [p for p in pending if _proposal_has_iv(p, dossiers)]
     for prop in iv_props:
         if not skip_brain:
             flags += gate_iv_grounded(prop, dossiers, brain_slugs=brain_slugs)
@@ -902,6 +922,63 @@ def test_mode() -> int:
         brain_slugs=fresh_slugs, board_checker=board_bad)
     check(f"aggregator: a poisoned IV proposal trips MULTIPLE gates ({len(dirty_flags)} flags)",
           len(dirty_flags) >= 3)
+
+    # =======================================================================
+    # IV-carried-forward detection (Gate-4 false-positive fix). 71's build_head_patch ALWAYS
+    # carries the existing frontmatter IV forward, so a GOVERNANCE/conviction-demotion proposal
+    # carries an UNCHANGED head_patch.iv_base. That is NOT an IV re-grade and must NOT be routed
+    # through the IV-grounding gate (whose --step intrinsic-value consult would spuriously reject
+    # conviction-step slugs). Modeled on the real resolved SUZLON case (WATCH→AVOID, conv 3→2,
+    # head_patch.iv_base == dossier current iv_base 42, conviction-management slugs).
+    # ivd_cur: a dossier whose frontmatter DOES carry a current iv_base (380, matching hp()'s
+    # default base) so the unchanged/changed comparison is actually exercised.
+    print("\n" + "-" * 64)
+    print("  Gate-4 IV-carried-forward detection (governance false-positive fix)")
+    print("-" * 64)
+    ivd_cur_fp = tmp / "IVCUR.md"
+    ivd_cur_fp.write_text("---\nticker: IVTEST\ncompany: IV Test Ltd\nbrain_model: consumer-brand\n"
+                          "verdict_v2: WATCH\nconviction_level: 3\niv_base: 380\n---\n\n"
+                          "## One-line thesis\nx\n", encoding="utf-8")
+    ivd_cur = {"IVTEST": (ivd_cur_fp, {"ticker": "IVTEST", "company": "IV Test Ltd",
+                                       "brain_model": "consumer-brand", "verdict_v2": "WATCH",
+                                       "conviction_level": "3", "iv_base": "380"},
+                          ivd_cur_fp.read_text())}
+    # conviction/governance slugs that are ABSENT from the IV-step fresh consult (SUZLON-style).
+    gov_slugs = ["judge-management-by-capital-allocation-and-owner-treatment",
+                 "owner-oriented-analysis", "capital-allocation-matters",
+                 "seek-moats-and-owner-minded-management",
+                 "seek-businesses-with-wide-moats-and-strong-earnings"]
+
+    # (a) governance demotion carrying an UNCHANGED iv_base (head_patch 380 == current 380, no
+    #     proposed.iv_base) is NOT an IV re-grade, and produces NO IV-grounding flags.
+    gov_prop = prop(hp(verdict="AVOID", iv=(300, 380, 470), cites=gov_slugs),
+                    status="PENDING", current_v="WATCH", proposed_v="AVOID")
+    check("(a) governance proposal w/ carried-forward IV -> _proposal_has_iv False",
+          _proposal_has_iv(gov_prop, ivd_cur) is False)
+    gov_flags = gate_iv_regrades([gov_prop], ivd_cur, iv_con, skip_brain=False,
+                                 brain_slugs=fresh_slugs, estimator=estimator_priceindep,
+                                 board_checker=board_ok)
+    check("(a) governance proposal -> NO 'not in fresh binding output' flags (slugs not IV-checked)",
+          not any("not in fresh binding output" in f for f in gov_flags))
+
+    # (b) a GENUINE IV re-grade (head_patch 300 != current 380) STILL fully verifies: detected as
+    #     an IV re-grade AND a fabricated cited slug STILL produces a grounding FAIL.
+    regrade_prop = prop(hp(verdict="COMPOUND", iv=(250, 300, 350), cites=["totally-made-up-slug"]),
+                        status="PENDING", current_v="WATCH", proposed_v="COMPOUND")
+    check("(b) genuine IV re-grade (head_patch IV != current) -> _proposal_has_iv True",
+          _proposal_has_iv(regrade_prop, ivd_cur) is True)
+    regrade_flags = gate_iv_regrades([regrade_prop], ivd_cur, iv_con, skip_brain=False,
+                                     brain_slugs=fresh_slugs, estimator=estimator_priceindep,
+                                     board_checker=board_ok)
+    check("(b) genuine IV re-grade w/ fabricated slug -> STILL FAILs grounding (not weakened)",
+          any("not in fresh binding output" in f for f in regrade_flags))
+
+    # (c) an explicit proposed.iv_base (distinct) IS an IV re-grade even if head_patch == current.
+    explicit_prop = prop(hp(verdict="COMPOUND", iv=(300, 380, 470)),
+                         status="PENDING", current_v="WATCH", proposed_v="COMPOUND")
+    explicit_prop["proposed"]["iv_base"] = 500
+    check("(c) explicit proposed.iv_base (distinct) -> _proposal_has_iv True",
+          _proposal_has_iv(explicit_prop, ivd_cur) is True)
 
     iv_con.close()
 
