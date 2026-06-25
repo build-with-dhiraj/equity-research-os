@@ -231,16 +231,18 @@ def _norm_slug(s: str) -> str:
     return s.strip("[]")
 
 
-def _brain_slugs(fm: dict) -> set[str] | None:
+def _brain_slugs(fm: dict, step: str = "conviction") -> set[str] | None:
     """Re-derive the binding-brain slug set for a ticker (independent of 71).
 
+    `step` defaults to 'conviction' (the original citation gate); the IV gate passes
+    'intrinsic-value' to verify an IV proposal's slugs against the SAME step 80 grounded on.
     Returns None on failure (offline / thin) — caller flags 'cannot verify'."""
     company = fm.get("company") or fm.get("ticker") or ""
     model = (fm.get("brain_model") or fm.get("model") or "general").split("(")[0].strip()
-    out = STATE_DIR / f"_verify_brain_{fm.get('ticker','x')}.json"
+    out = STATE_DIR / f"_verify_brain_{fm.get('ticker','x')}_{step}.json"
     cmd = [sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
            "--company", company, "--model", model or "general",
-           "--step", "conviction", "--corpus", "binding", "--json-out", str(out)]
+           "--step", step, "--corpus", "binding", "--json-out", str(out)]
     try:
         subprocess.run(cmd, cwd=str(REPO_ROOT), capture_output=True, text=True,
                        timeout=120, check=True)
@@ -253,6 +255,225 @@ def _brain_slugs(fm: dict) -> set[str] | None:
             out.unlink()
         except OSError:
             pass
+
+
+# ---------------------------------------------------------------------------
+# Gate 4 (Phase-3): INDEPENDENT re-derivation of IV re-grade proposals.
+#
+# For any proposal carrying an IV re-grade (a head_patch with an iv_base, OR a re-graded
+# dossier this cycle), the checker RE-DERIVES — it shares NO decision code with the maker:
+#   (1) GROUNDED      — the proposal's cited slugs resolve in a FRESH binding consult
+#                       (--step intrinsic-value), no fabricated citations.
+#   (2) PRICE-INDEP.  — re-run 80_estimate_iv with a PERTURBED current_price and assert the
+#                       IV triple is identical (80 is the canonical estimator; calling it as
+#                       an independent ORACLE for this check is permitted — it does not couple
+#                       the board/grounding/bounds re-derivation, which is done HERE).
+#   (3) BOARD-ALIGNED — re-derive the board/panel check independently (map verdict->word via
+#                       coln_verdict_word, then coln_board_align / coln_director_panel).
+#   (4) SANE-BOUNDED  — iv_low <= iv_base <= iv_high, all > 0, and iv_base within a sane
+#                       multiple of book/earnings (a conservative absurdity bound).
+#   (5) FOREVER ROUTE — any proposal whose proposed verdict is FOREVER (a promotion) MUST be
+#                       in pending_reviews (gated), never auto-applied.
+# A proposal with a `status: PENDING` in pending_reviews is correctly GATED; the FOREVER-route
+# gate FAILS only a FOREVER-promotion that was AUTO-APPLIED (not in pending).
+# ---------------------------------------------------------------------------
+SANE_IV_MAX_MULTIPLE = 12.0     # iv_base must be <= this × a price-free earnings/book anchor
+
+
+def _proposal_has_iv(prop: dict) -> bool:
+    hp = prop.get("head_patch") or {}
+    return bool(_to_num(hp.get("iv_base")) > 0) or bool(_to_num(prop.get("iv_base")) > 0)
+
+
+def gate_iv_grounded(prop: dict, dossiers: dict,
+                     brain_slugs=None) -> list[str]:
+    """(1) The IV proposal's cited slugs must resolve in a FRESH binding IV consult."""
+    flags: list[str] = []
+    tk = prop.get("ticker", "?")
+    cites = (prop.get("cites_principles")
+             or (prop.get("head_patch") or {}).get("cites_principles") or [])
+    if not cites:
+        flags.append(f"{tk}: IV proposal cites NO principles (ungrounded IV) — must review")
+        return flags
+    if tk not in dossiers:
+        flags.append(f"{tk}: IV proposal but no held dossier to verify against")
+        return flags
+    _fp, fm, _t = dossiers[tk]
+    sl = brain_slugs if brain_slugs is not None else _brain_slugs(fm, step="intrinsic-value")
+    if sl is None:
+        flags.append(f"{tk}: could not verify IV citations (brain consult unavailable) "
+                     f"— hold, do not auto-apply")
+        return flags
+    for c in cites:
+        slug = _norm_slug(c)
+        if slug not in sl:
+            flags.append(f"{tk}: IV cited slug not in fresh binding output: {slug}")
+    return flags
+
+
+def gate_iv_price_independent(prop: dict, dossiers: dict, estimator=None) -> list[str]:
+    """(2) Re-run 80_estimate_iv with a PERTURBED price and assert the IV triple is identical.
+
+    This is the independent proof of the load-bearing invariant: a price perturbation must
+    not move IV. 80 is the canonical estimator; we call it twice with two different
+    current_price values and demand byte-identical iv_low/base/high. A DIFFERENCE -> FAIL
+    (the IV depends on price → it is not a real intrinsic value)."""
+    flags: list[str] = []
+    tk = prop.get("ticker", "?")
+    if tk not in dossiers:
+        return flags
+    _fp, fm, text = dossiers[tk]
+    if estimator is None:
+        try:
+            import importlib
+            m80 = importlib.import_module("80_estimate_iv")
+            estimator = m80.estimate_iv
+        except Exception as exc:  # noqa: BLE001
+            flags.append(f"{tk}: cannot load 80_estimate_iv to verify price-independence "
+                         f"({exc}) — hold")
+            return flags
+    fm_lo = dict(fm); fm_lo["current_price"] = 1.0
+    fm_hi = dict(fm); fm_hi["current_price"] = 1.0e9
+    try:
+        r_lo = estimator(tk, fm_lo, text)
+        r_hi = estimator(tk, fm_hi, text)
+    except Exception as exc:  # noqa: BLE001
+        flags.append(f"{tk}: 80_estimate_iv raised during price-independence check ({exc})")
+        return flags
+    trip_lo = (r_lo.get("iv_low"), r_lo.get("iv_base"), r_lo.get("iv_high"))
+    trip_hi = (r_hi.get("iv_low"), r_hi.get("iv_base"), r_hi.get("iv_high"))
+    if trip_lo != trip_hi:
+        flags.append(f"{tk}: IV is PRICE-DEPENDENT (perturbing price changed IV "
+                     f"{trip_lo} -> {trip_hi}) — re-grade INVALID")
+    return flags
+
+
+def gate_iv_board_aligned(prop: dict, dossiers: dict,
+                          board_checker=None, panel_runner=None) -> list[str]:
+    """(3) Re-derive the board/panel alignment of the proposed verdict word, independently."""
+    flags: list[str] = []
+    tk = prop.get("ticker", "?")
+    hp = prop.get("head_patch") or {}
+    verdict_v2 = (hp.get("verdict") or prop.get("proposed", {}).get("verdict_v2")
+                  or prop.get("verdict_v2") or "")
+    if not verdict_v2:
+        return flags
+    mos = _to_num(hp.get("margin_of_safety_pct"))
+    try:
+        from coln_verdict_word import verdict_word
+        word = verdict_word(verdict_v2, status=None, margin_of_safety_pct=mos,
+                            required_mos_pct=None)
+    except Exception as exc:  # noqa: BLE001
+        flags.append(f"{tk}: could not map verdict->word ({exc}) — hold")
+        return flags
+    # board decision path
+    try:
+        if board_checker is None:
+            import coln_board_align as cba
+            board_checker = cba.board_aligned
+        bd = board_checker(tk, word)
+        if bd.get("has_decision"):
+            if bd.get("aligned") is False:
+                flags.append(f"{tk}: proposed verdict word {word} CONTRADICTS board "
+                             f"({bd.get('reason')})")
+            return flags
+    except Exception:
+        return flags  # board outage -> cannot refute -> no flag (degrade-safe)
+    # no board decision -> 3-director panel
+    try:
+        if panel_runner is None:
+            import coln_director_panel as cdp
+            panel_runner = cdp.run_panel
+        company = (hp.get("company")
+                   or (dossiers.get(tk, (None, {}, ""))[1].get("company")) or tk)
+        model = (hp.get("brain_model")
+                 or (dossiers.get(tk, (None, {}, ""))[1].get("brain_model")) or "general")
+        pr = panel_runner(tk, word, company=company, brain_model=model,
+                          verdict_v2=verdict_v2, mos_pct=mos)
+        if pr.get("aligned") is False:
+            flags.append(f"{tk}: proposed verdict word {word} CONTRADICTS 3-director panel "
+                         f"({pr.get('reason')})")
+    except Exception:
+        pass
+    return flags
+
+
+def gate_iv_bounds(prop: dict, dossiers: dict) -> list[str]:
+    """(4) Sane bounds: iv_low <= iv_base <= iv_high, all > 0, base not absurd.
+
+    Absurdity bound: iv_base must be <= SANE_IV_MAX_MULTIPLE × a PRICE-FREE earnings/book
+    anchor (EPS or book value per share) when one is available. (We deliberately do NOT bound
+    vs price — price is not an IV input.) When no price-free anchor exists, we only enforce
+    ordering + positivity (cannot compute the multiple)."""
+    flags: list[str] = []
+    tk = prop.get("ticker", "?")
+    hp = prop.get("head_patch") or {}
+    lo, base, hi = (_to_num(hp.get("iv_low")), _to_num(hp.get("iv_base")),
+                    _to_num(hp.get("iv_high")))
+    if base <= 0:
+        flags.append(f"{tk}: iv_base <= 0 (no usable IV)")
+        return flags
+    if not (lo > 0 and hi > 0 and lo <= base <= hi):
+        flags.append(f"{tk}: IV not sanely ordered/positive (low={lo}, base={base}, high={hi})")
+    # price-free absurdity bound (independent of any quote).
+    eps = _to_num(hp.get("eps"))
+    bvps = _to_num(hp.get("book_value_ps"))
+    anchor = None
+    if eps > 0:
+        anchor = eps
+    elif bvps > 0:
+        anchor = bvps
+    if anchor and base > SANE_IV_MAX_MULTIPLE * anchor:
+        flags.append(f"{tk}: iv_base {base} > {SANE_IV_MAX_MULTIPLE}× price-free anchor "
+                     f"{anchor} (absurd IV) — review")
+    return flags
+
+
+def gate_forever_promotion_routed(pending: list[dict], con: sqlite3.Connection,
+                                  dossiers: dict) -> list[str]:
+    """(5) Any FOREVER-PROMOTION must be GATED in pending_reviews, never auto-applied.
+
+    A promotion = proposed verdict FOREVER while the dossier's CURRENT verdict is not FOREVER.
+    - In pending_reviews with status PENDING -> correctly gated (PASS).
+    - Detected as APPLIED (the dossier's live verdict is now FOREVER but the name was NOT a
+      FOREVER before AND there is no PENDING proposal recording the human gate) -> FAIL.
+    We can only see the current dossier state here; the rule we enforce is: if a dossier's
+    verdict is FOREVER and there is a PENDING proposal proposing FOREVER, that's the gated
+    path (fine). A proposal that proposes FOREVER but is NOT status PENDING is a violation."""
+    flags: list[str] = []
+    for prop in pending:
+        proposed_v = ((prop.get("proposed") or {}).get("verdict_v2")
+                      or (prop.get("head_patch") or {}).get("verdict")
+                      or prop.get("verdict_v2") or "").upper()
+        current_v = ((prop.get("current") or {}).get("verdict_v2") or "").upper()
+        status = (prop.get("status") or "").upper()
+        tk = prop.get("ticker", "?")
+        if proposed_v == "FOREVER" and current_v != "FOREVER":
+            if status != "PENDING":
+                flags.append(f"{tk}: FOREVER-promotion proposal NOT status PENDING "
+                             f"(status={status or 'MISSING'}) — must be human-gated")
+    return flags
+
+
+def gate_iv_regrades(pending: list[dict], dossiers: dict, con: sqlite3.Connection, *,
+                     skip_brain: bool = False, estimator=None, brain_slugs=None,
+                     board_checker=None, panel_runner=None) -> list[str]:
+    """Run all Phase-3 IV gates over the IV-bearing proposals. Returns a flat flag list.
+
+    Injectables let the self-test run offline. skip_brain mirrors --skip-citation for the
+    grounding gate (offline)."""
+    flags: list[str] = []
+    iv_props = [p for p in pending if _proposal_has_iv(p)]
+    for prop in iv_props:
+        if not skip_brain:
+            flags += gate_iv_grounded(prop, dossiers, brain_slugs=brain_slugs)
+        flags += gate_iv_price_independent(prop, dossiers, estimator=estimator)
+        flags += gate_iv_board_aligned(prop, dossiers, board_checker=board_checker,
+                                       panel_runner=panel_runner)
+        flags += gate_iv_bounds(prop, dossiers)
+    # FOREVER-promotion routing is checked over ALL proposals (not just IV-bearing).
+    flags += gate_forever_promotion_routed(pending, con, dossiers)
+    return flags
 
 
 # ---------------------------------------------------------------------------
@@ -304,6 +525,9 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
     mech_fails = gate_mechanical(pending, dossiers, con, strict_slugs)
     recall_status, recall_detail = gate_recall()
     cite_flags = [] if skip_citation else gate_citations(pending, dossiers)
+    # Phase-3 IV gates (independent re-derivation). skip_brain mirrors --skip-citation for the
+    # grounding gate; the price-independence / board / bounds / FOREVER-routing gates always run.
+    iv_flags = gate_iv_regrades(pending, dossiers, con, skip_brain=skip_citation)
 
     con.close()
 
@@ -314,6 +538,7 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         and not mech_fails
         and recall_status != "FAIL"
         and not cite_flags
+        and not iv_flags           # any IV gate flag (ungrounded/price-dep/board/bounds/route)
         and not has_pending_l2     # outstanding L2 proposals = NOT done (await human)
     )
     return {
@@ -325,6 +550,7 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         "recall_status": recall_status,
         "recall_detail": recall_detail,
         "cite_flags": cite_flags,
+        "iv_flags": iv_flags,
         "pending_l2": [p.get("ticker") for p in pending],
         "stop_done": stop_done,
     }
@@ -353,6 +579,12 @@ def print_report(rep: dict) -> None:
     print(f"  [{'PASS' if not rep['cite_flags'] else 'FLAG'}] citation provenance  "
           f"({len(rep['cite_flags'])} flags)")
     for f in rep["cite_flags"][:10]:
+        print(f"        - {f}")
+    iv_flags = rep.get("iv_flags", [])
+    print(f"  [{'PASS' if not iv_flags else 'FAIL'}] IV re-grades (grounded / "
+          f"price-independent / board-aligned / sane-bounded / FOREVER-routed)  "
+          f"({len(iv_flags)} flags)")
+    for f in iv_flags:        # show ALL IV flags; never truncate a verification list
         print(f"        - {f}")
     print("-" * 70)
     if rep["pending_l2"]:
@@ -422,6 +654,14 @@ def test_mode() -> int:
     }))
 
     ok = True
+
+    def check(label, cond):
+        """Phase-3 IV-gate assertions use this; the original assertions keep their inline
+        `cond = …; print; ok &= cond` style. Both update the shared `ok`."""
+        nonlocal ok
+        ok &= bool(cond)
+        print(f"[{'PASS' if cond else 'FAIL'}] {label}")
+
     rep = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
     cond = rep["stop_done"] is False and "AWL" in rep["pending_l2"]
     print(f"[{'PASS' if cond else 'FAIL'}] PENDING L2 ⇒ STOP CONDITION NOT DONE")
@@ -532,6 +772,138 @@ def test_mode() -> int:
     print(f"[{'PASS' if cond else 'FAIL'}] held_dossiers() = sweep set only "
           f"(stale status:owned NOT in sweep set is NOT demanded) — demanded={sorted(demanded)}")
     ok &= cond
+
+    # =======================================================================
+    # NEW: Phase-3 IV-gate tests (3e) — independent re-derivation. Injected fakes so the
+    # gates run OFFLINE (no brain, no LanceDB). Each gate is exercised on a PASS fixture and a
+    # FAIL fixture. The existing assertions above stay green.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  Phase-3 IV gates (3e) — independent re-derivation, injected fakes (offline)")
+    print("-" * 64)
+
+    # A throwaway connection for the FOREVER-route gate (it takes a con but our gate only
+    # reads `pending`/dossiers; an in-memory db suffices).
+    iv_con = sqlite3.connect(":memory:")
+
+    # dossier fixture for the IV-gate ticker (real text not needed; estimator is injected).
+    ivd_fp = tmp / "IVTEST.md"
+    ivd_fp.write_text("---\nticker: IVTEST\ncompany: IV Test Ltd\nbrain_model: consumer-brand\n"
+                      "verdict_v2: WATCH\nconviction_level: 4\n---\n\n## One-line thesis\nx\n",
+                      encoding="utf-8")
+    ivd = {"IVTEST": (ivd_fp, {"ticker": "IVTEST", "company": "IV Test Ltd",
+                               "brain_model": "consumer-brand", "verdict_v2": "WATCH",
+                               "conviction_level": "4"}, ivd_fp.read_text())}
+
+    def hp(verdict="COMPOUND", iv=(300, 380, 470), cites=None, eps=25.0, mos=5.0):
+        return {"ticker": "IVTEST", "company": "IV Test Ltd", "brain_model": "consumer-brand",
+                "understanding": "in", "conviction_level": 4, "verdict": verdict,
+                "iv_low": iv[0], "iv_base": iv[1], "iv_high": iv[2],
+                "margin_of_safety_pct": mos, "required_mos_pct": 15, "buy_below": iv[0],
+                "sell_target": iv[2], "current_price": 360.0, "clears_bar": False,
+                "eps": eps,
+                "cites_principles": cites if cites is not None else [
+                    "intrinsic-value-is-discounted-future-cash", "focus-on-owners-earnings"],
+                "one_line_thesis": "IV gate fixture proposal long enough to pass schema."}
+
+    def prop(head, status="PENDING", current_v="WATCH", proposed_v=None):
+        return {"ticker": "IVTEST", "status": status,
+                "current": {"verdict_v2": current_v},
+                "proposed": {"verdict_v2": proposed_v or head.get("verdict")},
+                "cites_principles": head.get("cites_principles"), "head_patch": head}
+
+    # ---- (1) GROUNDED: cited slugs resolve in a fresh consult -> PASS; fabricated -> FAIL ----
+    fresh_slugs = {"intrinsic-value-is-discounted-future-cash", "focus-on-owners-earnings",
+                   "competitive-advantages-increase-value-over-time"}
+    flags = gate_iv_grounded(prop(hp()), ivd, brain_slugs=fresh_slugs)
+    check("(1) grounded IV cites (all in fresh consult) -> PASS (no flags)", flags == [])
+    flags = gate_iv_grounded(prop(hp(cites=["totally-made-up-slug"])), ivd,
+                             brain_slugs=fresh_slugs)
+    check("(1) fabricated IV slug -> FAIL", any("not in fresh binding output" in f for f in flags))
+    flags = gate_iv_grounded(prop(hp(cites=[])), ivd, brain_slugs=fresh_slugs)
+    check("(1) IV proposal with NO cites -> FAIL (ungrounded)",
+          any("cites NO principles" in f for f in flags))
+
+    # ---- (2) PRICE-INDEPENDENT: a price-independent estimator -> PASS; a price-DEPENDENT
+    #          (hypothetical) estimator -> FAIL ----
+    def estimator_priceindep(tk, fm_, body_, *, fundamentals=None):
+        return {"iv_low": 300, "iv_base": 380, "iv_high": 470}      # ignores price
+
+    def estimator_pricedep(tk, fm_, body_, *, fundamentals=None):
+        # WRONG by construction: reads current_price -> IV moves with the quote.
+        p = float(fm_.get("current_price") or 0)
+        return {"iv_low": p * 0.8, "iv_base": p, "iv_high": p * 1.2}
+
+    flags = gate_iv_price_independent(prop(hp()), ivd, estimator=estimator_priceindep)
+    check("(2) price-independent estimator -> PASS (no flags)", flags == [])
+    flags = gate_iv_price_independent(prop(hp()), ivd, estimator=estimator_pricedep)
+    check("(2) price-DEPENDENT IV -> FAIL (perturbing price moved IV)",
+          any("PRICE-DEPENDENT" in f for f in flags))
+
+    # ---- (3) BOARD-ALIGNED: aligned board -> PASS; contradicting board -> FAIL ----
+    def board_ok(tk, word, board=None):
+        return {"has_decision": True, "aligned": True, "directive": "KEEP",
+                "reason": "fake KEEP ok"}
+
+    def board_bad(tk, word, board=None):
+        return {"has_decision": True, "aligned": False, "directive": "EXIT",
+                "reason": f"fake EXIT but {word} contradicts"}
+
+    flags = gate_iv_board_aligned(prop(hp()), ivd, board_checker=board_ok)
+    check("(3) board-aligned proposed verdict -> PASS (no flags)", flags == [])
+    flags = gate_iv_board_aligned(prop(hp()), ivd, board_checker=board_bad)
+    check("(3) board-CONTRADICTING proposed verdict -> FAIL",
+          any("CONTRADICTS board" in f for f in flags))
+
+    # ---- (4) SANE-BOUNDED: ordered/positive within multiple -> PASS; absurd / unordered -> FAIL ----
+    flags = gate_iv_bounds(prop(hp(iv=(300, 380, 470), eps=25.0)), ivd)   # 380 < 12×25=300? no
+    # 380 > 12*25=300 -> would flag; use a sane anchor: eps=40 -> 12×40=480 >= 380 -> PASS.
+    flags = gate_iv_bounds(prop(hp(iv=(300, 380, 470), eps=40.0)), ivd)
+    check("(4) sane-bounded IV (ordered, base<=12×EPS) -> PASS (no flags)", flags == [])
+    flags = gate_iv_bounds(prop(hp(iv=(300, 380, 470), eps=5.0)), ivd)    # 380 > 12×5=60 absurd
+    check("(4) absurd IV (base >> 12×price-free anchor) -> FAIL",
+          any("absurd IV" in f for f in flags))
+    flags = gate_iv_bounds(prop(hp(iv=(500, 380, 470), eps=40.0)), ivd)   # low>base unordered
+    check("(4) unordered IV (low>base) -> FAIL",
+          any("not sanely ordered" in f for f in flags))
+    flags = gate_iv_bounds(prop(hp(iv=(0, 0, 0), eps=40.0)), ivd)
+    check("(4) zero base -> FAIL", any("iv_base <= 0" in f for f in flags))
+
+    # ---- (5) FOREVER-PROMOTION routed: PENDING -> PASS; auto-applied (not PENDING) -> FAIL ----
+    flags = gate_forever_promotion_routed(
+        [prop(hp(verdict="FOREVER"), status="PENDING", current_v="WATCH",
+               proposed_v="FOREVER")], iv_con, ivd)
+    check("(5) FOREVER-promotion in pending (status PENDING) -> PASS (gated)", flags == [])
+    flags = gate_forever_promotion_routed(
+        [prop(hp(verdict="FOREVER"), status="APPLIED", current_v="WATCH",
+               proposed_v="FOREVER")], iv_con, ivd)
+    check("(5) FOREVER-promotion AUTO-APPLIED (status!=PENDING) -> FAIL",
+          any("NOT status PENDING" in f for f in flags))
+    # a non-promotion (already FOREVER) applied is fine (no promotion happening).
+    flags = gate_forever_promotion_routed(
+        [prop(hp(verdict="FOREVER"), status="APPLIED", current_v="FOREVER",
+               proposed_v="FOREVER")], iv_con, ivd)
+    check("(5) already-FOREVER (not a promotion) applied -> PASS (no flag)", flags == [])
+
+    # ---- end-to-end gate_iv_regrades aggregator: a clean IV proposal -> no flags ----
+    clean_flags = gate_iv_regrades(
+        [prop(hp(iv=(300, 380, 470), eps=40.0))], ivd, iv_con,
+        skip_brain=False, estimator=estimator_priceindep, brain_slugs=fresh_slugs,
+        board_checker=board_ok)
+    check("aggregator: a fully-clean IV proposal -> 0 flags", clean_flags == [])
+    # a poisoned proposal trips multiple gates: IV-bearing (base>0 so it enters the IV gates),
+    # fabricated slug (grounded gate), price-dependent estimator (price-indep gate), absurd
+    # base vs tiny EPS (bounds gate), board contradiction (board gate), AND a FOREVER-promotion
+    # that is NOT pending (route gate).
+    dirty_flags = gate_iv_regrades(
+        [prop(hp(iv=(900, 999, 1200), eps=5.0, cites=["fake-slug"]), status="APPLIED",
+              current_v="WATCH", proposed_v="FOREVER")],
+        ivd, iv_con, skip_brain=False, estimator=estimator_pricedep,
+        brain_slugs=fresh_slugs, board_checker=board_bad)
+    check(f"aggregator: a poisoned IV proposal trips MULTIPLE gates ({len(dirty_flags)} flags)",
+          len(dirty_flags) >= 3)
+
+    iv_con.close()
 
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n" + "=" * 64)
