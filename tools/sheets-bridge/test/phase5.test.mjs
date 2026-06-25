@@ -288,6 +288,88 @@ test("republish.js read range uses DATA_MAX_ROWS (not hardcoded P75)", () => {
   });
 });
 
+// ---------------------------------------------------------------------------
+// Carry-path dossier-link drift — multi_insert_dashboard.js re-order path.
+// On a re-rank, an EXISTING carried row must re-stamp the dossier "view"
+// HYPERLINK at O(14) with the NEW rank, leave P(15) carried (sync re-keys it),
+// and carry M(12)/N(13) byte-for-byte. (Mirror of the PR #35 builder fix for
+// the existing-row path.)
+// ---------------------------------------------------------------------------
+console.log("\n--- Carry-path: dossier link at O(14), P(15) carried ---");
+
+// Re-stamp logic copied verbatim from multi_insert_dashboard.js carry path
+// (lines 150-152). A static source-parse guard below pins the real file to
+// index 14 so this copy cannot silently drift from production.
+function carryRow(src, sheetRow, newRank, verdict) {
+  // regenFormulas deep-clones src then regenerates I/J/K/L; for this column-map
+  // test we only need the clone + the two caller re-stamps (A rank, O link).
+  const rowValues = src.map((v) => JSON.parse(JSON.stringify(v || {})));
+  rowValues[0] = { userEnteredFormat: (src[0] || {}).userEnteredFormat, userEnteredValue: { numberValue: newRank } };
+  rowValues[14] = { userEnteredFormat: (src[14] || {}).userEnteredFormat, userEnteredValue: { formulaValue: `=HYPERLINK("#gid=508986127&range=A${newRank + 1}","view")` } };
+  return rowValues;
+}
+
+test("carry path: O(14)=new-rank view link, P(15)=carried src, M/N carried", () => {
+  // Fixture source row at OLD rank 5 (sheetRow 8): O holds the stale-rank link,
+  // P holds a P/E numberValue, M=conv, N=why.
+  const src = [];
+  for (let i = 0; i < 16; i++) src.push({ userEnteredFormat: { textFormat: { fontSize: 9 } } });
+  src[0].userEnteredValue = { numberValue: 5 };
+  src[12].userEnteredValue = { numberValue: 6 };                       // M Conv
+  src[13].userEnteredValue = { stringValue: "carried moat note" };     // N Why
+  src[14].userEnteredValue = { formulaValue: '=HYPERLINK("#gid=508986127&range=A6","view")' }; // O stale link (old rank 5)
+  src[15].userEnteredValue = { numberValue: 42.7 };                    // P P/E (owned by sync)
+
+  const NEW_RANK = 9;            // moving rank 5 -> 9
+  const out = carryRow(src, HEADER_ROWS + NEW_RANK, NEW_RANK, "WATCH");
+
+  // O(14) — dossier link re-stamped to the NEW rank (A<newRank+1> = A10)
+  assert.equal(
+    out[14].userEnteredValue.formulaValue,
+    '=HYPERLINK("#gid=508986127&range=A10","view")',
+    `O(14) must be the view link at A${NEW_RANK + 1}, got: ${out[14].userEnteredValue.formulaValue}`
+  );
+
+  // P(15) — left CARRIED from src (NOT the link); sync_dashboard_extras re-keys it
+  assert.deepEqual(out[15].userEnteredValue, { numberValue: 42.7 },
+    `P(15) must carry the src P/E value, got: ${JSON.stringify(out[15].userEnteredValue)}`);
+  assert.equal(out[15].userEnteredValue.formulaValue, undefined,
+    "P(15) must NOT hold the dossier HYPERLINK");
+
+  // M(12)/N(13) — carried byte-for-byte
+  assert.deepEqual(out[12].userEnteredValue, { numberValue: 6 }, "M(12) Conv must carry unchanged");
+  assert.deepEqual(out[13].userEnteredValue, { stringValue: "carried moat note" }, "N(13) Why must carry unchanged");
+
+  // A(0) — re-stamped to the new rank
+  assert.deepEqual(out[0].userEnteredValue, { numberValue: NEW_RANK }, "A(0) rank must be the new rank");
+});
+
+test("source guard: multi_insert carry path re-stamps link at rowValues[14], not [15]", () => {
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../multi_insert_dashboard.js", import.meta.url),
+      "utf8"
+    );
+    // The dossier HYPERLINK re-stamp must target index 14 (O), never 15 (P).
+    // Match per-line (the object literal nests braces, so keep the test on the
+    // "rowValues[N] = ... HYPERLINK(\"#gid=508986127" prefix only).
+    const linkLines = src
+      .split("\n")
+      .filter((ln) => ln.includes('HYPERLINK("#gid=508986127'));
+    assert.ok(
+      linkLines.some((ln) => ln.includes("rowValues[14]")),
+      "carry path must re-stamp the dossier HYPERLINK at rowValues[14] (col O)"
+    );
+    assert.ok(
+      !linkLines.some((ln) => ln.includes("rowValues[15]")),
+      "carry path must NOT write the dossier HYPERLINK at rowValues[15] (col P — owned by sync)"
+    );
+  }).catch((e) => {
+    console.error(`  FAIL  (async carry-path source guard): ${e.message}`);
+    failed++;
+  });
+});
+
 // Give async checks a tick to settle
 await new Promise((r) => setTimeout(r, 200));
 
