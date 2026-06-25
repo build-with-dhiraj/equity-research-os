@@ -115,9 +115,12 @@ export function valueFor(col, p) {
         formulaValue: `=IF($D${r}="FOREVER","∞ hold",TEXT(($H${r}-$G${r})/$G${r},"+0%;-0%"))`,
       };
     // E3 — sparkline also uses exch
+    // Phase-0 fix: the IFERROR fallback is "—" (em-dash), NOT "" — a dead GOOGLEFINANCE
+    // history (e.g. an SME ticker not in Google Finance's universe, like CGRAPHICS) then
+    // renders a VISIBLE, diagnosable marker instead of an invisible blank cell.
     case 11:
       return {
-        formulaValue: `=IFERROR(SPARKLINE(GOOGLEFINANCE("${exch}:${sym}","price",TODAY()-365,TODAY(),"WEEKLY"),{"charttype","line";"linewidth",1.5;"color","${sparkColor}"}),"")`,
+        formulaValue: `=IFERROR(SPARKLINE(GOOGLEFINANCE("${exch}:${sym}","price",TODAY()-365,TODAY(),"WEEKLY"),{"charttype","line";"linewidth",1.5;"color","${sparkColor}"}),"—")`,
       };
     case 12: return { stringValue: String(p.maxSize) };
     case 13: return { numberValue: Number(p.conv) };
