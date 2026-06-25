@@ -10,7 +10,7 @@ export const HEADER_ROWS = 3; // rows 1-3 are banner/spacer/header; data starts 
 export const DATA_MAX_ROWS = 250; // generous constant; update comment if schema changes significantly
 
 // --- cell style constants ---
-export const WRAP_COLS = new Set([8 /*I status*/, 14 /*O why*/]);
+export const WRAP_COLS = new Set([8 /*I status*/, 13 /*N why*/]);
 export const BORDER_INNER = {
   style: "SOLID",
   color: { red: 0.85882354, green: 0.85882354, blue: 0.8784314 },
@@ -56,7 +56,7 @@ export function borders(col) {
  * @param {number} col   0-indexed column
  * @param {object} p     stock params:
  *   row, rank, ticker, symbol, company, verdict, buyBelow, avgCost, sell,
- *   maxSize, conv, why, priceFallback,
+ *   conv, why, priceFallback,
  *   exch        – exchange code, e.g. "NSE" | "BOM" | "BSE" (default "NSE")
  *   colBFormula – optional: existing =HYPERLINK(...) formula string for col B (E2)
  */
@@ -122,13 +122,15 @@ export function valueFor(col, p) {
       return {
         formulaValue: `=IFERROR(SPARKLINE(GOOGLEFINANCE("${exch}:${sym}","price",TODAY()-365,TODAY(),"WEEKLY"),{"charttype","line";"linewidth",1.5;"color","${sparkColor}"}),"—")`,
       };
-    case 12: return { stringValue: String(p.maxSize) };
-    case 13: return { numberValue: Number(p.conv) };
-    case 14: return { stringValue: p.why };
-    case 15:
+    case 12: return { numberValue: Number(p.conv) }; // M Conv
+    case 13: return { stringValue: p.why }; // N Why
+    case 14: // O Dossier — view-link into the Deep tab at this rank's row
       return {
         formulaValue: `=HYPERLINK("#gid=508986127&range=A${Number(p.rank) + 1}","view")`,
       };
+    // P/Q/R (15/16/17) P/E·P/S·EV/Sales are filled by sync_dashboard_extras.js from
+    // dashboard_multiples_live.json by ticker — the row builder must NOT write them.
+    case 15: return null; // P P/E (TTM)
     default: return null;
   }
 }
