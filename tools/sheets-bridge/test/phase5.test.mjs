@@ -126,6 +126,58 @@ test("col B with colBFormula that is a plain string (no = prefix) outputs string
 });
 
 // ---------------------------------------------------------------------------
+// Column-map — M/N/O/P land in their true LOCKED columns (regression for the
+// valueFor cases 12-15 drift). True layout: M(12)=Conv, N(13)=Why, O(14)=Dossier
+// view HYPERLINK, P(15)=null (P/Q/R filled by sync_dashboard_extras.js, not here).
+// ---------------------------------------------------------------------------
+console.log("\n--- Column-map: M/N/O/P ---");
+
+test("buildRowCells places conv@M(12), why@N(13), dossier@O(14), null@P(15)", () => {
+  const p = {
+    rank: 9, row: 13, ticker: "IGI", symbol: "IGI", company: "IGI Ltd",
+    verdict: "FOREVER", buyBelow: 500, avgCost: 400, sell: "DON'T SELL",
+    conv: 7, why: "durable trust-franchise moat", priceFallback: 600,
+    exch: "NSE", colBFormula: null,
+  };
+  const cells = buildRowCells(p);
+
+  // M (12) — Conv as a numberValue
+  assert.deepEqual(cells[12].userEnteredValue, { numberValue: 7 },
+    `M(12) should be {numberValue:7}, got: ${JSON.stringify(cells[12].userEnteredValue)}`);
+
+  // N (13) — Why as a stringValue, WRAP'd
+  assert.deepEqual(cells[13].userEnteredValue, { stringValue: "durable trust-franchise moat" },
+    `N(13) should be the why stringValue, got: ${JSON.stringify(cells[13].userEnteredValue)}`);
+  assert.equal(cells[13].userEnteredFormat.wrapStrategy, "WRAP",
+    "N(13) Why must be WRAP'd");
+
+  // O (14) — Dossier view HYPERLINK into the Deep tab at rank+1
+  assert.ok(cells[14].userEnteredValue.formulaValue,
+    "O(14) should be a formulaValue (HYPERLINK)");
+  assert.equal(
+    cells[14].userEnteredValue.formulaValue,
+    '=HYPERLINK("#gid=508986127&range=A10","view")',
+    `O(14) should be the view HYPERLINK at A${p.rank + 1}, got: ${cells[14].userEnteredValue.formulaValue}`
+  );
+
+  // P (15) — NOT written by the builder (sync_dashboard_extras.js owns P/Q/R)
+  assert.equal(cells[15].userEnteredValue, undefined,
+    `P(15) must be unwritten by the builder, got: ${JSON.stringify(cells[15].userEnteredValue)}`);
+});
+
+test("valueFor map: M=conv, N=why, O=HYPERLINK, P=null (direct)", () => {
+  const p = {
+    rank: 4, row: 8, ticker: "CAMS", symbol: "CAMS", company: "CAMS Ltd",
+    verdict: "WATCH", buyBelow: 2000, avgCost: null, sell: 3000,
+    conv: 5, why: "RTA duopoly", priceFallback: 2500, exch: "NSE", colBFormula: null,
+  };
+  assert.deepEqual(valueFor(12, p), { numberValue: 5 });
+  assert.deepEqual(valueFor(13, p), { stringValue: "RTA duopoly" });
+  assert.equal(valueFor(14, p).formulaValue, '=HYPERLINK("#gid=508986127&range=A5","view")');
+  assert.equal(valueFor(15, p), null, "P(15) must be null from valueFor");
+});
+
+// ---------------------------------------------------------------------------
 // E5 — dashboard-order TOO_HARD guard
 // ---------------------------------------------------------------------------
 console.log("\n--- E5: TOO_HARD guard ---");
