@@ -57,25 +57,61 @@ requests.push({
     start: { sheetId: SHEET_ID, rowIndex: legendLabelIndex, columnIndex: 1 },
   },
 });
-const tags = [
-  ["Vaibhav Tambade", colors["Vaibhav Tambade"]],
-  ["Gaurav Tambade", colors["Gaurav Tambade"]],
-  ["Karan Shah", colors["Karan Shah"]],
-  ["The Megatrend Investor", colors["The Megatrend Investor"]],
-  ["Dhruva", colors["Dhruva"]],
-  ["Neel Chhabra", colors["Neel Chhabra"]],
-  ["● newly added (no link)", [0, 0, 0]],
+// Legend tags: document EVERY author that has links, each in their own color.
+// Built from the `colors` dict (display-name -> rgb) passed in /tmp/link_spec.json.
+// Ordered by descending prominence (link count) so the busiest authors read first.
+// 15 authors won't fit on one row without spilling past column S, so we lay them
+// across TWO rows (~8 + ~7) starting at column B, then append the no-link marker.
+const LEGEND_ORDER = [
+  "Sajal Kapoor",
+  "Karan Shah",
+  "Vaibhav Tambade",
+  "The Megatrend Investor",
+  "Uday Chandak",
+  "Gaurav Tambade",
+  "Zennivesh",
+  "Dhruva",
+  "91capital",
+  "Margin of Safety",
+  "Rohit Tomar",
+  "Manthan Rastogi",
+  "First Principles",
+  "Neel Chhabra",
+  "The Loggical Investor",
 ];
+// Only emit a tag if we actually have a color for that author (guards against typos).
+const authorTags = LEGEND_ORDER
+  .filter((name) => Array.isArray(colors[name]))
+  .map((name) => [name, colors[name]]);
+const marker = ["● newly added (no link)", [0, 0, 0]];
+// Split authors across two rows; keep each row well under column S.
+const PER_ROW = Math.ceil(authorTags.length / 2); // e.g. 15 -> 8 on row 1, 7 on row 2
+const row1Tags = authorTags.slice(0, PER_ROW);
+const row2Tags = [...authorTags.slice(PER_ROW), marker]; // marker rides at the end of row 2
+const toValues = (tags) => tags.map(([name, col]) => ({
+  userEnteredValue: { stringValue: name },
+  userEnteredFormat: { textFormat: { fontSize: 9, bold: true, foregroundColor: rgb(col) } },
+}));
+const legendTagsIndex2 = legendTagsIndex + 1;
+// Guard: the data block is rows <= lastDataRow (1-based). Legend rows must all sit below it.
+if (legendLabelIndex < lastDataRow || legendTagsIndex < lastDataRow || legendTagsIndex2 < lastDataRow) {
+  throw new Error(`Legend would land inside the data block (lastDataRow=${lastDataRow}). Aborting to protect data.`);
+}
 requests.push({
   updateCells: {
-    rows: [{ values: tags.map(([name, col]) => ({
-      userEnteredValue: { stringValue: name },
-      userEnteredFormat: { textFormat: { fontSize: 9, bold: true, foregroundColor: rgb(col) } },
-    })) }],
+    rows: [{ values: toValues(row1Tags) }],
     fields: "userEnteredValue,userEnteredFormat.textFormat",
     start: { sheetId: SHEET_ID, rowIndex: legendTagsIndex, columnIndex: 1 },
   },
 });
-console.log(`Legend will land at sheet rows ${legendLabelIndex + 1}–${legendTagsIndex + 1} (last data row = ${lastDataRow}).`);
+requests.push({
+  updateCells: {
+    rows: [{ values: toValues(row2Tags) }],
+    fields: "userEnteredValue,userEnteredFormat.textFormat",
+    start: { sheetId: SHEET_ID, rowIndex: legendTagsIndex2, columnIndex: 1 },
+  },
+});
+console.log(`Legend: label@row ${legendLabelIndex + 1}, tags@rows ${legendTagsIndex + 1}-${legendTagsIndex2 + 1} ` +
+  `(${authorTags.length} authors: ${row1Tags.length}+${row2Tags.length - 1}+marker; last data row = ${lastDataRow}).`);
 const res = await sheets.spreadsheets.batchUpdate({ spreadsheetId: SS, requestBody: { requests } });
 console.log(`linked+colored ${spec.length} stock names + legend. replies=${(res.data.replies || []).length}`);
