@@ -38,6 +38,7 @@ created: 2026-06-18
 intrinsic_value_base: 740
 cites_principles:
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Repco Home Finance Ltd (REPCOHOME)
@@ -52,8 +53,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Longstanding field-based underwriting discipline for informal borrowers supports stable returns [[discipline-in-lending-creates-extraordinary-returns]]
+**Best:** Longstanding disciplined lending to informal borrowers creates a narrow but real process moat [[discipline-in-lending-creates-extraordinary-returns]] [[underappreciated-moats-in-commodity-businesses]]
 **Worst:** NEEDS_REVIEW
+**News:** 2026-05-21 — Q4 results out
 
 
 ## What the business actually does (in plain terms)

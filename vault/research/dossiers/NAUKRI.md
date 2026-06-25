@@ -36,6 +36,7 @@ cites_principles:
 **Verdict:** WATCH (WATCH, conviction 3/5)
 **Best:** Recruitment business enjoys a wide moat with strong recurring earnings and pricing power [[seek-businesses-with-wide-moats-and-strong-earnings]]
 **Worst:** NEEDS_REVIEW
+**News:** 2026-03-31 — NAUKRI DII stake +1.6pp to 23.43%
 
 
 ## What the business actually does (in plain terms)
