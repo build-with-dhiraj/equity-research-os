@@ -46,14 +46,6 @@ cites_principles:
 
 # Uniparts India Ltd (UNIPARTS)
 
-> [!warning] Dossier snapshot
-> Status: **WATCH** (not owned) · Conviction: **2/5** (judgment, not formula — see below) · Sector: Off-highway vehicle components (3-point linkage + precision-machined parts), export-heavy capital-goods cyclical
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ✅ · 4 Management: ◐ partial · 5 MoS: ❌ · 6 OppCost: ❌
-> Conservative IV range: **Rs 360 (low) / Rs 460 (base) / Rs 560 (high)** · Current price: **Rs 663.65** (NSE, 16-Jun-2026) · Margin of safety: **negative (~ −31% to base)** — price is ABOVE even the high-case IV
-> Trailing P/E ~18.9 · P/B ~3.26 · EV/EBITDA ~11.7 · Div yield ~2.3% · Mcap ~Rs 2,993cr · ROE ~18% · Near net-cash (cash Rs 250cr > debt Rs 155cr, D/E ~0.18) · Only **~1.3% off the 52-wk high (Rs 672.6)**; +98% above the 52-wk low (Rs 335)
-> IRR gate: conservative through-cycle 5–10yr IRR does **not** clearly beat ~10% Nifty → **fails**
-> **Verdict: WATCH.** A genuinely decent, asset-light, FCF-positive, near-net-cash off-highway components maker with mid-cycle ROCE in the 20s — but a **cyclical, US/EU-export-dependent** business whose earnings have NOT reclaimed the FY23 peak, whose ROCE swings hard with the global capex cycle (FY25 trough ~13%), trading at the 52-week high with **no margin of safety**. Revisit only on a material pullback toward a conservative through-cycle IV AND evidence that earnings power has structurally stepped up past the prior peak.
-
 > [!danger] Source-capture integrity — NO PUBLIC PITCH FOUND
 > The pitch was attributed to **antifragilethinking**, but an exhaustive sweep of that Substack found **zero** public mention of Uniparts. The full `body_html` + teaser + subtitle of **all 173 unique posts** (archive offsets 0/50/100/150, 2026-02-20 → 2026-06-14) plus **every full comment thread** were screened with a case-insensitive `uni\s*-?\s*part` regex — no hits. Publication identity is confirmed valid (the Sansera post resolves correctly), so this is a true negative, not an API failure. **Caveat:** `only_paid` posts return only a ~4–7k-char teaser, so a mention buried in the *paid body* of a roundup (`9-companies-in-pf`, `4-unique-companies`, `three-quality-nano-caps`, `from-chips-to-missiles`) would be invisible to anonymous capture. There is **no writer thesis and no comment signal to ground this dossier in** — the grade below rests entirely on fundamentals + the binding vault, and the pitch attribution is treated as **unverified**. Capture provenance: `/Users/pw/invest/extracted/research/source_captures/UNIPARTS.md`.
 

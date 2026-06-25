@@ -36,14 +36,6 @@ created: 2026-06-16
 
 # Creative Graphics Solutions India Ltd (CGRAPHICS)
 
-> [!warning] Dossier snapshot
-> Status: NOT owned · Verdict: **WATCH** · Conviction: **2/5** · Sector: Specialty packaging (flexo plates + pharma Alu-Alu/PVDC)
-> Filters — 1 Circle: ✅ · 2 Moat: ◐ partial · 3 OwnerEarnings: ❌ FAIL · 4 Management: ◐ partial · 5 MoS: ❌ FAIL · 6 OppCost: ❌ FAIL
-> IV range (normalized-earnings, conservative): **Rs 93 (low) / Rs 127 (base) / Rs 196 (high)** · Live price: **Rs 147.4** (NSE, 16-Jun-2026) · Margin of safety: **−16%** (price is ABOVE base-case fair value)
-> Buy-below (conv2 → 40% MoS): **Rs 76** · Sell / fair-value target (IV-high): **Rs 196** · Upside to IV-high: **+33%**
-> **THE KILLER FACT:** free cash flow has been **negative for four straight years** (FY23 −11, FY24 −1, FY25 −40, FY26 −36 cr) and operating cash flow turned negative the last two years. Reported profit is real on paper but is NOT converting to owner cash — the scale-up is eating it, financed by rising debt. This caps conviction at 2 and disqualifies the name from FOREVER regardless of price.
-> **NOT a FOREVER hold.** This is a fast-growing, capital-intensive, recently-listed SME with an equipment-barrier (not a brand/IP) moat, negative owner-earnings, and no margin of safety at today's price.
-
 ## One-line thesis (the bull case, fairly stated)
 
 CGRAPHICS is India's largest organized flexographic printing-plate processor (~15-17% organized share) using that cash-generative, sticky core to fund a scale-up into high-barrier pharma packaging — Alu-Alu cold-form blister foil and PVDC-coated films via its Wahren India subsidiary — which is now ~60% of revenue and growing ~90% YoY. The bull (91capital) frames it as "cash-generative flexography funds a high-barrier pharma-packaging scale-up at ~15x trailing." The business is understandable and the topline growth is real (Rs 90cr → Rs 346cr revenue, FY23→FY26). **But the binding test is owner-earnings, and on that test the thesis does not yet hold:** the "cash-generative core" is not, in aggregate, generating free cash — the consolidated entity has burned cash every year of its public life, funding the pharma build-out with debt rather than internal cash flow.

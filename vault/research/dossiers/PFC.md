@@ -44,13 +44,6 @@ created: 2026-06-13
 
 # Power Finance Corporation Ltd (PFC)
 
-> [!info] Dossier snapshot
-> Status: watchlist · Model: **bank** (NBFC — judged on ROE-vs-CoE, not ROCE/FCF) · Conviction: **3/5**
-> Filters — 1 Circle: ◐ · 2 Moat: ◐ · 3 OwnerEarnings: ✅ · 4 Management: ◐ · 5 MoS: ◐ · 6 OppCost: ✅
-> IV range (justified P/B on BVPS ₹402.6): **low ₹382 / base ₹483 / high ₹584** · Current price: **₹413.55** (PFC.NS close 11-Jun-2026; tracking ~₹421 intraday) · MoS at base: **~14%** vs **25% required** for conviction-3
-> Expected long-term IRR: **~14-15%** (clears the ~9-10% Nifty hurdle) · Verdict: **WATCH** — quality compounder, but price is too close to fair value for the conviction level; buy-below **₹362**
-> Pitched by: **G. Agrawal (91capital)** · Source: https://91capital.substack.com/p/update-on-pfc-and-rec
-
 ## One-line thesis
 
 PFC is a cheap, high-ROE PSU power-sector financier — ~5x earnings, ~1x book, ~19-20% ROE, ~4% dividend yield — that funds India's power-capex super-cycle and compounds book at mid-teens. The IRR math works and clears the index hurdle. But it is a leveraged (~7.6x), sector-concentrated, government-controlled lender whose biggest risks (a DISCOM-default cycle, a PSU owner who can dictate lending and capital policy) are exactly the ones the Munger/Buffett vault says to fear most in financials. So it grades as a genuine COMPOUND candidate — but only with a real margin of safety, which today's price does not offer. **Watch, buy lower.**
