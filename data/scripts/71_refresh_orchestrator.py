@@ -378,7 +378,7 @@ def days_stale(fm: dict, today: date) -> int:
 def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         injected: dict | None = None, only_ticker: str | None = None,
         pending_dir: Path = PENDING_DIR, log_path: Path = REFRESH_LOG,
-        state_md: Path = STATE_MD) -> dict:
+        state_md: Path = STATE_MD, coln_runner=subprocess.run) -> dict:
     today = date.today()
     today_iso = today.isoformat()
 
@@ -393,7 +393,8 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         universe = {only_ticker.upper()} & universe or {only_ticker.upper()}
 
     summary = {"paused": False, "mode": "apply" if apply else "dry-run",
-               "stamped": [], "applied_l1": [], "queued_l2": [], "skipped": []}
+               "stamped": [], "applied_l1": [], "queued_l2": [], "skipped": [],
+               "coln_refreshed": []}
 
     for ticker in sorted(universe):
         if ticker not in dossiers:
@@ -484,6 +485,29 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
                  "mode": summary["mode"]}, log_path)
         print(f"[L1] {ticker}: one-line refresh ({status})")
 
+        # ---- wire the missing link: refresh THIS ticker's col-N 📰 segment ----
+        # Fire the 77 re-synth → 79 re-publish chain ONLY on a real apply (a dry-run
+        # orchestrator run must NOT spawn a real re-synth/publish). The chain is
+        # L1-SAFE: single ticker, never re-ranks, never touches verdict/conviction,
+        # writes only col N. A chain failure does NOT revert the already-applied L1
+        # edit — it is logged and the orchestrator keeps going (never crashes).
+        if apply:
+            chain = enqueue_coln_refresh(ticker, apply_sheet=apply_sheet,
+                                         runner=coln_runner)
+            summary.setdefault("coln_refreshed", []).append((ticker, chain))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "coln-refresh",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": None,
+                     "coln_chain": chain, "mode": summary["mode"]}, log_path)
+            if chain.get("ok"):
+                print(f"[L1→colN] {ticker}: 77 re-synth → 79 re-publish "
+                      f"(dry_run={chain.get('dry_run')}, wrote={chain.get('wrote')})")
+            else:
+                print(f"[L1→colN] {ticker}: chain FAILED at stage "
+                      f"{chain.get('stage')} — {chain.get('error')} "
+                      f"(L1 edit stands; not reverted)", file=sys.stderr)
+
     con.commit()
     con.close()
     return summary
@@ -510,6 +534,94 @@ def _apply_l1(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
         # is delegated to the repo's sheet tooling (NEVER the LOCKED dashboard).
         print(f"[L1][--apply-sheet] {ticker}: would propagate one-liner to Sheet 'Why'. "
               f"(Sheet write delegated to sheet tooling; LOCKED dashboard untouched.)")
+
+
+# ---------------------------------------------------------------------------
+# L1 → col-N refresh chain (the "missing link"): re-synth THIS ticker (77) then
+# re-publish THIS ticker's col-N (79) so the dated 📰 news segment refreshes when a
+# MATERIAL event lands. L1-SAFE by construction: it only ever touches the single
+# ticker whose L1 edit just landed; it NEVER re-ranks, NEVER touches verdict/
+# conviction, and NEVER writes any column but N.
+# ---------------------------------------------------------------------------
+SYNTH_SCRIPT = SCRIPT_DIR / "77_synthesize_dashboard_why.py"
+PUBLISH_COLN_SCRIPT = SCRIPT_DIR / "79_publish_col_n.py"
+
+
+def enqueue_coln_refresh(ticker: str, *, apply_sheet: bool,
+                         repo_root: Path = REPO_ROOT,
+                         runner=subprocess.run) -> dict:
+    """After an L1 head-window edit lands, refresh THIS one ticker's col-N segment.
+
+    Chain (lean, by DESIGN — see module docstring): 77 re-synth → 79 re-publish.
+    We deliberately do NOT insert a 78 verify between them: 79 is self-protecting —
+    its classify_record SKIPS any NEEDS_REVIEW / board-unaligned / head_overflow
+    record before it ever resolves a row, so 79's built-in skip-gate IS the publish
+    guard. (A heavyweight 78 reindex/Recall pass belongs to the batch publish, not
+    this per-event chain.)
+
+      1. `python 77_synthesize_dashboard_why.py --ticker <T> --apply --force`
+         re-writes the dossier's structured block (now WITH the 📰 segment via
+         coln_news_segment) and emits extracted/portfolio/why_synthesis/<T>.json.
+         On failure → log + return {"ok": False, "stage": "77", ...} and STOP (79 is
+         NOT called). Never raises.
+      2. `python 79_publish_col_n.py --only <T>` then re-publishes ONLY that ticker's
+         col-N. 79 itself writes the LIVE sheet ONLY when env COL_N_DASHBOARD_WRITE=1.
+
+    LIVE-WRITE GATING (mirrors how _apply_l1 gates sheet propagation behind
+    --apply-sheet):
+      * apply_sheet=True  → INHERIT the caller's environment (we never set the env
+        flag ourselves). So a live col-N write happens iff COL_N_DASHBOARD_WRITE=1 is
+        already in the environment; otherwise 79 stays in its own dry-run default.
+      * apply_sheet=False → pass `--dry-run` to 79 so it NEVER writes the sheet, even
+        if COL_N_DASHBOARD_WRITE=1 happens to be set. The chain must not propagate to
+        the Sheet unless the orchestrator was explicitly asked to (--apply-sheet).
+
+    `runner` is injected (defaults to subprocess.run) so the self-test can record the
+    commands without spawning a real 77/79 or touching any dossier/sheet. NEVER raises
+    — a chain failure leaves the already-applied L1 edit standing and is logged.
+    """
+    py = sys.executable
+    t = ticker.upper()
+
+    # ---- stage 1: 77 re-synth (write the dossier block + emit why_synthesis JSON) ----
+    cmd77 = [py, str(SYNTH_SCRIPT), "--ticker", t, "--apply", "--force"]
+    try:
+        proc77 = runner(cmd77, cwd=str(repo_root), capture_output=True,
+                        text=True, timeout=240)
+    except Exception as exc:  # noqa: BLE001 — chain must never crash the orchestrator
+        return {"ok": False, "stage": "77", "ticker": t,
+                "error": f"77 subprocess raised: {exc}"}
+    if getattr(proc77, "returncode", 1) != 0:
+        return {"ok": False, "stage": "77", "ticker": t,
+                "error": (f"77 exited rc={getattr(proc77, 'returncode', '?')}: "
+                          f"{(getattr(proc77, 'stderr', '') or '')[-400:]}")}
+
+    # ---- stage 2: 79 re-publish col-N for THIS ticker only ----
+    # apply_sheet gates the live path: dry-run forced when not propagating to the Sheet;
+    # when propagating, the env (COL_N_DASHBOARD_WRITE) — inherited, never set here —
+    # decides whether 79 writes live. We pass NO env override; runner inherits ours.
+    dry_run = not apply_sheet
+    cmd79 = [py, str(PUBLISH_COLN_SCRIPT), "--only", t]
+    if dry_run:
+        cmd79.append("--dry-run")
+    try:
+        proc79 = runner(cmd79, cwd=str(repo_root), capture_output=True,
+                        text=True, timeout=240)
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "stage": "79", "ticker": t, "dry_run": dry_run,
+                "error": f"79 subprocess raised: {exc}"}
+    if getattr(proc79, "returncode", 1) != 0:
+        return {"ok": False, "stage": "79", "ticker": t, "dry_run": dry_run,
+                "error": (f"79 exited rc={getattr(proc79, 'returncode', '?')}: "
+                          f"{(getattr(proc79, 'stderr', '') or '')[-400:]}")}
+
+    # Infer whether 79 actually wrote the live sheet from its stdout. 79 prints
+    # "LIVE OK:" on a confirmed live write and "DRY-RUN" otherwise; if we forced
+    # --dry-run, wrote is always False regardless of stdout.
+    out79 = getattr(proc79, "stdout", "") or ""
+    wrote = (not dry_run) and ("LIVE OK" in out79 or "LIVE col-N write" in out79)
+    return {"ok": True, "stage": "79", "ticker": t, "wrote": wrote,
+            "dry_run": dry_run}
 
 
 # ---------------------------------------------------------------------------
@@ -668,6 +780,171 @@ def test_mode() -> int:
             and not any(t == tk for t, _ in summary2.get("applied_l1", [])))
     print(f"[{'PASS' if cond else 'FAIL'}] summary shows {tk} in queued_l2, NOT applied_l1 (under --apply)")
     ok &= cond
+
+    # =======================================================================
+    # NEW: L1 → col-N refresh chain tests (77 re-synth → 79 re-publish).
+    # A FAKE runner records the commands so NO real 77/79 subprocess is spawned
+    # and NO real dossier/sheet is touched. Covers spec (a)-(e); the existing
+    # forced-L2 assertions above (1-5c) remain unchanged and must still pass.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  L1 → col-N refresh chain (77 → 79) — injected fake runner, no real I/O")
+    print("-" * 64)
+
+    class _FakeProc:
+        """Stand-in for a subprocess.CompletedProcess."""
+        def __init__(self, returncode=0, stdout="", stderr=""):
+            self.returncode = returncode
+            self.stdout = stdout
+            self.stderr = stderr
+
+    class _FakeRunner:
+        """Records every command; returns a canned proc keyed by script (77/79)."""
+        def __init__(self, rc77=0, rc79=0, out79=""):
+            self.calls: list[list[str]] = []
+            self._rc77, self._rc79, self._out79 = rc77, rc79, out79
+
+        def __call__(self, cmd, *a, **kw):
+            self.calls.append(list(cmd))
+            joined = " ".join(str(c) for c in cmd)
+            if "77_synthesize_dashboard_why.py" in joined:
+                return _FakeProc(returncode=self._rc77, stdout="77 ok")
+            if "79_publish_col_n.py" in joined:
+                return _FakeProc(returncode=self._rc79, stdout=self._out79)
+            return _FakeProc(returncode=0, stdout="")
+
+    def _scripts_of(calls):
+        """Map each recorded command to '77' / '79' / '?' in call order."""
+        seq = []
+        for c in calls:
+            j = " ".join(str(x) for x in c)
+            seq.append("77" if "77_synthesize_dashboard_why.py" in j
+                       else "79" if "79_publish_col_n.py" in j else "?")
+        return seq
+
+    # ---- (a) direct unit: chain fires 77 (--ticker T --apply --force) THEN 79 (--only T) ----
+    fr = _FakeRunner(out79="DRY-RUN")
+    res_a = enqueue_coln_refresh("BEL", apply_sheet=False, runner=fr)
+    seq = _scripts_of(fr.calls)
+    cmd77 = fr.calls[0] if fr.calls else []
+    cmd79 = fr.calls[1] if len(fr.calls) > 1 else []
+    cond = (res_a.get("ok") is True and seq == ["77", "79"]
+            and "--ticker" in cmd77 and "BEL" in cmd77
+            and "--apply" in cmd77 and "--force" in cmd77
+            and "--only" in cmd79 and "BEL" in cmd79)
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) chain order 77(--ticker BEL --apply --force) "
+          f"THEN 79(--only BEL); seq={seq}")
+    ok &= cond
+
+    # ---- (b) apply_sheet gating decides --dry-run on the 79 command ----
+    fr_dry = _FakeRunner(out79="DRY-RUN")
+    enqueue_coln_refresh("BEL", apply_sheet=False, runner=fr_dry)
+    cmd79_dry = next((c for c in fr_dry.calls if "79_publish_col_n.py" in " ".join(c)), [])
+    cond_dry = "--dry-run" in cmd79_dry
+    print(f"[{'PASS' if cond_dry else 'FAIL'}] (b) apply_sheet=False → 79 gets --dry-run "
+          f"(chain never writes the sheet)")
+    ok &= cond_dry
+
+    fr_live = _FakeRunner(out79="LIVE OK: changedRows=1")
+    res_b_live = enqueue_coln_refresh("BEL", apply_sheet=True, runner=fr_live)
+    cmd79_live = next((c for c in fr_live.calls if "79_publish_col_n.py" in " ".join(c)), [])
+    cond_live = ("--dry-run" not in cmd79_live
+                 and res_b_live.get("dry_run") is False)
+    print(f"[{'PASS' if cond_live else 'FAIL'}] (b) apply_sheet=True → 79 has NO --dry-run "
+          f"(env-gated live path; env never set by the chain)")
+    ok &= cond_live
+
+    # ---- (e) if 77 fails, 79 is NOT called; chain returns ok=False; no crash ----
+    fr_fail = _FakeRunner(rc77=1)
+    res_e = enqueue_coln_refresh("BEL", apply_sheet=False, runner=fr_fail)
+    seq_e = _scripts_of(fr_fail.calls)
+    cond_e = (res_e.get("ok") is False and res_e.get("stage") == "77"
+              and seq_e == ["77"] and "79" not in seq_e)
+    print(f"[{'PASS' if cond_e else 'FAIL'}] (e) 77 failure → 79 NOT called, "
+          f"chain ok=False stage=77; seq={seq_e}")
+    ok &= cond_e
+
+    # ---- (c) a DRY-RUN orchestrator run (apply=False) on an L1-tier event does NOT
+    #          fire the chain (fake runner never called). Use a fresh throwaway DB and
+    #          an injected L1 decision (NO verdict/conviction delta → tier=L1). ----
+    db_l1 = tmp / "event_index_l1_dry.sqlite"
+    if DB_FILE.exists():
+        shutil.copy(DB_FILE, db_l1)
+    else:
+        cL = connect(db_l1)
+        cL.executescript(
+            "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+            "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+            "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+            "UNIQUE(ticker,event_date,headline));"
+            "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+        cL.commit(); cL.close()
+    cL = connect(db_l1)
+    cL.execute(
+        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+        (tk, "2099-03-03", "RESULTS", "MATERIAL", "indmoney", None,
+         "SYNTHETIC L1 EVENT — no verdict delta", "test fixture",
+         datetime.now().isoformat(timespec="seconds")),
+    )
+    cL.commit(); cL.close()
+
+    # L1 decision: same verdict + same conviction as current → _classify_tier == L1.
+    l1_injected = {
+        "verdict_v2": cur_verdict,
+        "conviction_level": (_to_int(fm.get("conviction_level")) or 2),
+        "rationale": "SYNTHETIC L1 one-line refresh (no verdict/conviction change).",
+        "cites_principles": ["test-synthetic-principle"],
+    }
+    before_l1dry_bytes = dpath.read_bytes()
+    fr_dryrun = _FakeRunner()
+    summary_c = run(db_l1, apply=False, apply_sheet=False, injected=l1_injected,
+                    only_ticker=tk, pending_dir=tmp / "pending_l1_dry",
+                    log_path=tmp / "refresh_log_l1_dry.jsonl", coln_runner=fr_dryrun)
+    cond_c = (fr_dryrun.calls == []
+              and any(t == tk for t, _ in summary_c.get("applied_l1", []))
+              and not summary_c.get("coln_refreshed")
+              and dpath.read_bytes() == before_l1dry_bytes)
+    print(f"[{'PASS' if cond_c else 'FAIL'}] (c) dry-run orchestrator on L1 event does "
+          f"NOT fire the chain (runner uncalled, dossier byte-identical)")
+    ok &= cond_c
+
+    # ---- (d) an L2-tier event does NOT fire the chain (queued to pending, runner
+    #          never called). Reuse the forced-delta `injected` (guaranteed L2). ----
+    db_l2 = tmp / "event_index_l2_chain.sqlite"
+    if DB_FILE.exists():
+        shutil.copy(DB_FILE, db_l2)
+    else:
+        cM = connect(db_l2)
+        cM.executescript(
+            "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+            "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+            "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+            "UNIQUE(ticker,event_date,headline));"
+            "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+        cM.commit(); cM.close()
+    cM = connect(db_l2)
+    cM.execute(
+        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+        (tk, "2099-04-04", "RESULTS", "MATERIAL", "indmoney", None,
+         "SYNTHETIC L2 EVENT — forced verdict delta (chain must NOT fire)", "test fixture",
+         datetime.now().isoformat(timespec="seconds")),
+    )
+    cM.commit(); cM.close()
+
+    before_l2_bytes = dpath.read_bytes()
+    fr_l2 = _FakeRunner()
+    summary_d = run(db_l2, apply=True, apply_sheet=False, injected=injected,
+                    only_ticker=tk, pending_dir=tmp / "pending_l2_chain",
+                    log_path=tmp / "refresh_log_l2_chain.jsonl", coln_runner=fr_l2)
+    cond_d = (fr_l2.calls == []
+              and any(t == tk for t, _ in summary_d.get("queued_l2", []))
+              and not summary_d.get("coln_refreshed")
+              and dpath.read_bytes() == before_l2_bytes)
+    print(f"[{'PASS' if cond_d else 'FAIL'}] (d) L2-tier event under --apply does NOT "
+          f"fire the chain (queued-L2, runner uncalled, dossier byte-identical)")
+    ok &= cond_d
 
     # ---- publish ONE documented example proposal (the only intentional real-state write;
     # the README references it as the live schema example). The test ticker's live proposal
