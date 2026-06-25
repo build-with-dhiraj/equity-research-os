@@ -48,7 +48,7 @@ cites_principles:
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
 **Best:** Shovel-ready brownfield sites give an early-mover advantage for data-centre leasing [[seek-enduring-moats]]
-**Worst:** Market price bakes in nearly double the demonstrated growth rate, margin of safety is negative [[actively-seek-disconfirming-evidence]]
+**Worst:** Market price bakes in nearly double the demonstrated growth rate, risking severe overvaluation [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

@@ -32,8 +32,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 4/5)
-**Best:** Trusted brands and parent R&D create a durable moat across many products [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
-**Worst:** Parent extracts royalties and sets terms, diluting minority owner economics [[seek-moats-and-owner-minded-management]]
+**Best:** Trusted brands and deep product catalog create a durable moat [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Minority shareholders face owner-earnings leakage and no margin of safety at current price [[seek-moats-and-owner-minded-management]]
 
 
 ## Business in one paragraph

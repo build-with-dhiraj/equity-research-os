@@ -36,8 +36,8 @@ intrinsic_value_base: 520
 source_articles: 
 cites_principles:
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Berger Paints India Ltd (BERGEPAINT)
@@ -52,8 +52,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Strong brand and dealer network provide a partial moat in a tough commodity market [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Well-funded rivals threaten Berger's market share and pricing power in a commoditized industry [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**Best:** Strong dealer network and brand help Berger defend share in a tough commodity market [[underappreciated-moats-in-commodity-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** New well-funded entrants threaten Berger's moat in a commoditized paint industry [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+**News:** 2026-03-31 — BERGEPAINT DII stake +0.6pp to 11.71%
 
 
 ## Business

@@ -31,7 +31,7 @@ created: 2026-06-16
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[owner-oriented-analysis]]"
-  - "[[first-conclusion-bias-and-inconsistency-avoidance]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Advanced Enzyme Technologies Ltd (ADVENZYMES)
@@ -48,7 +48,7 @@ cites_principles:
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
 **Best:** Vertically-integrated model with sticky B2B customers and recurring high-margin revenue [[competitive-advantages-increase-value-over-time]] [[owner-oriented-analysis]]
-**Worst:** Low ROE and margin compression risk mean capital may never compound above cost [[competitive-advantages-increase-value-over-time]] [[first-conclusion-bias-and-inconsistency-avoidance]]
+**Worst:** Margins and moat threatened by commodity-enzyme competition and customer concentration risk [[moats-are-constantly-under-threat]]
 
 
 ## Author's voice (from the capture)

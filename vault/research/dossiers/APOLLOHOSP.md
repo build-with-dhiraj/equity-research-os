@@ -29,8 +29,9 @@ kill_criteria:
   - "A clinical-quality / pricing / regulatory-trust failure (NPPA caps, state price controls, a high-profile quality scandal) — the writer's own 'industrialise without losing trust' risk firing, which structurally compresses the brand premium and the multiple together."
   - "Leverage (D/E ~85%) climbs further to fund growth while FCF conversion stays sub-35% of OCF — reported PAT keeps rising but owner cash does not, and the balance sheet, not the income statement, becomes the story."
 cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Apollo Hospitals Enterprise Ltd (APOLLOHOSP)
@@ -45,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Apollo is an essential healthcare provider with understandable, durable core hospital operations [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Heavy capital needs and cash-burning digital arm risk low returns if expansion fails [[superior-management-matters-more-in-complex-businesses]]
+**Best:** India's largest hospital group with a durable brand and essential healthcare demand [[competitive-advantages-increase-value-over-time]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Richly priced at 63x earnings with no margin of safety for digital arm or capex risks [[actively-seek-disconfirming-evidence]]
+**News:** 2026-05-22 — Q4 results out
 
 
 ## What the business actually does (in plain terms)

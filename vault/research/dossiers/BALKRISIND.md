@@ -52,8 +52,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Own carbon black production gives BKT a structural cost edge over most competitors [[moats-matter-in-commodity-industries]] [[low-cost-producer-as-strong-moat]]
-**Worst:** 85% of revenue depends on Europe, so any EU shock could devastate the business [[avoid-commoditized-businesses]]
+**Best:** Own carbon black production gives BKT a durable cost advantage in specialty tires [[moats-matter-in-commodity-industries]] [[low-cost-producer-as-strong-moat]]
+**Worst:** 85% of export revenue depends on Europe, exposing BKT to severe concentration risk [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

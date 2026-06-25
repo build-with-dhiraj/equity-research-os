@@ -32,7 +32,8 @@ kill_criteria:
   - "MoS stays below required 40% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
+  - "[[skin-in-the-game-mortgage-lending]]"
+  - "[[align-incentives-with-downside-risk]]"
 ---
 
 # Bajaj Finance Ltd (BAJFINANCE)
@@ -45,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Disciplined lending and capital ratios support strong long-term returns [[discipline-in-lending-creates-extraordinary-returns]]
-**Worst:** NEEDS_REVIEW
+**Best:** Retains ownership of mortgages, aligning lender and borrower interests for sound loans [[skin-in-the-game-mortgage-lending]]
+**Worst:** Margin of safety is negative, exposing investors to overpricing risk [[align-incentives-with-downside-risk]]
 
 
 ## What the business actually does (in plain terms)

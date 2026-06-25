@@ -47,8 +47,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Essential industrial products with process know-how and certifications support reasonable returns [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Narrow moat and commodity risk mean technology or customers can erode owner value [[technology-can-destroy-commodity-businesses]] [[avoid-commoditized-businesses]]
+**Best:** Essential industrial products with process know-how and certifications support steady demand [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Narrow moat and commodity risk mean technology or customers can erode owner returns [[technology-can-destroy-commodity-businesses]] [[avoid-commoditized-businesses]]
+**News:** 2026-03-31 — AEROFLEX FII stake +0.5pp to 1.49%
 
 
 ## What the business actually does (in plain terms)

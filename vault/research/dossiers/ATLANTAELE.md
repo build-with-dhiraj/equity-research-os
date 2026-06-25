@@ -33,6 +33,9 @@ created: 2026-06-11
 - "Sector overcapacity: "Atlanta is ~4x-ing capacity (16,000→63,000 MVA) at the same time as every peer (T&R, Shilchar, Voltamp, etc.). Synchronised capex in a cyclical commodity-adjacent business is the textbook setup for margin collapse 2-3 years out."
 - "Transmission-capex super-cycle rolls over: "transformer demand is cyclical and the entire sector is racing to add capacity. If industry-wide order inflow slows or order/sales ratio compresses, a 72x P/E de-rates violently — the author's own exit rule is 'when industry margins start falling.'"
 cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
 ---
 
 # Atlanta Electricals Ltd (ATLANTAELE)
@@ -47,8 +50,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** NEEDS_REVIEW
-**Worst:** NEEDS_REVIEW
+**Best:** PGCIL approval for 400kV transformers creates a real technical and regulatory entry barrier [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Cyclical, overcapacity-prone sector with thin track record and extreme overvaluation [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

@@ -50,8 +50,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Supplying essential transformers and motors for India's growing power and industrial needs [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Best:** Supplying essential transformers and motors for India's long-term electrification buildout [[reasonable-returns-are-acceptable-in-essential-industries]]
 **Worst:** Returns may stay below cost of capital if expansion fails to lift profitability [[avoid-commoditized-businesses]]
+**News:** 2026-03-31 — BBL FII stake +0.5pp to 4.1%
 
 
 ## What the business actually does (in plain terms)

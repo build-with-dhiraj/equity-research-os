@@ -46,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Indian manufacturing cost edge enables both quality and price advantage over global rivals [[low-cost-producer-as-strong-moat]]
-**Worst:** Export model is highly vulnerable to anti-dumping duties in key markets [[avoid-commoditized-businesses]]
+**Best:** Indian manufacturing cost advantage enables both pricing power and higher margins than global peers [[low-cost-producer-as-strong-moat]]
+**Worst:** Export model is highly vulnerable to anti-dumping duties in major markets [[avoid-commoditized-businesses]]
 
 
 ## Business

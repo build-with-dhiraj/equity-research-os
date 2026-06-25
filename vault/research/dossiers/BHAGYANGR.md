@@ -45,8 +45,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** OEM certification cycles for silver-plated busbars create real switching costs [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Thin margins and commodity exposure make profits highly vulnerable to shocks [[avoid-commoditized-businesses]]
+**Best:** Silver-plated busbar certifications create real switching costs for OEM customers [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Thin margins and volatile commodity prices make profits highly sensitive and risky [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)
