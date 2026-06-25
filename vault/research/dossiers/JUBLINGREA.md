@@ -27,20 +27,11 @@ current_price: 638.4
 margin_of_safety_pct: -40.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Sub-cost-of-capital ROIC confirmed structural: "if post-tax ROIC stays in the 6-8% band (below the ~9-10% Nifty hurdle) for several more years, this is a price-taking commodity-chemicals compounder of capital DESTRUCTION, not a temporary FY24-trough, and the 'ambidextrous pivot' thesis is falsified."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Jubilant Ingrevia Ltd (JUBLINGREA)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Jubilant Ingrevia is a mid-cap life-science / specialty chemicals + CDMO maker that the writer frames as an "ambidextrous" organisation — a mature, cash-generative core (life-science chemicals, nutrit
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Global scale in pyridine-chain chemicals gives some cost advantage in a tough industry [[low-cost-producer-as-strong-moat]]
+**Worst:** Core business earns below its cost of capital and remains exposed to commodity cycles [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

@@ -30,20 +30,11 @@ current_price: 2825.0
 margin_of_safety_pct: -4.6
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 2200
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[test-for-inflated-cash-balances-and-bank-confirmations]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Bharat Bijlee Ltd (BBL)
@@ -58,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Bharat Bijlee is a 80-year-old electrical engineering company riding India's power-infrastructure build-out — but it is a solid industrial manufacturer, not a franchise-moat compounder, and at the cur
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Supplying essential transformers and motors for India's growing power and industrial needs [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Returns may stay below cost of capital if expansion fails to lift profitability [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

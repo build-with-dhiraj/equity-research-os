@@ -29,21 +29,12 @@ current_price: 2939.6
 margin_of_safety_pct: -25.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Re-rating reverses: "a 56x trailing multiple on ~13% ROCE compresses toward a normal capital-goods 20-25x, which alone is a ~50%+ de-rating even if earnings keep compounding."
 pitched_by: antifragilethinking
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Sansera Engineering Limited (SANSERA)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sansera is a competent precision-engineering compounder selling a transferable forging/machining capability into higher-value verticals (xEV, aerospace, defence, non-auto) — the writer's "compounding
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Multi-year OEM qualification cycles and precision tooling create real stickiness in multiple markets [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Heavy capex fails to inflect to positive free cash flow, risking capital destruction [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

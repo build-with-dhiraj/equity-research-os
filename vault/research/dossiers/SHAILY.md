@@ -27,19 +27,10 @@ current_price: 2775.2
 margin_of_safety_pct: -142.4
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[focus-on-intrinsic-value-not-accounting-metrics]]"
 ---
 
 # Shaily Engineering Plastics Ltd (SHAILY)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Shaily Engineering is a well-run, founder-led precision injection-moulding contract manufacturer that has earned its way up the value chain — from furniture-hardware and consumer-products components i
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Designed-in supplier status gives durable programme-level switching-cost moat [[seek-moats-and-owner-minded-management]]
+**Worst:** No margin of safety with weak free cash flow and premium valuation [[focus-on-intrinsic-value-not-accounting-metrics]]
 
 
 ## What the business actually does (in plain terms)

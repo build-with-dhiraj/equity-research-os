@@ -29,20 +29,11 @@ current_price: 6751.0
 margin_of_safety_pct: -33.6
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "The capex super-cycle (Kakinada) fails to convert: "3+ more years of FCF being eaten by capex with no commensurate step-up in revenue/PAT — the 'fab capacity compounds' bet is falsified and the capital-heavy phase becomes permanent, not transitional."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[measure-your-own-risk-tolerance]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Divi's Laboratories Ltd (DIVISLAB)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-Divi's is a genuinely wonderful, fortress-balance-sheet API + custom-synthesis manufacturer that the bull (the Substack writer) wants to re-rate as the "TSMC of pharma" — a trusted CDMO foundry big ph
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** High-margin, low-cost producer with strong customer captivity in essential pharma chemistry [[low-cost-producer-as-strong-moat]]
+**Worst:** Stock trades well above intrinsic value with no margin of safety for new buyers [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

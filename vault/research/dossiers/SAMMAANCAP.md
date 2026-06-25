@@ -27,19 +27,10 @@ current_price: 176.37
 margin_of_safety_pct: -9.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
 ---
 
 # Sammaan Capital Ltd (SAMMAANCAP)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sammaan Capital is the renamed Indiabulls Housing Finance — a stressed mortgage NBFC that, after Abu Dhabi's IHC took control via Avenir, performed open-heart surgery on its loan book (₹7,151.95 Cr cl
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Bond rating upgrade lowers funding costs for new lending [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** Opaque loan book and past accounting games raise risk of hidden losses [[complexity-increases-risk-of-error-and-fraud]]
 
 
 ## What the business actually does (in plain terms)

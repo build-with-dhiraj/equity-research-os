@@ -3,8 +3,9 @@ note_type: dossier
 ticker: SUNPHARMA
 company: "Sun Pharmaceutical Industries Ltd"
 sector: "Pharmaceuticals (India branded generics #1 + US specialty/generics + global generics)"
-status: graded
+verdict: WATCH
 conviction_level: 3
+status: graded
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: pass
@@ -16,30 +17,15 @@ intrinsic_value_low: 1167.0
 intrinsic_value_high: 1698.0
 current_price: 1800.7
 margin_of_safety_pct: -25.7
-verdict: WATCH
-cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[seek-enduring-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[demand-margin-of-safety-in-price]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[seek-disconfirming-evidence]]"
+created: 2026-06-16
 kill_criteria:
   - "A major USFDA action (warning letter / import alert / OAI) on a high-revenue plant — the Halol/Mohali history shows this is a recurring, thesis-relevant tail; one import alert can erase a year of US specialty earnings."
   - "Specialty franchise stall — Ilumya/Winlevi/Leqselvi/Cequa fail to scale or face early generic/biosimilar entry, collapsing the only genuine pricing-power leg back into commodity generics."
   - "US generic price deflation re-accelerates structurally (channel consolidation, FTC-driven pricing) faster than India branded growth can offset — revenue mix tips back toward commodity."
   - "Capital-allocation drift — a large, expensive, non-synergistic acquisition (the Taro/old-overhang pattern) that destroys the clean owner-earnings record."
-created: 2026-06-16
+cites_principles:
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Sun Pharmaceutical Industries Ltd (SUNPHARMA)
@@ -53,7 +39,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-Sun Pharma is India's largest and best-run pharmaceutical company — #1 in the Indian branded-generics market, a top-10 global generics player, and increasingly a genuine US specialty-branded franchise (Ilumya, Winlevi, Cequa, Leqselvi) that is the only part of the business with real pricing power. The quality is real (17.5% ROCE, clean 4/4-year FCF, near-net-cash balance sheet, disciplined management), but the moat is **partial** — most of the revenue base is commodity generics that price-erode, the specialty pipeline is thin and USFDA-dependent, ROE is a modest 13.7%, and at ₹1,800 (~37x trailing EPS) the market is already paying for a perfection it has not yet durably proven. A good business at a demanding price: **WATCH**, not buy.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** India branded generics give durable pricing power and #1 share in an essential industry [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Most revenue comes from commoditized generics with no pricing power and structural price erosion [[avoid-commoditized-businesses]]
+
 
 ## What the business actually does (in plain terms)
 

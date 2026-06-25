@@ -29,21 +29,13 @@ current_price: 2276.7
 margin_of_safety_pct: 2.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "The thesis was the jockey, and the jockey already left — if the new team's first full 1-2 years confirm sub-IPM sales and flat/declining normalized PAT, the 'leadership = margin of safety' story is dead, not paused. (Tripped early: "FY26 rev +8.3% vs the IPM-beating ~18% under Sikri.)"
 required_margin_of_safety_pct: 40
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-constantly-under-threat]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # RPG Life Sciences Ltd (RPGLIFE)
@@ -57,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-RPG Life Sciences is a genuinely high-quality, net-cash, high-ROCE small-cap pharma that executed a real 2018→2025 turnaround — but the entire bull case was the jockey, not the horse, and the jockey (
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Simple, understandable business with high reported returns on capital [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Moat was tied to a departed manager and is now under threat [[moats-are-constantly-under-threat]] [[moats-are-hard-to-maintain]]
 
 
 ## Author's voice (antifragilethinking) — grounded in the capture

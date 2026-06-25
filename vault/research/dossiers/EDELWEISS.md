@@ -27,7 +27,6 @@ current_price: 123.62
 margin_of_safety_pct: -4.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "ARC recovery cycle turns: "EARC earnings are lumpy and recovery-dependent on stressed-asset resolutions. A slowdown in resolutions or a regulatory tightening of ARC economics (IBC/RBI) compresses the largest profit engine."
 - "Complexity/opacity event: "a multi-entity financial holdco is exactly the structure Munger warns breeds undetected error and fraud. Any accounting restatement, related-party-transaction concern, or subsidiary-level blow-up at this leverage is structurally impairing, not a quarter's miss."
@@ -36,16 +35,8 @@ created: 2026-06-13
 beats_index_hurdle: false
 expected_irr_pct: 9.0
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
 ---
 
 # Edelweiss Financial Services Ltd (EDELWEISS)
@@ -60,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-Edelweiss is a sum-of-the-parts holdco-discount unlock: a diversified financial group (ARC, alternatives asset management, NBFC credit, insurance) whose pieces are worth more separated than the consol
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** The group can unlock value by monetizing stakes in its diverse financial businesses [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** High leverage and complex structure make the business vulnerable to funding or subsidiary shocks [[limit-leverage-and-complexity-in-banking]]
 
 
 ## What the business actually does (in plain terms)

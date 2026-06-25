@@ -29,22 +29,14 @@ current_price: 473.85
 margin_of_safety_pct: 11.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 beats_index_hurdle: true
 expected_irr_pct: 12.6
 required_margin_of_safety_pct: 25
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[seek-businesses-with-durable-moats]]"
 ---
 
 # Newgen Software Technologies Ltd (NEWGEN)
@@ -59,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-Newgen is a genuinely high-quality, capital-light enterprise-software compounder (ROCE ~25%, net cash, FCF-positive every year, annuity revenue now 62% of the top line) that the market has cut by 63%
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Recurring subscription revenue and painful switching costs anchor a durable moat [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** AI-native automation could erode the moat and compress renewal pricing [[seek-businesses-with-durable-moats]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,20 +27,11 @@ current_price: 1930.9
 margin_of_safety_pct: -110.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Promoter pledge cascade: "Dr Kanani has pledged ~7.65% of paid-up capital (via Cadamba Solutions); a Cadamba default triggers share invocation and could structurally impair promoter alignment."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Neogen Chemicals Ltd (NEOGEN)
@@ -55,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Neogen is a well-run specialty bromine/lithium chemistry platform with an audacious and potentially transformative bet on India's battery-electrolyte supply chain (Neogen Ionics, Rs 1,795 Cr capex, Mo
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Longstanding specialty chemistry business with high customer switching costs and process know-how [[seek-enduring-moats]]
+**Worst:** Battery technology shifts or failed customer audits could render the massive capex worthless [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

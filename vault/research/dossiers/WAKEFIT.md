@@ -27,19 +27,10 @@ current_price: 130.34
 margin_of_safety_pct: -71.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
   - "[[prefer-businesses-with-customer-funding]]"
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Wakefit Innovations Limited (WAKEFIT)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Wakefit is India's best-executed D2C mattress brand and a genuine omnichannel business, but it operates in a structurally fragmented, non-winner-take-all market with a moderate (not wide) moat, thin n
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Owned-channel model enables fast cash conversion and repeat customer revenue [[prefer-businesses-with-customer-funding]]
+**Worst:** Thin margins and lack of moat leave profits vulnerable to price wars [[seek-moats-and-owner-minded-management]]
 
 
 ## What the business actually does (in plain terms)

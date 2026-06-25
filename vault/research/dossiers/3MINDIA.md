@@ -24,22 +24,16 @@ conviction: 4
 data_quality: SOURCED
 exchange: NSE
 cites_principles:
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[invest-beyond-numbers-in-enduring-consumer-habits]]"
-  - "[[focus-on-quality-and-value]]"
-  - "[[location-matters]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[adapt-to-local-tastes]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-businesses-with-inevitability]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
+  - "[[focus-on-long-term-brand-value]]"
 ---
 
 # 3M India Limited (3MINDIA)
 ## One-line thesis
 
-3M India Limited — v2 head-window grade: WATCH, conviction 4/5, MoS -9999.0%.
+**Verdict:** WATCH (WATCH, conviction 4/5)
+**Best:** Trusted brands and parent R&D create a durable moat across many products [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Parent extracts royalties and sets terms, diluting minority owner economics [[seek-moats-and-owner-minded-management]]
 
 
 ## Business in one paragraph

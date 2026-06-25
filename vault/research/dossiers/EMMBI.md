@@ -3,8 +3,9 @@ note_type: dossier
 ticker: EMMBI
 company: "Emmbi Industries Ltd"
 sector: "HDPE / polymer flexible packaging — FIBC (bulk bags), woven sacks, water-conservation (ponds/tanks), drip irrigation, specialty packaging"
-status: candidate
+verdict: WATCH
 conviction_level: 2
+status: candidate
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: fail
@@ -14,32 +15,32 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 78
 intrinsic_value_low: 60
 intrinsic_value_high: 95
-current_price: 87.0
 buy_below: 47
+current_price: 87.0
 margin_of_safety_pct: -11.5
-verdict: WATCH
+created: 2026-06-16
+- "NSE 'under surveillance' flag escalates / promoter or related-party governance event in a nano-cap that the public investor cannot diligence (Sajal's own framing: "'screen WITHOUT meeting the promoter' — i.e. you are flying blind on management)."
 beats_index: false
 data_quality: GOOD
-cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[industry-context-matters]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
 kill_criteria:
   - "ROCE never crosses ~12% cost of capital — the structural sub-Ke return that demotes this to AVOID confirmed for another 2-3 years (the business compounds book value at a destructive rate)."
   - "A specialty/value-added mix shift that was supposed to lift margins fails to show up in net margin (stuck at 1.5-2.6%) — the 'we are not a commodity converter' thesis is then falsified."
   - "Net debt keeps climbing on a flat equity base (D/E already ~0.9) while FCF stays negative/lumpy — a leverage-plus-low-return spiral."
   - "NSE 'under surveillance' flag escalates / promoter or related-party governance event in a nano-cap that the public investor cannot diligence (Sajal's own framing: 'screen WITHOUT meeting the promoter' — i.e. you are flying blind on management)."
-created: 2026-06-16
+cites_principles:
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Emmbi Industries Ltd (EMMBI) — Dossier
 
 > **One-line verdict:** A understandable, honestly-run, slowly-growing **commodity polymer converter** that earns **~8% ROCE / 3-6% ROE** — *below its cost of capital* — and at ₹87 trades **above** a conservative earnings-based intrinsic value with a **negative margin of safety**. The vault's commodity-business gates fire on every axis. **WATCH** (great learning case, not a great business; wrong price). **Not a FOREVER hold, not even close.**
+
+## One-line thesis
+
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** No evidence of a wide or sustainable cost advantage in this commodity business [[moats-matter-in-commodity-industries]]
+**Worst:** Persistently low returns and thin margins show no durable moat or owner advantage [[moats-matter-in-commodity-industries]] [[avoid-commoditized-businesses]]
 
 ---
 

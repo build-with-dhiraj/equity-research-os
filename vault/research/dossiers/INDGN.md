@@ -27,20 +27,11 @@ current_price: 523.05
 margin_of_safety_pct: -26.6
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Client concentration breaks (top 10 = 51%, top 3 'Strategic' = 24% of revenue): "loss or in-sourcing by one large pharma account is a direct earnings shock."
 cites_principles:
-  - "[[industry-context-matters]]"
-  - "[[invest-in-your-circle-of-competence]]"
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence]]"
-  - "[[focus-on-easy-decisions-avoid-the-too-hard-pile]]"
-  - "[[complexity-increases-risk-of-error-and-fraud]]"
-  - "[[know-your-circle-of-competence]]"
-  - "[[avoid-investing-in-complex-or-unclear-assets]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Indegene Ltd (INDGN)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Indegene is the largest pure-play "digital-first commercialization" partner to global pharma — it runs the medical content, regulatory operations, omnichannel marketing and analytics that the world's
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Mission-critical specialist for top global pharma clients with recurring revenue [[seek-enduring-moats]]
+**Worst:** GenAI threatens to commoditize core services and erode margins [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

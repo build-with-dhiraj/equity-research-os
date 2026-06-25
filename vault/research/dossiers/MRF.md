@@ -29,28 +29,22 @@ current_price: 129420.0
 margin_of_safety_pct: -11.9
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Chinese tyre dumping escalates: "Aeolus, Hankook, Nexen crack open the replacement market with sub-MRF pricing, forcing MRF to choose between market share and margin."
 intrinsic_value_base: 115000
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[recognize-industry-differences-in-moats]]"
-  - "[[focus-on-quality-and-value]]"
+  - "[[seek-predictable-businesses]]"
 ---
 
 # MRF Ltd (NSE: MRF)
 
 ## One-line thesis
 
-India's dominant tyre brand with genuine consumer-brand pricing power and near-zero debt, but a capital-heavy manufacturing base and commodity-cost exposure limit owner-earnings quality; current price
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** MRF's brand commands price-inelastic loyalty in the replacement tyre market [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Earnings swing 30-40% with volatile raw material costs, making profits unpredictable [[seek-predictable-businesses]]
 
 
 ## What the business actually does (in plain terms)

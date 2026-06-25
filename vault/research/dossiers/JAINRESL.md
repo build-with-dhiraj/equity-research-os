@@ -27,19 +27,9 @@ current_price: 344.0
 margin_of_safety_pct: -65.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Jain Resource Recycling Ltd (NSE: JAINREC / Pipeline: JAINRESL)
@@ -54,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Jain Resource Recycling is a fast-growing but thin-margin commodity scrap-to-metal converter riding a real structural tailwind (copper supply deficit, circular economy mandates) that does not yet have
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** Thin margins and unpredictable spreads make profits hard to sustain [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

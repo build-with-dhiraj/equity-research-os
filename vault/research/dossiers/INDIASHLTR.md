@@ -27,20 +27,12 @@ current_price: 786.9
 margin_of_safety_pct: 17.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "ALM stress: "NCDs or bank lines cannot be rolled over at a spread below 10%, or a liquidity event forces asset-side NPA recognition acceleration — the IL&FS 2018-19 scenario applied to this book."
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
   - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[discipline-in-lending-creates-extraordinary-returns]]"
   - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[debt-as-raw-material-diagnostic]]"
-  - "[[regulatory-capital-constraint-check]]"
 ---
 
 # India Shelter Finance Corporation Ltd (INDIASHLTR)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-India Shelter Finance is a well-run affordable-housing HFC carving a real niche in Tier 2/3 India — high spread, disciplined origination, genuine phygital moat — but the PE-promoter exit overhang (Wes
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** In-house origination and underwriting align incentives for disciplined lending [[skin-in-the-game-in-lending]] [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** ALM stress or rising funding costs could quickly erode spreads and threaten solvency [[limit-leverage-and-complexity-in-banking]]
 
 
 ## What the business actually does (in plain terms)

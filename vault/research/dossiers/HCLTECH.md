@@ -30,21 +30,12 @@ current_price: 1117.9
 margin_of_safety_pct: -16.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Client concentration: "top-5 clients > 30% of revenue AND one defects or insources — the switching-cost moat is thinner than it appears if a single hyper-scaler relationship dominates."
 intrinsic_value_base: 1400
 cites_principles:
-  - "[[capital-allocation-matters]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[systematic-capital-allocation]]"
-  - "[[beware-excessive-stock-compensation-dilution]]"
-  - "[[value-of-owner-aligned-capital-allocation]]"
-  - "[[avoid-low-or-declining-return-on-equity]]"
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[focus-on-long-term-business-value]]"
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # HCL Technologies Ltd (HCLTECH)
@@ -59,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-HCLTech is India's third-largest IT services company with a genuinely differentiated Engineering & R&D services arm and a software segment providing partial recurring-revenue ballast — but the core la
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** ER&D and software segments have narrow but defensible moats with recurring revenue streams [[seek-moats-and-owner-minded-management]]
+**Worst:** AI and margin pressure are eroding the main business moat and threaten long-term returns [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

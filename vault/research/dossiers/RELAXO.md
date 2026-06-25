@@ -27,20 +27,12 @@ current_price: 356.95
 margin_of_safety_pct: -37.1
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "The FY27 inflection fails to show: "if FY27 revenue does NOT turn back to double-digit growth and ROCE does NOT climb back toward the 13%+ historical level by FY28, the entire 'bamboo Year 4' thesis is falsified — it was just a declining business at a premium multiple."
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
+  - "[[seek-predictable-businesses]]"
 ---
 
 # Relaxo Footwears Ltd (RELAXO)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-udaychandak's "Bamboo Theory" pitch is that Relaxo is in "Year 4" — roots growing invisibly underground while the market sees death — and that a voluntary channel cleanup (cutting channel-stuffing to
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Trusted brand with decades of customer loyalty in everyday footwear [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
+**Worst:** Eroding pricing power risks permanent margin and growth decline [[focus-on-long-term-brand-value]] [[seek-predictable-businesses]]
 
 
 ## What the business actually does (in plain terms)

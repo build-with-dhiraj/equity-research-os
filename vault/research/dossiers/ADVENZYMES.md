@@ -27,19 +27,11 @@ current_price: 371.2
 margin_of_safety_pct: -22.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[first-conclusion-bias-and-inconsistency-avoidance]]"
 ---
 
 # Advanced Enzyme Technologies Ltd (ADVENZYMES)
@@ -54,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Advanced Enzymes is a genuinely understandable, net-cash, capex-light specialty-enzymes franchise with high (~31%) EBITDA margins — but it compounds capital at only ~11% ROE, the FY26 profit jump is a
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Vertically-integrated model with sticky B2B customers and recurring high-margin revenue [[competitive-advantages-increase-value-over-time]] [[owner-oriented-analysis]]
+**Worst:** Low ROE and margin compression risk mean capital may never compound above cost [[competitive-advantages-increase-value-over-time]] [[first-conclusion-bias-and-inconsistency-avoidance]]
 
 
 ## Author's voice (from the capture)

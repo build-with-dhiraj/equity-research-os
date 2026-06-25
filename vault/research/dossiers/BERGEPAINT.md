@@ -29,23 +29,15 @@ current_price: 544.45
 margin_of_safety_pct: -1.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-17
 - "Management quality degradation: "Abhijit Roy exits without a credible internal successor; promoter group (Dhingra family) becomes passive or divides."
 dossier_date: 2026-06-17
 intrinsic_value_base: 520
 source_articles: 
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Berger Paints India Ltd (BERGEPAINT)
@@ -59,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-Berger Paints is India's second-largest paint company by revenue with a well-earned brand, a ~21% and growing decorative market share, best-in-class distribution across ~64,000 dealer points, and a ne
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Strong brand and dealer network provide a partial moat in a tough commodity market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Well-funded rivals threaten Berger's market share and pricing power in a commoditized industry [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## Business

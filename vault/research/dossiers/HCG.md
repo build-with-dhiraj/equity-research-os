@@ -3,8 +3,9 @@ note_type: dossier
 ticker: HCG
 company: "HealthCare Global Enterprises Ltd"
 sector: "Specialty healthcare — oncology hospital chain + diagnostics (capital-heavy roll-up)"
-status: research
+verdict: WATCH
 conviction_level: 2
+status: research
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
@@ -14,30 +15,15 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 414
 current_price: 626.55
 margin_of_safety_pct: -34.0
-verdict: WATCH
-cites_principles:
-  - "[[stay-within-circle-of-competence]]"
-  - "[[circle-of-competence-and-simplicity]]"
-  - "[[industry-context-matters]]"
-  - "[[seek-enduring-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[owner-earnings-vs-accounting-earnings]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
-  - "[[margin-of-safety-against-uncertainty]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[actively-seek-disconfirming-evidence]]"
+created: 2026-06-16
+- "Oncology demand thesis is real but the cash never reaches the owner: "revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
 kill_criteria:
   - "ROCE stays stuck below ~12% cost of capital while the company keeps raising equity (another rights issue / QIP) to fund growth — i.e. growth that destroys, not creates, per-share value. The FY26 ₹425cr rights issue is the warning shot."
   - "KKR (PE sponsor, 54-77%) runs the standard playbook — leverage up, dress the P&L, exit in 3-5 years — leaving public minorities with the debt and the overhang rather than a compounding owner."
   - "Oncology demand thesis is real but the cash never reaches the owner: revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
   - "Single-asset / key-doctor concentration or a clinical-quality / regulatory event in a trust-sensitive specialty (oncology) impairs the brand the moat rests on."
-created: 2026-06-16
+cites_principles:
+  - "[[seek-enduring-moats]]"
 ---
 
 # HealthCare Global Enterprises Ltd (HCG)
@@ -52,7 +38,10 @@ created: 2026-06-16
 
 ## One-line thesis
 
-HCG is India's largest dedicated cancer-care chain — a genuine, understandable specialty franchise riding an undeniable oncology-demand tailwind — but it is a **capital-hungry, leveraged hospital roll-up that does not earn its cost of capital and dilutes its owners to grow**, now controlled (54-77%) by PE sponsor KKR on a finite horizon. The business is real and the writers' bull case (KKR-backed turnaround, high patient lifetime value) is coherent; the *ownership economics* are the opposite of a Buffett "high returns on capital with low reinvestment needs," and at ₹626.55 the market already prices an operating-leverage miracle the company has never delivered. This is a textbook **WATCH** — a fair-to-good business at a heroic price — not a lifelong hold.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Brand and clinical reputation create patient loyalty in a trust-sensitive specialty [[seek-enduring-moats]]
+**Worst:** NEEDS_REVIEW
+
 
 ## What the business actually does (in plain terms)
 

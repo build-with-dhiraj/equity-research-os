@@ -27,20 +27,11 @@ current_price: 336.0
 margin_of_safety_pct: -29.9
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "WC cycle breaks: "debtor days expand beyond 160 days (currently 130d) or inventory days beyond 150d (currently 121d), signalling execution stress or working-capital-as-permanent-capital trap."
 cites_principles:
-  - "[[beware-institutional-monopolies]]"
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[seek-predictable-businesses]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
-  - "[[capitalize-on-cheap-funding-for-hard-assets]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Transformers & Rectifiers (India) Ltd (TARIL)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-TARIL is India's only mid-cap proven high-voltage transformer maker (up to 765 kV, including HVDC repair) riding a genuine 7-8 year infrastructure supercycle — but at Rs 321 the market is pricing in 5
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Technical credibility in HVDC transformers creates lasting customer dependence [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Industry-wide capacity expansion risks margin collapse if government capex slows [[beware-of-unsustainable-government-dependency]]
 
 
 ## What the business actually does (in plain terms)

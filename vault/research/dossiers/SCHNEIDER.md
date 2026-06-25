@@ -27,19 +27,10 @@ current_price: 1312.7
 margin_of_safety_pct: -819.3
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Schneider Electric Infrastructure Ltd (SCHNEIDER)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Schneider Electric Infrastructure is India's best-positioned digital-energy equipment platform riding four structural tailwinds (data centres, renewables, EV/rail, semiconductors) — but at 117x P/E wi
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Parent's proprietary digital platform and brand create switching costs in utility projects [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Every order is contested in tenders, so pricing power is weak in a commoditized market [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

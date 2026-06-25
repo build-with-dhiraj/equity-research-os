@@ -29,22 +29,13 @@ current_price: 536.6
 margin_of_safety_pct: -34.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-17
 dossier_date: 2026-06-17
 intrinsic_value_base: 360
 source_articles: 
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[promoter-share-pledge-tracing]]"
 ---
 
 # TTK Prestige Ltd (TTKPRESTIG)
@@ -59,7 +50,9 @@ cites_principles:
 
 ## One-line thesis
 
-TTK Prestige owns India's most trusted kitchenware brand in a structurally growing market, but the moat has narrowed materially over five years — ROCE has halved, OPM has compressed from 16% to 9%, an
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Prestige's 70-year brand gives durable customer loyalty in kitchen essentials [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Intensifying price competition makes it hard to earn lasting value in commoditized cookware [[avoid-commoditized-businesses]]
 
 
 ## Business

@@ -27,21 +27,13 @@ current_price: 821.2
 margin_of_safety_pct: -52.3
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - "Regulatory disintermediation: "SEBI/AMFI mandating an interoperable, AMC-agnostic or exchange-owned investor-record utility (MF Central taken further, or a UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
 - "SEBI/regulatory RTA fee compression: "TER unbundling (BER framework, effective Apr-2026) flowing through to RTA per-bps yields faster than AUM growth can offset — structural, not cyclical, fee deflation."
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[whole-worldview-rational-lifelong-wealth-building-r3]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
 # Computer Age Management Services Ltd (CAMS)
@@ -55,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-CAMS is the dominant toll-booth on India's mutual-fund transaction flow — a 68%-AUM-share, ~49%-ROCE, debt-free regulated duopoly with a real switching-cost-plus-scale moat — but at Rs 761 the market
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Dominates mutual fund record-keeping with high margins and nearly unbreakable switching costs [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Market price far exceeds intrinsic value, leaving no margin of safety for investors [[prepare-for-disaster-with-cash-and-clarity]]
 
 
 ## What the business actually does (in plain terms)

@@ -3,8 +3,10 @@ note_type: dossier
 ticker: ANGELONE
 company: "Angel One Ltd"
 sector: "Retail Broking / Fintech Platform / NBFC"
-status: researched
+verdict: AVOID
 conviction_level: 2
+forensic_verdict: CAUTION
+status: researched
 filter_1_circle: pass
 filter_2_moat: fail
 filter_3_owner_earnings: fail
@@ -12,48 +14,34 @@ filter_4_management: fail
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
 intrinsic_value_low: 109
-intrinsic_value_base: 142
 intrinsic_value_high: 175
+buy_below: 85
 current_price: 354
 margin_of_safety_pct: -60
 required_mos_pct: 40
-buy_below: 85
+created: 2026-06-18
+intrinsic_value_base: 142
 sell: 175
-verdict: AVOID
-forensic_verdict: CAUTION
-cites_principles:
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[avoid-low-or-declining-return-on-equity]]"
-  - "[[capital-allocation-matters]]"
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[incentive-caused-bias-distorts-judgment]]"
-  - "[[systematic-filtering-and-inversion]]"
-  - "[[reevaluate-holdings-as-facts-change]]"
-  - "[[kelly-proposes-catastrophic-loss-test-disposes]]"
-  - "[[never-risk-catastrophic-loss]]"
-  - "[[temper-expectations-with-scale]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[vaguely-right-beats-precisely-wrong]]"
-  - "[[reverse-implied-growth-check]]"
-  - "[[terminal-value-excess-returns-assumption]]"
+source_of_idea: "WhatsApp swing-trade tip channel (NOT a credentialed Substack analyst)"
 kill_criteria:
   - "ROIC drops below 12% for two consecutive years — exits even the WATCH tier permanently."
   - "SEBI imposes additional F&O restrictions targeting mass-market retail speculative traders — structural impairment, not cyclical."
   - "Promoter stake falls below 25% without a publicly stated strategic rationale — HARD-FAIL on governance."
   - "New verticals (wealth + AMC + insurance combined) do not reach 10% of revenue by FY28 — diversification pivot confirmed as failing."
   - "Price rises above ₹400 on no fundamental improvement — do not chase; log as a signal to re-examine regulatory environment."
-created: 2026-06-18
-source_of_idea: "WhatsApp swing-trade tip channel (NOT a credentialed Substack analyst)"
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # Angel One Ltd (ANGELONE) — Dossier
 
 ## One-line thesis
 
-India's third-largest retail broker riding the financialisation wave, but the moat is contestable and eroding, ROIC is converging to cost of capital, capital allocation scores a destroyer-grade 3/12, and the stock needs a 76% decline to reach our buy-below of ₹85 — a WhatsApp tip masquerading as value.
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Client base is India's third largest and growing steadily [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Low promoter stake and net selling raise governance concerns [[prioritize-corporate-culture-and-morality]]
 
----
 
 ## What the business actually does
 

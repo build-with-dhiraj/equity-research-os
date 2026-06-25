@@ -27,19 +27,10 @@ current_price: 1354.8
 margin_of_safety_pct: -28.3
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[promoter-share-pledge-tracing]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Cipla Ltd (CIPLA)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Cipla is India's third-largest pharmaceutical company with a genuine regulatory moat in respiratory generics and a 90-year brand heritage — but it is a commodity-tinged business in a competitive gener
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** India branded-generics business has durable physician loyalty and stickier chronic therapies [[seek-enduring-moats]]
+**Worst:** FDA enforcement action on a major facility could shut off US revenue for over a year [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

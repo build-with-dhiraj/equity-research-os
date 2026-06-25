@@ -27,19 +27,10 @@ current_price: 264.4
 margin_of_safety_pct: -6.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # IRIS Business Services Ltd / IRIS RegTech Solutions Ltd (IRIS)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-IRIS is India's only listed pure-play RegTech SaaS — it sells the plumbing that lets companies and regulators file machine-readable regulatory disclosures (XBRL), with a genuine global SaaS growth eng
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Management is owner-minded and allocates capital fairly [[judge-management-by-capital-allocation-and-owner-treatment]]
+**Worst:** Software moat risks fast erosion from AI-native competition [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

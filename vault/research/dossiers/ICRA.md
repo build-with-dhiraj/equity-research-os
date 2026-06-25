@@ -27,7 +27,6 @@ current_price: 5332.0
 margin_of_safety_pct: -31.5
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-17
 - "Free Press Journal — ICRA Q4 FY26 results: "28% revenue growth, profit -5.8% (May 2026)"
 - "TradingView/Quartr — ICRA FY26: "robust revenue growth, special dividend, Fintellix impact"
@@ -36,16 +35,9 @@ dossier_date: 2026-06-17
 last_close: 5152
 source_articles: 
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
   - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[margin-of-safety]]"
 ---
 
 # ICRA Ltd (ICRA)
@@ -60,7 +52,9 @@ cites_principles:
 
 ## One-line thesis
 
-ICRA is India's second-largest SEBI-regulated credit rating agency — a Moody's-affiliated trust-intermediary where decades of regulatory mandates and analytical reputation have built a genuine, narrow
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** SEBI-mandated ratings and Moody's backing create a durable moat with high returns on capital [[seek-enduring-moats]] [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** The stock is priced above intrinsic value, so margin of safety is inadequate [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,20 +27,12 @@ current_price: 1155.5
 margin_of_safety_pct: -10.6
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Management abandons the disciplined-capital-allocation record: "value-destructive diversification, a debt-funded empire-building acquisition, or related-party leakage. Currently the opposite (first-ever buyback + dividend, net-cash) — but the inaugural buyback at 43x trailing is itself a mild capital-allocation question to watch."
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
   - "[[quality-vs-price-value-proposition]]"
-  - "[[business-model-matters-in-capital-returns]]"
 ---
 
 # Kajaria Ceramics Ltd (KAJARIACER)
@@ -56,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-Kajaria is India's largest, most-trusted tile brand with a clean net-cash balance sheet and a disciplined owner-operator — but tiles are a cyclical, gas-cost-exposed, commodity-adjacent business with
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Largest branded tile maker with a trusted brand and deep distribution network [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Margins are vulnerable to uncontrollable natural-gas costs and intense price competition [[seek-moats-and-owner-minded-management]] [[quality-vs-price-value-proposition]]
 
 
 ## What the business actually does (in plain terms)

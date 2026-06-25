@@ -27,20 +27,11 @@ current_price: 868.0
 margin_of_safety_pct: -37.8
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 - 'Sustained negative owner earnings: "expansion capex (>15% of revenue) stays elevated for years without the revenue step materialising, so reported PAT never converts to distributable cash and the balance sheet levers up past D/E 0.5.'"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[focus-on-quality-over-cheapness]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Tinna Rubber and Infrastructure Ltd (TINNA)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Tinna is the dominant (60–80% share), highest-recovery, port-proximate integrated end-of-life-tyre recycler in India, and it is operationally excellent — but the entire bull case rests on a NITI-Aayog
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Claims a cost and material recovery edge in a commodity business [[low-cost-producer-as-strong-moat]]
+**Worst:** Revenue depends on unpredictable government mandate for CRMB blending [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

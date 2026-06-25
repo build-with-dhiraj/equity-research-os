@@ -27,20 +27,9 @@ current_price: 1117.6
 margin_of_safety_pct: -80.9
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Multiple de-rating: "a ~70x P/E on a low-ROCE food business mean-reverting toward FMCG-peer ~28-30x would halve the stock even if earnings keep compounding 15%."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[seek-moats-and-owner-minded-management]]"
 ---
 
 # Tata Consumer Products Ltd (TATACONSUM)
@@ -54,7 +43,9 @@ cites_principles:
 
 ## One-line thesis
 
-Tata Consumer is a real, understandable, cash-generative branded-FMCG franchise (Tata Salt #1, Tata Tea, the fast-growing Tata Sampann pulses/spices line, Tata Coffee, the Starbucks India JV) with str
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

@@ -30,7 +30,6 @@ current_price: 1234.2
 margin_of_safety_pct: -46.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Cash burn never inverts: "FCF stays deeply negative (worsened −9 → −53 → −130 → −361 cr FY23–26) as growth capex perpetually outruns operating cash, so the 'compounder' never actually returns owner cash — a growth trap, not a compounder."
 - "Customer concentration / commoditisation: "fin-and-tube heat-exchanger coils are a buildable, competable component; a large OEM customer in-sources or a competitor adds capacity and the 18% operating margin compresses."
@@ -38,16 +37,8 @@ created: 2026-06-16
 pitched_by: antifragilethinking
 source_capture: /Users/pw/invest/extracted/research/source_captures/KRN.md
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # KRN Heat Exchanger and Refrigeration Ltd (KRN)
@@ -62,7 +53,9 @@ cites_principles:
 
 ## One-line thesis
 
-KRN is a fast-growing, promoter-owned (71%) maker of fin-and-tube heat-exchanger coils — condensers and evaporators that sit inside air-conditioners, refrigeration, and increasingly data-centre coolin
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Supplying essential cooling components to growing HVAC&R and data-centre markets [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Persistent negative cash flow and low incremental returns threaten long-term value [[superior-management-matters-more-in-complex-businesses]]
 
 
 ## What the business actually does (in plain terms)

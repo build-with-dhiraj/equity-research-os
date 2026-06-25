@@ -29,7 +29,6 @@ current_price: 8041.0
 margin_of_safety_pct: -54.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "Earnings DON'T recover: "the Q2 FY26 PAT -75% / OPM-to-7% collapse proves to be structural (lost a key aerospace/auto/defence customer, super-abrasives demand stalls) rather than cyclical — the bull case rests entirely on normalization."
 author: "Ankit Kanodia (Zen Nivesh / zennivesh)"
@@ -40,16 +39,8 @@ intrinsic_value_base: 4400
 required_margin_of_safety_pct: 40
 source_url: "https://zennivesh.substack.com/p/wendt-india-ltd-a-deep-dive"
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[buy-quality-businesses-at-reasonable-prices]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Wendt (India) Ltd (WENDT)
@@ -63,7 +54,9 @@ cites_principles:
 
 ## One-line thesis
 
-Wendt is a genuine niche near-monopoly — India's dominant super-abrasives and precision-grinding house, net-cash, zero-debt, now wholly owned by the Murugappa/CUMI group after a 13-year JV dispute was
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Repeat consumable sales with high switching costs create a durable niche franchise [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Current price is far above intrinsic value, so margin of safety is missing [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)

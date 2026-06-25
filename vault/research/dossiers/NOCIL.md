@@ -3,13 +3,11 @@ note_type: dossier
 ticker: NOCIL
 company: "NOCIL Ltd"
 sector: "Specialty / commodity chemicals — rubber chemicals (accelerators & antidegradants for the tyre & rubber industry); India's largest producer"
-exchange: NSE/BSE
-status: graded
-pitched_by: antifragilethinking
 model: general
-captured: 2026-06-15
 graded: 2026-06-16
+verdict: WATCH
 conviction_level: 2
+status: graded
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
@@ -19,53 +17,33 @@ filter_6_opportunity_cost: fail
 iv_low: 118
 iv_base: 140
 iv_high: 175
+buy_below: 84
+sell_target: 175
 current_price: 163.53
 margin_of_safety_pct: -16.8
 required_mos_pct: 40
-buy_below: 84
-sell_target: 175
-verdict: WATCH
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[evaluate-businesses-by-return-on-tangible-assets]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[owner-earnings-focus]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[seek-margin-of-safety-in-price-vs-cashflow]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[focus-on-quality-over-cheapness]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[opportunity-cost-as-investment-filter]]"
-  - "[[opportunity-cost-central]]"
-  - "[[wait-for-opportunity]]"
-  - "[[overdiversification-dilutes-returns]]"
-  - "[[actively-seek-disconfirming-evidence]]"
-  - "[[seek-disconfirming-evidence]]"
-  - "[[beware-inconsistency-avoidance]]"
-  - "[[beware-pavlovian-association-bias]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[moats-are-hard-to-maintain]]"
+captured: 2026-06-15
+exchange: NSE/BSE
+pitched_by: antifragilethinking
+tags: 
+verdict_long: "WATCH — a genuine net-cash, #1-franchise cyclical at a trough, but on current 4% ROCE / 49x trough earnings there is no margin of safety and the IRR-vs-Nifty hurdle is not met; the whole bull case is an unproven normalized-earnings recovery bet."
 kill_criteria:
   - "Chinese dumping proves STRUCTURAL, not cyclical — anti-dumping duties lapse or fail, Chinese accelerator/antidegradant capacity stays in structural oversupply, and NOCIL's realisation/tonne does not recover. Then 4% ROCE re-bases as the new normal and 'capacity ready' becomes 'capacity stranded.'"
   - "Two-plus more years of sub-cost-of-capital ROCE (FY27-FY28 ROCE stays below ~10-12%) with no specialty-mix inflection — i.e. the normalized-earnings recovery the entire thesis rests on simply does not arrive, confirming the franchise has been permanently de-rated rather than cyclically depressed."
   - "Specialty capex consumes the net-cash cushion without earning a clearly above-cost-of-capital return — the optionality leg destroys value instead of de-commoditising the mix."
-verdict_long: "WATCH — a genuine net-cash, #1-franchise cyclical at a trough, but on current 4% ROCE / 49x trough earnings there is no margin of safety and the IRR-vs-Nifty hurdle is not met; the whole bull case is an unproven normalized-earnings recovery bet."
-tags:
-  - dossier
-  - chemicals
-  - rubber-chemicals
-  - commodity-cyclical
-  - net-cash
-  - cyclical-trough
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # NOCIL Ltd (NOCIL)
 
 ## One-line thesis
-India's largest rubber-chemicals maker, sitting on a **genuinely net-cash balance sheet** (debt ₹8 cr vs cash ₹342 cr) at a deep **cyclical earnings trough** caused by Chinese dumping — pitched by [[antifragilethinking]] under the frame **"x is not f(x)"** (the depressed price/earnings are not the through-cycle earning power) and **"capacity ready"** (built-out, under-utilised capacity = operating-leverage optionality on a recovery with no fresh capex). The franchise is real and the balance sheet lets it survive, but ROCE has collapsed 12%→4%, the stock trades at **49x trough earnings with no statistical margin of safety**, and the entire bull case is an *unproven normalized-earnings recovery bet*. A clean cyclical trough — but not yet a wonderful business at a fair price, and not yet cheap. **WATCH.**
+
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** India's largest rubber-chemicals producer with customer approval stickiness [[seek-enduring-moats]]
+**Worst:** Chinese dumping may permanently erode margins and returns [[moats-are-hard-to-maintain]]
+
 
 ## What the business actually does (in plain terms)
 NOCIL makes **rubber chemicals** — principally **accelerators** (speed up vulcanisation) and **antidegradants** (protect rubber from oxygen/ozone/heat ageing) — the additives that go into tyres and other rubber goods. It is **India's largest** rubber-chemicals producer and a meaningful exporter. The economics are a hybrid: there is real process know-how, regulatory/approval stickiness with tyre majors, and domestic scale (the "specialty-ish" leg), but the core products are **partly commoditised** and the realisation is set substantially by global supply — currently flooded by **low-priced Chinese imports (dumping)**. So the demand driver is the tyre/auto cycle, and the *margin* driver is the global rubber-chemical price, which NOCIL does not fully control in a down-cycle. Management's stated plan is **specialty capex** to move up the value chain and reduce the commodity exposure.

@@ -27,19 +27,10 @@ current_price: 392.0
 margin_of_safety_pct: -52.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Bhagyanagar India Limited (BHAGYANGR)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Bhagyanagar India is a 40-year-old commodity copper converter pivoting, credibly but incompletely, toward silver-plated busbars for AI data-center power; the pivot optionality is real but the current
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** OEM certification cycles for silver-plated busbars create real switching costs [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Thin margins and commodity exposure make profits highly vulnerable to shocks [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

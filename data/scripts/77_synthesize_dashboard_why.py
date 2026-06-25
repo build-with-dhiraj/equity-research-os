@@ -54,6 +54,7 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent.parent
 OUT_DIR = REPO_ROOT / "extracted" / "portfolio" / "why_synthesis"
+LEDGER = REPO_ROOT / "data" / "state" / "upgrade_progress.json"
 
 sys.path.insert(0, str(SCRIPT_DIR))
 
@@ -84,22 +85,41 @@ def _load(modname: str, filename: str):
 # ---------------------------------------------------------------------------
 
 # Headings that carry the BEST (moat / quality / why-own) story.
+# NOTE: matched by _section as a case-insensitive PREFIX, tolerating an optional
+# leading section number (e.g. "## 2. Moat (quality gate)"). So "Moat" also
+# matches "## 2. Moat …", and "What the business actually does" matches
+# "## What the business actually does (in plain terms)". The watchlist dossiers
+# use two extra templates (numbered v2 stages + the "6-filter walk-through" prose)
+# that the original held-only set did not, so those headings are added here.
 _BEST_HEADINGS = (
     "Conviction", "Moat", "What makes it special", "Quality",
     "Why own it", "Competitive advantage", "What the business actually does",
-    "The business", "Owner earnings",
+    "The business", "Business", "Owner earnings", "Owner-earnings",
+    # watchlist-template substrate (numbered v2 stage + prose templates)
+    "The 6-filter walk-through", "Bull case",
+    "Management & ownership", "Management & honesty", "Management",
+    "Capital allocation", "Capital Allocation",
 )
 # Headings that carry the WORST (risk / overpricing / kill) story.
 _WORST_HEADINGS = (
     "Margin of safety", "Inversion", "What would make me NOT own it",
     "Risks", "What could go wrong", "Bear case", "Kill criteria",
     "Why not", "Valuation",
+    # watchlist-template substrate: the price/IV story and the red-flag/forensic story
+    "Intrinsic value", "Price vs value",
+    "Red flags", "Comment-thread red flags", "Comment-thread / disconfirming red flags",
+    "Governance / Forensic Screen", "Forensic verdict", "Honesty flags",
+    "Sell logic", "Sell /",
 )
 
 
 def _section(body: str, heading: str) -> str:
-    """Return the prose under a `## <heading>` section (until the next ## / EOF)."""
-    pat = rf"##\s+{re.escape(heading)}[^\n]*\n+([\s\S]*?)(?=\n##\s|\Z)"
+    """Return the prose under a `## <heading>` section (until the next ## / EOF).
+
+    Matches the heading as a case-insensitive PREFIX and tolerates an optional
+    leading section number ("## 2. Moat …", "## 6. Margin of safety & buy-below …")
+    so the numbered v2 dossier template is recognised the same as the prose one."""
+    pat = rf"##\s+(?:\d+[.)]?\s*)?{re.escape(heading)}[^\n]*\n+([\s\S]*?)(?=\n##\s|\Z)"
     m = re.search(pat, body, re.IGNORECASE)
     return m.group(1).strip() if m else ""
 
@@ -589,14 +609,33 @@ def synthesize_one(ticker: str, *, consult_brain, chat, apply: bool,
         "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
 
-    if apply:
-        new_text = patch_thesis_and_cites(fp, text, block, all_slugs)
-        fp.write_text(new_text, encoding="utf-8")
-        record["written"] = str(fp)
-    else:
-        # dry-run: still compute the would-be patch so HEAD_LIMIT is exercised
-        patch_thesis_and_cites(fp, text, block, all_slugs)
+    # HEAD_LIMIT handling: a handful of dossiers carry a large `[!warning] Dossier
+    # snapshot` callout between the frontmatter and `## One-line thesis`, so the head
+    # region (frontmatter → end-of-thesis) is already near the limit and inserting the
+    # block tips it over. The synthesis itself is valid (best/worst grounded) — only the
+    # in-dossier block write is capped by the L1 head-window invariant. We MUST NOT
+    # weaken that invariant, so we DON'T write the block; but we STILL emit the JSON so
+    # the col-N deliverable publishes from the valid synthesis (79 reads rendered_col_n,
+    # not the dossier block). The legacy prose thesis stays in the dossier.
+    record["head_overflow"] = False
+    try:
+        if apply:
+            new_text = patch_thesis_and_cites(fp, text, block, all_slugs)
+            fp.write_text(new_text, encoding="utf-8")
+            record["written"] = str(fp)
+        else:
+            # dry-run: still compute the would-be patch so HEAD_LIMIT is exercised
+            patch_thesis_and_cites(fp, text, block, all_slugs)
+            record["written"] = None
+    except ValueError as exc:
+        if "HEAD_LIMIT" not in str(exc):
+            raise  # a real structural error (e.g. no frontmatter) — do not swallow
+        record["head_overflow"] = True
+        record["head_overflow_detail"] = str(exc)
         record["written"] = None
+        print(f"  [head-overflow] {ticker}: dossier block NOT written "
+              f"({exc}); col-N JSON still emitted from valid synthesis.",
+              file=sys.stderr)
 
     target_dir = out_dir if out_dir is not None else OUT_DIR
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -910,6 +949,48 @@ def _test() -> int:
 
 
 # ---------------------------------------------------------------------------
+# Resumability — skip-if-cached + ledger cursor (built for the 5-hour reset)
+# ---------------------------------------------------------------------------
+
+def _has_current_artifact(ticker: str, out_dir: Path) -> bool:
+    """True if a parseable why_synthesis/<T>.json already exists for this ticker.
+
+    Per-ticker cache: a re-run skips any ticker that already has its artifact (the
+    `--skip-done` default), so an interruption (the 5-hour usage-limit reset WILL
+    happen) loses at most the single in-flight ticker's LLM call, never the batch.
+    `--force` overrides this. A file that exists but is corrupt is NOT counted as
+    done (we re-synthesize it)."""
+    fp = out_dir / f"{ticker}.json"
+    if not fp.exists():
+        return False
+    try:
+        json.loads(fp.read_text(encoding="utf-8"))
+        return True
+    except (json.JSONDecodeError, OSError):
+        return False
+
+
+def _update_ledger_cursor(ticker: str, *, phase_id: int = 1) -> None:
+    """Best-effort: record the last completed ticker in the durable progress ledger
+    (data/state/upgrade_progress.json phases[phase_id].cursor). Survives a same-machine
+    usage-limit reset so resume continues from the next pending name. Never raises —
+    a ledger write failure must not abort synthesis."""
+    try:
+        if not LEDGER.exists():
+            return
+        data = json.loads(LEDGER.read_text(encoding="utf-8"))
+        for ph in data.get("phases", []):
+            if ph.get("id") == phase_id:
+                ph["cursor"] = ticker
+                break
+        data["updated"] = datetime.now(timezone.utc).date().isoformat()
+        LEDGER.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+                          encoding="utf-8")
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [warn] ledger cursor update failed: {exc}", file=sys.stderr)
+
+
+# ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
 
@@ -917,10 +998,22 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description="Synthesize RAG-grounded col-N quick-reads (MAKER).")
     ap.add_argument("--ticker", help="single ticker; omit to run all dossiers")
     ap.add_argument("--tickers", help="comma-separated list of tickers")
+    ap.add_argument("--universe", choices=["all", "sweep"], default="all",
+                    help="'all' = every dossier (default); 'sweep' = the ~241 Action "
+                         "Dashboard set via held_universe.sweep_tickers() ∩ dossiers")
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--dry-run", action="store_true",
                    help="compute + emit JSON + print, do NOT write the dossier (DEFAULT)")
     g.add_argument("--apply", action="store_true", help="write the structured block to the dossier")
+    sk = ap.add_mutually_exclusive_group()
+    sk.add_argument("--skip-done", dest="skip_done", action="store_true", default=True,
+                    help="skip tickers that already have a current why_synthesis/<T>.json "
+                         "(DEFAULT — per-ticker cache, resumable across the 5-hr reset)")
+    sk.add_argument("--force", dest="skip_done", action="store_false",
+                    help="re-synthesize even tickers that already have an artifact")
+    ap.add_argument("--limit", type=int, default=0,
+                    help="cap the number of tickers synthesized this run (0 = no cap); "
+                         "use to run a long sweep in durable batches")
     ap.add_argument("--test", action="store_true")
     args = ap.parse_args(argv)
 
@@ -944,12 +1037,43 @@ def main(argv: list[str]) -> int:
               f"-> all names use the 3-director panel")
 
     alld = dossier_fm.load_all_dossiers()
+
+    # Resolve the target list.
     if args.ticker:
-        targets = [args.ticker]
+        targets = [args.ticker.upper()]
     elif args.tickers:
         targets = [t.strip().upper() for t in args.tickers.split(",") if t.strip()]
+    elif args.universe == "sweep":
+        import held_universe as hu
+        sweep = hu.sweep_tickers()                  # degrade-safe ~241 dashboard ∪ held
+        in_universe = sorted(t for t in sweep if t in alld)
+        missing_dossier = sorted(sweep - set(alld))
+        print(f"[universe] sweep = {len(sweep)} names; {len(in_universe)} have a dossier; "
+              f"{len(missing_dossier)} have NO dossier (cannot synthesize) → "
+              f"{missing_dossier if missing_dossier else '[]'}")
+        targets = in_universe
     else:
         targets = sorted(alld)
+
+    # Per-ticker skip-if-cached (the resumable default). --force re-does them.
+    n_total = len(targets)
+    if args.skip_done:
+        pending = [t for t in targets if not _has_current_artifact(t, OUT_DIR)]
+        n_skipped_cached = n_total - len(pending)
+        if n_skipped_cached:
+            print(f"[skip-done] {n_skipped_cached}/{n_total} target(s) already have a "
+                  f"current artifact in {OUT_DIR} → skipping (use --force to re-do)")
+        targets = pending
+    else:
+        n_skipped_cached = 0
+
+    if args.limit and args.limit > 0 and len(targets) > args.limit:
+        print(f"[limit] capping this run to {args.limit} of {len(targets)} pending "
+              f"ticker(s) (durable batch; re-run to continue)")
+        targets = targets[: args.limit]
+
+    print(f"[run] synthesizing {len(targets)} ticker(s); mode="
+          f"{'APPLY' if apply else 'DRY-RUN'}")
 
     n_ok = 0
     n_nr = 0
@@ -967,9 +1091,14 @@ def main(argv: list[str]) -> int:
             n_nr += 1
         if not rec.get("board_aligned"):
             n_board_fail += 1
+        # durable resume cursor: record the last completed ticker on APPLY runs so a
+        # mid-batch interruption resumes from the next pending name.
+        if apply:
+            _update_ledger_cursor(tk)
 
     print(f"\nsynthesized {n_ok} ticker(s); {n_nr} with a NEEDS_REVIEW clause; "
-          f"{n_board_fail} contradicting the board; mode={'DRY-RUN' if dry else 'APPLY'}")
+          f"{n_board_fail} contradicting the board; "
+          f"{n_skipped_cached} skipped-cached; mode={'DRY-RUN' if dry else 'APPLY'}")
     print(f"JSON -> {OUT_DIR}")
     return 0
 

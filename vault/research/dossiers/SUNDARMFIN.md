@@ -27,19 +27,10 @@ current_price: 4444.3
 margin_of_safety_pct: -27.1
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
   - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[understand-statistics-behind-ratings]]"
-  - "[[greater-due-diligence-required-for-financials]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # Sundaram Finance Limited (SUNDARMFIN)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sundaram Finance is one of India's most conservatively-run NBFCs — a four-decade vehicle/commercial-vehicle financier with a banker's underwriting culture, low cost of funds, and a clean group pedigre
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Decades of disciplined lending culture drive better loan performance than peers [[discipline-in-lending-creates-extraordinary-returns]] [[prioritize-corporate-culture-and-morality]]
+**Worst:** NEEDS_REVIEW
 
 
 ## What the business actually does (in plain terms)

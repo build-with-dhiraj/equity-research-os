@@ -27,19 +27,11 @@ current_price: 1228.2
 margin_of_safety_pct: -32.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[prioritize-business-and-management-quality]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[seek-disconfirming-evidence]]"
 ---
 
 # Sai Life Sciences Ltd (SAILIFE)
@@ -53,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-Sai Life is a credible best-in-class Indian small-molecule CRDMO (contract research, development & manufacturing) whose margins and PAT are inflecting hard as capacity utilisation rises — but it trade
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** High switching costs and regulatory track record help protect client relationships [[seek-enduring-moats]]
+**Worst:** Overpaying for unproven capex with negative owner earnings and uncertain demand [[actively-seek-disconfirming-evidence]] [[seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

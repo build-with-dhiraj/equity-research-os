@@ -29,7 +29,6 @@ current_price: 415.7
 margin_of_safety_pct: -38.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Biosimilar / US price erosion outruns volume: "if biosimilar gross-to-net pricing keeps compressing faster than new launches add volume, the Biologics franchise never earns its cost of capital and the Viatris/BPL acquisition debt becomes a permanent drag."
 - "FCF stays feast-or-famine: "if capex keeps eating ~all of CFO (FCF near zero in down years) while net debt (~Rs 11.5k cr) does not fall, the business is reinvesting heavily for sub-Ke returns — value destruction at the margin."
@@ -39,16 +38,8 @@ created: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 4.0
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-price]]"
 ---
 
 # Biocon Ltd (BIOCON)
@@ -62,7 +53,9 @@ cites_principles:
 
 ## One-line thesis
 
-Biocon owns genuinely world-class scientific and manufacturing capability — recombinant insulin, a deep biosimilars pipeline, and a majority stake in the credible Syngene CRDMO — yet four straight yea
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Syngene's contract research arm provides a stable asset floor in a tough industry [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Biosimilars face relentless price wars that erode returns below the cost of capital [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

@@ -28,19 +28,12 @@ current_price: 136.09
 margin_of_safety_pct: 33.2
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[retain-cash-only-if-you-can-create-more-value-than-distributing-it]]"
-  - "[[capital-allocation-matters]]"
-  - "[[reinvestment-runway-as-the-sixth-allocation-axis]]"
-  - "[[reinvestment-rate-is-a-capital-allocation-judgment]]"
-  - "[[capital-light-vs-capital-heavy-allocation-is-not-a-style-score]]"
-  - "[[allocate-capital-to-high-return-opportunities]]"
-  - "[[owner-earnings-and-capital-allocation-as-intrinsic-value-engine]]"
-  - "[[opportunity-cost-shapes-capital-allocation-r3]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # TVS Supply Chain Solutions Ltd (TVSSCS)
@@ -54,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-TVS SCS is a margin-normalisation + pipeline-monetisation turnaround: a large global 3PL that just returned to profit after an FY25 loss, with a Rs 6,300 crore order pipeline and real operating levera
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** No structural moat and returns below cost of capital signal weak long-term advantage [[seek-enduring-moats]] [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Large clients can easily switch or insource, proving the moat is fragile and contestable [[actively-seek-disconfirming-evidence]] [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

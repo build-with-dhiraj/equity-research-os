@@ -27,19 +27,10 @@ current_price: 142.74
 margin_of_safety_pct: -25.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[culture-controls-risk]]"
-  - "[[avoid-fads-and-bad-loans-in-banking]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
+  - "[[complexity-increases-risk-of-error-and-fraud]]"
 ---
 
 # Rolex Rings Ltd (ROLEXRINGS)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Rolex Rings is a disciplined, debt-free, top-5 Indian precision forger with genuine operational quality — but FY26 revenue has gone nowhere for three years, the stock has already priced in the FY27 ta
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Long-term customer relationships with global Tier-1 OEMs support stable demand [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Revenue growth depends on US tariff normalisation, risking a structural ceiling [[complexity-increases-risk-of-error-and-fraud]]
 
 
 ## What the business actually does (in plain terms)

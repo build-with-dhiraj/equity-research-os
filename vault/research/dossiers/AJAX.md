@@ -27,19 +27,10 @@ current_price: 570.0
 margin_of_safety_pct: -33.2
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
 ---
 
 # Ajax Engineering Ltd (AJAX)
@@ -52,7 +43,9 @@ cites_principles:
 
 ## One-line thesis
 
-Ajax created India's self-loading-concrete-mixer (SLCM) category in 1992 and still dominates it (~73.5% domestic share) behind an asset-light assembly model, dealer/service network and installed-base
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** NEEDS_REVIEW
+**Worst:** Rapid share loss shows the moat is contestable and not durable in a commoditized industry [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## What the business actually does (in plain terms)

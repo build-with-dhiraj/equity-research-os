@@ -27,19 +27,10 @@ current_price: 169.28
 margin_of_safety_pct: 0.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Exicom Tele-Systems Ltd (EXICOM)
@@ -53,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Exicom is a deeply loss-making, high-leverage EV-charging and critical-power platform whose entire investment case rests on a single binary outcome: whether its distressed Australian acquisition (Trit
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Critical Power segment has a 30-year track record and visible order book [[seek-enduring-moats]]
+**Worst:** Tritium turnaround is speculative and outside circle of competence [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

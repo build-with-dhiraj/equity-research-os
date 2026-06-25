@@ -27,19 +27,9 @@ current_price: 1803.1
 margin_of_safety_pct: -166.5
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[seek-enduring-moats]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[moat-pricing-power-and-inflation-protection]]"
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Pearl Global Industries Ltd (PGIL)
@@ -54,7 +44,9 @@ cites_principles:
 
 ## One-line thesis
 
-Pearl Global is a well-managed multi-country apparel supply-chain platform at the sweet spot of China+1 — but it is a structurally thin-margin contract manufacturer with no durable moat, and at ~27× e
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** NEEDS_REVIEW
+**Worst:** No durable moat and automation could erase the labour-cost advantage [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

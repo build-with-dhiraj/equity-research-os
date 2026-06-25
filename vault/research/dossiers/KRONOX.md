@@ -3,47 +3,35 @@ note_type: dossier
 ticker: KRONOX
 company: "Kronox Lab Sciences Ltd"
 sector: "Specialty / high-purity inorganic fine chemicals (phosphates, metallic & inorganic chemicals)"
-status: watch
+verdict_v2: WATCH
 conviction_level: 3
+status: watch
 filter_1_circle: pass
 filter_2_moat: pass
 filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 115.0
 iv_low: 97.0
 iv_base: 115.0
 iv_high: 142.0
-current_price: 134.57
-margin_of_safety_pct: -17.0
-expected_irr_pct: 6.0
-beats_index_hurdle: false
+intrinsic_value_estimate: 115.0
 buy_below: 86.0
 sell_target: 142.0
-verdict_v2: WATCH
-cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-earnings-focus]]"
-  - "[[demand-a-large-margin-of-safety]]"
-  - "[[insist-on-margin-of-safety-in-price]]"
-  - "[[circle-of-competence-and-margin-of-safety]]"
-  - "[[prefer-quality-businesses-at-fair-prices]]"
-  - "[[opportunity-cost-as-cost-of-capital]]"
-  - "[[opportunity-cost-in-investing]]"
-  - "[[wait-for-opportunity]]"
-  - "[[moats-are-hard-to-maintain]]"
-  - "[[accept-uncertainty-and-avoid-overconfidence]]"
-  - "[[actively-seek-disconfirming-evidence]]"
+current_price: 134.57
+margin_of_safety_pct: -17.0
+created: 2026-06-13
+beats_index_hurdle: false
+expected_irr_pct: 6.0
 kill_criteria:
   - "Topline stays flat or shrinks for another 2-3 years while the multiple is held up by margin-led EPS — confirms the growth engine is structurally stalled, not pausing, and the quality premium is unearned."
   - "Operating margin (~34%) reverts toward sector norms as input/forex costs or pricing pressure bite — would expose that recent profit growth was a non-repeatable margin event, not durable earnings power."
   - "Promoter holding (74.21%) falls materially via sustained selling, or capital allocation turns to empire-building / non-core diversification instead of returning cash a capital-light net-cash business cannot reinvest at 36% ROCE."
   - "Loss of a key customer qualification or a purity/quality failure at a marquee account — the moat IS customer-qualification + purity reliability; one structural quality lapse erodes the switching-cost barrier."
-created: 2026-06-13
+cites_principles:
+  - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Kronox Lab Sciences Ltd (KRONOX)
@@ -59,7 +47,10 @@ created: 2026-06-13
 
 ## One-line thesis
 
-Kronox is a genuinely wonderful little business — a debt-free, net-cash, ~36%-ROCE maker of ~185 high-purity inorganic fine chemicals where the moat is purity reliability and customer qualification — but it is a *wonderful business at a full price with a stalled top line*, so the binding constraint is not quality, it is that the expected forward return from ₹134.57 does not clearly beat the index. The right verdict is to admire it and wait: a fine company, a thin margin of safety, an IRR that only works ~35% lower.
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Customer-qualification moat keeps returns high with little capital needed [[seek-enduring-moats]] [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Stock trades above intrinsic value so margin of safety is inadequate [[margin-of-safety]]
+
 
 ## What the business actually does (in plain terms)
 

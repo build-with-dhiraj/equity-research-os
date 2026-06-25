@@ -30,20 +30,12 @@ current_price: 1028.65
 margin_of_safety_pct: -12.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 intrinsic_value_base: 900
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[align-incentives-for-franchise-success]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
-  - "[[prefer-businesses-with-customer-funding]]"
   - "[[focus-on-long-term-brand-value]]"
   - "[[customer-love-as-indicator-of-moat]]"
-  - "[[preserve-culture-and-low-markup-for-moat]]"
-  - "[[earn-customer-trust-every-day]]"
-  - "[[quality-vs-price-value-proposition]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
 ---
 
 # Indigo Paints Ltd (INDIGOPNTS)
@@ -57,7 +49,9 @@ cites_principles:
 
 ## One-line thesis
 
-Indigo Paints is a founder-bootstrapped, brand-differentiated #5 player in Indian decorative paints that disrupted the industry via unconventional product innovation (cement paints, floor coatings, di
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Founder-led innovation and deep dealer penetration drive brand value in underserved markets [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Birla Opus's aggressive expansion threatens Indigo's competitive advantage and dealer loyalty [[seek-moats-and-owner-minded-management]] [[customer-love-as-indicator-of-moat]]
 
 
 ## What the business actually does (in plain terms)

@@ -27,19 +27,12 @@ current_price: 319.7
 margin_of_safety_pct: 6.9
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[seek-enduring-moats]]"
-  - "[[owner-earnings-focus]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[focus-on-capital-efficiency]]"
+  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Birlasoft Ltd (BSOFT)
@@ -53,7 +46,9 @@ cites_principles:
 
 ## One-line thesis
 
-Birlasoft is a brick-by-brick IT services turnaround — real margin discipline and Tier-1 displacement wins suggest latent capability premium; but without durable AI differentiation converting into sus
+**Verdict:** WATCH (WATCH, conviction 3/5)
+**Best:** Asset-light model with high returns on capital and strong net cash position [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]] [[focus-on-capital-efficiency]]
+**Worst:** Moat is weak and AI advantage may not be durable against competition [[moats-are-hard-to-maintain]] [[moats-are-constantly-under-threat]]
 
 
 ## What the business actually does (in plain terms)

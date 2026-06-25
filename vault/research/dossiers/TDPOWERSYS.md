@@ -27,21 +27,12 @@ current_price: 1277.1
 margin_of_safety_pct: -73.1
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-18
 - "Margin compression becomes structural: "if EBIT margins fall below 10% on the growth ramp-up, the operating leverage thesis breaks and owner earnings shrink even as revenue scales."
 - "Working capital trap deepens: "if OCF remains negative or deeply below PAT for 2+ more years post the FY25 drag, accrual quality is genuinely deteriorated, not just a timing artifact."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[superior-management-matters-more-in-complex-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[capital-allocation-matters]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[related-party-loan-and-pledge-chain-analysis]]"
-  - "[[forensic-footnote-mining-for-hidden-assets-and-liabilities]]"
+  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # TD Power Systems Ltd (TDPOWERSYS)
@@ -57,7 +48,9 @@ cites_principles:
 
 ## One-line thesis
 
-TD Power Systems is a niche, engineer-to-order generator and motor manufacturer with genuine technical differentiation (6,000+ global installations, Siemens technology partnership, 104-country export
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Engineered-to-order reputation creates recurring high-margin aftermarket revenue [[competitive-advantages-increase-value-over-time]]
+**Worst:** Order book collapse or margin compression would break the growth story investors are pricing [[actively-seek-disconfirming-evidence]]
 
 
 ## What the business actually does (in plain terms)

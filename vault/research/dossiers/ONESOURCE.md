@@ -27,21 +27,12 @@ current_price: 1628.8
 margin_of_safety_pct: -37.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Customer concentration: "loss or in-sourcing by any one of the few large GLP-1 programs that drive revenue."
 - "Returns on capital never inflect: "ROCE stays sub-cost-of-capital past FY28 despite the capacity coming online — proof the capability is not a moat that protects returns."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-enduring-moats]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
-  - "[[advantages-of-scale-and-moats]]"
-  - "[[focus-on-capital-efficiency]]"
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # OneSource Specialty Pharma Ltd (ONESOURCE)
@@ -56,7 +47,9 @@ cites_principles:
 
 ## One-line thesis
 
-OneSource is a demerged Strides/Stelis-lineage CDMO positioned at the centre of the GLP-1 manufacturing wave — one of few players globally able to do biologics drug-substance + drug-product on one sit
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Biologics and device-fill capability attracts pharma outsourcing as BIOSECURE raises switching costs [[seek-enduring-moats]]
+**Worst:** Oral GLP-1 drugs could disrupt the injectable/device moat and erode returns [[moats-are-hard-to-maintain]]
 
 
 ## Author's voice (antifragilethinking — the framework the pitch sits inside)

@@ -27,23 +27,15 @@ current_price: 4041.9
 margin_of_safety_pct: -57.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-13
 - "NSE IPO (DRHP ~Jun 2026, listing eyed pre-Dec 2026) de-rates the whole exchange complex: "a larger, more dominant listed comparable compresses BSE's scarcity premium and re-anchors exchange multiples — the multiple-reversion risk that already dominates the IRR math."
 - "SEBI F&O suppression escalates from redistributive to destructive: "the next regulatory turn (further weekly-expiry cuts, larger lot-size hikes, a derivatives turnover tax, or curbs that hit PREMIUM turnover not just notional) finally shrinks BSE's fee base rather than reshuffling share toward it. The fastest-growing revenue line is policy-hostage — watch premium-turnover share AND absolute premium turnover, not headline contract counts."
 beats_index_hurdle: false
 expected_irr_pct: 4.0
 cites_principles:
-  - "[[align-incentives-for-franchise-success]]"
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[owner-oriented-analysis]]"
-  - "[[prioritize-quality-and-moats]]"
-  - "[[adapt-business-models-to-market-changes]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # BSE Ltd (BSE)
@@ -59,7 +51,9 @@ cites_principles:
 
 ## One-line thesis
 
-BSE is a genuinely high-quality, asset-light, near-debt-free toll-booth on Indian capital markets (ROE ~37%, ROCE ~45%, ~22% payout) — but it is the #2 player in a network-effect business where scale
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Capital-light, fee-based platform with high margins and annuity-like MF distribution line [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Moat and earnings depend on unpredictable, policy-exposed F&O volumes vulnerable to reversal [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)

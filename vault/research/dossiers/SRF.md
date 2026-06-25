@@ -27,26 +27,20 @@ current_price: 2702.0
 margin_of_safety_pct: -13.2
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Capital indiscipline: "redeploying record cycle-top cash into low-return commodity capacity (packaging films / BOPP) rather than specialty — the BOPP Indore deferral was the right call; reversing it would be a red flag."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[industry-context-matters]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
   - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # SRF Ltd — Dossier (v2 machinery)
 ## One-line thesis
 
-SRF Ltd — v2 head-window grade: AVOID, conviction 3/5, MoS -13.2%.
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Specialty chemicals segment has a real moat with hard-to-replicate process IP and high margins [[underappreciated-moats-in-commodity-businesses]] [[moats-matter-in-commodity-industries]]
+**Worst:** Two-thirds of the business is exposed to commodity cycles and overcapacity risk [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
 
 
 ## One-line

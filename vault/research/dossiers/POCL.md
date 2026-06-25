@@ -27,19 +27,10 @@ current_price: 1352.4
 margin_of_safety_pct: -44.0
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-11
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
   - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Pondy Oxides & Chemicals Ltd (POCL)
@@ -54,7 +45,9 @@ cites_principles:
 
 ## One-line thesis
 
-POCL is India's largest secondary-lead manufacturer riding a real regulatory tailwind (EPR formalisation) and strong capacity build-out, but it is a spread-driven commodity processor with no pricing p
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Largest scale in scrap procurement gives a cost advantage in India's secondary lead market [[low-cost-producer-as-strong-moat]]
+**Worst:** Thin margins and volatile spreads make profits highly unpredictable and risky [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)
