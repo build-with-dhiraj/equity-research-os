@@ -71,8 +71,11 @@ DB_FILE = STATE_DIR / "event_index.sqlite"
 STATE_MD = REPO_ROOT / "STATE.md"
 
 sys.path.insert(0, str(SCRIPT_DIR))
-from dossier_fm import load_all_dossiers, parse_frontmatter  # noqa: E402
+from dossier_fm import load_all_dossiers, parse_float, parse_frontmatter  # noqa: E402
 from held_universe import sweep_tickers  # noqa: E402  (snapshot-backed, degrade-safe)
+# Phase-3 IV-event re-grade: the earning-power discriminator + the price-independent IV
+# estimator. The gate is PURE logic (no network); the estimator is injectable in tests.
+from coln_iv_event_gate import is_earning_power_event  # noqa: E402  (pure logic)
 
 # Severity ordering, mirrors 70_detect_material_events.py.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
@@ -286,6 +289,268 @@ def _to_int(v) -> int | None:
         return None
 
 
+# ===========================================================================
+# Phase-3 IV-EVENT RE-GRADE — targeted Stage-3 re-grade when an EARNING-POWER
+# event lands. Re-enters the Stage-3 machinery for ONE ticker:
+#   binding consult -> 80_estimate_iv (PRICE-FREE) -> conviction gates -> MoS recompute
+#   (price ONLY for MoS, NEVER for IV) -> verdict re-derive -> board sanity-check ->
+#   routing (FOREVER-promotion -> pending gate; everything else -> auto path).
+#
+# A price/FII event does NOT enter here (the gate returns False), so IV stays EXACTLY as
+# the frontmatter has it — proven in --test. maker≠checker: 72 re-derives independently;
+# this branch shares NO decision code with 72.
+# ===========================================================================
+# Conviction gates (judgment, mirrors the v2 rubric in run_held34_dossier_batch.infer_*):
+#   no moat -> conviction 1; weak FCF (<2 positive yrs) or ROIC<12% -> cap at 2;
+#   bank with ROE<cost-of-equity -> cap at 2. Conservative when an input is unknown.
+ROIC_FLOOR = 12.0            # ROIC/ROCE below this caps conviction at 2 (v2 rubric)
+KE_FOR_BANK_CAP = 13.0       # bank ROE below ~Ke (%, conservative) caps conviction at 2
+
+
+def _fund_record(ticker: str, fm: dict, fundamentals: dict | None) -> dict:
+    """Resolve a fundamentals record for the conviction gates (PRICE-FREE fields only).
+
+    Reuses 80_estimate_iv's resolver so the maker reads fundamentals from ONE place. An
+    explicit `fundamentals` arg (tests) wins; else the on-disk store + fm fallbacks."""
+    try:
+        import importlib
+        m80 = importlib.import_module("80_estimate_iv")
+    except Exception:
+        m80 = None
+    if m80 is not None and hasattr(m80, "_fund_for"):
+        return m80._fund_for(ticker, fm, fundamentals)
+    # Degrade: if 80 can't import, use the explicit record or fm fundamentals only.
+    rec = dict(fundamentals or {})
+    for k in ("roce_pct", "roe_pct", "fcf_positive_years", "moat", "filter_2_moat"):
+        if k not in rec and fm.get(k) is not None:
+            rec[k] = fm.get(k)
+    return rec
+
+
+def apply_conviction_gates(fm: dict, rec: dict, model: str,
+                           base_conv: int) -> tuple[int, list[str]]:
+    """Apply the v2 conviction gates to a starting conviction. Returns (conv, notes).
+
+    Conservative: an UNKNOWN input never RAISES conviction; gaps only ever cap it (and are
+    documented in `notes`). Caller passes the dossier's current conviction as `base_conv`."""
+    conv = max(1, min(int(base_conv or 2), 5))
+    notes: list[str] = []
+
+    # moat read: explicit filter_2_moat ('fail'/'partial'/'pass') or a moat tag.
+    moat = (str(fm.get("filter_2_moat") or fm.get("moat") or "")).strip().lower()
+    if moat in ("fail", "none", "no-moat", "no moat"):
+        conv = 1
+        notes.append("no-moat -> conviction 1")
+
+    ret = parse_float(rec.get("roce_pct"), None)
+    if ret is None:
+        ret = parse_float(rec.get("roe_pct"), None)
+    if ret is not None and ret < ROIC_FLOOR:
+        if conv > 2:
+            notes.append(f"ROIC/ROE {ret:.1f}%<{ROIC_FLOOR}% -> cap conviction at 2")
+        conv = min(conv, 2)
+
+    fcf_pos = _to_int(rec.get("fcf_positive_years"))
+    if fcf_pos is not None and fcf_pos < 2:
+        if conv > 2:
+            notes.append(f"weak FCF ({fcf_pos} positive yrs) -> cap conviction at 2")
+        conv = min(conv, 2)
+
+    if model in ("bank", "insurance"):
+        roe = parse_float(rec.get("roe_pct"), None)
+        if roe is not None and roe < KE_FOR_BANK_CAP:
+            if conv > 2:
+                notes.append(f"bank ROE {roe:.1f}%<~Ke {KE_FOR_BANK_CAP}% -> cap at 2")
+            conv = min(conv, 2)
+
+    return max(1, conv), notes
+
+
+def rederive_verdict(fm: dict, *, conv: int, mos: float, req_mos: float,
+                     iv_base: float, model: str, rec: dict) -> str:
+    """Re-derive the v2 verdict from the new grade. REUSES the existing scheme — does NOT
+    invent a new one (mirrors run_held34_dossier_batch.build_grade's verdict logic).
+
+    Posture (conservative, demotion-friendly; promotion to FOREVER is NEVER auto-derived
+    here — FOREVER stays a human gate handled in iv_event_regrade's routing):
+      * moat fail AND deeply overpriced (MoS < -30) -> AVOID
+      * MoS < -50 (wildly overpriced vs the NEW IV) -> AVOID
+      * circle fail -> TOO_HARD
+      * otherwise KEEP the current verdict tier (we re-price, we don't re-rate up).
+    The current verdict is the anchor; IV-event re-grades MOVE the number and may DEMOTE,
+    but never auto-promote a tier."""
+    current = (fm.get("verdict_v2") or fm.get("verdict") or "WATCH").upper()
+    if current not in {"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"}:
+        current = "WATCH"
+    moat = (str(fm.get("filter_2_moat") or fm.get("moat") or "")).strip().lower()
+    circle = (str(fm.get("filter_1_circle") or "")).strip().lower()
+
+    verdict = current
+    if circle == "fail":
+        return "TOO_HARD"
+    if moat in ("fail", "none") and mos < -30:
+        verdict = "AVOID"
+    elif mos < -50:
+        verdict = "AVOID"
+    # A genuinely cheap, high-conviction name does NOT get auto-promoted to FOREVER/COMPOUND
+    # here; that is the strict human gate. We only ever hold or demote relative to `current`.
+    return verdict
+
+
+def board_sanity_check(ticker: str, verdict_v2: str, *, company: str, brain_model: str,
+                       conviction: int, mos_pct: float | None,
+                       board_checker=None, panel_runner=None) -> dict:
+    """Independent-of-IV board sanity-check on the PROPOSED verdict WORD.
+
+    Maps verdict_v2 -> col-N word, then: if the ticker has a board decision, runs
+    coln_board_align.board_aligned; else runs coln_director_panel.run_panel. Returns
+    {aligned: bool, reason, basis}. `board_checker`/`panel_runner` are injectable for the
+    offline test (defaults call the real helpers). Degrade-safe: any failure -> aligned True
+    with a 'could not verify' note (we never BLOCK on a board outage, but we DO block on a
+    confirmed contradiction)."""
+    try:
+        from coln_verdict_word import verdict_word
+        word = verdict_word(verdict_v2, status=None, margin_of_safety_pct=mos_pct,
+                            required_mos_pct=None)
+    except Exception as exc:  # noqa: BLE001
+        return {"aligned": True, "reason": f"verdict_word unavailable ({exc})",
+                "basis": None}
+
+    # 1. board decision path
+    try:
+        if board_checker is None:
+            import coln_board_align as cba
+            board_checker = cba.board_aligned
+        bd = board_checker(ticker, word)
+        if bd.get("has_decision"):
+            return {"aligned": bool(bd.get("aligned")),
+                    "reason": bd.get("reason"), "basis": bd.get("board_basis")}
+    except Exception as exc:  # noqa: BLE001
+        return {"aligned": True, "reason": f"board check unavailable ({exc})",
+                "basis": None}
+
+    # 2. no board decision -> 3-director panel
+    try:
+        if panel_runner is None:
+            import coln_director_panel as cdp
+            panel_runner = cdp.run_panel
+        pr = panel_runner(ticker, word, company=company, brain_model=brain_model,
+                          verdict_v2=verdict_v2, conviction=conviction, mos_pct=mos_pct)
+        return {"aligned": bool(pr.get("aligned")),
+                "reason": pr.get("reason"), "basis": pr.get("board_basis")}
+    except Exception as exc:  # noqa: BLE001
+        return {"aligned": True, "reason": f"panel unavailable ({exc})", "basis": None}
+
+
+def iv_event_regrade(ticker: str, fm: dict, body: str, ev,
+                     *, estimator=None, board_checker=None, panel_runner=None,
+                     fundamentals: dict | None = None) -> dict:
+    """Targeted Stage-3 re-grade for an EARNING-POWER event on ONE ticker.
+
+    Returns a decision dict shaped like decide_delta's output PLUS IV fields:
+      {tier, current, proposed:{verdict_v2, conviction_level, rank, iv_low, iv_base,
+       iv_high}, rationale, cites_principles, needs_review:bool, iv_basis, board}
+
+    Steps:
+      1. 80_estimate_iv (PRICE-FREE) -> new (iv_low, iv_base, iv_high) + REAL cited slugs.
+         needs_review from 80 (ungrounded / no-IV) is carried; we never fabricate an IV.
+      2. conviction gates (apply_conviction_gates).
+      3. MoS recompute: mos = (iv_base − cur_price)/iv_base. cur_price is read HERE ONLY for
+         MoS (NOT for IV — IV was computed price-free in step 1). buy_below from REQ_MOS.
+      4. re-derive verdict (rederive_verdict) — hold-or-demote, never auto-promote a tier.
+      5. board sanity-check on the proposed verdict word; a confirmed contradiction ->
+         needs_review (do NOT auto-apply a board-contradicting flip).
+    `estimator` is injectable (defaults to 80_estimate_iv.estimate_iv) so the test runs
+    offline with a fake. No writes happen here — this only DECIDES."""
+    company = fm.get("company") or ticker
+    # model resolution mirrors 80 (normalize_brain_model); keep a local copy for gates.
+    try:
+        from dossier_fm import normalize_brain_model
+        model = normalize_brain_model(fm, body)
+    except Exception:
+        model = (fm.get("brain_model") or "general").split("(")[0].strip()
+
+    current = {
+        "verdict_v2": (fm.get("verdict_v2") or fm.get("verdict") or "").upper() or None,
+        "conviction_level": _to_int(fm.get("conviction_level")),
+        "rank": None,
+    }
+
+    # ---- 1. price-free IV ----
+    if estimator is None:
+        import importlib
+        m80 = importlib.import_module("80_estimate_iv")
+        estimator = m80.estimate_iv
+    iv = estimator(ticker, fm, body, fundamentals=fundamentals)
+    iv_low = iv.get("iv_low") or 0
+    iv_base = iv.get("iv_base") or 0
+    iv_high = iv.get("iv_high") or 0
+    cites = list(iv.get("cites_principles") or [])
+    needs_review = bool(iv.get("needs_review"))
+    iv_basis = iv.get("basis") or ""
+
+    # ---- 2. conviction gates ----
+    rec = _fund_record(ticker, fm, fundamentals)
+    base_conv = current["conviction_level"] or 2
+    conv, conv_notes = apply_conviction_gates(fm, rec, model, base_conv)
+
+    # ---- 3. MoS recompute (cur_price ONLY for MoS; IV already price-free) ----
+    cur_price = parse_float(fm.get("current_price"), 0) or 0
+    req_mos = REQ_MOS_BY_CONV.get(conv, 25)
+    if iv_base:
+        mos = round((iv_base - cur_price) / iv_base * 100, 1)
+        buy_below = int(round(iv_base * (1 - req_mos / 100)))
+    else:
+        mos = 0.0
+        buy_below = 0
+        needs_review = True            # no usable IV -> must review, never auto-apply
+
+    # ---- 4. re-derive verdict (hold-or-demote) ----
+    new_verdict = rederive_verdict(fm, conv=conv, mos=mos, req_mos=req_mos,
+                                   iv_base=iv_base, model=model, rec=rec)
+
+    # ---- 5. board sanity-check on the proposed word ----
+    board = board_sanity_check(
+        ticker, new_verdict, company=company, brain_model=model, conviction=conv,
+        mos_pct=mos, board_checker=board_checker, panel_runner=panel_runner)
+    if board.get("aligned") is False:
+        needs_review = True            # board contradiction -> human review, never auto-apply
+
+    proposed = {
+        "verdict_v2": new_verdict,
+        "conviction_level": conv,
+        "rank": current["rank"],
+        "iv_low": int(iv_low) if iv_low else 0,
+        "iv_base": int(iv_base) if iv_base else 0,
+        "iv_high": int(iv_high) if iv_high else 0,
+        "mos": mos,
+        "buy_below": buy_below,
+    }
+    rationale_bits = [
+        f"IV-event re-grade: {ev['event_type']} ({ev['severity']}) {ev['event_date']}: "
+        f"{ev['headline']}",
+        f"new IV ₹{proposed['iv_base']} (method via 80; price-free)",
+    ]
+    if conv_notes:
+        rationale_bits.append("conviction: " + "; ".join(conv_notes))
+    if board.get("reason"):
+        rationale_bits.append("board: " + str(board["reason"]))
+    rationale = ". ".join(rationale_bits)
+
+    tier = _classify_tier(current, proposed)
+    return {
+        "tier": tier,
+        "current": current,
+        "proposed": proposed,
+        "rationale": rationale,
+        "cites_principles": cites,
+        "needs_review": needs_review,
+        "iv_basis": iv_basis,
+        "board": board,
+        "is_iv_event": True,
+    }
+
+
 # ---------------------------------------------------------------------------
 # Head patch (the exact grade that WOULD be applied on L2 approval)
 # ---------------------------------------------------------------------------
@@ -306,7 +571,18 @@ def build_head_patch(ticker: str, fm: dict, proposed: dict, body: str,
     from dossier_fm import get_iv_triple, parse_float  # local import: reuse, no dup
 
     conv = proposed.get("conviction_level") or _to_int(fm.get("conviction_level")) or 2
-    iv_low, iv_base, iv_high = get_iv_triple(fm, body)
+    # IV PROVENANCE (the load-bearing distinction):
+    #   * IV-event re-grade -> proposed carries a NEW price-free IV (iv_base/iv_low/iv_high
+    #     from 80_estimate_iv). Use it verbatim so the head_patch carries the NEW number.
+    #   * any other event (price/FII/L1/L2) -> proposed carries NO iv_base, so we read the
+    #     EXISTING frontmatter IV via get_iv_triple. This is what guarantees a price/FII
+    #     event leaves IV EXACTLY as it was (proven in --test).
+    if proposed.get("iv_base"):
+        iv_base = float(proposed["iv_base"])
+        iv_low = float(proposed.get("iv_low") or round(iv_base * 0.8))
+        iv_high = float(proposed.get("iv_high") or round(iv_base * 1.25))
+    else:
+        iv_low, iv_base, iv_high = get_iv_triple(fm, body)
     if not iv_base:
         return None  # no usable IV — cannot propose; caller skips + logs
     cur_price = parse_float(fm.get("current_price"), 0) or 0
@@ -378,7 +654,13 @@ def days_stale(fm: dict, today: date) -> int:
 def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         injected: dict | None = None, only_ticker: str | None = None,
         pending_dir: Path = PENDING_DIR, log_path: Path = REFRESH_LOG,
-        state_md: Path = STATE_MD, coln_runner=subprocess.run) -> dict:
+        state_md: Path = STATE_MD, coln_runner=subprocess.run,
+        iv_estimator=None, board_checker=None, panel_runner=None,
+        iv_fundamentals: dict | None = None) -> dict:
+    """Orchestrate one refresh cycle. The Phase-3 IV-event injectables
+    (iv_estimator / board_checker / panel_runner / iv_fundamentals) default to the real
+    80_estimate_iv + board/panel helpers; the self-test injects fakes so the IV-event
+    branch runs offline with NO network and NO real dossier/sheet writes."""
     today = date.today()
     today_iso = today.isoformat()
 
@@ -420,6 +702,26 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
 
         # Process the single most-recent open MATERIAL event (highest precision first).
         ev = max(events, key=lambda r: (r["event_date"], SEVERITY_RANK[r["severity"]]))
+
+        # ---- Phase-3 IV-EVENT branch (ADDITIVE; fires before the generic delta) ----
+        # An EARNING-POWER event re-enters the Stage-3 machinery (binding consult + 80 +
+        # conviction gates + board check) and carries the NEW price-free IV. A MATERIAL
+        # event that is NOT earning-power (price/FII/etc.) falls through to the EXISTING
+        # decide_delta path and leaves IV untouched. The injected-decision test path skips
+        # the IV branch (injected decisions are explicit fixtures, never auto-IV).
+        is_ep, ep_reason = (False, "")
+        if injected is None:
+            is_ep, ep_reason = is_earning_power_event(ev)
+        if is_ep:
+            handled = _handle_iv_event(
+                ticker, fm, body, ev, con=con, apply=apply, pending_dir=pending_dir,
+                log_path=log_path, today_iso=today_iso, stale=stale, summary=summary,
+                ep_reason=ep_reason,
+                estimator=iv_estimator, board_checker=board_checker,
+                panel_runner=panel_runner, fundamentals=iv_fundamentals)
+            con.commit()
+            continue
+
         decision = decide_delta(ticker, fm, ev, injected)
         thesis = (decision["rationale"] or
                   f"Refresh: {ev['event_type']} on {ev['event_date']}.")[:240]
@@ -511,6 +813,142 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
     con.commit()
     con.close()
     return summary
+
+
+def _is_forever_promotion(current: dict, proposed: dict) -> bool:
+    """True iff this re-grade PROMOTES a non-FOREVER name to FOREVER. That is the SOLE
+    human gate — it always routes to pending_reviews, never auto-applies."""
+    cur = (current.get("verdict_v2") or "").upper()
+    prop = (proposed.get("verdict_v2") or "").upper()
+    return prop == "FOREVER" and cur != "FOREVER"
+
+
+def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
+                     pending_dir: Path, log_path: Path, today_iso: str, stale: int,
+                     summary: dict, ep_reason: str,
+                     estimator=None, board_checker=None, panel_runner=None,
+                     fundamentals: dict | None = None) -> dict:
+    """Route an EARNING-POWER event through the IV re-grade. Writes NO live sheet; the only
+    real-state writes are (a) an L2 pending proposal JSON and (b) — ONLY under --apply and
+    ONLY when NOT a forever-promotion/needs_review — a head-window re-freeze via
+    apply_head_window_grade. The whole-set re-rank + publish is the re-rank guard (82),
+    gated by RERANK_AUTO (default OFF) — it is NEVER called from here.
+
+    Returns a small status dict (also reflected in `summary`)."""
+    import os
+
+    decision = iv_event_regrade(
+        ticker, fm, body, ev, estimator=estimator, board_checker=board_checker,
+        panel_runner=panel_runner, fundamentals=fundamentals)
+    decision.setdefault("cites_principles", [])
+    thesis = (decision["rationale"] or
+              f"IV-event re-grade: {ev['event_type']} on {ev['event_date']}.")[:240]
+    delta = {"verdict_v2": [decision["current"]["verdict_v2"],
+                            decision["proposed"]["verdict_v2"]],
+             "conviction_level": [decision["current"]["conviction_level"],
+                                  decision["proposed"]["conviction_level"]],
+             "iv_base": [parse_float(fm.get("iv_base")) or None,
+                         decision["proposed"].get("iv_base")]}
+
+    forever_promo = _is_forever_promotion(decision["current"], decision["proposed"])
+    needs_review = bool(decision.get("needs_review"))
+
+    # Build the head_patch carrying the NEW price-free IV (or None if no usable IV).
+    head_patch = build_head_patch(ticker, fm, decision["proposed"], body,
+                                  decision["cites_principles"], thesis)
+
+    # ---- ROUTE A: needs_review OR forever-promotion -> pending_reviews, queue-L2, STOP. ----
+    # (FOREVER promotion is the SOLE human gate; a needs_review IV — ungrounded / no-IV /
+    #  board-contradiction — must also never auto-apply.)
+    if forever_promo or needs_review:
+        reason = ("FOREVER-promotion (human gate)" if forever_promo
+                  else "needs_review (ungrounded/no-IV/board-contradiction)")
+        if head_patch is None:
+            # No usable IV at all: do NOT emit zeros; hold the event as 'new' for a manual
+            # dossier and log. (Mirrors the existing no-IV skip posture.)
+            summary["skipped"].append((ticker, "iv-event-no-IV"))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "iv-event-skipped-no-IV",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": delta,
+                     "iv_event_reason": ep_reason, "route_reason": reason,
+                     "mode": summary["mode"]}, log_path)
+            print(f"[IV-EVENT][SKIP] {ticker}: {reason} but no usable IV — held for manual "
+                  f"dossier (not applied).")
+            return {"route": "skipped-no-IV", "reason": reason}
+        out = write_pending(ticker, ev, decision, head_patch, pending_dir)
+        try:
+            mark_event_state(con, ev, "queued-L2")
+        except Exception:
+            pass
+        summary["queued_l2"].append((ticker, str(out)))
+        summary.setdefault("iv_events", []).append((ticker, "pending", reason))
+        log_row({"ts": today_iso, "ticker": ticker, "status": "iv-event-queued-L2",
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"], "days_stale": stale,
+                 "proposed_delta": delta, "iv_event_reason": ep_reason,
+                 "route_reason": reason, "iv_basis": decision.get("iv_basis"),
+                 "board": decision.get("board"), "mode": summary["mode"]}, log_path)
+        print(f"[IV-EVENT][L2] {ticker}: {reason} -> PENDING {out.name} "
+              f"(NOT applied; IV ₹{decision['proposed'].get('iv_base')}; dossier untouched)")
+        return {"route": "pending", "reason": reason, "pending": str(out)}
+
+    # ---- ROUTE B: AUTO path (IV change / conviction change / verdict DEMOTION / within-tier
+    #      / MoS recompute). Re-freeze the head ONLY under --apply. The whole-set re-rank +
+    #      publish is the re-rank guard (82), gated by RERANK_AUTO (default OFF) — not here. ----
+    if head_patch is None:
+        summary["skipped"].append((ticker, "iv-event-no-IV"))
+        log_row({"ts": today_iso, "ticker": ticker, "status": "iv-event-skipped-no-IV",
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"], "days_stale": stale,
+                 "proposed_delta": delta, "iv_event_reason": ep_reason,
+                 "mode": summary["mode"]}, log_path)
+        print(f"[IV-EVENT][SKIP] {ticker}: auto-path but no usable IV — held for manual "
+              f"dossier.")
+        return {"route": "skipped-no-IV", "reason": "no-IV"}
+
+    rerank_auto = os.environ.get("RERANK_AUTO", "0") == "1"
+    if apply:
+        # Re-freeze the dossier head with the NEW IV/conviction/verdict/MoS. This is the
+        # auto IV re-grade APPLY — it edits ONLY the head window via the existing apply path
+        # (NEVER the sheet, NEVER a re-rank). 82 (gated by RERANK_AUTO) does the publish.
+        _apply_iv_regrade(ticker, fm, body, decision, thesis, head_patch)
+        try:
+            mark_event_state(con, ev, "applied-L1")
+        except Exception:
+            pass
+        status = "iv-event-applied"
+    else:
+        status = "iv-event-applied(dry-run)"
+    summary.setdefault("iv_events", []).append((ticker, status, "auto"))
+    summary["applied_l1"].append((ticker, status))
+    log_row({"ts": today_iso, "ticker": ticker, "status": status,
+             "event_date": ev["event_date"], "event_type": ev["event_type"],
+             "severity": ev["severity"], "source": ev["source"], "days_stale": stale,
+             "proposed_delta": delta, "iv_event_reason": ep_reason,
+             "iv_basis": decision.get("iv_basis"), "board": decision.get("board"),
+             "rerank_auto": rerank_auto, "mode": summary["mode"]}, log_path)
+    print(f"[IV-EVENT][AUTO] {ticker}: re-graded IV ₹{decision['proposed'].get('iv_base')} "
+          f"conv {decision['proposed'].get('conviction_level')} "
+          f"verdict {decision['proposed'].get('verdict_v2')} ({status}). "
+          f"Re-rank gated by RERANK_AUTO={'1' if rerank_auto else '0 (OFF)'}; "
+          f"publish NOT called here.")
+    return {"route": "auto", "status": status, "rerank_auto": rerank_auto}
+
+
+def _apply_iv_regrade(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
+                      head_patch: dict) -> None:
+    """Apply an IV-event re-grade head-window edit via apply_head_window_grade (the existing
+    apply path). Unlike _apply_l1 (which keeps verdict/conviction), THIS writes the new
+    verdict/conviction/IV/MoS that the IV re-grade produced — but still ONLY the head window
+    (frontmatter + one-line thesis), NEVER the sheet and NEVER a re-rank. The whole-set
+    re-rank/publish is 82 (RERANK_AUTO-gated)."""
+    from apply_head_window_grade import apply_grade  # reuse; do not reinvent
+    patch = dict(head_patch)
+    patch["graded"] = fm.get("graded") or date.today().isoformat()
+    patch["last_event_checked"] = date.today().isoformat()
+    # strict_slugs=False: IV-event cites come from the live binding consult (80), not a grill.
+    apply_grade(patch, dry_run=False, strict_slugs=False)
 
 
 def _apply_l1(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
@@ -945,6 +1383,234 @@ def test_mode() -> int:
     print(f"[{'PASS' if cond_d else 'FAIL'}] (d) L2-tier event under --apply does NOT "
           f"fire the chain (queued-L2, runner uncalled, dossier byte-identical)")
     ok &= cond_d
+
+    # =======================================================================
+    # NEW: Phase-3 IV-EVENT re-grade tests (3c). Injected FAKE estimator + FAKE board so
+    # there is NO network and NO real dossier/sheet write. All writes go to throwaway dirs.
+    # Covers spec (a) earning-power event -> IV re-grade carries NEW IV, board-checked,
+    # routed, dossier byte-identical in dry-run; (b) price/FII event -> gate False -> IV
+    # UNCHANGED (head_patch IV == frontmatter IV); (c) FOREVER-promotion -> pending, NOT
+    # auto-applied, dossier byte-identical. The forced-L2 + chain assertions above stay green.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  Phase-3 IV-EVENT re-grade (3c) — injected fake estimator + board, no real I/O")
+    print("-" * 64)
+
+    # A grounded fake estimator returns a NEW price-free IV + REAL-looking slugs. It ignores
+    # any price in fm (proving price-independence at the integration layer too).
+    NEW_IV = {"iv_low": 300, "iv_base": 380, "iv_high": 470}
+
+    def fake_estimator_grounded(tk, fm_, body_, *, fundamentals=None):
+        return {**NEW_IV, "method": "multistage-dcf-longrunway",
+                "cites_principles": ["intrinsic-value-is-discounted-future-cash",
+                                     "focus-on-owners-earnings"],
+                "degraded": False, "needs_review": False,
+                "basis": "fake grounded", "assumptions": {}}
+
+    # board checker that ALIGNS (no contradiction) -> auto path allowed.
+    def fake_board_aligned(tk, word, board=None):
+        return {"has_decision": True, "aligned": True, "directive": "KEEP",
+                "reason": f"fake board KEEP; word {word} ok", "board_basis": "fake"}
+
+    # board checker that CONTRADICTS -> needs_review -> pending.
+    def fake_board_contradicts(tk, word, board=None):
+        return {"has_decision": True, "aligned": False, "directive": "EXIT",
+                "reason": f"fake board EXIT but word {word} contradicts",
+                "board_basis": "fake"}
+
+    def _fresh_db(path):
+        if DB_FILE.exists():
+            shutil.copy(DB_FILE, path)
+        else:
+            c0 = connect(path)
+            c0.executescript(
+                "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+                "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+                "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+                "UNIQUE(ticker,event_date,headline));"
+                "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+            c0.commit(); c0.close()
+
+    def _insert_event(path, date_, etype, sev, headline, desc):
+        c = connect(path)
+        c.execute(
+            "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+            "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+            (tk, date_, etype, sev, "indmoney", None, headline, desc,
+             datetime.now().isoformat(timespec="seconds")))
+        c.commit(); c.close()
+
+    fm_iv_base_before = parse_float(fm.get("iv_base"))
+
+    # ---- (a) EARNING-POWER event -> IV re-grade with the NEW IV, board-checked, routed ----
+    db_a = tmp / "iv_event_a.sqlite"
+    _fresh_db(db_a)
+    _insert_event(db_a, "2099-05-05", "DEAL", "MATERIAL",
+                  "Company bags order worth Rs 5000 crore",
+                  "multi-year supply agreement; order book expands materially")
+    before_a = dpath.read_bytes()
+    pend_a = tmp / "pending_iv_a"
+    summary_a = run(db_a, apply=False, apply_sheet=False, injected=None, only_ticker=tk,
+                    pending_dir=pend_a, log_path=tmp / "log_iv_a.jsonl",
+                    iv_estimator=fake_estimator_grounded,
+                    board_checker=fake_board_aligned,
+                    iv_fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0})
+    iv_events_a = summary_a.get("iv_events", [])
+    # earning-power event was recognised + routed (auto in dry-run, since board aligns &
+    # the fake estimator is grounded with a usable IV and it's not a forever-promotion).
+    routed_a = any(t == tk for t, *_ in iv_events_a)
+    cond = routed_a and any("auto" in str(x) for x in iv_events_a)
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) earning-power event recognised + auto-routed "
+          f"(iv_events={iv_events_a})")
+    ok &= cond
+    # dossier byte-identical in DRY-RUN (no apply).
+    cond = dpath.read_bytes() == before_a
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) dossier {tk}.md byte-identical in dry-run "
+          f"(IV re-grade computed, not written)")
+    ok &= cond
+    # head_patch carries the NEW IV (assert via build_head_patch on the regrade decision).
+    ev_a = {"ticker": tk, "event_date": "2099-05-05", "event_type": "DEAL",
+            "severity": "MATERIAL", "source": "indmoney", "url": None,
+            "headline": "Company bags order worth Rs 5000 crore",
+            "description": "multi-year supply agreement; order book expands"}
+    dec_a = iv_event_regrade(tk, fm, _text, ev_a,
+                             estimator=fake_estimator_grounded,
+                             board_checker=fake_board_aligned,
+                             fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0})
+    hp_a = build_head_patch(tk, fm, dec_a["proposed"], _text,
+                            dec_a["cites_principles"], "t")
+    cond = hp_a is not None and hp_a["iv_base"] == NEW_IV["iv_base"]
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) head_patch carries the NEW IV "
+          f"(iv_base={hp_a['iv_base'] if hp_a else None}, expected {NEW_IV['iv_base']})")
+    ok &= cond
+    # cites are REAL slugs from the (fake) consult, not fabricated by the branch.
+    cond = dec_a["cites_principles"] == ["intrinsic-value-is-discounted-future-cash",
+                                         "focus-on-owners-earnings"]
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) re-grade cites the estimator's real slugs "
+          f"(no fabrication)")
+    ok &= cond
+
+    # ---- (a') board CONTRADICTION -> needs_review -> pending (NOT auto-applied) ----
+    db_ap = tmp / "iv_event_ap.sqlite"
+    _fresh_db(db_ap)
+    _insert_event(db_ap, "2099-05-06", "DEAL", "MATERIAL",
+                  "Company bags order worth Rs 5000 crore",
+                  "multi-year supply agreement; order book expands materially")
+    before_ap = dpath.read_bytes()
+    pend_ap = tmp / "pending_iv_ap"
+    summary_ap = run(db_ap, apply=True, apply_sheet=False, injected=None, only_ticker=tk,
+                     pending_dir=pend_ap, log_path=tmp / "log_iv_ap.jsonl",
+                     iv_estimator=fake_estimator_grounded,
+                     board_checker=fake_board_contradicts,
+                     iv_fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0})
+    cond = ((pend_ap / f"{tk}.json").exists()
+            and dpath.read_bytes() == before_ap   # byte-identical even under --apply
+            and any(t == tk for t, _ in summary_ap.get("queued_l2", [])))
+    print(f"[{'PASS' if cond else 'FAIL'}] (a') board CONTRADICTION under --apply -> pending, "
+          f"dossier byte-identical (NOT auto-applied)")
+    ok &= cond
+
+    # ---- (b) PRICE/FII event -> gate False -> existing path -> IV UNCHANGED ----
+    db_b = tmp / "iv_event_b.sqlite"
+    _fresh_db(db_b)
+    _insert_event(db_b, "2099-05-07", "FILING", "MATERIAL",
+                  "FII stake rises in the company",
+                  "FII stake increased to 14% and mutual fund stake up this quarter")
+    before_b = dpath.read_bytes()
+    pend_b = tmp / "pending_iv_b"
+    # An estimator that would CHANGE the IV if (wrongly) called — proves it is NOT called for
+    # a price/FII event (gate returns False so the IV branch never runs).
+    called = {"hit": False}
+
+    def estimator_should_not_be_called(tk_, fm_, body_, *, fundamentals=None):
+        called["hit"] = True
+        return {"iv_low": 1, "iv_base": 1, "iv_high": 1, "method": "x",
+                "cites_principles": [], "degraded": False, "needs_review": False,
+                "basis": "should-not-run", "assumptions": {}}
+
+    summary_b = run(db_b, apply=False, apply_sheet=False, injected=None, only_ticker=tk,
+                    pending_dir=pend_b, log_path=tmp / "log_iv_b.jsonl",
+                    iv_estimator=estimator_should_not_be_called,
+                    board_checker=fake_board_aligned)
+    cond = called["hit"] is False and not summary_b.get("iv_events")
+    print(f"[{'PASS' if cond else 'FAIL'}] (b) price/FII event -> IV estimator NOT called "
+          f"(gate False; no iv_events)")
+    ok &= cond
+    # the head_patch the EXISTING path would build carries the FRONTMATTER IV, unchanged.
+    from dossier_fm import get_iv_triple as _git
+    fl, fb, fh = _git(fm, _text)
+    hp_b = build_head_patch(tk, fm, {"verdict_v2": fm.get("verdict_v2"),
+                                     "conviction_level": _to_int(fm.get("conviction_level"))},
+                            _text, [], "t")
+    cond = (hp_b is None) or (hp_b["iv_base"] == int(fb))
+    print(f"[{'PASS' if cond else 'FAIL'}] (b) head_patch IV == frontmatter IV "
+          f"(price/FII never moves IV; fm_iv_base={int(fb) if fb else None})")
+    ok &= cond
+    cond = dpath.read_bytes() == before_b
+    print(f"[{'PASS' if cond else 'FAIL'}] (b) dossier {tk}.md byte-identical after price/FII event")
+    ok &= cond
+
+    # ---- (c) FOREVER-PROMOTION -> pending_reviews, NOT auto-applied, byte-identical ----
+    db_c = tmp / "iv_event_c.sqlite"
+    _fresh_db(db_c)
+    _insert_event(db_c, "2099-05-08", "RESULTS", "MATERIAL",
+                  "Q4 net profit jumped 40% YoY",
+                  "net profit rose 40% with ebitda margin expansion; guidance raised")
+    before_c = dpath.read_bytes()
+    pend_c = tmp / "pending_iv_c"
+
+    # estimator that returns a grounded NEW IV; the board aligns; but the regrade is forced to
+    # propose FOREVER via a fake estimator-independent verdict override path: we inject a board
+    # that aligns and an estimator that's grounded, and we DIRECTLY exercise the routing by
+    # making rederive return FOREVER through a monkeypatched verdict. Cleanest: call
+    # iv_event_regrade then assert _is_forever_promotion routing in _handle_iv_event via a
+    # promotion-forcing estimator wrapper that also flips the proposed verdict.
+    def fake_estimator_promote(tk_, fm_, body_, *, fundamentals=None):
+        return fake_estimator_grounded(tk_, fm_, body_, fundamentals=fundamentals)
+
+    # Force a FOREVER proposal by patching rederive_verdict in THIS module's namespace for the
+    # duration of the (c) run (the routing — not the verdict scheme — is what we test here).
+    _saved_rederive = globals()["rederive_verdict"]
+    globals()["rederive_verdict"] = (lambda fm_, **kw: "FOREVER")
+    try:
+        summary_c2 = run(db_c, apply=True, apply_sheet=False, injected=None, only_ticker=tk,
+                         pending_dir=pend_c, log_path=tmp / "log_iv_c.jsonl",
+                         iv_estimator=fake_estimator_promote,
+                         board_checker=fake_board_aligned,
+                         iv_fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0})
+    finally:
+        globals()["rederive_verdict"] = _saved_rederive
+
+    pend_c_file = pend_c / f"{tk}.json"
+    cond = pend_c_file.exists()
+    if cond:
+        prop_c = json.loads(pend_c_file.read_text())
+        cond = prop_c.get("proposed", {}).get("verdict_v2") == "FOREVER"
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) FOREVER-promotion -> routed to pending_reviews")
+    ok &= cond
+    # NOT auto-applied even under --apply: dossier byte-identical, not in applied_l1.
+    cond = (dpath.read_bytes() == before_c
+            and not any(t == tk for t, _ in summary_c2.get("applied_l1", [])))
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) FOREVER-promotion NOT auto-applied under "
+          f"--apply (dossier byte-identical, not in applied_l1)")
+    ok &= cond
+    # current was NOT FOREVER (so this really is a promotion the gate must catch).
+    cur_verdict_c = (fm.get("verdict_v2") or fm.get("verdict") or "WATCH").upper()
+    cond = cur_verdict_c != "FOREVER"
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) sanity: current verdict {cur_verdict_c} != "
+          f"FOREVER (a genuine promotion)")
+    ok &= cond
+
+    # ---- conviction-gate unit: no-moat -> 1; weak FCF/ROIC -> cap 2; bank ROE<Ke -> cap 2 ----
+    c1, _ = apply_conviction_gates({"filter_2_moat": "fail"}, {"roce_pct": 30}, "general", 4)
+    c2, _ = apply_conviction_gates({}, {"roce_pct": 8}, "general", 5)
+    c3, _ = apply_conviction_gates({}, {"fcf_positive_years": 0, "roce_pct": 25}, "general", 5)
+    c4, _ = apply_conviction_gates({}, {"roe_pct": 9}, "bank", 4)
+    c5, _ = apply_conviction_gates({}, {"roce_pct": 28, "fcf_positive_years": 4}, "general", 4)
+    cond = (c1 == 1 and c2 == 2 and c3 == 2 and c4 == 2 and c5 == 4)
+    print(f"[{'PASS' if cond else 'FAIL'}] conviction gates: no-moat->1({c1}), "
+          f"ROIC<12->2({c2}), weakFCF->2({c3}), bankROE<Ke->2({c4}), healthy keeps 4({c5})")
+    ok &= cond
 
     # ---- publish ONE documented example proposal (the only intentional real-state write;
     # the README references it as the live schema example). The test ticker's live proposal
