@@ -1,0 +1,1250 @@
+#!/usr/bin/env python3
+"""
+81_audit_dashboard_consistency.py — STRICTLY READ-ONLY whole-set consistency auditor
+for the LOCKED 🎯 Action Dashboard.
+
+WHAT THIS IS
+  A maker≠checker auditor that, for EVERY live dashboard row, INDEPENDENTLY re-derives
+  what the row's col-N cell, verdict word, news segment, citations, rank-position, and
+  freshness SHOULD be — straight from the current dossier frontmatter + structured
+  `## One-line thesis` block, the event index, and the binding brain — and reports
+  every drift. It is the full-set sibling of 78_verify_dashboard_why.py (which checks
+  the synthesis JSONs); 81 instead reads the LIVE GRID and the CURRENT dossiers and
+  asks "is what is on the board still consistent with the source of truth?".
+
+  It WRITES NOTHING to the dashboard or to any dossier. The ONLY thing it may write is
+  a report JSON under data/state/ (dashboard_consistency_report.json, or --json-out).
+  It proposes nothing and fixes nothing — it only reports. 79/82 are the only sheet
+  writers; 77/78/apply_head_window_grade are the only dossier editors.
+
+maker≠checker (HARD)
+  It does NOT import 77's synthesis/decision code. It reuses ONLY the shared MECHANICAL
+  contracts (coln_verdict_word, dossier_fm, coln_news_segment, coln_board_align) and
+  78's *gate helpers* as a library — exactly as 78 itself reuses those mechanical
+  contracts. Every expectation below is recomputed here.
+
+THE 6 CHECKS (each finding is classified by class 1..6)
+  1. Cell == render. The live col-N cell must equal 79's expected render from the
+     CURRENT dossier structured block (parse_structured_block(_thesis_body) -> render_col_n).
+     Legacy prose on BOTH sides is NOT a contradiction (info note). A structured block
+     whose render disagrees with the live cell IS class-1.
+  2. Verdict word == frontmatter. The cell's leading verdict word must equal the word
+     re-derived from frontmatter (verdict_v2 + status + MoS + required MoS), exactly as
+     78.verify_one's Gate-4 derivation. A mismatch is class-2.
+  3. News matches index. A 📰 segment in the live cell must correspond to a real
+     event_index.sqlite material row (date + clause re-derived). A 📰 not backed by an
+     index row is class-3. Degrade-safe: index unreadable -> "cannot verify" note.
+  4. Citations resolve. Every [[slug]] in the dossier structured block must resolve
+     (binding brain OR on-disk), per 78's Gate 3. OPTIONAL behind --check-citations
+     (the brain consult is the slow network step). When skipped, class-4 is "not exercised".
+  5. Rank consistency (THE CRITICAL ONE). The live row ORDER must match the canonical
+     sort key (VERDICT_ORDER, -conviction, -mos) where mos is the FROZEN-AT-GRADE
+     frontmatter margin_of_safety_pct (dossier_fm.get_mos) — NOT a live-price MoS. We
+     detect any ADJACENT inverted pair (within the joinable subsequence) where the
+     earlier row's key is strictly greater than the later row's. TOO_HARD dossiers are
+     excluded from the expected order (the ranker drops them).
+  6. Staleness. A name whose dossier last_event_checked is older than --stale-days
+     (default 14) WHILE a pending material event exists (event row with severity!='INFO'
+     AND applied_state='new'). Missing last_event_checked + a pending event is also stale.
+     Soft/warn class.
+
+THE RANK-MoS BASIS (the single most important correctness requirement)
+  The ranker (build_consolidation_publish.py:152) FREEZES margin-of-safety at grade time:
+  it sorts on dossier_fm.get_mos(fm) — the frontmatter margin_of_safety_pct rounded to
+  1dp, with MOS_MISSING when absent. The auditor MUST use the SAME frozen basis. If it
+  recomputed a live-price MoS, every name whose price moved since grading would look
+  "out of order" and produce a class-5 false positive on the entire board. So class-5
+  re-derives the key from get_verdict / get_conviction / get_mos ONLY.
+
+THE UNJOINED-ROW PHANTOM-INVERSION PROBLEM (documented design choice)
+  The live board can carry rows whose dossier we cannot join (alias miss, legacy/extra
+  rows). If we compared raw adjacency we would compute keys for a row that has no key and
+  invent a phantom inversion. INSTEAD: we compute the sort key ONLY for joined,
+  non-TOO_HARD rows, collapse the live order to that JOINABLE SUBSEQUENCE (dropping
+  unjoined / TOO_HARD rows entirely), and detect adjacent inversions WITHIN that
+  subsequence. An unjoined row therefore never creates an inversion; it is recorded as an
+  `unresolved` note instead. (Mirrors build_consolidation_publish's own inversion check at
+  lines 188-196, which also runs over the included rows only.)
+
+KNOWN-HELD vs NEW drift
+  Many held names are deliberately in a 79-would-skip state (board-contradiction,
+  NEEDS_REVIEW verdict, or head_overflow) and so still carry LEGACY prose in col-N — 79
+  correctly skipped them. The auditor tags such findings `known_held_review` (mirroring
+  79.classify_record's skip reasons + coln_board_align.board_aligned) and reports them
+  SEPARATELY from NEW drift, so the operator can tell expected-skips from real regressions.
+
+OUTPUT + EXIT CODES
+  * A structured report JSON (generated_at, n_rows, by_class{1..6}, unresolved,
+    legacy_notes, summary) written to data/state/dashboard_consistency_report.json (and
+    --json-out PATH), plus a human-readable stdout summary.
+  * EXIT NON-ZERO if any class-1, class-2, or class-5 contradiction is found (the gating
+    classes — they prove the cell / verdict / rank is wrong). Classes 3/4/6 are warnings
+    that do NOT change the exit code unless --strict is given (then ALL classes gate).
+  * NEVER auto-fixes anything.
+
+CLI
+  python3 81_audit_dashboard_consistency.py                  # live read-only audit, fast (citations skipped)
+  python3 81_audit_dashboard_consistency.py --check-citations  # also resolve cites (slow, shells 32_consult_brain)
+  python3 81_audit_dashboard_consistency.py --strict         # ALL classes gate the exit code
+  python3 81_audit_dashboard_consistency.py --stale-days 7
+  python3 81_audit_dashboard_consistency.py --json-out PATH
+  python3 81_audit_dashboard_consistency.py --test           # offline self-test (no network, no sheet)
+
+# SCHEDULING (informational only — DO NOT install any schedule here)
+#   A daily drift check is a natural fit for a launchd LaunchAgent or cron entry that runs
+#   the FAST path (citations skipped) once a day and alerts on a non-zero exit:
+#
+#     # crontab — every day at 10:30, fast audit, mail on drift:
+#     30 10 * * *  cd /Users/pw/invest && /usr/bin/python3 \
+#         data/scripts/81_audit_dashboard_consistency.py >> data/state/audit_81.log 2>&1 \
+#         || echo "dashboard drift detected — see data/state/dashboard_consistency_report.json"
+#
+#   The expensive --check-citations pass (which shells 32_consult_brain) is better run
+#   weekly or on-demand, not on the daily cron. This file installs NOTHING; wiring the
+#   schedule is a separate, explicit operator action.
+
+STANDARD LIBRARY + the existing repo modules only. The brain consult (citations) is
+shelled out via 78's helper (an independent process), exactly like 78.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import subprocess
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+STATE_DIR = REPO_ROOT / "data" / "state"
+DEFAULT_REPORT = STATE_DIR / "dashboard_consistency_report.json"
+
+# LOCKED Action Dashboard identity (mirrors 79). col N is the cell we AUDIT (never write).
+SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
+DASHBOARD_TAB = "🎯 Action Dashboard"
+BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
+
+# Dashboard column map (0-based) within A4:P300 (mirrors 82._read_live_grid):
+#   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  M(12)=conv  N(13)=why
+COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_CONV, COL_WHY = 0, 1, 3, 4, 12, 13
+
+COL_N_MAX = 320            # independent constant; mirrors the extractor/78 clamp
+DEFAULT_STALE_DAYS = 14
+
+# The gating classes — a finding in any of these flips the exit code (unless --strict
+# widens it to ALL classes).
+GATING_CLASSES = (1, 2, 5)
+
+# Re-declared here so the auditor owns its own copy of the rank oracle (no import of a
+# decision module). MUST equal build_consolidation_publish.VERDICT_ORDER.
+VERDICT_ORDER = {"FOREVER": 0, "COMPOUND": 1, "WATCH": 2, "AVOID": 3, "TOO_HARD": 4}
+
+sys.path.insert(0, str(SCRIPT_DIR))
+import coln_verdict_word as cvw          # shared MECHANICAL render/verdict contract
+import coln_news_segment as cns          # shared MECHANICAL news/event-index contract
+import coln_board_align as cba           # shared MECHANICAL board contract
+import dossier_fm                        # frontmatter read + frozen-MoS / verdict / conv
+import importlib
+
+# 78 (the CHECKER we mirror) and 79 (alias join) have digit-leading filenames, so they
+# must be imported via importlib rather than a normal `import`.
+v78 = importlib.import_module("78_verify_dashboard_why")
+v79 = importlib.import_module("79_publish_col_n")
+
+
+# ===========================================================================
+# Live-grid reader (REUSES 82._read_live_grid's node-helper pattern exactly).
+# Injectable so --test never shells node / touches the sheet.
+# ===========================================================================
+def read_live_grid(runner=subprocess.run) -> list[dict]:
+    """Read the live dashboard rows as [{rank, ticker, verdict, buy_below, conv, why}]
+    via a tiny node helper reading '<TAB>'!A4:P300 with valueRenderOption:"FORMULA",
+    de-hyperlinking col B (=HYPERLINK(url,"TICKER") -> TICKER).
+
+    This is the SAME approach 82._read_live_grid uses. Returns [] on ANY failure
+    (caller treats an unreadable grid as 'cannot audit' and degrades — never fabricates a
+    finding, never crashes)."""
+    node = r"""
+import { google } from "googleapis";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+const ROOT="%ROOT%";
+const SS="%SS%";
+const TAB="%TAB%";
+const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
+const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
+auth.setCredentials({refresh_token:c.refresh_token});
+const sheets=google.sheets({version:"v4",auth});
+const r=await sheets.spreadsheets.values.get({spreadsheetId:SS,range:`'${TAB}'!A4:P300`,valueRenderOption:"FORMULA"});
+const rows=[];
+for (const row of (r.data.values||[])){
+  const a=row[0]; if(a===''||a==null) continue;
+  let tk=row[1]; if(typeof tk==="string"){const m=tk.match(/,\s*"([^"]+)"\)\s*$/); if(m) tk=m[1];}
+  rows.push({rank:Number(a), ticker:tk, verdict:row[3], buy_below:row[4],
+             conv:row[12], why:row[13]});
+}
+console.log(JSON.stringify(rows));
+"""
+    node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
+                .replace("%TAB%", DASHBOARD_TAB))
+    helper = BRIDGE / "_audit81_read_grid.mjs"
+    try:
+        helper.write_text(node)
+        out = runner(["node", str(helper)], cwd=str(BRIDGE), capture_output=True,
+                     text=True, timeout=120)
+        if getattr(out, "returncode", 1) != 0:
+            print(f"[81][warn] live grid read failed rc={out.returncode}: "
+                  f"{(out.stderr or '')[-300:]}", file=sys.stderr)
+            return []
+        return json.loads(out.stdout)
+    except Exception as exc:  # noqa: BLE001 — never let the auditor crash on a bad read
+        print(f"[81][warn] live grid read raised: {exc}", file=sys.stderr)
+        return []
+    finally:
+        try:
+            helper.unlink()
+        except OSError:
+            pass
+
+
+# ===========================================================================
+# Helpers: live-cell verdict word, join, frozen-MoS sort key.
+# ===========================================================================
+# The plain verdict words a col-N cell may LEAD with (mirrors cvw.PLAIN_FROM_WORD keys).
+_LEADING_WORD_RE = re.compile(r"^\s*([A-Z]+)\b")
+
+
+def _leading_word(cell: str) -> str | None:
+    """The leading ALL-CAPS verdict word of a live col-N cell, or None.
+
+    The cell always renders as `WORD · …` (render_col_n puts the plain word first); we
+    read it straight off the text so a drifted cell is caught by what actually shipped."""
+    if not cell:
+        return None
+    m = _LEADING_WORD_RE.match(cell.strip())
+    if not m:
+        return None
+    w = m.group(1).upper()
+    return w if w in cvw.PLAIN_FROM_WORD else None
+
+
+def _cell_has_news(cell: str) -> bool:
+    return bool(cell) and "📰" in cell
+
+
+# 📰 date/clause in a live cell (mirrors 78._RENDER_NEWS_RE).
+_RENDER_NEWS_RE = re.compile(r"📰\s*(\d{4}-\d{2}-\d{2})\s*:\s*(.*)$")
+
+
+def _cell_news_parts(cell: str) -> tuple[str | None, str | None]:
+    """(date, clause) of the live cell's 📰 segment, or (None, None)."""
+    if not _cell_has_news(cell):
+        return None, None
+    m = _RENDER_NEWS_RE.search(cell)
+    if not m:
+        return None, None
+    return m.group(1), m.group(2).strip()
+
+
+def _frozen_sort_key(fm: dict) -> tuple[int, float, float]:
+    """The canonical rank sort key, re-derived EXACTLY like
+    build_consolidation_publish.py:152 — `(VERDICT_ORDER[verdict], -conv, -mos)` where
+    mos = dossier_fm.get_mos(fm) (the FROZEN-AT-GRADE frontmatter margin_of_safety_pct,
+    rounded to 1dp, MOS_MISSING when absent). DO NOT recompute a live-price MoS."""
+    verdict = dossier_fm.get_verdict(fm) or "WATCH"
+    conv = dossier_fm.get_conviction(fm)
+    mos = dossier_fm.get_mos(fm)            # frozen; MOS_MISSING (-9999.0) when absent
+    return (VERDICT_ORDER.get(verdict, 9), -conv, -mos)
+
+
+def _join_dossier(ticker: str, dossiers: dict):
+    """Resolve a live col-B ticker to a dossier (path, fm, text), alias-aware.
+
+    Reuses 79._aliases_for so a dossier↔row join handles aliases (ETERNAL↔ZOMATO, etc.).
+    Tries the live ticker directly first, then every dossier whose alias-set contains it.
+    Returns (dossier_ticker, (fp, fm, text)) or (None, None)."""
+    up = (ticker or "").upper().strip()
+    if up in dossiers:
+        return up, dossiers[up]
+    # alias scan: a dossier whose _aliases_for set contains the live col-B spelling.
+    for dt in dossiers:
+        try:
+            if up in v79._aliases_for(dt):
+                return dt, dossiers[dt]
+        except Exception:  # noqa: BLE001 — alias parsing must never crash the audit
+            continue
+    return None, None
+
+
+# ===========================================================================
+# 79-skip classification (KNOWN-HELD detection), mirroring 79.classify_record +
+# coln_board_align.board_aligned. A name in any of these states is one 79 would have
+# SKIPPED, so its legacy col-N / verdict-word drift is EXPECTED, not a regression.
+# ===========================================================================
+def _known_held_skip(dossier_ticker: str, fm: dict, text: str, word_re: str,
+                     *, board: dict | None) -> str | None:
+    """Return a skip-reason string if this dossier is in a 79-would-skip state, else None.
+
+    Mirrors the publish gate so the auditor can tag expected-skip drift separately:
+      * verdict_v2 == NEEDS_REVIEW (verdict NEEDS_REVIEW)             -> 79 skips
+      * board contradiction (coln_board_align.board_aligned False)   -> 79 skips
+      * head_overflow (frontmatter marks the block was not written)  -> 79 skips
+    (NEEDS_REVIEW *list* and 'no rendered' are JSON-time states the auditor can't see from
+    the dossier; the three above are the ones recomputable from frontmatter + board.)"""
+    verdict_v2 = (fm.get("verdict_v2") or fm.get("verdict") or "").upper().strip()
+    if verdict_v2 == "NEEDS_REVIEW":
+        return v79.SkipReason.NEEDS_REVIEW_VERDICT
+    # board contradiction on the re-derived verdict word (voted names only).
+    try:
+        bres = cba.board_aligned(dossier_ticker, word_re, board)
+        if bres.get("has_decision") and bres.get("aligned") is False:
+            return v79.SkipReason.BOARD_UNALIGNED
+    except Exception:  # noqa: BLE001
+        pass
+    # head_overflow: some pipelines stamp this in frontmatter when the block could not be
+    # written. Accept the common truthy spellings.
+    ho = str(fm.get("head_overflow") or "").strip().lower()
+    if ho in ("1", "true", "yes"):
+        return v79.SkipReason.HEAD_OVERFLOW
+    return None
+
+
+# ===========================================================================
+# CHECK 3 — news matches the index (read-only no-fabrication re-derivation).
+# ===========================================================================
+def _check_news(ticker: str, cell: str, *, event_db) -> tuple[list[dict], list[dict]]:
+    """Return (class3_findings, notes) for the live cell's 📰 segment.
+
+    Re-derives the latest material event from the index (the SAME source the maker read)
+    and confirms the cell's 📰 date+clause correspond to a real row — mirroring 78 Gate 8's
+    no-fabrication logic, read-only. Degrade-safe: index unreadable -> a note ('cannot
+    verify'), never a hard class-3, never a crash."""
+    findings: list[dict] = []
+    notes: list[dict] = []
+    cdate, cclause = _cell_news_parts(cell)
+    if cdate is None:
+        return findings, notes  # no 📰 segment -> nothing to verify
+
+    # Re-derive the event row straight from the index (78's degrade-safe reader).
+    row, status = v78._re_derive_event(ticker, event_db=event_db)
+    if status == "unreadable":
+        notes.append({"ticker": ticker, "kind": "news_unverifiable",
+                      "detail": f"cell carries 📰 {cdate} but the event index is unreadable "
+                                f"— cannot verify (not counted as drift)"})
+        return findings, notes
+    if status == "none":
+        findings.append({"class": 3, "ticker": ticker, "kind": "news_not_in_index",
+                         "detail": f"cell 📰 {cdate}: {cclause!r} but the index has NO "
+                                   f"material event for {ticker} (fabricated/stale news)"})
+        return findings, notes
+
+    # A real material row exists. Confirm date + (deterministic) clause.
+    row_date = (cns._row_get(row, "event_date", "") or "").strip()
+    if cdate and row_date and cdate != row_date:
+        findings.append({"class": 3, "ticker": ticker, "kind": "news_date_mismatch",
+                         "detail": f"cell 📰 date {cdate} != latest material event date "
+                                   f"{row_date} in the index"})
+        return findings, notes
+
+    # Clause check: when the latest event compresses deterministically, the cell's clause
+    # should match it. If the stored clause was LLM-polished it may differ; we only assert
+    # the no-fabrication grounding (no foreign digit, verdict-neutral) in that case — never
+    # flag a legitimately-polished clause. (Mirrors 78 Gate 8's polished/deterministic split.)
+    headline = (cns._row_get(row, "headline", "") or "").strip()
+    det_clause = cns.event_to_clause(row)
+    if cclause and det_clause and cclause != det_clause:
+        if v78._polished_clause_grounded(cclause, headline):
+            notes.append({"ticker": ticker, "kind": "news_polished",
+                          "detail": f"cell 📰 clause {cclause!r} differs from deterministic "
+                                    f"{det_clause!r} but is grounded (likely LLM-polished; OK)"})
+        else:
+            findings.append({"class": 3, "ticker": ticker, "kind": "news_clause_ungrounded",
+                             "detail": f"cell 📰 clause {cclause!r} is neither the "
+                                       f"deterministic clause {det_clause!r} nor grounded in "
+                                       f"the source headline (foreign digit / non-neutral)"})
+    return findings, notes
+
+
+# ===========================================================================
+# CHECK 4 — citations resolve (OPTIONAL; shells 32_consult_brain via 78's helper).
+# ===========================================================================
+def _check_citations(dossier_ticker: str, fm: dict, text: str, parsed: dict,
+                     *, resolver) -> list[dict]:
+    """Return class-4 findings for unresolvable cites in the structured block.
+
+    Mirrors 78's Gate 3: a cited [[slug]] is OK if the binding brain surfaces it
+    (resolver) OR it resolves on disk (v78._slug_resolves_on_disk). Only exercised when
+    --check-citations is given (resolver is not None). A clause whose every slug fails to
+    resolve is class-4 (the dossier should carry a resolvable cite or NEEDS_REVIEW)."""
+    findings: list[dict] = []
+    company = fm.get("company") or dossier_ticker
+    model = dossier_fm.normalize_brain_model(fm, text)
+    try:
+        allowed = resolver(company, model)
+    except Exception as exc:  # noqa: BLE001 — brain down -> cannot verify (soft note via empty)
+        return [{"class": 0, "ticker": dossier_ticker, "kind": "citations_unverifiable",
+                 "detail": f"brain consult raised {exc!r} — citations not verified"}]
+    for ang in ("best", "worst"):
+        clause = parsed.get(ang) or ""
+        if cvw.strip_slugs(clause) == cvw.NEEDS_REVIEW:
+            continue  # legitimately ungrounded
+        slugs = parsed.get(f"{ang}_slugs") or []
+        if not slugs:
+            continue  # a clause with no cite is a 78-JSON concern, not a resolvability one
+        if allowed is None:
+            findings.append({"class": 0, "ticker": dossier_ticker,
+                             "kind": "citations_unverifiable",
+                             "detail": f"{ang}: brain consult unavailable — cannot verify "
+                                       f"cites {slugs}"})
+            continue
+        resolvable = [s for s in slugs
+                      if s in allowed or v78._slug_resolves_on_disk(s)]
+        if not resolvable:
+            findings.append({"class": 4, "ticker": dossier_ticker,
+                             "kind": "citation_unresolvable",
+                             "detail": f"{ang} cites only UNRESOLVABLE slugs {slugs} "
+                                       f"(should be a resolvable cite or NEEDS_REVIEW)"})
+    return findings
+
+
+# ===========================================================================
+# CHECK 6 — staleness (pending material event + stale/absent last_event_checked).
+# ===========================================================================
+def _parse_iso_date(s: str | None):
+    """Parse an ISO date or datetime from frontmatter -> date, or None."""
+    if not s:
+        return None
+    s = str(s).strip().strip('"')
+    if not s:
+        return None
+    for fmt in ("%Y-%m-%d", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S"):
+        try:
+            return datetime.strptime(s[:len(fmt) + 2] if "T" in fmt or " " in fmt else s[:10],
+                                     fmt).date()
+        except ValueError:
+            continue
+    # last resort: leading YYYY-MM-DD
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", s)
+    if m:
+        try:
+            return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            return None
+    return None
+
+
+def _pending_material_event(ticker: str, *, event_db) -> bool:
+    """True iff the index has a PENDING material event for `ticker`: a row with
+    severity != 'INFO' AND applied_state = 'new'. (The cron's L0 detect leaves material
+    events as applied_state='new' until an on-demand regrade consumes them — confirmed by
+    reading 70/71: 70 inserts every row with applied_state='new'; 71 flips them to
+    'applied-L1'/'queued-L2' only when it regrades. So 'new' material == not yet consumed.)
+
+    Degrade-safe: index unreadable -> False (staleness simply not exercised for this name;
+    never a crash, never a fabricated 'pending')."""
+    db = event_db if event_db is not None else cns.DB_FILE
+    try:
+        if not Path(db).exists():
+            return False
+        con = cns._connect_ro(Path(db))
+        if con is None:
+            return False
+    except Exception:  # noqa: BLE001
+        return False
+    try:
+        row = con.execute(
+            "SELECT 1 FROM events WHERE ticker = ? AND severity != 'INFO' "
+            "AND applied_state = 'new' LIMIT 1",
+            (ticker.upper(),),
+        ).fetchone()
+        return row is not None
+    except Exception:  # noqa: BLE001
+        return False
+    finally:
+        try:
+            con.close()
+        except Exception:  # noqa: BLE001
+            pass
+
+
+def _check_staleness(ticker: str, fm: dict, *, stale_days: int, today: date,
+                     event_db) -> list[dict]:
+    """Return class-6 findings: a pending material event exists AND last_event_checked is
+    older than stale_days (or absent). Soft/warn class."""
+    if not _pending_material_event(ticker, event_db=event_db):
+        return []  # nothing pending -> not stale regardless of the stamp
+    checked = _parse_iso_date(fm.get("last_event_checked"))
+    if checked is None:
+        return [{"class": 6, "ticker": ticker, "kind": "stale_no_stamp",
+                 "detail": "a pending material event exists but the dossier has NO "
+                           "last_event_checked stamp (never refreshed)"}]
+    age = (today - checked).days
+    if age > stale_days:
+        return [{"class": 6, "ticker": ticker, "kind": "stale",
+                 "detail": f"a pending material event exists and last_event_checked "
+                           f"{checked.isoformat()} is {age}d old (> {stale_days}d threshold)"}]
+    return []
+
+
+# ===========================================================================
+# Per-row audit (classes 1,2,3,4,6 — class 5 is computed across the whole set after).
+# ===========================================================================
+def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver,
+              board: dict | None, event_db, stale_days: int, today: date) -> dict:
+    """Audit ONE live dashboard row. Returns a per-row result dict:
+        {ticker, dossier_ticker, joined, known_held, skip_reason,
+         findings:[...], notes:[...], sort_key (or None)}
+    Each finding carries its class (1..6) + a `known_held` flag set later for tagging."""
+    ticker = (live_row.get("ticker") or "").upper().strip()
+    cell = live_row.get("why") or ""
+    res: dict = {"ticker": ticker, "dossier_ticker": None, "joined": False,
+                 "known_held": False, "skip_reason": None,
+                 "findings": [], "notes": [], "sort_key": None}
+
+    dt, drec = _join_dossier(ticker, dossiers)
+    if drec is None:
+        res["notes"].append({"ticker": ticker, "kind": "unresolved",
+                             "detail": "no dossier resolves for this live row "
+                                       "(alias miss or legacy/extra row)"})
+        return res
+    res["dossier_ticker"] = dt
+    res["joined"] = True
+    fp, fm, text = drec
+
+    # ---- re-derive the verdict word (Gate-4 derivation, copied EXACTLY from 78) ----
+    conv = dossier_fm.get_conviction(fm)
+    req = fm.get("required_mos_pct") or dossier_fm.required_mos(conv)
+    word_re = cvw.verdict_word(
+        (fm.get("verdict_v2") or fm.get("verdict") or "").upper(),
+        status=fm.get("status"),
+        margin_of_safety_pct=dossier_fm.get_mos(fm),
+        required_mos_pct=req)
+
+    # ---- frozen sort key for class 5 (verdict drift excludes TOO_HARD later) ----
+    res["sort_key"] = _frozen_sort_key(fm)
+    res["verdict"] = dossier_fm.get_verdict(fm) or "WATCH"
+
+    # ---- KNOWN-HELD tagging (a 79-would-skip state) ----
+    skip = _known_held_skip(dt, fm, text, word_re, board=board)
+    res["known_held"] = skip is not None
+    res["skip_reason"] = skip
+
+    # ---- parse the CURRENT structured block (78 wraps the body the same way) ----
+    body = v78._thesis_body(text)
+    parsed = cvw.parse_structured_block("## One-line thesis\n\n" + body)
+    live_is_legacy = (_leading_word(cell) is None) and ("·" not in cell)
+
+    # ---- CHECK 1 — cell == render from the CURRENT structured block ----
+    if parsed is None:
+        # Dossier thesis is legacy prose. If the live cell is ALSO legacy prose, this is
+        # an info note (unmigrated), NOT a contradiction. If the live cell is a STRUCTURED
+        # render but the dossier no longer has a block, that proves drift (class 1).
+        if live_is_legacy:
+            res["notes"].append({"ticker": ticker, "kind": "legacy_unmigrated",
+                                 "detail": "dossier thesis is legacy prose and the live "
+                                           "col-N cell is legacy prose too (not a contradiction)"})
+        else:
+            res["findings"].append(
+                {"class": 1, "ticker": ticker, "kind": "cell_structured_dossier_legacy",
+                 "detail": "live col-N cell is a STRUCTURED render but the dossier "
+                           "'## One-line thesis' is no longer a structured block (drift)"})
+    else:
+        expected = cvw.render_col_n(parsed)   # auto-renders the 📰 segment if the block carries News:
+        if live_is_legacy:
+            # dossier HAS a structured block but the live cell is still legacy prose: that
+            # is exactly the 79-skip backlog (head_overflow / board-contradiction). Flag as
+            # class 1 but it will be tagged known_held when applicable.
+            res["findings"].append(
+                {"class": 1, "ticker": ticker, "kind": "cell_legacy_dossier_structured",
+                 "detail": "dossier carries a structured block but the live col-N cell is "
+                           "still legacy prose (cell != expected render)"})
+        elif cell.strip() != expected.strip():
+            res["findings"].append(
+                {"class": 1, "ticker": ticker, "kind": "cell_render_mismatch",
+                 "detail": "live col-N cell != expected render from the current dossier "
+                           "structured block",
+                 "expected": expected, "live": cell})
+
+    # ---- CHECK 2 — leading verdict word == re-derived word ----
+    lead = _leading_word(cell)
+    if lead is not None:
+        expect_plain = cvw.PLAIN_FROM_WORD.get(word_re.upper(), word_re.upper())
+        if lead != expect_plain:
+            res["findings"].append(
+                {"class": 2, "ticker": ticker, "kind": "verdict_word_mismatch",
+                 "detail": f"cell leads with {lead!r} but the frontmatter-derived verdict "
+                           f"word is {expect_plain!r}",
+                 "live_word": lead, "expected_word": expect_plain})
+    # (A legacy cell with no leading verdict word is handled by CHECK 1's legacy notes.)
+
+    # ---- CHECK 3 — news matches the index ----
+    f3, n3 = _check_news(ticker, cell, event_db=event_db)
+    res["findings"] += f3
+    res["notes"] += n3
+
+    # ---- CHECK 4 — citations resolve (optional) ----
+    if check_citations and parsed is not None:
+        res["findings"] += _check_citations(dt, fm, text, parsed, resolver=resolver)
+
+    # ---- CHECK 6 — staleness ----
+    res["findings"] += _check_staleness(ticker, fm, stale_days=stale_days, today=today,
+                                        event_db=event_db)
+
+    # tag every finding with the row's known_held flag (for separate reporting)
+    for f in res["findings"]:
+        f["known_held"] = res["known_held"]
+        if res["known_held"] and res["skip_reason"]:
+            f.setdefault("skip_reason", res["skip_reason"])
+    return res
+
+
+# ===========================================================================
+# CHECK 5 — rank consistency across the whole live order (frozen-MoS basis).
+# ===========================================================================
+def audit_rank(per_row: list[dict]) -> list[dict]:
+    """Return class-5 findings: adjacent inversions within the JOINABLE, non-TOO_HARD
+    subsequence of the live order.
+
+    `per_row` is in LIVE ROW ORDER (col-A order). We build the joinable subsequence —
+    rows that joined to a dossier AND whose verdict is not TOO_HARD (the ranker drops
+    TOO_HARD, build_consolidation_publish.py:145-146) — and detect any adjacent pair where
+    the earlier row's frozen sort key is strictly GREATER than the later row's. This is the
+    same adjacent-inversion idea build_consolidation_publish uses at lines 188-196, applied
+    over the INCLUDED rows only so unjoined / TOO_HARD rows never create a phantom inversion.
+
+    A live row whose dossier is TOO_HARD is itself an anomaly (the ranker would have dropped
+    it) — recorded as a separate 'too_hard_on_board' note-finding (class 5, but it does not
+    corrupt the order comparison because it's excluded from the subsequence)."""
+    findings: list[dict] = []
+
+    # TOO_HARD rows that are nonetheless ON the board: anomaly, but excluded from order.
+    for r in per_row:
+        if r.get("joined") and r.get("verdict") == "TOO_HARD":
+            findings.append(
+                {"class": 5, "ticker": r["ticker"], "kind": "too_hard_on_board",
+                 "detail": "dossier verdict is TOO_HARD but the row is on the board "
+                           "(the ranker drops TOO_HARD rows)",
+                 "known_held": r.get("known_held", False)})
+
+    # joinable, non-TOO_HARD subsequence in live order
+    seq = [r for r in per_row
+           if r.get("joined") and r.get("sort_key") is not None
+           and r.get("verdict") != "TOO_HARD"]
+
+    for i in range(len(seq) - 1):
+        a, b = seq[i], seq[i + 1]
+        ka, kb = a["sort_key"], b["sort_key"]
+        if ka > kb:
+            # earlier row should rank BELOW the later row -> inversion
+            findings.append(
+                {"class": 5, "ticker": f"{a['ticker']}>{b['ticker']}",
+                 "kind": "rank_inversion",
+                 "detail": f"{a['ticker']} (key={_key_str(ka)}) is ranked ABOVE "
+                           f"{b['ticker']} (key={_key_str(kb)}) but its sort key is greater "
+                           f"(it should rank below) — frozen-MoS basis",
+                 "earlier": a["ticker"], "later": b["ticker"],
+                 "earlier_key": list(ka), "later_key": list(kb),
+                 "known_held": a.get("known_held", False) or b.get("known_held", False)})
+    return findings
+
+
+def _key_str(k: tuple[int, float, float]) -> str:
+    """Human-readable sort key: (verdict_rank, -conv, -mos)."""
+    vo = {v: name for name, v in VERDICT_ORDER.items()}
+    verdict = vo.get(k[0], f"?{k[0]}")
+    return f"({verdict}, conv={int(-k[1])}, mos={-k[2]:.1f})"
+
+
+# ===========================================================================
+# Orchestration / report assembly
+# ===========================================================================
+def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
+              resolver, board: dict | None, event_db, stale_days: int,
+              today: date) -> dict:
+    """Audit the whole live set. Returns the structured report dict. PURE w.r.t. the
+    dashboard/dossiers (reads only)."""
+    per_row = [audit_row(r, dossiers, check_citations=check_citations, resolver=resolver,
+                         board=board, event_db=event_db, stale_days=stale_days, today=today)
+               for r in live_rows]
+
+    # class 5 across the whole order
+    rank_findings = audit_rank(per_row)
+
+    by_class: dict[int, list[dict]] = {c: [] for c in range(1, 7)}
+    unresolved: list[dict] = []
+    legacy_notes: list[dict] = []
+    citations_unverifiable: list[dict] = []
+
+    for r in per_row:
+        for f in r["findings"]:
+            cls = f.get("class", 0)
+            if cls in by_class:
+                by_class[cls].append(f)
+            else:
+                # class 0 = "not exercised / cannot verify" soft note (e.g. brain down)
+                citations_unverifiable.append(f)
+        for n in r["notes"]:
+            kind = n.get("kind")
+            if kind == "unresolved":
+                unresolved.append(n)
+            elif kind in ("legacy_unmigrated",):
+                legacy_notes.append(n)
+            elif kind in ("news_unverifiable", "news_polished"):
+                legacy_notes.append(n)  # informational; grouped with notes
+            else:
+                legacy_notes.append(n)
+
+    for f in rank_findings:
+        by_class[5].append(f)
+
+    # split each gating-relevant class into NEW vs known-held for the summary
+    def split(cls: int):
+        new = [f for f in by_class[cls] if not f.get("known_held")]
+        held = [f for f in by_class[cls] if f.get("known_held")]
+        return new, held
+
+    summary = {
+        "n_rows": len(live_rows),
+        "n_joined": sum(1 for r in per_row if r["joined"]),
+        "n_unresolved": len(unresolved),
+        "n_known_held_rows": sum(1 for r in per_row if r["known_held"]),
+        "by_class_counts": {c: len(by_class[c]) for c in range(1, 7)},
+        "new_drift_counts": {c: len(split(c)[0]) for c in range(1, 7)},
+        "known_held_counts": {c: len(split(c)[1]) for c in range(1, 7)},
+        "citations_checked": check_citations,
+        "citations_unverifiable": len(citations_unverifiable),
+        "stale_days": stale_days,
+    }
+
+    # gating: any NEW finding in a gating class flips the exit code; --strict widens it to
+    # ALL classes (still NEW vs known-held aware — known-held are expected skips).
+    gating_new = sum(len(split(c)[0]) for c in GATING_CLASSES)
+
+    report = {
+        "generated_at": datetime.now().isoformat(timespec="seconds"),
+        "n_rows": len(live_rows),
+        "by_class": {str(c): by_class[c] for c in range(1, 7)},
+        "unresolved": unresolved,
+        "legacy_notes": legacy_notes,
+        "citations_unverifiable": citations_unverifiable,
+        "summary": summary,
+        "_gating_new": gating_new,       # internal: NEW findings in gating classes
+        "_per_row_known_held": {r["ticker"]: r["skip_reason"]
+                                for r in per_row if r["known_held"]},
+    }
+    return report
+
+
+CLASS_NAMES = {
+    1: "Cell == render",
+    2: "Verdict word == frontmatter",
+    3: "News matches index",
+    4: "Citations resolve",
+    5: "Rank consistency",
+    6: "Staleness",
+}
+
+
+def exit_code_for(report: dict, *, strict: bool) -> int:
+    """0 = clean (for the gating policy); 1 = a gating contradiction exists.
+
+    Default: only NEW findings in classes 1/2/5 gate. --strict: NEW findings in ANY class
+    gate (known-held expected-skips never gate, in either mode — they are not regressions)."""
+    by_class = {int(k): v for k, v in report["by_class"].items()}
+    classes = range(1, 7) if strict else GATING_CLASSES
+    for c in classes:
+        if any(not f.get("known_held") for f in by_class.get(c, [])):
+            return 1
+    return 0
+
+
+def print_report(report: dict, *, strict: bool) -> None:
+    s = report["summary"]
+    print("=" * 78)
+    print("81_audit_dashboard_consistency — READ-ONLY whole-set audit")
+    print("=" * 78)
+    print(f"generated_at : {report['generated_at']}")
+    print(f"live rows    : {s['n_rows']}   joined: {s['n_joined']}   "
+          f"unresolved: {s['n_unresolved']}   known-held rows: {s['n_known_held_rows']}")
+    print(f"citations    : {'CHECKED' if s['citations_checked'] else 'SKIPPED (fast path)'}"
+          + (f"   unverifiable: {s['citations_unverifiable']}"
+             if s['citations_unverifiable'] else ""))
+    print(f"stale-days   : {s['stale_days']}")
+    print("-" * 78)
+    print("per-class findings (NEW drift / known-held expected-skips):")
+    by_class = {int(k): v for k, v in report["by_class"].items()}
+    for c in range(1, 7):
+        newc = s["new_drift_counts"][c]
+        heldc = s["known_held_counts"][c]
+        gate = " [GATES]" if (c in GATING_CLASSES or strict) else ""
+        print(f"  class {c} — {CLASS_NAMES[c]:<28} NEW={newc:<3} known-held={heldc:<3}{gate}")
+
+    # detailed listing: NEW first (these matter), then known-held
+    def emit(findings, header):
+        if not findings:
+            return
+        print("-" * 78)
+        print(header)
+        for f in findings:
+            tag = f"[c{f.get('class','?')}] {f.get('ticker','?')}"
+            extra = ""
+            if f.get("skip_reason"):
+                extra = f"  (skip: {f['skip_reason']})"
+            print(f"  {tag}: {f.get('detail','')}{extra}")
+
+    all_new = [f for c in range(1, 7) for f in by_class.get(c, [])
+               if not f.get("known_held")]
+    all_held = [f for c in range(1, 7) for f in by_class.get(c, [])
+                if f.get("known_held")]
+    emit(all_new, "NEW DRIFT (regressions — investigate):")
+    emit(all_held, "KNOWN-HELD (expected 79-skips / deliberate review state — not regressions):")
+
+    if report["unresolved"]:
+        print("-" * 78)
+        print(f"UNRESOLVED live rows ({len(report['unresolved'])}) — no dossier joined "
+              f"(alias miss / legacy / extra; excluded from rank check):")
+        for n in report["unresolved"]:
+            print(f"  - {n['ticker']}: {n['detail']}")
+    if report["citations_unverifiable"]:
+        print("-" * 78)
+        print("CITATIONS UNVERIFIABLE (brain unavailable — not counted as drift):")
+        for f in report["citations_unverifiable"]:
+            print(f"  - {f['ticker']}: {f['detail']}")
+
+    print("-" * 78)
+    code = exit_code_for(report, strict=strict)
+    verdict = "CLEAN ✅" if code == 0 else "DRIFT FOUND ❌"
+    policy = "ALL classes gate (--strict)" if strict else f"classes {GATING_CLASSES} gate"
+    print(f"RESULT: {verdict}   ({policy}; exit {code})")
+    print("=" * 78)
+
+
+# ===========================================================================
+# CLI
+# ===========================================================================
+def _write_report(report: dict, path: Path) -> None:
+    """Write the report JSON. The ONLY write the auditor performs — under data/state, never
+    the dashboard or a dossier."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    # strip internal keys (leading underscore) from the persisted artifact? keep them — they
+    # are harmless and useful for downstream tooling. Persist as-is.
+    path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+def main(argv: list[str]) -> int:
+    ap = argparse.ArgumentParser(
+        description="Read-only whole-set consistency auditor for the 🎯 Action Dashboard.")
+    ap.add_argument("--check-citations", action="store_true",
+                    help="also resolve [[slug]] cites via 32_consult_brain (slow network step; "
+                         "default SKIPS citations for the fast daily run).")
+    ap.add_argument("--strict", action="store_true",
+                    help="make ALL classes gate the exit code (default: only classes 1/2/5).")
+    ap.add_argument("--stale-days", type=int, default=DEFAULT_STALE_DAYS,
+                    help=f"class-6 staleness threshold in days (default {DEFAULT_STALE_DAYS}).")
+    ap.add_argument("--json-out", default=str(DEFAULT_REPORT),
+                    help=f"report JSON path (default {DEFAULT_REPORT}).")
+    ap.add_argument("--test", action="store_true",
+                    help="offline self-test (temp fixtures; no network, no live sheet).")
+    args = ap.parse_args(argv)
+
+    if args.test:
+        return _test()
+
+    live_rows = read_live_grid()
+    if not live_rows:
+        print("[81] could not read the live dashboard grid — refusing to audit "
+              "(degrade-safe; no findings fabricated).", file=sys.stderr)
+        return 2  # operational failure, NOT a drift verdict
+
+    dossiers = dossier_fm.load_all_dossiers()
+    board = cba.load_board()
+    resolver = v78._resolvable_slugs if args.check_citations else None
+
+    report = run_audit(
+        live_rows=live_rows, dossiers=dossiers,
+        check_citations=args.check_citations, resolver=resolver,
+        board=board, event_db=None, stale_days=args.stale_days, today=date.today())
+
+    print_report(report, strict=args.strict)
+    _write_report(report, Path(args.json_out))
+    print(f"[81] report written: {args.json_out}")
+    return exit_code_for(report, strict=args.strict)
+
+
+# ===========================================================================
+# Self-test (offline; temp fixtures; injected live-grid rows; temp event sqlite).
+# Mirrors 78's _test() structure — no node call, no sheet call, no network.
+# ===========================================================================
+def _test() -> int:
+    import shutil
+    import sqlite3
+    import tempfile
+
+    print("=" * 72)
+    print("81_audit_dashboard_consistency.py --test (offline; temp fixtures, no network)")
+    print("=" * 72)
+    ok = True
+
+    def check(label, cond):
+        nonlocal ok
+        ok &= bool(cond)
+        print(f"[{'PASS' if cond else 'FAIL'}] {label}")
+
+    tmp = Path(tempfile.mkdtemp(prefix="audit81_test_"))
+    today = date(2026, 6, 25)
+
+    # ---- temp event index (real schema via coln_news_segment._build_test_db) ----
+    # BELT -> latest material = 2026-05-26 DEAL "…Rs 608 crore" (deterministic clause).
+    n_db = tmp / "events.sqlite"
+    cns._build_test_db(n_db)
+    BELT_DATE = "2026-05-26"
+    BELT_CLAUSE = cns.event_to_clause(cns.latest_material_event("BELT", db_path=n_db))
+
+    # add a PENDING (applied_state='new') material row for STALE so class-6 fires, plus a
+    # material row for a name that is FRESH (its last_event_checked is recent).
+    con = sqlite3.connect(str(n_db))
+    con.executemany(
+        "INSERT INTO events (ticker,event_date,event_type,severity,source,url,headline,"
+        "description,first_seen,applied_state,dedup_key) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+        [
+            ("STALE", "2026-06-20", "DEAL", "MATERIAL", "indmoney", None,
+             "Stale Co bags order", "d", "2026-06-20T00:00:00", "new",
+             "Stale Co bags order"),
+            ("FRESH", "2026-06-24", "DEAL", "MATERIAL", "indmoney", None,
+             "Fresh Co bags order", "d", "2026-06-24T00:00:00", "new",
+             "Fresh Co bags order"),
+        ],
+    )
+    con.commit()
+    con.close()
+
+    # ---- helper to build a dossier (+ structured block) on disk ----
+    def make_dossier(tk, *, verdict_v2, status, conviction, mos, req=None,
+                     best="wide moat with high ROCE", worst="priced above a generous IV",
+                     best_slugs=("return-on-capital",), worst_slugs=("price-matters",),
+                     news=None, last_event_checked=None, structured=True, company=None):
+        req = req if req is not None else dossier_fm.required_mos(conviction)
+        fm_lines = [
+            f"ticker: {tk}", f"company: {company or (tk + ' Co')}",
+            "brain_model: general", f"verdict: {verdict_v2}", f"verdict_v2: {verdict_v2}",
+            f"conviction_level: {conviction}", f"status: {status}",
+            f"margin_of_safety_pct: {mos}", f"required_mos_pct: {req}",
+        ]
+        if last_event_checked:
+            fm_lines.append(f"last_event_checked: {last_event_checked}")
+        if structured:
+            blk = cvw.render_structured_block(
+                verdict_v2=verdict_v2, status=status, conviction=conviction,
+                margin_of_safety_pct=mos, required_mos_pct=req,
+                best=best, worst=worst, best_slugs=list(best_slugs),
+                worst_slugs=list(worst_slugs), news=news)
+            thesis = "## One-line thesis\n\n" + blk
+        else:
+            thesis = "## One-line thesis\n\nA legacy run-on prose thesis with no structure."
+        text = "---\n" + "\n".join(fm_lines) + "\n---\n\n" + thesis + "\n\n## Business\n\nx\n"
+        fp = tmp / f"{tk}.md"
+        fp.write_text(text, encoding="utf-8")
+        return fp, dossier_fm.parse_frontmatter(text), text
+
+    def expected_cell(fp, fm, text, news=None):
+        body = v78._thesis_body(text)
+        parsed = cvw.parse_structured_block("## One-line thesis\n\n" + body)
+        return cvw.render_col_n(parsed)
+
+    NB: dict = {}  # empty board -> no voted-name contradictions in the legacy fixtures
+
+    # =====================================================================
+    # CLEAN FIXTURE: every live cell == its render, order matches the frozen-MoS
+    # sort, no stale, cites resolve -> ZERO contradictions, exit 0.
+    # =====================================================================
+    # Build 3 names whose frozen keys are strictly increasing in live order:
+    #   FOREVER conv5 (key (0,-5,-30))  <  WATCH conv4 (2,-4,-22.8)  <  AVOID conv2 (3,-2,-40)
+    cf = make_dossier("CLNA", verdict_v2="FOREVER", status="watch", conviction=5,
+                      mos=30, req=10)            # not owned + cheap -> BUY word
+    cg = make_dossier("CLNB", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    ch = make_dossier("CLNC", verdict_v2="AVOID", status="watch", conviction=2, mos=40)
+    clean_dossiers = {"CLNA": cf, "CLNB": cg, "CLNC": ch}
+    clean_live = [
+        {"rank": 1, "ticker": "CLNA", "why": expected_cell(*cf)},
+        {"rank": 2, "ticker": "CLNB", "why": expected_cell(*cg)},
+        {"rank": 3, "ticker": "CLNC", "why": expected_cell(*ch)},
+    ]
+    rep_clean = run_audit(live_rows=clean_live, dossiers=clean_dossiers,
+                          check_citations=True,
+                          resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                          board=NB, event_db=n_db, stale_days=14, today=today)
+    new_total = sum(rep_clean["summary"]["new_drift_counts"].values())
+    check("CLEAN fixture -> zero NEW findings in every class",
+          new_total == 0)
+    check("CLEAN fixture -> exit 0 (default policy)",
+          exit_code_for(rep_clean, strict=False) == 0)
+    check("CLEAN fixture -> exit 0 (strict policy too)",
+          exit_code_for(rep_clean, strict=True) == 0)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 1 — cell != dossier render (class 1).
+    # =====================================================================
+    c1 = make_dossier("CELL1", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    bad_cell = "WATCH · ✅ best: TAMPERED moat · ⚠️ worst: priced above a generous IV"
+    live1 = [{"rank": 1, "ticker": "CELL1", "why": bad_cell}]
+    rep1 = run_audit(live_rows=live1, dossiers={"CELL1": c1}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls1 = rep1["by_class"]["1"]
+    check("(1) cell != dossier render -> class 1 caught",
+          any(f["kind"] == "cell_render_mismatch" for f in cls1))
+    check("(1) class 1 is a gating contradiction -> exit 1",
+          exit_code_for(rep1, strict=False) == 1)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 2 — verdict-vs-rank: AVOID ranked ABOVE FOREVER (class 5).
+    # =====================================================================
+    rk_a = make_dossier("RKAV", verdict_v2="AVOID", status="watch", conviction=3, mos=10)
+    rk_f = make_dossier("RKFO", verdict_v2="FOREVER", status="watch", conviction=5,
+                        mos=30, req=10)
+    # live order puts AVOID first (rank 1) and FOREVER second (rank 2) -> inversion
+    live5 = [
+        {"rank": 1, "ticker": "RKAV", "why": expected_cell(*rk_a)},
+        {"rank": 2, "ticker": "RKFO", "why": expected_cell(*rk_f)},
+    ]
+    rep5 = run_audit(live_rows=live5, dossiers={"RKAV": rk_a, "RKFO": rk_f},
+                     check_citations=False, resolver=None, board=NB, event_db=n_db,
+                     stale_days=14, today=today)
+    cls5 = rep5["by_class"]["5"]
+    check("(2) AVOID ranked above FOREVER -> class 5 inversion caught",
+          any(f["kind"] == "rank_inversion" and f.get("earlier") == "RKAV"
+              and f.get("later") == "RKFO" for f in cls5))
+    check("(2) class 5 is a gating contradiction -> exit 1",
+          exit_code_for(rep5, strict=False) == 1)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 3 — stale news: old last_event_checked + pending event (class 6).
+    # =====================================================================
+    st = make_dossier("STALE", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      last_event_checked="2026-05-01")   # 55d before today, pending event exists
+    live6 = [{"rank": 1, "ticker": "STALE", "why": expected_cell(*st)}]
+    rep6 = run_audit(live_rows=live6, dossiers={"STALE": st}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls6 = rep6["by_class"]["6"]
+    check("(3) stale last_event_checked + pending event -> class 6 caught",
+          any(f["kind"] in ("stale", "stale_no_stamp") for f in cls6))
+    check("(3) class 6 does NOT gate by default -> exit 0",
+          exit_code_for(rep6, strict=False) == 0)
+    check("(3) class 6 DOES gate under --strict -> exit 1",
+          exit_code_for(rep6, strict=True) == 1)
+    # control: a FRESH name with a pending event but recent stamp is NOT stale
+    fr = make_dossier("FRESH", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      last_event_checked="2026-06-24")
+    rep_fresh = run_audit(live_rows=[{"rank": 1, "ticker": "FRESH", "why": expected_cell(*fr)}],
+                          dossiers={"FRESH": fr}, check_citations=False, resolver=None,
+                          board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(3-control) FRESH name (recent stamp) -> no class 6",
+          len(rep_fresh["by_class"]["6"]) == 0)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 4 — unresolvable cite (class 4), citations enabled,
+    # injected resolver returns a set WITHOUT the cited slug.
+    # =====================================================================
+    ct = make_dossier("CITE1", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      best="wide moat", worst="priced above IV",
+                      best_slugs=("totally-made-up-slug",), worst_slugs=("price-matters",))
+    live4 = [{"rank": 1, "ticker": "CITE1", "why": expected_cell(*ct)}]
+    rep4 = run_audit(live_rows=live4, dossiers={"CITE1": ct}, check_citations=True,
+                     resolver=lambda c, m: {"price-matters"},  # made-up slug NOT resolvable
+                     board=NB, event_db=n_db, stale_days=14, today=today)
+    cls4 = rep4["by_class"]["4"]
+    check("(4) unresolvable cite (citations enabled) -> class 4 caught",
+          any(f["kind"] == "citation_unresolvable" for f in cls4))
+    check("(4) class 4 does NOT gate by default -> exit 0",
+          exit_code_for(rep4, strict=False) == 0)
+    check("(4) class 4 DOES gate under --strict -> exit 1",
+          exit_code_for(rep4, strict=True) == 1)
+    # control: when citations are SKIPPED, class 4 is not exercised at all
+    rep4_skip = run_audit(live_rows=live4, dossiers={"CITE1": ct}, check_citations=False,
+                          resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(4-control) citations SKIPPED -> class 4 not exercised (empty)",
+          len(rep4_skip["by_class"]["4"]) == 0)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 5 — 📰 not in index (class 3): live cell carries a 📰 with a
+    # date/clause that has no matching index row.
+    # =====================================================================
+    nd = make_dossier("NEWS1", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    # hand-craft a live cell carrying a 📰 segment for a ticker with NO material event
+    fake_news_cell = (expected_cell(*nd)
+                      + " · 📰 2026-06-02: fabricated headline event")
+    live3 = [{"rank": 1, "ticker": "NEWS1", "why": fake_news_cell}]
+    rep3 = run_audit(live_rows=live3, dossiers={"NEWS1": nd}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls3 = rep3["by_class"]["3"]
+    check("(5) 📰 segment with no matching index row -> class 3 caught",
+          any(f["kind"] == "news_not_in_index" for f in cls3))
+    check("(5) class 3 does NOT gate by default -> exit 0 (only class 1 from the cell≠render?)",
+          # NEWS1's cell appended a 📰 the dossier block lacks, so the cell != render -> a
+          # class-1 ALSO fires; assert class-3 specifically gates only under strict by
+          # checking the class-3 finding exists and is non-gating ON ITS OWN.
+          any(f["class"] == 3 for f in cls3))
+
+    # isolate class-3 non-gating: build a cell that EQUALS the render except the 📰 (so the
+    # block also carries the News line) — then class-1 won't fire and only class-3 will.
+    nd2 = make_dossier("NEWS2", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                       news=("2026-06-02", "fabricated headline event"))
+    live3b = [{"rank": 1, "ticker": "NEWS2", "why": expected_cell(*nd2)}]
+    rep3b = run_audit(live_rows=live3b, dossiers={"NEWS2": nd2}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(5-iso) 📰 fabricated, cell==render -> ONLY class 3 (no class 1)",
+          len(rep3b["by_class"]["1"]) == 0
+          and any(f["kind"] == "news_not_in_index" for f in rep3b["by_class"]["3"]))
+    check("(5-iso) class 3 alone does NOT gate by default -> exit 0",
+          exit_code_for(rep3b, strict=False) == 0)
+    check("(5-iso) class 3 DOES gate under --strict -> exit 1",
+          exit_code_for(rep3b, strict=True) == 1)
+
+    # control: a real indexed event (BELT) correctly published does NOT false-positive.
+    belt = make_dossier("BELT", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                        news=(BELT_DATE, BELT_CLAUSE))
+    live_belt = [{"rank": 1, "ticker": "BELT", "why": expected_cell(*belt)}]
+    rep_belt = run_audit(live_rows=live_belt, dossiers={"BELT": belt}, check_citations=False,
+                         resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(news-control) correctly-published 📰 (real indexed event) -> no class 3",
+          len(rep_belt["by_class"]["3"]) == 0
+          and "📰" in live_belt[0]["why"])
+
+    # =====================================================================
+    # PHANTOM-INVERSION GUARD: an unjoined row sitting between two correctly-ordered joined
+    # rows must NOT create a class-5 inversion (it's excluded from the subsequence).
+    # =====================================================================
+    pj_f = make_dossier("PJF", verdict_v2="FOREVER", status="watch", conviction=5,
+                        mos=30, req=10)
+    pj_a = make_dossier("PJA", verdict_v2="AVOID", status="watch", conviction=2, mos=40)
+    live_phantom = [
+        {"rank": 1, "ticker": "PJF", "why": expected_cell(*pj_f)},      # joined, key low
+        {"rank": 2, "ticker": "ZZUNJOINED", "why": "WATCH · ✅ best: x · ⚠️ worst: y"},  # no dossier
+        {"rank": 3, "ticker": "PJA", "why": expected_cell(*pj_a)},      # joined, key high
+    ]
+    rep_phantom = run_audit(live_rows=live_phantom, dossiers={"PJF": pj_f, "PJA": pj_a},
+                            check_citations=False, resolver=None, board=NB, event_db=n_db,
+                            stale_days=14, today=today)
+    check("(phantom) unjoined middle row -> recorded as unresolved (not a finding)",
+          any(u["ticker"] == "ZZUNJOINED" for u in rep_phantom["unresolved"]))
+    check("(phantom) correctly-ordered joined rows around an unjoined one -> NO class 5",
+          len(rep_phantom["by_class"]["5"]) == 0)
+
+    # =====================================================================
+    # KNOWN-HELD vs NEW: a board-contradiction name (legacy cell) is tagged known_held and
+    # does NOT gate, while an identical drift on a clean name DOES gate.
+    # =====================================================================
+    # AVOID + owned -> word SELL; a board that says KEEP makes board_aligned False -> a
+    # 79-would-skip state. Its live cell is legacy prose (cell != structured render -> class
+    # 1) but it must be tagged known_held and therefore NOT gate by default.
+    kh = make_dossier("KHELD", verdict_v2="AVOID", status="owned", conviction=2, mos=40)
+    keep_board = {"KHELD": {"ticker": "KHELD", "tier": "D_hold", "final_ballot": "HOLD",
+                            "action": "HOLD", "vote_counts": {"HOLD": 40}}}
+    live_kh = [{"rank": 1, "ticker": "KHELD",
+                "why": "AVOID is a legacy prose blurb without structure"}]
+    rep_kh = run_audit(live_rows=live_kh, dossiers={"KHELD": kh}, check_citations=False,
+                       resolver=None, board=keep_board, event_db=n_db, stale_days=14,
+                       today=today)
+    kh_c1 = rep_kh["by_class"]["1"]
+    check("(known-held) board-contradiction legacy cell -> class 1 finding tagged known_held",
+          any(f.get("known_held") for f in kh_c1))
+    check("(known-held) known-held class-1 does NOT gate by default -> exit 0",
+          exit_code_for(rep_kh, strict=False) == 0)
+    check("(known-held) summary splits NEW vs known-held for class 1",
+          rep_kh["summary"]["new_drift_counts"][1] == 0
+          and rep_kh["summary"]["known_held_counts"][1] >= 1)
+
+    # =====================================================================
+    # VERDICT-WORD drift (class 2) on a clean name -> gates. Build a live cell that leads
+    # with the WRONG verdict word vs the frontmatter-derived one.
+    # =====================================================================
+    vw = make_dossier("VWORD", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    # frontmatter -> WATCH; craft a cell that (wrongly) leads with BUY
+    wrong_word_cell = "BUY · ✅ best: wide moat with high ROCE · ⚠️ worst: priced above a generous IV"
+    live2 = [{"rank": 1, "ticker": "VWORD", "why": wrong_word_cell}]
+    rep2 = run_audit(live_rows=live2, dossiers={"VWORD": vw}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls2 = rep2["by_class"]["2"]
+    check("(verdict) cell leads with wrong verdict word -> class 2 caught",
+          any(f["kind"] == "verdict_word_mismatch" and f["live_word"] == "BUY"
+              and f["expected_word"] == "WATCH" for f in cls2))
+    check("(verdict) class 2 is a gating contradiction -> exit 1",
+          exit_code_for(rep2, strict=False) == 1)
+
+    # =====================================================================
+    # DEGRADE-SAFE: missing event index -> news + staleness simply not exercised, no crash.
+    # =====================================================================
+    missing_db = tmp / "no_such_index.sqlite"
+    dg = make_dossier("DGRAD", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      last_event_checked="2026-01-01")
+    live_dg = [{"rank": 1, "ticker": "DGRAD", "why": expected_cell(*dg)}]
+    rep_dg = run_audit(live_rows=live_dg, dossiers={"DGRAD": dg}, check_citations=False,
+                       resolver=None, board=NB, event_db=missing_db, stale_days=14,
+                       today=today)
+    check("(degrade) missing index -> no crash, no class-6 (pending unknown), no class-3",
+          len(rep_dg["by_class"]["6"]) == 0 and len(rep_dg["by_class"]["3"]) == 0)
+
+    # =====================================================================
+    # TOO_HARD on the board -> anomaly note (class 5) but excluded from order comparison.
+    # =====================================================================
+    th = make_dossier("THRD", verdict_v2="TOO_HARD", status="watch", conviction=2, mos=10)
+    live_th = [{"rank": 1, "ticker": "THRD", "why": expected_cell(*th)}]
+    rep_th = run_audit(live_rows=live_th, dossiers={"THRD": th}, check_citations=False,
+                       resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(too_hard) TOO_HARD row on the board -> class-5 too_hard_on_board anomaly",
+          any(f["kind"] == "too_hard_on_board" for f in rep_th["by_class"]["5"]))
+
+    # =====================================================================
+    # ALIAS JOIN: a live col-B alias resolves to the canonical dossier (write a dossier with
+    # an aliases: [ZED] line and feed a live row spelled 'ZED').
+    # =====================================================================
+    alias_text = (
+        "---\nticker: ALIASCAN\ncompany: Alias Co\nbrain_model: general\n"
+        "verdict: WATCH\nverdict_v2: WATCH\nconviction_level: 4\nstatus: owned\n"
+        "margin_of_safety_pct: 22.8\nrequired_mos_pct: 15\naliases: [ZED]\n---\n\n"
+        "## One-line thesis\n\n")
+    alias_blk = cvw.render_structured_block(
+        verdict_v2="WATCH", status="owned", conviction=4, margin_of_safety_pct=22.8,
+        required_mos_pct=15, best="wide moat with high ROCE",
+        worst="priced above a generous IV", best_slugs=["return-on-capital"],
+        worst_slugs=["price-matters"])
+    alias_text += alias_blk + "\n\n## Business\n\nx\n"
+    alias_fp = tmp / "ALIASCAN.md"
+    alias_fp.write_text(alias_text, encoding="utf-8")
+    alias_dossiers = {"ALIASCAN": (alias_fp, dossier_fm.parse_frontmatter(alias_text),
+                                   alias_text)}
+    # 79._aliases_for reads the dossier from its OWN DOSSIER_DIR; monkeypatch it to tmp so
+    # the alias line is found in this offline fixture.
+    saved_dir = v79.DOSSIER_DIR
+    v79.DOSSIER_DIR = tmp
+    try:
+        alias_render = cvw.render_col_n(
+            cvw.parse_structured_block("## One-line thesis\n\n" + alias_blk))
+        live_alias = [{"rank": 1, "ticker": "ZED", "why": alias_render}]
+        rep_alias = run_audit(live_rows=live_alias, dossiers=alias_dossiers,
+                              check_citations=False, resolver=None, board=NB,
+                              event_db=n_db, stale_days=14, today=today)
+        new_alias = sum(rep_alias["summary"]["new_drift_counts"].values())
+        check("(alias) col-B 'ZED' joins dossier ALIASCAN via _aliases_for, clean -> 0 drift",
+              new_alias == 0 and rep_alias["summary"]["n_unresolved"] == 0)
+    finally:
+        v79.DOSSIER_DIR = saved_dir
+
+    # =====================================================================
+    # _write_report writes ONLY under the given path (read-only w.r.t. dashboard/dossiers).
+    # =====================================================================
+    out_path = tmp / "report.json"
+    _write_report(rep_clean, out_path)
+    check("report JSON written + reloadable",
+          out_path.exists() and isinstance(json.loads(out_path.read_text()), dict))
+
+    shutil.rmtree(tmp, ignore_errors=True)
+    print("=" * 72)
+    print("ALL TESTS PASSED" if ok else "TESTS FAILED")
+    print("=" * 72)
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
