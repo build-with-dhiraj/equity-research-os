@@ -16,11 +16,18 @@ const { spec, colors } = JSON.parse(await fs.readFile("/tmp/link_spec.json", "ut
 const rgb = (a) => ({ red: a[0], green: a[1], blue: a[2] });
 
 // E1: compute legend position dynamically — land 2 rows below the last data row.
-// spec[].row uses 1-based sheet row numbers; the highest one is the last data row.
-// Fall back to DATA_MAX_ROWS + 3 (header offset) if spec is empty.
-const lastDataRow = spec.length > 0
-  ? Math.max(...spec.map((s) => s.row))
-  : DATA_MAX_ROWS + 3;
+// spec[].row uses 1-based sheet row numbers, but those only cover Substack-linked
+// rows, which may NOT be the bottom of the data block (the dashboard has many
+// non-Substack rows below the last linked one). Using max(spec.row) would drop the
+// legend INSIDE the data and overwrite real stocks. So prefer an explicit
+// LEGEND_AFTER_ROW (the TRUE last data row, 1-based) when provided.
+// Fall back to max(spec.row), then DATA_MAX_ROWS + 3 (header offset) if spec is empty.
+const legendAfterEnv = Number(process.env.LEGEND_AFTER_ROW);
+const lastDataRow = Number.isFinite(legendAfterEnv) && legendAfterEnv > 0
+  ? legendAfterEnv
+  : spec.length > 0
+    ? Math.max(...spec.map((s) => s.row))
+    : DATA_MAX_ROWS + 3;
 // E1: was hardcoded at rowIndex 71 (sheet row 72), which is now INSIDE the 124-row data block.
 const legendLabelIndex = lastDataRow + 1; // 0-indexed: lastDataRow is 1-based, so +1 = skip 1 blank row
 const legendTagsIndex = legendLabelIndex + 1;
@@ -56,6 +63,7 @@ const tags = [
   ["Karan Shah", colors["Karan Shah"]],
   ["The Megatrend Investor", colors["The Megatrend Investor"]],
   ["Dhruva", colors["Dhruva"]],
+  ["Neel Chhabra", colors["Neel Chhabra"]],
   ["● newly added (no link)", [0, 0, 0]],
 ];
 requests.push({
