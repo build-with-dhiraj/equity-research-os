@@ -5,10 +5,11 @@ company: "Suzlon Energy Ltd"
 sector: Industrials
 brain_model: capital-goods
 machinery: v2
-graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
-conviction_level: 3
+graded: 2026-06-26
+last_event_checked: 2026-05-29
+verdict: AVOID
+verdict_v2: AVOID
+conviction_level: 2
 understanding: in
 status: owned
 filter_1_circle: pass
@@ -21,18 +22,18 @@ iv_low: 31
 iv_base: 42
 iv_high: 56
 intrinsic_value_estimate: 42
-buy_below: 32
+buy_below: 25
 sell_target: 56
 current_price: 59.37
 margin_of_safety_pct: -41.4
-required_mos_pct: 25
+required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
 kill_criteria:
   - "MoS stays below required 25% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[competitive-advantages-increase-value-over-time]]"
   - "[[margin-of-safety]]"
 ---
 
@@ -45,9 +46,10 @@ cites_principles:
 
 ## One-line thesis
 
-**Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Operates in an essential, capital-intensive industry with sustainable return potential [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Verdict:** SELL (AVOID, conviction 2/5)
+**Best:** Has a growing competitive advantage in a capital-intensive industry [[competitive-advantages-increase-value-over-time]]
 **Worst:** Stock trades well above intrinsic value with no margin of safety [[margin-of-safety]]
+**News:** 2026-06-25 — secures major order
 
 
 ## What the business actually does (in plain terms)
