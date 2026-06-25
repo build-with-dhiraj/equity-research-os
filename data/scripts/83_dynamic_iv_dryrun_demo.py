@@ -176,17 +176,24 @@ def run_demo() -> int:
     # synthetic 3-name dashboard incl. the re-graded ticker. The oracle is the re-graded
     # dossier; proposed carries the NEW verdict/conv/iv for `tk` (a legitimate re-grade) and a
     # pure reorder of the other two.
+    new_v = dec_a["proposed"]["verdict_v2"]
+    new_c = dec_a["proposed"]["conviction_level"]
+    new_iv = dec_a["proposed"]["iv_base"]
+    # The LIVE grid's verdict/conv for `tk` must reflect the SAME re-graded grade as the oracle
+    # (= what the Stage-3 re-grade already wrote to the dossier). 82's pre-write carried-cell
+    # check (assert_after_matches_oracle on `current`) asserts live verdict/conv == oracle,
+    # because multi_insert_dashboard.js carries col-D/col-M byte-for-byte; a stale pre-event
+    # grade here would (correctly) abort. iv_base stays the pre-event fm_iv_base on purpose —
+    # the demo's whole point is that the re-rank MOVES the IV (proposed carries new_iv), and the
+    # carried-cell check is verdict+conv only (the thin grid has no raw iv_base column).
     current_grid = [
-        {"ticker": tk, "rank": 1, "verdict": cur_verdict, "conv": 3, "iv_base": fm_iv_base,
+        {"ticker": tk, "rank": 1, "verdict": new_v, "conv": new_c, "iv_base": fm_iv_base,
          "why": "pre-event"},
         {"ticker": "IGI", "rank": 2, "verdict": "WATCH", "conv": 4, "iv_base": 400,
          "why": "trust moat"},
         {"ticker": "AWL", "rank": 3, "verdict": "WATCH", "conv": 3, "iv_base": 260,
          "why": "thin moat"},
     ]
-    new_v = dec_a["proposed"]["verdict_v2"]
-    new_c = dec_a["proposed"]["conviction_level"]
-    new_iv = dec_a["proposed"]["iv_base"]
     proposed_grid = [
         {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
          "why": "trust moat"},
