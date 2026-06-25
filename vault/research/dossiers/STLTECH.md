@@ -30,9 +30,8 @@ required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
 cites_principles:
-  - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[seek-durable-moats-and-quality-management]]"
 ---
 
 # Sterlite Technologies Ltd (STLTECH)
@@ -47,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** May-2026 order-book catalyst — $1.11B optical-connectivity supply deal (to Mar-2029) + >$1B AI-data-centre contract — is real demand, but advantage is eroding not growing, so it supports volume, not a moat [[competitive-advantages-increase-value-over-time]]
-**Worst:** OFC is a commoditising business (share 12%→8%, ROCE ~7.75% on a ~P/E-594, net debt ~Rs1,942cr, MoS −120%); large orders accrue to customers not owners, so AVOID stands on leverage/valuation [[technology-can-destroy-commodity-businesses]]
+**Best:** Locked hyperscaler contract anchors long-term fibre demand [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Stock price far exceeds fair value for a cyclical, low-moat business [[seek-durable-moats-and-quality-management]]
+**News:** 2026-06-25 — Sterlite Technologies Launches QIP, Shares Surge
 
 
 ## What the business actually does (in plain terms)

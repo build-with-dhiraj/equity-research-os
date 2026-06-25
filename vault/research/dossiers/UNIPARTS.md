@@ -27,21 +27,12 @@ current_price: 681.3
 margin_of_safety_pct: -30.7
 required_mos_pct: 40
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Buy-trigger, not kill: "through-cycle earnings power proven to STEP UP, not just recover. FY26 PAT Rs 158cr is a sharp rebound off the FY25 trough (Rs 88cr) but is still below the FY23 peak (Rs 205cr). Watch for a new peak that exceeds FY23 on a clean 12-month basis before underwriting growth — until then this is a recovering cyclical, not a compounder."
 - "Working-capital discipline breaks: "the WC ~Rs 586cr (inventory + receivables heavy, typical of export forging/machining) balloons faster than sales, FCF turns negative across a down-cycle, or the near-net-cash balance sheet (D/E ~0.18) is levered up to fund it. 4-yr FCF has been positive every year (Rs 221->164->149->144cr) but is DECLINING — that trend turning negative is the signature to kill on."
 cites_principles:
-  - "[[technology-can-destroy-commodity-businesses]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
 ---
 
 # Uniparts India Ltd (UNIPARTS)
@@ -51,7 +42,9 @@ cites_principles:
 
 ## One-line thesis
 
-Uniparts India is a decent, asset-light, near-net-cash maker of off-highway-vehicle components (3-point linkage systems and precision-machined parts) for global agriculture and construction-equipment
+**Verdict:** AVOID (AVOID, conviction 2/5)
+**Best:** Certified precision metalworking earns repeat business from global OEMs [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Cyclical, export-dependent demand makes earnings volatile and risky [[avoid-commoditized-businesses]]
 
 
 ## What the business actually does (in plain terms)

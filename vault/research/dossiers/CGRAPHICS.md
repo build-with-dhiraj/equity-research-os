@@ -3,8 +3,9 @@ note_type: dossier
 ticker: CGRAPHICS
 company: "Creative Graphics Solutions India Ltd"
 sector: "Specialty packaging — flexographic printing plates + high-barrier pharma packaging (Alu-Alu / PVDC)"
-status: researched
+verdict: WATCH
 conviction_level: 2
+status: researched
 filter_1_circle: pass
 filter_2_moat: partial
 filter_3_owner_earnings: fail
@@ -14,31 +15,29 @@ filter_6_opportunity_cost: fail
 intrinsic_value_estimate: 127.0
 current_price: 147.4
 margin_of_safety_pct: -16.2
-verdict: WATCH
-cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[industry-context-matters]]"
-  - "[[invest-in-businesses-with-durable-economics-and-honest-management-at-sensible-pr]]"
-  - "[[wonderful-businesses-at-fair-prices]]"
-  - "[[avoid-easy-lending-bubbles]]"
+created: 2026-06-16
+- "Debt-funded roll-up breaks: "net debt has climbed from ~Rs 24cr (FY23) to ~Rs 95cr gross (FY26) while OCF turned negative — a financing-led growth model that snaps if credit tightens or a single customer/segment disappoints."
+- "Pharma-packaging (now ~60% of revenue) commoditizes: "Alu-Alu cold-form foil and PVDC films are capital-equipment-driven barriers, not brand/IP moats — if peers add capacity, margins compress toward commodity-converter economics (the vault's central warning for this business)."
+- "SME-listing governance / promoter realisation: "recently IPO'd (Apr-2024) NSE-SME first-generation-promoter company; a promoter exit, related-party leakage (Wahren India subsidiary), or aggressive accounting would impair a thinly-traded micro-cap fast."
 kill_criteria:
   - "Free cash flow stays negative — the Alu-Alu/PVDC scale-up keeps consuming more cash than the flexography core throws off, financed by ever-rising debt. Four straight years of negative FCF is the thesis-killer; this is a 'growth that destroys cash' pattern until proven otherwise."
   - "Pharma-packaging (now ~60% of revenue) commoditizes: Alu-Alu cold-form foil and PVDC films are capital-equipment-driven barriers, not brand/IP moats — if peers add capacity, margins compress toward commodity-converter economics (the vault's central warning for this business)."
   - "Debt-funded roll-up breaks: net debt has climbed from ~Rs 24cr (FY23) to ~Rs 95cr gross (FY26) while OCF turned negative — a financing-led growth model that snaps if credit tightens or a single customer/segment disappoints."
   - "SME-listing governance / promoter realisation: recently IPO'd (Apr-2024) NSE-SME first-generation-promoter company; a promoter exit, related-party leakage (Wahren India subsidiary), or aggressive accounting would impair a thinly-traded micro-cap fast."
-created: 2026-06-16
+cites_principles:
+  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
+  - "[[moats-matter-in-commodity-industries]]"
 ---
 
 # Creative Graphics Solutions India Ltd (CGRAPHICS)
 
-## One-line thesis (the bull case, fairly stated)
+## One-line thesis
 
-CGRAPHICS is India's largest organized flexographic printing-plate processor (~15-17% organized share) using that cash-generative, sticky core to fund a scale-up into high-barrier pharma packaging — Alu-Alu cold-form blister foil and PVDC-coated films via its Wahren India subsidiary — which is now ~60% of revenue and growing ~90% YoY. The bull (91capital) frames it as "cash-generative flexography funds a high-barrier pharma-packaging scale-up at ~15x trailing." The business is understandable and the topline growth is real (Rs 90cr → Rs 346cr revenue, FY23→FY26). **But the binding test is owner-earnings, and on that test the thesis does not yet hold:** the "cash-generative core" is not, in aggregate, generating free cash — the consolidated entity has burned cash every year of its public life, funding the pharma build-out with debt rather than internal cash flow.
+**Verdict:** WATCH (WATCH, conviction 2/5)
+**Best:** Largest organized flexographic plate maker with sticky customer relationships in a fragmented market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Pharma-packaging margins are falling as capacity floods in and free cash flow stays negative [[avoid-commoditized-businesses]] [[moats-matter-in-commodity-industries]]
+
 
 ## What the business actually does (in plain terms)
 

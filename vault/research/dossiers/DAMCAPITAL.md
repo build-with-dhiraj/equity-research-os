@@ -28,7 +28,6 @@ current_price: 154.99
 margin_of_safety_pct: 15.7
 required_mos_pct: 25
 clears_bar: false
-kill_criteria: 
 created: 2026-06-16
 - "Key-man / culture failure: "the moat IS Dharmesh Mehta ('Mr. DAM') plus a small senior team and a low-politics, employee-owned culture. His departure, incapacitation, or a wave of senior-banker attrition to a bulge-bracket competitor would impair the franchise structurally — this is the dominant, named risk for an intangible people-moat ([[moats-are-constantly-under-threat]])."
 - "Reputation / mandate-integrity event: "a mis-priced or mis-marketed marquee IPO, a regulatory censure, or a 'Left Lead' deal that blows up would erode the trust that is the entire asset. For a promoter-driven bank, lost issuer trust is not a fine — it is the business."
@@ -37,23 +36,17 @@ created: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 3.5
 cites_principles:
-  - "[[skin-in-the-game-mortgage-lending]]"
-  - "[[capital-allocation-matters]]"
-  - "[[discipline-in-lending-creates-extraordinary-returns]]"
-  - "[[limit-leverage-and-complexity-in-banking]]"
-  - "[[leverage-increases-risk-and-expected-returns]]"
-  - "[[seek-companies-with-strong-capital-return]]"
-  - "[[align-incentives-with-downside-risk]]"
-  - "[[prioritize-corporate-culture-and-morality]]"
-  - "[[skin-in-the-game-in-lending]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[prioritize-corporate-culture-and-morality]]"
 ---
 
 # DAM Capital Advisors Ltd (DAMCAPITAL)
 
 ## One-line thesis
 
-DAM Capital is a genuinely high-quality, asset-light, ~debt-free promoter-driven merchant bank run by a credible owner-operator (Dharmesh Mehta, who bought the business in a 2018 management buyout) —
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** Strong returns persist due to a narrow but real trust-based moat in a tough market [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Key-man risk means the moat could vanish if senior leaders exit [[prioritize-corporate-culture-and-morality]]
 
 
 ## What the business actually does (in plain terms)
