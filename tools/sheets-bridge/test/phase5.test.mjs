@@ -370,6 +370,86 @@ test("source guard: multi_insert carry path re-stamps link at rowValues[14], not
   });
 });
 
+// ---------------------------------------------------------------------------
+// Pure re-rank empty-batch guard — multi_insert_dashboard.js firstNew.
+// On a PURE re-rank (zero is_new rows, e.g. headwindow re-rank where
+// new_stocks_headwindow.json = {}), Math.min(...[]) returns Infinity, which
+// made the rewrite loop skip EVERY row (rank < Infinity) and emit an empty
+// requests[] → Sheets batchUpdate 400 "Must specify at least one request".
+// firstNew must default to 1 so all rows are rewritten. A static source-parse
+// guard below pins the real file so this copied logic cannot drift.
+// ---------------------------------------------------------------------------
+console.log("\n--- Pure re-rank: firstNew empty-batch guard ---");
+
+// firstNew logic copied verbatim from multi_insert_dashboard.js line 133.
+function computeFirstNew(order) {
+  const newRanks = order.filter((o) => o.is_new).map((o) => o.rank);
+  return newRanks.length ? Math.min(...newRanks) : 1;
+}
+
+test("pure re-rank (zero is_new): firstNew is 1, not Infinity", () => {
+  const order = [];
+  for (let i = 1; i <= 241; i++) order.push({ rank: i, ticker: `T${i}`, is_new: false });
+  const firstNew = computeFirstNew(order);
+  assert.equal(firstNew, 1, `firstNew must be 1 on a pure re-rank, got: ${firstNew}`);
+  assert.notEqual(firstNew, Infinity, "firstNew must NOT be Infinity");
+});
+
+test("pure re-rank: rewrite loop emits one request per row (non-empty)", () => {
+  const order = [];
+  for (let i = 1; i <= 241; i++) order.push({ rank: i, ticker: `T${i}`, is_new: false });
+  const firstNew = computeFirstNew(order);
+  // mirror the request-building loop's gate (line 137): rows below firstNew skipped
+  const written = order.filter((o) => o.rank >= firstNew).length;
+  assert.equal(written, order.length,
+    `every row must be rewritten on a pure re-rank, got ${written}/${order.length}`);
+  assert.ok(written > 0, "requests must be non-empty (would be 0 with the old Math.min(...[]) bug)");
+});
+
+test("old Math.min(...[]) behavior would have skipped every row (sanity)", () => {
+  const order = [];
+  for (let i = 1; i <= 241; i++) order.push({ rank: i, ticker: `T${i}`, is_new: false });
+  // reproduce the pre-fix expression
+  const oldFirstNew = Math.min(...order.filter((o) => o.is_new).map((o) => o.rank));
+  assert.equal(oldFirstNew, Infinity, "pre-fix firstNew was Infinity (the bug)");
+  const writtenOld = order.filter((o) => o.rank >= oldFirstNew).length;
+  assert.equal(writtenOld, 0, "pre-fix loop would emit ZERO requests → empty batchUpdate 400");
+});
+
+test("mixed order (has is_new): firstNew is the min new rank (unchanged behavior)", () => {
+  const order = [
+    { rank: 1, ticker: "A", is_new: false },
+    { rank: 2, ticker: "B", is_new: true },
+    { rank: 3, ticker: "C", is_new: false },
+    { rank: 4, ticker: "D", is_new: true },
+  ];
+  assert.equal(computeFirstNew(order), 2, "firstNew must be the min is_new rank when new rows exist");
+});
+
+test("source guard: multi_insert firstNew guards the empty-array case (not raw Math.min)", () => {
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../multi_insert_dashboard.js", import.meta.url),
+      "utf8"
+    );
+    // The production firstNew must NOT spread the filtered array straight into
+    // Math.min (that yields Infinity on a pure re-rank). It must guard length.
+    const hasRawSpreadMathMin =
+      /Math\.min\(\.\.\.order\.filter\(\(o\)\s*=>\s*o\.is_new\)\.map/.test(src);
+    assert.ok(
+      !hasRawSpreadMathMin,
+      "multi_insert_dashboard.js must NOT use Math.min(...order.filter(is_new).map(...)) directly — it returns Infinity on a pure re-rank"
+    );
+    assert.ok(
+      /newRanks\.length\s*\?\s*Math\.min\(\.\.\.newRanks\)\s*:\s*1/.test(src),
+      "firstNew must default to 1 when there are no new rows (newRanks.length ? Math.min(...newRanks) : 1)"
+    );
+  }).catch((e) => {
+    console.error(`  FAIL  (async firstNew source guard): ${e.message}`);
+    failed++;
+  });
+});
+
 // Give async checks a tick to settle
 await new Promise((r) => setTimeout(r, 200));
 

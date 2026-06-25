@@ -129,8 +129,9 @@ function buildNewRow(spec, r, rank) {
   return buildRowCells(p, colBFormat);
 }
 
-// first insertion point = min new rank; only rewrite from there down
-const firstNew = Math.min(...order.filter((o) => o.is_new).map((o) => o.rank));
+// first insertion point = min new rank; on a pure re-rank (no new rows) rewrite from rank 1
+const newRanks = order.filter((o) => o.is_new).map((o) => o.rank);
+const firstNew = newRanks.length ? Math.min(...newRanks) : 1;
 const requests = [];
 const plan = [];
 for (const o of order) {
