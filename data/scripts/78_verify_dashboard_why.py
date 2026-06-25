@@ -29,18 +29,18 @@ GATES (per synthesized ticker)
      the JSON. Synthesis must never have drifted the word from the live verdict_v2.
   5. Render budget — the rendered col-N string is <=320 chars and is not cut
      mid-word (no trailing partial token before an ellipsis).
-  7. Board alignment — the verdict WORD must not CONTRADICT the democratic-board
-     consensus. RE-DERIVED here independently: the checker re-loads
-     democratic_decisions.json and re-runs coln_board_align.word_vs_directive on
-     the word re-derived in Gate 4 (it does NOT trust the maker's emitted
-     board_aligned — it recomputes it, exactly like Gate 4 recomputes the word).
-     * voted name (has a consensus row): contradiction (board EXIT + BUY, or
-       board KEEP + SELL/AVOID) => FAIL.
-     * unvoted name (3-director panel): the checker cannot cheaply re-run the
-       panel (LanceDB), so it CONFIRMS the maker did not publish a contradiction —
-       i.e. the JSON's board_aligned must be True (a maker that recorded
-       board_aligned False here would already have routed 'board' to NEEDS_REVIEW).
-     A FAIL marks the name for human review (never silently published).
+  7. Board alignment — ADVISORY SIGNAL, NEVER A PUBLICATION VETO (user directive
+     2026-06-26). The binding Munger/Buffett CIO (vault) verdict is PRIMARY; the
+     56-director board panel is ADVISORY. The checker still RE-DERIVES alignment
+     independently (re-loads democratic_decisions.json + re-runs
+     coln_board_align.word_vs_directive on the Gate-4 word; it does NOT trust the
+     maker's emitted board_aligned) and RECORDS any contradiction (board EXIT + BUY,
+     or board KEEP + SELL/AVOID) into the report's board_contradictions map — so the
+     contradiction remains a surfaced adjudication item for the user. But a board
+     contradiction does NOT append to `fails`: it cannot block verification or col-N
+     publication. col-N is published for EVERY row, including AVOID / board-misaligned
+     names, showing the binding-CIO verdict; board-contradictions are recorded for
+     human adjudication (here + in 81's contradiction report), not blocked.
   8. News consistency — the 📰 segment is REPORTAGE re-derived from the SAME source
      of truth the maker read: the event index (data/state/event_index.sqlite). The
      checker does NOT trust the maker's news_event; it re-reads the latest material
@@ -525,31 +525,23 @@ def verify_one(rec: dict, *, skip_citation: bool,
     # render <=320 with the segment. Degrade-safe; never raises.
     fails += gate_news(rec, parsed, word_re, event_db=event_db)
 
-    # Gate 7: board alignment — RE-DERIVED independently from the board file.
-    # The checker does NOT trust the maker's emitted board_aligned; it recomputes
-    # it for voted names (re-load consensus + re-run word_vs_directive on word_re),
-    # exactly as Gate 4 recomputes the verdict word.
+    # Gate 7: board alignment — ADVISORY SIGNAL, NEVER A PUBLICATION VETO.
+    # The binding Munger/Buffett CIO (vault) verdict is PRIMARY; the 56-director
+    # board panel is ADVISORY. A board contradiction is COMPUTED + RECORDED here so
+    # it remains a surfaced adjudication item for the user (see evaluate()'s
+    # board_contradictions + 81's contradiction report) — but it does NOT append to
+    # `fails`, so it cannot block verification or col-N publication. (User directive
+    # 2026-06-26: analyse AVOID / board-misaligned names exactly like any other stock.)
+    # The checker still RE-DERIVES alignment independently (it does not trust the
+    # maker's emitted board_aligned), exactly as Gate 4 re-derives the verdict word —
+    # the result is recorded, not enforced.
     bmap = _board_map(board)
     bres = cba.board_aligned(tk, word_re, bmap)
-    if bres["has_decision"]:
-        # voted name: a direct contradiction is a hard FAIL (route to human review)
-        if not bres["aligned"]:
-            fails.append(f"{tk}: verdict word {word_re} CONTRADICTS board "
-                         f"({bres['board_basis']}) — {bres['reason']}")
-        # and the maker must have recorded the same alignment it now re-derives
-        if rec.get("board_aligned") is not None and \
-                bool(rec.get("board_aligned")) != bool(bres["aligned"]):
-            fails.append(f"{tk}: maker board_aligned={rec.get('board_aligned')} != "
-                         f"re-derived {bres['aligned']} (board-gate drift)")
-    else:
-        # unvoted name: the checker can't cheaply re-run the LanceDB 3-director
-        # panel, so it CONFIRMS the maker did not publish a contradiction. A maker
-        # that found a panel contradiction records board_aligned False (and routes
-        # 'board' to NEEDS_REVIEW) — publishing that without review is the failure.
-        if rec.get("board_aligned") is False:
-            fails.append(f"{tk}: 3-director panel found a contradiction "
-                         f"(board_aligned False: {rec.get('board_basis')}) — "
-                         f"must go to human review, not be published")
+    rec["_board_aligned_re"] = bres["aligned"]      # re-derived alignment (None if unvoted)
+    rec["_board_basis_re"] = bres["board_basis"]
+    # NOTE: no fails.append here. Voted-name contradictions, maker board-gate drift,
+    # and unvoted-panel contradictions are all RECORDED (above + in evaluate()),
+    # never blocking — the board never vetoes col-N.
 
     # Gate 3: citation resolvability (skipped offline)
     if not skip_citation:
@@ -605,9 +597,14 @@ def evaluate(syn_dir: Path, *, only: str | None, skip_citation: bool,
         "recall_detail": recall_detail,
         "needs_review": {r["ticker"]: r.get("needs_review", [])
                          for r in recs if r.get("needs_review")},
+        # Board contradictions are RECORDED for human adjudication (advisory), never
+        # blocking. We surface BOTH the maker's emitted contradiction AND the checker's
+        # INDEPENDENTLY re-derived one (_board_aligned_re, set in verify_one) so a
+        # contradiction is captured even though it no longer gates publication.
         "board_contradictions": {
-            r["ticker"]: r.get("board_basis")
-            for r in recs if r.get("board_aligned") is False},
+            r["ticker"]: (r.get("_board_basis_re") or r.get("board_basis"))
+            for r in recs
+            if (r.get("_board_aligned_re") is False) or (r.get("board_aligned") is False)},
         "stop_done": stop_done,
     }
 
@@ -786,10 +783,12 @@ def _test() -> int:
     check("one failing record -> stop_done False", rep_bad["stop_done"] is False)
 
     # -----------------------------------------------------------------------
-    # Phase 3 — board-alignment gate (Gate 7), RE-DERIVED independently here
+    # Phase 3 — board alignment (Gate 7): ADVISORY SIGNAL, NEVER A PUBLICATION VETO
+    # (user directive 2026-06-26). RE-DERIVED independently here, RECORDED not enforced.
     # -----------------------------------------------------------------------
     # Build a dossier whose word maps to SELL (AVOID + owned) and a board that says
-    # KEEP -> the checker must FAIL on contradiction even if the maker JSON lied.
+    # KEEP -> a board CONTRADICTION. With a VALID synthesis it must STILL verify clean
+    # (no fail), and the contradiction must be RECORDED for human adjudication.
     bw_block = cvw.render_structured_block(
         verdict_v2="AVOID", status="owned", conviction=2,
         best="durable franchise", worst="overpriced vs IV",
@@ -803,6 +802,8 @@ def _test() -> int:
     bw_parsed = cvw.parse_structured_block("## One-line thesis\n\n" + bw_block)
     bw_dossiers = {"BRDSELL": (bw_fp, dossier_fm.parse_frontmatter(bw_fp.read_text()),
                               bw_fp.read_text())}
+    # The maker may still tag board_aligned False + route 'board' to needs_review — but
+    # neither of those is a publication blocker for col-N (79 keys off best/worst only).
     bw_rec = {"ticker": "BRDSELL", "company": "Board Sell Co", "verdict_word": "SELL",
               "verdict_v2": "AVOID", "conviction": 2,
               "best": "durable franchise", "worst": "overpriced vs IV",
@@ -816,10 +817,15 @@ def _test() -> int:
     fails = verify_one(bw_rec, skip_citation=False, dossiers=bw_dossiers,
                        resolver=lambda c, m: {"return-on-capital", "price-matters"},
                        board=keep_board)
-    check("board KEEP + SELL word -> Gate 7 FAIL (contradiction)",
-          any("CONTRADICTS board" in f for f in fails))
+    # CORE REGRESSION (directive): a board contradiction WITH a valid synthesis does NOT
+    # block — Gate 7 records the contradiction but appends nothing to fails.
+    check("board KEEP + SELL word (valid synthesis) -> NO fail (board never vetoes)",
+          fails == [])
+    check("board contradiction is RE-DERIVED + recorded on the record (advisory signal)",
+          bw_rec.get("_board_aligned_re") is False)
 
-    # Same dossier+word but board says EXIT (D_execute) -> SELL is aligned -> PASS
+    # Same dossier+word but board says EXIT (D_execute) -> SELL is aligned -> no fail,
+    # and the re-derived alignment is True (no contradiction to record).
     exit_board = {"BRDSELL": {"ticker": "BRDSELL", "tier": "D_execute",
                               "final_ballot": "SELL_100", "action": "SELL",
                               "vote_counts": {"SELL_100": 40, "HOLD": 5}}}
@@ -828,37 +834,28 @@ def _test() -> int:
     fails = verify_one(bw_rec_ok, skip_citation=False, dossiers=bw_dossiers,
                        resolver=lambda c, m: {"return-on-capital", "price-matters"},
                        board=exit_board)
-    check("board EXIT + SELL word -> Gate 7 PASS (aligned)",
-          not any("CONTRADICTS board" in f for f in fails))
+    check("board EXIT + SELL word -> aligned, no fail",
+          fails == [] and bw_rec_ok.get("_board_aligned_re") is True)
 
-    # board-gate DRIFT: maker recorded board_aligned True but it actually contradicts
-    bw_rec_lie = dict(bw_rec); bw_rec_lie["board_aligned"] = True
-    bw_rec_lie["needs_review"] = []
-    fails = verify_one(bw_rec_lie, skip_citation=False, dossiers=bw_dossiers,
-                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
-                       board=keep_board)
-    check("maker lied board_aligned True on a contradiction -> FAIL (drift + contradiction)",
-          any("CONTRADICTS board" in f for f in fails)
-          and any("board-gate drift" in f for f in fails))
-
-    # unvoted name: maker recorded a panel contradiction (board_aligned False) but
-    # published anyway -> Gate 7 FAIL (must go to human review).
-    uv_rec = dict(bw_rec_ok); uv_rec["ticker"] = "BRDSELL"; uv_rec["board_aligned"] = False
-    uv_rec["board_basis"] = "3-director panel [...] EXIT contradiction"
-    fails = verify_one(uv_rec, skip_citation=False, dossiers=bw_dossiers,
-                       resolver=lambda c, m: {"return-on-capital", "price-matters"},
-                       board={})  # empty board -> unvoted path
-    check("unvoted panel contradiction published -> Gate 7 FAIL",
-          any("panel found a contradiction" in f for f in fails))
-
-    # evaluate() surfaces board contradictions + flips stop_done to False
+    # evaluate() RECORDS the board contradiction for adjudication, but it does NOT flip
+    # stop_done (a board contradiction is no longer a fail — col-N still publishes).
     rep_board = evaluate(tmp, only=None, skip_citation=False, dossiers=bw_dossiers,
                          resolver=lambda c, m: {"return-on-capital", "price-matters"},
                          records=[bw_rec], board=keep_board)
-    check("evaluate() board contradiction -> stop_done False",
-          rep_board["stop_done"] is False)
-    check("evaluate() records the board_contradiction basis",
+    check("evaluate() board contradiction -> stop_done STILL True (advisory, not a fail)",
+          rep_board["stop_done"] is True)
+    check("evaluate() RECORDS the board_contradiction basis for human adjudication",
           "BRDSELL" in rep_board["board_contradictions"])
+    # the checker records the contradiction even via its INDEPENDENT re-derivation when
+    # the maker did NOT flag it (board_aligned True but it actually contradicts KEEP).
+    bw_rec_unflagged = dict(bw_rec); bw_rec_unflagged["board_aligned"] = True
+    bw_rec_unflagged["needs_review"] = []
+    rep_board2 = evaluate(tmp, only=None, skip_citation=False, dossiers=bw_dossiers,
+                          resolver=lambda c, m: {"return-on-capital", "price-matters"},
+                          records=[bw_rec_unflagged], board=keep_board)
+    check("checker re-derives + records a contradiction the maker left unflagged",
+          "BRDSELL" in rep_board2["board_contradictions"]
+          and rep_board2["stop_done"] is True)
 
     # -----------------------------------------------------------------------
     # Phase 2 (P2.5) — Gate 8: news consistency, RE-DERIVED from the event index.
