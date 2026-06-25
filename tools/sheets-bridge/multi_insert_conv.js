@@ -19,7 +19,7 @@ const order = JSON.parse(await fs.readFile("/tmp/order31_comp.json", "utf8"));
 const newRows = JSON.parse(await fs.readFile("/tmp/conv31_rows.json", "utf8")); // {TICKER:[20 vals B..U]}
 
 // read current rows (rank 1..N at sheet rows 2..N+1)
-const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:U95`, valueRenderOption: "UNFORMATTED_VALUE" });
+const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:U400`, valueRenderOption: "UNFORMATTED_VALUE" });
 const rows = (cur.data.values || []).filter(r => r.length && /^\d+$/.test(String(r[0]))).map(r => { const x = r.slice(); while (x.length < 21) x.push(""); return x; });
 const byTicker = {};
 for (const r of rows) byTicker[r[1]] = r;

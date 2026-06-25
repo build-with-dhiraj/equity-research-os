@@ -18,7 +18,7 @@ const sheets = google.sheets({ version: "v4", auth });
 const order = JSON.parse(await fs.readFile("/tmp/order31_comp.json", "utf8"));
 const newRows = JSON.parse(await fs.readFile("/tmp/deep31_rows.json", "utf8")); // {TICKER:[22 vals B..W]}
 
-const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:W95`, valueRenderOption: "UNFORMATTED_VALUE" });
+const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:W400`, valueRenderOption: "UNFORMATTED_VALUE" });
 const rows = (cur.data.values || []).filter(r => r.length && /^\d+$/.test(String(r[0]))).map(r => { const x = r.slice(); while (x.length < 23) x.push(""); return x; });
 const byTicker = {};
 for (const r of rows) byTicker[r[1]] = r;

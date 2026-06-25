@@ -635,6 +635,7 @@ def _live_publish(tag: str, runner=subprocess.run) -> None:
     env = dict(os.environ)
     steps = [
         ["node", "multi_insert_dashboard.js", order_file, new_file],
+        [sys.executable, str(SCRIPT_DIR / "build_companion_publish.py"), "--tag", tag],
         ["node", "multi_insert_conv.js"],
         ["node", "multi_insert_deep.js"],
         ["node", "sync_dashboard_extras.js"],
