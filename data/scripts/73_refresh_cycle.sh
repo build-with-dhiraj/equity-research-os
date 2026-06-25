@@ -128,11 +128,41 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# (2) DETECT — process the news dump into the event index (no live touch).
+# (1c) SHAREHOLDING (OPTIONAL, quarterly) — fetch FII/DII/promoter shareholding-DELTAS from
+#      screener.in into an ownership dump, folded into the event index at the DETECT step below
+#      via 70 --ownership-dump (source="indmoney:ownership", classified FILING/MATERIAL).
+#
+#      OFF BY DEFAULT (REFRESH_SHAREHOLDING unset): the daily cron stays L0-only / 0 network
+#      beyond the news dump. Shareholding is filed QUARTERLY, so this only needs to run a few
+#      times a year (set REFRESH_SHAREHOLDING=1 right after the SHP filing window). The 70
+#      UNIQUE(ticker,event_date,dedup_key) makes a same-quarter re-run add 0 new rows, so it is
+#      safe to leave on. DEGRADE-SAFE: a source outage / 404 / no-table is skipped+logged by
+#      fetch_shareholding.py; a missing/empty dump is skipped by 70 --ownership-dump; either way
+#      the cycle continues. NEVER fabricates a holding number (Phase-2 mandate).
 # ---------------------------------------------------------------------------
-"${PY}" "${SCRIPTS}/70_detect_material_events.py" >> "${LOG}" 2>&1
+SHP_DUMP="${STATE_DIR}/shareholding_dump.json"
+OWNERSHIP_FLAG=""
+if [ "${REFRESH_SHAREHOLDING:-0}" != "0" ] && [ -n "${REFRESH_SHAREHOLDING:-}" ]; then
+  "${PY}" "${SCRIPTS}/fetch_shareholding.py" --out "${SHP_DUMP}" \
+      --min-delta "${SHP_MIN_DELTA:-0.5}" --sleep "${SHP_SLEEP:-1.5}" >> "${LOG}" 2>&1
+  SHP=$?
+  log "[stage 1c] fetch_shareholding exit=${SHP} (screener.in ownership deltas -> ${SHP_DUMP})"
+  if [ -f "${SHP_DUMP}" ]; then
+    OWNERSHIP_FLAG="--ownership-dump ${SHP_DUMP}"
+  fi
+else
+  log "[stage 1c] shareholding fetch SKIPPED (REFRESH_SHAREHOLDING unset; quarterly cadence)"
+fi
+
+# ---------------------------------------------------------------------------
+# (2) DETECT — process the news dump into the event index (no live touch). When the optional
+#     shareholding step above produced a dump, fold it in via the SAME idempotent 70 path
+#     (--ownership-dump, degrade-safe: a missing dump is warned+skipped, the news dump still
+#     ingests). With no flag this is byte-identical to the original plain invocation.
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/70_detect_material_events.py" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
 DETECT=$?
-log "[stage 2] 70 detect exit=${DETECT}"
+log "[stage 2] 70 detect exit=${DETECT}${OWNERSHIP_FLAG:+ (+ownership dump)}"
 
 # ---------------------------------------------------------------------------
 # (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run).
