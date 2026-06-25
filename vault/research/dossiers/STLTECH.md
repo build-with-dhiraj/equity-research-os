@@ -6,6 +6,7 @@ sector: "Optical fibre / OFC / data-centre connectivity (capital goods)"
 brain_model: capital-goods
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-06-25
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 1
@@ -30,7 +31,8 @@ clears_bar: false
 created: 2026-06-19
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[seek-durable-moats-and-quality-management]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Sterlite Technologies Ltd (STLTECH)
@@ -45,8 +47,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Locked $1.11B hyperscaler contract supports stable long-term demand [[competitive-advantages-increase-value-over-time]]
-**Worst:** OFC commoditisation and weak ROCE show no durable moat or franchise [[seek-durable-moats-and-quality-management]]
+**Best:** May-2026 order-book catalyst — $1.11B optical-connectivity supply deal (to Mar-2029) + >$1B AI-data-centre contract — is real demand, but advantage is eroding not growing, so it supports volume, not a moat [[competitive-advantages-increase-value-over-time]]
+**Worst:** OFC is a commoditising business (share 12%→8%, ROCE ~7.75% on a ~P/E-594, net debt ~Rs1,942cr, MoS −120%); large orders accrue to customers not owners, so AVOID stands on leverage/valuation [[technology-can-destroy-commodity-businesses]]
 
 
 ## What the business actually does (in plain terms)
