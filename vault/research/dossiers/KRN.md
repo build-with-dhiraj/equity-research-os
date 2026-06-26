@@ -55,8 +55,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Supplying essential components to growing HVAC and data-centre markets supports steady demand [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Persistent negative cash flow and low returns on new capital threaten long-term value creation [[superior-management-matters-more-in-complex-businesses]]
+**Best:** Supplying essential heat-exchanger components to growing HVAC and data-centre markets [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Heavy capex and negative cash flow threaten long-term owner returns [[superior-management-matters-more-in-complex-businesses]]
 **News:** 2026-06-30 — KRN DII stake +2.2pp to 8.64%
 
 

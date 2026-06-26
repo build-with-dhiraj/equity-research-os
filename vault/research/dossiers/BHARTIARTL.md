@@ -38,7 +38,6 @@ kill_criteria:
   - "Africa (Airtel Africa) FX or sovereign shock — Nigeria/naira-style devaluations that wipe reported earnings and impair the segment that is supposed to be the second growth leg."
 cites_principles:
   - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
   - "[[margin-of-safety]]"
 ---
 
@@ -54,8 +53,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Industry consolidation gives Airtel a durable scale and cost-advantage moat [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
-**Worst:** The stock is priced above intrinsic value, so margin of safety is inadequate [[margin-of-safety]]
+**Best:** Airtel benefits from a durable scale and cost-advantage moat in a consolidated market [[seek-enduring-moats]]
+**Worst:** The stock price is above a generous estimate of intrinsic value, leaving little margin of safety [[margin-of-safety]]
 **News:** 2026-06-30 — BHARTIARTL FII stake -1.3pp to 26.52%
 
 

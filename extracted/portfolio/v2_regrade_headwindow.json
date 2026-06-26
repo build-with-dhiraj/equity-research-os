@@ -34,7 +34,7 @@
     "buy_below": 17850.0,
     "sell_target": 25000.0,
     "current_price": 32925.0,
-    "why": "WATCH \u00b7 \u2705 best: Trusted brands and parent R&D create a durable moat across many products \u00b7 \u26a0\ufe0f worst: Parent extracts royalties and sets terms, diluting minority owner economics",
+    "why": "WATCH \u00b7 \u2705 best: Trusted brands and deep product catalog create a durable moat \u00b7 \u26a0\ufe0f worst: Minority shareholders face owner-earnings leakage and no margin of safety at current price",
     "symbol": "3MINDIA",
     "exch": "NSE"
   },
@@ -161,10 +161,10 @@
     "verdict": "WATCH",
     "conv": 3,
     "mos": 5.0,
-    "buy_below": 1462,
+    "buy_below": 1462.0,
     "sell_target": 2300.0,
     "current_price": 1853.0,
-    "why": "WATCH \u00b7 \u2705 best: Airtel benefits from a stable, consolidated market with recurring revenue and high customer stickiness \u00b7 \u26a0\ufe0f worst: The stock is priced above a reasonable estimate of intrinsic value, leaving no margin of safety",
+    "why": "WATCH \u00b7 \u2705 best: Airtel benefits from a durable scale and cost-advantage moat in a consolidated market \u00b7 \u26a0\ufe0f worst: The stock price is above a generous estimate of intrinsic value, leaving little margin of safety \u00b7 \ud83d\udcf0 2026-06-30: BHARTIARTL FII stake -1.3pp to 26.52%",
     "symbol": "BHARTIARTL",
     "exch": "NSE"
   },
@@ -203,7 +203,7 @@
     "buy_below": 366.0,
     "sell_target": 650.0,
     "current_price": 544.45,
-    "why": "WATCH \u00b7 \u2705 best: Strong brand and dealer network provide a partial moat in a tough commodity market \u00b7 \u26a0\ufe0f worst: Well-funded rivals threaten Berger's market share and pricing power in a commoditized industry",
+    "why": "WATCH \u00b7 \u2705 best: Strong dealer network and brand help Berger defend share in a tough commodity market \u00b7 \u26a0\ufe0f worst: New well-funded entrants threaten Berger's moat in a commoditized paint industry \u00b7 \ud83d\udcf0 2026-03-31: BERGEPAINT DII stake +0.6pp to 11.71%",
     "symbol": "BERGEPAINT",
     "exch": "NSE"
   },
@@ -242,7 +242,7 @@
     "buy_below": 1256,
     "sell_target": 2326.0,
     "current_price": 1842.0,
-    "why": "WATCH \u00b7 \u2705 best: Lowest-cost producer with scale and brand edge in a tough commodity industry \u00b7 \u26a0\ufe0f worst: If cost edge erodes, business reverts to pure commodity competition and profits collapse",
+    "why": "WATCH \u00b7 \u2705 best: Lowest-cost producer with scale and brand edge in a commodity industry \u00b7 \u26a0\ufe0f worst: If cost advantage erodes, business reverts to pure commodity competition \u00b7 \ud83d\udcf0 2026-03-31: APLAPOLLO DII stake -3.9pp to 16.05%",
     "symbol": "APLAPOLLO",
     "exch": "NSE"
   },
@@ -281,7 +281,7 @@
     "buy_below": 500,
     "sell_target": 821.0,
     "current_price": 780.05,
-    "why": "WATCH \u00b7 \u2705 best: Merger integration could unlock durable free cash flow and higher returns \u00b7 \u26a0\ufe0f worst: Government price caps or failed merger could erode margins and returns",
+    "why": "WATCH \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: PE co-control and merger complexity raise risk of errors and misaligned incentives \u00b7 \ud83d\udcf0 2026-03-31: ASTERDM DII stake +1.4pp to 27.57%",
     "symbol": "ASTERDM",
     "exch": "NSE"
   },
@@ -333,7 +333,7 @@
     "buy_below": 80.0,
     "sell_target": 143.0,
     "current_price": 132.14,
-    "why": "WATCH \u00b7 \u2705 best: Operates in an essential industry where reasonable returns are sustainable \u00b7 \u26a0\ufe0f worst: Stock trades well above intrinsic value so margin of safety is inadequate",
+    "why": "WATCH \u00b7 \u2705 best: Has a growing competitive advantage in a capital-intensive industry \u00b7 \u26a0\ufe0f worst: Stock trades above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-05-22: Ashoka Buildcon Reports Mixed Financial Results and New\u2026",
     "symbol": "ASHOKA",
     "exch": "NSE"
   },
@@ -359,7 +359,7 @@
     "buy_below": 2636.0,
     "sell_target": 4745.0,
     "current_price": 4444.3,
-    "why": "WATCH \u00b7 \u2705 best: Decades of disciplined lending culture drive better loan performance than peers \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "WATCH \u00b7 \u2705 best: Decades of disciplined lending culture drive reliable returns in tough cycles \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
     "symbol": "SUNDARMFIN",
     "exch": "NSE"
   },
@@ -385,7 +385,7 @@
     "buy_below": 321.0,
     "sell_target": 578.0,
     "current_price": 570.0,
-    "why": "WATCH \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: Rapid share loss shows the moat is contestable and not durable in a commoditized industry",
+    "why": "WATCH \u00b7 \u2705 best: Largest dealer and service network gives a real but contestable moat in a capital-goods niche \u00b7 \u26a0\ufe0f worst: Market price bakes in much faster growth than delivered, leaving no margin of safety",
     "symbol": "AJAX",
     "exch": "NSE"
   },
@@ -452,19 +452,6 @@
     "current_price": 259.73,
     "why": "WATCH \u00b7 \u2705 best: Entrenched US store-brand OTC position with regulatory credentials and high margins \u00b7 \u26a0\ufe0f worst: Regulatory action on a core site could break the business's moat overnight",
     "symbol": "MARKSANS",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "SUZLON",
-    "company": "Suzlon Energy Ltd",
-    "verdict": "WATCH",
-    "conv": 3,
-    "mos": -41.4,
-    "buy_below": 32.0,
-    "sell_target": 56.0,
-    "current_price": 59.37,
-    "why": "WATCH \u00b7 \u2705 best: Operates in an essential, capital-intensive industry with sustainable return potential \u00b7 \u26a0\ufe0f worst: Stock trades well above intrinsic value with no margin of safety",
-    "symbol": "SUZLON",
     "exch": "NSE"
   },
   {
@@ -580,7 +567,7 @@
     "buy_below": 0,
     "sell_target": 0,
     "current_price": 978.15,
-    "why": "WATCH \u00b7 \u2705 best: Recruitment business enjoys a wide moat with strong recurring earnings and pricing power \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "WATCH \u00b7 \u2705 best: Recruitment business enjoys a wide moat with strong recurring earnings and pricing power \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW \u00b7 \ud83d\udcf0 2026-03-31: NAUKRI DII stake +1.6pp to 23.43%",
     "symbol": "NAUKRI",
     "exch": "NSE"
   },
@@ -632,7 +619,7 @@
     "buy_below": 322.0,
     "sell_target": 510.0,
     "current_price": 1568.1,
-    "why": "WATCH \u00b7 \u2705 best: Brand and switching-costs give pipes a real moat in a commodity market \u00b7 \u26a0\ufe0f worst: Returns are falling and the price demands growth the business has never delivered",
+    "why": "WATCH \u00b7 \u2705 best: Brand and switching-cost moat lets Astral earn reasonable returns in essential pipes \u00b7 \u26a0\ufe0f worst: Returns are falling and price embeds growth the business has never delivered \u00b7 \ud83d\udcf0 2026-06-12: acquisition / M&A",
     "symbol": "ASTRAL",
     "exch": "NSE"
   },
@@ -658,7 +645,7 @@
     "buy_below": 444.0,
     "sell_target": 925.0,
     "current_price": 393.05,
-    "why": "WATCH \u00b7 \u2705 best: Longstanding field-based underwriting discipline for informal borrowers supports stable returns \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "WATCH \u00b7 \u2705 best: Longstanding disciplined lending to informal borrowers creates a narrow but real process moat \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW \u00b7 \ud83d\udcf0 2026-05-21: Q4 results out",
     "symbol": "REPCOHOME",
     "exch": "NSE"
   },
@@ -723,7 +710,7 @@
     "buy_below": 243.0,
     "sell_target": 540.0,
     "current_price": 489.0,
-    "why": "WATCH \u00b7 \u2705 best: Retain-and-hold lending keeps skin in the game and enforces underwriting discipline \u00b7 \u26a0\ufe0f worst: Aggressive growth could erode underwriting standards and spike bad loans",
+    "why": "WATCH \u00b7 \u2705 best: Retain-and-hold lending aligns incentives and enforces underwriting discipline \u00b7 \u26a0\ufe0f worst: Aggressive growth could erode underwriting standards and spike bad loans \u00b7 \ud83d\udcf0 2026-03-31: AADHARHFC DII stake +0.7pp to 9.15%",
     "symbol": "AADHARHFC",
     "exch": "NSE"
   },
@@ -775,7 +762,7 @@
     "buy_below": 216.0,
     "sell_target": 486.0,
     "current_price": 373.45,
-    "why": "WATCH \u00b7 \u2705 best: ADL is the world's largest low-cost producer of key APIs with real customer switching costs \u00b7 \u26a0\ufe0f worst: Margins and returns are vulnerable to commodity cycles and Chinese dumping risk",
+    "why": "WATCH \u00b7 \u2705 best: ADL is the world's largest low-cost producer of key APIs with real customer switching costs \u00b7 \u26a0\ufe0f worst: Margins and returns are vulnerable to commodity cycles and intensified Chinese dumping \u00b7 \ud83d\udcf0 2026-03-31: AARTIDRUGS FII stake -0.6pp to 1.57%",
     "symbol": "AARTIDRUGS",
     "exch": "NSE"
   },
@@ -814,7 +801,7 @@
     "buy_below": 1215.0,
     "sell_target": 2700.0,
     "current_price": 2825.0,
-    "why": "WATCH \u00b7 \u2705 best: Supplying essential transformers and motors for India's growing power and industrial needs \u00b7 \u26a0\ufe0f worst: Returns may stay below cost of capital if expansion fails to lift profitability",
+    "why": "WATCH \u00b7 \u2705 best: Supplying essential transformers and motors for India's long-term electrification buildout \u00b7 \u26a0\ufe0f worst: Returns may stay below cost of capital if expansion fails to lift profitability \u00b7 \ud83d\udcf0 2026-03-31: BBL FII stake +0.5pp to 4.1%",
     "symbol": "BBL",
     "exch": "NSE"
   },
@@ -827,7 +814,7 @@
     "buy_below": 107.0,
     "sell_target": 230.0,
     "current_price": 188.34,
-    "why": "WATCH \u00b7 \u2705 best: Wilmar's control secures low-cost palm sourcing and a vast distribution network moat \u00b7 \u26a0\ufe0f worst: Core edible-oil profits swing with global commodity prices and stay stuck at low margins",
+    "why": "WATCH \u00b7 \u2705 best: Largest edible-oil brand with unmatched distribution reach across India \u00b7 \u26a0\ufe0f worst: Thin margins and profits swing with volatile global commodity prices \u00b7 \ud83d\udcf0 2026-05-27: AWL Agri Business Sets Ambitious Revenue Goals",
     "symbol": "AWL",
     "exch": "NSE"
   },
@@ -905,7 +892,7 @@
     "buy_below": 570.0,
     "sell_target": 1282.0,
     "current_price": 1075.5,
-    "why": "WATCH \u00b7 \u2705 best: Consistent cash generation and low debt from cost advantage in essential APIs \u00b7 \u26a0\ufe0f worst: Returns are declining as API business faces margin erosion and customer concentration risk",
+    "why": "WATCH \u00b7 \u2705 best: Consistently earns high margins as a low-cost, process-driven API producer with strong cash conversion \u00b7 \u26a0\ufe0f worst: Returns on capital are steadily declining in a highly competitive, commoditized API market",
     "symbol": "ALIVUS",
     "exch": "NSE"
   },
@@ -993,10 +980,10 @@
     "verdict": "WATCH",
     "conv": 2,
     "mos": -18.0,
-    "buy_below": 152.4,
+    "buy_below": 152.0,
     "sell_target": 320.0,
     "current_price": 299.6,
-    "why": "WATCH \u00b7 \u2705 best: Scale and compliance create a durable cost-advantage moat in cash logistics \u00b7 \u26a0\ufe0f worst: UPI and CBDC erode the cash substrate, shrinking the core business runway",
+    "why": "WATCH \u00b7 \u2705 best: Scale and compliance make it the lowest-cost, trusted cash logistics operator \u00b7 \u26a0\ufe0f worst: UPI and CBDC are eroding the cash substrate that the whole franchise depends on \u00b7 \ud83d\udcf0 2026-06-30: CMSINFO DII stake -0.6pp to 34.61%",
     "symbol": "CMSINFO",
     "exch": "NSE"
   },
@@ -1035,7 +1022,7 @@
     "buy_below": 80.0,
     "sell_target": 155.0,
     "current_price": 170.0,
-    "why": "WATCH \u00b7 \u2705 best: Long-term inflation-protected rent stream from irreplaceable assets under a 30-year contract \u00b7 \u26a0\ufe0f worst: Unit trades above intrinsic value with no margin of safety at current price",
+    "why": "WATCH \u00b7 \u2705 best: Long-term, inflation-protected rent stream secured by a 30-year non-cancelable contract \u00b7 \u26a0\ufe0f worst: Unit trades above intrinsic value with no margin of safety at current price",
     "symbol": "ALTIUS",
     "exch": "NSE"
   },
@@ -1087,7 +1074,7 @@
     "buy_below": 282.0,
     "sell_target": 634.0,
     "current_price": 598.05,
-    "why": "WATCH \u00b7 \u2705 best: Akums is the dominant, regulator-compliant toll-booth for Indian pharma manufacturing \u00b7 \u26a0\ufe0f worst: Margins and returns are threatened by price controls, customer concentration, and regulatory risk",
+    "why": "WATCH \u00b7 \u2705 best: Akums dominates Indian pharma manufacturing with scale that is hard for rivals to match \u00b7 \u26a0\ufe0f worst: Margins and returns are at risk from price controls, customer concentration, and regulatory events",
     "symbol": "AKUMS",
     "exch": "NSE"
   },
@@ -1126,7 +1113,7 @@
     "buy_below": 248,
     "sell_target": 559,
     "current_price": 626.55,
-    "why": "WATCH \u00b7 \u2705 best: Brand and clinical reputation create patient loyalty in a trust-sensitive specialty \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "WATCH \u00b7 \u2705 best: Trusted oncology brand and referral network keep patients loyal and revenue sticky \u00b7 \u26a0\ufe0f worst: Growth destroys value as returns on capital stay low and cash never reaches owners \u00b7 \ud83d\udcf0 2026-03-31: HCG DII stake +0.6pp to 18.91%",
     "symbol": "HCG",
     "exch": "NSE"
   },
@@ -1139,7 +1126,7 @@
     "buy_below": 769.0,
     "sell_target": 1540.0,
     "current_price": 1947.4,
-    "why": "WATCH \u00b7 \u2705 best: Owns critical global data cables customers rely on for secure, reliable connectivity \u00b7 \u26a0\ufe0f worst: High leverage and opaque earnings threaten margin of safety if growth stalls",
+    "why": "WATCH \u00b7 \u2705 best: Global subsea network and reliable routes create lasting customer dependence \u00b7 \u26a0\ufe0f worst: Rich valuation leaves little margin of safety for hard-asset tail risks \u00b7 \ud83d\udcf0 2026-06-24: Tata Data Centre Fire Causes Major Disruptions",
     "symbol": "TATACOMM",
     "exch": "NSE"
   },
@@ -1256,7 +1243,7 @@
     "buy_below": 404.0,
     "sell_target": 909.0,
     "current_price": 963.3,
-    "why": "WATCH \u00b7 \u2705 best: Disciplined lending and capital ratios support strong long-term returns \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "WATCH \u00b7 \u2705 best: Retains ownership of mortgages, aligning lender and borrower interests for sound loans \u00b7 \u26a0\ufe0f worst: Margin of safety is negative, exposing investors to overpricing risk",
     "symbol": "BAJFINANCE",
     "exch": "NSE"
   },
@@ -1274,6 +1261,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "KRN",
+    "company": "KRN Heat Exchanger and Refrigeration Ltd",
+    "verdict": "WATCH",
+    "conv": 2,
+    "mos": -44.2,
+    "buy_below": 514.0,
+    "sell_target": 1250.0,
+    "current_price": 1234.2,
+    "why": "WATCH \u00b7 \u2705 best: Supplying essential heat-exchanger components to growing HVAC and data-centre markets \u00b7 \u26a0\ufe0f worst: Heavy capex and negative cash flow threaten long-term owner returns \u00b7 \ud83d\udcf0 2026-06-30: KRN DII stake +2.2pp to 8.64%",
+    "symbol": "KRN",
+    "exch": "NSE"
+  },
+  {
     "ticker": "KRBL",
     "company": "KRBL Ltd",
     "verdict": "WATCH",
@@ -1284,19 +1284,6 @@
     "current_price": 384.6,
     "why": "WATCH \u00b7 \u2705 best: Aging and branding let KRBL earn premium margins in a tough commodity business \u00b7 \u26a0\ufe0f worst: Profits depend on the volatile spread between paddy cost and basmati rice price",
     "symbol": "KRBL",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "KRN",
-    "company": "KRN Heat Exchanger and Refrigeration Ltd",
-    "verdict": "WATCH",
-    "conv": 2,
-    "mos": -46.7,
-    "buy_below": 514.0,
-    "sell_target": 1250.0,
-    "current_price": 1234.2,
-    "why": "WATCH \u00b7 \u2705 best: Supplying essential cooling components to growing HVAC&R and data-centre markets \u00b7 \u26a0\ufe0f worst: Persistent negative cash flow and low incremental returns threaten long-term value",
-    "symbol": "KRN",
     "exch": "NSE"
   },
   {
@@ -1334,7 +1321,7 @@
     "buy_below": 427.0,
     "sell_target": 960.0,
     "current_price": 1147.6,
-    "why": "WATCH \u00b7 \u2705 best: Complex-chemistry know-how and CDMO contracts offer a plausible moat-in-the-making \u00b7 \u26a0\ufe0f worst: Returns on capital are below cost and specialty-chem moats erode under China price pressure",
+    "why": "WATCH \u00b7 \u2705 best: Complex-chemistry know-how and customer contracts could build a durable moat over time \u00b7 \u26a0\ufe0f worst: Returns remain below cost of capital and the price offers no margin of safety",
     "symbol": "AETHER",
     "exch": "NSE"
   },
@@ -1360,7 +1347,7 @@
     "buy_below": 6300.0,
     "sell_target": 6080.0,
     "current_price": 8468.5,
-    "why": "WATCH \u00b7 \u2705 best: Apollo is an essential healthcare provider with understandable, durable core hospital operations \u00b7 \u26a0\ufe0f worst: Heavy capital needs and cash-burning digital arm risk low returns if expansion fails",
+    "why": "WATCH \u00b7 \u2705 best: India's largest hospital group with a durable brand and essential healthcare demand \u00b7 \u26a0\ufe0f worst: Richly priced at 63x earnings with no margin of safety for digital arm or capex risks \u00b7 \ud83d\udcf0 2026-05-22: Q4 results out",
     "symbol": "APOLLOHOSP",
     "exch": "NSE"
   },
@@ -1451,7 +1438,7 @@
     "buy_below": 6660.0,
     "sell_target": 19980.0,
     "current_price": 10761.0,
-    "why": "WATCH \u00b7 \u2705 best: Underlying investees have real, stable moats in lending and two-wheelers \u00b7 \u26a0\ufe0f worst: Any permanent impairment at BAL or Bajaj Finance directly destroys BHIL's value",
+    "why": "WATCH \u00b7 \u2705 best: Underlying investees have real, stable moats in lending and two-wheelers \u00b7 \u26a0\ufe0f worst: Any permanent impairment at BAL or Bajaj Finance directly destroys BHIL value \u00b7 \ud83d\udcf0 2026-03-31: BAJAJHLDNG DII stake +0.8pp to 8.08%",
     "symbol": "BAJAJHLDNG",
     "exch": "NSE"
   },
@@ -1646,7 +1633,7 @@
     "buy_below": 2738.0,
     "sell_target": 4928.0,
     "current_price": 4637.9,
-    "why": "AVOID \u00b7 \u2705 best: Indian manufacturing cost edge enables both quality and price advantage over global rivals \u00b7 \u26a0\ufe0f worst: Export model is highly vulnerable to anti-dumping duties in key markets",
+    "why": "AVOID \u00b7 \u2705 best: Indian manufacturing cost advantage enables both pricing power and higher margins than global peers \u00b7 \u26a0\ufe0f worst: Export model is highly vulnerable to anti-dumping duties in major markets",
     "symbol": "AIAENG",
     "exch": "NSE"
   },
@@ -1661,19 +1648,6 @@
     "current_price": 40145.0,
     "why": "AVOID \u00b7 \u2705 best: Jockey's brand strength drives repeat purchases and high margins across India \u00b7 \u26a0\ufe0f worst: Losing the Jockey license would destroy the core business overnight",
     "symbol": "PAGEIND",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "KFINTECH",
-    "company": "KFin Technologies Ltd",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -27.0,
-    "buy_below": 465.0,
-    "sell_target": 2.0,
-    "current_price": 905.0,
-    "why": "AVOID \u00b7 \u2705 best: Earns high returns as a key player in a two-firm mutual fund registrar duopoly \u00b7 \u26a0\ufe0f worst: Stock trades far above a safe estimate of intrinsic value, leaving no margin of safety",
-    "symbol": "KFINTECH",
     "exch": "NSE"
   },
   {
@@ -1763,7 +1737,7 @@
     "buy_below": 675.0,
     "sell_target": 1150.0,
     "current_price": 1689.9,
-    "why": "AVOID \u00b7 \u2705 best: Design-in lock and scarce RF expertise create a hard-to-replace moat for defence electronics \u00b7 \u26a0\ufe0f worst: Price is fully loaded and any growth miss could trigger a sharp de-rating",
+    "why": "AVOID \u00b7 \u2705 best: Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics \u00b7 \u26a0\ufe0f worst: Stock trades 55% above intrinsic value and faces severe de-rating risk if growth disappoints \u00b7 \ud83d\udcf0 2026-03-31: ASTRAMICRO DII stake +0.7pp to 15.42%",
     "symbol": "ASTRAMICRO",
     "exch": "NSE"
   },
@@ -1789,7 +1763,7 @@
     "buy_below": 1631.0,
     "sell_target": 2900.0,
     "current_price": 2733.2,
-    "why": "AVOID \u00b7 \u2705 best: Lowest-cost manufacturing network gives a durable edge in essential paints \u00b7 \u26a0\ufe0f worst: Distribution moat is weakening as rivals buy dealer loyalty in a commoditized market",
+    "why": "AVOID \u00b7 \u2705 best: Lowest-cost manufacturing lets Asian Paints defend margins in a tough, essential industry \u00b7 \u26a0\ufe0f worst: Distribution moat is eroding, making profits harder in a commoditized market \u00b7 \ud83d\udcf0 2026-03-31: ASIANPAINT DII stake +0.7pp to 21.74%",
     "symbol": "ASIANPAINT",
     "exch": "NSE"
   },
@@ -1802,7 +1776,7 @@
     "buy_below": 420.0,
     "sell_target": 756.0,
     "current_price": 794.75,
-    "why": "AVOID \u00b7 \u2705 best: High-margin, sticky platform with unique fermentation and synthetic biology capabilities \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no margin of safety",
+    "why": "AVOID \u00b7 \u2705 best: High-margin, sticky contracts from unique fermentation and synthetic biology capabilities \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-03-31: ANTHEM DII stake +4pp to 11.55%",
     "symbol": "ANTHEM",
     "exch": "NSE"
   },
@@ -1815,7 +1789,7 @@
     "buy_below": 2157.0,
     "sell_target": 3493.0,
     "current_price": 3990.0,
-    "why": "AVOID \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: Earnings and margins fall sharply when client R&D budgets are cut",
+    "why": "AVOID \u00b7 \u2705 best: High returns on capital from asset-light engineering services and sticky client relationships \u00b7 \u26a0\ufe0f worst: Revenue is discretionary and exposed to cyclical R&D cuts by clients \u00b7 \ud83d\udcf0 2026-03-31: TATAELXSI DII stake -0.9pp to 11.39%",
     "symbol": "TATAELXSI",
     "exch": "NSE"
   },
@@ -1906,7 +1880,7 @@
     "buy_below": 176.0,
     "sell_target": 317.0,
     "current_price": 427.15,
-    "why": "SELL \u00b7 \u2705 best: Has a growing competitive advantage in a complex, essential industry \u00b7 \u26a0\ufe0f worst: Stock price is far above intrinsic value, so margin of safety is inadequate \u00b7 \ud83d\udcf0 2026-06-22: Bharat Electronics Secures \u20b91,081 Crore in Orders",
+    "why": "SELL \u00b7 \u2705 best: Growing competitive advantage supports long-term earnings power \u00b7 \u26a0\ufe0f worst: Stock price far exceeds intrinsic value, leaving no margin of safety \u00b7 \ud83d\udcf0 2026-06-22: Bharat Electronics Secures \u20b91,081 Crore in Orders",
     "symbol": "BEL",
     "exch": "NSE"
   },
@@ -1921,6 +1895,19 @@
     "current_price": 1335.2,
     "why": "AVOID \u00b7 \u2705 best: Buyers rarely switch from Concord due to high qualification costs and regulatory hurdles \u00b7 \u26a0\ufe0f worst: The stock is priced above intrinsic value, so margin of safety is inadequate",
     "symbol": "CONCORDBIO",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "KFINTECH",
+    "company": "KFin Technologies Ltd",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -188.7,
+    "buy_below": 227.0,
+    "sell_target": 379.0,
+    "current_price": 874.15,
+    "why": "AVOID \u00b7 \u2705 best: Runs a fee-on-assets duopoly with high returns and low capital needs \u00b7 \u26a0\ufe0f worst: Stock price is far above intrinsic value, so margin of safety is lacking",
+    "symbol": "KFINTECH",
     "exch": "NSE"
   },
   {
@@ -1997,7 +1984,7 @@
     "buy_below": 235.0,
     "sell_target": 529.0,
     "current_price": 389.5,
-    "why": "AVOID \u00b7 \u2705 best: Community-specific portals create sticky regional monopolies with high switching friction \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "AVOID \u00b7 \u2705 best: Dominant network of sticky, community-specific portals creates high switching costs \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW \u00b7 \ud83d\udcf0 2026-03-31: MATRIMONY FII stake -2.8pp to 19.28%",
     "symbol": "MATRIMONY",
     "exch": "NSE"
   },
@@ -2036,7 +2023,7 @@
     "buy_below": 1148.0,
     "sell_target": 2550.0,
     "current_price": 2220.0,
-    "why": "AVOID \u00b7 \u2705 best: Own carbon black production gives BKT a structural cost edge over most competitors \u00b7 \u26a0\ufe0f worst: 85% of revenue depends on Europe, so any EU shock could devastate the business",
+    "why": "AVOID \u00b7 \u2705 best: Own carbon black production gives BKT a durable cost advantage in specialty tires \u00b7 \u26a0\ufe0f worst: 85% of export revenue depends on Europe, exposing BKT to severe concentration risk",
     "symbol": "BALKRISIND",
     "exch": "NSE"
   },
@@ -2140,7 +2127,7 @@
     "buy_below": 181.0,
     "sell_target": 428.0,
     "current_price": 371.2,
-    "why": "AVOID \u00b7 \u2705 best: Vertically-integrated model with sticky B2B customers and recurring high-margin revenue \u00b7 \u26a0\ufe0f worst: Low ROE and margin compression risk mean capital may never compound above cost",
+    "why": "AVOID \u00b7 \u2705 best: Vertically-integrated model with sticky B2B customers and recurring high-margin revenue \u00b7 \u26a0\ufe0f worst: Margins and moat threatened by commodity-enzyme competition and customer concentration risk",
     "symbol": "ADVENZYMES",
     "exch": "NSE"
   },
@@ -2366,6 +2353,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "SUZLON",
+    "company": "Suzlon Energy Ltd",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": -41.4,
+    "buy_below": 25.0,
+    "sell_target": 56.0,
+    "current_price": 59.37,
+    "why": "SELL \u00b7 \u2705 best: Has a growing competitive advantage in a capital-intensive industry \u00b7 \u26a0\ufe0f worst: Stock trades well above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-06-25: secures major order",
+    "symbol": "SUZLON",
+    "exch": "NSE"
+  },
+  {
     "ticker": "PETRONET",
     "company": "Petronet LNG Ltd",
     "verdict": "AVOID",
@@ -2387,7 +2387,7 @@
     "buy_below": 900.0,
     "sell_target": 2025.0,
     "current_price": 2087.7,
-    "why": "AVOID \u00b7 \u2705 best: Sticky supplier status from tough qualification and high switching costs protects long-term value \u00b7 \u26a0\ufe0f worst: Negative free cash flow and high capex threaten long-term returns in a complex business",
+    "why": "AVOID \u00b7 \u2705 best: Once qualified, Azad is sticky for the life of turbine platforms due to certification and switching costs \u00b7 \u26a0\ufe0f worst: Negative free cash flow and depressed returns make future cash generation hard to estimate \u00b7 \ud83d\udcf0 2026-03-31: AZAD DII stake +1pp to 11.71%",
     "symbol": "AZAD",
     "exch": "NSE"
   },
@@ -2491,7 +2491,7 @@
     "buy_below": 88.0,
     "sell_target": 198.0,
     "current_price": 392.0,
-    "why": "AVOID \u00b7 \u2705 best: OEM certification cycles for silver-plated busbars create real switching costs \u00b7 \u26a0\ufe0f worst: Thin margins and commodity exposure make profits highly vulnerable to shocks",
+    "why": "AVOID \u00b7 \u2705 best: Silver-plated busbar certifications create real switching costs for OEM customers \u00b7 \u26a0\ufe0f worst: Thin margins and volatile commodity prices make profits highly sensitive and risky",
     "symbol": "BHAGYANGR",
     "exch": "NSE"
   },
@@ -2582,7 +2582,7 @@
     "buy_below": 117.0,
     "sell_target": 263.0,
     "current_price": 300.25,
-    "why": "SELL \u00b7 \u2705 best: Aluminium is an essential material with steady long-term demand \u00b7 \u26a0\ufe0f worst: Shares trade far above fair value with no margin of safety",
+    "why": "SELL \u00b7 \u2705 best: Essential industry can deliver reasonable returns for patient owners \u00b7 \u26a0\ufe0f worst: Dangerous to make money in commoditized businesses with weak margin of safety \u00b7 \ud83d\udcf0 2026-06-24: Vedanta Faces Governance Scrutiny Amid New Ventures",
     "symbol": "VEDL",
     "exch": "NSE"
   },
@@ -2647,7 +2647,7 @@
     "buy_below": 85.0,
     "sell_target": 175.0,
     "current_price": 354.0,
-    "why": "AVOID \u00b7 \u2705 best: Client base is India's third largest and growing steadily \u00b7 \u26a0\ufe0f worst: Low promoter stake and net selling raise governance concerns",
+    "why": "AVOID \u00b7 \u2705 best: Client base is India's third largest and growing steadily \u00b7 \u26a0\ufe0f worst: Low pricing power and high leverage expose the business to capital destruction risk \u00b7 \ud83d\udcf0 2026-03-31: ANGELONE DII stake +0.8pp to 18.88%",
     "symbol": "ANGELONE",
     "exch": "NSE"
   },
@@ -2686,7 +2686,7 @@
     "buy_below": 72.0,
     "sell_target": 162.0,
     "current_price": 344.0,
-    "why": "AVOID \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: Thin margins and unpredictable spreads make profits hard to sustain",
+    "why": "AVOID \u00b7 \u2705 best: The asset-light recycling model enables reasonable returns in an essential industry \u00b7 \u26a0\ufe0f worst: Thin margins and unpredictable spreads make it dangerous to own a commoditized business",
     "symbol": "JAINRESL",
     "exch": "NSE"
   },
@@ -2699,7 +2699,7 @@
     "buy_below": 385.0,
     "sell_target": 867.0,
     "current_price": 1881.0,
-    "why": "AVOID \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "AVOID \u00b7 \u2705 best: PGCIL approval for 400kV transformers creates a real technical and regulatory entry barrier \u00b7 \u26a0\ufe0f worst: Cyclical, overcapacity-prone sector with thin track record and extreme overvaluation",
     "symbol": "ATLANTAELE",
     "exch": "NSE"
   },
@@ -2725,7 +2725,7 @@
     "buy_below": 160.0,
     "sell_target": 388.0,
     "current_price": 440.0,
-    "why": "AVOID \u00b7 \u2705 best: Clients face high switching costs once Syngene is validated for their molecules \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
+    "why": "AVOID \u00b7 \u2705 best: Biocon-backed credibility and regulatory quality create trusted vendor status for global pharma \u00b7 \u26a0\ufe0f worst: Market price far exceeds even optimistic intrinsic value, leaving no margin of safety \u00b7 \ud83d\udcf0 2026-03-31: SYNGENE DII stake +0.6pp to 26.44%",
     "symbol": "SYNGENE",
     "exch": "NSE"
   },
@@ -2842,7 +2842,7 @@
     "buy_below": 55.0,
     "sell_target": 123.0,
     "current_price": 520.0,
-    "why": "AVOID \u00b7 \u2705 best: Shovel-ready brownfield sites give an early-mover advantage for data-centre leasing \u00b7 \u26a0\ufe0f worst: Market price bakes in nearly double the demonstrated growth rate, margin of safety is negative",
+    "why": "AVOID \u00b7 \u2705 best: Shovel-ready brownfield sites give an early-mover advantage for data-centre leasing \u00b7 \u26a0\ufe0f worst: Market price bakes in nearly double the demonstrated growth rate, risking severe overvaluation",
     "symbol": "ANANTRAJ",
     "exch": "NSE"
   },
@@ -2870,19 +2870,6 @@
     "current_price": 672.0,
     "why": "AVOID \u00b7 \u2705 best: Duopoly market share and aftermarket flywheel create a durable moat in an essential industry \u00b7 \u26a0\ufe0f worst: Stock price offers no margin of safety above conservative intrinsic value estimates",
     "symbol": "TRITURBINE",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "RATEGAIN",
-    "company": "RateGain Travel Technologies Ltd",
-    "verdict": "AVOID",
-    "conv": 2,
-    "mos": -101.3,
-    "buy_below": 246,
-    "sell_target": 810.0,
-    "current_price": 824.55,
-    "why": "AVOID \u00b7 \u2705 best: The SaaS model is asset-light and easy to understand for owners \u00b7 \u26a0\ufe0f worst: Gen AI could disintermediate OTAs and compress demand for its core SaaS",
-    "symbol": "RATEGAIN",
     "exch": "NSE"
   },
   {
@@ -2946,7 +2933,7 @@
     "buy_below": 406.0,
     "sell_target": 913.0,
     "current_price": 1803.1,
-    "why": "AVOID \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: No durable moat and automation could erase the labour-cost advantage",
+    "why": "AVOID \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: No durable moat; automation and client loss could quickly erode margins and volume \u00b7 \ud83d\udcf0 2026-03-31: PGIL DII stake +2pp to 18.8%",
     "symbol": "PGIL",
     "exch": "NSE"
   },
@@ -2959,7 +2946,7 @@
     "buy_below": 109.0,
     "sell_target": 287.0,
     "current_price": 495.6,
-    "why": "AVOID \u00b7 \u2705 best: Essential industrial products with process know-how and certifications support reasonable returns \u00b7 \u26a0\ufe0f worst: Narrow moat and commodity risk mean technology or customers can erode owner value",
+    "why": "AVOID \u00b7 \u2705 best: Essential industrial products with process know-how and certifications support steady demand \u00b7 \u26a0\ufe0f worst: Narrow moat and commodity risk mean technology or customers can erode owner returns \u00b7 \ud83d\udcf0 2026-03-31: AEROFLEX FII stake +0.5pp to 1.49%",
     "symbol": "AEROFLEX",
     "exch": "NSE"
   },
@@ -2974,6 +2961,32 @@
     "current_price": 244.17,
     "why": "AVOID \u00b7 \u2705 best: Large order book offers strong revenue visibility for years ahead \u00b7 \u26a0\ufe0f worst: Profit depends on other income as core margins stay structurally weak",
     "symbol": "RVNL",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "RATEGAIN",
+    "company": "RateGain Travel Technologies Ltd",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": -549.7,
+    "buy_below": 78.0,
+    "sell_target": 162.0,
+    "current_price": 840.95,
+    "why": "AVOID \u00b7 \u2705 best: Deep integrations and the largest travel intent-data pool create sticky customer relationships \u00b7 \u26a0\ufe0f worst: Gen AI may disintermediate OTAs and compress demand for RateGain's core SaaS offerings \u00b7 \ud83d\udcf0 2026-06-18: RateGain Reports Growth and Strategic Partnerships",
+    "symbol": "RATEGAIN",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "GODREJIND",
+    "company": "Godrej Industries Ltd",
+    "verdict": "AVOID",
+    "conv": 1,
+    "mos": 5.8,
+    "buy_below": 554.0,
+    "sell_target": 1421.0,
+    "current_price": 1160.7,
+    "why": "SELL \u00b7 \u2705 best: Management quality is assessed by capital allocation and owner treatment \u00b7 \u26a0\ufe0f worst: No durable moat and margin of safety is deeply negative",
+    "symbol": "GODREJIND",
     "exch": "NSE"
   },
   {
@@ -3016,19 +3029,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "GODREJIND",
-    "company": "Godrej Industries Ltd",
-    "verdict": "AVOID",
-    "conv": 1,
-    "mos": -42.8,
-    "buy_below": 354.0,
-    "sell_target": 1061.0,
-    "current_price": 1122.3,
-    "why": "SELL \u00b7 \u2705 best: Holding company structure offers exposure to multiple industrial businesses \u00b7 \u26a0\ufe0f worst: Shares trade far above fair value with a large negative margin of safety",
-    "symbol": "GODREJIND",
-    "exch": "NSE"
-  },
-  {
     "ticker": "BRIGADE",
     "company": "Brigade Enterprises Ltd",
     "verdict": "AVOID",
@@ -3037,7 +3037,7 @@
     "buy_below": 171.0,
     "sell_target": 513.0,
     "current_price": 542.7,
-    "why": "SELL \u00b7 \u2705 best: Operates in real estate, a sector where scale can create lasting advantages \u00b7 \u26a0\ufe0f worst: Margin of safety is deeply negative versus required threshold",
+    "why": "SELL \u00b7 \u2705 best: Management shows some focus on owner earnings and capital allocation \u00b7 \u26a0\ufe0f worst: No durable moat and shares trade far above intrinsic value \u00b7 \ud83d\udcf0 2026-06-30: BRIGADE DII stake +0.8pp to 25.53%",
     "symbol": "BRIGADE",
     "exch": "NSE"
   },
@@ -3089,7 +3089,7 @@
     "buy_below": 49.0,
     "sell_target": 147.0,
     "current_price": 156.38,
-    "why": "SELL \u00b7 \u2705 best: Operates in an essential industrial sector where reasonable returns can be sustainable \u00b7 \u26a0\ufe0f worst: Margin of safety is deeply negative versus required threshold, signaling overpricing risk",
+    "why": "SELL \u00b7 \u2705 best: Management quality is especially important in this capital-intensive business \u00b7 \u26a0\ufe0f worst: Shares trade well above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-06-17: Ashok Leyland Faces Challenges Amid Upgrades and MoUs",
     "symbol": "ASHOKLEY",
     "exch": "NSE"
   },

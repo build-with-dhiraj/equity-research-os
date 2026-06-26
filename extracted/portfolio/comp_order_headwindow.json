@@ -281,14 +281,6 @@
   },
   {
     "rank": 36,
-    "ticker": "SUZLON",
-    "verdict": "WATCH",
-    "conv": 3,
-    "mos": -41.4,
-    "is_new": false
-  },
-  {
-    "rank": 37,
     "ticker": "BOSCHLTD",
     "verdict": "WATCH",
     "conv": 3,
@@ -296,7 +288,7 @@
     "is_new": false
   },
   {
-    "rank": 38,
+    "rank": 37,
     "ticker": "SUNDRMFAST",
     "verdict": "WATCH",
     "conv": 3,
@@ -304,7 +296,7 @@
     "is_new": false
   },
   {
-    "rank": 39,
+    "rank": 38,
     "ticker": "CAMS",
     "verdict": "WATCH",
     "conv": 3,
@@ -312,7 +304,7 @@
     "is_new": false
   },
   {
-    "rank": 40,
+    "rank": 39,
     "ticker": "HSCL",
     "verdict": "WATCH",
     "conv": 3,
@@ -320,7 +312,7 @@
     "is_new": false
   },
   {
-    "rank": 41,
+    "rank": 40,
     "ticker": "CARBORUNIV",
     "verdict": "WATCH",
     "conv": 3,
@@ -328,7 +320,7 @@
     "is_new": false
   },
   {
-    "rank": 42,
+    "rank": 41,
     "ticker": "GRINDWELL",
     "verdict": "WATCH",
     "conv": 3,
@@ -336,7 +328,7 @@
     "is_new": false
   },
   {
-    "rank": 43,
+    "rank": 42,
     "ticker": "VIJAYA",
     "verdict": "WATCH",
     "conv": 3,
@@ -344,7 +336,7 @@
     "is_new": false
   },
   {
-    "rank": 44,
+    "rank": 43,
     "ticker": "METROPOLIS",
     "verdict": "WATCH",
     "conv": 3,
@@ -352,7 +344,7 @@
     "is_new": false
   },
   {
-    "rank": 45,
+    "rank": 44,
     "ticker": "NAUKRI",
     "verdict": "WATCH",
     "conv": 3,
@@ -360,7 +352,7 @@
     "is_new": false
   },
   {
-    "rank": 46,
+    "rank": 45,
     "ticker": "HONAUT",
     "verdict": "WATCH",
     "conv": 3,
@@ -368,7 +360,7 @@
     "is_new": false
   },
   {
-    "rank": 47,
+    "rank": 46,
     "ticker": "KIRLOSENG",
     "verdict": "WATCH",
     "conv": 3,
@@ -376,7 +368,7 @@
     "is_new": false
   },
   {
-    "rank": 48,
+    "rank": 47,
     "ticker": "MACPOWER",
     "verdict": "WATCH",
     "conv": 3,
@@ -384,7 +376,7 @@
     "is_new": false
   },
   {
-    "rank": 49,
+    "rank": 48,
     "ticker": "ASTRAL",
     "verdict": "WATCH",
     "conv": 3,
@@ -392,7 +384,7 @@
     "is_new": false
   },
   {
-    "rank": 50,
+    "rank": 49,
     "ticker": "SCHNEIDER",
     "verdict": "WATCH",
     "conv": 3,
@@ -400,7 +392,7 @@
     "is_new": false
   },
   {
-    "rank": 51,
+    "rank": 50,
     "ticker": "REPCOHOME",
     "verdict": "WATCH",
     "conv": 2,
@@ -408,7 +400,7 @@
     "is_new": false
   },
   {
-    "rank": 52,
+    "rank": 51,
     "ticker": "RADIANTCMS",
     "verdict": "WATCH",
     "conv": 2,
@@ -416,7 +408,7 @@
     "is_new": false
   },
   {
-    "rank": 53,
+    "rank": 52,
     "ticker": "TVSSCS",
     "verdict": "WATCH",
     "conv": 2,
@@ -424,7 +416,7 @@
     "is_new": false
   },
   {
-    "rank": 54,
+    "rank": 53,
     "ticker": "INDIASHLTR",
     "verdict": "WATCH",
     "conv": 2,
@@ -432,7 +424,7 @@
     "is_new": false
   },
   {
-    "rank": 55,
+    "rank": 54,
     "ticker": "RAIN",
     "verdict": "WATCH",
     "conv": 2,
@@ -440,7 +432,7 @@
     "is_new": false
   },
   {
-    "rank": 56,
+    "rank": 55,
     "ticker": "AADHARHFC",
     "verdict": "WATCH",
     "conv": 2,
@@ -448,7 +440,7 @@
     "is_new": false
   },
   {
-    "rank": 57,
+    "rank": 56,
     "ticker": "SHARDA",
     "verdict": "WATCH",
     "conv": 2,
@@ -456,7 +448,7 @@
     "is_new": false
   },
   {
-    "rank": 58,
+    "rank": 57,
     "ticker": "RATNAMANI",
     "verdict": "WATCH",
     "conv": 2,
@@ -464,7 +456,7 @@
     "is_new": false
   },
   {
-    "rank": 59,
+    "rank": 58,
     "ticker": "ECOS",
     "verdict": "WATCH",
     "conv": 2,
@@ -472,7 +464,7 @@
     "is_new": false
   },
   {
-    "rank": 60,
+    "rank": 59,
     "ticker": "AARTIDRUGS",
     "verdict": "WATCH",
     "conv": 2,
@@ -480,7 +472,7 @@
     "is_new": false
   },
   {
-    "rank": 61,
+    "rank": 60,
     "ticker": "HDFCBANK",
     "verdict": "WATCH",
     "conv": 2,
@@ -488,7 +480,7 @@
     "is_new": false
   },
   {
-    "rank": 62,
+    "rank": 61,
     "ticker": "EDELWEISS",
     "verdict": "WATCH",
     "conv": 2,
@@ -496,7 +488,7 @@
     "is_new": false
   },
   {
-    "rank": 63,
+    "rank": 62,
     "ticker": "BBL",
     "verdict": "WATCH",
     "conv": 2,
@@ -504,7 +496,7 @@
     "is_new": false
   },
   {
-    "rank": 64,
+    "rank": 63,
     "ticker": "AWL",
     "verdict": "WATCH",
     "conv": 2,
@@ -512,7 +504,7 @@
     "is_new": false
   },
   {
-    "rank": 65,
+    "rank": 64,
     "ticker": "IRIS",
     "verdict": "WATCH",
     "conv": 2,
@@ -520,7 +512,7 @@
     "is_new": false
   },
   {
-    "rank": 66,
+    "rank": 65,
     "ticker": "VGUARD",
     "verdict": "WATCH",
     "conv": 2,
@@ -528,7 +520,7 @@
     "is_new": false
   },
   {
-    "rank": 67,
+    "rank": 66,
     "ticker": "SAMMAANCAP",
     "verdict": "WATCH",
     "conv": 2,
@@ -536,7 +528,7 @@
     "is_new": false
   },
   {
-    "rank": 68,
+    "rank": 67,
     "ticker": "PARADEEP",
     "verdict": "WATCH",
     "conv": 2,
@@ -544,7 +536,7 @@
     "is_new": false
   },
   {
-    "rank": 69,
+    "rank": 68,
     "ticker": "FEDERALBNK",
     "verdict": "WATCH",
     "conv": 2,
@@ -552,7 +544,7 @@
     "is_new": false
   },
   {
-    "rank": 70,
+    "rank": 69,
     "ticker": "ALIVUS",
     "verdict": "WATCH",
     "conv": 2,
@@ -560,7 +552,7 @@
     "is_new": false
   },
   {
-    "rank": 71,
+    "rank": 70,
     "ticker": "EMMBI",
     "verdict": "WATCH",
     "conv": 2,
@@ -568,7 +560,7 @@
     "is_new": false
   },
   {
-    "rank": 72,
+    "rank": 71,
     "ticker": "CGRAPHICS",
     "verdict": "WATCH",
     "conv": 2,
@@ -576,7 +568,7 @@
     "is_new": false
   },
   {
-    "rank": 73,
+    "rank": 72,
     "ticker": "IOC",
     "verdict": "WATCH",
     "conv": 2,
@@ -584,7 +576,7 @@
     "is_new": false
   },
   {
-    "rank": 74,
+    "rank": 73,
     "ticker": "COALINDIA",
     "verdict": "WATCH",
     "conv": 2,
@@ -592,7 +584,7 @@
     "is_new": false
   },
   {
-    "rank": 75,
+    "rank": 74,
     "ticker": "NOCIL",
     "verdict": "WATCH",
     "conv": 2,
@@ -600,7 +592,7 @@
     "is_new": false
   },
   {
-    "rank": 76,
+    "rank": 75,
     "ticker": "MEDIASSIST",
     "verdict": "WATCH",
     "conv": 2,
@@ -608,7 +600,7 @@
     "is_new": false
   },
   {
-    "rank": 77,
+    "rank": 76,
     "ticker": "CMSINFO",
     "verdict": "WATCH",
     "conv": 2,
@@ -616,7 +608,7 @@
     "is_new": false
   },
   {
-    "rank": 78,
+    "rank": 77,
     "ticker": "GENUSPOWER",
     "verdict": "WATCH",
     "conv": 2,
@@ -624,7 +616,7 @@
     "is_new": false
   },
   {
-    "rank": 79,
+    "rank": 78,
     "ticker": "PARAGMILK",
     "verdict": "WATCH",
     "conv": 2,
@@ -632,7 +624,7 @@
     "is_new": false
   },
   {
-    "rank": 80,
+    "rank": 79,
     "ticker": "ALTIUS",
     "verdict": "WATCH",
     "conv": 2,
@@ -640,7 +632,7 @@
     "is_new": false
   },
   {
-    "rank": 81,
+    "rank": 80,
     "ticker": "NRBBEARING",
     "verdict": "WATCH",
     "conv": 2,
@@ -648,7 +640,7 @@
     "is_new": false
   },
   {
-    "rank": 82,
+    "rank": 81,
     "ticker": "WAAREERTL",
     "verdict": "WATCH",
     "conv": 2,
@@ -656,7 +648,7 @@
     "is_new": false
   },
   {
-    "rank": 83,
+    "rank": 82,
     "ticker": "TARIL",
     "verdict": "WATCH",
     "conv": 2,
@@ -664,7 +656,7 @@
     "is_new": false
   },
   {
-    "rank": 84,
+    "rank": 83,
     "ticker": "AKUMS",
     "verdict": "WATCH",
     "conv": 2,
@@ -672,7 +664,7 @@
     "is_new": false
   },
   {
-    "rank": 85,
+    "rank": 84,
     "ticker": "DIVISLAB",
     "verdict": "WATCH",
     "conv": 2,
@@ -680,7 +672,7 @@
     "is_new": false
   },
   {
-    "rank": 86,
+    "rank": 85,
     "ticker": "RELIANCE",
     "verdict": "WATCH",
     "conv": 2,
@@ -688,7 +680,7 @@
     "is_new": false
   },
   {
-    "rank": 87,
+    "rank": 86,
     "ticker": "HCG",
     "verdict": "WATCH",
     "conv": 2,
@@ -696,7 +688,7 @@
     "is_new": false
   },
   {
-    "rank": 88,
+    "rank": 87,
     "ticker": "TATACOMM",
     "verdict": "WATCH",
     "conv": 2,
@@ -704,7 +696,7 @@
     "is_new": false
   },
   {
-    "rank": 89,
+    "rank": 88,
     "ticker": "UJJIVANSFB",
     "verdict": "WATCH",
     "conv": 2,
@@ -712,7 +704,7 @@
     "is_new": false
   },
   {
-    "rank": 90,
+    "rank": 89,
     "ticker": "ONESOURCE",
     "verdict": "WATCH",
     "conv": 2,
@@ -720,7 +712,7 @@
     "is_new": false
   },
   {
-    "rank": 91,
+    "rank": 90,
     "ticker": "IEX",
     "verdict": "WATCH",
     "conv": 2,
@@ -728,7 +720,7 @@
     "is_new": false
   },
   {
-    "rank": 92,
+    "rank": 91,
     "ticker": "RITES",
     "verdict": "WATCH",
     "conv": 2,
@@ -736,7 +728,7 @@
     "is_new": false
   },
   {
-    "rank": 93,
+    "rank": 92,
     "ticker": "PAISALO",
     "verdict": "WATCH",
     "conv": 2,
@@ -744,7 +736,7 @@
     "is_new": false
   },
   {
-    "rank": 94,
+    "rank": 93,
     "ticker": "POLYMED",
     "verdict": "WATCH",
     "conv": 2,
@@ -752,7 +744,7 @@
     "is_new": false
   },
   {
-    "rank": 95,
+    "rank": 94,
     "ticker": "FINCABLES",
     "verdict": "WATCH",
     "conv": 2,
@@ -760,7 +752,7 @@
     "is_new": false
   },
   {
-    "rank": 96,
+    "rank": 95,
     "ticker": "PNBHOUSING",
     "verdict": "WATCH",
     "conv": 2,
@@ -768,7 +760,7 @@
     "is_new": false
   },
   {
-    "rank": 97,
+    "rank": 96,
     "ticker": "BAJFINANCE",
     "verdict": "WATCH",
     "conv": 2,
@@ -776,11 +768,19 @@
     "is_new": false
   },
   {
-    "rank": 98,
+    "rank": 97,
     "ticker": "JKIL",
     "verdict": "WATCH",
     "conv": 2,
     "mos": -43.0,
+    "is_new": false
+  },
+  {
+    "rank": 98,
+    "ticker": "KRN",
+    "verdict": "WATCH",
+    "conv": 2,
+    "mos": -44.2,
     "is_new": false
   },
   {
@@ -793,14 +793,6 @@
   },
   {
     "rank": 100,
-    "ticker": "KRN",
-    "verdict": "WATCH",
-    "conv": 2,
-    "mos": -46.7,
-    "is_new": false
-  },
-  {
-    "rank": 101,
     "ticker": "QPOWER",
     "verdict": "WATCH",
     "conv": 2,
@@ -808,7 +800,7 @@
     "is_new": false
   },
   {
-    "rank": 102,
+    "rank": 101,
     "ticker": "WENDT",
     "verdict": "WATCH",
     "conv": 2,
@@ -816,7 +808,7 @@
     "is_new": false
   },
   {
-    "rank": 103,
+    "rank": 102,
     "ticker": "AETHER",
     "verdict": "WATCH",
     "conv": 2,
@@ -824,7 +816,7 @@
     "is_new": false
   },
   {
-    "rank": 104,
+    "rank": 103,
     "ticker": "INOXINDIA",
     "verdict": "WATCH",
     "conv": 2,
@@ -832,7 +824,7 @@
     "is_new": false
   },
   {
-    "rank": 105,
+    "rank": 104,
     "ticker": "APOLLOHOSP",
     "verdict": "WATCH",
     "conv": 2,
@@ -840,7 +832,7 @@
     "is_new": false
   },
   {
-    "rank": 106,
+    "rank": 105,
     "ticker": "HAVELLS",
     "verdict": "WATCH",
     "conv": 2,
@@ -848,7 +840,7 @@
     "is_new": false
   },
   {
-    "rank": 107,
+    "rank": 106,
     "ticker": "STARHEALTH",
     "verdict": "WATCH",
     "conv": 2,
@@ -856,7 +848,7 @@
     "is_new": false
   },
   {
-    "rank": 108,
+    "rank": 107,
     "ticker": "TATACONSUM",
     "verdict": "WATCH",
     "conv": 2,
@@ -864,7 +856,7 @@
     "is_new": false
   },
   {
-    "rank": 109,
+    "rank": 108,
     "ticker": "HERITGFOOD",
     "verdict": "WATCH",
     "conv": 2,
@@ -872,7 +864,7 @@
     "is_new": false
   },
   {
-    "rank": 110,
+    "rank": 109,
     "ticker": "FLUOROCHEM",
     "verdict": "WATCH",
     "conv": 2,
@@ -880,7 +872,7 @@
     "is_new": false
   },
   {
-    "rank": 111,
+    "rank": 110,
     "ticker": "LINDEINDIA",
     "verdict": "WATCH",
     "conv": 2,
@@ -888,7 +880,7 @@
     "is_new": false
   },
   {
-    "rank": 112,
+    "rank": 111,
     "ticker": "BAJAJHLDNG",
     "verdict": "WATCH",
     "conv": 1,
@@ -896,7 +888,7 @@
     "is_new": false
   },
   {
-    "rank": 113,
+    "rank": 112,
     "ticker": "GILLETTE",
     "verdict": "AVOID",
     "conv": 4,
@@ -904,7 +896,7 @@
     "is_new": false
   },
   {
-    "rank": 114,
+    "rank": 113,
     "ticker": "HINDUNILVR",
     "verdict": "AVOID",
     "conv": 4,
@@ -912,7 +904,7 @@
     "is_new": false
   },
   {
-    "rank": 115,
+    "rank": 114,
     "ticker": "TITAN",
     "verdict": "AVOID",
     "conv": 4,
@@ -920,7 +912,7 @@
     "is_new": false
   },
   {
-    "rank": 116,
+    "rank": 115,
     "ticker": "NESTLEIND",
     "verdict": "AVOID",
     "conv": 4,
@@ -928,7 +920,7 @@
     "is_new": false
   },
   {
-    "rank": 117,
+    "rank": 116,
     "ticker": "DAMCAPITAL",
     "verdict": "AVOID",
     "conv": 3,
@@ -936,7 +928,7 @@
     "is_new": false
   },
   {
-    "rank": 118,
+    "rank": 117,
     "ticker": "ZYDUSLIFE",
     "verdict": "AVOID",
     "conv": 3,
@@ -944,7 +936,7 @@
     "is_new": false
   },
   {
-    "rank": 119,
+    "rank": 118,
     "ticker": "KAJARIACER",
     "verdict": "AVOID",
     "conv": 3,
@@ -952,7 +944,7 @@
     "is_new": false
   },
   {
-    "rank": 120,
+    "rank": 119,
     "ticker": "LUPIN",
     "verdict": "AVOID",
     "conv": 3,
@@ -960,7 +952,7 @@
     "is_new": false
   },
   {
-    "rank": 121,
+    "rank": 120,
     "ticker": "MARICO",
     "verdict": "AVOID",
     "conv": 3,
@@ -968,7 +960,7 @@
     "is_new": false
   },
   {
-    "rank": 122,
+    "rank": 121,
     "ticker": "SKFINDIA",
     "verdict": "AVOID",
     "conv": 3,
@@ -976,7 +968,7 @@
     "is_new": false
   },
   {
-    "rank": 123,
+    "rank": 122,
     "ticker": "SRF",
     "verdict": "AVOID",
     "conv": 3,
@@ -984,7 +976,7 @@
     "is_new": false
   },
   {
-    "rank": 124,
+    "rank": 123,
     "ticker": "CERA",
     "verdict": "AVOID",
     "conv": 3,
@@ -992,7 +984,7 @@
     "is_new": false
   },
   {
-    "rank": 125,
+    "rank": 124,
     "ticker": "ITC",
     "verdict": "AVOID",
     "conv": 3,
@@ -1000,7 +992,7 @@
     "is_new": false
   },
   {
-    "rank": 126,
+    "rank": 125,
     "ticker": "VOLTAMP",
     "verdict": "AVOID",
     "conv": 3,
@@ -1008,7 +1000,7 @@
     "is_new": false
   },
   {
-    "rank": 127,
+    "rank": 126,
     "ticker": "AIAENG",
     "verdict": "AVOID",
     "conv": 3,
@@ -1016,7 +1008,7 @@
     "is_new": false
   },
   {
-    "rank": 128,
+    "rank": 127,
     "ticker": "PAGEIND",
     "verdict": "AVOID",
     "conv": 3,
@@ -1024,15 +1016,7 @@
     "is_new": false
   },
   {
-    "rank": 129,
-    "ticker": "KFINTECH",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -27.0,
-    "is_new": false
-  },
-  {
-    "rank": 130,
+    "rank": 128,
     "ticker": "BIKAJI",
     "verdict": "AVOID",
     "conv": 3,
@@ -1040,7 +1024,7 @@
     "is_new": false
   },
   {
-    "rank": 131,
+    "rank": 129,
     "ticker": "CARERATING",
     "verdict": "AVOID",
     "conv": 3,
@@ -1048,7 +1032,7 @@
     "is_new": false
   },
   {
-    "rank": 132,
+    "rank": 130,
     "ticker": "CDSL",
     "verdict": "AVOID",
     "conv": 3,
@@ -1056,7 +1040,7 @@
     "is_new": false
   },
   {
-    "rank": 133,
+    "rank": 131,
     "ticker": "ICRA",
     "verdict": "AVOID",
     "conv": 3,
@@ -1064,7 +1048,7 @@
     "is_new": false
   },
   {
-    "rank": 134,
+    "rank": 132,
     "ticker": "LALPATHLAB",
     "verdict": "AVOID",
     "conv": 3,
@@ -1072,7 +1056,7 @@
     "is_new": false
   },
   {
-    "rank": 135,
+    "rank": 133,
     "ticker": "BLUEJET",
     "verdict": "AVOID",
     "conv": 3,
@@ -1080,7 +1064,7 @@
     "is_new": false
   },
   {
-    "rank": 136,
+    "rank": 134,
     "ticker": "ASTRAMICRO",
     "verdict": "AVOID",
     "conv": 3,
@@ -1088,7 +1072,7 @@
     "is_new": false
   },
   {
-    "rank": 137,
+    "rank": 135,
     "ticker": "DATAPATTNS",
     "verdict": "AVOID",
     "conv": 3,
@@ -1096,7 +1080,7 @@
     "is_new": false
   },
   {
-    "rank": 138,
+    "rank": 136,
     "ticker": "ASIANPAINT",
     "verdict": "AVOID",
     "conv": 3,
@@ -1104,7 +1088,7 @@
     "is_new": false
   },
   {
-    "rank": 139,
+    "rank": 137,
     "ticker": "ANTHEM",
     "verdict": "AVOID",
     "conv": 3,
@@ -1112,7 +1096,7 @@
     "is_new": false
   },
   {
-    "rank": 140,
+    "rank": 138,
     "ticker": "TATAELXSI",
     "verdict": "AVOID",
     "conv": 3,
@@ -1120,7 +1104,7 @@
     "is_new": false
   },
   {
-    "rank": 141,
+    "rank": 139,
     "ticker": "LAURUSLABS",
     "verdict": "AVOID",
     "conv": 3,
@@ -1128,7 +1112,7 @@
     "is_new": false
   },
   {
-    "rank": 142,
+    "rank": 140,
     "ticker": "PIDILITIND",
     "verdict": "AVOID",
     "conv": 3,
@@ -1136,7 +1120,7 @@
     "is_new": false
   },
   {
-    "rank": 143,
+    "rank": 141,
     "ticker": "GODFRYPHLP",
     "verdict": "AVOID",
     "conv": 3,
@@ -1144,7 +1128,7 @@
     "is_new": false
   },
   {
-    "rank": 144,
+    "rank": 142,
     "ticker": "NEULANDLAB",
     "verdict": "AVOID",
     "conv": 3,
@@ -1152,7 +1136,7 @@
     "is_new": false
   },
   {
-    "rank": 145,
+    "rank": 143,
     "ticker": "GODREJCP",
     "verdict": "AVOID",
     "conv": 3,
@@ -1160,7 +1144,7 @@
     "is_new": false
   },
   {
-    "rank": 146,
+    "rank": 144,
     "ticker": "MSUMI",
     "verdict": "AVOID",
     "conv": 3,
@@ -1168,7 +1152,7 @@
     "is_new": false
   },
   {
-    "rank": 147,
+    "rank": 145,
     "ticker": "BEL",
     "verdict": "AVOID",
     "conv": 3,
@@ -1176,7 +1160,7 @@
     "is_new": false
   },
   {
-    "rank": 148,
+    "rank": 146,
     "ticker": "CONCORDBIO",
     "verdict": "AVOID",
     "conv": 3,
@@ -1184,7 +1168,15 @@
     "is_new": false
   },
   {
-    "rank": 149,
+    "rank": 147,
+    "ticker": "KFINTECH",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -188.7,
+    "is_new": false
+  },
+  {
+    "rank": 148,
     "ticker": "STYRENIX",
     "verdict": "AVOID",
     "conv": 2,
@@ -1192,7 +1184,7 @@
     "is_new": false
   },
   {
-    "rank": 150,
+    "rank": 149,
     "ticker": "TARSONS",
     "verdict": "AVOID",
     "conv": 2,
@@ -1200,7 +1192,7 @@
     "is_new": false
   },
   {
-    "rank": 151,
+    "rank": 150,
     "ticker": "SAGILITY",
     "verdict": "AVOID",
     "conv": 2,
@@ -1208,7 +1200,7 @@
     "is_new": false
   },
   {
-    "rank": 152,
+    "rank": 151,
     "ticker": "RPGLIFE",
     "verdict": "AVOID",
     "conv": 2,
@@ -1216,7 +1208,7 @@
     "is_new": false
   },
   {
-    "rank": 153,
+    "rank": 152,
     "ticker": "COHANCE",
     "verdict": "AVOID",
     "conv": 2,
@@ -1224,7 +1216,7 @@
     "is_new": false
   },
   {
-    "rank": 154,
+    "rank": 153,
     "ticker": "MATRIMONY",
     "verdict": "AVOID",
     "conv": 2,
@@ -1232,7 +1224,7 @@
     "is_new": false
   },
   {
-    "rank": 155,
+    "rank": 154,
     "ticker": "NORTHARC",
     "verdict": "AVOID",
     "conv": 2,
@@ -1240,7 +1232,7 @@
     "is_new": false
   },
   {
-    "rank": 156,
+    "rank": 155,
     "ticker": "EXICOM",
     "verdict": "AVOID",
     "conv": 2,
@@ -1248,7 +1240,7 @@
     "is_new": false
   },
   {
-    "rank": 157,
+    "rank": 156,
     "ticker": "BALKRISIND",
     "verdict": "AVOID",
     "conv": 2,
@@ -1256,7 +1248,7 @@
     "is_new": false
   },
   {
-    "rank": 158,
+    "rank": 157,
     "ticker": "SHILCHAR",
     "verdict": "AVOID",
     "conv": 2,
@@ -1264,7 +1256,7 @@
     "is_new": false
   },
   {
-    "rank": 159,
+    "rank": 158,
     "ticker": "JTLIND",
     "verdict": "AVOID",
     "conv": 2,
@@ -1272,7 +1264,7 @@
     "is_new": false
   },
   {
-    "rank": 160,
+    "rank": 159,
     "ticker": "MRF",
     "verdict": "AVOID",
     "conv": 2,
@@ -1280,7 +1272,7 @@
     "is_new": false
   },
   {
-    "rank": 161,
+    "rank": 160,
     "ticker": "INDIGOPNTS",
     "verdict": "AVOID",
     "conv": 2,
@@ -1288,7 +1280,7 @@
     "is_new": false
   },
   {
-    "rank": 162,
+    "rank": 161,
     "ticker": "E2E",
     "verdict": "AVOID",
     "conv": 2,
@@ -1296,7 +1288,7 @@
     "is_new": false
   },
   {
-    "rank": 163,
+    "rank": 162,
     "ticker": "LEMONTREE",
     "verdict": "AVOID",
     "conv": 2,
@@ -1304,7 +1296,7 @@
     "is_new": false
   },
   {
-    "rank": 164,
+    "rank": 163,
     "ticker": "HCLTECH",
     "verdict": "AVOID",
     "conv": 2,
@@ -1312,7 +1304,7 @@
     "is_new": false
   },
   {
-    "rank": 165,
+    "rank": 164,
     "ticker": "ADVENZYMES",
     "verdict": "AVOID",
     "conv": 2,
@@ -1320,7 +1312,7 @@
     "is_new": false
   },
   {
-    "rank": 166,
+    "rank": 165,
     "ticker": "INTELLECT",
     "verdict": "AVOID",
     "conv": 2,
@@ -1328,7 +1320,7 @@
     "is_new": false
   },
   {
-    "rank": 167,
+    "rank": 166,
     "ticker": "ROLEXRINGS",
     "verdict": "AVOID",
     "conv": 2,
@@ -1336,7 +1328,7 @@
     "is_new": false
   },
   {
-    "rank": 168,
+    "rank": 167,
     "ticker": "SANSERA",
     "verdict": "AVOID",
     "conv": 2,
@@ -1344,7 +1336,7 @@
     "is_new": false
   },
   {
-    "rank": 169,
+    "rank": 168,
     "ticker": "INDGN",
     "verdict": "AVOID",
     "conv": 2,
@@ -1352,7 +1344,7 @@
     "is_new": false
   },
   {
-    "rank": 170,
+    "rank": 169,
     "ticker": "CIPLA",
     "verdict": "AVOID",
     "conv": 2,
@@ -1360,7 +1352,7 @@
     "is_new": false
   },
   {
-    "rank": 171,
+    "rank": 170,
     "ticker": "UNIPARTS",
     "verdict": "AVOID",
     "conv": 2,
@@ -1368,7 +1360,7 @@
     "is_new": false
   },
   {
-    "rank": 172,
+    "rank": 171,
     "ticker": "SAILIFE",
     "verdict": "AVOID",
     "conv": 2,
@@ -1376,7 +1368,7 @@
     "is_new": false
   },
   {
-    "rank": 173,
+    "rank": 172,
     "ticker": "V2RETAIL",
     "verdict": "AVOID",
     "conv": 2,
@@ -1384,7 +1376,7 @@
     "is_new": false
   },
   {
-    "rank": 174,
+    "rank": 173,
     "ticker": "TTKPRESTIG",
     "verdict": "AVOID",
     "conv": 2,
@@ -1392,7 +1384,7 @@
     "is_new": false
   },
   {
-    "rank": 175,
+    "rank": 174,
     "ticker": "IRCTC",
     "verdict": "AVOID",
     "conv": 2,
@@ -1400,7 +1392,7 @@
     "is_new": false
   },
   {
-    "rank": 176,
+    "rank": 175,
     "ticker": "GRWRHITECH",
     "verdict": "AVOID",
     "conv": 2,
@@ -1408,7 +1400,7 @@
     "is_new": false
   },
   {
-    "rank": 177,
+    "rank": 176,
     "ticker": "ZOMATO",
     "verdict": "AVOID",
     "conv": 2,
@@ -1416,7 +1408,7 @@
     "is_new": false
   },
   {
-    "rank": 178,
+    "rank": 177,
     "ticker": "RELAXO",
     "verdict": "AVOID",
     "conv": 2,
@@ -1424,7 +1416,7 @@
     "is_new": false
   },
   {
-    "rank": 179,
+    "rank": 178,
     "ticker": "TINNA",
     "verdict": "AVOID",
     "conv": 2,
@@ -1432,7 +1424,7 @@
     "is_new": false
   },
   {
-    "rank": 180,
+    "rank": 179,
     "ticker": "BIOCON",
     "verdict": "AVOID",
     "conv": 2,
@@ -1440,7 +1432,7 @@
     "is_new": false
   },
   {
-    "rank": 181,
+    "rank": 180,
     "ticker": "ENTERO",
     "verdict": "AVOID",
     "conv": 2,
@@ -1448,11 +1440,19 @@
     "is_new": false
   },
   {
-    "rank": 182,
+    "rank": 181,
     "ticker": "JUBLINGREA",
     "verdict": "AVOID",
     "conv": 2,
     "mos": -40.0,
+    "is_new": false
+  },
+  {
+    "rank": 182,
+    "ticker": "SUZLON",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": -41.4,
     "is_new": false
   },
   {
@@ -1769,14 +1769,6 @@
   },
   {
     "rank": 222,
-    "ticker": "RATEGAIN",
-    "verdict": "AVOID",
-    "conv": 2,
-    "mos": -101.3,
-    "is_new": false
-  },
-  {
-    "rank": 223,
     "ticker": "NEOGEN",
     "verdict": "AVOID",
     "conv": 2,
@@ -1784,7 +1776,7 @@
     "is_new": false
   },
   {
-    "rank": 224,
+    "rank": 223,
     "ticker": "PRIVISCL",
     "verdict": "AVOID",
     "conv": 2,
@@ -1792,7 +1784,7 @@
     "is_new": false
   },
   {
-    "rank": 225,
+    "rank": 224,
     "ticker": "SHAILY",
     "verdict": "AVOID",
     "conv": 2,
@@ -1800,7 +1792,7 @@
     "is_new": false
   },
   {
-    "rank": 226,
+    "rank": 225,
     "ticker": "UNIMECH",
     "verdict": "AVOID",
     "conv": 2,
@@ -1808,7 +1800,7 @@
     "is_new": false
   },
   {
-    "rank": 227,
+    "rank": 226,
     "ticker": "PGIL",
     "verdict": "AVOID",
     "conv": 2,
@@ -1816,7 +1808,7 @@
     "is_new": false
   },
   {
-    "rank": 228,
+    "rank": 227,
     "ticker": "AEROFLEX",
     "verdict": "AVOID",
     "conv": 2,
@@ -1824,7 +1816,7 @@
     "is_new": false
   },
   {
-    "rank": 229,
+    "rank": 228,
     "ticker": "RVNL",
     "verdict": "AVOID",
     "conv": 2,
@@ -1832,7 +1824,23 @@
     "is_new": false
   },
   {
+    "rank": 229,
+    "ticker": "RATEGAIN",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": -549.7,
+    "is_new": false
+  },
+  {
     "rank": 230,
+    "ticker": "GODREJIND",
+    "verdict": "AVOID",
+    "conv": 1,
+    "mos": 5.8,
+    "is_new": false
+  },
+  {
+    "rank": 231,
     "ticker": "NHPC",
     "verdict": "AVOID",
     "conv": 1,
@@ -1840,7 +1848,7 @@
     "is_new": false
   },
   {
-    "rank": 231,
+    "rank": 232,
     "ticker": "GAIL",
     "verdict": "AVOID",
     "conv": 1,
@@ -1848,16 +1856,8 @@
     "is_new": false
   },
   {
-    "rank": 232,
-    "ticker": "M&M",
-    "verdict": "AVOID",
-    "conv": 1,
-    "mos": -42.8,
-    "is_new": false
-  },
-  {
     "rank": 233,
-    "ticker": "GODREJIND",
+    "ticker": "M&M",
     "verdict": "AVOID",
     "conv": 1,
     "mos": -42.8,
