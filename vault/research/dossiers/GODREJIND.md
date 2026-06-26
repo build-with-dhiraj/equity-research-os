@@ -6,8 +6,9 @@ sector: Industrials
 brain_model: general
 machinery: v2
 graded: 2026-06-26
-verdict: AVOID
-verdict_v2: AVOID
+last_event_checked: 2026-06-26
+verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 1
 understanding: in
 status: owned
@@ -39,15 +40,15 @@ cites_principles:
 # Godrej Industries Ltd (GODREJIND)
 
 > [!warning] Dossier snapshot
-> Status: **owned** (held34 batch) · Conviction: **1/5** · Verdict: **AVOID**
+> Status: **owned** (held34 batch) · Conviction: **1/5** · Verdict: **WATCH**
 > Filters — 1 Circle: ✅ · 2 Moat: ❌ · 3 OwnerEarnings: ❌ · 4 Management: ◐ · 5 MoS: ❌ · 6 OppCost: ❌
-> IV range **₹589 – 1061** (base **₹786**) · Live **₹1122.3** · MoS **-42.8%** · buy_below **₹354** · sell **₹1061**
+> IV range **₹1,042 – 1,421** (base **₹1,232**, sum-of-parts NAV) · Live **₹1,160.7** · MoS **+5.8%** · buy_below **₹554** · sell **₹1,421**
 
 ## One-line thesis
 
-**Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Management quality is assessed by capital allocation and owner treatment [[judge-management-by-capital-allocation-and-owner-treatment]]
-**Worst:** No durable moat and margin of safety is deeply negative [[moats-are-hard-to-maintain]]
+**Verdict:** WATCH (WATCH, conviction 1/5)
+**Best:** Management is evaluated on capital allocation and shareholder treatment [[judge-management-by-capital-allocation-and-owner-treatment]]
+**Worst:** No durable moat or margin of safety at current price [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)
@@ -83,7 +84,7 @@ Godrej Industries Ltd is a listed Indian equity held in the INDmoney portfolio (
 
 ## Valuation & margin of safety
 
-Conservative IV base **₹786** (DCF) vs live **₹1122.3** → MoS **-42.8%** (required **55%** at conv 1). Sell target (IV-high) **₹1061** per Rule 8.
+IV is a **sum-of-parts NAV** (a holding company is valued on the market value of its stakes, not a consolidated DCF): listed stakes GCPL 23.7% + Godrej Properties 44.77% + Godrej Agrovet 64.9% at market + conservative unlisted (Godrej Capital / chemicals) estimates − standalone net debt, less a **35% holding-company discount**. IV base **₹1,232** (range **₹1,042 – 1,421**) vs live **₹1,160.7** → MoS **+5.8%** (required **55%** at conv 1 — so near fair value, not a buy). Sell target (IV-high) **₹1,421** per Rule 8. *(Supersedes the prior ₹786 consolidated-DCF figure, which was the wrong lens for a holdco.)*
 
 ## Honesty flags
 
