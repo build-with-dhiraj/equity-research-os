@@ -23,7 +23,7 @@ maker≠checker (HARD)
   78's *gate helpers* as a library — exactly as 78 itself reuses those mechanical
   contracts. Every expectation below is recomputed here.
 
-THE 6 CHECKS (each finding is classified by class 1..6)
+THE 7 CHECKS (each finding is classified by class 1..7)
   1. Cell == render. The live col-N cell must equal 79's expected render from the
      CURRENT dossier structured block (parse_structured_block(_thesis_body) -> render_col_n).
      Legacy prose on BOTH sides is NOT a contradiction (info note). A structured block
@@ -47,6 +47,18 @@ THE 6 CHECKS (each finding is classified by class 1..6)
      (default 14) WHILE a pending material event exists (event row with severity!='INFO'
      AND applied_state='new'). Missing last_event_checked + a pending event is also stale.
      Soft/warn class.
+  7. Value cols (E/H) == dossier. The live col-E (buy_below) must equal the dossier's
+     frontmatter `buy_below`, and the live col-H (sell) must equal the dossier's sell
+     (frontmatter `sell_target` → `sell` → `iv_high`, with the dashboard's valueFor case-7
+     special case: a FOREVER verdict OR a "DON"-ish live cell renders the literal "DON'T SELL").
+     These are the grade-derived VALUE columns the Stage-6 re-rank CARRIES byte-for-byte
+     (PR #53) but that NO writer re-synced until sync_col_dm.py was extended to D/E/H/M — so a
+     re-grade that moved buy_below/sell left the LOCKED cell STALE (e.g. GODREJIND re-graded
+     AVOID→WATCH kept col-E ₹354 / col-H ₹1,061 while the dossier said ₹554 / ₹1,421). class-7
+     re-derives buy_below/sell INDEPENDENTLY from the frozen frontmatter (the SAME field the row
+     was built from — it does NOT recompute a buy-below formula and does NOT import the writer)
+     and flags any drift. E/H are NOT rank inputs (rank uses verdict/conv/frozen-MoS only), so a
+     class-7 finding never implies a rank problem. NON-GATING by default (see below).
 
 THE RANK-MoS BASIS (the single most important correctness requirement)
   The ranker (build_consolidation_publish.py:152) FREEZES margin-of-safety at grade time:
@@ -74,12 +86,20 @@ KNOWN-HELD vs NEW drift
   SEPARATELY from NEW drift, so the operator can tell expected-skips from real regressions.
 
 OUTPUT + EXIT CODES
-  * A structured report JSON (generated_at, n_rows, by_class{1..6}, unresolved,
+  * A structured report JSON (generated_at, n_rows, by_class{1..7}, unresolved,
     legacy_notes, summary) written to data/state/dashboard_consistency_report.json (and
     --json-out PATH), plus a human-readable stdout summary.
   * EXIT NON-ZERO if any class-1, class-2, or class-5 contradiction is found (the gating
-    classes — they prove the cell / verdict / rank is wrong). Classes 3/4/6 are warnings
+    classes — they prove the cell / verdict / rank is wrong). Classes 3/4/6/7 are warnings
     that do NOT change the exit code unless --strict is given (then ALL classes gate).
+  * GATING CHOICE for class 7 (E/H value drift): NON-GATING by default, gates under --strict.
+    Rationale — these are grade-derived VALUE columns, not rank/verdict corruption, and they can
+    legitimately LAG for the short window between an L2 re-grade and the sanctioned D/E/H/M sync
+    (the cron runs L0-only; the D/E/H/M sync is on-demand / loop-driven). Gating class 7 by
+    DEFAULT would flip the daily cron red during that normal lag, so it follows the same
+    warn-by-default / --strict-gates philosophy as classes 3/4/6. A stale E/H is still a real
+    regression worth surfacing every run — and it DOES gate under --strict — but it is not a
+    silent verdict/rank wrongness, so it does not block the default daily check.
   * NEVER auto-fixes anything.
 
 CLI
@@ -127,14 +147,16 @@ DASHBOARD_TAB = "🎯 Action Dashboard"
 BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
 
 # Dashboard column map (0-based) within A4:P300 (mirrors 82._read_live_grid):
-#   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  M(12)=conv  N(13)=why
-COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_CONV, COL_WHY = 0, 1, 3, 4, 12, 13
+#   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  H(7)=sell  M(12)=conv  N(13)=why
+COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_SELL, COL_CONV, COL_WHY = 0, 1, 3, 4, 7, 12, 13
 
 COL_N_MAX = 320            # independent constant; mirrors the extractor/78 clamp
 DEFAULT_STALE_DAYS = 14
+N_CLASSES = 7              # classes are numbered 1..7
 
 # The gating classes — a finding in any of these flips the exit code (unless --strict
-# widens it to ALL classes).
+# widens it to ALL classes). Class 7 (E/H value drift) is NON-gating by default (warn-only,
+# like 3/4/6) and gates only under --strict — see the module docstring for the rationale.
 GATING_CLASSES = (1, 2, 5)
 
 # Re-declared here so the auditor owns its own copy of the rank oracle (no import of a
@@ -159,9 +181,10 @@ v79 = importlib.import_module("79_publish_col_n")
 # Injectable so --test never shells node / touches the sheet.
 # ===========================================================================
 def read_live_grid(runner=subprocess.run) -> list[dict]:
-    """Read the live dashboard rows as [{rank, ticker, verdict, buy_below, conv, why}]
+    """Read the live dashboard rows as [{rank, ticker, verdict, buy_below, sell, conv, why}]
     via a tiny node helper reading '<TAB>'!A4:P300 with valueRenderOption:"FORMULA",
-    de-hyperlinking col B (=HYPERLINK(url,"TICKER") -> TICKER).
+    de-hyperlinking col B (=HYPERLINK(url,"TICKER") -> TICKER). col H (sell, idx 7) is read for
+    the class-7 value-column check (col E buy_below idx 4 was already read).
 
     This is the SAME approach 82._read_live_grid uses. Returns [] on ANY failure
     (caller treats an unreadable grid as 'cannot audit' and degrades — never fabricates a
@@ -182,7 +205,7 @@ const rows=[];
 for (const row of (r.data.values||[])){
   const a=row[0]; if(a===''||a==null) continue;
   let tk=row[1]; if(typeof tk==="string"){const m=tk.match(/,\s*"([^"]+)"\)\s*$/); if(m) tk=m[1];}
-  rows.push({rank:Number(a), ticker:tk, verdict:row[3], buy_below:row[4],
+  rows.push({rank:Number(a), ticker:tk, verdict:row[3], buy_below:row[4], sell:row[7],
              conv:row[12], why:row[13]});
 }
 console.log(JSON.stringify(rows));
@@ -503,7 +526,84 @@ def _check_staleness(ticker: str, fm: dict, *, stale_days: int, today: date,
 
 
 # ===========================================================================
-# Per-row audit (classes 1,2,3,4,6 — class 5 is computed across the whole set after).
+# CHECK 7 — value cols (E buy_below / H sell) == dossier frozen frontmatter.
+# INDEPENDENT re-derivation (maker≠checker): it reads the dossier frontmatter fields the row
+# was BUILT from (dossier_fm.parse_float on `buy_below`; sell = sell_target → sell → iv_high)
+# and re-implements the dashboard's valueFor case-7 col-H special case HERE. It does NOT import
+# write_col_dm / sync_col_dm or any decision module.
+# ===========================================================================
+def _num_cell(val) -> float | None:
+    """Parse a live ₹ value cell (col E / col H) to a number, stripping ₹, commas, spaces.
+    Returns None when empty or non-numeric (e.g. the col-H "DON'T SELL" string)."""
+    s = str(val if val is not None else "").replace("₹", "").replace(",", "").strip()
+    if s == "":
+        return None
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def _expected_sell(fm: dict):
+    """The sell value the col-H cell was built from: frontmatter sell_target → sell → iv_high
+    (matches build_consolidation_publish: sell_target = iv_high or iv_base; and valueFor's number
+    source). Returns a positive float or None when genuinely absent (never fabricated)."""
+    for key in ("sell_target", "sell", "iv_high"):
+        v = dossier_fm.parse_float(fm.get(key))
+        if v is not None and v > 0:
+            return v
+    return None
+
+
+def _check_value_cols(ticker: str, live_row: dict, fm: dict, verdict: str) -> list[dict]:
+    """class-7 findings: live col-E (buy_below) and col-H (sell) must equal the dossier's frozen
+    frontmatter values. Re-derived INDEPENDENTLY of the writer.
+
+      col E (buy_below): frontmatter `buy_below`. If the dossier has none, col E is NOT checked
+        (the auditor never invents a buy-below — same no-fabrication stance as the sync).
+      col H (sell): the dashboard valueFor case-7 cell — FOREVER verdict (or a "DON"-ish live
+        cell) renders the literal "DON'T SELL"; else the numeric _expected_sell(fm). A FOREVER
+        name whose live H is numeric (not DON'T SELL) IS drift; a non-FOREVER name whose live H
+        ≠ the expected number IS drift. If the dossier has no sell source and the verdict is not
+        FOREVER, col H is NOT checked."""
+    findings: list[dict] = []
+
+    # ---- col E (buy_below) ----
+    want_bb = dossier_fm.parse_float(fm.get("buy_below"))
+    if want_bb is not None and want_bb > 0:
+        live_bb = _num_cell(live_row.get("buy_below"))
+        if live_bb is None or int(round(live_bb)) != int(round(want_bb)):
+            findings.append(
+                {"class": 7, "ticker": ticker, "kind": "buy_below_mismatch",
+                 "detail": f"live col-E buy_below {live_row.get('buy_below')!r} != dossier "
+                           f"buy_below ₹{int(round(want_bb))} (frozen frontmatter)",
+                 "live": str(live_row.get("buy_below")), "expected": int(round(want_bb))})
+
+    # ---- col H (sell), replicating valueFor case 7 ----
+    live_h_raw = str(live_row.get("sell") if live_row.get("sell") is not None else "")
+    if verdict == "FOREVER":
+        # expected the literal "DON'T SELL"; drift unless the live cell carries a "DON"-ish string.
+        if "DON" not in live_h_raw.upper():
+            findings.append(
+                {"class": 7, "ticker": ticker, "kind": "sell_should_be_dont_sell",
+                 "detail": f"verdict is FOREVER so col-H should read \"DON'T SELL\" but the live "
+                           f"cell is {live_h_raw!r}",
+                 "live": live_h_raw, "expected": "DON'T SELL"})
+    else:
+        want_sell = _expected_sell(fm)
+        if want_sell is not None:
+            live_h_num = _num_cell(live_h_raw)
+            if live_h_num is None or int(round(live_h_num)) != int(round(want_sell)):
+                findings.append(
+                    {"class": 7, "ticker": ticker, "kind": "sell_mismatch",
+                     "detail": f"live col-H sell {live_h_raw!r} != dossier sell ₹{int(round(want_sell))} "
+                               f"(sell_target/sell/iv_high, frozen frontmatter)",
+                     "live": live_h_raw, "expected": int(round(want_sell))})
+    return findings
+
+
+# ===========================================================================
+# Per-row audit (classes 1,2,3,4,6,7 — class 5 is computed across the whole set after).
 # ===========================================================================
 def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver,
               board: dict | None, event_db, stale_days: int, today: date) -> dict:
@@ -606,6 +706,9 @@ def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver
     res["findings"] += _check_staleness(ticker, fm, stale_days=stale_days, today=today,
                                         event_db=event_db)
 
+    # ---- CHECK 7 — value cols (E buy_below / H sell) == dossier frozen frontmatter ----
+    res["findings"] += _check_value_cols(ticker, live_row, fm, res["verdict"])
+
     # tag every finding with the row's known_held flag (for separate reporting)
     for f in res["findings"]:
         f["known_held"] = res["known_held"]
@@ -686,7 +789,7 @@ def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
     # class 5 across the whole order
     rank_findings = audit_rank(per_row)
 
-    by_class: dict[int, list[dict]] = {c: [] for c in range(1, 7)}
+    by_class: dict[int, list[dict]] = {c: [] for c in range(1, N_CLASSES + 1)}
     unresolved: list[dict] = []
     legacy_notes: list[dict] = []
     citations_unverifiable: list[dict] = []
@@ -724,9 +827,9 @@ def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
         "n_joined": sum(1 for r in per_row if r["joined"]),
         "n_unresolved": len(unresolved),
         "n_known_held_rows": sum(1 for r in per_row if r["known_held"]),
-        "by_class_counts": {c: len(by_class[c]) for c in range(1, 7)},
-        "new_drift_counts": {c: len(split(c)[0]) for c in range(1, 7)},
-        "known_held_counts": {c: len(split(c)[1]) for c in range(1, 7)},
+        "by_class_counts": {c: len(by_class[c]) for c in range(1, N_CLASSES + 1)},
+        "new_drift_counts": {c: len(split(c)[0]) for c in range(1, N_CLASSES + 1)},
+        "known_held_counts": {c: len(split(c)[1]) for c in range(1, N_CLASSES + 1)},
         "citations_checked": check_citations,
         "citations_unverifiable": len(citations_unverifiable),
         "stale_days": stale_days,
@@ -739,7 +842,7 @@ def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
     report = {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
         "n_rows": len(live_rows),
-        "by_class": {str(c): by_class[c] for c in range(1, 7)},
+        "by_class": {str(c): by_class[c] for c in range(1, N_CLASSES + 1)},
         "unresolved": unresolved,
         "legacy_notes": legacy_notes,
         "citations_unverifiable": citations_unverifiable,
@@ -758,6 +861,7 @@ CLASS_NAMES = {
     4: "Citations resolve",
     5: "Rank consistency",
     6: "Staleness",
+    7: "Value cols (E/H) == dossier",
 }
 
 
@@ -767,7 +871,7 @@ def exit_code_for(report: dict, *, strict: bool) -> int:
     Default: only NEW findings in classes 1/2/5 gate. --strict: NEW findings in ANY class
     gate (known-held expected-skips never gate, in either mode — they are not regressions)."""
     by_class = {int(k): v for k, v in report["by_class"].items()}
-    classes = range(1, 7) if strict else GATING_CLASSES
+    classes = range(1, N_CLASSES + 1) if strict else GATING_CLASSES
     for c in classes:
         if any(not f.get("known_held") for f in by_class.get(c, [])):
             return 1
@@ -789,7 +893,7 @@ def print_report(report: dict, *, strict: bool) -> None:
     print("-" * 78)
     print("per-class findings (NEW drift / known-held expected-skips):")
     by_class = {int(k): v for k, v in report["by_class"].items()}
-    for c in range(1, 7):
+    for c in range(1, N_CLASSES + 1):
         newc = s["new_drift_counts"][c]
         heldc = s["known_held_counts"][c]
         gate = " [GATES]" if (c in GATING_CLASSES or strict) else ""
@@ -808,9 +912,9 @@ def print_report(report: dict, *, strict: bool) -> None:
                 extra = f"  (skip: {f['skip_reason']})"
             print(f"  {tag}: {f.get('detail','')}{extra}")
 
-    all_new = [f for c in range(1, 7) for f in by_class.get(c, [])
+    all_new = [f for c in range(1, N_CLASSES + 1) for f in by_class.get(c, [])
                if not f.get("known_held")]
-    all_held = [f for c in range(1, 7) for f in by_class.get(c, [])
+    all_held = [f for c in range(1, N_CLASSES + 1) for f in by_class.get(c, [])
                 if f.get("known_held")]
     emit(all_new, "NEW DRIFT (regressions — investigate):")
     emit(all_held, "KNOWN-HELD (expected 79-skips / deliberate review state — not regressions):")
@@ -938,7 +1042,8 @@ def _test() -> int:
     def make_dossier(tk, *, verdict_v2, status, conviction, mos, req=None,
                      best="wide moat with high ROCE", worst="priced above a generous IV",
                      best_slugs=("return-on-capital",), worst_slugs=("price-matters",),
-                     news=None, last_event_checked=None, structured=True, company=None):
+                     news=None, last_event_checked=None, structured=True, company=None,
+                     buy_below=None, sell_target=None):
         req = req if req is not None else dossier_fm.required_mos(conviction)
         fm_lines = [
             f"ticker: {tk}", f"company: {company or (tk + ' Co')}",
@@ -946,6 +1051,10 @@ def _test() -> int:
             f"conviction_level: {conviction}", f"status: {status}",
             f"margin_of_safety_pct: {mos}", f"required_mos_pct: {req}",
         ]
+        if buy_below is not None:
+            fm_lines.append(f"buy_below: {buy_below}")
+        if sell_target is not None:
+            fm_lines.append(f"sell_target: {sell_target}")
         if last_event_checked:
             fm_lines.append(f"last_event_checked: {last_event_checked}")
         if structured:
@@ -967,6 +1076,22 @@ def _test() -> int:
         parsed = cvw.parse_structured_block("## One-line thesis\n\n" + body)
         return cvw.render_col_n(parsed)
 
+    def clean_eh(fm):
+        """The class-7-clean live E/H cells for a dossier: col-E = ₹buy_below (if any), col-H =
+        the valueFor case-7 value ('DON'T SELL' for FOREVER, else ₹sell_target). Returns a dict
+        to splat into a live-row literal so class 7 stays silent on an in-sync row."""
+        out = {}
+        bb = dossier_fm.parse_float(fm.get("buy_below"))
+        if bb is not None and bb > 0:
+            out["buy_below"] = f"₹{int(round(bb))}"
+        verdict = (fm.get("verdict_v2") or fm.get("verdict") or "").upper()
+        sell = _expected_sell(fm)
+        if verdict == "FOREVER":
+            out["sell"] = "DON'T SELL"
+        elif sell is not None:
+            out["sell"] = f"₹{int(round(sell))}"
+        return out
+
     NB: dict = {}  # empty board -> no voted-name contradictions in the legacy fixtures
 
     # =====================================================================
@@ -975,23 +1100,29 @@ def _test() -> int:
     # =====================================================================
     # Build 3 names whose frozen keys are strictly increasing in live order:
     #   FOREVER conv5 (key (0,-5,-30))  <  WATCH conv4 (2,-4,-22.8)  <  AVOID conv2 (3,-2,-40)
+    # CLNA is FOREVER (col-H must read "DON'T SELL"); CLNB/CLNC carry buy_below + sell_target so
+    # the live E/H cells (via clean_eh) match the dossier and class 7 stays silent on a clean board.
     cf = make_dossier("CLNA", verdict_v2="FOREVER", status="watch", conviction=5,
-                      mos=30, req=10)            # not owned + cheap -> BUY word
-    cg = make_dossier("CLNB", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
-    ch = make_dossier("CLNC", verdict_v2="AVOID", status="watch", conviction=2, mos=40)
+                      mos=30, req=10, buy_below=400, sell_target=900)  # not owned + cheap -> BUY word
+    cg = make_dossier("CLNB", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      buy_below=410, sell_target=652)
+    ch = make_dossier("CLNC", verdict_v2="AVOID", status="watch", conviction=2, mos=40,
+                      buy_below=120, sell_target=235)
     clean_dossiers = {"CLNA": cf, "CLNB": cg, "CLNC": ch}
     clean_live = [
-        {"rank": 1, "ticker": "CLNA", "why": expected_cell(*cf)},
-        {"rank": 2, "ticker": "CLNB", "why": expected_cell(*cg)},
-        {"rank": 3, "ticker": "CLNC", "why": expected_cell(*ch)},
+        {"rank": 1, "ticker": "CLNA", "why": expected_cell(*cf), **clean_eh(cf[1])},
+        {"rank": 2, "ticker": "CLNB", "why": expected_cell(*cg), **clean_eh(cg[1])},
+        {"rank": 3, "ticker": "CLNC", "why": expected_cell(*ch), **clean_eh(ch[1])},
     ]
     rep_clean = run_audit(live_rows=clean_live, dossiers=clean_dossiers,
                           check_citations=True,
                           resolver=lambda c, m: {"return-on-capital", "price-matters"},
                           board=NB, event_db=n_db, stale_days=14, today=today)
     new_total = sum(rep_clean["summary"]["new_drift_counts"].values())
-    check("CLEAN fixture -> zero NEW findings in every class",
+    check("CLEAN fixture -> zero NEW findings in every class (incl. class 7 E/H clean)",
           new_total == 0)
+    check("CLEAN fixture -> zero class-7 findings (in-sync E/H incl. FOREVER DON'T SELL)",
+          len(rep_clean["by_class"]["7"]) == 0)
     check("CLEAN fixture -> exit 0 (default policy)",
           exit_code_for(rep_clean, strict=False) == 0)
     check("CLEAN fixture -> exit 0 (strict policy too)",
@@ -1208,6 +1339,73 @@ def _test() -> int:
               and f["expected_word"] == "WATCH" for f in cls2))
     check("(verdict) class 2 is a gating contradiction -> exit 1",
           exit_code_for(rep2, strict=False) == 1)
+
+    # =====================================================================
+    # CLASS 7 — value cols (E buy_below / H sell) == dossier. The reconcile-gap this PR closes.
+    # =====================================================================
+    # (7a) stale col-E buy_below: dossier buy_below ₹554, live col-E ₹354 -> class 7 caught.
+    v7e = make_dossier("VAL7E", verdict_v2="WATCH", status="owned", conviction=1, mos=5.8,
+                       req=55, buy_below=554, sell_target=1421)
+    live7e = [{"rank": 1, "ticker": "VAL7E", "why": expected_cell(*v7e),
+               "buy_below": "₹354", "sell": "₹1,421"}]   # E stale, H in-sync
+    rep7e = run_audit(live_rows=live7e, dossiers={"VAL7E": v7e}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls7e = rep7e["by_class"]["7"]
+    check("(7a) stale col-E buy_below (₹354 != dossier ₹554) -> class 7 buy_below_mismatch",
+          any(f["kind"] == "buy_below_mismatch" and f["expected"] == 554 for f in cls7e)
+          and not any(f["kind"] == "sell_mismatch" for f in cls7e))  # H was in sync
+
+    # (7b) stale col-H sell: dossier sell ₹1,421, live col-H ₹1,061 -> class 7 caught.
+    v7h = make_dossier("VAL7H", verdict_v2="WATCH", status="owned", conviction=1, mos=5.8,
+                       req=55, buy_below=554, sell_target=1421)
+    live7h = [{"rank": 1, "ticker": "VAL7H", "why": expected_cell(*v7h),
+               "buy_below": "₹554", "sell": "₹1,061"}]   # E in-sync, H stale
+    rep7h = run_audit(live_rows=live7h, dossiers={"VAL7H": v7h}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls7h = rep7h["by_class"]["7"]
+    check("(7b) stale col-H sell (₹1,061 != dossier ₹1,421) -> class 7 sell_mismatch",
+          any(f["kind"] == "sell_mismatch" and f["expected"] == 1421 for f in cls7h)
+          and not any(f["kind"] == "buy_below_mismatch" for f in cls7h))  # E was in sync
+
+    # (7c) class 7 is NON-gating by default, GATES under --strict.
+    check("(7c) class 7 does NOT gate by default -> exit 0", exit_code_for(rep7e, strict=False) == 0)
+    check("(7c) class 7 DOES gate under --strict -> exit 1", exit_code_for(rep7e, strict=True) == 1)
+
+    # (7d) FOREVER name whose live col-H is a NUMBER (not DON'T SELL) -> class 7 caught
+    #      (valueFor case-7: FOREVER must render the literal "DON'T SELL").
+    v7f = make_dossier("VAL7F", verdict_v2="FOREVER", status="watch", conviction=5, mos=30,
+                       req=10, buy_below=400, sell_target=900)
+    live7f = [{"rank": 1, "ticker": "VAL7F", "why": expected_cell(*v7f),
+               "buy_below": "₹400", "sell": "₹900"}]      # H should be DON'T SELL
+    rep7f = run_audit(live_rows=live7f, dossiers={"VAL7F": v7f}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(7d) FOREVER live col-H numeric (not DON'T SELL) -> class 7 sell_should_be_dont_sell",
+          any(f["kind"] == "sell_should_be_dont_sell" for f in rep7f["by_class"]["7"]))
+    # control: the SAME FOREVER name with live col-H 'DON'T SELL' -> no class 7 sell finding.
+    live7f_ok = [{"rank": 1, "ticker": "VAL7F", "why": expected_cell(*v7f),
+                  "buy_below": "₹400", "sell": "DON'T SELL"}]
+    rep7f_ok = run_audit(live_rows=live7f_ok, dossiers={"VAL7F": v7f}, check_citations=False,
+                         resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(7d-control) FOREVER live col-H 'DON'T SELL' -> NO class 7 sell finding",
+          not any(f["kind"].startswith("sell") for f in rep7f_ok["by_class"]["7"]))
+
+    # (7e) CLEAN value cols: live E/H exactly match the dossier -> zero class 7.
+    v7c = make_dossier("VAL7C", verdict_v2="AVOID", status="watch", conviction=3, mos=25,
+                       req=25, buy_below=227, sell_target=379)
+    live7c = [{"rank": 1, "ticker": "VAL7C", "why": expected_cell(*v7c), **clean_eh(v7c[1])}]
+    rep7c = run_audit(live_rows=live7c, dossiers={"VAL7C": v7c}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(7e) in-sync E/H (₹227 / ₹379) -> ZERO class 7 findings",
+          len(rep7c["by_class"]["7"]) == 0)
+
+    # (7f) no-fabrication: a dossier WITHOUT buy_below/sell (non-FOREVER) -> class 7 NOT exercised
+    #      (the auditor never invents a buy-below/sell to compare against).
+    v7n = make_dossier("VAL7N", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    live7n = [{"rank": 1, "ticker": "VAL7N", "why": expected_cell(*v7n)}]  # no E/H cells at all
+    rep7n = run_audit(live_rows=live7n, dossiers={"VAL7N": v7n}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(7f) dossier without buy_below/sell -> class 7 NOT exercised (no fabrication)",
+          len(rep7n["by_class"]["7"]) == 0)
 
     # =====================================================================
     # DEGRADE-SAFE: missing event index -> news + staleness simply not exercised, no crash.
