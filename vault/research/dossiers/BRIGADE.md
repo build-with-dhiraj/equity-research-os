@@ -6,6 +6,7 @@ sector: "Real Estate"
 brain_model: general
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-06-26
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 1
@@ -32,7 +33,9 @@ kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[advantages-of-scale-and-moats]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[focus-on-owner-earnings-not-accounting-profits]]"
+  - "[[moats-are-hard-to-maintain]]"
   - "[[actively-seek-disconfirming-evidence]]"
 ---
 
@@ -46,8 +49,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Operates in real estate, a sector where scale can create lasting advantages [[advantages-of-scale-and-moats]]
-**Worst:** Margin of safety is deeply negative versus required threshold [[actively-seek-disconfirming-evidence]]
+**Best:** Management shows some focus on owner earnings and capital allocation [[judge-management-by-capital-allocation-and-owner-treatment]] [[focus-on-owner-earnings-not-accounting-profits]]
+**Worst:** No durable moat and shares trade far above intrinsic value [[moats-are-hard-to-maintain]] [[actively-seek-disconfirming-evidence]]
+**News:** 2026-06-30 — BRIGADE DII stake +0.8pp to 25.53%
 
 
 ## What the business actually does (in plain terms)
