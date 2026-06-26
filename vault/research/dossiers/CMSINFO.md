@@ -3,8 +3,14 @@ note_type: dossier
 ticker: CMSINFO
 company: "CMS Info Systems Ltd"
 sector: "Cash logistics & managed business services (ATM cash management, retail cash, banking automation, AIoT remote monitoring)"
+brain_model: general
+machinery: v2
+graded: 2026-06-26
+last_event_checked: 2026-06-26
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
+understanding: in
 status: studied
 filter_1_circle: pass
 filter_2_moat: partial
@@ -12,12 +18,18 @@ filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 254.0
+iv_low: 203
+iv_base: 254
+iv_high: 320
+intrinsic_value_estimate: 254
 intrinsic_value_low: 203.0
 intrinsic_value_high: 320.0
-buy_below: 152.4
+buy_below: 152
+sell_target: 320
 current_price: 299.6
 margin_of_safety_pct: -18.0
+required_mos_pct: 40
+clears_bar: false
 created: 2026-06-16
 kill_criteria:
   - "Cash-in-circulation finally rolls over structurally (not a quarter dip) — UPI/CBDC erodes the cash substrate the whole franchise tolls. Watch RBI CIC and ATM-deployment trends, not headline revenue."
@@ -25,8 +37,8 @@ kill_criteria:
   - "Price-war in organized cash logistics (Hitachi-Writer, AGS) compresses the per-route/per-ATM yield that is the cost-advantage moat; revenue-per-ATM turns structurally down."
   - "The HAWKAI/Securens AIoT diversification fails to earn its cost of capital — capex stays elevated and FCF stays negative for multiple years with no return payoff."
 cites_principles:
-  - "[[underappreciated-moats-in-commodity-businesses]]"
-  - "[[align-incentives-with-downside-risk]]"
+  - "[[seek-enduring-moats]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # CMS Info Systems Ltd (CMSINFO)
@@ -42,8 +54,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Scale and compliance create a durable cost-advantage moat in cash logistics [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** UPI and CBDC erode the cash substrate, shrinking the core business runway [[align-incentives-with-downside-risk]]
+**Best:** Scale and compliance make it the lowest-cost, trusted cash logistics operator [[seek-enduring-moats]]
+**Worst:** UPI and CBDC are eroding the cash substrate that the whole franchise depends on [[moats-are-hard-to-maintain]]
+**News:** 2026-06-30 — CMSINFO DII stake -0.6pp to 34.61%
 
 
 ## What the business actually does (in plain terms)
