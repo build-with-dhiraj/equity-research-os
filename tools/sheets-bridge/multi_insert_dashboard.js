@@ -1,9 +1,12 @@
 // Generalized formula-preserving multi-insert for the Action Dashboard.
 // Reads the current data block (ranks 1..N at rows 4..3+N) as full grid data,
 // then writes the NEW order from the order file. Each output rank is either:
-//   - an EXISTING shifted row: source row carried BYTE-FOR-BYTE (col B hyperlink/plain,
-//     col D/E/F/H/M/O values+formats), with row-relative formulas (I/J/K/L) regenerated for
-//     the new row number and col A rank + col O view-link re-stamped (P carried for sync to re-key).
+//   - an EXISTING shifted row: source row located BY TICKER (col B), carried BYTE-FOR-BYTE
+//     (col B hyperlink/plain, col C/D/E/F/H/M/N values+formats), with row-relative formulas
+//     (I/J/K/L) regenerated for the new row number and col A rank + col O view-link re-stamped
+//     (P carried for sync to re-key). Carrying BY TICKER (not by the live col-A rank) is what
+//     guarantees col-N "why" — and every other carried cell — travels with its ticker on a
+//     reorder, never inheriting the previous occupant of a row position.
 //   - a NEW row (is_new): built fresh from the newStocks file, with a COLORED col-B
 //     hyperlink (=HYPERLINK(url,ticker), author_rgb, underline, 9pt) and numeric E/G/H.
 // Only rows at/below the first insertion point are rewritten (rows above are untouched).
@@ -52,19 +55,8 @@ const got = await sheets.spreadsheets.get({
   fields: "sheets.data.rowData.values(userEnteredValue,userEnteredFormat)",
 });
 const grid = got.data.sheets[0].data[0].rowData || [];
-const byOldRank = {};
-grid.forEach((rd, i) => {
-  const vals = rd.values || [];
-  const a = vals[0] && vals[0].userEnteredValue;
-  if (!a || a.numberValue == null) return;
-  byOldRank[a.numberValue] = vals;
-});
-console.log(`read ${Object.keys(byOldRank).length} existing rows (ranks 1..${oldMax})`);
 
-// build an old-rank lookup by ticker (to find the source row for each shifted existing stock)
-const oldRankByTicker = {};
-for (const o of order) if (!o.is_new) { /* fill from existing order */ }
-// derive ticker->oldRank from the grid col B (handles hyperlink + plain)
+// derive the ticker from a grid row's col B (handles hyperlink + plain)
 function tickerOf(vals) {
   const uev = vals[1] && vals[1].userEnteredValue;
   if (!uev) return null;
@@ -72,7 +64,37 @@ function tickerOf(vals) {
   if (uev.formulaValue) { const m = uev.formulaValue.match(/,\s*"([^"]+)"\)\s*$/); return m ? m[1] : null; }
   return null;
 }
-for (const [rk, vals] of Object.entries(byOldRank)) { const t = tickerOf(vals); if (t) oldRankByTicker[t] = Number(rk); }
+
+// Build the carry source-row map DIRECTLY keyed by TICKER (not by col-A rank).
+//
+// CARRY-DRIFT FIX: a re-rank CARRIES whole rows (col-N "why" and every other carried
+// cell — B/D/E/F/H/M plus formats — are copied byte-for-byte, NOT regenerated). The
+// carried cell MUST travel with its TICKER. The previous logic indexed
+// ticker -> col-A rank value -> row (a map keyed by the live col-A rank number).
+// That double-indirection is position-coupled: if the live grid's col-A is stale or
+// duplicated (e.g. an interrupted/partial prior write left two rows numbered 128), the
+// rank->row map COLLAPSES (last write wins) and a moved ticker silently inherits the
+// previous occupant's whole row — the observed bug (BIKAJI rising into a vacated slot
+// inherited KFINTECH's col-N). Keying srcByTicker DIRECTLY by the col-B ticker removes
+// the col-A dependency entirely, so col-N (and all carried cols) always travel with the
+// ticker regardless of what col-A happens to say.
+const srcByTicker = {};
+const dupTickers = [];
+grid.forEach((rd) => {
+  const vals = rd.values || [];
+  const t = tickerOf(vals);
+  if (!t) return; // blank/spacer row (no ticker) — skip
+  if (t in srcByTicker) dupTickers.push(t); // a real duplicate ticker on the live grid is corruption
+  srcByTicker[t] = vals;
+});
+console.log(`read ${Object.keys(srcByTicker).length} existing rows by ticker (expected ${oldMax})`);
+if (dupTickers.length) {
+  // LOUD: duplicate tickers mean the live grid is corrupt; carrying by ticker is ambiguous.
+  throw new Error(
+    `duplicate ticker(s) on the live dashboard — cannot carry rows unambiguously: ${[...new Set(dupTickers)].join(", ")}. ` +
+    `Fix the live grid (each ticker must appear once) before re-ranking.`
+  );
+}
 
 // ---- formatting templates (textFormat, borders imported from lib/dashboard-format.js) ----
 // WRAP_COLS, BORDER_INNER, BORDER_OUTER also live in the shared lib but are used inline below.
@@ -144,14 +166,16 @@ for (const o of order) {
     rowValues = buildNewRow(spec, sheetRow, o.rank);
     label = `NEW ${o.ticker} (rank ${o.rank})`;
   } else {
-    const oldRank = oldRankByTicker[o.ticker];
-    const src = byOldRank[oldRank];
-    if (!src) throw new Error(`missing source row for ${o.ticker} (oldRank ${oldRank})`);
+    // CARRY-DRIFT FIX: pull the source row DIRECTLY by ticker. The whole row (incl. col-N
+    // "why" at idx 13 and every other carried cell) then travels with THIS ticker — never
+    // with whatever previously sat at this rank's row position.
+    const src = srcByTicker[o.ticker];
+    if (!src) throw new Error(`missing source row for ${o.ticker} (not found on live dashboard by ticker)`);
     const verdict = (src[3] && src[3].userEnteredValue && src[3].userEnteredValue.stringValue) || "";
     rowValues = regenFormulas(src, sheetRow, verdict);
     rowValues[0] = { userEnteredFormat: (src[0] || {}).userEnteredFormat, userEnteredValue: { numberValue: o.rank } };
     rowValues[14] = { userEnteredFormat: (src[14] || {}).userEnteredFormat, userEnteredValue: { formulaValue: `=HYPERLINK("#gid=508986127&range=A${o.rank + 1}","view")` } };
-    label = `${o.ticker}: oldRank ${oldRank} -> ${o.rank}`;
+    label = `${o.ticker} -> rank ${o.rank}`;
   }
   requests.push({
     updateCells: {

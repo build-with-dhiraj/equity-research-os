@@ -450,6 +450,164 @@ test("source guard: multi_insert firstNew guards the empty-array case (not raw M
   });
 });
 
+// ---------------------------------------------------------------------------
+// CARRY-DRIFT regression — col-N (and every carried col) must travel with its
+// TICKER on a reorder, NOT stay pinned to a row position.
+//
+// THE BUG (observed in PR #50's valuation-rederive re-rank): the carry path indexed
+// ticker -> col-A numberValue -> source row (a byOldRank map keyed by the LIVE col-A
+// rank). That double-indirection is position-coupled: when the live grid's col-A is
+// stale/duplicated (an interrupted/partial prior write leaves two rows numbered 128),
+// the rank->row map COLLAPSES (last-write-wins) and a moved ticker silently inherits
+// the previous occupant's whole row — KFINTECH moved 128->147, BIKAJI rose into slot
+// 128 and inherited KFINTECH's col-N.
+//
+// THE FIX: build the source map DIRECTLY keyed by the col-B ticker (srcByTicker), so
+// every carried cell travels with its ticker regardless of col-A.
+//
+// Below: the SAME swap is run through BOTH the OLD (rank-keyed) and NEW (ticker-keyed)
+// carry over a live grid with a STALE DUPLICATE col-A rank. OLD drifts (fails); NEW is
+// correct (passes). A static source-parse guard pins the real file to the ticker-keyed
+// shape so this copied logic cannot silently drift from production.
+// ---------------------------------------------------------------------------
+console.log("\n--- Carry-drift: col-N travels with TICKER, not row position ---");
+
+function tickerOf(vals) {
+  const uev = vals[1] && vals[1].userEnteredValue;
+  if (!uev) return null;
+  if (uev.stringValue) return uev.stringValue;
+  if (uev.formulaValue) { const m = uev.formulaValue.match(/,\s*"([^"]+)"\)\s*$/); return m ? m[1] : null; }
+  return null;
+}
+// Build a 16-col grid row: A=rank, B=ticker, D=verdict, M=conv, N=why.
+function mkGridRow(rank, ticker, verdict, conv, why) {
+  const vals = [];
+  for (let i = 0; i < 16; i++) vals.push({ userEnteredFormat: {} });
+  vals[0].userEnteredValue = { numberValue: rank };
+  vals[1].userEnteredValue = { stringValue: ticker };
+  vals[3].userEnteredValue = { stringValue: verdict };
+  vals[12].userEnteredValue = { numberValue: conv };
+  vals[13].userEnteredValue = { stringValue: why };
+  return vals;
+}
+
+// OLD carry (pre-fix, VERBATIM from the buggy logic): byOldRank keyed by col-A numberValue,
+// then ticker -> oldRank -> row. Returns { ticker: carriedWhy } for the new order.
+function carryOLD_rankKeyed(grid, order) {
+  const byOldRank = {};
+  grid.forEach((vals) => {
+    const a = vals[0] && vals[0].userEnteredValue;
+    if (!a || a.numberValue == null) return;
+    byOldRank[a.numberValue] = vals; // last-write-wins on a duplicate col-A
+  });
+  const oldRankByTicker = {};
+  for (const [rk, vals] of Object.entries(byOldRank)) { const t = tickerOf(vals); if (t) oldRankByTicker[t] = Number(rk); }
+  const out = {};
+  for (const o of order) {
+    const src = byOldRank[oldRankByTicker[o.ticker]];
+    out[o.ticker] = src ? src[13].userEnteredValue.stringValue : "__MISSING__";
+  }
+  return out;
+}
+
+// NEW carry (post-fix, VERBATIM from the production logic): srcByTicker keyed directly by ticker.
+function carryNEW_tickerKeyed(grid, order) {
+  const srcByTicker = {};
+  grid.forEach((vals) => { const t = tickerOf(vals); if (t) srcByTicker[t] = vals; });
+  const out = {};
+  for (const o of order) {
+    const src = srcByTicker[o.ticker];
+    out[o.ticker] = {
+      why: src ? src[13].userEnteredValue.stringValue : "__MISSING__",
+      verdict: src ? src[3].userEnteredValue.stringValue : "__MISSING__",
+      conv: src ? src[12].userEnteredValue.numberValue : null,
+    };
+  }
+  return out;
+}
+
+// (a) CLEAN grid, two tickers SWAP positions: NEW keeps each ticker's OWN col-N + carried cols.
+test("carry-drift (a) ticker-keyed: SWAP keeps each ticker's own col-N / verdict / conv", () => {
+  const grid = [
+    mkGridRow(128, "KFINTECH", "AVOID", 3, "KFINTECH why: RTA/registry"),
+    mkGridRow(129, "BIKAJI", "WATCH", 4, "BIKAJI why: snacks brand moat"),
+  ];
+  // NEW order: the two SWAP — BIKAJI rises to 128, KFINTECH falls to 129.
+  const order = [
+    { rank: 128, ticker: "BIKAJI", is_new: false },
+    { rank: 129, ticker: "KFINTECH", is_new: false },
+  ];
+  const got = carryNEW_tickerKeyed(grid, order);
+  assert.equal(got.BIKAJI.why, "BIKAJI why: snacks brand moat", "BIKAJI must keep its OWN col-N after rising");
+  assert.equal(got.KFINTECH.why, "KFINTECH why: RTA/registry", "KFINTECH must keep its OWN col-N after falling");
+  // other carried cols travel too (the same indirection moved them all)
+  assert.equal(got.BIKAJI.verdict, "WATCH"); assert.equal(got.BIKAJI.conv, 4);
+  assert.equal(got.KFINTECH.verdict, "AVOID"); assert.equal(got.KFINTECH.conv, 3);
+});
+
+// (b) STALE-DUPLICATE col-A grid (interrupted prior write): OLD logic DRIFTS, NEW is correct.
+//     This is the exact corruption that produced the BIKAJI col-N inheritance.
+test("carry-drift (b) OLD rank-keyed DRIFTS on a stale-duplicate col-A (proves the bug)", () => {
+  // An interrupted re-rank left BIKAJI's row still numbered 128 (KFINTECH's old rank).
+  const corruptGrid = [
+    mkGridRow(128, "KFINTECH", "AVOID", 3, "KFINTECH why: RTA/registry"),
+    mkGridRow(128, "BIKAJI", "WATCH", 4, "BIKAJI why: snacks brand moat"), // stale dup rank 128
+  ];
+  const order = [{ rank: 128, ticker: "KFINTECH", is_new: false }];
+  const oldOut = carryOLD_rankKeyed(corruptGrid, order);
+  // OLD: byOldRank[128] was clobbered by BIKAJI; KFINTECH's lookup either drifts or misses.
+  assert.notEqual(
+    oldOut.KFINTECH, "KFINTECH why: RTA/registry",
+    "OLD rank-keyed carry must FAIL to return KFINTECH's own col-N (it drifts/misses) — this is the bug"
+  );
+});
+
+test("carry-drift (b) NEW ticker-keyed is CORRECT on the same stale-duplicate col-A (the fix)", () => {
+  const corruptGrid = [
+    mkGridRow(128, "KFINTECH", "AVOID", 3, "KFINTECH why: RTA/registry"),
+    mkGridRow(128, "BIKAJI", "WATCH", 4, "BIKAJI why: snacks brand moat"),
+  ];
+  const order = [{ rank: 128, ticker: "KFINTECH", is_new: false }];
+  const newOut = carryNEW_tickerKeyed(corruptGrid, order);
+  assert.equal(
+    newOut.KFINTECH.why, "KFINTECH why: RTA/registry",
+    "NEW ticker-keyed carry returns KFINTECH's OWN col-N even when col-A is stale/duplicated"
+  );
+});
+
+// (c) source guard: pin the production file to the ticker-keyed carry (no col-A indirection).
+test("carry-drift (c) source guard: multi_insert builds srcByTicker, not byOldRank[col-A]", () => {
+  import("node:fs").then(async ({ promises: fss }) => {
+    const src = await fss.readFile(
+      new URL("../multi_insert_dashboard.js", import.meta.url),
+      "utf8"
+    );
+    // Must build a direct ticker-keyed source map …
+    assert.ok(
+      /srcByTicker\s*\[\s*tickerOf\([^)]*\)\s*\]\s*=/.test(src) ||
+      /srcByTicker\[t\]\s*=\s*vals/.test(src),
+      "multi_insert_dashboard.js must build srcByTicker keyed by the col-B ticker"
+    );
+    // … and the carry consumer must read srcByTicker[o.ticker] directly.
+    assert.ok(
+      /srcByTicker\[o\.ticker\]/.test(src),
+      "carry path must pull the source row via srcByTicker[o.ticker] (direct ticker key)"
+    );
+    // The position-keyed indirection (byOldRank / oldRankByTicker) must be GONE.
+    assert.ok(
+      !/byOldRank/.test(src),
+      "the col-A-rank-keyed byOldRank map must be removed (it caused col-N carry drift)"
+    );
+    assert.ok(
+      !/oldRankByTicker/.test(src),
+      "the ticker->oldRank->row indirection (oldRankByTicker) must be removed"
+    );
+  }).catch((e) => {
+    console.error(`  FAIL  (async carry-drift source guard): ${e.message}`);
+    failed++;
+  });
+});
+
 // Give async checks a tick to settle
 await new Promise((r) => setTimeout(r, 200));
 
