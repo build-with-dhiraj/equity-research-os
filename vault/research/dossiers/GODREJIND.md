@@ -5,7 +5,7 @@ company: "Godrej Industries Ltd"
 sector: Industrials
 brain_model: general
 machinery: v2
-graded: 2026-06-19
+graded: 2026-06-26
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 1
@@ -17,14 +17,14 @@ filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 589
-iv_base: 786
-iv_high: 1061
-intrinsic_value_estimate: 786
-buy_below: 354
-sell_target: 1061
-current_price: 1122.3
-margin_of_safety_pct: -42.8
+iv_low: 1042
+iv_base: 1232
+iv_high: 1421
+intrinsic_value_estimate: 1232
+buy_below: 554
+sell_target: 1421
+current_price: 1160.7
+margin_of_safety_pct: 5.8
 required_mos_pct: 55
 clears_bar: false
 created: 2026-06-19
@@ -32,8 +32,8 @@ kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[actively-seek-disconfirming-evidence]]"
+  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Godrej Industries Ltd (GODREJIND)
@@ -46,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Holding company structure offers exposure to multiple industrial businesses [[seek-enduring-moats]]
-**Worst:** Shares trade far above fair value with a large negative margin of safety [[actively-seek-disconfirming-evidence]]
+**Best:** Management quality is assessed by capital allocation and owner treatment [[judge-management-by-capital-allocation-and-owner-treatment]]
+**Worst:** No durable moat and margin of safety is deeply negative [[moats-are-hard-to-maintain]]
 
 
 ## What the business actually does (in plain terms)
