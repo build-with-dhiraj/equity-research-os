@@ -146,7 +146,21 @@ def build_cells(only: set[str], deep: dict[str, dict], *, include_values: bool) 
     (cells, notes). Only emits a cell when the live value DIFFERS from the dossier-derived one."""
     sys.path.insert(0, str(SCRIPT_DIR))
     from dossier_fm import (parse_frontmatter, get_verdict, get_conviction, get_mos,
-                            get_iv_triple, parse_float, required_mos)
+                            get_iv_triple, parse_float, required_mos, load_all_dossiers)
+
+    # DOSSIER RESOLUTION (alias-aware — mirrors sync_col_dm.load_oracle / the 81 auditor): a
+    # requested ticker resolves via stem (fast path) OR FRONTMATTER ticker (load_all_dossiers,
+    # so UNICOMMERCE.md with `ticker: UNIECOM` resolves) OR a live-label→canonical alias
+    # (build_dossier_authority().by_alias, so ZOMATO→ETERNAL). Without this, a Deep row whose
+    # dossier is filed under a non-matching stem/alias is wrongly skipped as "no dossier".
+    all_d = load_all_dossiers()  # {FRONTMATTER ticker: (path, fm, text)}
+    by_alias: dict[str, str] = {}
+    try:  # same alias authority build_consolidation_publish + 82 use — one convention, not two.
+        from build_sweep_universe import build_dossier_authority
+        by_alias = build_dossier_authority(DOSSIER_DIR).get("by_alias", {}) or {}
+    except Exception as exc:  # noqa: BLE001 — alias-map failure must NOT crash the sync.
+        print(f"[sync_deep] note: alias authority unavailable ({exc}); "
+              f"stem/frontmatter resolution only.", file=sys.stderr)
 
     cells: list[dict] = []
     notes: list[str] = []
@@ -156,11 +170,19 @@ def build_cells(only: set[str], deep: dict[str, dict], *, include_values: bool) 
             notes.append(f"{t}: not on the Deep tab (skipped)")
             continue
         fp = DOSSIER_DIR / f"{t}.md"
-        if not fp.exists():
-            notes.append(f"{t}: no dossier (skipped)")
-            continue
-        text = fp.read_text(encoding="utf-8", errors="ignore")
-        fm = parse_frontmatter(text)
+        if fp.exists():
+            text = fp.read_text(encoding="utf-8", errors="ignore")
+            fm = parse_frontmatter(text)
+        else:
+            rec = all_d.get(t.upper())
+            if rec is None:
+                canon = by_alias.get(t.upper())   # live label may be an alias → canonical dossier
+                if canon:
+                    rec = all_d.get(canon)
+            if rec is None:
+                notes.append(f"{t}: no dossier (skipped)")
+                continue
+            _fp, fm, text = rec
         verdict = get_verdict(fm) or "WATCH"
         conv = get_conviction(fm)
         mos = get_mos(fm)
@@ -295,11 +317,18 @@ def test_mode() -> int:
     check("sell_display FOREVER -> DON'T SELL", sell_display("FOREVER", 9000) == "DON'T SELL (lifelong hold thesis)")
     check("sell_display COMPOUND -> DON'T SELL", "DON'T SELL" in sell_display("COMPOUND", 0))
 
-    # build_cells minimal-diff against a synthetic Deep grid + temp dossiers
+    # build_cells minimal-diff against a synthetic Deep grid + temp dossiers.
+    # build_cells now resolves dossiers via dossier_fm.load_all_dossiers() (frontmatter-ticker
+    # index) too, so the test must point dossier_fm.DOSSIER_DIR at the temp dir as well (not just
+    # the local one) — mirrors sync_col_dm.test_mode.
+    sys.path.insert(0, str(SCRIPT_DIR))
+    import dossier_fm as _dfm
     global DOSSIER_DIR
     saved = DOSSIER_DIR
+    saved_dfm_dir = _dfm.DOSSIER_DIR
     with tempfile.TemporaryDirectory() as td:
         DOSSIER_DIR = Path(td)
+        _dfm.DOSSIER_DIR = Path(td)
         (DOSSIER_DIR / "GODREJIND.md").write_text(
             "---\nticker: GODREJIND\ncompany: Godrej Industries Ltd\nverdict: WATCH\nverdict_v2: WATCH\n"
             "conviction_level: 1\niv_base: 1232\niv_high: 1421\nbuy_below: 554\nsell_target: 1421\n"
@@ -310,14 +339,34 @@ def test_mode() -> int:
             "conviction_level: 2\niv_base: 100\niv_high: 130\nbuy_below: 40\nsell_target: 130\n"
             "current_price: 90\nmargin_of_safety_pct: -10\nrequired_mos_pct: 40\n---\nb\n",
             encoding="utf-8")
+        # FILENAME stem ≠ frontmatter ticker (UNICOMMERCE.md whose ticker is UNIECOM) — build_cells
+        # must resolve it by frontmatter ticker via load_all_dossiers (the UNIECOM gap), not skip it.
+        (DOSSIER_DIR / "UNICOMMERCE.md").write_text(
+            "---\nticker: UNIECOM\ncompany: Unicommerce eSolutions Ltd\nverdict: WATCH\n"
+            "verdict_v2: WATCH\nconviction_level: 3\niv_base: 300\niv_high: 365\nbuy_below: 132\n"
+            "sell_target: 365\ncurrent_price: 150\nmargin_of_safety_pct: -10\nrequired_mos_pct: 25\n"
+            "---\nb\n", encoding="utf-8")
+        # canonical dossier ETERNAL whose live Deep label is the ALIAS ZOMATO — build_cells must
+        # resolve ZOMATO→ETERNAL via build_dossier_authority().by_alias (stubbed below).
+        (DOSSIER_DIR / "ETERNAL.md").write_text(
+            "---\nticker: ETERNAL\ncompany: Eternal Ltd\nverdict: AVOID\nverdict_v2: AVOID\n"
+            "conviction_level: 2\niv_base: 200\niv_high: 240\nbuy_below: 90\nsell_target: 240\n"
+            "current_price: 260\nmargin_of_safety_pct: -30\nrequired_mos_pct: 40\n---\nb\n",
+            encoding="utf-8")
         deep = {
             "GODREJIND": {"sheetRow": 113, "ncols": 16,
                           "idx3": prev, "idx4": "₹354", "idx6": "₹1,061", "idx8": "AVOID"},
             "HANDWR": {"sheetRow": 50, "ncols": 23,
                        "idx3": "Hand-written analysis: durable brand but sub-WACC returns.",
                        "idx4": "₹50", "idx6": "₹120", "idx8": "WATCH"},
+            "UNIECOM": {"sheetRow": 60, "ncols": 16,
+                        "idx3": "Hand-written: omnichannel SaaS, thin moat.",
+                        "idx4": "₹100", "idx6": "₹300", "idx8": "AVOID"},
+            "ZOMATO": {"sheetRow": 70, "ncols": 16,
+                       "idx3": "Hand-written: food-delivery duopoly, rich price.",
+                       "idx4": "₹50", "idx6": "₹200", "idx8": "WATCH"},
         }
-        cells, notes = build_cells({"GODREJIND", "HANDWR"}, deep, include_values=True)
+        cells, notes = build_cells({"GODREJIND", "HANDWR", "UNIECOM"}, deep, include_values=True)
         bycol = {(c["ticker"], c["col"]): c["value"] for c in cells}
         check("GODREJIND lifelong (col3) regenerated", ("GODREJIND", COL_LIFELONG) in bycol
               and "WATCH at conv 1/5" in bycol[("GODREJIND", COL_LIFELONG)])
@@ -331,6 +380,30 @@ def test_mode() -> int:
               bycol.get(("HANDWR", COL_BUYBELOW)) == "₹40"
               and bycol.get(("HANDWR", COL_SELL)) == "₹130"
               and bycol.get(("HANDWR", COL_TIER)) == "AVOID")
+        # FRONTMATTER-ticker path: requesting UNIECOM resolves UNICOMMERCE.md (stem≠ticker) and
+        # reconciles its value cells instead of skipping with a "no dossier" note.
+        check("UNIECOM resolves via FRONTMATTER ticker from UNICOMMERCE.md (stem≠ticker), not skipped",
+              not any("UNIECOM" in n and "no dossier" in n for n in notes)
+              and bycol.get(("UNIECOM", COL_BUYBELOW)) == "₹132"
+              and bycol.get(("UNIECOM", COL_SELL)) == "₹365"
+              and bycol.get(("UNIECOM", COL_TIER)) == "WATCH")
+
+        # ALIAS path: ZOMATO (live Deep label) → ETERNAL (canonical dossier) via build_dossier_
+        # authority().by_alias. Stub that authority so the offline test exercises the alias branch
+        # without importing the real build_sweep_universe.
+        import build_sweep_universe as _bsu
+        _saved_auth = _bsu.build_dossier_authority
+        _bsu.build_dossier_authority = lambda *_a, **_k: {"by_alias": {"ZOMATO": "ETERNAL"}}
+        try:
+            cells_z, notes_z = build_cells({"ZOMATO"}, deep, include_values=True)
+        finally:
+            _bsu.build_dossier_authority = _saved_auth
+        byz = {(c["ticker"], c["col"]): c["value"] for c in cells_z}
+        check("ZOMATO resolves to ETERNAL.md via by_alias; emits cells keyed by live label ZOMATO",
+              not any("ZOMATO" in n and "no dossier" in n for n in notes_z)
+              and byz.get(("ZOMATO", COL_BUYBELOW)) == "₹90"
+              and byz.get(("ZOMATO", COL_SELL)) == "₹240"
+              and byz.get(("ZOMATO", COL_TIER)) == "AVOID")
 
         # minimal diff: an already-in-sync row emits nothing.
         deep_clean = {"GODREJIND": {"sheetRow": 113, "ncols": 16,
@@ -341,6 +414,7 @@ def test_mode() -> int:
         cells2, _ = build_cells({"GODREJIND"}, deep_clean, include_values=True)
         check("already-in-sync GODREJIND emits NO cells (minimal diff)", cells2 == [])
     DOSSIER_DIR = saved
+    _dfm.DOSSIER_DIR = saved_dfm_dir
 
     print("=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
