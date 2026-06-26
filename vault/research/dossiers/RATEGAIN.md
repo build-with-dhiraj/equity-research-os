@@ -3,8 +3,13 @@ note_type: dossier
 ticker: RATEGAIN
 company: "RateGain Travel Technologies Ltd"
 sector: "Travel & hospitality SaaS — distribution, pricing intelligence & travel-intent data"
+brain_model: platform
+machinery: v2
+graded: 2026-06-26
+verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 2
+understanding: in
 status: graded
 filter_1_circle: pass
 filter_2_moat: partial
@@ -12,11 +17,18 @@ filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-intrinsic_value_estimate: 410
+iv_low: 104
+iv_base: 129
+iv_high: 162
+intrinsic_value_estimate: 129
 intrinsic_value_low: 175
 intrinsic_value_high: 810
-current_price: 824.55
-margin_of_safety_pct: -101.3
+buy_below: 78
+sell_target: 162
+current_price: 840.95
+margin_of_safety_pct: -549.7
+required_mos_pct: 40
+clears_bar: false
 created: 2026-06-16
 required_margin_of_safety_pct: 40
 kill_criteria:
@@ -25,8 +37,8 @@ kill_criteria:
   - "Net debt (₹739cr) rises or fails to de-lever while integration synergies slip — a leveraged roll-up that stops compounding organically."
   - "Organic revenue growth (stripping the acquired ₹ base) settles below ~12% — meaning the ₹824 price, which embeds earnings ~doubling, was paying for M&A optics not durable compounding."
 cites_principles:
-  - "[[owner-oriented-analysis]]"
-  - "[[moats-are-constantly-under-threat]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
   - "[[actively-seek-disconfirming-evidence]]"
 ---
 
@@ -43,8 +55,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** The SaaS model is asset-light and easy to understand for owners [[owner-oriented-analysis]]
-**Worst:** Gen AI could disintermediate OTAs and compress demand for its core SaaS [[moats-are-constantly-under-threat]] [[actively-seek-disconfirming-evidence]]
+**Best:** Deep integrations and the largest travel intent-data pool create sticky customer relationships [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Gen AI may disintermediate OTAs and compress demand for RateGain's core SaaS offerings [[actively-seek-disconfirming-evidence]]
+**News:** 2026-06-18 — RateGain Reports Growth and Strategic Partnerships
 
 
 ## What the business actually does (in plain terms)

@@ -3,9 +3,9 @@ note_type: dossier
 ticker: KFINTECH
 company: "KFin Technologies Ltd"
 sector: "Capital-markets infrastructure / multi-asset investor-solutions registrar & transfer agent (RTA)"
-brain_model: commodity-cyclical
+brain_model: general
 machinery: v2
-graded: 2026-06-19
+graded: 2026-06-26
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -17,14 +17,14 @@ filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 465
-iv_base: 620
-iv_high: 2
-intrinsic_value_estimate: 620
-buy_below: 465
-sell_target: 2
-current_price: 905.0
-margin_of_safety_pct: -27.0
+iv_low: 242
+iv_base: 303
+iv_high: 379
+intrinsic_value_estimate: 303
+buy_below: 227
+sell_target: 379
+current_price: 874.15
+margin_of_safety_pct: -188.7
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-16
@@ -32,7 +32,8 @@ created: 2026-06-16
 - "Regulatory disintermediation: "SEBI/AMFI extends MF Central or an exchange-owned/interoperable investor-record utility (UPI-for-MF rails) that erodes the captive single-RTA-per-AMC lock-in."
 - "SEBI/regulatory RTA fee compression: "the Apr-2026 expense-ratio overhaul (BER framework) flows lower TER caps downhill into RTA per-bps yields faster than AUM growth offsets — structural, not cyclical, fee deflation. As the #2 with ~32% MF AUM share, KFin has LESS pricing power in a price war than CAMS."
 cites_principles:
-  - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[seek-enduring-moats]]"
+  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
   - "[[margin-of-safety]]"
 ---
 
@@ -48,8 +49,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Earns high returns as a key player in a two-firm mutual fund registrar duopoly [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Stock trades far above a safe estimate of intrinsic value, leaving no margin of safety [[margin-of-safety]]
+**Best:** Runs a fee-on-assets duopoly with high returns and low capital needs [[seek-enduring-moats]] [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
+**Worst:** Stock price is far above intrinsic value, so margin of safety is lacking [[margin-of-safety]]
 
 
 ## What the business actually does (in plain terms)
