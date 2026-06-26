@@ -14,7 +14,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 ## Summary (sums to 241)
 | Source | Count |
 |---|---|
-| **Substack** (a studied author recommended it) | **126** — 104 live-hyperlinked + 22 sourced-but-not-yet-linked |
+| **Substack** (a studied author recommended it) | **126** — all 126 live-hyperlinked (col-B link → author article); 0 unlinked |
 | **Owned** only (INDmoney holding, no substack) | 64 |
 | **Watchlist** only (INDmoney) | 29 |
 | **Screen / own-research** (fund-overlap MF-disclosure batches, no-writer set, ad-hoc) | 22 |
@@ -22,7 +22,8 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | **Undetermined** | 0 — *all 11 resolved 2026-06-26 (transcript dig, task B)* |
 
 **88 rows are owned** (of which 26 are *also* substack picks — the "I hold it & an author pitched it" overlap).
-**Substack by author (126):** Sajal Kapoor 45 · Karan Shah 22 · Vaibhav Tambade 9 · First Principles 8 · Megatrend 7 · Uday Chandak 5 · Rohit Tomar 5 · Gaurav Agrawal (91capital) 4 · Gaurav Tambade 4 · Ankit Kanodia (zennivesh) 4 · Dhruva 3 · Neel Chhabra 2 · Loggical 2 · Mannsher Gill 2 · Manthan Rastogi 1.
+**Substack by author (126) — editorial attribution:** Sajal Kapoor 45 · Karan Shah 22 · Vaibhav Tambade 9 · First Principles 8 · Megatrend 7 · Uday Chandak 5 · Rohit Tomar 5 · Gaurav Agrawal (91capital) 4 · Gaurav Tambade 4 · Ankit Kanodia (zennivesh) 4 · Dhruva 3 · Neel Chhabra 2 · Loggical 2 · Mannsher Gill 2 · Manthan Rastogi 1.
+*(The rendered col-B link **color** is keyed to the specific article's publication, so where a name is co-attributed the color may differ from the editorial tally above — e.g. RATEGAIN's link is colored Sajal/antifragilethinking, CMSINFO & HCG colored Loggical, KRONOX & EDELWEISS colored "Margin of Safety" = Mannsher Gill's publication. By rendered link-color: Sajal 46 · Loggical 4 · Zennivesh 4 · Margin of Safety 2. See [§ col-B hyperlink status](#col-b-hyperlink-status-complete-2026-06-26).)*
 
 ## The 241-row table
 `Linked?`: ✅ live col-B link · ⚠️ substack-sourced but not yet linked · — non-substack.
@@ -48,9 +49,9 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 17 | HDFCLIFE | HDFC Life | Owned | — | ✅ | — |
 | 18 | NMDC | NMDC | Owned | ‹+Watchlist› | ✅ | — |
 | 19 | APLAPOLLO | APL Apollo Tubes | Watchlist | Fantastic Four | — | — |
-| 20 | GALAXYSURF | Galaxy Surfactants | Substack | Rohit Tomar | — | ⚠️ (URL ready) |
+| 20 | GALAXYSURF | Galaxy Surfactants | Substack | Rohit Tomar | — | ✅ |
 | 21 | ELGIEQUIP | Elgi Equipments | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
-| 22 | ASTERDM | Aster DM Healthcare | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 22 | ASTERDM | Aster DM Healthcare | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 23 | KRONOX | Kronox Lab Sciences | Substack | Mannsher Gill | — | ✅ |
 | 24 | DABUR | Dabur India | Owned | — | ✅ | — |
 | 25 | IKS | Inventurus Knowledge Solutions | Substack | Vaibhav Tambade ‹+Owned› | ✅ | ✅ |
@@ -60,7 +61,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 29 | PERSISTENT | Persistent Systems | Substack | Sajal Kapoor | — | ✅ |
 | 30 | AJAX | Ajax Engineering | Substack | Gaurav Tambade | — | ✅ |
 | 31 | MSTC | MSTC Limited | Substack | Gaurav Tambade ‹+Owned› | ✅ | ✅ |
-| 32 | DODLA | Dodla Dairy | Substack | Rohit Tomar | — | ⚠️ (URL ready) |
+| 32 | DODLA | Dodla Dairy | Substack | Rohit Tomar | — | ✅ |
 | 33 | SOLARINDS | Solar Industries | Watchlist | Long hold | — | — |
 | 34 | SUPREMEIND | Supreme Industries | Watchlist | Naya bharat | — | — |
 | 35 | MARKSANS | Marksans Pharma | Owned | — | ✅ | — |
@@ -88,7 +89,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 57 | RATNAMANI | Ratnamani Metals | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
 | 58 | ECOS | ECOS Mobility | Substack | Vaibhav Tambade ‹+Owned› | ✅ | ✅ |
 | 59 | AARTIDRUGS | Aarti Drugs | Substack | Rohit Tomar | — | ✅ |
-| 60 | HDFCBANK | HDFC Bank | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 60 | HDFCBANK | HDFC Bank | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 61 | EDELWEISS | Edelweiss Financial | Substack | Mannsher Gill | — | ✅ |
 | 62 | BBL | Bharat Bijlee | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
 | 63 | AWL | AWL Agri Business | Owned | — | ✅ | — |
@@ -98,15 +99,15 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 67 | PARADEEP | Paradeep Phosphates | Owned | ‹+Watchlist› | ✅ | — |
 | 68 | FEDERALBNK | Federal Bank | Owned | — | ✅ | — |
 | 69 | ALIVUS | Alivus Life Sciences | Substack | Sajal Kapoor | — | ✅ |
-| 70 | EMMBI | Emmbi Industries | Substack | Sajal Kapoor | — | ⚠️ |
-| 71 | CGRAPHICS | Creative Graphics | Substack | Gaurav Agrawal | — | ⚠️ |
+| 70 | EMMBI | Emmbi Industries | Substack | Sajal Kapoor | — | ✅ |
+| 71 | CGRAPHICS | Creative Graphics | Substack | Gaurav Agrawal | — | ✅ |
 | 72 | IOC | Indian Oil Corp | Screen | Watchlist Batch 1 (no-writer) | — | — |
-| 73 | COALINDIA | Coal India | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 73 | COALINDIA | Coal India | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 74 | NOCIL | NOCIL | Substack | Sajal Kapoor | — | ✅ |
 | 75 | MEDIASSIST | Medi Assist Healthcare | Substack | Ankit Kanodia (zennivesh) | — | ✅ |
-| 76 | CMSINFO | CMS Info Systems | Substack | Ankit Kanodia / Loggical | — | ⚠️ |
+| 76 | CMSINFO | CMS Info Systems | Substack | Loggical ‹+Ankit Kanodia› | — | ✅ |
 | 77 | GENUSPOWER | Genus Power | Owned | ‹+Watchlist› | ✅ | — |
-| 78 | PARAGMILK | Parag Milk Foods | Substack | Neel Chhabra ‹+Owned› | ✅ | ⚠️ |
+| 78 | PARAGMILK | Parag Milk Foods | Substack | Neel Chhabra ‹+Loggical, Owned› | ✅ | ✅ |
 | 79 | ALTIUS | Altius Telecom InvIT | Substack | Dhruva | — | ✅ |
 | 80 | NRBBEARING | NRB Bearings | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
 | 81 | WAAREERTL | Waaree Renewable | Substack | Karan Shah ‹+Owned› | ✅ | ✅ |
@@ -114,7 +115,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 83 | AKUMS | Akums Drugs | Substack | Sajal Kapoor | — | ✅ |
 | 84 | DIVISLAB | Divi's Laboratories | Substack | Sajal Kapoor ‹+Watchlist› | — | ✅ |
 | 85 | RELIANCE | Reliance Industries | Owned | ‹+Watchlist› | ✅ | — |
-| 86 | HCG | HealthCare Global | Substack | Sajal Kapoor / Loggical | — | ⚠️ |
+| 86 | HCG | HealthCare Global | Substack | Loggical ‹+Sajal Kapoor› | — | ✅ |
 | 87 | TATACOMM | Tata Communications | Owned | ‹+Watchlist› | ✅ | — |
 | 88 | UJJIVANSFB | Ujjivan SFB | Substack | Karan Shah ‹+Owned› | ✅ | ✅ |
 | 89 | ONESOURCE | OneSource Specialty Pharma | Substack | Sajal Kapoor | — | ✅ |
@@ -127,16 +128,16 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 96 | BAJFINANCE | Bajaj Finance | Owned | ‹+Watchlist› | ✅ | — |
 | 97 | JKIL | J Kumar Infraprojects | Owned | ‹+Watchlist: Long hold› | ✅ | — |
 | 98 | KRN | KRN Heat Exchanger | Substack | Sajal Kapoor | — | ✅ |
-| 99 | KRBL | KRBL | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 99 | KRBL | KRBL | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 100 | QPOWER | Quality Power Electrical | Substack | Karan Shah | — | ✅ |
 | 101 | WENDT | Wendt (India) | Substack | Ankit Kanodia (zennivesh) | — | ✅ |
 | 102 | AETHER | Aether Industries | Substack | Sajal Kapoor | — | ✅ |
 | 103 | INOXINDIA | INOX India | Substack | Sajal Kapoor | — | ✅ |
 | 104 | APOLLOHOSP | Apollo Hospitals | Substack | Sajal Kapoor ‹+Owned› | ✅ | ✅ |
 | 105 | HAVELLS | Havells India | Owned | ‹+Watchlist› | ✅ | — |
-| 106 | STARHEALTH | Star Health | Substack | Gaurav Agrawal | — | ⚠️ |
+| 106 | STARHEALTH | Star Health | Substack | Gaurav Agrawal | — | ✅ |
 | 107 | TATACONSUM | Tata Consumer | Watchlist | Naya bharat / Boring Biz | — | — |
-| 108 | HERITGFOOD | Heritage Foods | Substack | Rohit Tomar | — | ⚠️ |
+| 108 | HERITGFOOD | Heritage Foods | Substack | Rohit Tomar | — | ✅ |
 | 109 | FLUOROCHEM | Gujarat Fluorochemicals | Watchlist | India 2030 AI | — | — |
 | 110 | LINDEINDIA | Linde India | Watchlist | Boring Biz High ROI | — | — |
 | 111 | BAJAJHLDNG | Bajaj Holdings | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
@@ -184,19 +185,19 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 153 | MATRIMONY | Matrimony.com | Screen | fund-overlap Batch 3 | — | — |
 | 154 | NORTHARC | Northern Arc Capital | Substack | Vaibhav Tambade ‹+Owned› | ✅ | ✅ |
 | 155 | EXICOM | Exicom Tele-Systems | Substack | Karan Shah | — | ✅ |
-| 156 | BALKRISIND | Balkrishna Industries | Substack | Ankit Kanodia | — | ⚠️ |
+| 156 | BALKRISIND | Balkrishna Industries | Substack | Ankit Kanodia | — | ✅ |
 | 157 | SHILCHAR | Shilchar Technologies | Substack | Vaibhav Tambade (+Megatrend) | — | ✅ |
 | 158 | JTLIND | JTL Industries | Substack | Karan Shah | — | ✅ |
 | 159 | MRF | MRF | Watchlist | India by 2075 | — | — |
 | 160 | INDIGOPNTS | Indigo Paints | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
 | 161 | E2E | E2E Networks | Substack | Dhruva | — | ✅ |
-| 162 | LEMONTREE | Lemon Tree Hotels | Substack | Uday Chandak ‹+Owned› | ✅ | ⚠️ |
+| 162 | LEMONTREE | Lemon Tree Hotels | Substack | Uday Chandak ‹+Owned› | ✅ | ✅ |
 | 163 | HCLTECH | HCL Technologies | Screen | fund-overlap Batch 2 (MF) ‹+Watchlist: AI› | — | — |
 | 164 | ADVENZYMES | Advanced Enzyme | Substack | Sajal Kapoor | — | ✅ |
 | 165 | INTELLECT | Intellect Design Arena | Substack | Sajal Kapoor (+Neel) | — | ✅ |
 | 166 | ROLEXRINGS | Rolex Rings | Substack | Karan Shah | — | ✅ |
 | 167 | SANSERA | Sansera Engineering | Substack | Sajal Kapoor ‹+Watchlist› | — | ✅ |
-| 168 | INDGN | Indegene | Substack | The Loggical Investor | — | ⚠️ |
+| 168 | INDGN | Indegene | Substack | The Loggical Investor | — | ✅ |
 | 169 | CIPLA | Cipla | Screen | fund-overlap Batch 2 (MF-disclosure) | — | — |
 | 170 | UNIPARTS | Uniparts India | Substack | Sajal Kapoor (+Ankit) | — | ✅ |
 | 171 | SAILIFE | Sai Life Sciences | Substack | Sajal Kapoor | — | ✅ |
@@ -210,7 +211,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 179 | BIOCON | Biocon | Substack | Sajal Kapoor | — | ✅ |
 | 180 | ENTERO | Entero Healthcare | Substack | Karan Shah | — | ✅ |
 | 181 | JUBLINGREA | Jubilant Ingrevia | Substack | Sajal Kapoor | — | ✅ |
-| 182 | SUZLON | Suzlon Energy | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 182 | SUZLON | Suzlon Energy | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 183 | PETRONET | Petronet LNG | Owned | ‹+Watchlist: BH Style› | ✅ | — |
 | 184 | AZAD | Azad Engineering | Substack | Sajal Kapoor | — | ✅ |
 | 185 | POCL | Pondy Oxides | Substack | The Megatrend Investor | — | ✅ |
@@ -227,7 +228,7 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 196 | UFLEX | Uflex | Owned | ‹+Watchlist› | ✅ | — |
 | 197 | COROMANDEL | Coromandel International | Owned | ‹+Watchlist› | ✅ | — |
 | 198 | SOMANYCERA | Somany Ceramics | Owned | ‹+Watchlist: Naya bharat› | ✅ | — |
-| 199 | VEDL | Vedanta | Substack | First Principles ‹+Owned› | ✅ | ⚠️ |
+| 199 | VEDL | Vedanta | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 200 | GLAND | Gland Pharma | Substack | Sajal Kapoor | — | ✅ |
 | 201 | SWIGGY | Swiggy | Owned | dossier: owned position | ✅ | — |
 | 202 | GRAVITA | Gravita India | Substack | The Megatrend Investor | — | ✅ |
@@ -243,20 +244,20 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 212 | MAHLOG | Mahindra Logistics | Substack | Sajal Kapoor (+Ankit) | — | ✅ |
 | 213 | NAVINFLUOR | Navin Fluorine | Substack | Sajal Kapoor ‹+Watchlist› | — | ✅ |
 | 214 | HINDCOPPER | Hindustan Copper | Substack | Karan Shah ‹+Watchlist› | — | ✅ |
-| 215 | TATATECH | Tata Technologies | Substack | Sajal Kapoor | — | ⚠️ |
+| 215 | TATATECH | Tata Technologies | Substack | Sajal Kapoor | — | ✅ |
 | 216 | VMM | Vishal Mega Mart | Owned | — | ✅ | — |
-| 217 | KIRLOSBROS | Kirloskar Brothers | Substack | First Principles ‹+Owned› | ✅ | ⚠️ (URL ready) |
+| 217 | KIRLOSBROS | Kirloskar Brothers | Substack | First Principles ‹+Owned› | ✅ | ✅ |
 | 218 | GANECOS | Ganesha Ecosphere | Substack | Karan Shah | — | ✅ |
 | 219 | ANANTRAJ | Anant Raj | Substack | Karan Shah | — | ✅ |
 | 220 | MTARTECH | MTAR Technologies | Substack | Karan Shah ‹+Watchlist› | — | ✅ |
 | 221 | TRITURBINE | Triveni Turbine | Screen | fund-overlap Batch 1 (MF) | — | — |
-| 222 | RATEGAIN | RateGain Travel Tech | Substack | Ankit Kanodia / Sajal ‹+Owned› | ✅ | ⚠️ |
+| 222 | RATEGAIN | RateGain Travel Tech | Substack | Sajal Kapoor ‹+Ankit Kanodia, Owned› | ✅ | ✅ |
 | 223 | NEOGEN | Neogen Chemicals | Substack | The Megatrend Investor | — | ✅ |
 | 224 | PRIVISCL | Privi Speciality Chem | Substack | Sajal Kapoor | — | ✅ |
 | 225 | SHAILY | Shaily Engineering | Substack | Sajal Kapoor | — | ✅ |
 | 226 | UNIMECH | Unimech Aerospace | Substack | Sajal Kapoor (+Loggical) | — | ✅ |
 | 227 | PGIL | Pearl Global Industries | Substack | Karan Shah | — | ✅ |
-| 228 | AEROFLEX | Aeroflex Industries | Substack | The Loggical Investor | — | ⚠️ |
+| 228 | AEROFLEX | Aeroflex Industries | Substack | The Loggical Investor | — | ✅ |
 | 229 | RVNL | Rail Vikas Nigam | Owned | ‹+Watchlist: Long hold› | ✅ | — |
 | 230 | NHPC | NHPC | Owned | — | ✅ | — |
 | 231 | GAIL | GAIL (India) | Owned | ‹+Watchlist: Long hold› | ✅ | — |
@@ -271,14 +272,40 @@ method: "live col-B hyperlink formulas (authoritative substack record) + held_un
 | 240 | DLF | DLF | Owned | ‹+Watchlist: BH Style› | ✅ | — |
 | 241 | STLTECH | Sterlite Technologies | Owned | ‹+Watchlist: Naya bharat› | ✅ | — |
 
-## col-B hyperlink status
-The rule "Substack-counted ⟹ col-B hyperlinked" holds for **104** picks (every live link points to a real author article — no false links). **22 substack-sourced names are not yet linked** (mostly leftover empty `=HYPERLINK("",ticker)` from the Forever-30 batch):
+## col-B hyperlink status — COMPLETE (2026-06-26)
+The rule "Substack-counted ⟹ col-B hyperlinked" now holds for **all 126** picks. Every live col-B link resolves to a real, dedicated author article that genuinely covers that ticker (title + body verified) — **no false links, no empty-URL `=HYPERLINK("",…)` cells remain anywhere in col-B, 0 unlinked substack rows.** Independent post-write verify (`_verify2.mjs`): 126 real HYPERLINK cells, 0 empty, legend intact at rows 246-248, and **every other column (A, C…S) and every untouched row byte-identical to the pre-write backup** (only col-B + legend changed). Backup: `data/state/colb_link_salvage_20260626/backup_20260626_121237/`.
 
-> GALAXYSURF, ASTERDM, DODLA, HDFCBANK, EMMBI, CGRAPHICS, COALINDIA, CMSINFO, PARAGMILK, HCG, KRBL, STARHEALTH, HERITGFOOD, BALKRISIND, LEMONTREE, INDGN, SUZLON, VEDL, TATATECH, KIRLOSBROS, RATEGAIN, AEROFLEX
+**The final 22 (all ✅) — author + article:**
 
-- **3 of these have real article URLs already found** (salvaged, ready to apply with no further research): **KIRLOSBROS** (firstprinciplesinvesting/p/kirloskar-brothers-ltd-the-challenger), **DODLA** (rtomar/p/what-if-the-best-small-cap-compounder), **GALAXYSURF** (rtomar/p/this-small-cap-is-the-backend-engine). Saved spec + the full author→color map: `data/state/colb_link_salvage_20260626/link_spec_3found.json`.
-- The other **19** need their author article URL located before they can be linked (or reclassified if the mention was incidental).
-- Separately, ~26 rows carry a broken `=HYPERLINK("",ticker)` empty-URL formula (cosmetic — clear to a plain ticker).
+| Ticker | Author | Article URL |
+|---|---|---|
+| KIRLOSBROS | First Principles | firstprinciplesinvesting/p/kirloskar-brothers-ltd-the-challenger |
+| DODLA | Rohit Tomar | rtomar/p/what-if-the-best-small-cap-compounder |
+| GALAXYSURF | Rohit Tomar | rtomar/p/this-small-cap-is-the-backend-engine |
+| ASTERDM | First Principles | firstprinciplesinvesting/p/aster-dm-special-situation |
+| HDFCBANK | First Principles | firstprinciplesinvesting/p/hdfc-bank-is-undervalued |
+| COALINDIA | First Principles | firstprinciplesinvesting/p/why-ppfas-is-buying-coal-india |
+| KRBL | First Principles | firstprinciplesinvesting/p/krbl-ltd |
+| SUZLON | First Principles | firstprinciplesinvesting/p/suzlon-valuation-update |
+| VEDL | First Principles | firstprinciplesinvesting/p/vedanta-the-greatest-de-merger-ever |
+| EMMBI | Sajal Kapoor (antifragilethinking) | antifragilethinking/p/emmbi-industries-how-to-screen-smenano *(paid; real dedicated article)* |
+| TATATECH | Sajal Kapoor | antifragilethinking/p/axiscades-and-tata-technologies |
+| RATEGAIN | Sajal Kapoor ‹+Ankit Kanodia› | antifragilethinking/p/rategain-and-ixigo-travel-goes-ai *(paid; real dedicated article)* |
+| CGRAPHICS | Gaurav Agrawal (91capital) | 91capital/p/creative-graphics-a-case-study-in |
+| STARHEALTH | Gaurav Agrawal (91capital) | 91capital/p/understanding-health-insurance-a |
+| CMSINFO | Loggical ‹+Ankit Kanodia› | theloggicalinvestor/p/part-1-why-is-ppfas-repeatedly-buying |
+| HCG | Loggical ‹+Sajal Kapoor› | theloggicalinvestor/p/part-1-why-smart-capital-like-kkr |
+| INDGN | Loggical | theloggicalinvestor/p/indegenes-acquisition-playbook-9 |
+| AEROFLEX | Loggical | theloggicalinvestor/p/this-company-is-entering-ai-infrastructure |
+| PARAGMILK | Neel Chhabra ‹+Loggical› | theloggicalinvestor/p/can-parag-milk-foods-create-a-tanishq *(existing valid link preserved; Neel's `the-cheese-that-ate-the-whey-how` is the alt primary-author piece)* |
+| HERITGFOOD | Rohit Tomar | rtomar/p/the-wrong-time-bet-why-an-ace-investor *(dedicated "Stock 1: Heritage Foods" section)* |
+| BALKRISIND | Ankit Kanodia (zennivesh) | zennivesh/p/balkrishna-industries-bkt-a-deep |
+| LEMONTREE | Uday Chandak | udaychandak/p/lemon-tree-hotels-fleur-demerger-counter-positioning-thesis |
+
+- **Reclassifications: NONE.** Every one of the 22 had a genuine, dedicated author article (including the six First Principles mega-caps HDFCBANK/COALINDIA/VEDL/SUZLON/KRBL/ASTERDM — each a standalone deep-dive, not an incidental mention), so none were demoted to Owned/Screen/Watchlist.
+- **Broken links cleared: 0** — a prior salvage pass had already cleared all empty-URL `=HYPERLINK("",…)` formulas; none remained at write time.
+- **18 article URLs newly located** via the Substack public archive API (title + body keyword verification, never fabricated); 3 were pre-salvaged; LEMONTREE was already live. Confirmed-URL spec: `data/state/colb_link_salvage_20260626/` working set; final applied spec written to `/tmp/link_spec.json` (126 rows, 15 author colors).
+- **Live links per author (126):** Sajal Kapoor 46 · Karan Shah 22 · Vaibhav Tambade 9 · First Principles 8 · Megatrend 7 · Uday Chandak 5 · Rohit Tomar 5 · 91capital 4 · Gaurav Tambade 4 · Zennivesh 4 · Loggical 4 · Dhruva 3 · Margin of Safety 2 · Neel Chhabra 2 · Manthan Rastogi 1.
 
 ## fund-overlap Batch 2 roster (the MF-disclosure screen, plain-black non-substack)
 The `b2-49-onboard` workflow `proceed` set (7-fund holdings-overlap scrape: Nalanda/PPFAS/WhiteOak/etc.):
