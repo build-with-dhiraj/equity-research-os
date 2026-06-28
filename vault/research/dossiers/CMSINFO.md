@@ -6,7 +6,7 @@ sector: "Cash logistics & managed business services (ATM cash management, retail
 brain_model: general
 machinery: v2
 graded: 2026-06-26
-last_event_checked: 2026-06-26
+last_event_checked: 2026-06-28
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
@@ -37,7 +37,7 @@ kill_criteria:
   - "Price-war in organized cash logistics (Hitachi-Writer, AGS) compresses the per-route/per-ATM yield that is the cost-advantage moat; revenue-per-ATM turns structurally down."
   - "The HAWKAI/Securens AIoT diversification fails to earn its cost of capital — capex stays elevated and FCF stays negative for multiple years with no return payoff."
 cites_principles:
-  - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[moats-are-hard-to-maintain]]"
 ---
 
@@ -54,8 +54,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Scale and compliance make it the lowest-cost, trusted cash logistics operator [[seek-enduring-moats]]
-**Worst:** UPI and CBDC are eroding the cash substrate that the whole franchise depends on [[moats-are-hard-to-maintain]]
+**Best:** Dominates cash logistics with scale and regulatory trust moat [[advantages-of-scale-and-moats]]
+**Worst:** Core business erodes as digital payments shrink cash usage [[moats-are-hard-to-maintain]]
 **News:** 2026-06-30 — CMSINFO DII stake -0.6pp to 34.61%
 
 
