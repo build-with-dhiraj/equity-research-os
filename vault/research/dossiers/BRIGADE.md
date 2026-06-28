@@ -6,7 +6,7 @@ sector: "Real Estate"
 brain_model: general
 machinery: v2
 graded: 2026-06-19
-last_event_checked: 2026-06-26
+last_event_checked: 2026-06-28
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 1
@@ -33,10 +33,7 @@ kill_criteria:
   - "MoS stays below required 55% for two consecutive quarters while returns remain sub-12% — exit per opportunity-cost filter."
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
-  - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
-  - "[[focus-on-owner-earnings-not-accounting-profits]]"
   - "[[moats-are-hard-to-maintain]]"
-  - "[[actively-seek-disconfirming-evidence]]"
 ---
 
 # Brigade Enterprises Ltd (BRIGADE)
@@ -49,8 +46,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 1/5)
-**Best:** Management shows some focus on owner earnings and capital allocation [[judge-management-by-capital-allocation-and-owner-treatment]] [[focus-on-owner-earnings-not-accounting-profits]]
-**Worst:** No durable moat and shares trade far above intrinsic value [[moats-are-hard-to-maintain]] [[actively-seek-disconfirming-evidence]]
+**Best:** NEEDS_REVIEW
+**Worst:** No durable moat and shares trade far above intrinsic value [[moats-are-hard-to-maintain]]
 **News:** 2026-06-30 — BRIGADE DII stake +0.8pp to 25.53%
 
 
