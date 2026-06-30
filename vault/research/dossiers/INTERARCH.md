@@ -89,7 +89,7 @@ The master filter — [[opportunity-cost-as-the-master-capital-allocation-filter
 
 ## Author's voice (antifragilethinking — what the writer argued)
 
-The major caveat, captured in full at `/Users/pw/invest/extracted/research/source_captures/INTERARCH.md`: **antifragilethinking covers Interarch entirely on video/podcast — every post body is empty (titles + embed captions only), so there is no readable prose thesis to quote.** The argument lives in the audio, which is not transcribed. What can be reconstructed from the post arc and metadata:
+The major caveat, captured in full at `/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTERARCH.md`: **antifragilethinking covers Interarch entirely on video/podcast — every post body is empty (titles + embed captions only), so there is no readable prose thesis to quote.** The argument lives in the audio, which is not transcribed. What can be reconstructed from the post arc and metadata:
 
 - **Post 1 (2025-11-09, FREE, video):** *"Interarch: Assessing Moats, Value, and Future Potential"* — built the positive moat-and-value case.
 - **Post 2 (2026-02-03, PAID, video):** *"Interarch Building Solutions: Start With Why"* — the deep-dive conviction piece.
@@ -141,7 +141,7 @@ Interarch is a genuinely well-managed, debt-free #2 in Indian PEB with a real (i
 
 ## Linked source & data
 
-- Source capture (binding): `/Users/pw/invest/extracted/research/source_captures/INTERARCH.md` (antifragilethinking video/podcast series; comment_count 0; writer exited Feb 2026)
+- Source capture (binding): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTERARCH.md` (antifragilethinking video/podcast series; comment_count 0; writer exited Feb 2026)
 - Live price: ₹1,792.6 (INTERARCH.NS, yfinance, 13-Jun-2026); BSE ₹1,796.2 (544262.BO)
 - Fundamentals (FY26): Revenue ₹1,898 Cr (+30.6%), PAT ₹135 Cr (+24.8%), order book ₹1,703 Cr (30-Apr-26), debt ₹18 Cr, cash ₹21 Cr, ROCE ~20.9%, dividend ₹12.50
 - Brain (model=capital-goods): conviction / margin-of-safety / opportunity-cost / inversion consults — all `cites_principles` are real returned slugs

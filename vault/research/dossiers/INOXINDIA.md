@@ -136,7 +136,7 @@ INOX India clears Filters 1, 2 and 4 (understandable, real cryo moat, discipline
 
 ## Sources
 
-- **Capture (binding):** `/Users/pw/invest/extracted/research/source_captures/INOXINDIA.md` — antifragilethinking "From Cryogenics to Clean Energy" (paid teaser + 0-comment thread note)
+- **Capture (binding):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/INOXINDIA.md` — antifragilethinking "From Cryogenics to Clean Energy" (paid teaser + 0-comment thread note)
 - **Live price:** yfinance INOXINDIA.NS close ₹1,808.2 (2026-06-12); 52-wk ₹1,071-1,892 (NSE history); intraday ₹1,786 / 52-wk high ₹1,980 per gather dossier
 - **Fundamentals:** [screener.in/company/INOXINDIA](https://www.screener.in/company/INOXINDIA/) · [univest.in — Q4 FY26 (rev ₹1,632 cr, PAT ₹261 cr)](https://univest.in/blogs/inox-india-q4-fy26-results-fy26-revenue-rs-1632-crore-pat-rs-261-crore) · [solarquarter.com — FY26 LNG/clean-energy](https://solarquarter.com/2026/05/13/inox-india-limited-reports-record-fy26-revenue-growth-as-clean-energy-and-lng-infrastructure-orders-drive-global-expansion/) · [whalesbook — aerospace backlog](https://www.whalesbook.com/news/English/industrial-goodsservices/Inox-India-Hits-New-Peak-as-Aerospace-Demand-Fuels-Backlog/6a2667bc986d63958399a1ba)
 - **Brain (CIO, model capital-goods, scoped route):** conviction / margin-of-safety / opportunity-cost / inversion consults — all `cites_principles` are real returned atomic slugs

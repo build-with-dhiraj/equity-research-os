@@ -9,7 +9,7 @@ created: 2026-06-09
 # Circle of Competence
 
 > [!info] This is a theme Map of Content
-> Theme: `circle-of-competence` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F1 Moat
+> Theme: `circle-of-competence` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F1 Moat
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

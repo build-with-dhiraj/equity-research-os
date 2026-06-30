@@ -151,7 +151,7 @@ PI Industries is a genuinely good business being interrogated honestly by one of
 
 ## Linked source & data
 
-- **Source capture (this grade's grounding):** `/Users/pw/invest/extracted/research/source_captures/PIIND.md` — antifragilethinking (Sajal Kapoor) "PI Industries: A Case Study in Fragility and the Quest for Mastery", 14-Jan-2026, only_paid (preview only), 73❤, **0 comments**.
+- **Source capture (this grade's grounding):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/PIIND.md` — antifragilethinking (Sajal Kapoor) "PI Industries: A Case Study in Fragility and the Quest for Mastery", 14-Jan-2026, only_paid (preview only), 73❤, **0 comments**.
 - **Live financials (yfinance PIIND.NS, 15-Jun-2026):** price ₹2,834.5 (−34.5% off 52w high ₹4,330; near 52w low ₹2,657); P/E 32.6 ttm / 26.3 fwd; P/B 3.8; mcap ~₹43,000Cr; net cash ~₹3,167Cr (~debt-free); ROE 12.4%; ROCE 20.6%→14.7%; rev −12.4% YoY; earnings −39.4% YoY; div ~0.5%.
 - **4-yr trend (₹Cr):** Revenue 6,458→7,612→7,978→6,714; PAT 1,230→1,682→1,660→1,321; OCF 1,501→2,036→1,413→474; Capex 326→620→850→1,118; **FCF +1,175→+1,416→+563→−644**; ROCE (FY25→FY26) 20.6%→14.7%.
 - **Brain (Munger/Buffett, model "general")** — cited principles across conviction / margin-of-safety / opportunity-cost / inversion steps; all `cites_principles` slugs verified as real atomic notes in the vault.

@@ -145,4 +145,4 @@ Cited Munger/Buffett principles (slugs are vault-verified; cite ONLY these).
 - ✅ Fundamentals (price, P/E, P/B, mcap, ROE/ROA, 4yr PAT, cashflow) captured via yfinance.
 - ✅ Brain consulted on all 4 steps (conviction, margin-of-safety, opportunity-cost, inversion).
 
-**Capture path:** `/Users/pw/invest/extracted/research/source_captures/SUNDARMFIN.md`
+**Capture path:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SUNDARMFIN.md`

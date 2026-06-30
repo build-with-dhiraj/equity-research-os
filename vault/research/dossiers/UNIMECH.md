@@ -147,7 +147,7 @@ Unimech is a genuinely high-quality precision-engineering CDMO — real certific
 
 ## Linked pipeline data
 
-- Source capture (author voice + comment-thread verification + live fundamentals + brain principles): `/Users/pw/invest/extracted/research/source_captures/UNIMECH.md`
+- Source capture (author voice + comment-thread verification + live fundamentals + brain principles): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/UNIMECH.md`
 - Live financials (yfinance UNIMECH.NS, 15-Jun-2026, live-verified): price Rs 1,146.85, mcap Rs 5,833cr, P/E 92.4 trailing / 40.0 fwd, P/B 8.26, EPS Rs 12.41, ROE ~9%, earningsGrowth −16.8%, net cash ~Rs 465cr
 - Multi-year (Rs cr): FY23 rev 93.0/PAT 22.8/ROCE 42.9% · FY24 208.2/58.1/56.8% · FY25 242.9/83.5/14.1% · FY26 240.5/63.3/11.1%; 4-yr cumulative FCF ≈ −19.5
 - Quarterly (Rs cr): Q4 FY25 68.4/29.2 · Q1 FY26 63.0/19.1 · Q2 FY26 62.0/15.7 · **Q3 FY26 33.7/2.4 (collapse)** · Q4 FY26 81.8/26.1

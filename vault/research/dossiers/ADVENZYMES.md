@@ -53,7 +53,7 @@ cites_principles:
 
 ## Author's voice (from the capture)
 
-**This is the most important honesty note in the dossier: there is no readable thesis.** Both `antifragilethinking` posts on ADVENZYMES are `only_paid` and fully gated (`/Users/pw/invest/extracted/research/source_captures/ADVENZYMES.md`):
+**This is the most important honesty note in the dossier: there is no readable thesis.** Both `antifragilethinking` posts on ADVENZYMES are `only_paid` and fully gated (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/ADVENZYMES.md`):
 
 - **2025-08-13** — *"Advanced Enzymes: A very short note!"* (post 170850625). Public teaser exposes a single word — **"Overview"**. Framing ("a very short note") reads as a concise initiation/idea note, not a deep dive.
 - **2025-11-12** — *"Digesting Advanced Enzymes' H1 FY26 Performance"* (post 178714052). Body empty in the API; the title indicates a results-review follow-up on H1 FY26 (Apr–Sep 2025).
@@ -147,7 +147,7 @@ Advanced Enzymes is a *fine* small-cap franchise — net cash, capex-light, ~31%
 
 ## Linked pipeline data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/ADVENZYMES.md` (antifragilethinking, both posts `only_paid` & gated, 0 comments — thesis unrecoverable)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ADVENZYMES.md` (antifragilethinking, both posts `only_paid` & gated, 0 comments — thesis unrecoverable)
 - Live financials (yfinance ADVENZYMES.NS, 16-Jun-2026): price ₹367.35, mcap ₹4,113cr, trailing P/E 24.4, fwd P/E 20.0, P/B 2.5, book ₹146; ROE **11.0%**, ROA 6.8%, op margin 26.1%, EBITDA margin 30.7%, net margin 22.6%; **net cash ~₹676cr** (cash+STI ₹708cr − debt ₹32cr; real D/E ~0.02, NOT the 1.9 yfinance artifact); 52-wk ₹252–₹419
 - PAT trail (cr): FY23 106 → FY24 133 → FY25 131 → FY26 **169** (lumpy; FY26 jump unverified-organic). FCF (cr): 102 / 94 / 108 / 104 (steady ~₹100cr)
 - Vault interrogation (this dossier): live brain consult (`http://127.0.0.1:8077/consult`, model `general`, k=8) for steps conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned atomic slugs

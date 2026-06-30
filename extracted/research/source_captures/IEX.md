@@ -124,4 +124,4 @@ Thesis directional read (from titles only): IEX framed as a **monopoly + compoun
 ---
 
 ## CAPTURE FILE PATH
-`/Users/pw/invest/extracted/research/source_captures/IEX.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/IEX.md`

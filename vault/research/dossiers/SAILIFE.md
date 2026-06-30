@@ -144,7 +144,7 @@ Sai Life is a genuinely good business at a genuinely bad entry price. The writer
 
 ## Linked pipeline data
 
-- Source capture (writer thesis + fundamentals + brain principles): `/Users/pw/invest/extracted/research/source_captures/SAILIFE.md`
+- Source capture (writer thesis + fundamentals + brain principles): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SAILIFE.md`
 - Live price: yfinance SAILIFE.NS Rs 1,218.10 / SAILIFE.BO Rs 1,218.90 (close, 13-Jun-2026)
 - Fundamentals (yfinance, 2026-06-13): mcap ~Rs 25,840 Cr; P/E ~72x trailing / ~50x fwd; ROE 15.1%, ROCE-proxy ~18.1%, op margin 21.8%, net margin 15.9%; net debt ~Rs 130 Cr; Rev FY23-26 Rs 1,197→1,456→1,695→2,192 Cr (~22% CAGR); PAT Rs 10→83→170→349 Cr; FCF Rs +106 / +81 / −55 / −84 Cr
 - Brain (vault CIO, model "general") consulted across conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned atomic slugs

@@ -10,7 +10,7 @@ REVERSE-DCF (market-implied flat growth) + forward fair value for GROUP "g5":
   7. Birlasoft                (mid-cap IT services               - NORMAL value)
 
 Uses the NOW-FIXED skill model DCFModel
-(/Users/pw/.claude/skills/creating-financial-models/dcf_model.py):
+(/Users/Dhiraj/.claude/skills/creating-financial-models/dcf_model.py):
     * depreciation_percent is DECOUPLED from capex -> set ~= D&A% (here ~= steady
       capex% as the maintenance-D&A proxy unless a better D&A read exists);
     * terminal dNWC normalised (NWC*g), value monotonic on the rising branch,
@@ -41,7 +41,7 @@ its screener page is login-gated). Share counts = market_cap_cr / price (cross-c
 vs equity-capital / face-value). FY25/FY26 P&L cross-checked vs extracted/enriched/batch_*.json.
 """
 import sys, json
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 RFR = 0.069
@@ -485,6 +485,6 @@ for spec in SPECS:
 
 print("=" * 122)
 
-with open("/Users/pw/invest/extracted/valuation/v2/g5.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/g5.json", "w") as f:
     json.dump(out, f, indent=2, ensure_ascii=False)
-print("WROTE /Users/pw/invest/extracted/valuation/v2/g5.json")
+print("WROTE /Users/Dhiraj/dev/invest/extracted/valuation/v2/g5.json")

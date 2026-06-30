@@ -141,7 +141,7 @@ Eureka Forbes passes only the circle-of-competence filter and fails the two that
 
 ## Linked source data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/EUREKAFORBE.md`
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/EUREKAFORBE.md`
 - Pitch: antifragilethinking (Sajal Kapoor / @unseenvalue) — 3 posts, all `only_paid`: "Driving Growth with Innovation and Record Profits" (15-Nov-2025, id 178980344), "Building Value That Lasts" (07-Jan-2026, id 183772203), **"Early Signs of an 'Anti-Halo' in Eureka Forbes?"** (03-Mar-2026, id 189784974). Bodies paywalled (empty `body_html`); comments API returned 0 on all three.
 - Live financials: yfinance EUREKAFORB.NS, 15-Jun-2026 (price ₹457.3, mcap ~₹8,848cr, P/E 54.6 / fwd 29.3, P/B 1.94, ROE 3.6%, ROA 2.3%, net margin 6.0%, ROCE ~4.0%, D/E 0.63; PAT ₹cr FY23 26 → FY24 96 → FY25 164 → FY26 163; revenue ₹cr 2,080 → 2,184 → 2,437 → 2,709; FCF ₹cr 159/166/186/162)
 - Brain (model general, live consult 16-Jun-2026; all cited slugs verified in returns): conviction, margin-of-safety, opportunity-cost, inversion steps

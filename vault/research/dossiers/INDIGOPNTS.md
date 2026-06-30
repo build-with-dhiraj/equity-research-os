@@ -191,7 +191,7 @@ Hold the WATCH rating. Revisit if price corrects to ₹750 or below, or if Q2/Q3
 - Current enriched batch: not yet ingested in pipeline (first dossier pass, Jun 2026)
 - NSE symbol: INDIGOPNTS · BSE: 543258 · Live price ~₹1,005 (Jun 16, 2026) · 52-wk range ₹708–₹1,346 · Mcap ~₹4,793 Cr · P/E ~33×
 - Brain consult outputs: `/tmp/INDIGOPNTS_conv.json` (conviction), `/tmp/INDIGOPNTS_mos.json` (MoS), `/tmp/INDIGOPNTS_iv.json` (IV)
-- Forensic canon: `/Users/pw/invest/extracted/grilling/INDIGOPNTS_forensic.json` (canon, thin-vault abstain); `/Users/pw/invest/extracted/grilling/INDIGOPNTS_forensic_binding.json` (binding, 8 principles)
+- Forensic canon: `/Users/Dhiraj/dev/invest/extracted/grilling/INDIGOPNTS_forensic.json` (canon, thin-vault abstain); `/Users/Dhiraj/dev/invest/extracted/grilling/INDIGOPNTS_forensic_binding.json` (binding, 8 principles)
 
 ## Web sources used (fresh, Jun 2026)
 

@@ -3,7 +3,7 @@
 **Ticker:** PAYTM (NSE) / 543396 (BSE) | **Model:** general
 **Pitched by (claimed source):** antifragilethinking
 **Capture date:** 2026-06-15
-**Capture path:** /Users/pw/invest/extracted/research/source_captures/PAYTM.md
+**Capture path:** /Users/Dhiraj/dev/invest/extracted/research/source_captures/PAYTM.md
 
 ---
 

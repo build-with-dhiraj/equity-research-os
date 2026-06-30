@@ -10,7 +10,7 @@ Fixed-model behaviour relied upon:
 All figures in Rs crore. Shares in CRORE. Illustrative only.
 """
 import sys
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 RF = 0.069
@@ -303,9 +303,9 @@ def run():
               f"{v:12s} score={score:4.2f}  FVbase=Rs{fv_base:8.1f}  up={upside*100:+7.1f}%  Ke={ke*100:.2f}%"
               + ("  [CLAMPED]" if clamp_note else ""))
     import json
-    with open("/Users/pw/invest/extracted/valuation/v2/g1.json", "w") as f:
+    with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/g1.json", "w") as f:
         json.dump(out, f, indent=2)
-    print("\nWrote /Users/pw/invest/extracted/valuation/v2/g1.json")
+    print("\nWrote /Users/Dhiraj/dev/invest/extracted/valuation/v2/g1.json")
 
 
 if __name__ == "__main__":

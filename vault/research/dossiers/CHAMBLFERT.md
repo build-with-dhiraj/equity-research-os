@@ -136,7 +136,7 @@ Chambal is a competently-run, net-cash, statistically-cheap regulated fertiliser
 
 ## Linked pipeline data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/CHAMBLFERT.md` (antifragilethinking, 2 paywalled posts, 0 comments; yfinance fundamentals 15-Jun-2026; brain principles, model "general")
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CHAMBLFERT.md` (antifragilethinking, 2 paywalled posts, 0 comments; yfinance fundamentals 15-Jun-2026; brain principles, model "general")
 - Live financials (yfinance, 15-Jun-2026): price Rs 474.1, P/E 9.5-9.7x, P/B 1.82x, ROE 20.5%, div yield 2.13%, mcap ~Rs 18,995cr, net-debt-zero; multi-year PAT Rs 1,034→1,276→1,650→1,953cr (FY23-26); **FY26 OCF Rs 138cr, capex Rs 892cr, FCF −Rs 754cr**
 - Vault interrogation: brain `:8077` model "general" — conviction / margin-of-safety / opportunity-cost / inversion steps; all `cites_principles` are real returned atomic slugs
 

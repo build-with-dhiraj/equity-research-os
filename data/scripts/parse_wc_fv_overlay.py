@@ -8,7 +8,7 @@ import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 ZIP_PATH = ROOT / "WhatsApp Chat - The Wealth Compass - Unified.zip"
 OUT = ROOT / "extracted/portfolio/wc_fv_overlay.json"
 

@@ -60,7 +60,7 @@ ANURAS makes complex, multi-step specialty chemical molecules under custom-synth
 
 ## Author's voice (grounded in the capture)
 
-**There is no author voice to ground — and that absence is itself the most honest signal.** Per the source capture (`/Users/pw/invest/extracted/research/source_captures/ANURAS.md`), theloggicalinvestor's *entire* 23-post archive was paginated to exhaustion and every body grepped: **"Anupam Rasayan" appears exactly once in the whole publication**, as a one-line biographical aside inside his Aether Industries deep-dive (2026-02-11, free, post id 183641189):
+**There is no author voice to ground — and that absence is itself the most honest signal.** Per the source capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/ANURAS.md`), theloggicalinvestor's *entire* 23-post archive was paginated to exhaustion and every body grepped: **"Anupam Rasayan" appears exactly once in the whole publication**, as a one-line biographical aside inside his Aether Industries deep-dive (2026-02-11, free, post id 183641189):
 
 > "Aether promoters did hold top positions at **Anupam Rasayan India Limited** before founding Aether. After exiting Anupam Rasayan in 2013, the family went on to start Aether Industries from scratch, carrying over deep industry experience."
 
@@ -158,7 +158,7 @@ Anupam Rasayan is a *real* custom-synthesis franchise with committed promoters (
 
 ## Linked data
 
-- **Source capture (writer + comments + fundamentals + brain):** `/Users/pw/invest/extracted/research/source_captures/ANURAS.md`
+- **Source capture (writer + comments + fundamentals + brain):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ANURAS.md`
 - **Live financials (yfinance ANURAS.NS, re-verified 16-Jun-2026):** price ₹1,269.5; trailing P/E 82.5x, fwd 41.5x, P/B 4.3x; ROE 5.76%, ROA 3.62%, D/E ~40%; mcap ₹14,453cr; 52w ₹1,045–₹1,415 (clean-close high ₹1,376)
 - **Earnings/cash trajectory:** PAT FY22 152 → FY23 181 → FY24 129 → FY25 93 cr (3y CAGR −15%); FCF FY22 −318 / FY23 +71 / FY24 −657 / FY25 −440 cr (negative 3 of 4); ROCE 10.7% → 12.0% → 9.8% → 8.7%
 - **Writer attribution:** theloggicalinvestor "Investor's Newsletter" — NO ANURAS pitch; single biographical-aside mention inside Aether deep-dive (post id 183641189, 2026-02-11)

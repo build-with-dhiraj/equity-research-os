@@ -142,7 +142,7 @@ def main():
             "videos_in_multiple_playlists": sum(1 for v in videos_by_id.values() if len(v["parent_playlists"]) > 1),
         },
     }
-    out_path = "/Users/pw/invest/data/manifests/youtube-playlists-enumerated.json"
+    out_path = "/Users/Dhiraj/dev/invest/data/manifests/youtube-playlists-enumerated.json"
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(out, f, indent=2)

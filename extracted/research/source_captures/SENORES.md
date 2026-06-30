@@ -120,4 +120,4 @@ Verdict at current price leans **WATCH** — the upside needs sustained 30%+ com
 ---
 
 ## Capture path
-`/Users/pw/invest/extracted/research/source_captures/SENORES.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/SENORES.md`

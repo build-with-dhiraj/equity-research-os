@@ -139,4 +139,4 @@ Captured: 2026-06-15
 ---
 
 ## CAPTURE PATH
-/Users/pw/invest/extracted/research/source_captures/CHEMPLASTS.md
+/Users/Dhiraj/dev/invest/extracted/research/source_captures/CHEMPLASTS.md

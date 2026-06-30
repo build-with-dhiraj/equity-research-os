@@ -10,7 +10,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 from apify_common import enqueue_failure, resolve_failure  # noqa: E402

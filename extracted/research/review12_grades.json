@@ -2,7 +2,7 @@
   {
     "ticker": "SOLARA",
     "company": "Solara Active Pharma Sciences Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/SOLARA.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/SOLARA.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "No moat: four straight years of negative/breakeven PAT and sub-cost-of-capital ROCE (1.5% / -20.1% / 6.2% / 4.6%) on a heavy asset base (687 cr debt, 2,673 KL reactors) is the financial fingerprint of NO durable moat \u2014 this caps conviction at 2 under the no-moat and ROIC<~12% gates. The one genuine positive (consistently positive and rising FCF: 45->68->173->100 cr, with real deleveraging 1,013->687 cr) prevents a 1, but FCF helped by low maintenance capex/working-capital release that does not yet cover cost of capital is balance-sheet repair, not earnings power. Management is a re-engaged promoter (Arun Kumar) plus a completely-changed, unproven Feb-2025 team \u2014 owner-minded intent, no track record. Author himself frames it as a high-uncertainty, 50%-drawdown-tolerant, conviction-sized portfolio bet, not a low-risk compounder.",
@@ -42,12 +42,12 @@
       "[[moats-are-hard-to-maintain]]",
       "[[accept-uncertainty-and-avoid-overconfidence]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/SOLARA.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SOLARA.md"
   },
   {
     "ticker": "SHIVALIK",
     "company": "Shivalik Rasayan Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/SHIVALIK.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHIVALIK.md",
     "understanding": "in",
     "conviction_v2": 1,
     "conviction_rationale": "Conviction 1/5 \u2014 capped and floored by gate failures, not judgment-lifted. No moat (ROCE 8.3\u21925.8\u21925.9\u21924.9%, falling and below cost of capital, EBIT flat ~31cr through a 4yr capex cycle) forces conviction to 1 per the no-moat gate. The weak-FCF gate (negative FCF all 4 years, cumulative ~-240cr) and ROIC<~12% gate would independently cap at 2; together with no-moat they pin it at 1. PAT falling (20.7\u219212.1cr) while revenue rises confirms negative operating leverage; FY26 equity jump 415\u2192599cr signals dilution funding the burn. Cites: seek-enduring-moats, seek-businesses-with-high-returns-on-capital-and-low-capital-requirements, owner-earnings-focus, judge-management-by-capital-allocation-and-owner-treatment.",
@@ -80,12 +80,12 @@
       "moats-are-hard-to-maintain",
       "actively-seek-disconfirming-evidence"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/SHIVALIK.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SHIVALIK.md"
   },
   {
     "ticker": "JAGSNPHARM",
     "company": "Jagsonpal Pharmaceuticals Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/JAGSNPHARM.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/JAGSNPHARM.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Genuinely high-quality small business \u2014 clean balance sheet, ~Rs 98 cr net cash, consistent positive FCF (46/35/55/47 cr), owner-sensible management \u2014 but conviction is capped at 2 by a moat FAILURE. ROCE swings 21/16/28/20% (FY23-26) and PAT is lumpy (26.7/22.5/55.4/43.1, FY26 -22% YoY): the financial signature of a durable moat is a stable high return on capital, not bouncing returns. A small domestic gynaec/ortho branded-generics player has no patent estate, no scale advantage vs larger Indian pharma, no defensible switching cost. The writer himself (Sajal Kapoor) frames it as 'strong underlying economics but modest growth' and is searching for an absent 'One Thing' trigger \u2014 he claims quality, not a moat. Quality alone does not lift the mark when the return on capital won't sit still (gates: no durable moat caps conviction).",
@@ -122,12 +122,12 @@
       "[[actively-seek-disconfirming-evidence]]",
       "[[accept-uncertainty-and-avoid-overconfidence]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/JAGSNPHARM.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/JAGSNPHARM.md"
   },
   {
     "ticker": "AARTIPHARM",
     "company": "Aarti Pharmalabs Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/AARTIPHARM.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/AARTIPHARM.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Capped at 2 by the conviction gates: no proven moat (xanthine is a replicable commodity; CDMO differentiation unproven), weak/negative FCF (FY25 -114, FY26 -186 cr), and ROIC well below ~12% (ROCE collapsed to 10.0% in FY26 from ~16%; ROE 8.5%). Held at 2 rather than 1 because the business is fully understandable (Circle of Competence passes), management's up-the-value-chain strategy is coherent, and CDMO grew +32% in FY26 \u2014 a real but unpriced-in-our-favour call option on a future moat. The pitching writer (antifragilethinking) himself frames it as a multi-year wait-and-watch on moat-vs-capacity, not a buy. Cites [[seek-enduring-moats]], [[focus-on-sustained-high-return-on-capital]], [[focus-on-owner-earnings-not-accounting-profits]].",
@@ -168,12 +168,12 @@
       "[[actively-seek-disconfirming-evidence]]",
       "[[accept-uncertainty-and-avoid-overconfidence]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/AARTIPHARM.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/AARTIPHARM.md"
   },
   {
     "ticker": "AZAD",
     "company": "Azad Engineering Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/AZAD.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/AZAD.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Genuine precision-machining/qualification moat (turbine blades/airfoils for global aero/energy OEMs) with a ~Rs 6,500 Cr order book (5-6yr visibility) earns a Filter-2 pass. But two hard gates each independently cap conviction at 2: (1) free cash flow is negative AND worsening every year (-96/-82/-240/-691 Cr FY23-FY26; FY26 OCF -119 vs capex 573) so owner-earnings are deeply negative; (2) ROE ~9% is a return-on-capital proxy well below the ~12% bar (buildout-depressed, steady-state unproven). The high-return franchise is a forward bet, not a demonstrated steady-state. Founder-led management runs a coherent buildout but capital-return discipline and integrity are unproven/unverified. Conviction = 2.",
@@ -208,12 +208,12 @@
       "[[systematic-filtering-and-inversion]]",
       "[[integrity-and-discipline-create-moats]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/AZAD.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/AZAD.md"
   },
   {
     "ticker": "SANSERA",
     "company": "Sansera Engineering Limited",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/SANSERA.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/SANSERA.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Capped at 2 by the owner-earnings gate: four straight years of NEGATIVE cumulative FCF (~-\u20b9297 Cr) \u2014 OCF (\u20b9387 Cr FY26) fully consumed by growth capex (\u20b9513-596 Cr/yr) \u2014 means there are no free owner earnings to capitalize, only an unproven promise that the capex earns back high incremental ROCE. Moat is real but narrow (~13% ROCE, ~10-14% ROE \u2014 above CoC but far from the 18-20%+ a wide-moat franchise throws off), so it is the 'reasonable returns in an essential capital-intensive industry' kind, not the toll-booth kind. The writer's 'transferable capability compounded into many markets' frame is plausible and growth is real (~17% rev / ~30% PAT CAGR FY23-26), but the bull thesis is entirely a bet on a capex payoff that the financials do not yet confirm. weak-FCF cap (2) AND ROIC-near-floor both bind. Source thesis is audio-locked (3 posts, zero written body, zero comments) \u2014 title-level signal only, no reader validation.",
@@ -244,12 +244,12 @@
       "[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]",
       "[[vaguely-right-beats-precisely-wrong]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/SANSERA.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SANSERA.md"
   },
   {
     "ticker": "INTERARCH",
     "company": "Interarch Building Solutions Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/INTERARCH.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTERARCH.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Capped at 2 by the weak-FCF gate: four years of positive PAT (+\u20b9410 Cr cumulative) but cumulative free cash flow \u2248 \u2212\u20b987 Cr (FY23 +18, FY24 +56, FY25 \u221223, FY26 \u2212138 \u20b9Cr) \u2014 growth is consuming working capital + \u20b9127 Cr capex faster than it returns cash, so reported profit is not converting to owner earnings. Moat is only partial (contestable scale/execution edge vs Kirby, Tata BlueScope, Pennar; steel is a pass-through, Q4FY26 PAT \u22125.4% YoY on +8.7% revenue), and it is a cyclical, project-based capital-goods business where Buffett's reasonable-returns-in-essential-industries discipline applies. Management/balance sheet are the bright spot (debt-free, 20-27% ROCE historically) but cannot lift conviction past the cash-conversion failure. ROCE clears the >12% threshold so no further cap from that gate; FCF is the binding constraint.",
@@ -288,12 +288,12 @@
       "[[seek-businesses-with-durable-moats]]",
       "[[integrity-and-discipline-create-moats]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/INTERARCH.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/INTERARCH.md"
   },
   {
     "ticker": "HIKAL",
     "company": "Hikal Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/HIKAL.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/HIKAL.md",
     "understanding": "in",
     "conviction_v2": 1,
     "conviction_rationale": "Conviction 1/5. Gated to 1 on multiple grounds: no durable moat (Filter 2 FAIL) auto-caps at 1; ROIC/ROCE well below the ~12% cost of capital even in good years (FY23 7.8%, FY24 7.4%, FY25 9.8%, FY26 -0.9%) which alone caps at 2; and capital allocation is the clearest failure \u2014 13 years of heavy capex (depreciation tripled) produced ~1.5% operating-profit CAGR. FCF is positive (FY25 +143cr, FY26 +154cr) but that is the mechanical product of slashed capex against running depreciation on a loss-making (-49cr net FY26), sub-CoC base, not compounding owner earnings. A fresh USFDA OAI-to-warning-letter event undermines the only attractive angle (CDMO innovator trust). Cites: [[seek-enduring-moats]], [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]], [[judge-management-by-capital-allocation-and-owner-treatment]].",
@@ -327,12 +327,12 @@
       "[[actively-seek-disconfirming-evidence]]",
       "[[moats-are-constantly-under-threat]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/HIKAL.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/HIKAL.md"
   },
   {
     "ticker": "SEQUENT",
     "company": "SeQuent Scientific Ltd (now Viyash Scientific Ltd)",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/SEQUENT.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/SEQUENT.md",
     "understanding": "in",
     "conviction_v2": 1,
     "conviction_rationale": "No demonstrated moat \u2014 generic API + veterinary-formulation manufacturing with FY26 op margin 12.3%, net margin 5.2%, ROE ~6% (merger-distorted). No-moat gate forces conviction floor of 1. Weak/short FCF (positive only FY25-26; ~355 cr cumulative 4yr) independently caps at 2; structurally low ROIC (<12%) caps at 2. Historically loss-making (FY23 -1,212 cr, FY24 -359 cr) \u2014 only 2 years of positive PAT. New untested promoter group (Dr. Hari Babu/Viyash) replacing Carlyle, merger closed months ago. Cites [[seek-enduring-moats]] (no advantage defending returns on capital) and [[seek-quality-businesses-at-sensible-prices]] (two-year FCF record is not durable owner earnings). Source thesis unverifiable (paywalled body, 0 comments) so adds no independent evidentiary weight.",
@@ -361,12 +361,12 @@
       "[[beware-inconsistency-avoidance]]",
       "[[actively-seek-disconfirming-evidence]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/SEQUENT.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SEQUENT.md"
   },
   {
     "ticker": "RELAXO",
     "company": "Relaxo Footwears Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/RELAXO.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/RELAXO.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Genuinely good business but capped at 2/5 by hard gates: ROCE ~10.8% (below the ~12% quality threshold, and DOWN from 13.1% FY24) caps conviction at 2; moat is real (brand/intangible) but visibly narrowing, not widening, against three straight years of revenue decline (FY24 2,894 -> FY25 2,790 -> FY26 2,702 Cr) and flat-to-down PAT. Passes Circle, Owner-Earnings (FCF ~211-290 Cr is genuinely strong post-capex-cut), and Management (aligned debt-free founders). The entire bull case rests on an UNPROVEN FY27 inflection bought at ~47x P/E. seek-predictable-businesses cuts directly against underwriting a turnaround at a premium multiple.",
@@ -402,12 +402,12 @@
       "preserve-culture-and-low-markup-for-moat",
       "customer-love-as-indicator-of-moat"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/RELAXO.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/RELAXO.md"
   },
   {
     "ticker": "STYRENIX",
     "company": "Styrenix Performance Materials Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/STYRENIX.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/STYRENIX.md",
     "understanding": "in",
     "conviction_v2": 2,
     "conviction_rationale": "Capped at 2/5. The business is comprehensible (F1 pass) and run by credible owner-operator management with a proven execution record (F4 pass: Agarwal family buyback, +30-50% de-bottlenecking executed, FY28 capacity pre-poned per concall, on-strategy $20M Thailand bolt-on, marquee co-investors Enam/Ikigai/Bhansali). But it is a capital-intensive, commodity-spread-driven, auto-cyclical converter with NO PAT compounding (FY23-26 PAT 183/173/234/183cr), ROE collapsed from the cited 25%+ to ~14.4% TTM, ROCE ~12.8% (at/below the ~12% quality gate), and FCF that turned sharply negative (-435cr FY25) in the capex phase. The specialty-grade switching-cost moat is real but narrow and does NOT show up in returns on capital, and ~55% import competition (Taiwan/Korea/China) caps pricing power \u2014 so Moat (F2) and Owner-Earnings (F3) are only partial. Weak/lumpy through-cycle FCF and borderline ROIC both pull conviction to 2. The pitching writer himself holds the stock yet declined to call it a buy at valuation and ended on four unanswered questions.",
@@ -444,12 +444,12 @@
       "[[accept-uncertainty-and-avoid-overconfidence]]",
       "[[wonderful-businesses-at-fair-prices]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/STYRENIX.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/STYRENIX.md"
   },
   {
     "ticker": "TECHNVI",
     "company": "TechNVision Ventures Ltd",
-    "source_capture_path": "/Users/pw/invest/extracted/research/source_captures/TECHNVI.md",
+    "source_capture_path": "/Users/Dhiraj/dev/invest/extracted/research/source_captures/TECHNVI.md",
     "understanding": "in",
     "conviction_v2": 1,
     "conviction_rationale": "Conviction capped at 1: no moat (talent is the most mobile, least durable asset; financial signature of a moat is absent \u2014 ROE ~1.44%, net margin ~0.08%, ROIC optically ~12% only on a tiny Rs 15cr equity base) \u2192 moat gate forces 1; weak/negative FCF (FY26 \u2212Rs 37.5cr) \u2192 caps at 2; ROIC is not real high-return-on-capital \u2192 caps at 2. All gates collapse to 1. Revenue genuinely tripled (Rs 151.6\u2192269.3cr FY23-FY26) which is the one real positive, but Rs 269cr revenue converts to ~Rs 0.2cr PAT \u2014 activity, not owner earnings. Cites [[seek-enduring-moats]], [[focus-on-sustained-high-return-on-capital]], [[moats-are-hard-to-maintain]].",
@@ -483,6 +483,6 @@
       "[[moats-are-hard-to-maintain]]",
       "[[accept-uncertainty-and-avoid-overconfidence]]"
     ],
-    "dossier_path": "/Users/pw/invest/vault/research/dossiers/TECHNVI.md"
+    "dossier_path": "/Users/Dhiraj/dev/invest/vault/research/dossiers/TECHNVI.md"
   }
 ]

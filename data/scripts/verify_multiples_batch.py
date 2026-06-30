@@ -80,6 +80,6 @@ for tk in TICKERS:
     print(tk, json.dumps({k:rec.get(k) for k in ("mcap","ttm_rev","ttm_ni","total_debt","cash","pe","ps","evs")}, default=str))
     time.sleep(0.3)
 
-with open("/Users/pw/invest/extracted/research/verify_multiples_yf.json","w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/research/verify_multiples_yf.json","w") as f:
     json.dump(out, f, indent=2, default=str)
 print("DONE")

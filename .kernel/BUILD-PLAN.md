@@ -4,8 +4,8 @@ Last-Updated: 2026-06-16 · Owner: orchestrator (Opus 4.8) · Execution: sequent
 Scope: A3, A4, B1, B2, B3, C1, D1–D9, E1–E5, F1–F6 (26 items). D0 already done. D6 parked.
 
 ## ▶ How to resume (after a rate-limit / fresh chat)
-1. `git -C /Users/pw/invest log --oneline -20` → the last `build(phase N):` commit = last COMPLETED phase.
-2. `git -C /Users/pw/invest status` → uncommitted files = a phase was in-progress; inspect them before redoing.
+1. `git -C /Users/Dhiraj/dev/invest log --oneline -20` → the last `build(phase N):` commit = last COMPLETED phase.
+2. `git -C /Users/Dhiraj/dev/invest status` → uncommitted files = a phase was in-progress; inspect them before redoing.
 3. Read the phase checkboxes below → **resume at the first `[ ]` phase.**
 4. Items are **idempotent**: every agent brief says "check current state first; if already applied, skip." Re-running a done item is a no-op, never rework.
 5. After a phase passes its test gate: mark it `[x]` here, then `git commit` with the phase's message. Then go to the next phase.
@@ -27,7 +27,7 @@ Status: `[ ]` todo · `[~]` in-progress · `[x]` done. Model = smallest sufficie
 
 ## [x] Phase 0 — Version control (safety net) · Git Workflow Master · **Sonnet**
 Items: **F1, F2**
-- F1: `git init` `/Users/pw/invest` + `.gitignore` (exclude `.venv/`, `vault/.lancedb/`, `**/__pycache__/`, `*.pyc`, `data/state/`, `**/_backups/`, `*.log`, `*.bak`, `.env*`, `*.key`, `**/credentials*.json`, `**/gcp-oauth*.json`, `node_modules/`). Keep: scripts, `vault/**.md`, dossiers, `dashboards/`, `extracted/research/`, `.kernel/`, `BACKLOG.md`. Initial commit.
+- F1: `git init` `/Users/Dhiraj/dev/invest` + `.gitignore` (exclude `.venv/`, `vault/.lancedb/`, `**/__pycache__/`, `*.pyc`, `data/state/`, `**/_backups/`, `*.log`, `*.bak`, `.env*`, `*.key`, `**/credentials*.json`, `**/gcp-oauth*.json`, `node_modules/`). Keep: scripts, `vault/**.md`, dossiers, `dashboards/`, `extracted/research/`, `.kernel/`, `BACKLOG.md`. Initial commit.
 - F2: `git init` `~/.cursor/mcp-servers/google-drive` + `.gitignore` (`credentials.json`, `gcp-oauth.keys.json`, `token*.json`, `*.key`, `node_modules/`); commit the `.js` helpers + `package.json` only.
 - Gate: in BOTH repos `git ls-files | grep -iE 'cred|gcp-oauth|token|\.env|\.key|\.lancedb|node_modules'` is EMPTY; `git log --oneline -1` exists.
 - Commit: `build(phase 0): initialize git + gitignore secrets`

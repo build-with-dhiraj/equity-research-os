@@ -148,4 +148,4 @@ SoTP (writer's own anchor, stated in comment reply):
 - `[[psychology-of-human-misjudgment-in-real-investing-mistakes]]` (synthesis): How psychology-of-misjudgment biases show up in real investing mistakes.
 
 ---
-*Capture file: /Users/pw/invest/extracted/research/source_captures/BLUEJET.md*
+*Capture file: /Users/Dhiraj/dev/invest/extracted/research/source_captures/BLUEJET.md*

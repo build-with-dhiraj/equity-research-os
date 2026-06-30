@@ -158,7 +158,7 @@ Munger's inversion — [[actively-seek-disconfirming-evidence]], [[moats-are-har
 
 ## Linked pipeline data
 
-- Source capture (author voice + comment thread): `/Users/pw/invest/extracted/research/source_captures/GLAND.md`
+- Source capture (author voice + comment thread): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/GLAND.md`
 - Live financials & fundamentals: yfinance GLAND.NS (price Rs 2,213; 52-wk Rs 1,574-2,396; trailing P/E 35.6; fwd P/E 24.3; P/B 3.5) + gather dossier (FY26 rev Rs 6,431 Cr, PAT Rs 1,027 Cr, OCF Rs 1,031 Cr, FCF Rs 537 Cr; ROE 9.9%, ROCE 11.1%; net cash)
 - Brain (CIO) consults, model "general", k=8 — all `cites_principles` are real returned atomic slugs: `conviction`, `margin-of-safety`, `opportunity-cost`, `inversion` steps via `http://127.0.0.1:8077/consult`
 

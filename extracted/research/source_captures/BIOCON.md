@@ -58,7 +58,7 @@ This reinforces Source 1's frame: Biocon = a capability/innovation institution w
 ## PROVENANCE NOTES
 - Substack public API (UA Chrome/120). Archive scanned: 23 most-recent posts. "Biocon" appears in prose only in the two posts above; all other recent posts are a near-daily pharma/CDMO/precision-engineering series (Divi's, Gland, Sai Life, Anthem, Aarti Pharmalabs, etc.) that do not pitch Biocon directly.
 - No free written long-form thesis on Biocon exists in the public archive; the substantive Biocon content is in the **paywalled audio** of Source 1.
-- Capture path: `/Users/pw/invest/extracted/research/source_captures/BIOCON.md`
+- Capture path: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/BIOCON.md`
 
 ---
 

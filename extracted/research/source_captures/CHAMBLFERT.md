@@ -155,4 +155,4 @@ Cited slugs only (cite ONLY these). Full claims in retrieval.
 - Numbers are genuinely good on the surface (24% PAT CAGR, ~20%+ ROCE, net-debt-zero, 9.5x P/E, 2.1% yield), but the **−754cr FCF in FY26 despite record PAT** is the single biggest disconfirming fact and likely the "disturbed" item.
 - Lean for downstream gating: **cheap robust commodity, not a moat compounder → WATCH/AVOID** for a strict lifelong wide-moat objective; the IRR could beat Nifty on a mean-reversion/value basis but the absence of a moat and the cash-conversion wobble argue against a forever core holding. (Final verdict is the pipeline's, not this gather step's.)
 
-**Capture path:** `/Users/pw/invest/extracted/research/source_captures/CHAMBLFERT.md`
+**Capture path:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CHAMBLFERT.md`

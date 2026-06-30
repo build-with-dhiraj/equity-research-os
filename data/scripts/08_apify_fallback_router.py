@@ -3,7 +3,7 @@
 Apify fallback router — walk actor registry chains for ingestion-failures queue.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   python3 data/scripts/seed_ingestion_failures.py
   python3 data/scripts/08_apify_fallback_router.py --rebuild-queue
   python3 data/scripts/08_apify_fallback_router.py --youtube-recovery --limit 5
@@ -23,7 +23,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 from apify_common import (  # noqa: E402

@@ -6,7 +6,7 @@ import shutil
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 # Reuse row builders from consolidation companion

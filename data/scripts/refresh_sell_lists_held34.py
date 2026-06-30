@@ -6,7 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 INV = ROOT / "extracted/portfolio/holdings_inventory_held34.json"
 GRADES = ROOT / "extracted/portfolio/v2_regrade_held34.json"
 OUT_SELL = ROOT / "extracted/portfolio/sell_list_held34.json"

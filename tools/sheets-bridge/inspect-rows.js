@@ -1,7 +1,7 @@
 // Inspect per-column bold/fontSize across data rows 4..13 to find the canonical pattern,
 // plus full L-column sparkline formulas to confirm blue/grey colors by verdict.
 import { promises as fs } from "node:fs";
-const data = JSON.parse(await fs.readFile("/Users/pw/invest/dashboards/action-dashboard-style.json", "utf8"));
+const data = JSON.parse(await fs.readFile("/Users/Dhiraj/dev/invest/dashboards/action-dashboard-style.json", "utf8"));
 const COL = "ABCDEFGHIJKLMNOP".split("");
 const rowData = data.grid.rowData;
 function cell(r, c) { const row = rowData[r]; return row && row.values ? row.values[c] : null; }

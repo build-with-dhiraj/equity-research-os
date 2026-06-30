@@ -145,7 +145,7 @@ What pulls the verdict to WATCH rather than any form of buy is **price**: conser
 
 ## Linked data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/SUNDARMFIN.md` (antifragilethinking paid/gated; yfinance live fundamentals; brain consults on all 4 steps)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SUNDARMFIN.md` (antifragilethinking paid/gated; yfinance live fundamentals; brain consults on all 4 steps)
 - Live financials (yfinance, SUNDARMFIN.NS, 15-Jun-2026): price ₹4,467 (−20.8% off 52w high ₹5,642 / low ₹4,000); mcap ₹49,231 Cr; P/E 23.9× trl / 20.2× fwd; P/B 3.25×; BVPS ₹1,372.8; EPS ₹186.74; ROE 14.7%; ROA 2.56%; D/E 4.1×; beta 0.21; div yield ~1.0%
 - PAT trend (₹ Cr): FY23 1,328 → FY24 1,436 → FY25 1,879 → FY26 2,059 (~16% CAGR). Equity: FY23 9,920 → FY26 14,894 (~14.5% CAGR)
 - Not present in the `extracted/_final_v2.json` pipeline universe — this is a research-capture-driven onboarding, not a pipeline-ranked name

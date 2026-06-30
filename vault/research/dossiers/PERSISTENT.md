@@ -24,7 +24,7 @@ beats_index_hurdle: false
 expected_irr_pct: 6.0
 pitched_by: "antifragilethinking (Sajal Kapoor)"
 required_margin_of_safety_pct: 25.0
-source_capture: /Users/pw/invest/extracted/research/source_captures/PERSISTENT.md
+source_capture: /Users/Dhiraj/dev/invest/extracted/research/source_captures/PERSISTENT.md
 kill_criteria:
   - "AI-native delivery structurally breaks the headcount-linked services model — revenue/employee and gross margin de-rate for years (not a quarter), proving the moat was a labour-arbitrage artifact rather than durable domain IP."
   - "Growth decelerates below ~12-14% while the multiple stays >28x — i.e. paying a product multiple for a services grower that has stopped growing like one; the de-rating then compounds the earnings miss."
@@ -160,7 +160,7 @@ Persistent passes Filters 1, 3 and 4, is *partial* on Filter 2 (moat durability 
 
 ## Linked data & provenance
 
-- **Source capture (author voice + full comment thread):** `/Users/pw/invest/extracted/research/source_captures/PERSISTENT.md`
+- **Source capture (author voice + full comment thread):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/PERSISTENT.md`
 - **Live financials:** yfinance PERSISTENT.NS, 16-Jun-2026 — price ₹4,890.5, P/E 41.2×/28.0× fwd, P/B 9.8×, ROE 26.3%, rev +25.1% / earnings +32.1% yoy, mcap ₹76,405 Cr, net cash ~₹1,656 Cr, analyst mean target ₹5,597 (34 analysts)
 - **Computed history (from capture):** FY23→FY26 Revenue ₹8,351→₹14,748 Cr · PAT ₹921→₹1,865 Cr · FCF ₹522→₹1,559 Cr · ROCE 27.6%→29.4%
 - **Vault interrogation:** brain :8077, model `general`, `degraded:false`, k=8 across conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` verified as real atomic/synthesis slugs on disk

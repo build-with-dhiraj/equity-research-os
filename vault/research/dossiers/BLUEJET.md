@@ -70,7 +70,7 @@ This is **at the edge of, not squarely inside, my circle of competence**: the co
 
 ## Author's voice (what the writers actually argued)
 
-Grounded in `/Users/pw/invest/extracted/research/source_captures/BLUEJET.md`.
+Grounded in `/Users/Dhiraj/dev/invest/extracted/research/source_captures/BLUEJET.md`.
 
 - **manthanrastogi ("AlphaWealth Avenues") — "A Temporary Glitch or a Structural Reset?" (2026-01-02, FREE/full body, the richest source).** Lays out the full three-segment "Star / Banker / Call Option" frame, the n-2 "arms-dealer" CDMO logic, the Sucralose hypothesis, and FY25 financials (rev ₹1,030 Cr +44.7%, EBITDA ₹378 Cr 36.7% margin, PAT ₹305 Cr +86.4%). **But — and this is the load-bearing point — his own reply in the comment thread makes clear this was NOT a buy call.** His SoTP: Contrast ~₹3,150 Cr + Sweeteners ~₹900 Cr + CDMO ~₹2,400 Cr = **~₹6,450 Cr total**, *below* the ~₹9,500 Cr market cap at publishing, and he wrote he "honestly struggle[s] to understand buying enthusiasm at ~₹17,000 Cr market cap." His 3-year (FY28) vision (rev ₹2,000-2,500 Cr, ~20-25% CAGR, PAT ₹600-750 Cr) is the bull-case envelope. He flags four "horsemen": GE concentration (63.6% of FY23 rev), China dumping, CDMO lumpiness, promoter overhang.
 - **rtomar ("Small Cap Research Club") — "The ₹6,000 Cr Company Hiding Inside Your Medical Scan" (2026-06-03, FREE/full body).** The mispricing thesis: the −40% YoY quarter was revenue stuck on a Red Sea cargo ship awaiting delivery-based revenue recognition — "the sales didn't disappear, they were just late." Explicitly invokes **Munger** on moats. But the post is a funnel into his paid Telegram club; he is **explicitly not SEBI-registered** and disclaims investment advice, and he names contrast media the strong rung / saccharin the weak rung (China-dominated).
@@ -144,7 +144,7 @@ Blue Jet is a real moat (Filter 2 pass) run by disciplined, net-cash management 
 ---
 
 ## Linked data
-- Source capture (primary): `/Users/pw/invest/extracted/research/source_captures/BLUEJET.md` (manthanrastogi FREE body + comments; rtomar FREE body; antifragilethinking = no post)
+- Source capture (primary): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/BLUEJET.md` (manthanrastogi FREE body + comments; rtomar FREE body; antifragilethinking = no post)
 - Live financials: yfinance BLUEJET.NS, 13-Jun-2026 — ₹512.5, mcap ~₹8,890 Cr, trailing P/E ~35.8, fwd ~26.8, profit margin ~26%, rev −31% YoY (destocking quarter); ROCE FY23-26 31.7/25.8/35.0/24.0%; PAT ₹160/164/305/248 Cr; FCF FY25 −₹34 Cr; net-cash/debt-free (yfinance D/E 3.10 treated as a data artifact)
 - Brain principles (model "general", :8077): conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned slugs
 

@@ -39,7 +39,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-REPO_ROOT = Path(__file__).resolve().parent.parent.parent  # /Users/pw/invest
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent  # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 STATE_FILE = STATE_DIR / "price_alert_state.json"
 LOG_FILE = STATE_DIR / "price_alerts.log"

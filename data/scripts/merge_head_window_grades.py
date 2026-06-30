@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 GRADES = ROOT / "extracted/portfolio/head_window_grades"
 OUT = ROOT / "extracted/portfolio/v2_head_window_grades_full.json"
 

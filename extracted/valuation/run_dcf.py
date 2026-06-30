@@ -4,7 +4,7 @@ creating-financial-models skill (DCFModel). Money in INR crore, shares in crore
 => value_per_share in INR.
 """
 import sys, json, copy
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 RFR = 0.069
@@ -252,6 +252,6 @@ for cfg in companies:
         "caveats": cfg["caveats"],
     })
 
-with open("/Users/pw/invest/extracted/valuation/dcf_A.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/dcf_A.json", "w") as f:
     json.dump(out, f, indent=2, ensure_ascii=False)
-print("WROTE /Users/pw/invest/extracted/valuation/dcf_A.json")
+print("WROTE /Users/Dhiraj/dev/invest/extracted/valuation/dcf_A.json")

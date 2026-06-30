@@ -20,7 +20,7 @@ import path from "node:path";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CREDENTIALS_PATH = process.env.GDRIVE_CREDENTIALS_PATH || path.join(ROOT, "credentials.json");
-const STYLE_JSON = "/Users/pw/invest/dashboards/action-dashboard-style.json";
+const STYLE_JSON = "/Users/Dhiraj/dev/invest/dashboards/action-dashboard-style.json";
 
 const SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY";
 const SHEET_ID = 1722681272;

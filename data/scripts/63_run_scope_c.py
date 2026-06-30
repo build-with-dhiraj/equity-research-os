@@ -28,7 +28,7 @@ HALT signals (stop the whole runner, write FAILED marker, exit non-zero):
   * its logged result is ``error``.
 
 Launch (detached, survives the launching shell/turn):
-    cd /Users/pw/invest && set -a && source .env && set +a && \
+    cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a && \
       PYTHONPATH=. nohup .venv/bin/python data/scripts/63_run_scope_c.py \
       >> data/manifests/scope-c-run.log 2>&1 &
 
@@ -47,7 +47,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO_ROOT = Path("/Users/pw/invest")
+REPO_ROOT = Path("/Users/Dhiraj/dev/invest")
 PY = str(REPO_ROOT / ".venv/bin/python")
 HARNESS = str(REPO_ROOT / "data/scripts/62_ingest_youtube_channel.py")
 MANIFEST_PATH = REPO_ROOT / "data/manifests/youtube-scope-c.json"

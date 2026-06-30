@@ -62,7 +62,7 @@ The thing to understand: a Para-IV launch is a **one-shot jackpot**, not an annu
 
 ## Author's voice — what the writers actually argued
 
-Grounded in the capture file `/Users/pw/invest/extracted/research/source_captures/NATCOPHARM.md`. Two writers, opposite postures.
+Grounded in the capture file `/Users/Dhiraj/dev/invest/extracted/research/source_captures/NATCOPHARM.md`. Two writers, opposite postures.
 
 **manthanrastogi — "Natco Pharma: A Revlimid story?" (2024-09-12, FREE/full body, holding from Rs 800, averaging up).**
 This is the **bull case**, and it is explicitly a *cash-redeployment / optionality* thesis, not a durable-moat thesis. His own framing:
@@ -167,7 +167,7 @@ This is a textbook Munger "too-hard / no-durable-moat" pharma name dressed as a 
 
 ## Linked pipeline data
 
-- Gather dossier / source captures: `/Users/pw/invest/extracted/research/source_captures/NATCOPHARM.md` (both writers + the one substantive comment, both bodies stored)
+- Gather dossier / source captures: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/NATCOPHARM.md` (both writers + the one substantive comment, both bodies stored)
 - Live financials (yfinance NATCOPHARM.NS, 13-Jun-2026): price Rs 863.9; mcap ~Rs 15,473 cr; trailing P/E 10.9; fwd P/E 18.9; trailing EPS Rs 79.2; ROE 16.9%; ROA 7.8%; net margin 34.8%; cash Rs 2,129 cr vs debt Rs 714 cr (net cash ~Rs 1,415 cr); revenue (4 FY, Rs cr) 4,078/4,430/3,979/2,697; net income 1,419/1,885/1,388/715; FCF 1,377/1,185/853/644
 - Brain (model "general"): conviction/MoS/opp-cost/inversion principles cited above — all real returned slugs
 

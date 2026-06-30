@@ -136,7 +136,7 @@ Jagsonpal is a genuinely *good* small business: clean balance sheet, ~₹98 cr n
 
 ## Linked pipeline data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/JAGSNPHARM.md` (antifragilethinking / Sajal Kapoor; both posts `only_paid`, 0 comments)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/JAGSNPHARM.md` (antifragilethinking / Sajal Kapoor; both posts `only_paid`, 0 comments)
 - Live financials: yfinance JAGSNPHARM.NS / .BO, 2026-06-13 (price ₹211.4, mcap ~₹1,392 cr, P/E ~33.4, P/B ~5.4, net cash ~₹98 cr, ROE ~16.7%, ROCE 21/16/28/20%, PAT 26.7/22.5/55.4/43.1 cr, FCF 46.3/34.9/54.8/46.7 cr)
 - Brain (vault CIO, model=general): margin-of-safety + inversion steps; cited slugs are real returned atomics
 

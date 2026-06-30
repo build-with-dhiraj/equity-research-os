@@ -130,7 +130,7 @@ Senores clears Filter 1 (understandable) and is partial on Moat (Filter 2) and M
 
 ## Linked data & provenance
 
-- Source capture (writer thesis + comment-signal status + numbers + cited principles): `/Users/pw/invest/extracted/research/source_captures/SENORES.md`
+- Source capture (writer thesis + comment-signal status + numbers + cited principles): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SENORES.md`
 - Primary thesis source: antifragilethinking, "Senores Pharma: Q&A from Antifragile Thinking" (2025-02-07, paid/teaser-only, ❤74, post 156686938) — https://antifragilethinking.substack.com/p/senores-pharma-q-and-a-from-antifragile
 - Live financials: yfinance SENORES.NS (price ₹1,283.2, mcap ~₹5,910 cr, 52wH ₹1,311, trailing P/E 48.5×, forward 29.5×, ROE 13.8%, D/E 35.5; revenue 35→211→398→633 cr, PAT 8→31→59→115 cr FY23→FY26; FCF −48 / −78 / −203 / −203 cr); cross-checked SENORES.BO ₹1,282.
 - Vault citations (brain CIO :8077, model `general`) — every slug below verified as a real returned atomic this session across the conviction / margin-of-safety / opportunity-cost / inversion steps.

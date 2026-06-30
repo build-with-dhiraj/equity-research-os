@@ -40,7 +40,7 @@ replaces: apify_mcp_fallback_layer_b72e4ceb.plan.md
 
 ## Two expanded goals
 
-1. **Increase the ingestion corpus** — close the ~200–250 raw-source gap and ingest net-new YouTube from [`Buffett Munger YouTube Learning Resources.md`](/Users/pw/invest/Buffett Munger YouTube Learning Resources.md).
+1. **Increase the ingestion corpus** — close the ~200–250 raw-source gap and ingest net-new YouTube from [`Buffett Munger YouTube Learning Resources.md`](/Users/Dhiraj/dev/invest/Buffett Munger YouTube Learning Resources.md).
 2. **Leverage Apify so ingestion succeeds for all source types** — every scrape path (YouTube, web HTML, PDF, CNBC, archive sites, long-form meetings) has a primary method plus a documented Apify actor fallback chain; MCP for discovery/recovery, Python REST API for batch.
 
 Validated bulk actor: **`supreme_coder/youtube-transcript-scraper`**. Apify MCP OAuth configured (`user-apify`). **Budget:** quality-first for failed YouTube (full chain including `grizzlygriff/video-llm-analyzer`).
@@ -116,7 +116,7 @@ flowchart TB
 
 ## Supplemental YouTube from Learning Resources
 
-Source: [`Buffett Munger YouTube Learning Resources.md`](/Users/pw/invest/Buffett Munger YouTube Learning Resources.md)
+Source: [`Buffett Munger YouTube Learning Resources.md`](/Users/Dhiraj/dev/invest/Buffett Munger YouTube Learning Resources.md)
 
 ### New playlists to enumerate (not in `01_enumerate_playlists.py`)
 

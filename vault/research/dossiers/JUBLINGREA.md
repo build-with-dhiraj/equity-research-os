@@ -57,7 +57,7 @@ Ingrevia makes chemical intermediates and ingredients across three broad streams
 
 ## The 6-filter walk-through
 
-Run through the [[buffett-munger-checklist]] in priority order. Grounded in the source capture (`/Users/pw/invest/extracted/research/source_captures/JUBLINGREA.md`) and the brain consult (:8077, model "general").
+Run through the [[buffett-munger-checklist]] in priority order. Grounded in the source capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/JUBLINGREA.md`) and the brain consult (:8077, model "general").
 
 ### Filter 1 — Circle of Competence — ◐ PARTIAL
 The business model is comprehensible — intermediates, nutrition ingredients, custom synthesis — and the 10-year question is answerable in principle ("will the world still need pyridine-chain and specialty intermediates, and can Ingrevia earn an adequate return making them?"). What pushes this to *partial* rather than pass is that the entire **investment** case rests on a structural mix-shift (mature core → CDMO/specialty) whose outcome is not knowable from the outside and is, by the writer's own framing, an HBR-style organisational bet. Munger's discipline is to stay where you can actually answer the durability question and not let an attractive narrative substitute for it — [[circle-of-competence-and-margin-of-safety]] (this slug appears across the sibling chemicals dossiers as the circle anchor; for *this* grade I lean on the brain-returned [[actively-seek-disconfirming-evidence]] and [[accept-uncertainty-and-avoid-overconfidence]] to mark the honest boundary). The commodity-cyclical core is inside the circle; the "will the ambidextrous pivot work" question is on the edge of it.
@@ -130,7 +130,7 @@ JUBLINGREA fails the two filters that matter most for a buy-for-life holding —
 
 ## Linked pipeline data
 
-- Source capture (writer thesis + comment-signal + numbers + brain consult): `/Users/pw/invest/extracted/research/source_captures/JUBLINGREA.md`
+- Source capture (writer thesis + comment-signal + numbers + brain consult): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/JUBLINGREA.md`
 - Live financials (yfinance JUBLINGREA.NS, 15-Jun-2026): price Rs 638.2, 52-wk Rs 537.3–851.8 (−25% off high), mcap ~Rs 10,065cr, P/E trailing 36.4x / forward 21.2x, net debt ~Rs 602cr (D/E 25%), Rev FY26 Rs 4,345cr (+12%), PAT FY26 Rs 278cr (+16%), OPM ~9.7%, ROE ~9.2%
 - ROIC/ROCE history (from capture): ROCE/ROIC(post-tax) FY23 14.8%/10.5% · FY24 9.3%/6.3% · FY25 11.0%/7.9% · FY26 10.8%/8.1%
 - FCF history (from capture): FY23 −19, FY24 −138, FY25 +142, FY26 +225cr (cum +Rs 210cr); 4yr cum PAT Rs 1,019cr → FCF/PAT 0.21

@@ -50,7 +50,7 @@ assumed within the requested ~1.0-1.2 band (each flagged in notes).
 Illustrative only.
 """
 import sys, json
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 RFR = 0.069
@@ -481,7 +481,7 @@ for spec in FIN:
         "sources": spec["sources"],
     })
 
-with open("/Users/pw/invest/extracted/valuation/v2/g3.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/g3.json", "w") as f:
     json.dump({"v2": v2}, f, indent=2, ensure_ascii=False)
 
 # Console table
@@ -495,4 +495,4 @@ for r in v2:
           f"{r['implied_growth_pct']:>8.1f}{r['demonstrated_growth_pct']:>10.1f}{r['verdict']:>13}"
           f"{r['valuation_score_1to5']:>7.2f}{fv:>9}{up:>8}{r['confidence'][:6]:>8}")
 print("=" * 130)
-print("WROTE /Users/pw/invest/extracted/valuation/v2/g3.json")
+print("WROTE /Users/Dhiraj/dev/invest/extracted/valuation/v2/g3.json")

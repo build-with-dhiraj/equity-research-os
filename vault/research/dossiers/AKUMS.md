@@ -166,7 +166,7 @@ Conviction is **2/5**, capped by three hard gates firing at once: **(i) ROIC < ~
 
 ## Linked data
 
-- Source capture (binding ground truth, incl. capture limitation): `/Users/pw/invest/extracted/research/source_captures/AKUMS.md`
+- Source capture (binding ground truth, incl. capture limitation): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AKUMS.md`
 - Writer post (paywalled, no teaser, 0 comments): https://antifragilethinking.substack.com/p/2-pharma-companies (Sajal Kapoor, 2025-10-14, 225 reactions)
 - Live financials/price: yfinance AKUMS.NS / .BO (₹619.95 / ₹620.35, 15-Jun-2026); Screener https://www.screener.in/company/AKUMS/consolidated/
 - Q4 FY26 + FY26 results: Free Press Journal, ANI, Whalesbook (rev ₹1,158 cr +9.7%, reported PAT −46% on tax base, adj PAT ₹83 cr +135%, adj EBITDA margin 13.1%; FY26 rev ₹4,359 cr, reported PAT ₹256 cr −25%, adj PAT +27%)

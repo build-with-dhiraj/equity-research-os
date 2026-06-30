@@ -12,8 +12,8 @@ Azure cost is bounded: one scope-classification call per question per set
 Azure-free. scoped+rerank adds one rerank call per question when enabled.
 
 Usage:
-    set -a && source /Users/pw/invest/.env && set +a
-    /Users/pw/invest/.venv/bin/python data/scripts/eval_scoped_run.py [--rerank]
+    set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+    /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/eval_scoped_run.py [--rerank]
 """
 from __future__ import annotations
 

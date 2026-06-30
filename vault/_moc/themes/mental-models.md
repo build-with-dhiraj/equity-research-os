@@ -9,7 +9,7 @@ created: 2026-06-09
 # Mental Models
 
 > [!info] This is a theme Map of Content
-> Theme: `mental-models` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F7 Convergence
+> Theme: `mental-models` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F7 Convergence
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

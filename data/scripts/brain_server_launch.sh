@@ -8,7 +8,7 @@
 # exec in the foreground so launchd can supervise/restart it.
 set -euo pipefail
 
-REPO_ROOT="/Users/pw/invest"
+REPO_ROOT="/Users/Dhiraj/dev/invest"
 PYTHON="${REPO_ROOT}/.venv/bin/python"
 SERVER="${REPO_ROOT}/data/scripts/33_brain_server.py"
 PORT="${BRAIN_SERVER_PORT:-8077}"

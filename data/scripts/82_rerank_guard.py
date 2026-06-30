@@ -66,7 +66,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
 OUT_DIR = REPO_ROOT / "extracted" / "portfolio"
 BACKUP_ROOT = REPO_ROOT / "data" / "state" / "rerank_backups"

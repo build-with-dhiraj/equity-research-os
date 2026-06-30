@@ -1,6 +1,6 @@
 # Substack Stock Picks — Project Context & Resume Guide
 
-> **Purpose:** Handoff document for Cursor Cloud / Desktop / Claude Code sessions working on the same `/Users/pw/invest` workspace. Read this **before** editing `Substack_Stock_Picks.xlsx` or running the ranking pipeline.
+> **Purpose:** Handoff document for Cursor Cloud / Desktop / Claude Code sessions working on the same `/Users/Dhiraj/dev/invest` workspace. Read this **before** editing `Substack_Stock_Picks.xlsx` or running the ranking pipeline.
 >
 > **Last updated:** 2026-06-11 (assembled from workspace files, agent transcripts, and restored `extracted/` JSON)
 
@@ -25,10 +25,10 @@ The workbook is a **rendering**. The JSON under `extracted/` is the **source of 
 
 | Artifact | Path | Status (Jun 11) |
 |----------|------|-----------------|
-| Excel workbook | `/Users/pw/invest/Substack_Stock_Picks.xlsx` | **Present** — last modified **Jun 8 07:24** |
+| Excel workbook | `/Users/Dhiraj/dev/invest/Substack_Stock_Picks.xlsx` | **Present** — last modified **Jun 8 07:24** |
 | Pipeline skill | `~/.claude/skills/stock-pick-ranker/SKILL.md` | Canonical workflow + hard rules |
 | DCF engine | `~/.claude/skills/creating-financial-models/dcf_model.py` | Bug-fixed model (dep ≠ capex; terminal WC fix) |
-| JSON truth | `/Users/pw/invest/extracted/` | **Restored Jun 11** from `~/.Trash/invest/extracted/` (was missing) |
+| JSON truth | `/Users/Dhiraj/dev/invest/extracted/` | **Restored Jun 11** from `~/.Trash/invest/extracted/` (was missing) |
 
 ### Workbook — 9 sheets (45 stocks in v2 ranking)
 
@@ -233,7 +233,7 @@ The workbook build **completed Jun 8**. Subsequent Cursor agent work **used** th
 
 ### STLTECH case study (Jun 9)
 
-Deep research on Sterlite Technologies using same DCF engine + rubric. Output: `/Users/pw/Documents/STLTECH_Research_20260609/REPORT.md`. Verdict: partial trim (60–65% sell), not full exit. **STLTECH is not in the Substack top-25** — it was an existing holding.
+Deep research on Sterlite Technologies using same DCF engine + rubric. Output: `/Users/Dhiraj/Documents/STLTECH_Research_20260609/REPORT.md`. Verdict: partial trim (60–65% sell), not full exit. **STLTECH is not in the Substack top-25** — it was an existing holding.
 
 ### MF pipeline (Jun 9–10)
 
@@ -246,7 +246,7 @@ Separate from the Excel workbook: `extracted/mf/` — overlap matrix, cost audit
 | Issue | Detail |
 |-------|--------|
 | **JSON was in Trash** | On Jun 11, pipeline JSON lived only in `~/.Trash/invest/extracted/` — restored to workspace. If files vanish again, check Trash first. |
-| **Documents/invest duplicate** | Some Jun 9 files were written to `/Users/pw/Documents/invest/` when workspace path was ambiguous. Canonical workspace is `/Users/pw/invest/`. |
+| **Documents/invest duplicate** | Some Jun 9 files were written to `/Users/Dhiraj/Documents/invest/` when workspace path was ambiguous. Canonical workspace is `/Users/Dhiraj/dev/invest/`. |
 | **Heroic verdict overload** | 32/45 names Heroic — reverse-DCF reflects market-implied growth in a hot market; don't misread as "bad business" |
 | **MSTC #2 but Heroic** | High principles + extreme valuation = classic pipeline tension |
 | **Final Ranking sheet** | v1 superseded; use **Final Ranking v2** only |
@@ -288,7 +288,7 @@ Separate from the Excel workbook: `extracted/mf/` — overlap matrix, cost audit
 ## Quick commands
 
 ```bash
-cd /Users/pw/invest
+cd /Users/Dhiraj/dev/invest
 
 # Inspect workbook
 /usr/bin/python3 -c "
@@ -313,4 +313,4 @@ for r in sorted(json.load(open('extracted/_final_v2.json'))['final_v2'], key=lam
 
 **Paste this at session start:**
 
-> Read `/Users/pw/invest/SUBSTACK_STOCK_PICKS_CONTEXT.md` and `~/.claude/skills/stock-pick-ranker/SKILL.md`. The Excel workbook is a rendering of `extracted/_final_v2.json`. JSON source of truth was restored Jun 11. Do not edit the xlsx without re-running the full re-rank pipeline. Portfolio rebalance decisions are in `PORTFOLIO_REBALANCE_20260609.md` §9.
+> Read `/Users/Dhiraj/dev/invest/SUBSTACK_STOCK_PICKS_CONTEXT.md` and `~/.claude/skills/stock-pick-ranker/SKILL.md`. The Excel workbook is a rendering of `extracted/_final_v2.json`. JSON source of truth was restored Jun 11. Do not edit the xlsx without re-running the full re-rank pipeline. Portfolio rebalance decisions are in `PORTFOLIO_REBALANCE_20260609.md` §9.

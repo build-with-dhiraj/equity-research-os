@@ -163,7 +163,7 @@ The binding IRR gate **fails decisively**: conservative 5-year expected IRR is r
 
 ## Linked data
 
-- Source capture (binding provenance, incl. the verified ZERO-pitch negative): `/Users/pw/invest/extracted/research/source_captures/PAYTM.md`
+- Source capture (binding provenance, incl. the verified ZERO-pitch negative): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/PAYTM.md`
 - Live financials: yfinance PAYTM.NS, 15-Jun-2026 — price ₹1,121.40, mcap ~₹71,800cr, P/E 130.5×/35.8× fwd, P/S 8.5×, P/B 4.5×, ROE 3.6%, ROA −0.18%, net cash ~₹14,400cr; PAT FY23 −1,776 → FY24 −1,417 → FY25 −659 → FY26 +553 (₹cr); FCF −290 → −171 → −443 → −1,222 (₹cr); revenue ₹9,870cr (FY24 peak) → ₹8,437cr (FY26)
 - Vault interrogation (this grade, model "general", k=8, all slugs are real returned atomics): brain daemon `http://127.0.0.1:8077/consult` across steps conviction / margin-of-safety / opportunity-cost / inversion
 - IV model: conservative normalized-earnings + net-cash, discounted at 12% Ke (low/base/high = Rs 418/668/1,029); buy-below Rs 401 (base × 0.60); sell-target Rs 1,029 (IV-high)

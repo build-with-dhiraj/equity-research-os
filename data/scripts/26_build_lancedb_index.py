@@ -37,8 +37,8 @@ rebuild the whole table (LanceDB write is cheap at this scale) from cached + fre
 
 Usage:
   source .env not required (no LLM here). Run with the project venv:
-  /Users/pw/invest/.venv/bin/python data/scripts/26_build_lancedb_index.py \
-      --vault /Users/pw/invest/vault --db /Users/pw/invest/vault/.lancedb
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/26_build_lancedb_index.py \
+      --vault /Users/Dhiraj/dev/invest/vault --db /Users/Dhiraj/dev/invest/vault/.lancedb
 """
 from __future__ import annotations
 

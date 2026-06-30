@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 DEC = ROOT / "extracted/portfolio/sell_sweep_decisions.json"
 BRAIN = ROOT / "extracted/portfolio/sell_sweep_brain_notes.json"
 DEMO = ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
@@ -14,7 +14,7 @@ DEMO_SUM = ROOT / "extracted/portfolio/democratic_sell_summary.json"
 # Cursor was uninstalled and that path no longer exists. This script now writes the
 # regenerated canvas data to an in-repo location so it still produces an artifact;
 # the live .tsx canvas viewer feature is no longer wired up.
-CANVAS = Path("/Users/pw/invest/extracted/portfolio/sell-sweep.canvas.tsx")
+CANVAS = Path("/Users/Dhiraj/dev/invest/extracted/portfolio/sell-sweep.canvas.tsx")
 
 
 def pnl(d: dict) -> float | None:

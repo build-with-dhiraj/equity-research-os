@@ -66,7 +66,7 @@ The investable question is whether the FY23-FY25 capex super-cycle (cMET + Speci
 ## Author's voice — what antifragilethinking actually argued
 
 > [!quote] Provenance caveat (read first)
-> Every one of the writer's four Navin posts is **hard-paywalled (`only_paid`)** with **no preview body** and **zero comments** on any thread. The only thesis-bearing text accessible via the Substack API or rendered HTML is one public **Substack Note** embedded in the "Navin vs Vinati" post, plus the post titles/subtitles. The thesis below is reconstructed from those signals — that is the honest extent of the primary source. Capture file: `/Users/pw/invest/extracted/research/source_captures/NAVINFLUOR.md`.
+> Every one of the writer's four Navin posts is **hard-paywalled (`only_paid`)** with **no preview body** and **zero comments** on any thread. The only thesis-bearing text accessible via the Substack API or rendered HTML is one public **Substack Note** embedded in the "Navin vs Vinati" post, plus the post titles/subtitles. The thesis below is reconstructed from those signals — that is the honest extent of the primary source. Capture file: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/NAVINFLUOR.md`.
 
 The writer (antifragilethinking) makes an explicit **pay-up-for-quality** case, not a deep-value one. Four argued points:
 
@@ -165,7 +165,7 @@ Navin Fluorine is a *good* business having a genuinely good year — the FY26 in
 
 ## Linked pipeline data
 
-- Source capture (provenance): `/Users/pw/invest/extracted/research/source_captures/NAVINFLUOR.md` — antifragilethinking, 4 paywalled posts, 1 readable Note, 0 comments.
+- Source capture (provenance): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/NAVINFLUOR.md` — antifragilethinking, 4 paywalled posts, 1 readable Note, 0 comments.
 - Live financials (yfinance, 13-Jun-2026): price Rs 7,303 (52-wk Rs 4,465-7,525), mcap ~Rs 37,454cr, P/E 56.1x trailing / 38.8x fwd, P/B 9.4x, P/S ~11.3x, ROE 20.1%, ROCE FY26 22.7%, op margin ~30%, D/E 32%.
 - Multi-year (Rs cr): Revenue 3,314/2,349/2,048/2,065 (FY26-23); PAT 664/289/270/375; FCF +404/+4/+18/−821 (cumulative ~−395); ROCE 22.7/16.3/13.8/21.2%.
 - Brain CIO (model general, all four steps): principles cited above are real returned slugs from `http://127.0.0.1:8077/consult`.

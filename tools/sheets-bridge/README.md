@@ -21,7 +21,7 @@ was originally published to). The copy here is canonical for the invest workflow
 a fresh machine:
 
 ```bash
-cd /Users/pw/invest/tools/sheets-bridge
+cd /Users/Dhiraj/dev/invest/tools/sheets-bridge
 npm install
 ```
 
@@ -34,7 +34,7 @@ The two secret files are **not** committed. To restore live connectivity, follow
 # 1. Put your Google Cloud Desktop-app OAuth client here:
 #    tools/sheets-bridge/gcp-oauth.keys.json   (see gcp-oauth.keys.json.EXAMPLE)
 # 2. Mint the token (opens browser consent, writes credentials.json):
-cd /Users/pw/invest/tools/sheets-bridge && node auth.js
+cd /Users/Dhiraj/dev/invest/tools/sheets-bridge && node auth.js
 ```
 
 ## OAuth scopes
@@ -51,10 +51,10 @@ Full Drive + Sheets read/write for the signed-in (sheet-owning) account.
 The `google-drive` MCP server is registered in `~/.claude.json` and launched as:
 
 ```bash
-npm --prefix /Users/pw/invest/tools/sheets-bridge start   # -> node server.js
+npm --prefix /Users/Dhiraj/dev/invest/tools/sheets-bridge start   # -> node server.js
 ```
 
-with `GDRIVE_CREDENTIALS_PATH=/Users/pw/invest/tools/sheets-bridge/credentials.json`.
+with `GDRIVE_CREDENTIALS_PATH=/Users/Dhiraj/dev/invest/tools/sheets-bridge/credentials.json`.
 Restart Claude Code after restoring credentials.
 
 ## Self-tests (no live sheet / no creds required)

@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 FAILURES = ROOT / "data/manifests/ingestion-failures.json"
 RAW = ROOT / "vault/mentors/warren-buffett/raw"
 

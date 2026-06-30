@@ -93,4 +93,4 @@ beware-pavlovian-association-bias; moats-are-constantly-under-threat; beware-inf
 
 ---
 
-*Capture path: /Users/pw/invest/extracted/research/source_captures/SHIVALIK.md*
+*Capture path: /Users/Dhiraj/dev/invest/extracted/research/source_captures/SHIVALIK.md*

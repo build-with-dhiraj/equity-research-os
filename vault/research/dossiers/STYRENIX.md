@@ -155,7 +155,7 @@ This is not a forever-hold candidate and it is not a buy today. It is a quality-
 
 ## Linked source & data
 
-- **Capture (binding source):** `/Users/pw/invest/extracted/research/source_captures/STYRENIX.md` — both pitch articles FREE/full-body + full comment threads; writer firstprinciplesinvesting (Rahul Rao, CFA), holds the stock.
+- **Capture (binding source):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/STYRENIX.md` — both pitch articles FREE/full-body + full comment threads; writer firstprinciplesinvesting (Rahul Rao, CFA), holds the stock.
 - **Live price:** ₹2,133 (NSE STYRENIX.NS) / ₹2,130 (BSE), yfinance 13-Jun-2026.
 - **Live fundamentals (capture):** P/E ~20.5, mcap ₹3,753cr, P/B ~3.0, div ~2.5%; PAT FY23-26 = 183/173/234/183cr; ROE 14.4% TTM; ROCE ~12.8%; FCF +252/+178/−435/+26cr; debt-free.
 - **Brain principles (model: general, not degraded; all 4 steps returned cited slugs):** conviction (`seek-enduring-moats`, `prioritize-quality-and-moats`, `seek-businesses-with-high-returns-on-capital-and-low-capital-requirements`, `judge-management-by-capital-allocation-and-owner-treatment`, `owner-earnings-focus`); margin-of-safety (`demand-a-margin-of-safety`, `seek-margin-of-safety-in-price-vs-cashflow`, `circle-of-competence-and-margin-of-safety`, `wonderful-businesses-at-fair-prices`, `measure-investments-against-alternatives`); opportunity-cost (`opportunity-cost-as-cost-of-capital`, `wait-for-opportunity`); inversion (`moats-are-constantly-under-threat`, `moats-are-hard-to-maintain`, `actively-seek-disconfirming-evidence`, `accept-uncertainty-and-avoid-overconfidence`). All slugs verified present in `vault/mentors/`.

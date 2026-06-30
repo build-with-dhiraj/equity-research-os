@@ -4,7 +4,7 @@
 24_graph_metrics.py — Read-only Obsidian graph-health auditor.
 
 Implements the 8-dimension graph-health rubric:
-  /Users/pw/.claude/skills/obsidian-vault-architect/references/graph-health-rubric.md
+  /Users/Dhiraj/.claude/skills/obsidian-vault-architect/references/graph-health-rubric.md
 
 Nodes  = every *.md file under the vault (node id = filename stem, no .md).
 Edges  = every [[target]] occurrence in BOTH frontmatter values AND body text.
@@ -16,7 +16,7 @@ Degree / community metrics treat edges as UNDIRECTED.
 Link density uses DIRECTED edge count (total directed edges / total notes).
 
 Run with the venv Python (3.11) for Louvain modularity:
-    /Users/pw/invest/.venv/bin/python 24_graph_metrics.py --out <path>
+    /Users/Dhiraj/dev/invest/.venv/bin/python 24_graph_metrics.py --out <path>
 If networkx / python-louvain are unavailable, a clearly-labeled
 connected-components modularity PROXY is computed instead.
 
@@ -29,7 +29,7 @@ import re
 import sys
 from collections import defaultdict
 
-VAULT_ROOT = "/Users/pw/invest/vault"
+VAULT_ROOT = "/Users/Dhiraj/dev/invest/vault"
 
 # [[target]] / [[target|alias]] / [[target#heading]] / [[target#^block]]
 WIKILINK_RE = re.compile(r"\[\[([^\]]+?)\]\]")

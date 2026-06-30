@@ -40,7 +40,7 @@ Full chains: see registry JSON.
 ## Python commands
 
 ```bash
-set -a && source /Users/pw/invest/.env && set +a
+set -a && source /Users/Dhiraj/dev/invest/.env && set +a
 
 # Rebuild failure queue from manifests
 python3 data/scripts/seed_ingestion_failures.py

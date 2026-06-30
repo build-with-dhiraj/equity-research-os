@@ -151,4 +151,4 @@ The appointment of Mr. Yugal Sikri at RPG Lifesciences felt like a random event 
 ---
 
 ## Capture path
-`/Users/pw/invest/extracted/research/source_captures/RPGLIFE.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/RPGLIFE.md`

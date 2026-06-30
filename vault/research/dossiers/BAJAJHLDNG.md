@@ -253,8 +253,8 @@ For a forever-hold mandate seeking ONE lifetime hold (FOREVER candidate), BHIL f
 ## Linked pipeline data
 
 - Web sources: Yahoo Finance (symbol BAJAJHLDNG.NS confirmed); Screener.in/BAJAJHLDNG; Scanx / Investywise (FY26 all-time-high profit announcement); Upstox (Q4 FY26 results — consolidated PAT Rs 2,575 cr +49% YoY); MultiBAGG / Whalesbook (Rs 130 dividend FY26); NSEIndia.com
-- Brain consults: `/tmp/BAJAJHLDNG_conv.json` (conviction, binding, k=8); `/tmp/BAJAJHLDNG_mos.json` (margin-of-safety, binding, k=8); `/tmp/BAJAJHLDNG_iv.json` (intrinsic-value, binding, k=8); `/Users/pw/invest/extracted/grilling/BAJAJHLDNG_forensic_binding.json` (forensic binding)
-- Forensic grilling: `/Users/pw/invest/extracted/grilling/BAJAJHLDNG_forensic.json` (canon, 0 principles returned — thin), `BAJAJHLDNG_forensic_binding.json` (8 principles returned)
+- Brain consults: `/tmp/BAJAJHLDNG_conv.json` (conviction, binding, k=8); `/tmp/BAJAJHLDNG_mos.json` (margin-of-safety, binding, k=8); `/tmp/BAJAJHLDNG_iv.json` (intrinsic-value, binding, k=8); `/Users/Dhiraj/dev/invest/extracted/grilling/BAJAJHLDNG_forensic_binding.json` (forensic binding)
+- Forensic grilling: `/Users/Dhiraj/dev/invest/extracted/grilling/BAJAJHLDNG_forensic.json` (canon, 0 principles returned — thin), `BAJAJHLDNG_forensic_binding.json` (8 principles returned)
 - No pipeline valuation file exists (BHIL not previously in the funnel)
 
 ## Web sources used (fresh, Jun 2026)

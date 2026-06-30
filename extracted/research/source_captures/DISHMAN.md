@@ -132,4 +132,4 @@ Honest read of available signal:
 - Brain inversion flags this squarely: [[moats-are-constantly-under-threat]] (DCAL demonstrably lost relative position) and [[beware-influence-from-mere-association]] (don't buy DCAL just because the CDMO theme is hot).
 - Bias toward **WATCH/AVOID** pending the paid verdict and a real ROIC-recovery + IV/IRR check in the onboarding pipeline. Earnings recovery (FY26 PAT turn positive, FCF positive) is the one constructive thread; durable high-return economics are not yet evident.
 
-**Capture path:** `/Users/pw/invest/extracted/research/source_captures/DISHMAN.md`
+**Capture path:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/DISHMAN.md`

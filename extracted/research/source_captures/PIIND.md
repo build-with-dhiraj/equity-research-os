@@ -129,4 +129,4 @@ At ₹2,834 (−34.5% off high, near 52w low) on a 32.6x trailing / 26.3x forwar
 ---
 
 ## Capture path
-`/Users/pw/invest/extracted/research/source_captures/PIIND.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/PIIND.md`

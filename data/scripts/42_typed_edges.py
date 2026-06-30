@@ -20,7 +20,7 @@ Execution discipline:
     logged in the ledger and skipped on later runs unless --retry-failures.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   .venv/bin/python data/scripts/42_typed_edges.py --limit 100
   .venv/bin/python data/scripts/42_typed_edges.py --retry-failures
   .venv/bin/python data/scripts/42_typed_edges.py --report
@@ -36,7 +36,7 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 from azure_llm import chat  # noqa: E402
 

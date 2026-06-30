@@ -9,7 +9,7 @@ created: 2026-06-09
 # Inversion
 
 > [!info] This is a theme Map of Content
-> Theme: `inversion` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F2 Margin of Safety
+> Theme: `inversion` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F2 Margin of Safety
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

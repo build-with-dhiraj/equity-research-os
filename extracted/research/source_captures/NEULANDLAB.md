@@ -122,4 +122,4 @@ gated to logged-in subscribers and are NOT retrievable via the public API.
 
 ---
 
-*Capture file: /Users/pw/invest/extracted/research/source_captures/NEULANDLAB.md*
+*Capture file: /Users/Dhiraj/dev/invest/extracted/research/source_captures/NEULANDLAB.md*

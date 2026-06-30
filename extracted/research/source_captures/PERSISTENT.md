@@ -151,4 +151,4 @@ Inferred thesis posture (from framing + Sajal's known lens, flagged as inference
 ---
 
 ## CAPTURE PATH
-`/Users/pw/invest/extracted/research/source_captures/PERSISTENT.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/PERSISTENT.md`

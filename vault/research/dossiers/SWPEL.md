@@ -137,7 +137,7 @@ SWPEL fails the two filters that matter most. **Filter 2 (moat):** a tender-reco
 
 ## Linked pipeline data
 
-- Source capture (binding): `/Users/pw/invest/extracted/research/source_captures/SWPEL.md` — Zen Nivesh/Harshal Mehta full thesis + 5-comment thread; antifragilethinking 404 provenance correction; yfinance + screener fundamentals; brain (CIO) slugs.
+- Source capture (binding): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SWPEL.md` — Zen Nivesh/Harshal Mehta full thesis + 5-comment thread; antifragilethinking 404 provenance correction; yfinance + screener fundamentals; brain (CIO) slugs.
 - Live price (verified this grade): yfinance SOUTHWEST.NS **₹251.25** / SOUTHWEST.BO ₹251.15 (2026-06-16); 52-wk ~₹121–288; mcap ~₹749 Cr.
 - Financials (FY end Mar, ₹Cr): Revenue 124→133→180→**243**; PAT 9→8→16→**33**; FCF −10.9 / −19.1 / +21.0 / **−35.5** (negative 3 of 4). ROCE 12.9→12.0→15.7→**22.9%**; ROE 7.9→6.8→9.6→**16.2%** (3-yr avg ROE ~12.4%). P/E ~23×, P/B ~3.7–4.1×, D/E 0.39, promoter 68.85%.
 - Q4 FY26: sales ₹78 Cr (+5.2% YoY), PAT ₹13 Cr (+30.6% YoY).

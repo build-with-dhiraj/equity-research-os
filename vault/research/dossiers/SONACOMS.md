@@ -142,7 +142,7 @@ SONACOMS is a genuinely well-run EV-driveline supplier with a real, management-q
 
 ## Linked pipeline data
 
-- Source capture (writer thesis + comment-thread state): `/Users/pw/invest/extracted/research/source_captures/SONACOMS.md` (antifragilethinking, "The Sona Comstar Flywheel," 2026-01-26, paid; teaser-only; **0 comments**)
+- Source capture (writer thesis + comment-thread state): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SONACOMS.md` (antifragilethinking, "The Sona Comstar Flywheel," 2026-01-26, paid; teaser-only; **0 comments**)
 - Live financials (yfinance SONACOMS.NS, 16-Jun-2026): price Rs 596.35, 52w Rs 402.3–621.8, trailing P/E 57.8, forward P/E 38.3, mcap Rs 37,095cr, ROE 10.7%, ROA 7.1%, net margin 14.4%
 - Fundamentals (gather dossier): PAT FY23 395 → FY24 517 → FY25 601 → FY26 640cr; Revenue FY23 2,568 → FY26 4,449cr; FCF FY23 198 → FY24 373 → FY25 358 → FY26 167cr; ROCE proxy ~13.9%; debt ~Rs 442cr
 

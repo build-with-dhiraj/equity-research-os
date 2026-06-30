@@ -46,7 +46,7 @@ import sys
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent          # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent          # /Users/Dhiraj/dev/invest
 VAULT = REPO_ROOT / "vault"
 LANCEDB_PATH = VAULT / ".lancedb"
 TABLE_NAME = "items"

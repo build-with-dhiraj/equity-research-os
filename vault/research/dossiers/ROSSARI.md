@@ -159,7 +159,7 @@ The pitch is, on inspection, a *framework teaching note* that names Rossari as a
 
 ## Linked data
 
-- Source capture (binding provenance): `/Users/pw/invest/extracted/research/source_captures/ROSSARI.md` — antifragilethinking, paid teaching note, preview-only, 0 comments
+- Source capture (binding provenance): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ROSSARI.md` — antifragilethinking, paid teaching note, preview-only, 0 comments
 - Live price verification: yfinance ROSSARI.NS fast last_price ₹511.5 / last valid close ₹503.95 (12-Jun-2026); 52-wk ₹375–₹766; ROSSARI.BO cross-check ₹511.6
 - Brain principles: model "general" — all 18 cited slugs verified to exist as atomic notes in the vault (`vault/mentors/*/atomic/`)
 

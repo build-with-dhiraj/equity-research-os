@@ -66,7 +66,7 @@ Windlas Biotech is a **contract development and manufacturing organisation (CDMO
 
 ## Author's voice (antifragilethinking)
 
-The source capture (`/Users/pw/invest/extracted/research/source_captures/WINDLAS.md`) exposes **two Windlas-specific articles, both `only_paid` (fully/partly paywalled)**:
+The source capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/WINDLAS.md`) exposes **two Windlas-specific articles, both `only_paid` (fully/partly paywalled)**:
 
 1. **"Windlas Bio: Clear Thinking – Shane Parrish"** (2025-12-18) — the *primary dedicated pitch*, but **fully paywalled**: empty `body_html`, no teaser, no SEO description. The only public signal is the title framing: the writer applies **Shane Parrish's "Clear Thinking" decision-quality / mental-model lens** to the business. This is explicitly a *qualitative, first-principles* framing — **not a numbers-first valuation pitch**. No exposed target, no exposed thesis body, no numbers.
 
@@ -174,7 +174,7 @@ The capture adds no rescue: the dedicated pitch is fully paywalled with no expos
 - **Computed quality metrics:** ROIC on total invested capital (equity+debt) FY24 12.9% → FY25 12.4% → FY26 11.8% (falling, at/below ~13% Ke). ROCE (EBIT/total cap) ~15.7% FY26. NOPAT(25% tax) FY26 ~68.8cr.
 - **Hand-built IV:** bear ₹406 (10% g, 18× exit) / base ₹709 (13% g, 22× exit) / bull ₹1,089 (16% g, 26× exit); IRR at ₹819 ~6.3% / 11.4% / 16.3%.
 - **Brain consults (:8077, model "general"):** conviction, margin-of-safety, opportunity-cost, inversion — all cited slugs in `cites_principles` are real returned atomics.
-- **Source capture:** `/Users/pw/invest/extracted/research/source_captures/WINDLAS.md` (antifragilethinking; 2 paywalled posts; 0 comments on both).
+- **Source capture:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/WINDLAS.md` (antifragilethinking; 2 paywalled posts; 0 comments on both).
 
 ## Related
 

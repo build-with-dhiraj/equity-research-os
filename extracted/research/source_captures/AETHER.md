@@ -132,6 +132,6 @@ This writer pitched Aether across **two dedicated paid posts** plus one multi-na
 ---
 
 ## CAPTURE NOTES
-- File: /Users/pw/invest/extracted/research/source_captures/AETHER.md
+- File: /Users/Dhiraj/dev/invest/extracted/research/source_captures/AETHER.md
 - Paywall limitation: antifragilethinking's Aether posts are all `only_paid`; the public Substack API exposed only a 200-char teaser (Post B) and no comment bodies (all 25+10 comments gated to paid subscribers). Full theses and the comment-thread crux are NOT in this capture.
 - Fundamentals are live yfinance (AETHER.NS) as of capture date.

@@ -52,7 +52,7 @@ _Nothing above is locked until you say so._
 - [ ] **E5** · S · _sugg P3_ — **Two-rank-numbering is manual.** Dashboard excludes TOO_HARD; companions include them → two order files, no guard. Wrong file → TOO_HARD row at wrong rank + breaks the col-P dossier `#range=A{rank+1}` link. Add an assertion.
 
 ## F — Skills & version control (governance / infra)
-- [ ] **F1** · S · _sugg P1_ — **`/Users/pw/invest` is UNVERSIONED.** Vault, scripts, dossiers, research JSONs, dashboards — no git. Any delete/overwrite is unrecoverable. Biggest infra risk. `git init` + `.gitignore` (exclude `.venv`, `.lancedb`, secrets, `_backups`) + initial commit.
+- [ ] **F1** · S · _sugg P1_ — **`/Users/Dhiraj/dev/invest` is UNVERSIONED.** Vault, scripts, dossiers, research JSONs, dashboards — no git. Any delete/overwrite is unrecoverable. Biggest infra risk. `git init` + `.gitignore` (exclude `.venv`, `.lancedb`, secrets, `_backups`) + initial commit.
 - [ ] **F2** · S · _sugg P1_ — **google-drive MCP unversioned + secrets in-tree.** `~/.cursor/mcp-servers/google-drive/` has prod helpers modified today AND `credentials.json` + `gcp-oauth.keys.json`, no git. Version the code, gitignore the secrets.
 - [ ] **F3** · S · _sugg P2_ — **Skill drift — `stock-onboarding-pipeline`.** SKILL.md encodes rank key, conviction gates, IV range, conviction-MoS, Rule 8, vault-as-gate correctly. MISSING: the explicit **IRR-beats-~10%-Nifty numeric gate** (only qualitative). Add it as a named hard rule.
 - [ ] **F4** · S · _sugg P2_ — **Duplicate skill — `stock-pick-ranker` (v1).** v1 (xlsx, 7-factor+DCF, no vault) still installed; memory `reference-stock-pick-ranker-skill.md` still calls it "the workflow." Retire/archive v1 + repoint the memory (or clearly mark as offline-research variant).

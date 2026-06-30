@@ -21,7 +21,7 @@ Resumable: ledger at data/state/l5_dedup_progress.json keyed by unit id;
 per-unit try/except; --limit N for chunked runs.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   .venv/bin/python data/scripts/51_l5_confirm.py [--limit 50] [--retry-failures]
 """
 from __future__ import annotations
@@ -34,7 +34,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 from azure_llm import chat  # noqa: E402
 

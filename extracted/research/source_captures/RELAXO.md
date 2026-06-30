@@ -126,7 +126,7 @@ Model: consumer-brand | Pitched by: udaychandak | Captured: 2026-06-13
 ---
 
 ## CAPTURE PROVENANCE
-- File: /Users/pw/invest/extracted/research/source_captures/RELAXO.md
+- File: /Users/Dhiraj/dev/invest/extracted/research/source_captures/RELAXO.md
 - Substack archive: https://udaychandak.substack.com/api/v1/archive (post slug: bamboo-theory-relaxo-footwear)
 - Body + comments fetched via Substack public API (post ID 181358814), 2026-06-13.
 - Fundamentals: yfinance RELAXO.NS.

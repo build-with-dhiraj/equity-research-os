@@ -24,7 +24,7 @@
       ],
       "source_url": "https://91capital.substack.com/p/update-on-pfc-and-rec",
       "sell_logic": "Justified-P/B IV on BVPS \u20b9402.6: low 0.95x = \u20b9382, base 1.20x = \u20b9483, high 1.45x = \u20b9584 (capped well below raw Gordon ~2x because leverage + PSU + sector concen",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/PFC.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/PFC.md"
     },
     {
       "ticker": "RECLTD",
@@ -50,7 +50,7 @@
       ],
       "source_url": "https://91capital.substack.com/p/update-on-pfc-and-rec",
       "sell_logic": "Sell/avoid-above iv_high \u20b9480 (justified-P/B high case; per Chairman rule a numeric Sell is set for non-FOREVER names). Buy-below \u20b9300, where MoS to base IV \u20b940",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/RECLTD.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/RECLTD.md"
     },
     {
       "ticker": "KRONOX",
@@ -76,7 +76,7 @@
       ],
       "source_url": "https://margin0fsafety.substack.com/p/kronox-lab-sciences-specialty-fine",
       "sell_logic": "Sell target Rs142 = IV high (per Chairman numeric-sell rule for non-FOREVER names). This is a WATCH, not a holding: do not buy at Rs134.57 (price sits above bas",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/KRONOX.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/KRONOX.md"
     },
     {
       "ticker": "EDELWEISS",
@@ -102,7 +102,7 @@
       ],
       "source_url": "https://margin0fsafety.substack.com/p/edelweiss-financial-breaking-up-to",
       "sell_logic": "Numeric sell at Rs 135 (IV-high = the successful-unlock case where the holdco discount has substantially closed and the SOTP thesis has played out; above that y",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/EDELWEISS.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/EDELWEISS.md"
     },
     {
       "ticker": "MEDIASSIST",
@@ -128,7 +128,7 @@
       ],
       "source_url": "https://zennivesh.substack.com/p/medi-assist-healthcare-services-a",
       "sell_logic": "Sell target = iv_high = \u20b9400 (Chairman rule: numeric Sell for non-FOREVER names). At \u20b9346.9 the stock trades ABOVE base IV (\u20b9295) for a negative \u221217.6% margin o",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/MEDIASSIST.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/MEDIASSIST.md"
     },
     {
       "ticker": "IRIS",
@@ -154,7 +154,7 @@
       ],
       "source_url": "https://zennivesh.substack.com/p/iris-business-services-a-deep-dive",
       "sell_logic": "Non-FOREVER name, so a numeric Sell applies at iv_high \u20b9262 (per Chairman rule). Not currently a buy: at ~\u20b9237 there is a NEGATIVE margin of safety (\u22126.8% vs ba",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/IRIS.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/IRIS.md"
     },
     {
       "ticker": "WENDT",
@@ -180,7 +180,7 @@
       ],
       "source_url": "https://zennivesh.substack.com/p/wendt-india-ltd-a-deep-dive",
       "sell_logic": "Numeric Sell at high IV ~Rs 5,300 (Chairman rule for a non-FOREVER name). Method: normalized through-cycle PAT ~Rs 30cr \u00d7 fair ~25-31x for a narrow-moat net-cas",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/WENDT.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/WENDT.md"
     }
   ],
   "authors": {

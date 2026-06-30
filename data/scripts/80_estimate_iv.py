@@ -69,7 +69,7 @@ import sys
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 FUND_HELD34 = REPO_ROOT / "extracted" / "portfolio" / "fundamentals_held34.json"
 FUND_T1 = REPO_ROOT / "extracted" / "portfolio" / "fundamentals_holdings_t1_20260619.json"

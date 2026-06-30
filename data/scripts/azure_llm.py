@@ -8,8 +8,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-LOCAL_SECRETS = Path("/Users/pw/invest/.secrets/azure-openai.env")
-PROJECT_ENV = Path("/Users/pw/invest/.env")
+LOCAL_SECRETS = Path("/Users/Dhiraj/dev/invest/.secrets/azure-openai.env")
+PROJECT_ENV = Path("/Users/Dhiraj/dev/invest/.env")
 
 
 def _load_env_file(path: Path) -> None:
@@ -37,7 +37,7 @@ def azure_config() -> tuple[str, str, str, str]:
     if not all([endpoint, api_key, deployment]):
         raise RuntimeError(
             "Azure OpenAI not configured. Set AZURE_OPENAI_* in "
-            "/Users/pw/invest/.secrets/azure-openai.env (see "
+            "/Users/Dhiraj/dev/invest/.secrets/azure-openai.env (see "
             "tools/sheets-bridge/RESTORE-CREDENTIALS.md) or project .env"
         )
     return endpoint, api_key, api_version, deployment

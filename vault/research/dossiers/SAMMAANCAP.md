@@ -56,7 +56,7 @@ Sammaan borrows money (bonds, bank lines) and lends it out, mostly as housing lo
 
 ## Author's voice — what the writers actually argued
 
-This dossier is grounded in three captured free articles (`/Users/pw/invest/extracted/research/source_captures/SAMMAANCAP.md`). Critically, the two writers pitch it from **opposite eras**, and one of them **exited**.
+This dossier is grounded in three captured free articles (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/SAMMAANCAP.md`). Critically, the two writers pitch it from **opposite eras**, and one of them **exited**.
 
 **udaychandak (Uday Chandak) — the live bull, holds ~3%, two free posts (Apr & Jun 2026, POST-IHC):**
 - His own framing is *probabilistic balance-sheet-repair*, not a quality-compounder call. Post 1B (Apr 2026): "not a completed turnaround… a live hypothesis. The control transaction has happened; the operating proof still has to arrive. A probabilistic bet."
@@ -155,7 +155,7 @@ SAMMAANCAP is a loss-making, just-cleaned-up lender trading slightly *above* a c
 
 ## Linked pipeline data
 
-- Source capture (writers' full free bodies + all comment threads, with provenance): `/Users/pw/invest/extracted/research/source_captures/SAMMAANCAP.md`
+- Source capture (writers' full free bodies + all comment threads, with provenance): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SAMMAANCAP.md`
 - Live financials (yfinance, 13-Jun-2026): price ₹174.42, mcap ~₹19,989 Cr, P/B 0.75 on *pre*-clean-up book (₹232) → ~1.05–1.1x on post-surgery book (₹166); P/E none (loss); ROE −35%, ROA −9.9%; PAT FY26 −₹7,145 Cr / FY25 −₹1,807 Cr / FY24 +₹1,214 Cr; OCF FY26 −₹7,519 Cr
 - Brain principles (model: bank): conviction, margin-of-safety, opportunity-cost, inversion — all four steps returned cited slugs (see `cites_principles`)
 

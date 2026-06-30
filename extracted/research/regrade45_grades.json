@@ -111,7 +111,7 @@
       "IV_low Rs 420: checker independently computes Rs 414 using depressed FY26 PAT Rs 225cr x 22x; difference is Rs 6 (1.4%), immaterial",
       "Sheet SELL=Rs 1400 confirmed implausible (2.15x iv_high Rs 650, 2.86x iv_base Rs 490) — confirmed as data entry error; corrected to Rs 650",
       "Sheet BUY-BELOW=Rs 321 confirmed as stale (derived from old dossier IV base Rs 428 x 75%=Rs 321); now superseded by normalised-mid-cycle IV base Rs 490, giving updated buy_below Rs 368",
-      "All 10 maker-cited vault principles verified to exist as actual atomic note files in /Users/pw/invest/vault/mentors/ — no fabricated slugs detected"
+      "All 10 maker-cited vault principles verified to exist as actual atomic note files in /Users/Dhiraj/dev/invest/vault/mentors/ — no fabricated slugs detected"
     ],
     "confidence": "medium"
   },

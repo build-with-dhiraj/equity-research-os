@@ -146,7 +146,7 @@ Divi's clears Filters 1, 2 and 4 (understandable, wide-but-bounded scale/trust m
 
 ## Linked source / data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/DIVISLAB.md` (antifragilethinking, "Divi's Labs: The TSMC of Pharma?", 2026-05-14, PAID — teaser only; comments gated)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/DIVISLAB.md` (antifragilethinking, "Divi's Labs: The TSMC of Pharma?", 2026-05-14, PAID — teaser only; comments gated)
 - Live financials: yfinance DIVISLAB.NS 13-Jun-2026 (Rs 6,638; mcap ~Rs 1,76,218cr; P/E 68.5t/47.1f; ROE 16.2%; OPM 28.8%; FCF FY26 ~Rs 218cr; D/E 0.04; cash Rs 3,414cr)
 - Vault interrogation: brain :8077 model=general, steps conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned atomic slugs
 

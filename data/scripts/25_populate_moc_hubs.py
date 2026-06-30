@@ -21,7 +21,7 @@ For each theme MOC in _moc/themes/*.md:
      text so it stops being a dangling link.
 
 Run (LLM step) with system python after sourcing env:
-    set -a && source /Users/pw/invest/.env && set +a
+    set -a && source /Users/Dhiraj/dev/invest/.env && set +a
     /usr/bin/python3 data/scripts/25_populate_moc_hubs.py [--dry-run] [--max N]
 
 Uses azure_llm.py (Azure GPT-4.1). Falls back to a deterministic top-N-by-
@@ -37,7 +37,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import azure_llm  # noqa: E402
 
-VAULT = "/Users/pw/invest/vault"
+VAULT = "/Users/Dhiraj/dev/invest/vault"
 THEMES_DIR = os.path.join(VAULT, "_moc", "themes")
 ATOMIC_GLOB = os.path.join(VAULT, "mentors", "*", "atomic", "*.md")
 

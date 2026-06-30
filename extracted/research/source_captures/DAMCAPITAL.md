@@ -163,4 +163,4 @@ Consulted `http://127.0.0.1:8077/consult` for each step. **Cite only these retur
 - **The honest crux (author + Munger agree):** the business is fine; the *cycle/timing* is the bet. `[[wait-for-opportunity]]` + the author's "Don't Predict, React — look 2-3 months after the bottom is confirmed" is the disciplined stance. Real holders entering at ₹400-445 are now ~65% underwater — a live cautionary tale.
 - **IRR-gate flag:** an IRR clearly beating ~9-10% Nifty depends entirely on a market-cycle revival the author dates to ~FY29 *with* a buoyancy assumption — **not** a clearly-derisked, study-first FOREVER hold. Likely **WATCH** pending a confirmed cycle bottom, not a BUY at face value.
 
-**Capture path:** `/Users/pw/invest/extracted/research/source_captures/DAMCAPITAL.md`
+**Capture path:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/DAMCAPITAL.md`

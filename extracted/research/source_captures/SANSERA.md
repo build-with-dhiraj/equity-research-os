@@ -112,4 +112,4 @@ This writer covers Sansera across **three posts**, all of which are **audio/podc
 ---
 
 ## CAPTURE PATH
-/Users/pw/invest/extracted/research/source_captures/SANSERA.md
+/Users/Dhiraj/dev/invest/extracted/research/source_captures/SANSERA.md

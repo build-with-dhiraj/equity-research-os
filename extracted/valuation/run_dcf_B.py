@@ -8,7 +8,7 @@ All inputs pulled fresh from screener.in (fallback moneycontrol/tickertape/
 investor presentations). Reasoned estimates are labelled in the JSON caveats.
 """
 import sys, json, copy
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 
@@ -268,7 +268,7 @@ def run_one(key):
 
 out = {"valuations": [run_one(k) for k in ["CAMS", "AJAXENGG", "SHARDACROP"]]}
 
-with open("/Users/pw/invest/extracted/valuation/dcf_B.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/dcf_B.json", "w") as f:
     json.dump(out, f, indent=2)
 
 # console report
@@ -288,4 +288,4 @@ for v in out["valuations"]:
           f"EBITDA margin={v['assumptions']['ebitda_margin']*100:.1f}%, "
           f"capex%={v['assumptions']['capex_pct']*100:.1f}, nwc%={v['assumptions']['nwc_pct']*100:.1f}, "
           f"beta={v['assumptions']['beta']}, EV={v['ev_cr']:.0f}cr, equity={v['equity_value_cr']:.0f}cr")
-print("\nWrote /Users/pw/invest/extracted/valuation/dcf_B.json")
+print("\nWrote /Users/Dhiraj/dev/invest/extracted/valuation/dcf_B.json")

@@ -88,7 +88,7 @@ Munger's master filter: is this clearly better than the next-best idea I can act
 
 ## Author's voice (what the writers actually argued)
 
-Grounded in the captured source `/Users/pw/invest/extracted/research/source_captures/SHILPAMED.md`.
+Grounded in the captured source `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHILPAMED.md`.
 
 - **rtomar (FREE, full body) — "Shilpa Medicare Q4 FY26: Dissecting a Turnaround" (2026-05-28).** The substantive source. His thesis hangs on one management line: *"the heavy-lifting phase is complete."* He argues Q4 FY26 is the first hard audit of that claim and that it passed: best-ever quarterly revenue, best-ever annual EBITDA, PAT >2x, EBITDA margin >29% (decade high). His sharpest analytical point is the gap between **reported FDF growth (30%) and underlying product growth (75%)** — which he reads as evidence the turnaround is *structural, not lumpy-licensing-flattered*. His second point: the **cross-subsidisation has reversed** — for ~7 years the API division (28-32% margins) funded loss-making biologics/albumin/formulations/polymers; now all four divisions contribute positively at once (biologics revenue 2x to Rs 150 cr; EU formulations >Rs 200 cr at +100%; API +16%), which he believes makes the recovery durable. Third: the CFO's on-record claim that the **next phase is self-funding** — no dilutive QIP, no new debt, the next Rs 500 cr capex non-dilutive (vs peak net debt ~Rs 912 cr in 2024). Crucially, rtomar is **net-positive but explicitly *more measured*** than his bullish May-13 piece, and he names the narrowing factors himself: (1) the CFO **declined** to endorse 35% margins → realistic ceiling 31-33% by FY28; (2) the **Nilotinib FY28 cliff** is now a hard, CEO-dated number, making the FY27 launches (Rotigotine patch, Tadalafil oral-film) *replacement* revenue not gravy; (3) he **dropped OLC/Unicycive** from his model after conservative management framing; (4) recombinant albumin's EU IMPD **slipped a second time** (Q4 FY26 → H1 FY27), a facility-readiness not clinical issue, but a pattern he is watching. The piece is also a heavy soft-sell for his paid "Small Cap Research Club" and a 24-page report.
 - **antifragilethinking (PAID, hard-paywalled).** A 2-3-part "Shilpa Medicare vs Divis Labs: What/Why/How" comparative series (2025-12-26 and 2026-01-09), using Supriya Life, Laurus Labs, Neuland Labs and Solara Active as peer illustrations. The API returns empty bodies; only the framing/subtitles are retrievable. **No thesis content was accessible** — the crux is behind the paywall.
@@ -148,7 +148,7 @@ Shilpa Medicare is a genuinely interesting *operational* turnaround run by candi
 
 ## Linked pipeline data
 
-- Source capture (binding for Author's voice + Comment signal): `/Users/pw/invest/extracted/research/source_captures/SHILPAMED.md`
+- Source capture (binding for Author's voice + Comment signal): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHILPAMED.md`
 - Live financials: yfinance SHILPAMED.NS, 13-Jun-2026 — price Rs 546.75, P/E ~43.8, mcap ~Rs 10,693 cr, ROE ~9.8%, ROA ~5.6%, net margin ~15.8%, rev growth +31.5%, D/E ~25.5%, net debt ~Rs 615 cr; PAT 4yr (Rs cr) 243.3/78.3/31.9/−32.5; FCF 4yr (Rs cr) −28.4/−111.4/−47.9/−46.7
 - Brain principles (binding CIO, :8077, model general): cited slugs in frontmatter `cites_principles`
 

@@ -106,4 +106,4 @@ antifragilethinking writes almost exclusively on: pharma / CDMO / CRDMO (Laurus,
 ---
 
 ## Capture file path
-`/Users/pw/invest/extracted/research/source_captures/LANDMARK.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/LANDMARK.md`

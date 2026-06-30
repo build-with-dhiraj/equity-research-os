@@ -14,7 +14,7 @@ wait leg's continuation value reuses the same NPV function as the buy-now leg
 (absorbed-density terminal value included after a fill). A cash-equivalent
 asset (mu_total = rf) scores exactly 0 on both legs (selftests 12-14).
 
-Math spec / derivations: /Users/pw/invest/dashboards/d-engine-spec.md
+Math spec / derivations: /Users/Dhiraj/dev/invest/dashboards/d-engine-spec.md
 Spec section references in comments below ("Spec S<n>") point at that document.
 
 Determinism contract: output is a pure function of the three input JSONs.

@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 VALID_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"})
-GRILL_DIR = Path("/Users/pw/invest/extracted/grilling")
+GRILL_DIR = Path("/Users/Dhiraj/dev/invest/extracted/grilling")
 
 REQUIRED_FIELDS = (
     "ticker",

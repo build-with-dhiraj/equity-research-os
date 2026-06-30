@@ -3,7 +3,7 @@
 //
 // Usage:
 //   node sync_dashboard_extras.js [--dry-run] [multiplesJsonPath]
-// Default multiples: /Users/pw/invest/extracted/research/dashboard_multiples_live.json
+// Default multiples: /Users/Dhiraj/dev/invest/extracted/research/dashboard_multiples_live.json
 //                    merged with consolidation_multiples_new.json if present
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
@@ -13,7 +13,7 @@ const ROOT = path.dirname(new URL(import.meta.url).pathname); // bridge root (se
 const SS = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY";
 const SHEET_ID = 1722681272;
 const TAB = "🎯 Action Dashboard";
-const DOSSIER_DIR = "/Users/pw/invest/vault/research/dossiers";
+const DOSSIER_DIR = "/Users/Dhiraj/dev/invest/vault/research/dossiers";
 const WHY_MAX = 320;
 const DRY = process.argv.includes("--dry-run");
 const multiplesArg = process.argv.slice(2).find((a) => !a.startsWith("--"));
@@ -280,7 +280,7 @@ function resolveDossierPath(ticker, index) {
 
 async function loadMultiples() {
   const basePath =
-    multiplesArg || "/Users/pw/invest/extracted/research/dashboard_multiples_live.json";
+    multiplesArg || "/Users/Dhiraj/dev/invest/extracted/research/dashboard_multiples_live.json";
   const raw = JSON.parse(await fs.readFile(basePath, "utf8"));
   const by = {};
   for (const r of raw.rows || []) {
@@ -290,7 +290,7 @@ async function loadMultiples() {
       ev_sales: r.ev_sales ?? null,
     };
   }
-  const extraPath = "/Users/pw/invest/extracted/portfolio/consolidation_multiples_new.json";
+  const extraPath = "/Users/Dhiraj/dev/invest/extracted/portfolio/consolidation_multiples_new.json";
   try {
     const extra = JSON.parse(await fs.readFile(extraPath, "utf8"));
     Object.assign(by, extra);

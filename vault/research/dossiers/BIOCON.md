@@ -170,7 +170,7 @@ Biocon fails Filters 3, 5 and 6 outright and clears Filters 1, 2 and 4 only part
 
 ## Linked pipeline data
 
-- Source capture (binding — paywall/provenance gaps documented, author-voice + comment-signal sections): `/Users/pw/invest/extracted/research/source_captures/BIOCON.md`
+- Source capture (binding — paywall/provenance gaps documented, author-voice + comment-signal sections): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/BIOCON.md`
 - Live financials (yfinance, 15-Jun-2026): price Rs 416.05; mcap Rs 67,380 cr; trailing P/E 148.1 / fwd P/E 35.3; P/B 1.95; EV/EBITDA 23.4; ROE ~1.1%; gross margin 66.4% / op margin 11.2% / net margin 2.3%; net debt ~Rs 11.5k cr (D/E 42%); rev +2.3% YoY, earnings −72.5% YoY; shares ~162 cr
 - 4-yr returns/cash (capture): PAT 386/1013/1022/463; ROCE~ 2.9/6.3/6.1/3.0%; FCF 82/1718/1022/126 (FY26→FY23)
 - Brain (vault CIO :8077, model "general", k=8) — all `cites_principles` slugs above are real returned atomic slugs across conviction / margin-of-safety / opportunity-cost / inversion steps

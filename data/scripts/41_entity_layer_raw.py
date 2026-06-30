@@ -29,7 +29,7 @@ Design / cost discipline (this is the heaviest one-time Azure pass):
     untouched unless this pass adds raw provenance to them.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --limit 5      # smoke
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --all          # full pass
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --rebuild-hubs # re-emit hubs only
@@ -44,7 +44,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 from azure_llm import chat  # noqa: E402
 

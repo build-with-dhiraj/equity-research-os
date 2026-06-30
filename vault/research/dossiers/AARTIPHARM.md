@@ -140,7 +140,7 @@ Aarti fails four of six filters (Moat ✖, Owner Earnings ✖, Margin of Safety 
 
 ## Linked data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/AARTIPHARM.md`
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AARTIPHARM.md`
 - Live financials: yfinance AARTIPHARM.NS (₹641.15) / AARTIPHARM.BO (₹641.25), 2026-06-13
 - Thesis source: antifragilethinking, https://antifragilethinking.substack.com/p/aarti-pharmalabs-is-management-building (Post ID 199847001)
 - Vault principles cited via brain (binding CIO, :8077 consult, model general) — all slugs are real returned atomic notes

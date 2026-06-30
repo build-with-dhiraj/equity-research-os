@@ -136,7 +136,7 @@ Aarti Industries is a comprehensible, capable specialty-chemicals operator, but 
 
 ## Linked data / provenance
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/AARTIIND.md` (antifragilethinking, "Aarti Pharmalabs: Is Management Building a Moat or Just Building Capacity?", 2026-05-30, FREE, 85❤/0 comments; name-mismatch flag documented)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AARTIIND.md` (antifragilethinking, "Aarti Pharmalabs: Is Management Building a Moat or Just Building Capacity?", 2026-05-30, FREE, 85❤/0 comments; name-mismatch flag documented)
 - Live financials: yfinance `AARTIIND.NS` (price Rs 498.15; 52w 338.05–523.10; mcap Rs 18,065 cr; trailing P/E 43.2; fwd P/E 24.7; P/B 3.02; ROE 7.2%; D/E 0.83)
 - Derived fundamentals (FY23→FY26): ROCE 6.9→5.0→4.6→4.9%; PAT 545→416→331→419 cr (4yr sum Rs 1,711 cr); FCF FY23/24/25 ≈ −7/−118/−144 cr (capex ~Rs 1,300 cr/yr)
 - Vault interrogation (`:8077`, model `general`, k=8): conviction / margin-of-safety / opportunity-cost / inversion steps — all `cites_principles` are real returned atomic slugs

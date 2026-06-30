@@ -90,4 +90,4 @@ The writer covers Interarch across a **series of video/podcast posts** (Substack
 ---
 
 ## CAPTURE PATH
-/Users/pw/invest/extracted/research/source_captures/INTERARCH.md
+/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTERARCH.md

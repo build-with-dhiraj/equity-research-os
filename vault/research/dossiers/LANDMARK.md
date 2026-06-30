@@ -140,7 +140,7 @@ Landmark fails the two filters that decide everything: it has **no durable moat*
 
 ## Source capture & vault interrogation
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/LANDMARK.md` — records the exhaustive (and negative) search: antifragilethinking has **zero** posts naming Landmark Cars across ~250 archived posts (Oct 2025 → 14-Jun-2026); the single publication-search "landmark" hit is the common noun in a semiconductors post. No source post → no comment thread. The "pitched by antifragilethinking" premise is **not corroborated.**
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/LANDMARK.md` — records the exhaustive (and negative) search: antifragilethinking has **zero** posts naming Landmark Cars across ~250 archived posts (Oct 2025 → 14-Jun-2026); the single publication-search "landmark" hit is the common noun in a semiconductors post. No source post → no comment thread. The "pitched by antifragilethinking" premise is **not corroborated.**
 - BRAIN (CIO) consult, model "general", :8077 — all `cites_principles` are real returned atomic slugs from the conviction / margin-of-safety / opportunity-cost / inversion steps. (The capture's `[[opportunity-cost-as-the-master-capital-allocation-filter-djco]]` was returned by the daemon but has no backing atomic file in the vault, so this dossier cites the verified `[[opportunity-cost-and-capital-allocation]]` / `[[opportunity-cost-as-cost-of-capital]]` instead to avoid a dead wikilink.)
 
 ## Author's voice (from the capture)

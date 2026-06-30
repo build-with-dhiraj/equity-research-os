@@ -106,7 +106,7 @@ Munger's master filter: [[opportunity-cost-as-the-master-capital-allocation-filt
 
 ## Author's voice — what antifragilethinking actually argued
 
-Source: `/Users/pw/invest/extracted/research/source_captures/ANTHEM.md`. **All Anthem posts are `only_paid`; the API returned only thin previews — the crux lives behind the paywall and in audio notes the author flags as "integral."** What is captured:
+Source: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ANTHEM.md`. **All Anthem posts are `only_paid`; the API returned only thin previews — the crux lives behind the paywall and in audio notes the author flags as "integral."** What is captured:
 
 1. **"Bet on f(x), not x"** ("Cognitive Heuristic: Why x is not f(x)") — Anthem is grouped in his high-quality Indian CRDMO basket; current reported numbers (*x*) understate true earnings power (*f(x)*). The "Building in Cubes, Valued in Lines" note argues capex-trough optics (ROCE dip, negative FCF, rising interest in his illustrative case) mask capacity built in step-changes that the market mis-values linearly.
 2. **"A Platform That Compounds Through Option Generation"** — fermentation + specialty ingredients (GLP-1, probiotics, enzymes, biosimilars) = repeatable, optionality-rich new revenue lines; antifragile (Taleb) framing in the canonical note **"Anthem Bio and the Art of Second-Level Thinking: Marks Meets Taleb."**
@@ -148,7 +148,7 @@ Anthem clears Filters 1, 2 and 4 cleanly and Filter 3 with an honest partial —
 
 ## Linked data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/ANTHEM.md` (antifragilethinking, all only_paid, 0 comments)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ANTHEM.md` (antifragilethinking, all only_paid, 0 comments)
 - Live price: yfinance ANTHEM.NS ₹788.7 / ANTHEM.BO ₹788.6 (13-Jun-2026)
 - Fundamentals: FY26 rev ₹2,124 cr (+18%), PAT ₹592 cr (+31%), EBITDA ₹990 cr (~43%), ROCE ~27% (FY25), ROE ~21%; FCF lumpy 633/9/−157/111; Unit-4 capex ₹1,200 cr FY27-28; top-5 clients >70% revenue
 - Brain (CIO, :8077, model "general"): conviction / margin-of-safety / opportunity-cost / inversion steps — all `cites_principles` are real returned slugs

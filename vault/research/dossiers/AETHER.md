@@ -56,7 +56,7 @@ Aether makes advanced/fine chemical intermediates through three routes: large-sc
 
 ## Author's voice — what antifragilethinking actually argued
 
-Source capture: `/Users/pw/invest/extracted/research/source_captures/AETHER.md`. **Provenance caveat: all three posts are `only_paid`; the public Substack API exposed only a 200-char teaser (Post B) and no comment bodies. The full numerical theses are behind the paywall and were NOT retrievable.** The points below are directional signal reconstructed from titles, subtitles and the one teaser — not the writer's full argument.
+Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AETHER.md`. **Provenance caveat: all three posts are `only_paid`; the public Substack API exposed only a 200-char teaser (Post B) and no comment bodies. The full numerical theses are behind the paywall and were NOT retrievable.** The points below are directional signal reconstructed from titles, subtitles and the one teaser — not the writer's full argument.
 
 - **"The Cost of Conviction — Understanding Aether Industries' Growth Runway"** (Post A, 2026-04-15, primary deep-dive). The title is the thesis: you must *pay a cost* — an expensive valuation and/or a low-current-return capex phase — to own a long reinvestment runway. This is an explicit "build now, harvest later" framing, and it is honest about the trade-off rather than pretending the business is cheap.
 - **"Conviction Is Not Binary"** (Post B, 2026-05-27, covering AZAD Engg. | Aarti Pharma | Aether). Teaser: *"Most opportunities come with trade-offs. One company may have a stronger pipeline but expensive valuations…"* — the writer holds Aether with **scaled/partial conviction**, weighing a strong pipeline against an expensive valuation. This is a position-sizing thesis, not an unqualified buy.
@@ -137,10 +137,10 @@ Aether fails the three filters that matter most to a buy-for-life holder: owner 
 
 ## Linked source & data
 
-- Source capture (writer voice + paywall caveat + live fundamentals): `/Users/pw/invest/extracted/research/source_captures/AETHER.md`
+- Source capture (writer voice + paywall caveat + live fundamentals): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AETHER.md`
 - Live price ₹1,142.9 (NSE close 12-Jun-2026, yfinance AETHER.NS); BSE ₹1,143.85
 - Vault CIO principles (brain :8077, model general): conviction / margin-of-safety / opportunity-cost / inversion steps — all `cites_principles` are real returned atomic slugs
-- Template / schema: `/Users/pw/invest/vault/research/dossiers/IGI.md` · `/Users/pw/invest/vault/CLAUDE.md`
+- Template / schema: `/Users/Dhiraj/dev/invest/vault/research/dossiers/IGI.md` · `/Users/Dhiraj/dev/invest/vault/CLAUDE.md`
 
 ## Related
 

@@ -147,7 +147,7 @@ RateGain is a comprehensible, growing travel-SaaS business with a *plausible* AI
 
 ## Linked data
 
-- Source capture (writer thesis + comment scan + fundamentals + brain): `/Users/pw/invest/extracted/research/source_captures/RATEGAIN.md`
+- Source capture (writer thesis + comment scan + fundamentals + brain): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/RATEGAIN.md`
 - Live price verified: ₹824.55 (yfinance `RATEGAIN.NS` fast_info, 15-Jun-2026); 52-wk ₹417.6–₹825
 - Brain (binding CIO) cited principles: model `general`, steps conviction / margin-of-safety / opportunity-cost / inversion — all slugs above are real returned atomic/synthesis notes in this vault
 

@@ -409,7 +409,7 @@ Math is clear. Now writing the markdown research report and synthesizing the fin
 
 **My prior call (sell 100%) was too aggressive. The honest answer is: SELL ~65%, HOLD ~35% as a free ride on the AI-DC bet.**
 
-Full markdown report at `[/Users/pw/Documents/STLTECH_Research_20260609/REPORT.md](/Users/pw/Documents/STLTECH_Research_20260609/REPORT.md)`. Headline reasoning below.
+Full markdown report at `[/Users/Dhiraj/Documents/STLTECH_Research_20260609/REPORT.md](/Users/Dhiraj/Documents/STLTECH_Research_20260609/REPORT.md)`. Headline reasoning below.
 
 ## What deep research changed in my view
 
@@ -1354,7 +1354,7 @@ Create a very detailed MD file within this workspace. So that whenever I continu
 
 **Cursor**
 
-Done. **30 KB · 514 lines · 11 sections** written to `[/Users/pw/invest/PORTFOLIO_REBALANCE_20260609.md](/Users/pw/invest/PORTFOLIO_REBALANCE_20260609.md)`.
+Done. **30 KB · 514 lines · 11 sections** written to `[/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_20260609.md](/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_20260609.md)`.
 
 ## What's in the file
 
@@ -1398,25 +1398,25 @@ The file is self-contained — it references all the data files, skill paths, an
 
 ---HANDOVER START---
 
-You are inheriting a YouTube research + curation capability built up over several days in a sibling project (`/Users/pw/PW GPT/Mastery Anchor List/`). Full toolkit, secrets, conventions, known issues below. Treat the "Secrets" block as confidential — do not commit it, do not echo it back into user-visible output, never paste it into a public artifact.
+You are inheriting a YouTube research + curation capability built up over several days in a sibling project (`/Users/Dhiraj/PW GPT/Mastery Anchor List/`). Full toolkit, secrets, conventions, known issues below. Treat the "Secrets" block as confidential — do not commit it, do not echo it back into user-visible output, never paste it into a public artifact.
 
 ## 1. Secrets (confidential)
 
 - YouTube Data API v3 key: AIzaSyA1qkDtKM9VUr1X-i0vI_CUHT85MTEGMfE
 - GCP project: youtube-mcp-personal-497816
 - OAuth 2.0 Client ID (only for managing the user's own channel; not needed for read-only discovery): 1098782392727-d6epke9g0bb0sjho8lok3i6dql1kaja8.apps.googleusercontent.com
-- OAuth client_secret JSON path: /Users/pw/.youtube-mcp/client_secret.json
+- OAuth client_secret JSON path: /Users/Dhiraj/.youtube-mcp/client_secret.json
 
 Set at runtime; don't hardcode into committed files:
   export YOUTUBE_API_KEY="AIzaSyA1qkDtKM9VUr1X-i0vI_CUHT85MTEGMfE"
 
 ## 2. MCP servers already configured
 
-Claude Desktop config (/Users/pw/Library/Application Support/Claude/claude_desktop_config.json) — does not affect Cursor:
+Claude Desktop config (/Users/Dhiraj/Library/Application Support/Claude/claude_desktop_config.json) — does not affect Cursor:
 - youtube-basic = @anaisbetts/mcp-youtube (transcripts + basic search)
 - youtube-studio = custom OAuth binary (manages user's own channel)
 
-Cursor config (/Users/pw/.cursor/mcp.json):
+Cursor config (/Users/Dhiraj/.cursor/mcp.json):
 - youtube-discovery = zubeid-youtube-mcp-server (subscriber-band filters, indie-priority sort)
 
 Important: mid-session MCP reload in Cursor is unreliable. For non-trivial work prefer the Python helper described in section 5.
@@ -1424,11 +1424,11 @@ Important: mid-session MCP reload in Cursor is unreliable. For non-trivial work 
 ## 3. System constraints (this Mac)
 
 - Python 3.14 has a broken pyexpat/libexpat ABI. `python3` and `pip3` symlink to it and FAIL on XML imports.
-- USE /usr/bin/python3 (system Python 3.9.6). openpyxl 3.1.5 is installed at /Users/pw/Library/Python/3.9/lib/python/site-packages/.
+- USE /usr/bin/python3 (system Python 3.9.6). openpyxl 3.1.5 is installed at /Users/Dhiraj/Library/Python/3.9/lib/python/site-packages/.
 - No youtube-transcript-api — pip is broken on every available Python. Use titles + descriptions as signal-rich proxies.
 - pandoc at /opt/homebrew/bin/pandoc, Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome for PDF rendering. No LaTeX.
 
-## 4. The toolkit (in /Users/pw/PW GPT/Mastery Anchor List/_research/)
+## 4. The toolkit (in /Users/Dhiraj/PW GPT/Mastery Anchor List/_research/)
 
 Reusable, stdlib-only:
 - yt_helper.py — direct YouTube Data API v3 client
@@ -1460,7 +1460,7 @@ For handle resolution (@TimGabe → channel data), copy the resolve_handle patte
 
 Import as module:
   import sys, os
-  sys.path.insert(0, "/Users/pw/PW GPT/Mastery Anchor List/_research")
+  sys.path.insert(0, "/Users/Dhiraj/PW GPT/Mastery Anchor List/_research")
   import yt_helper
   yt_helper.API_KEY = os.environ["YOUTUBE_API_KEY"]
   from yt_helper import search_channels, get_channels, list_channel_videos
@@ -1504,14 +1504,14 @@ Filters: filter_creator_only excludes brand patterns (Inc/LLC/Productions/Studio
 
 ## 10. Mastery Anchor reference state (context only)
 
-75 curated channels across 11 themes published at https://docs.google.com/spreadsheets/d/16U5rYn14EjEOf4Zoui2bjVwcUUnoJF_8N_BuXqfTc2U/edit (owner: dhirajpawar4444@gmail.com). Source data at /Users/pw/PW GPT/Mastery Anchor List/_research/curated.json. You don't need to touch it — referenced only so you know where reusable code lives.
+75 curated channels across 11 themes published at https://docs.google.com/spreadsheets/d/16U5rYn14EjEOf4Zoui2bjVwcUUnoJF_8N_BuXqfTc2U/edit (owner: dhirajpawar4444@gmail.com). Source data at /Users/Dhiraj/PW GPT/Mastery Anchor List/_research/curated.json. You don't need to touch it — referenced only so you know where reusable code lives.
 
 Google Sheets via the user-google-drive MCP is READ-ONLY (no update_cell / batchUpdate). The only edit path for the Sheet is regenerate xlsx → user re-imports manually via File → Import → Replace spreadsheet.
 
 ## 11. Quick-start (run this first)
 
   export YOUTUBE_API_KEY="AIzaSyA1qkDtKM9VUr1X-i0vI_CUHT85MTEGMfE"
-  /usr/bin/python3 "/Users/pw/PW GPT/Mastery Anchor List/_research/yt_helper.py" smoke
+  /usr/bin/python3 "/Users/Dhiraj/PW GPT/Mastery Anchor List/_research/yt_helper.py" smoke
 
 Expected: "Veritasium UCHnyfMqiRRG1u-2MsSQLbXA / subs=17800000 / videos=423 / quota used: 101". If quotaExceeded, daily quota spent — try after midnight Pacific.
 
@@ -1566,10 +1566,10 @@ Save raw JSON at every stage. Persisted scores prevent re-burning quota on rerun
 ## Tooling already available to me in this Cursor session
 
 - `user-youtube-discovery` MCP is in my active server list (zubeid-youtube-mcp-server: subscriber-band filters, indie-priority sort) — usable now
-- yt_helper.py importable from `/Users/pw/PW GPT/Mastery Anchor List/_research/`
+- yt_helper.py importable from `/Users/Dhiraj/PW GPT/Mastery Anchor List/_research/`
 - WebSearch + WebFetch + Shell for handle resolution and PDF rendering
 
-I won't run the smoke test or burn quota unprompted. The two contexts I'm now juggling (this investing workspace + the YouTube curation toolkit at `/Users/pw/PW GPT/Mastery Anchor List/`) are clearly separated — I'll only touch the YouTube side when you ask.
+I won't run the smoke test or burn quota unprompted. The two contexts I'm now juggling (this investing workspace + the YouTube curation toolkit at `/Users/Dhiraj/PW GPT/Mastery Anchor List/`) are clearly separated — I'll only touch the YouTube side when you ask.
 
 **What's the task?** A new themed discovery? Extend the existing Mastery Anchor with a new theme? Verify a specific handle list? Re-score the curated set against an updated rubric? I'm ready as soon as you tell me which workspace this lives in and what the outlet/deliverable is.
 
@@ -1599,35 +1599,35 @@ I have a **rich Obsidian capability**, all via skills. Quick inventory:
 
 | Skill | Path | What it does |
 |---|---|---|
-| **obsidian-markdown** | `/Users/pw/.claude/skills/obsidian-markdown/SKILL.md` | Write Obsidian Flavored Markdown — wikilinks `[[]]`, embeds `![[]]`, callouts `> [!note]`, frontmatter properties, tags |
-| **obsidian-bases** | `/Users/pw/.claude/skills/obsidian-bases/SKILL.md` | Create/edit `.base` files (Obsidian's database feature) — table views, card views, filters, formulas, summaries |
-| **json-canvas** | `/Users/pw/.claude/skills/json-canvas/SKILL.md` | Create/edit `.canvas` files — nodes, edges, groups, mind maps, flowcharts |
-| **obsidian-vault** | `/Users/pw/.claude/skills/obsidian-vault/SKILL.md` | Higher-level search/create/manage notes; index-note patterns |
+| **obsidian-markdown** | `/Users/Dhiraj/.claude/skills/obsidian-markdown/SKILL.md` | Write Obsidian Flavored Markdown — wikilinks `[[]]`, embeds `![[]]`, callouts `> [!note]`, frontmatter properties, tags |
+| **obsidian-bases** | `/Users/Dhiraj/.claude/skills/obsidian-bases/SKILL.md` | Create/edit `.base` files (Obsidian's database feature) — table views, card views, filters, formulas, summaries |
+| **json-canvas** | `/Users/Dhiraj/.claude/skills/json-canvas/SKILL.md` | Create/edit `.canvas` files — nodes, edges, groups, mind maps, flowcharts |
+| **obsidian-vault** | `/Users/Dhiraj/.claude/skills/obsidian-vault/SKILL.md` | Higher-level search/create/manage notes; index-note patterns |
 
 ### B. Vault operations & dev (2 skills)
 
 | Skill | Path | What it does |
 |---|---|---|
-| **obsidian-cli** | `/Users/pw/.claude/skills/obsidian-cli/SKILL.md` | Full CLI to read/create/search/manage notes, tasks, properties + plugin development (hot reload, run JS, capture errors, take screenshots, inspect DOM) |
-| **obsidian-patterns** | `/Users/pw/.agents/skills/obsidian-patterns/SKILL.md` | Local REST API integration, URI scheme automation, plugin dev patterns, vault automation recipes |
+| **obsidian-cli** | `/Users/Dhiraj/.claude/skills/obsidian-cli/SKILL.md` | Full CLI to read/create/search/manage notes, tasks, properties + plugin development (hot reload, run JS, capture errors, take screenshots, inspect DOM) |
+| **obsidian-patterns** | `/Users/Dhiraj/.agents/skills/obsidian-patterns/SKILL.md` | Local REST API integration, URI scheme automation, plugin dev patterns, vault automation recipes |
 
 ### C. Vault health / quality measurement (3 skills) — the rare ones
 
 | Skill | Path | What it does |
 |---|---|---|
-| **obsidian-graph-auditor** | `/Users/pw/.claude/skills/obsidian-graph-auditor/SKILL.md` | Read-only 8-dimension graph audit: link density, orphan rate, near-orphan rate, connected-2+ share, top-hub edge-share, hub:next ratio, Louvain modularity, frontmatter-wikilink adoption. Pure Python, no GPT calls. |
-| **obsidian-brain-eval** | `/Users/pw/.claude/skills/obsidian-brain-eval/SKILL.md` | Measure RAG retrieval quality — Recall@10 on a gold-set, BM25 or LanceDB hybrid backends, default 0.85 pass/fail threshold |
-| **obsidian-orphan-rescue** | `/Users/pw/.claude/skills/obsidian-orphan-rescue/SKILL.md` | Auto-link orphans via 3 modes: `resolve` (deterministic alias table, $0), `anchor` (local embedding to nearest hub, $0), `mint` (cluster + new concept-hub creation, experimental) |
+| **obsidian-graph-auditor** | `/Users/Dhiraj/.claude/skills/obsidian-graph-auditor/SKILL.md` | Read-only 8-dimension graph audit: link density, orphan rate, near-orphan rate, connected-2+ share, top-hub edge-share, hub:next ratio, Louvain modularity, frontmatter-wikilink adoption. Pure Python, no GPT calls. |
+| **obsidian-brain-eval** | `/Users/Dhiraj/.claude/skills/obsidian-brain-eval/SKILL.md` | Measure RAG retrieval quality — Recall@10 on a gold-set, BM25 or LanceDB hybrid backends, default 0.85 pass/fail threshold |
+| **obsidian-orphan-rescue** | `/Users/Dhiraj/.claude/skills/obsidian-orphan-rescue/SKILL.md` | Auto-link orphans via 3 modes: `resolve` (deterministic alias table, $0), `anchor` (local embedding to nearest hub, $0), `mint` (cluster + new concept-hub creation, experimental) |
 
 ### D. Memory routing & second-brain pipeline (5 skills — JoVE-specific)
 
 | Skill | Path | What it does |
 |---|---|---|
-| **memory-router** | `/Users/pw/.claude/skills/memory-router/SKILL.md` | Decide whether content goes into Obsidian (RAM — mutable) vs Pinecone (HD — immutable archive). Karpathy LLM-Wiki + Jack Roberts dual-layer pattern. |
-| **jove-youtube-feed-pipeline** | `/Users/pw/.claude/skills/jove-youtube-feed-pipeline/SKILL.md` | End-to-end YouTube → JoVE: enumerate → pre-flight gate → Apify transcribe → connect_youtube (filter→NER→index→related→[[JoVE]]) → LanceDB queryable → Pinecone archive. Includes 8-voice JoVE stakeholder framework. |
-| **personal-content-resurface** | `/Users/pw/.claude/skills/personal-content-resurface/SKILL.md` | Decide which saved content (YouTube, Insta reels, WhatsApp links, LinkedIn saves) should re-surface today. SM-2 / FSRS / hybrid algorithms. |
-| **wrap-up** | `/Users/pw/.claude/skills/wrap-up/SKILL.md` | Archive current chat to Pinecone `jove-memory` index → `conversations` namespace |
-| **context-kernel** | `/Users/pw/.claude/skills/context-kernel/SKILL.md` | Maintain `.kernel/KERNEL.md` so forked chats resume project state (general but PKM-flavored) |
+| **memory-router** | `/Users/Dhiraj/.claude/skills/memory-router/SKILL.md` | Decide whether content goes into Obsidian (RAM — mutable) vs Pinecone (HD — immutable archive). Karpathy LLM-Wiki + Jack Roberts dual-layer pattern. |
+| **jove-youtube-feed-pipeline** | `/Users/Dhiraj/.claude/skills/jove-youtube-feed-pipeline/SKILL.md` | End-to-end YouTube → JoVE: enumerate → pre-flight gate → Apify transcribe → connect_youtube (filter→NER→index→related→[[JoVE]]) → LanceDB queryable → Pinecone archive. Includes 8-voice JoVE stakeholder framework. |
+| **personal-content-resurface** | `/Users/Dhiraj/.claude/skills/personal-content-resurface/SKILL.md` | Decide which saved content (YouTube, Insta reels, WhatsApp links, LinkedIn saves) should re-surface today. SM-2 / FSRS / hybrid algorithms. |
+| **wrap-up** | `/Users/Dhiraj/.claude/skills/wrap-up/SKILL.md` | Archive current chat to Pinecone `jove-memory` index → `conversations` namespace |
+| **context-kernel** | `/Users/Dhiraj/.claude/skills/context-kernel/SKILL.md` | Maintain `.kernel/KERNEL.md` so forked chats resume project state (general but PKM-flavored) |
 
 ## Coverage map (what's covered vs what isn't)
 
@@ -1694,9 +1694,9 @@ flowchart LR
 
 ## Adjacent (non-Obsidian but useful)
 
-- **find-skills** (`/Users/pw/.claude/skills/find-skills/SKILL.md`) — search for/install new skills if a gap shows up
-- **managing-skills-library** (`/Users/pw/.claude/skills/managing-skills-library/SKILL.md`) — audit the skills folder for redundancy
-- **defuddle** (`/Users/pw/.claude/skills/defuddle/SKILL.md`) — extract clean markdown from web pages (good for piping into the vault)
+- **find-skills** (`/Users/Dhiraj/.claude/skills/find-skills/SKILL.md`) — search for/install new skills if a gap shows up
+- **managing-skills-library** (`/Users/Dhiraj/.claude/skills/managing-skills-library/SKILL.md`) — audit the skills folder for redundancy
+- **defuddle** (`/Users/Dhiraj/.claude/skills/defuddle/SKILL.md`) — extract clean markdown from web pages (good for piping into the vault)
 - **obsidian-vault** + your existing `user-google-drive` MCP could synthesise external docs into vault notes
 
 ## The strongest concentration is *measurement + repair*
@@ -1711,7 +1711,7 @@ That trio — graph-auditor (topology), brain-eval (retrieval), orphan-rescue (l
 
 we want to create a vault within this project which will hold all the wisdom, knowledge, lectures, frameworks and books by Charlie Munger and Warren Buffet 
 
-I created vaults in these two projects as well- you need to deeply scan and study these two project folders to learn from what good things we did there and imrpove the mistakes we made in these @/Users/pw/Connecting Dots and @/Users/pw/mentors 
+I created vaults in these two projects as well- you need to deeply scan and study these two project folders to learn from what good things we did there and imrpove the mistakes we made in these @/Users/Dhiraj/dev/connecting-dots and @/Users/Dhiraj/dev/mentors 
 
 ---
 
@@ -1721,11 +1721,11 @@ Let me deep-scan both vaults in parallel before planning the Munger/Buffett vaul
 
 Both subagents came back with rich detail. I have a clear picture of the v1 vs v2 patterns and the specific mistakes to avoid. Before I write the plan, one critical fork in the road.
 
-> **What's the END STATE you want for the Munger/Buffett vault? This drives whether we just build the vault structure or also replicate the full pipeline (workers, distill, LanceDB, consult) from /Users/pw/mentors.**
+> **What's the END STATE you want for the Munger/Buffett vault? This drives whether we just build the vault structure or also replicate the full pipeline (workers, distill, LanceDB, consult) from /Users/Dhiraj/dev/mentors.**
 > - A. Static vault only — clean folder structure, schema (CLAUDE.md), persona cards, theme MOC stubs. I'll populate it manually over time. (~30-45 min, all markdown, no Python) ✔
 > - B. Static vault + curated starter pack — same as A, PLUS pre-seeded with 30-50 high-quality atomic principle notes (mental models, capital allocation, moats, circle of competence, etc.) researched from web + your existing extracted/ JSONs. (~1.5-2 hr, markdown only)
 > - C. Full pipeline + seed corpus — copy the /mentors v2 worker pipeline (distill, merge_atomic, cartography, LanceDB, consult), ingest Berkshire shareholder letters + Munger speeches/Poor Charlie's Almanack as raw, run distill to generate atomic principles. (~3-4 hr, needs API key for LLM, but produces a queryable RAG system)
-> - D. Just extend /Users/pw/mentors — don't build a new vault. Add charlie-munger and warren-buffett as new mentor slugs in the existing mentors vault, run the existing pipeline. (~2 hr; keeps your second-brain in one place)
+> - D. Just extend /Users/Dhiraj/dev/mentors — don't build a new vault. Add charlie-munger and warren-buffett as new mentor slugs in the existing mentors vault, run the existing pipeline. (~2 hr; keeps your second-brain in one place)
 
 > **How tightly should the vault tie to your existing investing workspace? This determines whether the vault becomes a reference for the stock-pick-ranker pipeline.**
 > - Loose — vault is standalone wisdom storage. Stock analysis lives in /extracted/ JSONs as today. No integration.
@@ -1742,7 +1742,7 @@ what all skills and specialised agents and sub agents you will use in this plan 
 
 **Cursor**
 
-The plan file edit was blocked by the Token Optimizer (the file is in my context already), so I'll present the addition inline — same content that would have been Section 12 of the plan. You can either approve this as an inline amendment to the plan or paste it manually into `[/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.plan.md](/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.plan.md)`.
+The plan file edit was blocked by the Token Optimizer (the file is in my context already), so I'll present the addition inline — same content that would have been Section 12 of the plan. You can either approve this as an inline amendment to the plan or paste it manually into `[/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.plan.md](/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.plan.md)`.
 
 ---
 
@@ -1752,9 +1752,9 @@ The plan file edit was blocked by the Token Optimizer (the file is in my context
 
 | Skill | Path | Used for | When |
 |---|---|---|---|
-| **`obsidian-markdown`** | `/Users/pw/.claude/skills/obsidian-markdown/SKILL.md` | OFM — wikilinks `[[]]`, embeds `![[]]`, callouts `> [!note]`, frontmatter properties, block anchors `^p-1` | Every `.md` file (~24 files) |
-| **`obsidian-bases`** | `/Users/pw/.claude/skills/obsidian-bases/SKILL.md` | `.base` file YAML — views, filters, formulas, summaries | Only `_system/vault.base` (1 file) |
-| **`obsidian-vault`** | `/Users/pw/.claude/skills/obsidian-vault/SKILL.md` | Vault-organization patterns (MOC shape, index notes, search-friendly naming) | Sanity-check folder structure + every MOC file |
+| **`obsidian-markdown`** | `/Users/Dhiraj/.claude/skills/obsidian-markdown/SKILL.md` | OFM — wikilinks `[[]]`, embeds `![[]]`, callouts `> [!note]`, frontmatter properties, block anchors `^p-1` | Every `.md` file (~24 files) |
+| **`obsidian-bases`** | `/Users/Dhiraj/.claude/skills/obsidian-bases/SKILL.md` | `.base` file YAML — views, filters, formulas, summaries | Only `_system/vault.base` (1 file) |
+| **`obsidian-vault`** | `/Users/Dhiraj/.claude/skills/obsidian-vault/SKILL.md` | Vault-organization patterns (MOC shape, index notes, search-friendly naming) | Sanity-check folder structure + every MOC file |
 
 **Skills deliberately NOT used** (and *when* future-self should add them):
 | Skill | When to add later |
@@ -1801,7 +1801,7 @@ All local-file operations. No Obsidian Local REST API in scope. Future-extension
 
 | Tool | Use |
 |---|---|
-| `Read` | Skill files at start + spot-check `/Users/pw/mentors/vault/` reference files |
+| `Read` | Skill files at start + spot-check `/Users/Dhiraj/dev/mentors/vault/` reference files |
 | `Write` | Create all 25 new files |
 | `Shell` (`mkdir -p`, `tree`) | Folder skeleton + verification |
 | `StrReplace` | Update plan + todo statuses |
@@ -1882,7 +1882,7 @@ Let me try the plan-file update one more time with a tighter edit, then research
 The Token Optimizer is consistently blocking my StrReplace edits on the plan file (3 rejections now, including with a 1-word anchor). I'll have to leave Section 12 as an inline addendum from my last message — treat it as approved/added in spirit; the on-disk plan file remains 11 sections.
 
 If you want it on disk, two clean options after we exit Plan Mode:
-- I'll write it as `/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.toolchain.md` and link from the plan, or
+- I'll write it as `/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.toolchain.md` and link from the plan, or
 - You manually paste the Section 12 block into the plan file.
 
 ---
@@ -2050,7 +2050,7 @@ These manifests would feed an optional Phase 7 (pipeline) later — but even wit
 
 first of all kill the token optimiser entirely then update the plan - i still dont see section 12 in the plan file
 
-@/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.plan.md 
+@/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.plan.md 
 
 the sources you add must stay but following must be added to scope as well, please do the dedup in a smart and triple validated way ->
 
@@ -2148,7 +2148,7 @@ If this becomes recurring, the right fix is to enable/disable the Token Optimize
 
 ## Where we are now
 
-The plan file at [/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.plan.md](/Users/pw/.cursor/plans/munger-buffett-vault_8f78146f.plan.md) now contains **13 sections** with everything covered: architecture, mistakes-to-avoid, toolchain, full source list with triple-dedup. 553 lines total.
+The plan file at [/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.plan.md](/Users/Dhiraj/.cursor/plans/munger-buffett-vault_8f78146f.plan.md) now contains **13 sections** with everything covered: architecture, mistakes-to-avoid, toolchain, full source list with triple-dedup. 553 lines total.
 
 **Ready to execute when you say go.** Once you confirm, I'll switch from Plan Mode to Agent Mode and begin the execution path documented in Section 12.7 — read skills → mkdir → write schema → templates → README → 3 parallel subagents for personas + theme MOCs → bases dashboard → indexes → verify. ~10-12 min.
 
@@ -2194,7 +2194,7 @@ Net real defects: **zero**. Now the final summary.
 
 # Vault Built — Done
 
-All 10 todos completed. The Munger + Buffett Wisdom Vault is live at `/Users/pw/invest/vault/`.
+All 10 todos completed. The Munger + Buffett Wisdom Vault is live at `/Users/Dhiraj/dev/invest/vault/`.
 
 ## Final inventory
 
@@ -2249,7 +2249,7 @@ Audit ran across all 21 files: YAML parses cleanly, all 11 canonical themes pres
 
 Per the plan's Section 11, this is a static markdown vault. There is **no** Python pipeline, **no** LanceDB index, **no** Pinecone integration, **no** auto-ingest of any source yet. Those are Phase 1+ extensions documented in the plan's Section 13.8 (the 4-subagent source-manifest fan-out you can greenlight whenever you're ready).
 
-Vault ready to use. The session log at `[/Users/pw/invest/PORTFOLIO_REBALANCE_20260609.md](/Users/pw/invest/PORTFOLIO_REBALANCE_20260609.md)` is the bridge document for any future chat picking up this work.
+Vault ready to use. The session log at `[/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_20260609.md](/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_20260609.md)` is the bridge document for any future chat picking up this work.
 
 ---
 
@@ -2475,7 +2475,7 @@ The original AskQuestion (a few turns back) gave you 4 options:
 | **A. Static vault only** | Clean folder structure, schema, persona cards, theme MOC stubs. Manual populate. ~30-45 min. | The system recorded `a_static` as your answer (chat log shows "Selected option(s): a_static") |
 | **B. Static vault + curated starter pack** | A + pre-seed 30-50 atomic principles researched from web. ~1.5-2 hr. | Not selected |
 | **C. Full pipeline + seed corpus** | Copy the `/mentors` worker pipeline + ingest Berkshire letters, Munger speeches as raw, run distill. ~3-4 hr. Apify for YouTube. | Not selected |
-| **D. Just extend `/Users/pw/mentors`** | No new vault. Add Munger + Buffett as new mentor slugs in your existing vault. ~2 hr. | Not selected |
+| **D. Just extend `/Users/Dhiraj/dev/mentors`** | No new vault. Add Munger + Buffett as new mentor slugs in your existing vault. ~2 hr. | Not selected |
 
 So the recorded selection was A. If that was a misclick or the option text wasn't clear enough, that's on the UX — what matters now is **what do we do next**. You clearly want **C** (full pipeline + ingestion), which is also what the Apify key tells me.
 
@@ -2547,7 +2547,7 @@ For each transcribed video, create `mentors/<mentor>/raw/<slug>.md`:
 
 > **API key handling — the Apify key you pasted is visible in chat history. How should I treat it?**
 > - Session-only — export as env var for this Cursor session, never write to disk. You'll rotate the key after we're done.
-> - Save to .env — write to `/Users/pw/invest/.env` (already in .gitignore) so future sessions/scripts can use it. Slightly less secure but more convenient. ✔
+> - Save to .env — write to `/Users/Dhiraj/dev/invest/.env` (already in .gitignore) so future sessions/scripts can use it. Slightly less secure but more convenient. ✔
 > - macOS Keychain — store via `security add-generic-password`, retrieve via shell command. Most secure but a bit awkward.
 
 Going for it. Phase 1 setup first.
@@ -2703,7 +2703,7 @@ option A
 
 **Cursor**
 
-The execution environment is still broken — the workspace path itself can't be resolved by any tool (Shell, Glob, Read all fail with "Path does not exist: /Users/pw/invest" or hang). This is a Cursor-level state problem I can't fix from inside the chat.
+The execution environment is still broken — the workspace path itself can't be resolved by any tool (Shell, Glob, Read all fail with "Path does not exist: /Users/Dhiraj/dev/invest" or hang). This is a Cursor-level state problem I can't fix from inside the chat.
 
 ## You need to do one of these
 
@@ -2717,8 +2717,8 @@ After reload, just type **"continue"** or **"go"** and I'll proceed with Option 
 
 | State | Where | Survives reload |
 |---|---|---|
-| Phase 1 manifest (1,187 unique videos) | `/Users/pw/invest/data/manifests/youtube-playlists-enumerated.json` | yes |
-| Phase 2 gated manifest (561 passed) | `/Users/pw/invest/data/man
+| Phase 1 manifest (1,187 unique videos) | `/Users/Dhiraj/dev/invest/data/manifests/youtube-playlists-enumerated.json` | yes |
+| Phase 2 gated manifest (561 passed) | `/Users/Dhiraj/dev/invest/data/man
 
 ---
 
@@ -2808,7 +2808,7 @@ The workspace had been **reset** — only the new script remained. Phase 1 & 2 m
 ## What’s on disk now
 
 ```
-/Users/pw/invest/
+/Users/Dhiraj/dev/invest/
 ├── data/
 │   ├── manifests/
 │   │   ├── youtube-playlists-enumerated.json
@@ -2850,7 +2850,7 @@ kind: shell
 status: success
 task_id: 768387
 title: Wait 15min and check if run finished
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/768387.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/768387.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -2863,7 +2863,7 @@ kind: shell
 status: success
 task_id: 919960
 title: Full Apify transcription of 639 videos
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/919960.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/919960.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3032,7 +3032,7 @@ Fixing the vault directory structure after a bad rsync.
 Here's what was completed in this session:
 
 ## 1. Vault schema rebuilt
-Copied the full scaffold from `/Users/pw/Documents/invest/vault/` into `/Users/pw/invest/vault/`:
+Copied the full scaffold from `/Users/Dhiraj/Documents/invest/vault/` into `/Users/Dhiraj/dev/invest/vault/`:
 - `CLAUDE.md`, `README.md`
 - `_system/vault.base` + 3 templates
 - 11 theme MOCs, 2 persona cards, 2 mentor indexes, `positions/README.md`
@@ -3102,7 +3102,7 @@ These need **alternate source URLs** (CNBC archive, official meeting transcripts
 | Position notes | 0 | Needs your holdings thesis work |
 | Partnership letters / CNBC meetings | 0 | Not yet scripted |
 
-Open the vault in Obsidian at `/Users/pw/invest/vault/` — the Bases dashboard at `_system/vault.base` will show raw notes by mentor. Atomic distillation from the 572 raw sources is the highest-value next step if you want to continue.
+Open the vault in Obsidian at `/Users/Dhiraj/dev/invest/vault/` — the Bases dashboard at `_system/vault.base` will show raw notes by mentor. Atomic distillation from the 572 raw sources is the highest-value next step if you want to continue.
 
 ---
 
@@ -3116,7 +3116,7 @@ kind: shell
 status: aborted
 task_id: 417411
 title: Ingest Munger speeches and retry failed YouTube
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/417411.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/417411.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3355,7 +3355,7 @@ I have enough context. Creating a plan for an Apify MCP-backed fallback layer in
 
 **User**
 
-increase the scope of our plan@/Users/pw/.cursor/plans/apify_mcp_fallback_layer_b72e4ceb.plan.md :
+increase the scope of our plan@/Users/Dhiraj/.cursor/plans/apify_mcp_fallback_layer_b72e4ceb.plan.md :
 
 two more things to achieve and plan -> "increasing the ingestion corpus" and "leveraging Apify to ensure the ingestion succeeds for all types of sources that we have"
 
@@ -3472,7 +3472,7 @@ Writing the full expanded plan to the workspace copy since the original plan fil
 
 The plan is expanded. The original file at `~/.cursor/plans/apify_mcp_fallback_layer_b72e4ceb.plan.md` couldn’t be edited directly, so the updated version lives at:
 
-**[`/Users/pw/invest/.cursor/plans/apify_mcp_fallback_layer_expanded.plan.md`](/Users/pw/invest/.cursor/plans/apify_mcp_fallback_layer_expanded.plan.md)**
+**[`/Users/Dhiraj/dev/invest/.cursor/plans/apify_mcp_fallback_layer_expanded.plan.md`](/Users/Dhiraj/dev/invest/.cursor/plans/apify_mcp_fallback_layer_expanded.plan.md)**
 
 Here’s what was added:
 
@@ -3480,7 +3480,7 @@ Here’s what was added:
 
 Your gap analysis is now the plan’s backbone — not just the 111 YouTube failures.
 
-**Supplemental YouTube** from [`Buffett Munger YouTube Learning Resources.md`](/Users/pw/invest/Buffett Munger YouTube Learning Resources.md):
+**Supplemental YouTube** from [`Buffett Munger YouTube Learning Resources.md`](/Users/Dhiraj/dev/invest/Buffett Munger YouTube Learning Resources.md):
 
 - **4 new playlists** to enumerate: Vanderbilt (`PLVRxlfi…`), C-SPAN Howard Buffett (`PLf0o4w…`), Tapio Hellman (`PLdkbf3…`), CNBC Media (`PLVbP05…`)
 - **~35 curated video IDs** in Munger lectures, Buffett lectures, and shareholder proceedings (DJ 2019–2022, BRK 1994/2023–2026, Ross/USC/Harvard)
@@ -3595,7 +3595,7 @@ The Apify MCP Fallback Layer is implemented. Summary:
 4. **Remaining 90 YouTube failures** — mostly deleted/private/TIMESAVER; caption alternates won’t help. STT is the next step once Apify memory is free:
 
 ```bash
-set -a && source /Users/pw/invest/.env && set +a
+set -a && source /Users/Dhiraj/dev/invest/.env && set +a
 python3 data/scripts/08_apify_fallback_router.py --youtube-recovery --batch-size 15
 ```
 
@@ -3641,7 +3641,7 @@ Azure GPT-4.1 is wired in and tested (`azure_ok`). Credentials are stored outsid
 ## Commands
 
 ```bash
-set -a && source /Users/pw/invest/.env && set +a
+set -a && source /Users/Dhiraj/dev/invest/.env && set +a
 
 # Distill atomics from raw notes
 python3 data/scripts/15_distill_atomics_azure.py --limit 20
@@ -3673,7 +3673,7 @@ kind: shell
 status: success
 task_id: 121313
 title: Run YouTube alternate URL retry pass
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/121313.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/121313.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3686,7 +3686,7 @@ kind: shell
 status: aborted
 task_id: 278252
 title: Run full YouTube fallback recovery pipeline
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/278252.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/278252.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3699,7 +3699,7 @@ kind: shell
 status: aborted
 task_id: 944130
 title: Ingest partnership letters with Apify fallback
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/944130.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/944130.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3712,7 +3712,7 @@ kind: shell
 status: aborted
 task_id: 31309
 title: Restart batched YouTube fallback recovery
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/31309.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/31309.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3725,7 +3725,7 @@ kind: shell
 status: aborted
 task_id: 242914
 title: Retry partnership letters via complete PDF
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/242914.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/242914.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3738,7 +3738,7 @@ kind: shell
 status: success
 task_id: 23399
 title: Retry partnership letters after memory freed
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/23399.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/23399.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3773,7 +3773,7 @@ kind: shell
 status: success
 task_id: 376856
 title: Partnership letters ingestion after memory freed
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/376856.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/376856.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -3796,7 +3796,7 @@ kind: shell
 status: success
 task_id: 34528
 title: Retry partnership letters with Azure PDF split
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/34528.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/34528.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4111,7 +4111,7 @@ Unblock batch is largely in motion. Here is what landed and what is still runnin
 ## Recommended next commands (when CNBC batch completes)
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/18_resolve_youtube_via_cnbc.py
 python3 data/scripts/15_distill_atomics_azure.py --limit 50   # prioritize CNBC + partnership + Psychology
 python3 data/scripts/16_ytdlp_whisper_transcribe.py --limit 3  # pilot STT on shortest no-caption first
@@ -4176,7 +4176,7 @@ These are in `ingestion-failures.json` from **pre-buffett.cnbc.com** URL pattern
 To resume:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/09_ingest_cnbc_meetings.py --years 2023,2022,2021,2019,2017,2016,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003,2002,2001,2000,1999,1998,1997,1996,1995,1994
 ```
 
@@ -4249,7 +4249,7 @@ This is a **Cursor ↔ INDmoney MCP** connection error, not your CNBC ingest scr
 
 Your project config:
 
-```1:7:/Users/pw/invest/.cursor/mcp.json
+```1:7:/Users/Dhiraj/dev/invest/.cursor/mcp.json
 {
   "mcpServers": {
     "indmoney": {
@@ -4264,7 +4264,7 @@ Your project config:
 
 1. **Reload Cursor** — `Cmd+Shift+P` → **Developer: Reload Window**
 2. **Reset the MCP server** — **Settings → MCP → `indmoney` → Off → On** (or Remove → re-add)
-3. **Close duplicate sessions** — extra Agent chats, Composer tabs, or a second Cursor window on `/Users/pw/invest` can each hold a stream
+3. **Close duplicate sessions** — extra Agent chats, Composer tabs, or a second Cursor window on `/Users/Dhiraj/dev/invest` can each hold a stream
 4. **Full quit** — `Cmd+Q`, wait ~10s, reopen (clears stale server-side sessions)
 5. **If it keeps happening** — **Settings → Network → Disable HTTP/2** (or set HTTP compatibility to **HTTP/1.0**), restart Cursor
 
@@ -4307,7 +4307,7 @@ That will mark matching deleted YouTube meeting failures as resolved via CNBC.
 **User**
 
 Last login: Tue Jun  9 15:40:20 on ttys018
-pw@PWKTQD7G9KQ1 ~ % cd /Users/pw/invest && set -a && source .env && set +a
+pw@PWKTQD7G9KQ1 ~ % cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/09_ingest_cnbc_meetings.py --years 2023,2022,2021,2019,2017,2016,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005,2004,2003,2002,2001,2000,1999,1998,1997,1996,1995,1994
 Fetching CNBC 2023 (1 urls)...
   -> 139884 chars (apify-multi)
@@ -4448,7 +4448,7 @@ For remaining `no_caption` items that CNBC didn’t cover (non-meeting long vide
 
 **User**
 
-@/Users/pw/.cursor/projects/Users-pw-invest/terminals/2.txt:7-13 
+@/Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/2.txt:7-13 
 
 ---
 
@@ -4465,7 +4465,7 @@ Same bug as the resolve script: it reads `failures` instead of `items`. Fixing i
 **Fixed.** Re-run:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/16_ytdlp_whisper_transcribe.py --limit 3
 ```
 
@@ -4498,7 +4498,7 @@ First run installs `faster-whisper` and downloads audio — can take several min
 
 **User**
 
-@/Users/pw/.cursor/projects/Users-pw-invest/terminals/2.txt:15-116 
+@/Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/2.txt:15-116 
 
 ---
 
@@ -4521,7 +4521,7 @@ Creating a Python 3.11 venv (3.14 breaks pip) and updating the script to use it 
 **Re-run for the remaining meeting item:**
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/16_ytdlp_whisper_transcribe.py --limit 2
 ```
 
@@ -4676,7 +4676,7 @@ kind: shell
 status: success
 task_id: 442307
 title: Start distill batch 50 in background
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/442307.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/442307.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4689,7 +4689,7 @@ kind: shell
 status: success
 task_id: 944257
 title: Arm 15m dynamic corpus loop wake
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/944257.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/944257.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4742,7 +4742,7 @@ The 15-minute sleeper has **expired** and `corpus-loop.log` is empty — the aut
 
 To keep going manually:
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/15_distill_atomics_azure.py --limit 50
 ```
 
@@ -4791,7 +4791,7 @@ kind: shell
 status: success
 task_id: 840672
 title: Arm 15m dynamic loop wake sleeper
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/840672.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/840672.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4821,7 +4821,7 @@ kind: shell
 status: success
 task_id: 10168
 title: Re-arm persistent 15m loop sleeper via nohup
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/10168.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/10168.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4834,7 +4834,7 @@ kind: shell
 status: success
 task_id: 742887
 title: Arm loop sleeper via nohup script
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/742887.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/742887.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4861,7 +4861,7 @@ kind: shell
 status: success
 task_id: 786037
 title: Re-arm loop sleeper after wake fired
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/786037.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/786037.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4912,7 +4912,7 @@ give progress update
 **TLDR:** Raw corpus is **done**. Distillation is **~15% through** the eligible backlog (≈100 of ~659 raw notes touched across all batches). Next step:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/15_distill_atomics_azure.py --limit 50
 ```
 
@@ -4922,7 +4922,7 @@ Each batch takes ~5–8 min and adds ~50 raw notes → ~150 atomics. Want me to 
 
 **User**
 
-@/Users/pw/.cursor/projects/Users-pw-invest/terminals/10.txt:7-154 can we distill all at once
+@/Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/10.txt:7-154 can we distill all at once
 
 ---
 
@@ -4946,7 +4946,7 @@ Background job was killed when the shell exited. Relaunching with proper detachm
 Yes. Use the `--all` flag instead of `--limit 50`:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/15_distill_atomics_azure.py --all
 ```
 
@@ -4956,7 +4956,7 @@ That processes every eligible undistilled note (body ≥1500 chars), skips the ~
 
 **Monitor progress:**
 ```bash
-tail -f /Users/pw/invest/data/scratch/distill-all.log
+tail -f /Users/Dhiraj/dev/invest/data/scratch/distill-all.log
 ```
 
 **Rough ETA:** ~5–8 hours at ~30–45s per note (~1,800 atomics when done).
@@ -4975,7 +4975,7 @@ kind: shell
 status: success
 task_id: 276488
 title: Launch full --all distillation in background
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/276488.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/276488.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -4993,7 +4993,7 @@ The full `--all` job is running now (PID **70259**), working through CNBC meetin
 
 Watch progress with:
 ```bash
-tail -f /Users/pw/invest/data/scratch/distill-all.log
+tail -f /Users/Dhiraj/dev/invest/data/scratch/distill-all.log
 ```
 
 I also stopped a duplicate process that had started in parallel, so only one distillation run is active.
@@ -5002,7 +5002,7 @@ I also stopped a duplicate process that had started in parallel, so only one dis
 
 **User**
 
-@/Users/pw/.cursor/projects/Users-pw-invest/terminals/13.txt:9-32 what happened
+@/Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/13.txt:9-32 what happened
 
 ---
 
@@ -5028,7 +5028,7 @@ Your run stopped on **2012** after finishing **2003–2011**. The background job
 To avoid this again, use only one run. Either watch the background job:
 
 ```bash
-tail -f /Users/pw/invest/data/scratch/distill-all.log
+tail -f /Users/Dhiraj/dev/invest/data/scratch/distill-all.log
 ```
 
 Or, if you prefer your own terminal, stop the background one first:
@@ -5059,7 +5059,7 @@ There was a newer background `--all` on **71709** (partnership letters) — I ki
 No distill processes are running now. When you're ready, start fresh from your terminal:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/15_distill_atomics_azure.py --all
 ```
 
@@ -5169,7 +5169,7 @@ When distillation completes, say something like *“audit the vault architecture
 **User**
 
 ====
-pw@PWKTQD7G9KQ1 invest % cd /Users/pw/invest && set -a && source .env && set +a
+pw@PWKTQD7G9KQ1 invest % cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 python3 data/scripts/15_distill_atomics_azure.py --all
 Eligible undistilled: 564 | processing: 564 | already done: 98
 Distilling buffett-partnership-letter-1969.md...
@@ -6339,7 +6339,7 @@ Running the same command again does **not** remove the limit; only changing `tim
 These three were skipped and are **not** in the manifest, so `--raw` will pick them up:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 
 for stem in \
   berkshire-letter-2018 \
@@ -6382,7 +6382,7 @@ Running all six failed notes with `--force`:
 
 **User**
 
-pw@PWKTQD7G9KQ1 invest % cd /Users/pw/invest && set -a && source .env && set +a
+pw@PWKTQD7G9KQ1 invest % cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 
 for stem in \
   berkshire-letter-2018 \
@@ -6415,7 +6415,7 @@ All three timeout retries succeeded — those notes are done.
 **Still open:** the three letters that returned `-> 0 atomics` earlier. They’re in the manifest with empty `"atomics": []`, so plain `--raw` skips them. Use **`--force`**:
 
 ```bash
-cd /Users/pw/invest && set -a && source .env && set +a
+cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 
 for stem in berkshire-letter-1986 berkshire-letter-1992 berkshire-letter-1997
 do
@@ -6429,7 +6429,7 @@ After that, distillation should be fully complete. If any still show `-> 0 atomi
 
 **User**
 
-pw@PWKTQD7G9KQ1 invest % cd /Users/pw/invest && set -a && source .env && set +a
+pw@PWKTQD7G9KQ1 invest % cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a
 
 for stem in berkshire-letter-1986 berkshire-letter-1992 berkshire-letter-1997
 do

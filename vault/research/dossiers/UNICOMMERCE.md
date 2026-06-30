@@ -115,7 +115,7 @@ The bar is [[opportunity-cost-as-the-master-capital-allocation-filter-djco]] / [
 
 ## Author's voice — what the writers actually argued
 
-Grounded in `/Users/pw/invest/extracted/research/source_captures/UNICOMMERCE.md` (3 free full-text posts + Neel's 8-comment thread).
+Grounded in `/Users/Dhiraj/dev/invest/extracted/research/source_captures/UNICOMMERCE.md` (3 free full-text posts + Neel's 8-comment thread).
 
 - **Uday Chandak — "Intel Inside" (2025-12-02, discloses long, avg ~₹125):** The framing is the "digital toll-booth" / "Build Once, Sell Forever" SaaS-physics case — annuity NRR, negative-working-capital float, heart-transplant switching cost — wrapped in a Peter-Thiel 4-part monopoly test (proprietary 145+ marketplace / 122+ logistics integration knot, network effects, scale economics, "industry standard" brand). His own valuation math is explicit and explicitly aggressive: **FY28 FCF ₹102cr × 30× = ₹3,060cr** vs ~₹1,330cr then (~2.3x), and he *himself flags it "priced for perfection" at ~74x TTM*, working "only on FY28 cash flows, 3-5yr hold." His stated exit rule: governance lapse or price > 200 TTM P/E. Honesty marker: he names his own holding bias.
 - **Uday — "Trojan Horse" (2025-12-05):** A focused defense of Shipway. The market saw "diworsification" (75% GM SaaS buying a 15% GM logistics aggregator); Uday's signal is that it is a **defensive blockade** against Shiprocket's Omuni "free software" bundle. Key line for the moat case: "I would rather own a 25% EBITDA business that owns the entire customer relationship than a 40% EBITDA business that is one bundle-offer away from being evicted." The blended-margin drop ~70%→~50% is "the price of digging a moat."

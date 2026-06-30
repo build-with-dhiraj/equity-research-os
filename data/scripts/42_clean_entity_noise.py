@@ -19,8 +19,8 @@ This is conservative: it only touches an explicit denylist (no heuristic guessin
 that could nuke a real company). Real companies that happen to be one-offs are kept.
 
 Usage:
-  /Users/pw/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py --apply
-  /Users/pw/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py        # dry-run
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py --apply
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py        # dry-run
 """
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 VAULT = ROOT / "vault"
 ENTITIES_DIR = VAULT / "entities"
 GRAPH = ROOT / "data/state/raw_entity_graph.json"

@@ -5,7 +5,7 @@
 - **Pitched-by (per task):** antifragilethinking
 - **Brain model:** general
 - **Capture date:** 2026-06-15
-- **Capture path:** /Users/pw/invest/extracted/research/source_captures/BRANDCONC.md
+- **Capture path:** /Users/Dhiraj/dev/invest/extracted/research/source_captures/BRANDCONC.md
 
 ---
 

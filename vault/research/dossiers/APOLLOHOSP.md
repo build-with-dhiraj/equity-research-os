@@ -149,7 +149,7 @@ Apollo is the best franchise in listed Indian healthcare and, unusually, a hospi
 
 ## Linked data (this review)
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/APOLLOHOSP.md` (antifragilethinking, PAID/teaser; deck + 6 comments gated)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/APOLLOHOSP.md` (antifragilethinking, PAID/teaser; deck + 6 comments gated)
 - Live price & multiples: yfinance APOLLOHOSP.NS ₹8,468.5 (.BO ₹8,467.1), P/E 62.7x, fwd P/E 39.6x, P/B 12.8x, mcap ₹1.22 lakh Cr, EPS ₹135.12, ROE 21.5%, net margin 7.7%, D/E ~85% (15-Jun-2026)
 - Financials (yfinance, ₹cr, FY-end Mar, FY23–FY26): Revenue 16,445→18,862→21,794→25,228; EBIT 1,457→1,791→2,498→3,110; PAT 819→899→1,446→1,942; OCF 1,377→1,920→2,136→2,856; FCF 248→783→424→894; ROCE 13.1%→14.8%→15.5%→19.8%
 - IV (earnings-multiple): low ₹4,054 (30x) / base ₹5,135 (38x) / high ₹6,080 (45x) on TTM EPS ₹135.1; MoS −64.9% vs base; buy-below ≈ ₹6,300

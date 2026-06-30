@@ -62,8 +62,8 @@ This was an 8-round iterative decision process. Each round refined or stress-tes
 ### Round 1 — Connect IndMoney MCP + Portfolio inventory
 
 - Set up **IndMoney MCP** (https://mcp.indmoney.com/mcp) — registered for both:
-  - Claude Code project scope: `/Users/pw/invest/.mcp.json`
-  - Cursor project scope: `/Users/pw/invest/.cursor/mcp.json`
+  - Claude Code project scope: `/Users/Dhiraj/dev/invest/.mcp.json`
+  - Cursor project scope: `/Users/Dhiraj/dev/invest/.cursor/mcp.json`
 - OAuth completed via Cursor UI; 14 IndMoney tools became available
 - Pulled `networth_snapshot` + `networth_holdings(IND_STOCK/MF/US_STOCK)`
 - Cross-referenced top-25 Substack picks vs holdings (11 of 25 owned)
@@ -233,7 +233,7 @@ The reverse-DCF score blends into F2 (Margin of Safety) weighted by confidence:
 4. **Regret matrix** — for STLTECH and TATACOMM: per-action × per-scenario regret (best-other-action minus this-action)
 5. **Minimax regret optimisation** — chose action with smallest max-regret
 
-**DCF engine used**: `/Users/pw/.claude/skills/creating-financial-models/dcf_model.py` (class `DCFModel` — depreciation decoupled from capex, terminal NWC normalised so equity value is monotonic in growth).
+**DCF engine used**: `/Users/Dhiraj/.claude/skills/creating-financial-models/dcf_model.py` (class `DCFModel` — depreciation decoupled from capex, terminal NWC normalised so equity value is monotonic in growth).
 
 ---
 
@@ -243,9 +243,9 @@ The reverse-DCF score blends into F2 (Margin of Safety) weighted by confidence:
 
 | Skill | Path | Purpose |
 |---|---|---|
-| **stock-pick-ranker** | `/Users/pw/.claude/skills/stock-pick-ranker/` | 7-factor rubric, method-appropriate valuation, ranking |
-| **creating-financial-models** | `/Users/pw/.claude/skills/creating-financial-models/` | DCFModel class for forward + reverse DCF |
-| **deep-research** | `/Users/pw/.claude/skills/deep-research/` | Multi-source research with citations (STLTECH dossier) |
+| **stock-pick-ranker** | `/Users/Dhiraj/.claude/skills/stock-pick-ranker/` | 7-factor rubric, method-appropriate valuation, ranking |
+| **creating-financial-models** | `/Users/Dhiraj/.claude/skills/creating-financial-models/` | DCFModel class for forward + reverse DCF |
+| **deep-research** | `/Users/Dhiraj/.claude/skills/deep-research/` | Multi-source research with citations (STLTECH dossier) |
 
 ### 4.2 Subagents dispatched (total: **13 parallel subagents**)
 
@@ -429,35 +429,35 @@ These passed deep research; don't be tempted to sell on temporary weakness:
 
 | File | Purpose |
 |---|---|
-| `/Users/pw/invest/.cursor/mcp.json` | Cursor MCP config (IndMoney) |
-| `/Users/pw/invest/.mcp.json` | Claude Code MCP config (IndMoney) |
-| `/Users/pw/invest/extracted/enriched/batch_8_holdings.json` | Enriched fundamentals for 18 Tier-1 holdings |
-| `/Users/pw/invest/extracted/_holdings_principles_scores.json` | 7-factor scores for 21 Tier-1 holdings |
-| `/Users/pw/invest/PORTFOLIO_REBALANCE_20260609.md` | **This file** |
-| `/Users/pw/Documents/STLTECH_Research_20260609/REPORT.md` | STLTECH deep-research report |
-| `/Users/pw/Documents/STLTECH_Research_20260609/scenario_analysis.json` | STLTECH scenario + regret matrix |
-| `/Users/pw/Documents/STLTECH_Research_20260609/run_manifest.json` | Research run metadata |
+| `/Users/Dhiraj/dev/invest/.cursor/mcp.json` | Cursor MCP config (IndMoney) |
+| `/Users/Dhiraj/dev/invest/.mcp.json` | Claude Code MCP config (IndMoney) |
+| `/Users/Dhiraj/dev/invest/extracted/enriched/batch_8_holdings.json` | Enriched fundamentals for 18 Tier-1 holdings |
+| `/Users/Dhiraj/dev/invest/extracted/_holdings_principles_scores.json` | 7-factor scores for 21 Tier-1 holdings |
+| `/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_20260609.md` | **This file** |
+| `/Users/Dhiraj/Documents/STLTECH_Research_20260609/REPORT.md` | STLTECH deep-research report |
+| `/Users/Dhiraj/Documents/STLTECH_Research_20260609/scenario_analysis.json` | STLTECH scenario + regret matrix |
+| `/Users/Dhiraj/Documents/STLTECH_Research_20260609/run_manifest.json` | Research run metadata |
 
 ### 8.2 Existing pipeline files referenced (don't change unless re-running pipeline)
 
 | File | What it contains |
 |---|---|
-| `/Users/pw/invest/extracted/_final_v2.json` | Final ranked Substack pick universe (45 stocks) |
-| `/Users/pw/invest/extracted/_principles_scores_v2.json` | Substack-pick factor scores |
-| `/Users/pw/invest/extracted/_consolidated.json` | Per-stock thesis (across authors) |
-| `/Users/pw/invest/extracted/_frequency_themes.json` | Cross-author theme clustering |
-| `/Users/pw/invest/extracted/valuation/v2/*.json` | Per-stock reverse-DCF (groups g1-g6) |
-| `/Users/pw/invest/Substack_Stock_Picks.xlsx` | 9-sheet workbook (the renderable deliverable) |
+| `/Users/Dhiraj/dev/invest/extracted/_final_v2.json` | Final ranked Substack pick universe (45 stocks) |
+| `/Users/Dhiraj/dev/invest/extracted/_principles_scores_v2.json` | Substack-pick factor scores |
+| `/Users/Dhiraj/dev/invest/extracted/_consolidated.json` | Per-stock thesis (across authors) |
+| `/Users/Dhiraj/dev/invest/extracted/_frequency_themes.json` | Cross-author theme clustering |
+| `/Users/Dhiraj/dev/invest/extracted/valuation/v2/*.json` | Per-stock reverse-DCF (groups g1-g6) |
+| `/Users/Dhiraj/dev/invest/Substack_Stock_Picks.xlsx` | 9-sheet workbook (the renderable deliverable) |
 
 ### 8.3 Skill files used
 
 | Skill | Key file |
 |---|---|
-| `/Users/pw/.claude/skills/stock-pick-ranker/SKILL.md` | Pipeline definition |
-| `/Users/pw/.claude/skills/stock-pick-ranker/references/rubric.md` | 7-factor rubric anchors |
-| `/Users/pw/.claude/skills/stock-pick-ranker/references/valuation.md` | Method-by-type valuation |
-| `/Users/pw/.claude/skills/creating-financial-models/dcf_model.py` | DCFModel class (fixed: dep ≠ capex, terminal NWC normalised) |
-| `/Users/pw/.claude/skills/deep-research/SKILL.md` | Deep-research methodology |
+| `/Users/Dhiraj/.claude/skills/stock-pick-ranker/SKILL.md` | Pipeline definition |
+| `/Users/Dhiraj/.claude/skills/stock-pick-ranker/references/rubric.md` | 7-factor rubric anchors |
+| `/Users/Dhiraj/.claude/skills/stock-pick-ranker/references/valuation.md` | Method-by-type valuation |
+| `/Users/Dhiraj/.claude/skills/creating-financial-models/dcf_model.py` | DCFModel class (fixed: dep ≠ capex, terminal NWC normalised) |
+| `/Users/Dhiraj/.claude/skills/deep-research/SKILL.md` | Deep-research methodology |
 
 ---
 
@@ -511,4 +511,4 @@ The 3 borderlines (Castrol/Coal India/Bikaji) are the cleanest illustration of t
 
 ---
 
-*Session conducted: 9 June 2026, ~3.5 hours of iterative analysis. Stocks valued at LTPs as of 8 Jun 2026 close (Rs 588.30 for STLTECH etc); live data pulled via IndMoney MCP. All decision logic re-runnable from `/Users/pw/invest/extracted/` + the IndMoney MCP connection.*
+*Session conducted: 9 June 2026, ~3.5 hours of iterative analysis. Stocks valued at LTPs as of 8 Jun 2026 close (Rs 588.30 for STLTECH etc); live data pulled via IndMoney MCP. All decision logic re-runnable from `/Users/Dhiraj/dev/invest/extracted/` + the IndMoney MCP connection.*

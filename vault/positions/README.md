@@ -1,6 +1,6 @@
 # Positions
 
-This folder holds **stock-thesis notes** — the integration layer between the wisdom vault and the parent investing workspace at `/Users/pw/invest/`.
+This folder holds **stock-thesis notes** — the integration layer between the wisdom vault and the parent investing workspace at `/Users/Dhiraj/dev/invest/`.
 
 Every position you hold (or are seriously considering) gets a `<TICKER>.md` note here that cites the Munger/Buffett principles your thesis rests on.
 
@@ -33,7 +33,7 @@ The body has 5 fixed sections (see template): Thesis · Principles this thesis r
 
 ## Why this folder exists
 
-The Connecting Dots and Council of Mentors vaults at `/Users/pw/Connecting Dots/` and `/Users/pw/mentors/` did NOT have this layer. They had wisdom but no place to *operationalize* it.
+The Connecting Dots and Council of Mentors vaults at `/Users/Dhiraj/dev/connecting-dots/` and `/Users/Dhiraj/dev/mentors/` did NOT have this layer. They had wisdom but no place to *operationalize* it.
 
 The pattern here:
 
@@ -53,7 +53,7 @@ Result: every investment thesis is forensically traceable from ticker → princi
 
 ## Integration with the investing pipeline
 
-The parent workspace has a mature pipeline at `/Users/pw/invest/extracted/`. A position note links to the relevant JSONs:
+The parent workspace has a mature pipeline at `/Users/Dhiraj/dev/invest/extracted/`. A position note links to the relevant JSONs:
 
 | Pipeline file | What it gives you |
 |---|---|
@@ -81,9 +81,9 @@ The position note's `cites_principles:` field is the wisdom-vault equivalent of 
 This folder is for **stock theses**. It is NOT for:
 
 - Market commentary, macro views (use `_moc/themes/` instead)
-- General "investing journal" entries (use `/Users/pw/invest/` root-level docs)
+- General "investing journal" entries (use `/Users/Dhiraj/dev/invest/` root-level docs)
 - Munger/Buffett wisdom (use `mentors/<slug>/atomic/`)
-- The session log (lives at `/Users/pw/invest/PORTFOLIO_REBALANCE_*.md`)
+- The session log (lives at `/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_*.md`)
 
 ## Naming convention
 
@@ -103,7 +103,7 @@ Two link patterns matter:
 
 2. **To pipeline data files** — use Markdown links, not wikilinks, since these aren't vault notes:
    ```markdown
-   See `/Users/pw/invest/extracted/enriched/batch_8_holdings.json` for FY26 fundamentals.
+   See `/Users/Dhiraj/dev/invest/extracted/enriched/batch_8_holdings.json` for FY26 fundamentals.
    ```
 
 ## Maintenance

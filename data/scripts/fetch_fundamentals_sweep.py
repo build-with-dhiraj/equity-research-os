@@ -55,7 +55,7 @@ from pathlib import Path
 
 warnings.filterwarnings("ignore")
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCRIPT_DIR = ROOT / "data" / "scripts"
 STATE_DIR = ROOT / "data" / "state"
 OUT = STATE_DIR / "fundamentals_dynamic.json"
@@ -230,7 +230,7 @@ def main(argv: list[str]) -> int:
         import yfinance  # noqa: F401
     except ImportError:
         print("[fatal] yfinance not importable — activate the .venv "
-              "(source /Users/pw/invest/.venv/bin/activate).", file=sys.stderr)
+              "(source /Users/Dhiraj/dev/invest/.venv/bin/activate).", file=sys.stderr)
         return 2
 
     universe = resolve_universe(args)

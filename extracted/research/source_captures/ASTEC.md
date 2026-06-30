@@ -60,7 +60,7 @@ Empty via token-less API (`{"comments":[],"automod_hidden_comments":[]}`).
 
 ## PROVENANCE / CROSS-REFERENCES (from prior workspace audit)
 
-From `/Users/pw/invest/extracted/research/value_prescreen.json` and `keeper_remaining.json` —
+From `/Users/Dhiraj/dev/invest/extracted/research/value_prescreen.json` and `keeper_remaining.json` —
 ASTEC was previously logged under this same writer:
 
 - **Writer:** Sajal Kapoor (antifragilethinking) — paywalled: false (the wrapper is free; deep note paid)
@@ -152,4 +152,4 @@ Substack session. Flag: comment intelligence for this pitch is UNAVAILABLE throu
 Writer's own title is the warning: **"cheap" here is an illusion.** Brain agrees on every axis — no moat/quality signal, negative ROCE/FCF, weak balance sheet, forward P/E ~43x leaves no MoS, and opportunity cost vs an existing quality holding is steep. This screens as a **WATCH (cyclical-recovery option backed by Godrej survival), not a BUY** — the narrowing FY26 losses are the only positive, and they don't yet clear the IRR-beats-Nifty gate.
 
 ### Capture path
-`/Users/pw/invest/extracted/research/source_captures/ASTEC.md`
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/ASTEC.md`

@@ -59,7 +59,7 @@ There is no thesis to defend. The named source writer never pitched this company
 
 This is the load-bearing fact of the dossier and it must not be glossed.
 
-**antifragilethinking has never written about Brand Concepts.** The capture (`/Users/pw/invest/extracted/research/source_captures/BRANDCONC.md`) verified this exhaustively:
+**antifragilethinking has never written about Brand Concepts.** The capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/BRANDCONC.md`) verified this exhaustively:
 - **223 valid-dated unique posts** retrieved (archive range 2025-10-02 → 2026-06-14; nothing older surfaces).
 - **Metadata search** (title/subtitle/SEO fields) across all 223 → **0 hits** on `brand\s*concepts?`.
 - **Full-body search** (body_html + paid teasers + description, HTML-stripped) across **197 of 223 fetched** → **0 hits**. The 26 misses were Substack rate-limit 429s on pharma posts (IEX, Laurus, Aether, Tejas), not hidden content. Paid-teaser capture was confirmed working (Divi's `only_paid` post returns its teaser), so a paid pitch would have been caught.
@@ -141,7 +141,7 @@ Two independent reasons converge. First, the **source premise fails**: antifragi
 
 ## Linked pipeline data
 
-- **Source capture (load-bearing):** `/Users/pw/invest/extracted/research/source_captures/BRANDCONC.md` — verified-null source result (antifragilethinking, 223 posts / 197 bodies searched, 0 hits), live fundamentals, brain consult.
+- **Source capture (load-bearing):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/BRANDCONC.md` — verified-null source result (antifragilethinking, 223 posts / 197 bodies searched, 0 hits), live fundamentals, brain consult.
 - **Live financials (yfinance, 15-16 Jun 2026):** price ₹178.47 (NSE) / ₹179.1 (BSE); 52-wk ₹442.9/₹175.8; mcap ~₹224cr; P/E 210.7x; P/B 2.70x; D/E 219.5%; ROE 1.3%; net margin 0.31%; revenue ₹348cr (+6.2%).
 - **Quality trajectory:** ROCE 42.3%→25.8%→14.6%→11.6% (FY23-FY26); PAT 9.8→12.0→5.2→1.1 cr; OCF +11.7→−2.7→−2.8→−11.6 cr; FCF +2.7→−22.7→−31.3→−30.5 cr.
 - **Brain consult** (`http://127.0.0.1:8077/consult`, model "general"): conviction, margin-of-safety, opportunity-cost, inversion steps — all `cites_principles` slugs are real returned atomic notes (see frontmatter).

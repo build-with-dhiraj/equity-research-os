@@ -142,7 +142,7 @@ TechNVision fails Filters 2, 3, 5, and 6 outright and clears 1 and 4 only as par
 
 ## Linked source & data
 
-- Source capture (both articles FULL — both free/everyone — plus all comments): `/Users/pw/invest/extracted/research/source_captures/TECHNVI.md`
+- Source capture (both articles FULL — both free/everyone — plus all comments): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/TECHNVI.md`
 - Live price verified: yfinance `501421.BO` = Rs 5,398 (13-Jun-2026); NSE/.BO "TECHNVI" delisted/unmapped
 - Fundamentals (from capture): Rev FY23 151.6 → FY24 192.8 → FY25 227.8 → FY26 269.3 cr; PAT FY23 0.22 / FY24 13.5 (one-off) / FY25 0.11 / FY26 0.22 cr; ROE ~1.44%; equity Rs 15cr; debt Rs 19.8cr; FCF FY26 −37.5cr
 - Brain principles (`:8077`, model general): conviction, margin-of-safety, opportunity-cost, inversion steps — all cited slugs are real returned atomics

@@ -11,7 +11,7 @@ creates/updates entity hub-notes in vault/entities/<slug>.md. Idempotent: skips
 notes that already have `applies_to_model`. Resumable.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   python3 data/scripts/40_entity_checklist_layer.py --limit 40
   python3 data/scripts/40_entity_checklist_layer.py --all
   python3 data/scripts/40_entity_checklist_layer.py --grep bank --limit 50
@@ -19,7 +19,7 @@ Usage:
 from __future__ import annotations
 import argparse, json, re, sys
 from pathlib import Path
-ROOT = Path("/Users/pw/invest"); sys.path.insert(0, str(ROOT / "data/scripts"))
+ROOT = Path("/Users/Dhiraj/dev/invest"); sys.path.insert(0, str(ROOT / "data/scripts"))
 from azure_llm import chat  # noqa: E402
 
 ATOMIC = sorted(ROOT.glob("vault/mentors/*/atomic/*.md"))
