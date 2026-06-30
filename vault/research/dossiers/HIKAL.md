@@ -133,7 +133,7 @@ Hikal fails the moat, management, margin-of-safety and opportunity-cost filters;
 
 ## Linked pipeline data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/HIKAL.md` (antifragilethinking / Sajal Kapoor, "The Never-Performers: Hikal and Kopran", 2025-11-14, free podcast; full 4,864-word auto-transcript; 0 comments, 220 ❤ / 7 restacks)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/HIKAL.md` (antifragilethinking / Sajal Kapoor, "The Never-Performers: Hikal and Kopran", 2025-11-14, free podcast; full 4,864-word auto-transcript; 0 comments, 220 ❤ / 7 restacks)
 - Live financials (yfinance, 13-Jun-2026): price ₹183.99, mcap ~₹2,269cr, 52-wk ₹146–382, P/B 1.89, book ₹97.4, fwd P/E ~20.4
 - Financials trend: Revenue (cr) FY23 2,005 → FY24 1,769 → FY25 1,844 → FY26 1,695; Operating income FY25 ₹194cr → FY26 ₹57cr; EBIT FY26 −₹16cr; Net income FY26 −₹49cr (vs +₹91cr FY25); FCF FY25 +143 / FY26 +154; total debt ₹765 → ₹684cr; equity ₹1,199cr
 - ROCE (EBIT/(Eq+Debt)): FY23 7.8% → FY24 7.4% → FY25 9.8% → FY26 −0.9%

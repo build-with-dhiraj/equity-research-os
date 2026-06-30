@@ -3,8 +3,8 @@
 import json, glob, re, subprocess
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
-GDRIVE = Path("/Users/pw/invest/tools/sheets-bridge")
+ROOT = Path("/Users/Dhiraj/dev/invest")
+GDRIVE = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge")
 ORDER_DASH = json.load(open(ROOT / "extracted/portfolio/consolidation_order_20260619.json"))
 GRADES = {g["ticker"]: g for g in json.load(open(ROOT / "extracted/portfolio/v2_regrade_20260619.json"))}
 FUND = json.load(open(ROOT / "extracted/portfolio/fundamentals_holdings_t1_20260619.json"))

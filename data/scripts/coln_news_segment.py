@@ -46,7 +46,7 @@ from pathlib import Path
 # Paths (resolved the same way the sibling scripts do)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
 DB_FILE = REPO_ROOT / "data" / "state" / "event_index.sqlite"
 TAXONOMY_FILE = REPO_ROOT / "data" / "config" / "event_taxonomy.json"
 

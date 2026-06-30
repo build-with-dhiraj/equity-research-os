@@ -135,7 +135,7 @@ Sansera is the rare case where the *business* narrative is genuinely attractive 
 
 ## Source capture
 
-`/Users/pw/invest/extracted/research/source_captures/SANSERA.md` — antifragilethinking, 3 posts, all audio-only with zero written body and zero comments. Author's voice (from titles): "The Map. The Territory. The One Thing." (structured deep-dive) + "Sansera Isn't Diversifying. It's Compounding Capabilities." (the title IS the thesis — bull rebuttal to the diworsification bear case). Comment-thread signal: NONE (zero comments across all three posts; no reader validation or pushback exists).
+`/Users/Dhiraj/dev/invest/extracted/research/source_captures/SANSERA.md` — antifragilethinking, 3 posts, all audio-only with zero written body and zero comments. Author's voice (from titles): "The Map. The Territory. The One Thing." (structured deep-dive) + "Sansera Isn't Diversifying. It's Compounding Capabilities." (the title IS the thesis — bull rebuttal to the diworsification bear case). Comment-thread signal: NONE (zero comments across all three posts; no reader validation or pushback exists).
 
 ## Related
 - Framework: [[buffett-munger-checklist]] · Funnel: [[watchlist]]

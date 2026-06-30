@@ -9,8 +9,8 @@ import urllib.request
 from datetime import datetime, timezone
 
 API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
-ENUM_PATH = "/Users/pw/invest/data/manifests/youtube-playlists-enumerated.json"
-OUT_PATH = "/Users/pw/invest/data/manifests/youtube-videos-gated.json"
+ENUM_PATH = "/Users/Dhiraj/dev/invest/data/manifests/youtube-playlists-enumerated.json"
+OUT_PATH = "/Users/Dhiraj/dev/invest/data/manifests/youtube-videos-gated.json"
 
 MIN_DURATION_SEC = 300      # 5 min — drop shorts/fluff
 MAX_DURATION_SEC = 28800    # 8 hr — keep full Berkshire meetings

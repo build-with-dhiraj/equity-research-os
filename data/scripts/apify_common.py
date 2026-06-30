@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 REGISTRY_PATH = ROOT / "data/config/apify-actor-registry.json"
 FAILURES_PATH = ROOT / "data/manifests/ingestion-failures.json"
 ROUTING_PATH = ROOT / "data/manifests/ingestion-routing.json"

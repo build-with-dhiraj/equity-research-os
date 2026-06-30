@@ -11,7 +11,7 @@ Actor: supreme_coder/youtube-transcript-scraper
   - Transcribes even when auto-captions are missing (uses speech-to-text fallback).
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
 
   # Smoke test (3 videos)
   python3 data/scripts/03_apify_transcribe.py --smoke
@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 GATED_MANIFEST = ROOT / "data/manifests/youtube-videos-gated.json"
 TRANSCRIPTS_DIR = ROOT / "data/transcripts"
 APIFY_RUNS_DIR = ROOT / "data/apify_runs"

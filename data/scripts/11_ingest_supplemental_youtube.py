@@ -15,7 +15,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 from apify_common import actor_ref, load_token, wait_for_run  # noqa: E402

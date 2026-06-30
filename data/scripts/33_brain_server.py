@@ -74,7 +74,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/Dhiraj/dev/invest
 sys.path.insert(0, str(SCRIPT_DIR))
 
 DEFAULT_HOST = "127.0.0.1"

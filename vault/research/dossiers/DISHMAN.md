@@ -141,7 +141,7 @@ DCAL fails the filters that decide ownership. **Moat: fail** — a two-decade re
 
 ## Capture & data provenance
 
-- **Gather capture:** `/Users/pw/invest/extracted/research/source_captures/DISHMAN.md` (antifragilethinking dedicated note + teaser, yfinance fundamentals, brain principles)
+- **Gather capture:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/DISHMAN.md` (antifragilethinking dedicated note + teaser, yfinance fundamentals, brain principles)
 - **Live price:** yfinance DCAL.NS Rs 180.24 / DCAL.BO Rs 180.05 (15-Jun-2026), re-verified this session
 - **Fundamentals (yfinance, FY ending Mar):** Revenue 2,315→2,544→2,712→2,932 (FY23→FY26); PAT −30 / −153 / +3 / +97; FCF −354 / +76 / +155 / +225; capex −620 / −303 / −217 / −267; ROE 1.6%, ROA 1.3%, OPM 8.7%, net margin 3.3%, P/E 29 trailing / 14.4 fwd, P/B 0.42, D/E 46, mcap ~Rs 2,826cr
 - **Brain consults (model `general`, all non-degraded, this session):** conviction / margin-of-safety / opportunity-cost / inversion — every slug in `cites_principles` is a real returned atomic note

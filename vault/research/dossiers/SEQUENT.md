@@ -132,7 +132,7 @@ Munger's inversion ([[beware-inconsistency-avoidance]] — don't cling to a thes
 
 ## Linked data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/SEQUENT.md` (antifragilethinking paid post 187102750; body unretrievable; 0 comments; yfinance 512529.BO FY23–FY26; brain consult model "general", not degraded)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SEQUENT.md` (antifragilethinking paid post 187102750; body unretrievable; 0 comments; yfinance 512529.BO FY23–FY26; brain consult model "general", not degraded)
 - Live price: ₹249.95 (BSE 512529.BO, verified 12-Jun-2026; NSE VIYA / SEQUENT.NS returned no Yahoo data — BSE-only resolvable)
 - Brain (:8077, "general"): conviction → [[seek-enduring-moats]], [[judge-management-by-capital-allocation-and-owner-treatment]]; MoS → [[wonderful-businesses-at-fair-prices]], [[seek-quality-businesses-at-sensible-prices]]; opp-cost → [[opportunity-cost-as-the-master-capital-allocation-filter-djco]], [[opportunity-cost-and-capital-allocation]]; inversion → [[beware-inconsistency-avoidance]], [[actively-seek-disconfirming-evidence]] (all 8 slugs verified present in vault)
 

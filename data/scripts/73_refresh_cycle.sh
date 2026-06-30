@@ -34,7 +34,7 @@
 # =============================================================================
 set -uo pipefail   # NOT -e: we want every stage to run and be logged, then roll up.
 
-REPO_ROOT="/Users/pw/invest"
+REPO_ROOT="/Users/Dhiraj/dev/invest"
 PY="${REPO_ROOT}/.venv/bin/python"
 SCRIPTS="${REPO_ROOT}/data/scripts"
 
@@ -81,7 +81,7 @@ log "[start] 73_refresh_cycle  apply=${REFRESH_APPLY:-0}  publish_sheet=${PUBLIS
 PAUSED=$("${PY}" - "${STATE_MD}" <<'PYEOF'
 import sys
 from pathlib import Path
-sys.path.insert(0, "/Users/pw/invest/data/scripts")
+sys.path.insert(0, "/Users/Dhiraj/dev/invest/data/scripts")
 from importlib import import_module
 mod = import_module("71_refresh_orchestrator")
 print("1" if mod.loop_paused(Path(sys.argv[1])) else "0")

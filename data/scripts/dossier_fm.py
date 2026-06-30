@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 DOSSIER_DIR = ROOT / "vault/research/dossiers"
 VALID_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"})
 MOS_MISSING = -9999.0

@@ -110,6 +110,6 @@ for tk, sym in TICKERS.items():
     out[tk] = rec
     time.sleep(0.4)
 
-with open("/Users/pw/invest/data/scripts/verify_12_out.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/data/scripts/verify_12_out.json", "w") as f:
     json.dump(out, f, indent=2)
 print("WROTE verify_12_out.json")

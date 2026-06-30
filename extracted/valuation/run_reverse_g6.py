@@ -26,7 +26,7 @@ STEP 3 verdict vs demonstrated 3Y rev CAGR:
         1.1-1.5 Demanding(2-2.5); >1.5x OR implied>30% -> Heroic(1-1.5).
 """
 import sys, json
-sys.path.insert(0, "/Users/pw/.claude/skills/creating-financial-models")
+sys.path.insert(0, "/Users/Dhiraj/.claude/skills/creating-financial-models")
 from dcf_model import DCFModel
 
 RFR = 0.069
@@ -330,6 +330,6 @@ for spec in SPECS:
     })
 
 print("=" * 120)
-with open("/Users/pw/invest/extracted/valuation/v2/_g6_reverse_partial.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/_g6_reverse_partial.json", "w") as f:
     json.dump(out, f, indent=2, ensure_ascii=False)
 print("WROTE partial reverse-DCF block -> v2/_g6_reverse_partial.json")

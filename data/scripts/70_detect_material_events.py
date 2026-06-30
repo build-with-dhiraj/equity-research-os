@@ -75,7 +75,7 @@ CLI
   python 70_detect_material_events.py --test                # self-contained unit test (temp db)
 
 ENV/VENV (repo pattern, mirrors 44_price_alerts.py)
-  Run under the repo venv:  /Users/pw/invest/.venv/bin/python data/scripts/70_detect_material_events.py
+  Run under the repo venv:  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/70_detect_material_events.py
   No creds needed here (the MCP fetch is done by the agent, not this script). If a future
   fetch-in-script path needs .env, follow the repo pattern: `set -a && source .env`.
 
@@ -95,7 +95,7 @@ from pathlib import Path
 # Paths (mirror 44_price_alerts.py / 61_harvest_primary_research.py)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 CONFIG_DIR = REPO_ROOT / "data" / "config"
 

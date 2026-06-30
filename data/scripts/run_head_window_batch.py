@@ -36,7 +36,7 @@ from dossier_fm import (
 from extract_dashboard_why import extract_why_from_dossier
 from v2_grade_schema import load_grill_slugs, normalize_slug
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCOPE = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
 MODEL_MAP = ROOT / "extracted/portfolio/head_window_model_map.json"
 GRILL_DIR = ROOT / "extracted/grilling"

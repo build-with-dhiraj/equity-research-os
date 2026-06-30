@@ -146,7 +146,7 @@ Conviction is **3** (not higher) because the moat, while real, is **on probation
 
 ## Linked pipeline data
 
-- Source capture (provenance, thesis, fundamentals, brain principles): `/Users/pw/invest/extracted/research/source_captures/CONCORDBIO.md`
+- Source capture (provenance, thesis, fundamentals, brain principles): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CONCORDBIO.md`
 - Pitched by: antifragilethinking = **Sajal Kapoor** (paywalled CDMO/fermentation cluster; public proxy = prabhat.substack.com; concall-question footprint). Brain model: general.
 - Live financials: yfinance CONCORDBIO.NS (16-Jun-2026): price ₹1,380.2, mcap ₹14,439 Cr, P/E 55.7, fwd P/E 32.7, P/B 7.18, EPS ₹24.77, BV ₹192, ~debt-free
 - 4-yr history (yfinance): Rev 831→998→1,200→1,055 Cr; PAT 240→308→372→261 Cr; FCF 101→180→133→172 Cr; ROCE 23→24.8→24.4→14.2%

@@ -15,8 +15,8 @@ transcript is about these themes" rather than claiming the transcript IS those a
 SAFETY: identical body-byte-preservation contract as 27 (rewrite fm block only, assert
 sha256(body) unchanged, abort file on any body drift). Idempotent: merge-dedupe existing topics.
 
-  /Users/pw/invest/.venv/bin/python data/scripts/28_anchor_raw_notes.py \
-    --vault /Users/pw/invest/vault [--apply]
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/28_anchor_raw_notes.py \
+    --vault /Users/Dhiraj/dev/invest/vault [--apply]
 Dry run unless --apply.
 """
 from __future__ import annotations

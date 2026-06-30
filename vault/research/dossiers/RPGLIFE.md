@@ -162,7 +162,7 @@ RPG Life Sciences is a *good* business carried by a *great, now-departed* manage
 
 ## Linked data
 
-- Source capture (author voice + comment thread + fundamentals + brain): `/Users/pw/invest/extracted/research/source_captures/RPGLIFE.md`
+- Source capture (author voice + comment thread + fundamentals + brain): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/RPGLIFE.md`
 - Pitch (FREE, full body): https://antifragilethinking.substack.com/p/rpg-life-thinking-slow-compounding (2026-01-30, post 186058354, 0 comments / 75 reactions)
 - Secondary (PAID, 12 paywalled comments): https://antifragilethinking.substack.com/p/views-and-updates-privi-rpg-and-incredible (2025-05-06, post 162967291)
 - Live financials (yfinance RPGLIFE.NS, 2026-06-16): price ₹2,297.70; mcap ₹3,800cr; P/E 33.0 (fwd 80); P/B 6.3; EPS ₹69.6; book ₹366; ROE 20.3%; ROA 10.8%; net margin 16.3%; cash ₹275cr vs debt ₹20cr (net cash)

@@ -61,7 +61,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 BUDGET_FILE = STATE_DIR / "token_budget.json"
 TRIPPED_FILE = STATE_DIR / "token_budget.json.tripped"

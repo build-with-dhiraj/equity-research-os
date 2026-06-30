@@ -1,6 +1,6 @@
 # Munger + Buffett Wisdom Vault
 
-A second-brain of wisdom from Charlie Munger and Warren Buffett, designed to be the citation backbone for every investing decision in the parent workspace at `/Users/pw/invest/`.
+A second-brain of wisdom from Charlie Munger and Warren Buffett, designed to be the citation backbone for every investing decision in the parent workspace at `/Users/Dhiraj/dev/invest/`.
 
 > [!info] Quick orientation
 > - **Schema**: see [[CLAUDE]] for the load-bearing rules. Read it first.
@@ -11,7 +11,7 @@ A second-brain of wisdom from Charlie Munger and Warren Buffett, designed to be 
 
 1. **Hold wisdom verbatim** — Berkshire letters, Munger speeches, annual meetings, interviews — captured in `mentors/<slug>/raw/` and never edited after capture.
 2. **Distill principles** — one claim per note in `mentors/<slug>/atomic/`, each citing back to a specific paragraph (`^p-N`) or timestamp (`^ts-N`) in a raw source.
-3. **Anchor stock theses** — every position note in `positions/` cites the principles its conviction rests on. The investing pipeline (in `/Users/pw/invest/extracted/`) and this vault are now linked by `cites_principles:`.
+3. **Anchor stock theses** — every position note in `positions/` cites the principles its conviction rests on. The investing pipeline (in `/Users/Dhiraj/dev/invest/extracted/`) and this vault are now linked by `cites_principles:`.
 
 ## Folder layout (at a glance)
 
@@ -50,7 +50,7 @@ The Bases dashboard surfaces:
 
 ## The populating workflow (your day-to-day)
 
-The vault is built. Filling it is your ongoing work. The pattern from `/Users/pw/mentors/`:
+The vault is built. Filling it is your ongoing work. The pattern from `/Users/Dhiraj/dev/mentors/`:
 
 ```mermaid
 flowchart TD
@@ -124,11 +124,11 @@ Fixed slugs. See [[CLAUDE]] Section 9 for the rubric-factor mapping.
 
 ## Workspace conventions to inherit
 
-This vault sits inside the `/Users/pw/invest` workspace, which has its own conventions:
+This vault sits inside the `/Users/Dhiraj/dev/invest` workspace, which has its own conventions:
 
-- The `stock-pick-ranker` skill at `/Users/pw/.claude/skills/stock-pick-ranker/` uses a 7-factor rubric (F1 Moat 0.20, F3 Capital Efficiency 0.20, F2 Margin of Safety 0.15, F4 Antifragility 0.15, F6 Management 0.10, F5 Asymmetry 0.10, F7 Convergence 0.10). The 11 theme MOCs here anchor those factors.
-- The pipeline JSONs live in `/Users/pw/invest/extracted/`. The vault doesn't duplicate them — `position` notes reference them.
-- Session decisions are logged in `/Users/pw/invest/PORTFOLIO_REBALANCE_*.md` files. Those are NOT vault content; they're session-level records.
+- The `stock-pick-ranker` skill at `/Users/Dhiraj/.claude/skills/stock-pick-ranker/` uses a 7-factor rubric (F1 Moat 0.20, F3 Capital Efficiency 0.20, F2 Margin of Safety 0.15, F4 Antifragility 0.15, F6 Management 0.10, F5 Asymmetry 0.10, F7 Convergence 0.10). The 11 theme MOCs here anchor those factors.
+- The pipeline JSONs live in `/Users/Dhiraj/dev/invest/extracted/`. The vault doesn't duplicate them — `position` notes reference them.
+- Session decisions are logged in `/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_*.md` files. Those are NOT vault content; they're session-level records.
 
 ## Maintenance schedule (the only thing the README maintains)
 

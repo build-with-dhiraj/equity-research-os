@@ -92,7 +92,7 @@ The decisive filter. Buffett's [[opportunity-cost-and-capital-allocation]] says 
 
 ## Author's voice — what the writer(s) actually argued
 
-Grounded in the captured source `/Users/pw/invest/extracted/research/source_captures/AARTIDRUGS.md`.
+Grounded in the captured source `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AARTIDRUGS.md`.
 
 **rtomar (Rohit Tomar)** — *"The Small-Cap Pharma Stock is hiding at 16x PE Earnings"* (2026-04-22, FREE / full body captured). A comprehensive, well-structured long-form bull pitch. His actual argument, in his own logic:
 - **The setup is a depressed multiple on a depressed margin.** He explicitly frames it as a 16x-PE stock where both the earnings *and* the multiple are cyclically low — a double-discount.
@@ -164,7 +164,7 @@ Aarti Drugs clears Circle (1), Owner-Earnings (3) and Management (4) convincingl
 
 ## Linked data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/AARTIDRUGS.md` (rtomar full free body + 3-comment thread; antifragilethinking mislabel finding)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AARTIDRUGS.md` (rtomar full free body + 3-comment thread; antifragilethinking mislabel finding)
 - Live financials: yfinance AARTIDRUGS.NS, 13-Jun-2026 (price 371.7, mcap 3,392cr, P/E 17.4x, ROCE ~11.5%, CFO/PAT 4yr ~141%, D/E 0.37, EBITDA margin 12.1%)
 - Brain (:8077, model general): conviction / margin-of-safety / opportunity-cost / inversion steps — all cited slugs verified present in `vault/mentors/*/atomic/`
 

@@ -212,8 +212,8 @@ The article attracted 11 substantive comments (Jan–May 2026). Key signals:
 - The Megatrend Investor, Jan 15 2026 — Water Megatrend article (Sachin Malik): https://themegatrendinvestor.substack.com/p/water-megatrend
 - Alpha Spread / MarketScreener — 6-analyst consensus buy, avg target Rs 1,831.50 (range Rs 1,626-2,208): https://www.alphaspread.com/security/nse/wabag/analyst-estimates
 - Simply Wall St — fair value Rs 901 (2-stage FCFE); different methodology, more conservative: https://simplywall.st/stocks/in/utilities/nse-wabag/va-tech-wabag-shares
-- Extracted enriched data: `/Users/pw/invest/extracted/enriched/batch_5.json` (as_of Jun 2026)
-- Pipeline valuation: `/Users/pw/invest/extracted/valuation/v2/g3.json` (reverse-DCF, WABAG entry)
+- Extracted enriched data: `/Users/Dhiraj/dev/invest/extracted/enriched/batch_5.json` (as_of Jun 2026)
+- Pipeline valuation: `/Users/Dhiraj/dev/invest/extracted/valuation/v2/g3.json` (reverse-DCF, WABAG entry)
 
 ---
 

@@ -104,7 +104,7 @@ Measured against the user's own #1 idea — IGI (wide trust-moat, ROCE 30-64%, n
 
 ## Author's voice — what the writers actually argued
 
-Grounded in the capture file `/Users/pw/invest/extracted/research/source_captures/TARSONS.md`.
+Grounded in the capture file `/Users/Dhiraj/dev/invest/extracted/research/source_captures/TARSONS.md`.
 
 **rtomar (Rohit Tomar — the substantive, free, fully-readable bull, but a *qualified* one):** His post "The ₹4,000 Crore That Vanished" is a clean J-curve thesis: the 82% drawdown / 80% PAT collapse is "a mathematical inevitability — a temporary accounting consequence" of a deliberate ₹700 Cr capex cycle (Panchla + Amta land, new plants, Nerbe Hamburg acquisition closed 1-Jan-2024), NOT business decline. Depreciation ₹22→₹87 (→₹110) Cr and interest ₹4→₹22 Cr mechanically strangle PAT; the PE of "47x" is "a mathematical illusion." He argues every non-PAT lens says cheap: P/B 1.6x, EV/EBITDA <10x, P/S 2.5x, CFO/PAT 131%, zero pledge, 48% promoter. Three catalysts: (1) cell-culture/bioprocess pivot doubles TAM, revenue from Q4-FY26; (2) Nerbe margin arbitrage (9-10% → swap in Indian product → mid-40s%); (3) operating leverage to ₹800-1,000 Cr revenue by FY30. **Crucially, his own stance is NOT a buy:** "not yet a screaming buy, but actively worth deep-tracking," explicitly waiting for "another 30-50% drop" for real margin of safety, and naming a hard monitorable — **"If you see debt going UP from here instead of slowly coming down, the thesis breaks."** His four-filter framework (market leader / clean governance / comfortable valuation / contrarian-with-catalysts) is the lens; he believes Tarsons ticks all four "right now."
 
@@ -147,7 +147,7 @@ Tarsons is the rare combination of a *real* moat (Filters 1, 2, 4 pass; the pick
 
 ## Linked pipeline data
 
-- Source capture (primary): `/Users/pw/invest/extracted/research/source_captures/TARSONS.md` (rtomar full body + 14-comment thread; antifragilethinking ×2 paywalled)
+- Source capture (primary): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/TARSONS.md` (rtomar full body + 14-comment thread; antifragilethinking ×2 paywalled)
 - Live price: yfinance `TARSONS.NS` ₹205.35 (13-Jun-2026); mcap ~₹1,093 Cr; 52-wk ₹164.45-402.85
 - Financials (from gather): PAT FY23-26 ₹80.7→42.6→29.8→14.3 Cr; Revenue ₹281→295→392→423 Cr; EBIT ₹113→71→64→44 Cr (ROCE ~4.3%); OCF ₹76→103→114→118 Cr; FCF -114→-82→-38→-7 Cr; Debt ₹111→269→339→393 Cr (rising); EBITDA margin ~27.9%; P/B 1.76x; CFO/PAT 131% (FY20-25)
 

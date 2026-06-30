@@ -7,7 +7,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 FAILURES = ROOT / "data/manifests/ingestion-failures.json"
 WHISPER_REG = ROOT / "data/manifests/whisper-transcripts.json"
 RAW = ROOT / "vault/mentors/warren-buffett/raw"

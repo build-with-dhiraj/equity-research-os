@@ -7,7 +7,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 PROGRESS = ROOT / "data/manifests/transcription-progress.json"
 BERKSHIRE = ROOT / "data/manifests/berkshire-letters.json"
 GATED = ROOT / "data/manifests/youtube-videos-gated.json"

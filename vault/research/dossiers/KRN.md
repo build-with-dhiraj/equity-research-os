@@ -36,7 +36,7 @@ created: 2026-06-16
 - "Customer concentration / commoditisation: "fin-and-tube heat-exchanger coils are a buildable, competable component; a large OEM customer in-sources or a competitor adds capacity and the 18% operating margin compresses."
 - "The data-centre / AI-cooling demand narrative that justifies the ~102x multiple proves thinner than priced (the writer's own probable exit-note thesis: "Acemoglu ~5% of tasks automated/decade, 60% of firms see little benefit) → multiple compresses violently from 'priced for perfection.'"
 pitched_by: antifragilethinking
-source_capture: /Users/pw/invest/extracted/research/source_captures/KRN.md
+source_capture: /Users/Dhiraj/dev/invest/extracted/research/source_captures/KRN.md
 cites_principles:
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[superior-management-matters-more-in-complex-businesses]]"
@@ -156,7 +156,7 @@ KRN is a genuinely good *business situation* — a focused, 71%-promoter-owned h
 
 ## Linked pipeline data
 
-- Source capture (binding): `/Users/pw/invest/extracted/research/source_captures/KRN.md` — antifragilethinking primary pitch (id 193661563, PAID, gated body + comments) + probable exit note (id 195609183, PAID, free teaser only)
+- Source capture (binding): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/KRN.md` — antifragilethinking primary pitch (id 193661563, PAID, gated body + comments) + probable exit note (id 195609183, PAID, free teaser only)
 - Live financials (yfinance, 16-Jun-2026 `KRN.NS`): price ₹1,256, mcap ₹8,222 cr, trailing P/E 101.6x, forward P/E 36.1x, P/B 13.6x, P/S 13.7x, EPS ₹12.36, ROE 14.3%, profit margin 12.7%, promoter 71.1%, institutions 5.5%, D/E 0.33, cash ₹46 cr / debt ₹187 cr, 52-wk ₹589.8–₹1,405
 - Fundamentals trail (from gather dossier): revenue ₹247→308→430→600 cr (FY23–26, ~34% CAGR); PAT ₹32→39→53→76.5 cr (~33% CAGR); ROCE 62%→38%→15.5%→18%; FCF −9→−53→−130→−361 cr; FY26 capex ₹247 cr, OCF −114 cr; Q4FY26 rev ₹179.5 cr / PAT ₹23.4 cr
 - IRR-gate computation: 5-yr IRR −10.4% (20% g, 25x) to +3.9% (30% g, 35x); clears 10% over 5y only at a 46.6x exit P/E; 10-yr clears 10% only at 25–30% sustained growth + ≥30x exit

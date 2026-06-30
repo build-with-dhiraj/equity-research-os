@@ -266,7 +266,7 @@ Monitor for a price at or below Rs 565 (40% MoS to IV base, conviction-2 thresho
 
 ## Brain consult archive
 
-All json outputs saved in `/Users/pw/invest/extracted/grilling/`:
+All json outputs saved in `/Users/Dhiraj/dev/invest/extracted/grilling/`:
 - `ICICIGI_circle.json` — binding, scoped; 8 principles returned
 - `ICICIGI_conviction.json` — binding, scoped; 8 principles returned
 - `ICICIGI_intrinsic-value.json` — binding, scoped; 8 principles returned

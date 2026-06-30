@@ -86,13 +86,13 @@ import tempfile
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/Dhiraj/dev/invest
 DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 
 # Headless OAuth col-D/E/H/M writer (shares credentials.json + node_modules with the other
 # sanctioned writers). It enforces the 3 safety layers.
 NODE_BIN = os.environ.get("NODE_BIN", "node")
-NODE_WRITER = Path("/Users/pw/invest/tools/sheets-bridge/write_col_dm.mjs")
+NODE_WRITER = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/write_col_dm.mjs")
 
 # LOCKED Action Dashboard identity. col D + E + H + M are the ONLY columns this writer may move.
 DASHBOARD_FILE_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"

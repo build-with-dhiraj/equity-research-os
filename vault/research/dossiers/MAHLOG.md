@@ -155,7 +155,7 @@ The path to a re-rate is narrow and clear: **3-4 quarters of proven margin durab
 
 ## Linked pipeline data
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/MAHLOG.md` (antifragilethinking / Sajal Kapoor; 2 paywalled logistics posts, bodies + comments unrecoverable; live fundamentals + Q4 FY26)
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/MAHLOG.md` (antifragilethinking / Sajal Kapoor; 2 paywalled logistics posts, bodies + comments unrecoverable; live fundamentals + Q4 FY26)
 - Live financials: yfinance MAHLOG.NS (price Rs 348.2, mcap ~Rs 3,455 cr, fwd P/E ~20.8x, ROE 1.3%, net margin 0.03%, ROCE 4-8%; 4yr PAT +26→-55→-36→+2 cr; FCF 48→156→162→115 cr)
 - Latest quarter: Q4 FY26 — revenue Rs 1,791 cr (+14%), EBITDA Rs 112 cr, PAT +Rs 20.2 cr vs -Rs 6.7 cr loss YoY; warehousing 20.4 msf; last-mile EBITDA-positive (univest, ITLN, Business Standard, Construction World, marketsmojo)
 - Calibration peer: `vault/research/dossiers/TVSSCS.md` (direct 3PL peer — conviction 2, moat fail, owner-earnings fail, opp-cost fail; watching) — MAHLOG grades alongside it, differentiated only by genuinely positive FCF vs TVSSCS's heavy debt

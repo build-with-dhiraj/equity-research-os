@@ -9,7 +9,7 @@ created: 2026-06-09
 # Lollapalooza Effects
 
 > [!info] This is a theme Map of Content
-> Theme: `lollapalooza-effects` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F7 Convergence
+> Theme: `lollapalooza-effects` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F7 Convergence
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

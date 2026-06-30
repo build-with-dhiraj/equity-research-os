@@ -141,7 +141,7 @@ AGI Greenpac is a competently-run business in a comprehensible industry, and it 
 
 ## Linked pipeline data
 
-- Source capture (this dossier's evidentiary base): `/Users/pw/invest/extracted/research/source_captures/AGI.md` — 91capital (Nine One Capital) free article 2026-04-09, POST_ID 192697809, 2363 words, 56 reactions, 9 comments (full thread incl. the Rayan Dalal bull rebuttal)
+- Source capture (this dossier's evidentiary base): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/AGI.md` — 91capital (Nine One Capital) free article 2026-04-09, POST_ID 192697809, 2363 words, 56 reactions, 9 comments (full thread incl. the Rayan Dalal bull rebuttal)
 - Live financials (yfinance AGI.NS, 15-Jun-2026): price ₹660.40, mcap ~₹4,275cr, trailing P/E ~12.1x, forward ~10.4x, P/B 1.77x, EPS(TTM) ₹54.37; FY26 rev ₹2,665cr (+5%), PAT ₹352cr, ROCE 18.2%, ROE 14.6%, FCF ₹175cr (down from ₹316cr FY24); Q4 FY26 PAT ₹71.45cr (−21% YoY)
 - Normalised IV model (this grade): LOW ₹193 (15% OPM, 10x) / BASE ₹333 (17% OPM, 12x) / HIGH ₹552 (21% OPM, 13x); CFO/EV cross-check ~8-9% on normalised CFO vs 10% fair bar
 - Vault interrogation (CIO :8077, model "general", all non-degraded): conviction / margin-of-safety / opportunity-cost / inversion steps — all `cites_principles` are real returned atomic slugs

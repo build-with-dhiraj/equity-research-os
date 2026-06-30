@@ -16,7 +16,7 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 from azure_llm import chat, ensure_azure_env  # noqa: E402

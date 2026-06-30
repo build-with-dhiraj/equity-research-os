@@ -10,7 +10,7 @@ below (no more dangling `~/.cursor` references).
 You must supply **two things**:
 
 1. **Google OAuth** → produces `tools/sheets-bridge/credentials.json`
-2. **Azure OpenAI** → `/Users/pw/invest/.secrets/azure-openai.env`
+2. **Azure OpenAI** → `/Users/Dhiraj/dev/invest/.secrets/azure-openai.env`
 
 Neither file is committed (both are gitignored). Redacted templates sit next to each real path
 (`*.EXAMPLE`).
@@ -41,7 +41,7 @@ You need the Desktop-app OAuth client for the Google account that owns the
 4. Save that download as **exactly** this path (drop any browser-added suffix):
 
    ```text
-   /Users/pw/invest/tools/sheets-bridge/gcp-oauth.keys.json
+   /Users/Dhiraj/dev/invest/tools/sheets-bridge/gcp-oauth.keys.json
    ```
 
    The shape must contain `client_id` + `client_secret` (Desktop-app clients wrap these in an
@@ -53,7 +53,7 @@ You need the Desktop-app OAuth client for the Google account that owns the
 With `gcp-oauth.keys.json` in place:
 
 ```bash
-cd /Users/pw/invest/tools/sheets-bridge
+cd /Users/Dhiraj/dev/invest/tools/sheets-bridge
 node auth.js          # (equivalently: npm run auth)
 ```
 
@@ -67,7 +67,7 @@ What happens:
 - On success it writes, with `chmod 600`:
 
   ```text
-  /Users/pw/invest/tools/sheets-bridge/credentials.json
+  /Users/Dhiraj/dev/invest/tools/sheets-bridge/credentials.json
   ```
 
   containing `{ "type": "authorized_user", "client_id", "client_secret", "refresh_token" }`.
@@ -84,11 +84,11 @@ What happens:
 
 ```bash
 # Self-tests (no live sheet — should already pass even before creds):
-cd /Users/pw/invest/tools/sheets-bridge
+cd /Users/Dhiraj/dev/invest/tools/sheets-bridge
 node write_col_n.mjs --self-test
 
 # Live smoke test (needs credentials.json from step B). This dry-run reads the dashboard:
-python3 /Users/pw/invest/data/scripts/79_publish_col_n.py --dry-run
+python3 /Users/Dhiraj/dev/invest/data/scripts/79_publish_col_n.py --dry-run
 ```
 
 If `credentials.json` is present and valid, the dry-run reads the live sheet. If it is missing,
@@ -100,17 +100,17 @@ you'll get an `ENOENT ... tools/sheets-bridge/credentials.json` error — that's
 ## 2. Azure OpenAI (vault ingestion / LLM helpers)
 
 `data/scripts/azure_llm.py` loads env from, in order:
-`/Users/pw/invest/.secrets/azure-openai.env` then `/Users/pw/invest/.env`
+`/Users/Dhiraj/dev/invest/.secrets/azure-openai.env` then `/Users/Dhiraj/dev/invest/.env`
 (via `os.environ.setdefault`, so anything already exported in your shell wins).
 
 1. Copy the template and fill in real values:
 
    ```bash
-   cp /Users/pw/invest/.secrets/azure-openai.env.EXAMPLE \
-      /Users/pw/invest/.secrets/azure-openai.env
+   cp /Users/Dhiraj/dev/invest/.secrets/azure-openai.env.EXAMPLE \
+      /Users/Dhiraj/dev/invest/.secrets/azure-openai.env
    ```
 
-2. Edit `/Users/pw/invest/.secrets/azure-openai.env` and set (from Azure Portal →
+2. Edit `/Users/Dhiraj/dev/invest/.secrets/azure-openai.env` and set (from Azure Portal →
    your Azure OpenAI resource → Keys and Endpoint, and Deployments):
 
    ```dotenv
@@ -121,13 +121,13 @@ you'll get an `ENOENT ... tools/sheets-bridge/credentials.json` error — that's
    ```
 
    `azure_config()` raises `RuntimeError("Azure OpenAI not configured...")` if endpoint, key,
-   **or** deployment is empty. That error now names `/Users/pw/invest/.secrets/azure-openai.env`
+   **or** deployment is empty. That error now names `/Users/Dhiraj/dev/invest/.secrets/azure-openai.env`
    (not `~/.cursor`).
 
 3. Confirm:
 
    ```bash
-   python3 -c "import sys; sys.path.insert(0,'/Users/pw/invest/data/scripts'); \
+   python3 -c "import sys; sys.path.insert(0,'/Users/Dhiraj/dev/invest/data/scripts'); \
 import azure_llm; print(azure_llm.azure_config()[0])"
    ```
 
@@ -141,7 +141,7 @@ import azure_llm; print(azure_llm.azure_config()[0])"
 |--------|------|-----------|-------------|
 | OAuth client | `tools/sheets-bridge/gcp-oauth.keys.json` | No (gitignored) | Download from Google Cloud Console (§1A) |
 | OAuth token  | `tools/sheets-bridge/credentials.json`    | No (gitignored) | `node auth.js` (§1B) |
-| Azure secrets | `/Users/pw/invest/.secrets/azure-openai.env` | No (gitignored) | Copy `.EXAMPLE`, fill in (§2) |
+| Azure secrets | `/Users/Dhiraj/dev/invest/.secrets/azure-openai.env` | No (gitignored) | Copy `.EXAMPLE`, fill in (§2) |
 | Templates (`*.EXAMPLE`) | next to each real path | **Yes** | — |
 
 ## Known non-secret gap

@@ -2,7 +2,7 @@
 """Distill atomic principles from raw vault notes using Azure GPT-4.1.
 
 Usage:
-  set -a && source /Users/pw/invest/.env && set +a
+  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
   python3 data/scripts/15_distill_atomics_azure.py --limit 50
   python3 data/scripts/15_distill_atomics_azure.py --all
   python3 data/scripts/15_distill_atomics_azure.py --raw berkshire-letter-2024
@@ -17,7 +17,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 sys.path.insert(0, str(ROOT / "data/scripts"))
 
 from azure_llm import distill_atomic_from_raw  # noqa: E402

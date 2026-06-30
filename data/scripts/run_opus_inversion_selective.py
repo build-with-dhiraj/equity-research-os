@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from dossier_fm import get_conviction, get_verdict, load_all_dossiers
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 GRILL_DIR = ROOT / "extracted/grilling"
 PYTHON = ROOT / ".venv/bin/python"
 BRAIN = ROOT / "data/scripts/32_consult_brain.py"

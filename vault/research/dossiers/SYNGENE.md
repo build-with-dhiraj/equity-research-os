@@ -69,7 +69,7 @@ The unit of value is **scientist-hours and validated capacity sold under contrac
 
 ## Author's voice — what the source writers actually argued
 
-This is the load-bearing honesty section. Both attributed sources carry **provenance gaps** (full detail: `/Users/pw/invest/extracted/research/source_captures/SYNGENE.md`).
+This is the load-bearing honesty section. Both attributed sources carry **provenance gaps** (full detail: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SYNGENE.md`).
 
 **Source 1 — antifragilethinking (Sajal Kapoor, @unseenvalue).** Post *"Syngene and Cohance vs Neuland or Laurus: Skin in the Game"* (2026-04-04, **PAID / only_paid**, id 193147641, 803 words, 10 comments). The body returned `body_html:null` and `truncated_body_text:null` to anonymous access — **zero teaser recoverable** — and the comments API returned an **empty array** despite a count of 10 (subscriber-gated). So the actual argument cannot be quoted. The only recoverable signal is the **framing**, which is itself informative:
 
@@ -161,7 +161,7 @@ Syngene is a real, credible, comprehensible business — the bull framing (Bioco
 
 ## Linked data
 
-- Source capture (binding, paywall/provenance gaps documented): `/Users/pw/invest/extracted/research/source_captures/SYNGENE.md`
+- Source capture (binding, paywall/provenance gaps documented): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SYNGENE.md`
 - Live financials verified: yfinance SYNGENE.NS, 2026-06-12 close ₹458.55, trailing PE 58.1×, forward PE 35.8×, ROE 6.6%, profit margin 8.5%, mcap ₹18,427cr, trailing EPS ₹7.89
 - FY26 results: Rev ₹3,739cr (+2.6%), PAT ₹316.7cr (−36% YoY); Q4 EBITDA margin 29% (from 34%), PAT ₹147.9cr (−19% YoY); management toned-down forecast
 - Brain (vault CIO :8077) principles — all slugs cited above are real returned atomic slugs across conviction / margin-of-safety / opportunity-cost / inversion steps

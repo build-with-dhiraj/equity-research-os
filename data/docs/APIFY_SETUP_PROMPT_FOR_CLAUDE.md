@@ -1,14 +1,14 @@
 # Apify Setup Prompt — Copy This Into Claude (Cloud / Desktop / Code)
 
-> **Use this file** when starting a new Claude session on `/Users/pw/invest` so the agent has full Apify context without re-explaining the vault ingestion pipeline.
+> **Use this file** when starting a new Claude session on `/Users/Dhiraj/dev/invest` so the agent has full Apify context without re-explaining the vault ingestion pipeline.
 >
-> **Security:** Never paste API keys into chat. Put them in `/Users/pw/invest/.env` (gitignored). If a key was ever pasted in a chat, rotate it at [Apify Console → Integrations](https://console.apify.com/account/integrations).
+> **Security:** Never paste API keys into chat. Put them in `/Users/Dhiraj/dev/invest/.env` (gitignored). If a key was ever pasted in a chat, rotate it at [Apify Console → Integrations](https://console.apify.com/account/integrations).
 
 ---
 
 ## PROMPT START (copy below this line)
 
-You are working on **`/Users/pw/invest`** — a Munger/Buffett wisdom vault + investing OS. A major part of this project uses **Apify** for YouTube transcription and web/PDF ingestion fallbacks.
+You are working on **`/Users/Dhiraj/dev/invest`** — a Munger/Buffett wisdom vault + investing OS. A major part of this project uses **Apify** for YouTube transcription and web/PDF ingestion fallbacks.
 
 > **READ FIRST — hard-won operational rules:** `data/docs/APIFY_RUNNER_LEARNINGS.md` (distilled from 508 logged runs: the Tier-0-first ladder, `SUCCEEDED ≠ business success`, the broken STT actor, the 8192 MB sequential-only cap, stop-on-first-400). Strategy & sequencing context: `data/docs/BRAIN_DENSIFICATION_AND_SOURCES_PLAN.md`.
 
@@ -23,7 +23,7 @@ You are working on **`/Users/pw/invest`** — a Munger/Buffett wisdom vault + in
 
 ### 1. Secrets (user must provide locally — NOT in chat)
 
-Create or update **`/Users/pw/invest/.env`** (already gitignored). Required variables:
+Create or update **`/Users/Dhiraj/dev/invest/.env`** (already gitignored). Required variables:
 
 | Variable | Purpose | Where to get it |
 |----------|---------|-----------------|
@@ -42,7 +42,7 @@ Optional (distillation / messy crawl cleanup — not required for raw Apify inge
 **Load env in every shell session:**
 
 ```bash
-cd /Users/pw/invest
+cd /Users/Dhiraj/dev/invest
 set -a && source .env && set +a
 ```
 
@@ -78,13 +78,13 @@ Global config: `~/.cursor/mcp.json` includes:
 }
 ```
 
-Project **`/Users/pw/invest/.cursor/mcp.json`** currently has **INDmoney only** — Apify comes from the **global** Cursor MCP config.
+Project **`/Users/Dhiraj/dev/invest/.cursor/mcp.json`** currently has **INDmoney only** — Apify comes from the **global** Cursor MCP config.
 
 **First-time auth in Cursor:** Settings → Tools & MCP → **apify** → Sign in / Authenticate (OAuth). Or invoke MCP tool `mcp_auth` on server `user-apify` with `{}`.
 
 #### Claude Desktop / Claude Code (if MCP not visible)
 
-Add to project **`/Users/pw/invest/.mcp.json`** or user Claude MCP config:
+Add to project **`/Users/Dhiraj/dev/invest/.mcp.json`** or user Claude MCP config:
 
 ```json
 {
@@ -182,7 +182,7 @@ Before big batches:
 Always `source .env` first.
 
 ```bash
-cd /Users/pw/invest
+cd /Users/Dhiraj/dev/invest
 set -a && source .env && set +a
 
 # Status
@@ -297,4 +297,4 @@ From `data/docs/apify-mcp-playbook.md` and `.cursor/plans/apify_mcp_fallback_lay
 - Apify Store: https://apify.com/store
 - MCP server: https://mcp.apify.com/
 - Primary actor: https://apify.com/supreme_coder/youtube-transcript-scraper
-- Local playbook: `/Users/pw/invest/data/docs/apify-mcp-playbook.md`
+- Local playbook: `/Users/Dhiraj/dev/invest/data/docs/apify-mcp-playbook.md`

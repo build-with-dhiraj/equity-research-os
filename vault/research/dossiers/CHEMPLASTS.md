@@ -98,7 +98,7 @@ Absent all three, this stays AVOID regardless of how far the price has fallen.
 **AVOID — conviction 1.** Fails the moat gate outright (commodity PVC, no durable advantage), fails owner-earnings (4 years negative FCF, 3 loss years), and fails margin of safety (price ₹201 > optimistic IV ₹195; required MoS ≥55%, actual MoS negative). Expected long-term IRR is well below the ~10% Nifty hurdle. Even the pitching writer holds only a self-disclosed "tracking position" and recommends index funds in the same breath; the comment threads are empty, so there is no corroborating signal. This is a speculative cyclical-timing bet on a leveraged balance sheet, not a wonderful business at a fair price.
 
 ## Linked pipeline data
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/CHEMPLASTS.md`
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CHEMPLASTS.md`
 - Live price verified 2026-06-16 via yfinance: CHEMPLASTS.NS ₹201.22 (BSE ₹201.40), −57.9% off 52w high ₹477.75, +4.2% above 52w low ₹193.11.
 
 ## Related

@@ -140,7 +140,7 @@ The writer's own headline does the work: "The Dangerous Illusion of Cheap Valuat
 
 ## Linked data
 
-- **Source capture:** `/Users/pw/invest/extracted/research/source_captures/ASTEC.md` (Author's voice = antifragilethinking / Sajal Kapoor, paid note 2025-12-29 "The Dangerous Illusion of Cheap Valuations", confirmed via the author's free 2025-12-30 follow-up; comment-thread signal = NONE capturable, the paid note's 5 comments are members-only and the token-less API returns an empty thread)
+- **Source capture:** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ASTEC.md` (Author's voice = antifragilethinking / Sajal Kapoor, paid note 2025-12-29 "The Dangerous Illusion of Cheap Valuations", confirmed via the author's free 2025-12-30 follow-up; comment-thread signal = NONE capturable, the paid note's 5 comments are members-only and the token-less API returns an empty thread)
 - **Live financials (yfinance, 16-Jun-2026):** ASTEC.NS Rs 762.95 / ASTEC.BO Rs 761.2; 52-wk Rs 513.4–998.4; mcap ~Rs 1,700cr; loss-making (no trailing P/E), forward P/E ~43x, P/B 4.35, P/S 3.79; ROE −25.8%, op margin −1.6%, net margin −18.1%; D/E 114.8%, net debt ~Rs 437cr vs cash ~Rs 12cr; promoter (Godrej Agrovet) 73.3%
 - **ROCE/FCF/PAT history (from capture):** FY23 ROCE +7.2% / FCF −42.6cr / PAT +25.6cr → FY24 −4.3% / −125.3 / −46.9 → FY25 −13.2% / −30.2 / −134.8 → FY26 −5.5% / −86.2 / −80.9; Q4FY26 recovery tell: PAT −7.8cr (from −33cr Q1), EBIT +0.02cr, revenue +33% YoY
 - **Brain interrogation (this grade):** `:8077` model "general", steps conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are live returned atomic slugs (re-verified 16-Jun-2026)

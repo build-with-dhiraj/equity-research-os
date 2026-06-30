@@ -52,7 +52,7 @@ CSB Bank looks statistically cheap — 1.3x book, 10x earnings, −35% off its 5
 ## Provenance — the source step failed (read this first)
 
 > [!danger] The CSBBANK → antifragilethinking pairing is **mis-attributed**.
-> The capture (`/Users/pw/invest/extracted/research/source_captures/CSBBANK.md`) verified **exhaustively** that antifragilethinking has **never written about CSB Bank**:
+> The capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/CSBBANK.md`) verified **exhaustively** that antifragilethinking has **never written about CSB Bank**:
 > - Full archive paginated: **323 posts, 2025-03-30 → 2026-06-14** (the writer's entire history). No CSB post.
 > - Metadata grep across all fields: 3 substring "csb" hits, **all false positives** (the string lives inside base64 image-URL tokens, not content).
 > - Substack body-search API (which searches paywalled bodies) for `CSB Bank`, `CSB`, `Catholic Syrian`, `csbbank`: **0 results each**.
@@ -142,7 +142,7 @@ CSB Bank fails the two filters that matter most for a bank — **Moat** (unprove
 
 ## Linked pipeline data
 
-- Source capture (NEGATIVE / mis-attribution): `/Users/pw/invest/extracted/research/source_captures/CSBBANK.md`
+- Source capture (NEGATIVE / mis-attribution): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CSBBANK.md`
 - Live financials: yfinance `CSBBANK.NS`, 2026-06-15/16 — price ₹372.8, 52w ₹324.8–₹574.4, P/E 10.2x (fwd ~6x), P/B 1.32x, BV/sh ₹282.1, EPS ₹36.5, mcap ₹6,318 Cr; PAT FY23–FY26 ₹547→567→594→633 Cr; Q4FY26 ₹202 Cr; ROE 17.1%→14.9%→13.2%→12.9%; ROA ~1.2%.
 - Brain (`:8077`, model `bank`, route scoped/not-degraded) — cited principles per step recorded in the capture; all `cites_principles` above are real returned atomic slugs.
 

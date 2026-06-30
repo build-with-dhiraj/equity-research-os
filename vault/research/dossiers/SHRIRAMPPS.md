@@ -56,7 +56,7 @@ Shriram Properties is a mid-market / affordable South-India residential develope
 
 ## Author's voice — assigned writer: antifragilethinking → **NONE FOUND**
 
-There is no author voice to render, and saying otherwise would be fabrication. The capture (`/Users/pw/invest/extracted/research/source_captures/SHRIRAMPPS.md`) records an exhaustive, HONEST-NULL provenance finding:
+There is no author voice to render, and saying otherwise would be fabrication. The capture (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHRIRAMPPS.md`) records an exhaustive, HONEST-NULL provenance finding:
 
 - The full antifragilethinking archive was paged 0→273 posts (2025-08-07 → 2026-06-14, HTTP 200 throughout) with **zero** title/subtitle/slug matches for `shriram`, `propert`, `realty`, `real estate`, or `housing`.
 - antifragilethinking's actual universe is pharma / CDMO-CRDMO / specialty chemicals / auto-ancillary / IT-services / defence-precision / logistics — **no real-estate coverage at all**, not even as an aside (11 recent bodies grepped, zero mentions).
@@ -139,7 +139,7 @@ SHRIRAMPPS fails Filters 2, 3, 5 and 6, passes Filter 1 only in the sense that t
 
 ## Linked pipeline data
 
-- Source capture (provenance + numbers + brain): `/Users/pw/invest/extracted/research/source_captures/SHRIRAMPPS.md` (HONEST-NULL author section — writer attribution is a placeholder)
+- Source capture (provenance + numbers + brain): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHRIRAMPPS.md` (HONEST-NULL author section — writer attribution is a placeholder)
 - Spec attribution: `keeper_review_spec.json` → `{"t":"SHRIRAMPPS","c":"Shriram Properties","m":"general","h":["antifragilethinking"],"pay":false}` (off-universe cluster; placeholder handle)
 - Live price (this grade): yfinance `SHRIRAMPPS.NS` last close ₹85.97 (12-Jun-2026); `.BO` ₹85.92; mcap ~₹1,506 Cr; 52-wk ₹60.57–₹105.58
 

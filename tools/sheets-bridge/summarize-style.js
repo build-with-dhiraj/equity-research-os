@@ -1,7 +1,7 @@
 // Read the captured style JSON and print a compact, human-readable summary.
 import { promises as fs } from "node:fs";
 
-const SRC = "/Users/pw/invest/dashboards/action-dashboard-style.json";
+const SRC = "/Users/Dhiraj/dev/invest/dashboards/action-dashboard-style.json";
 const COL = "ABCDEFGHIJKLMNOP".split("");
 
 function hex(c) {

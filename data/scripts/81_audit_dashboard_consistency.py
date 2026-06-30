@@ -115,7 +115,7 @@ CLI
 #   the FAST path (citations skipped) once a day and alerts on a non-zero exit:
 #
 #     # crontab — every day at 10:30, fast audit, mail on drift:
-#     30 10 * * *  cd /Users/pw/invest && /usr/bin/python3 \
+#     30 10 * * *  cd /Users/Dhiraj/dev/invest && /usr/bin/python3 \
 #         data/scripts/81_audit_dashboard_consistency.py >> data/state/audit_81.log 2>&1 \
 #         || echo "dashboard drift detected — see data/state/dashboard_consistency_report.json"
 #
@@ -137,7 +137,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 DEFAULT_REPORT = STATE_DIR / "dashboard_consistency_report.json"
 

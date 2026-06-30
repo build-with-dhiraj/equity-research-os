@@ -151,7 +151,7 @@ This is the textbook **valuation trap**: success pre-priced, proof absent, a lit
 
 ## Linked pipeline data
 
-- Source capture (full provenance + fundamentals + brain): `/Users/pw/invest/extracted/research/source_captures/ONESOURCE.md`
+- Source capture (full provenance + fundamentals + brain): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/ONESOURCE.md`
 - Live financials (web + yfinance, 15-Jun-2026): price ₹1,623.4, mcap ₹18,601 Cr, 52wH/L ₹2,248/₹1,057, −27.8% off high; FY26 rev ₹1,422 Cr (flat), net loss −₹74 Cr, FCF −₹5,605 Cr, ROCE ~0.6%, net debt ₹1,241 Cr; FY28 guide $500m @ ~40% EBITDA → ~12x EV/FY28-EBITDA
 - Writer: antifragilethinking (Substack), model "general" — no readable post names OneSource; framework arc captured verbatim; zero public comments on any post
 - Brain (vault CIO, model "general"): no entity match (generic-rerank); returned the principle slugs cited above at steps conviction / margin-of-safety / opportunity-cost / inversion

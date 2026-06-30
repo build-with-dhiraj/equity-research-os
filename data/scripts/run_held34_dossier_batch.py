@@ -32,7 +32,7 @@ from extract_dashboard_why import extract_why_from_dossier
 from run_head_window_batch import collect_slugs, run_brain
 from v2_grade_schema import load_grill_slugs, normalize_slug, validate_grade
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCOPE = ROOT / "extracted/portfolio/stage0_scope_held34.json"
 MODEL_MAP = ROOT / "extracted/portfolio/head_window_model_map_held34.json"
 FUND = ROOT / "extracted/portfolio/fundamentals_held34.json"

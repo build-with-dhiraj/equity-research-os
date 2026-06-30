@@ -9,7 +9,7 @@ const CREDENTIALS_PATH = process.env.GDRIVE_CREDENTIALS_PATH || path.join(ROOT, 
 
 const SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY";
 const SHEET_ID = 1722681272;
-const OUT_PATH = process.argv[2] || "/Users/pw/invest/dashboards/action-dashboard-style.json";
+const OUT_PATH = process.argv[2] || "/Users/Dhiraj/dev/invest/dashboards/action-dashboard-style.json";
 
 async function getSheets() {
   const raw = await fs.readFile(CREDENTIALS_PATH, "utf8");

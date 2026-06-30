@@ -84,7 +84,7 @@ CLI
   coln_news_segment.py --ticker BEL
 
 ENV/VENV (repo pattern): run under the repo venv
-  /Users/pw/invest/.venv/bin/python data/scripts/fetch_shareholding.py
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/fetch_shareholding.py
   No creds needed (public page). STANDARD LIBRARY ONLY (urllib, json, re, html, argparse,
   datetime, time, pathlib) — no new deps, mirrors 70/44/coln_news_segment.
 """
@@ -105,7 +105,7 @@ from pathlib import Path
 # Paths (mirror 70_detect_material_events.py / coln_news_segment.py)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 DEFAULT_OUT = STATE_DIR / "shareholding_dump.json"
 

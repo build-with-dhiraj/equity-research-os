@@ -66,7 +66,7 @@ The economics today: ~Rs 8,869 Cr revenue (FY26, **-3% YoY**), 13% EBITDA margin
 
 ## Author's voice (what the writer actually argued)
 
-Source: `/Users/pw/invest/extracted/research/source_captures/PPLPHARMA.md` — antifragilethinking, **two paid posts (hard paywall, teasers only)** plus one fully-gated multi-stock post. No paid body was accessible; the thesis below is reconstructed from the captured teasers and framing.
+Source: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/PPLPHARMA.md` — antifragilethinking, **two paid posts (hard paywall, teasers only)** plus one fully-gated multi-stock post. No paid body was accessible; the thesis below is reconstructed from the captured teasers and framing.
 
 1. **"Piramal Pharma: Hidden Global Strength or a Complex System Waiting to Click?"** (2026-04-16, paid, ID 194403762). The captured teaser is explicit: *"To understand Piramal Pharma properly, it helps to step away from the usual lens of growth, margins, or valuation. Those are outcomes. The real question is how the business is structured and how that structure behaves over time… Piramal clearly falls into the [layered] category."* The pitch is a **systems-thinking / optionality** case: a misunderstood global platform whose pieces have not yet synchronised into earnings.
 2. **"The WuXi Moment: Why Institutional Capital Matters More Than Capacity"** (2026-06-09, paid, ID 201274724). Captured teaser reframes China+1 as *trust* migrating to an Indian CDMO network that can own the "entire drug development journey" — *"a self-reinforcing production network… systems behave differently from collections of individual businesses."* Piramal is positioned as a beneficiary of this trust reallocation, a flywheel rather than a one-off share grab.
@@ -155,7 +155,7 @@ The bull case is **entirely forward**. FY26 already *was* the WuXi year, and CDM
 
 ## Linked data
 
-- Source captures: `/Users/pw/invest/extracted/research/source_captures/PPLPHARMA.md`
+- Source captures: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/PPLPHARMA.md`
 - Live price: PPLPHARMA.NS / .BO **Rs 163.85** (yfinance, 2026-06-13)
 - FY26 results: [PR Newswire](https://www.prnewswire.com/in/news-releases/piramal-pharma-limited-announces-results-for-q4-and-full-year-fy26-302756234.html) · [Devdiscourse](https://www.devdiscourse.com/article/headlines/3890794-piramal-pharma-limited-announces-results-for-q4-and-full-year-fy26)
 

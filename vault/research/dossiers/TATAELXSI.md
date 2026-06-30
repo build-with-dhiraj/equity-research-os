@@ -154,7 +154,7 @@ Conviction is **3, not higher**, because the business quality is elite and the m
 - No clean Tata Elxsi entry in the on-disk valuation pipeline (`extracted/valuation/v2/`); IV built hand-rolled from live yfinance FY26 fundamentals (this dossier).
 - Live financials (yfinance, 15-Jun-2026): price Rs 4,068; 52-wk Rs 3,945–6,487; mcap ~Rs 25,344cr; P/E ~40x trailing; P/B ~8.3x; div yld ~1.85%; ROCE 27.4% (FY26, down from 40.5% FY23); ROE ~21%; OPM ~24%; net cash (debt Rs 162cr vs cash Rs 1,649cr).
 - Owner-earnings series: PAT FY23-26 Rs 755/792/785/**628**cr (FY26 −20% YoY); FCF FY23-26 Rs 423/618/796/**653**cr (FCF ≈ PAT, asset-light).
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/TATAELXSI.md` (3 posts by Sajal Kapoor / antifragilethinking; primary "Flywheel… With Friction" Q4FY26 note PAID/teaser-only — no quotable body; free framing post is a poll; comparison note PAID).
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/TATAELXSI.md` (3 posts by Sajal Kapoor / antifragilethinking; primary "Flywheel… With Friction" Q4FY26 note PAID/teaser-only — no quotable body; free framing post is a poll; comparison note PAID).
 - Vault interrogation (this dossier): brain `:8077` model "general", steps conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned atomic slugs verified to exist on disk (the brain-returned `opportunity-cost-as-the-master-capital-allocation-filter-djco` has **no atomic note on disk** and was therefore dropped, not cited).
 
 ## Web sources used (fresh, 2026)

@@ -8,9 +8,9 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 OUT = ROOT / "extracted/research/dashboard_multiples_live.json"
-NSE_MAP = Path("/Users/pw/invest/tools/sheets-bridge/lib/nse-symbol-map.json")
+NSE_MAP = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/lib/nse-symbol-map.json")
 
 NSE_OVERRIDES = {"ZOMATO": "ETERNAL.NS", "M&M": "M&M.NS"}
 BSE_SUFFIX = {"543225": ".BO"}  # ALTIUS
@@ -33,7 +33,7 @@ def load_symbol_map() -> dict[str, str]:
 def fetch_sheet_tickers() -> list[str]:
     script = r"""
 import { google } from 'googleapis'; import { promises as fs } from 'node:fs';
-const ROOT='/Users/pw/invest/tools/sheets-bridge'; const SS='1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY'; const TAB='\uD83C\uDFAF Action Dashboard';
+const ROOT='/Users/Dhiraj/dev/invest/tools/sheets-bridge'; const SS='1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY'; const TAB='\uD83C\uDFAF Action Dashboard';
 const c=JSON.parse(await fs.readFile(path.join(ROOT,'credentials.json'),'utf8'));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret); auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:'v4',auth});
@@ -42,7 +42,7 @@ console.log(JSON.stringify((r.data.values||[]).map(x=>x[0]).filter(Boolean)));
 """
     out = subprocess.check_output(
         ["node", "--input-type=module", "-e", script],
-        cwd="/Users/pw/invest/tools/sheets-bridge",
+        cwd="/Users/Dhiraj/dev/invest/tools/sheets-bridge",
         text=True,
     )
     return json.loads(out)

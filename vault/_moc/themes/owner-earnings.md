@@ -9,7 +9,7 @@ created: 2026-06-09
 # Owner Earnings
 
 > [!info] This is a theme Map of Content
-> Theme: `owner-earnings` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F3 Capital Efficiency
+> Theme: `owner-earnings` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F3 Capital Efficiency
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

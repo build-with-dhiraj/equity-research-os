@@ -135,7 +135,7 @@ Shivalik Rasayan fails five of six filters (the lone pass, Circle of Competence,
 
 ## Linked source
 
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/SHIVALIK.md`
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SHIVALIK.md`
 - Pitch (video, no transcript): https://antifragilethinking.substack.com/p/howard-marks-the-most-important-thing
 - Live price ₹226.75 (SHIVALIK.NS, verified yfinance 13-Jun-2026); BSE ₹225.20
 

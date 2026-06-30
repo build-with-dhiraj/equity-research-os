@@ -157,7 +157,7 @@ The cleanest summary is Munger's own posture toward exactly this kind of thing: 
 
 - **Writer:** antifragilethinking — "Beyond Wockhardt: The Approval of Possibility" (2026-06-06, PAID, 1,398 words, full body via API). URL: https://antifragilethinking.substack.com/p/beyond-wockhardt-the-approval-of
 - **Comments:** NONE — author disabled comments (`comment_count: 0`, `write_comment_permissions: none`; endpoint returned empty). Confirmed real state, not a fetch failure. No comment-thread signal exists to harvest.
-- **Full capture (incl. fundamentals + Brain slugs):** `/Users/pw/invest/extracted/research/source_captures/WOCKPHARMA.md`
+- **Full capture (incl. fundamentals + Brain slugs):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/WOCKPHARMA.md`
 
 ## Linked pipeline data
 

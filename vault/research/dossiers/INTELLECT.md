@@ -81,7 +81,7 @@ Against the user's own funnel, the bar is the ~9-10% Nifty hurdle and the next-b
 
 ## Author's voice — what the writer(s) ACTUALLY argued
 
-Grounded in the captured source `/Users/pw/invest/extracted/research/source_captures/INTELLECT.md`.
+Grounded in the captured source `/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTELLECT.md`.
 
 **Neel Chhabra ("Intellect Design Arena — The 'Tech' in Fintech," 2021-08-10, FREE, full ~105k-char body captured):** This is the *substantive* pitch and it is almost entirely a **business-model and TAM narrative**, not a valuation or management case. His argument:
 - **"Don't mine gold when you can sell shovels."** Intellect sells "contextual and composable picks and shovels" to banks racing through digital transformation; in the as-a-service economy "the vast majority of value accrues to the ones selling the shovels." Banking is uniquely *un*-disrupted ("banking is no longer somewhere you go, it's something you do") so the runway is long.
@@ -151,7 +151,7 @@ This is not a permanent AVOID — it is a genuine business that *could* re-rate 
 
 ## Sources
 
-- **Author capture (binding for "Author's voice" + comments):** `/Users/pw/invest/extracted/research/source_captures/INTELLECT.md` (511 lines; full Neel body, antifragile provenance, comment threads)
+- **Author capture (binding for "Author's voice" + comments):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/INTELLECT.md` (511 lines; full Neel body, antifragile provenance, comment threads)
 - [Neel Chhabra — "Intellect Design Arena – The 'Tech' in Fintech" (2021-08-10, free)](https://neelchhabra.substack.com/p/intellect-design-arena-the-tech-in)
 - [antifragilethinking — "Cognitive Heuristic: Surface Area (Palantir vs. Intellect Design Arena)" (2025-12-09, audio-only)](https://antifragilethinking.substack.com/p/cognitive-heuristic-surface-area)
 - [Intellect FY26 results — license-linked revenue +34%, AI-first](https://www.intellectdesign.com/media/intellect-reports-fy26-total-income-growth-of-23-to-inr-3161-cr-ai-first-strategy-drives-34-surge-in-license-linked-revenue/)

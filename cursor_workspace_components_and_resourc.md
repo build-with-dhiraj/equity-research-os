@@ -31,7 +31,7 @@ I've mapped the workspace. Here is a concise orientation so we're aligned before
 
 ## What this repo is
 
-**`/Users/pw/invest`** is the live clone of [Paise se Paisa](https://github.com/build-with-dhiraj/Paise-se-Paisa) — a personal equity-investing OS built around:
+**`/Users/Dhiraj/dev/invest`** is the live clone of [Paise se Paisa](https://github.com/build-with-dhiraj/Paise-se-Paisa) — a personal equity-investing OS built around:
 
 1. **Substack-sourced ideas** → quant ranking (`stock-pick-ranker`)
 2. **Buffett/Munger vault-bound judgment** → Action Dashboard (`stock-onboarding-pipeline`)
@@ -73,7 +73,7 @@ flowchart LR
 
 ---
 
-## Vault (`/Users/pw/invest/vault`)
+## Vault (`/Users/Dhiraj/dev/invest/vault`)
 
 Governed by `vault/CLAUDE.md`. ~2,000+ notes after brain densification (Jun 2026).
 
@@ -375,7 +375,7 @@ kind: shell
 status: success
 task_id: 133472
 title: Fetch live P/E, P/S, EV/Sales for all 194 tickers
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/133472.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/133472.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -748,7 +748,7 @@ kind: shell
 status: success
 task_id: 133472
 title: Fetch live P/E, P/S, EV/Sales for all 194 tickers
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/133472.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/133472.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -928,7 +928,7 @@ These feed the grades that *then* get sorted; they are not extra sort keys:
 
 | File | Role |
 |------|------|
-| `/Users/pw/.claude/skills/stock-onboarding-pipeline/SKILL.md` | Authoritative process + rank key |
+| `/Users/Dhiraj/.claude/skills/stock-onboarding-pipeline/SKILL.md` | Authoritative process + rank key |
 | `.kernel/KERNEL.md` | Locked decision (2026-06-12) |
 | `data/scripts/build_consolidation_publish.py` | Current order builder |
 | `~/.cursor/mcp-servers/google-drive/multi_insert_dashboard.js` | Writes rank to sheet col A |
@@ -1483,7 +1483,7 @@ kind: shell
 status: success
 task_id: 584731
 title: Run P1 priority batch with apply (background)
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/584731.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/584731.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -1496,7 +1496,7 @@ kind: shell
 status: success
 task_id: 453385
 title: Run P2-P4 legacy batches with apply (background)
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/453385.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/453385.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -1509,7 +1509,7 @@ kind: shell
 status: success
 task_id: 35574
 title: Wait for P2-P4 legacy batches to finish
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/35574.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/35574.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -1522,7 +1522,7 @@ kind: shell
 status: success
 task_id: 94962
 title: Wait up to 10min for legacy batches
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/94962.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/94962.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -1535,7 +1535,7 @@ kind: shell
 status: success
 task_id: 700114
 title: Poll legacy batch until complete (15min max intervals)
-output_path: /Users/pw/.cursor/projects/Users-pw-invest/terminals/700114.txt
+output_path: /Users/Dhiraj/.cursor/projects/Users-pw-invest/terminals/700114.txt
 </task>
 </system_notification>
 <user_query>Briefly inform the user about the task result and perform any follow-up actions (if needed). If there's no follow-ups needed, don't explicitly say that.</user_query>
@@ -2053,7 +2053,7 @@ From the transcripts, what do you understand by the number of different VCs and 
 Searching transcripts and vault docs for what was imported around VCs, founders, and the Buffer/Munger expansion.
 
 
-Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/pw/invest/vault/`.
+Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/Dhiraj/dev/invest/vault/`.
 
 (I am reading **Buffett**, not “buffer” — that matches how the vault is described everywhere in the transcripts.)
 
@@ -2357,7 +2357,7 @@ Do **not** recycle into rail PSU cluster or loss-making platforms.
 | [`extracted/portfolio/sell_sweep_decisions.json`](extracted/portfolio/sell_sweep_decisions.json) | Full matrix with sell %, units, rationale |
 | [`extracted/portfolio/sell_sweep_summary.json`](extracted/portfolio/sell_sweep_summary.json) | Totals + redeploy priorities |
 | [`extracted/portfolio/sell_sweep_memos.json`](extracted/portfolio/sell_sweep_memos.json) | Dossier one-liners for all sell/trim names |
-| [`canvases/sell-sweep.canvas.tsx`](file:///Users/pw/.cursor/projects/Users-pw-invest/canvases/sell-sweep.canvas.tsx) | Interactive dashboard |
+| [`canvases/sell-sweep.canvas.tsx`](file:///Users/Dhiraj/.cursor/projects/Users-pw-invest/canvases/sell-sweep.canvas.tsx) | Interactive dashboard |
 | [`data/scripts/build_sell_sweep_inventory.py`](data/scripts/build_sell_sweep_inventory.py) | Refresh from INDmoney MCP |
 | [`data/scripts/refresh_sell_sweep.py`](data/scripts/refresh_sell_sweep.py) | Rebuild decisions + CSV |
 
@@ -2536,7 +2536,7 @@ use the best principles we have learned from these folks below:
 
 
 
-Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/pw/invest/vault/`.
+Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/Dhiraj/dev/invest/vault/`.
 
 (I am reading **Buffett**, not “buffer” — that matches how the vault is described everywhere in the transcripts.)
 
@@ -2939,7 +2939,7 @@ use the best principles we have learned from these folks below:
 
 
 
-Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/pw/invest/vault/`.
+Here is a recap grounded in the agent transcripts, kernel memory, and what is actually on disk in `/Users/Dhiraj/dev/invest/vault/`.
 
 (I am reading **Buffett**, not “buffer” — that matches how the vault is described everywhere in the transcripts.)
 
@@ -3240,7 +3240,7 @@ Acting as CIO: binding brain + dossiers + WC math drive deterministic sell/hold/
 
 **User**
 
-@/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md update the plan with the skills, agents, vault querying methods, count of vault grilling questions and tools you will using and update the plan so that i can approve or revise
+@/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md update the plan with the skills, agents, vault querying methods, count of vault grilling questions and tools you will using and update the plan so that i can approve or revise
 
 ---
 
@@ -3296,7 +3296,7 @@ Plan updated. Presenting the approval checklist for your decisions:
 Reorganizing the plan into an ordered decision workflow with explicit skills, agents, vault methods, and tools at each step.
 
 
-Updated [`cio_sell_case_analysis_c1c56239.plan.md`](/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md) with an **ordered 6-step decision workflow**. Each step now lists the skill, agent, vault method, grilling counts, and tools before you approve the next.
+Updated [`cio_sell_case_analysis_c1c56239.plan.md`](/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md) with an **ordered 6-step decision workflow**. Each step now lists the skill, agent, vault method, grilling counts, and tools before you approve the next.
 
 ## What changed
 
@@ -3341,7 +3341,7 @@ Open the plan file to review the full step tables, mermaid flow, and case-by-cas
 
 **User**
 
-@/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md When you read something, do not read just the summary. I want you to read all the lines in any file you are reading if it is relevant for this plan. This is a general rule. Do not optimize tokens.
+@/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md When you read something, do not read just the summary. I want you to read all the lines in any file you are reading if it is relevant for this plan. This is a general rule. Do not optimize tokens.
 
 And then update the plan based on the following context.:::
 
@@ -3353,9 +3353,9 @@ Here is a copy-paste prompt you can give Cursor to execute the CIO Sell Case Ana
 # CIO Sell Case Analysis — Board-Chaired Execution Prompt
 
 You are the **Chairman & CEO** of this sell/trim decision. Your job is to execute the plan at:
-`/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md`
+`/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md`
 
-You do **not** decide alone. You chair a **Board of 47 expert voices** stored in `/Users/pw/invest/vault/`, plus an **8-role Method Desk**. Each material decision must show explicit board input before you issue the binding ruling.
+You do **not** decide alone. You chair a **Board of 47 expert voices** stored in `/Users/Dhiraj/dev/invest/vault/`, plus an **8-role Method Desk**. Each material decision must show explicit board input before you issue the binding ruling.
 
 ---
 
@@ -3382,11 +3382,11 @@ Perspectives and canon **never override** a binding AVOID + structural loss. The
 
 ## How to consult the vault (mandatory tooling)
 
-Repo root: `/Users/pw/invest`. Brain daemon warm on `:8077`.
+Repo root: `/Users/Dhiraj/dev/invest`. Brain daemon warm on `:8077`.
 
 ### A. Structured stock consult (preferred for Steps 1–3)
 ```bash
-/Users/pw/invest/.venv/bin/python data/scripts/32_consult_brain.py \
+/Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/32_consult_brain.py \
   --company "<Company Name>" \
   --model <business-model> \
   --step <pipeline-step> \
@@ -3406,7 +3406,7 @@ Repo root: `/Users/pw/invest`. Brain daemon warm on `:8077`.
 
 ### B. Free-form board question (one director theme at a time)
 ```bash
-/Users/pw/invest/.venv/bin/python data/scripts/grill_query.py \
+/Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/grill_query.py \
   --query "<natural language question about this sell/hold decision>" \
   --corpus blended \
   --k 10 \
@@ -3608,7 +3608,7 @@ Use this template in plan updates and chat:
 4. Present revised sell % recommendations with full board vote tables
 5. Ask user to approve before Step 2
 
-Work in `/Users/pw/invest`. Use skills: **grill-with-docs** (Step 1), **grill-me** (Steps 2–4), **capital-allocation-judge** (Step 3 if escalated), **canvas** (Step 5).
+Work in `/Users/Dhiraj/dev/invest`. Use skills: **grill-with-docs** (Step 1), **grill-me** (Steps 2–4), **capital-allocation-judge** (Step 3 if escalated), **canvas** (Step 5).
 ```
 
 ---
@@ -3616,7 +3616,7 @@ Work in `/Users/pw/invest`. Use skills: **grill-with-docs** (Step 1), **grill-me
 ### How to use it
 
 1. Paste the block above as your first message in a new Cursor agent session (or prepend it when resuming the plan).
-2. Attach or `@`-reference the plan file: `@/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md`
+2. Attach or `@`-reference the plan file: `@/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md`
 3. Optionally add: *"Execute Step 1 now. Do not proceed to Step 2 without my approval."*
 
 The prompt encodes the chairman/board model, all 47 experts with roles and weights, exact vault CLI commands, corpus rules, and step-by-step consultation requirements aligned to your plan's Steps 0–6.
@@ -3640,7 +3640,7 @@ Plan updated. Asking whether you approve the structure or want revisions before 
 > - Revise — change board weights, roster, or consultation budget
 > - Revise — change step order or gates (e.g. micro deferrals before STLTECH)
 
-Updated [`cio_sell_case_analysis_c1c56239.plan.md`](/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md) with the board-chaired execution model. Plan structure is **approved**; execution is **on hold** until you say go.
+Updated [`cio_sell_case_analysis_c1c56239.plan.md`](/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md) with the board-chaired execution model. Plan structure is **approved**; execution is **on hold** until you say go.
 
 ## What was added
 
@@ -3938,7 +3938,7 @@ Use the **Sell units** column in INDmoney. For TRIM rows, sell exactly that many
 
 **User**
 
-I don't want to give the binding verdicts more leverage than the perspectives, so create a plan to redo the same exercise you did in this plan, but without giving anyone higher say. Be it the perspectives, the voices in the world, the experts, the sub stack writers, the cannons in the vault, like the whole board of directors. Each director has an equal voice, and based on a voting system we decide what to do for each stock, without giving any person, be it Charlie or Warren or the CIO (which is you), any veto power. It will be based on pure voting.@/Users/pw/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md 
+I don't want to give the binding verdicts more leverage than the perspectives, so create a plan to redo the same exercise you did in this plan, but without giving anyone higher say. Be it the perspectives, the voices in the world, the experts, the sub stack writers, the cannons in the vault, like the whole board of directors. Each director has an equal voice, and based on a voting system we decide what to do for each stock, without giving any person, be it Charlie or Warren or the CIO (which is you), any veto power. It will be based on pure voting.@/Users/Dhiraj/.cursor/plans/cio_sell_case_analysis_c1c56239.plan.md 
 
 ---
 

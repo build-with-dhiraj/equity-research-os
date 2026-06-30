@@ -7,7 +7,7 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCOPE = ROOT / "extracted/portfolio/stage0_scope_held34.json"
 OUT = ROOT / "extracted/portfolio/fundamentals_held34.json"
 

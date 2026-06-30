@@ -143,7 +143,7 @@ Lemon Tree is a well-argued *special situation*, and udaychandak deserves credit
 
 ## Linked data
 
-- Source capture (verbatim free post + fundamentals + brain citations): `/Users/pw/invest/extracted/research/source_captures/LEMONTREE.md`
+- Source capture (verbatim free post + fundamentals + brain citations): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/LEMONTREE.md`
 - Live financials (yfinance LEMONTREE.NS, 16-Jun-2026): price ₹110.63, mcap ₹8,760 Cr, EV ~₹11,018 Cr, EV/EBITDA ~16.3x TTM, P/B 6.3x, ROE 14.9%, ROCE 13.7%, D/E ~96%, debt ₹2,004 Cr, no dividend
 - Multi-year (₹ Cr): Revenue 839→1,013→1,286→1,445 (FY23-26, ~20% CAGR); EBITDA 452→531→647→678; PAT 115→149→197→227 (~25% CAGR); FCF 223→134→446→403
 - Pitched by: udaychandak, "The Theory of Counter-Positioning" (2026-01-16, FREE, post 184752110, 12 reactions, 0 comments)

@@ -56,7 +56,7 @@ from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/Dhiraj/dev/invest
 SYNTH_DIR = REPO_ROOT / "extracted" / "portfolio" / "why_synthesis"
 DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
@@ -64,7 +64,7 @@ BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
 # Headless OAuth col-N writer (shares credentials.json + node_modules with the google-drive
 # helper dir; same client as publish_refresh_log.mjs). It enforces the 3 safety layers.
 NODE_BIN = os.environ.get("NODE_BIN", "node")
-NODE_WRITER = Path("/Users/pw/invest/tools/sheets-bridge/write_col_n.mjs")
+NODE_WRITER = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/write_col_n.mjs")
 
 # LOCKED Action Dashboard identity. col N is the ONLY column this writer may move.
 DASHBOARD_FILE_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"

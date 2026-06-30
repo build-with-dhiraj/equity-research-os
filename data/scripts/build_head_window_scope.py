@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 AUDIT = ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
 OUT = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
 

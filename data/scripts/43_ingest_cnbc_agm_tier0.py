@@ -13,7 +13,7 @@ import hashlib, json, re, sys, time, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 RAW_DIR = ROOT / "vault/mentors/warren-buffett/raw"
 INV = ROOT / "data/cnbc_archive/agm_sessions_inventory.json"
 LEDGER = ROOT / "data/state/cnbc_agm_ingest_progress.json"

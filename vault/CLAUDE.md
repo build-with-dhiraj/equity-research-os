@@ -11,11 +11,11 @@ status: evergreen
 
 This file is the load-bearing schema for the **Munger + Buffett Wisdom Vault**. It is read by humans, by AI agents, and is the contract any tool (current or future) must respect when writing notes here.
 
-This vault was built on 9 June 2026 inheriting the v2 (Council of Mentors) architecture from `/Users/pw/mentors/vault/`, with explicit fixes for 8 mistakes seen in that vault and in `/Users/pw/Connecting Dots/vault/`. See Section 7 for the mistake-fix log.
+This vault was built on 9 June 2026 inheriting the v2 (Council of Mentors) architecture from `/Users/Dhiraj/dev/mentors/vault/`, with explicit fixes for 8 mistakes seen in that vault and in `/Users/Dhiraj/dev/connecting-dots/vault/`. See Section 7 for the mistake-fix log.
 
 ## 1. Purpose
 
-Hold the wisdom, frameworks, mental models, and writings of Charlie Munger and Warren Buffett as a **citable knowledge base** that anchors every investment thesis in the parent workspace (`/Users/pw/invest`).
+Hold the wisdom, frameworks, mental models, and writings of Charlie Munger and Warren Buffett as a **citable knowledge base** that anchors every investment thesis in the parent workspace (`/Users/Dhiraj/dev/invest`).
 
 Three core uses:
 
@@ -204,15 +204,15 @@ Forbidden:
 
 ## 7. The 8 Mistake-Fixes (don't repeat these)
 
-Lessons from `/Users/pw/Connecting Dots/vault/` and `/Users/pw/mentors/vault/`:
+Lessons from `/Users/Dhiraj/dev/connecting-dots/vault/` and `/Users/Dhiraj/dev/mentors/vault/`:
 
-1. **Stale `_index.md`** — In `/Users/pw/mentors/`, Naval has 3,677 atomics but `_index.md` still says "Empty." Cause: `build_index` not re-run. **Fix here:** `_index.md` is hand-written and regenerated only on milestone events; a TODO list lives in `_system/` reminding us when it's stale.
+1. **Stale `_index.md`** — In `/Users/Dhiraj/dev/mentors/`, Naval has 3,677 atomics but `_index.md` still says "Empty." Cause: `build_index` not re-run. **Fix here:** `_index.md` is hand-written and regenerated only on milestone events; a TODO list lives in `_system/` reminding us when it's stale.
 
-2. **All notes stuck at `status: draft`** — In `/Users/pw/mentors/`, zero notes ever transitioned to `reviewed` or `evergreen`. **Fix here:** the README documents the transition rules; the Bases dashboard has a "Drafts older than 30 days" view as a forcing function.
+2. **All notes stuck at `status: draft`** — In `/Users/Dhiraj/dev/mentors/`, zero notes ever transitioned to `reviewed` or `evergreen`. **Fix here:** the README documents the transition rules; the Bases dashboard has a "Drafts older than 30 days" view as a forcing function.
 
-3. **Speaker misattribution** — Lenny podcast in `/Users/pw/mentors/` cites "Karpathy" for 35k guest atomics. **Fix here:** Berkshire annual meetings are 2-speaker. Raw notes can have `mentor: joint`; but every ATOMIC note's `mentor:` field MUST identify the actual speaker for that specific quote.
+3. **Speaker misattribution** — Lenny podcast in `/Users/Dhiraj/dev/mentors/` cites "Karpathy" for 35k guest atomics. **Fix here:** Berkshire annual meetings are 2-speaker. Raw notes can have `mentor: joint`; but every ATOMIC note's `mentor:` field MUST identify the actual speaker for that specific quote.
 
-4. **Tag explosion** — `/Users/pw/Connecting Dots/` ballooned `#entity/x` and `#topic/x` namespaces. **Fix here:** tag policy in Section 6 forbids topical tags; all topical structure lives in `themes:` wikilinks.
+4. **Tag explosion** — `/Users/Dhiraj/dev/connecting-dots/` ballooned `#entity/x` and `#topic/x` namespaces. **Fix here:** tag policy in Section 6 forbids topical tags; all topical structure lives in `themes:` wikilinks.
 
 5. **Duplicate near-MOCs** — `investment-strategy` vs `investment-strategies` etc. in Connecting Dots. **Fix here:** the 11 theme MOC slugs are FIXED (see Section 9 of `_moc/themes/` listing); new themes require explicit consideration.
 
@@ -239,7 +239,7 @@ A duplicate is declared confidently only when **≥2 layers agree**. Single-laye
 
 ## 9. Theme Vocabulary (the canonical 11 themes)
 
-These slugs are FIXED. Don't invent variants. They are also the rubric-factor anchors for the `stock-pick-ranker` skill at `/Users/pw/.claude/skills/stock-pick-ranker/`.
+These slugs are FIXED. Don't invent variants. They are also the rubric-factor anchors for the `stock-pick-ranker` skill at `/Users/Dhiraj/.claude/skills/stock-pick-ranker/`.
 
 | Theme | Rubric factor | What it anchors |
 |---|---|---|
@@ -257,7 +257,7 @@ These slugs are FIXED. Don't invent variants. They are also the rubric-factor an
 
 ## 10. Integration with the Investing Workspace
 
-This vault is INSIDE `/Users/pw/invest`, the active investing workspace. The integration is via the `positions/` folder:
+This vault is INSIDE `/Users/Dhiraj/dev/invest`, the active investing workspace. The integration is via the `positions/` folder:
 
 ```
 positions/<TICKER>.md
@@ -270,9 +270,9 @@ mentors/<mentor>/raw/<source>.md
 ```
 
 When you research a new stock (via `stock-pick-ranker`), the resulting position note pulls in:
-- Live financials from `/Users/pw/invest/extracted/enriched/batch_*.json`
-- Pipeline rank from `/Users/pw/invest/extracted/_final_v2.json`
-- Valuation read from `/Users/pw/invest/extracted/valuation/v2/*.json`
+- Live financials from `/Users/Dhiraj/dev/invest/extracted/enriched/batch_*.json`
+- Pipeline rank from `/Users/Dhiraj/dev/invest/extracted/_final_v2.json`
+- Valuation read from `/Users/Dhiraj/dev/invest/extracted/valuation/v2/*.json`
 - Principles cited from THIS vault
 
 The `cites_principles` array is the load-bearing field. A position note without it is incomplete.

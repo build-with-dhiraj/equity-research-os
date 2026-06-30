@@ -135,7 +135,7 @@ Relaxo is a genuinely good business — a real brand moat (narrowing, not wideni
 - Writer thesis: udaychandak, "The Bamboo Theory" (FREE post, 2025-12-11) — contrarian Year-4-bamboo turnaround; 4 pillars (channel digitalization/pull, ASP cut to ~₹153 weaponizing GST, Sparx premiumization, capex slashed at 56.5% utilization); models FY27 +18% sales / ~40% PAT CAGR FY26-28; "₹2/day inflation-protected bond" at 40x OCF; self-disclosed not-SEBI-registered, biased (holds), max 1% allocation.
 - Comment-thread signal: only substantive comment is a **bear counter-thesis** (Vijay Anand K / quietcompounderin) — "too risky despite selling crores of slippers," on a buy-lower watchlist. Author conceded 2022-23 was "great business but terrible stock — market paying for perfection." A contested, not consensus, pick.
 - Live financials (yfinance RELAXO.NS, 2026-06-13): price ₹342.65, 52w ₹236.5-526, P/E ~47.6 / fwd ~34.9, mcap ~₹8,530cr, div ~1.0%, D/E 10.5%; ROCE ~10.8% (down from 13.1% FY24), ROE 8.3%; revenue FY24 2,894 → FY25 2,790 → FY26 2,702cr; PAT 154/200/170/179cr FY23-26; FCF FY25 ₹290cr / FY26 ₹211cr.
-- Source capture: `/Users/pw/invest/extracted/research/source_captures/RELAXO.md`
+- Source capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/RELAXO.md`
 - Cited principles: brain :8077 consumer-brand model (conviction / margin-of-safety / opportunity-cost / inversion steps) — all slugs are real returned atomics.
 
 ## Related

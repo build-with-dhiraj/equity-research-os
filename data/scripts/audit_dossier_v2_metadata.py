@@ -5,12 +5,12 @@ import re
 import subprocess
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 DOSSIER_DIR = ROOT / "vault/research/dossiers"
 OUT = ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
 
 VALID_VERDICTS = {"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"}
-GDRIVE = Path("/Users/pw/invest/tools/sheets-bridge")
+GDRIVE = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge")
 
 # Fields required for automated v2 rank (build_consolidation_publish.py)
 RANK_REQUIRED = [

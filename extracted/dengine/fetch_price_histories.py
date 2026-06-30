@@ -2,8 +2,8 @@
 """Fetch ~1y of daily auto-adjusted closes for the dengine stock list.
 
 Writes:
-  /Users/pw/invest/extracted/dengine/price_histories.json
-  /Users/pw/invest/extracted/dengine/stock_params.json
+  /Users/Dhiraj/dev/invest/extracted/dengine/price_histories.json
+  /Users/Dhiraj/dev/invest/extracted/dengine/stock_params.json
 Prints a per-ticker coverage report (JSON) to stdout.
 """
 import json
@@ -12,7 +12,7 @@ import sys
 
 import yfinance as yf
 
-OUT_DIR = "/Users/pw/invest/extracted/dengine"
+OUT_DIR = "/Users/Dhiraj/dev/invest/extracted/dengine"
 
 STOCKS = [
     {"ticker": "IGI", "yahoo": "IGIL.NS", "company": "International Gemological Institute", "verdict": "FOREVER", "conv": 4, "E": 300, "H": None, "G_expect": 356, "flags": []},

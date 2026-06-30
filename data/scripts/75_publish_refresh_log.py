@@ -47,7 +47,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 STATE_DIR = REPO_ROOT / "data" / "state"
 REFRESH_LOG = STATE_DIR / "refresh_log.jsonl"
 PENDING_DIR = STATE_DIR / "pending_reviews"
@@ -57,7 +57,7 @@ PENDING_DIR = STATE_DIR / "pending_reviews"
 # resolves the 🔄 tab BY TITLE, hard-guards the gid (≠ dashboard), auto-backs-up, and
 # snapshots a before/after checksum of the LOCKED dashboard as the untouched-backstop.
 NODE_BIN = os.environ.get("NODE_BIN", "node")
-NODE_WRITER = Path("/Users/pw/invest/tools/sheets-bridge/publish_refresh_log.mjs")
+NODE_WRITER = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/publish_refresh_log.mjs")
 BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
 
 # ---------------------------------------------------------------------------

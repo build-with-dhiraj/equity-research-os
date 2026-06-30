@@ -30,7 +30,7 @@ import sys
 from collections import Counter
 from datetime import date
 
-VAULT_ROOT = "/Users/pw/invest/vault"
+VAULT_ROOT = "/Users/Dhiraj/dev/invest/vault"
 ATOMIC_GLOB = os.path.join(VAULT_ROOT, "mentors", "*", "atomic", "*.md")
 THEMES_DIR = os.path.join(VAULT_ROOT, "_moc", "themes")
 STAMP_DATE = date.today().isoformat()

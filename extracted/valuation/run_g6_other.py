@@ -165,7 +165,7 @@ evs.append({
 print(f"{invit['company'][:40]:<42} yield {yld:.2f}% vs req {REQUIRED_INVIT_YIELD}%  score {iv_score}  ({iv_verdict})")
 
 # ---------------- MERGE with reverse-DCF partial ----------------
-with open("/Users/pw/invest/extracted/valuation/v2/_g6_reverse_partial.json") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/_g6_reverse_partial.json") as f:
     reverse = json.load(f)
 
 # Final ordering = the user's stated 7 (exact names)
@@ -181,6 +181,6 @@ order = [
 by_name = {r["company"]: r for r in (reverse + evs)}
 final = {"v2": [by_name[name] for name in order]}
 
-with open("/Users/pw/invest/extracted/valuation/v2/g6.json", "w") as f:
+with open("/Users/Dhiraj/dev/invest/extracted/valuation/v2/g6.json", "w") as f:
     json.dump(final, f, indent=2, ensure_ascii=False)
-print("\nWROTE /Users/pw/invest/extracted/valuation/v2/g6.json with", len(final["v2"]), "companies")
+print("\nWROTE /Users/Dhiraj/dev/invest/extracted/valuation/v2/g6.json with", len(final["v2"]), "companies")

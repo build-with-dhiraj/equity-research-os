@@ -73,7 +73,7 @@ from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/pw/invest
+REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
 DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 MANIFEST_DIR = REPO_ROOT / "data" / "manifests"
 SNAPSHOT = MANIFEST_DIR / "dashboard_universe.json"

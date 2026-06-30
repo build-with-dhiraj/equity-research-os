@@ -158,7 +158,7 @@ Newgen is the rare watchlist name with both genuine quality (ROCE ~25%, net cash
 
 ## Linked data
 
-- **Gather capture (source of truth):** `/Users/pw/invest/extracted/research/source_captures/NEWGEN.md`
+- **Gather capture (source of truth):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/NEWGEN.md`
 - Live financials: yfinance NEWGEN.NS (2026-06-15) — price ₹470.5, P/E 22.3 (fwd 15.6), mcap ₹6,642 Cr, ROE 18.3%, net margin 19.1%, **net cash ₹1,075 Cr** (cash ₹1,114.6 Cr / debt ₹39.4 Cr); FCF FY22–25 ₹130/120/268/192 Cr; PAT ₹164/177/252/315 Cr; ROCE 23.7→25.2%
 - Latest quarter / FY26: ConCallIQ Q4 FY26, ScanX Q4 FY26, Whalesbook FY26 — FY26 rev ₹1,574 Cr +6%, adj PAT ₹334 Cr (21.3% mgn), annuity 62%, order book +13%, deferred rev ₹220→300 Cr, US +17%/APAC +14%, India & ME weak on delayed large deals
 - Writer thesis: antifragilethinking (Sajal Kapoor), "Newgen Software: Fooled By Randomness" (2026-02-02, `only_paid`, post ID 186639380) — **body uncapturable, 0 comments, 82 ❤**

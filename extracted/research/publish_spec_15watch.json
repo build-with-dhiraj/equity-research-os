@@ -21,7 +21,7 @@
         0.5
       ],
       "capture_path": "extracted/research/source_captures/UNICOMMERCE.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/UNICOMMERCE.md",
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/UNICOMMERCE.md",
       "note": "sell re-anchored to iv_base per inversion (iv_high suspect)"
     },
     {
@@ -45,7 +45,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/ANTHEM.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/ANTHEM.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/ANTHEM.md"
     },
     {
       "ticker": "BLUEJET",
@@ -68,7 +68,7 @@
         0.45
       ],
       "capture_path": "extracted/research/source_captures/BLUEJET.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/BLUEJET.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/BLUEJET.md"
     },
     {
       "ticker": "CARBORUNIV",
@@ -91,7 +91,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/CARBORUNIV.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/CARBORUNIV.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/CARBORUNIV.md"
     },
     {
       "ticker": "NEULANDLAB",
@@ -114,7 +114,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/NEULANDLAB.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/NEULANDLAB.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/NEULANDLAB.md"
     },
     {
       "ticker": "TARSONS",
@@ -137,7 +137,7 @@
         0.05
       ],
       "capture_path": "extracted/research/source_captures/TARSONS.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/TARSONS.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/TARSONS.md"
     },
     {
       "ticker": "AARTIDRUGS",
@@ -160,7 +160,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/AARTIDRUGS.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/AARTIDRUGS.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/AARTIDRUGS.md"
     },
     {
       "ticker": "SAMMAANCAP",
@@ -183,7 +183,7 @@
         0.5
       ],
       "capture_path": "extracted/research/source_captures/SAMMAANCAP.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/SAMMAANCAP.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SAMMAANCAP.md"
     },
     {
       "ticker": "SAILIFE",
@@ -206,7 +206,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/SAILIFE.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/SAILIFE.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SAILIFE.md"
     },
     {
       "ticker": "DIVISLAB",
@@ -229,7 +229,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/DIVISLAB.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/DIVISLAB.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/DIVISLAB.md"
     },
     {
       "ticker": "IEX",
@@ -252,7 +252,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/IEX.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/IEX.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/IEX.md"
     },
     {
       "ticker": "INTELLECT",
@@ -275,7 +275,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/INTELLECT.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/INTELLECT.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/INTELLECT.md"
     },
     {
       "ticker": "AETHER",
@@ -298,7 +298,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/AETHER.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/AETHER.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/AETHER.md"
     },
     {
       "ticker": "SYNGENE",
@@ -321,7 +321,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/SYNGENE.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/SYNGENE.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/SYNGENE.md"
     },
     {
       "ticker": "NAVINFLUOR",
@@ -344,7 +344,7 @@
         0.1
       ],
       "capture_path": "extracted/research/source_captures/NAVINFLUOR.md",
-      "dossier": "/Users/pw/invest/vault/research/dossiers/NAVINFLUOR.md"
+      "dossier": "/Users/Dhiraj/dev/invest/vault/research/dossiers/NAVINFLUOR.md"
     }
   ],
   "new_author_colors": {

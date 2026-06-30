@@ -3,7 +3,7 @@
   "years": {
     "2022": {
       "status": "ingested",
-      "path": "/Users/pw/invest/vault/mentors/charlie-munger/raw/djco-meeting-2022.md",
+      "path": "/Users/Dhiraj/dev/invest/vault/mentors/charlie-munger/raw/djco-meeting-2022.md",
       "raw_chars": 83600,
       "clean_chars": 82717,
       "method": "yt-dlp-subs+azure-gpt-4.1",
@@ -11,7 +11,7 @@
     },
     "2023": {
       "status": "ingested",
-      "path": "/Users/pw/invest/vault/mentors/charlie-munger/raw/djco-meeting-2023.md",
+      "path": "/Users/Dhiraj/dev/invest/vault/mentors/charlie-munger/raw/djco-meeting-2023.md",
       "raw_chars": 112382,
       "clean_chars": 112657,
       "method": "yt-dlp-subs+azure-gpt-4.1",

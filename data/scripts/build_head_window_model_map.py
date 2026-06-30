@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from dossier_fm import load_all_dossiers, normalize_brain_model, parse_float
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCOPE = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
 OUT = ROOT / "extracted/portfolio/head_window_model_map.json"
 

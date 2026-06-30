@@ -69,7 +69,7 @@ created: 2026-06-16
 > Intrinsic value (conservative range): LOW ₹193 · BASE ₹456 · HIGH ₹874 · Current price: **₹955.2** (.NS, 2026-06-15)
 > Margin of safety vs BASE: **−109%** (price is *above* even the generous IV_high of ₹874) · Required MoS for conv-2: 40%
 > Verdict: **AVOID** on the IRR-vs-Nifty gate — a genuinely high-quality, fast-growing business priced past perfection, with no capturable conviction pitch and negative 4-year cumulative free cash flow.
-> Capture: `/Users/pw/invest/extracted/research/source_captures/SUPRIYA.md`
+> Capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SUPRIYA.md`
 
 ## One-line thesis
 
@@ -178,7 +178,7 @@ Supriya is the textbook case the vault is built to catch: a genuinely high-retur
 
 ## Linked data
 
-- **Capture (source of truth for author voice + comments):** `/Users/pw/invest/extracted/research/source_captures/SUPRIYA.md`
+- **Capture (source of truth for author voice + comments):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/SUPRIYA.md`
 - **Live price/financials:** yfinance `.NS` (₹955.2, 2026-06-15; 52w ₹545.5–1,085; mcap ~₹7,688 cr); cross-checked `.BO` (₹955.05).
 - **Brain (binding CIO, model `general`, :8077):** conviction / margin-of-safety / opportunity-cost / inversion steps — all `cites_principles` are real returned slugs.
 

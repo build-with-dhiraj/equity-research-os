@@ -17,7 +17,7 @@
 # =============================================================================
 set -uo pipefail
 
-REPO_ROOT="/Users/pw/invest"
+REPO_ROOT="/Users/Dhiraj/dev/invest"
 REAL_CYCLE="${REPO_ROOT}/data/scripts/73_refresh_cycle.sh"
 PASS=0
 FAIL=0

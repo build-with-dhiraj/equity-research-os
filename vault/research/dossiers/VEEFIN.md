@@ -62,7 +62,7 @@ created: 2026-06-16
 
 ## Author's voice (grounding — from the capture)
 
-Source: **"The Ground Game: Why Veefin Solutions is Hiring an Army"**, udaychandak (Uday Chandak), 2026-01-27, FREE full body, ❤12 / 7 comments. Capture: `/Users/pw/invest/extracted/research/source_captures/VEEFIN.md`.
+Source: **"The Ground Game: Why Veefin Solutions is Hiring an Army"**, udaychandak (Uday Chandak), 2026-01-27, FREE full body, ❤12 / 7 comments. Capture: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/VEEFIN.md`.
 
 The piece is a high-quality, structurally-argued bull thesis built on four load-bearing claims:
 1. **Phygital distribution moat** — *not* a pure-tech SaaS but "a logistics business for credit": a ground army of *ex-bankers* across 26 cities sitting with 19 anchor corporates' suppliers to digitize/package credit files for PSBs. Framed as the "Bajaj Finance blueprint" (physical trust + digital speed) applied to B2B.
@@ -179,7 +179,7 @@ The honest core of the bull case — that a high-margin SaaS toll-booth is hidin
 
 ## Linked data
 
-- **Source capture (verified complete, 264 lines):** `/Users/pw/invest/extracted/research/source_captures/VEEFIN.md` — full free body + 7-comment thread (with replies) + two-lens fundamentals + cited principles.
+- **Source capture (verified complete, 264 lines):** `/Users/Dhiraj/dev/invest/extracted/research/source_captures/VEEFIN.md` — full free body + 7-comment thread (with replies) + two-lens fundamentals + cited principles.
 - **Pitched by:** udaychandak (Uday Chandak), "The Ground Game: Why Veefin Solutions is Hiring an Army", 2026-01-27, FREE. URL: https://udaychandak.substack.com/p/veefinsolutions-theground-game-army-jockey — self-disclosed high allocation, "biased due to holding," **not SEBI-registered.**
 - **Live price:** yfinance VEEFIN.BO, 16-Jun-2026 — Rs 298.5, 52wH Rs 429.2, 52wL Rs 211.05, mcap ~Rs 759 Cr (NSE `.NS` does not resolve).
 - **Brain (`:8077`, model "general"):** four steps consulted live (conviction / margin-of-safety / opportunity-cost / inversion); all cited slugs verified as real on-disk atomic notes. Two brain-returned opportunity-cost slugs (`opportunity-cost-as-the-master-capital-allocation-filter-djco`, `opportunity-cost-new-investment-versus-cash-or-holding`) had **no matching file** and were dropped per the cite-only-real-slugs rule.

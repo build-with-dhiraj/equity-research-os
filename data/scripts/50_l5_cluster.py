@@ -18,7 +18,7 @@ Output: data/state/l5_clusters.json
     "cross_mentor_pairs": [...], "known_example_check": {...} }
 
 Usage:
-  /Users/pw/invest/.venv/bin/python data/scripts/50_l5_cluster.py [--threshold 0.92]
+  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/50_l5_cluster.py [--threshold 0.92]
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ from pathlib import Path
 import numpy as np
 import yaml
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 VAULT = ROOT / "vault"
 DB = VAULT / ".lancedb"
 OUT = ROOT / "data/state/l5_clusters.json"

@@ -10,7 +10,7 @@ every new stock row reproduces this exactly.
 - **Spreadsheet fileId:** `1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY`
 - **Tab:** `🎯 Action Dashboard` — sheetId/gid `1722681272`
 - **Raw captured spec:** `dashboards/action-dashboard-style.json`
-- **Helper scripts:** in `/Users/pw/.cursor/mcp-servers/google-drive/`
+- **Helper scripts:** in `/Users/Dhiraj/.cursor/mcp-servers/google-drive/`
   (`introspect-dashboard.js`, `lock-dashboard-style.js`, `add-stock.js`,
   `clear-row.js`, `verify-row.js`)
 
@@ -194,7 +194,7 @@ the row is pixel-identical to the existing ones.
 ### One command
 
 ```bash
-cd /Users/pw/.cursor/mcp-servers/google-drive
+cd /Users/Dhiraj/.cursor/mcp-servers/google-drive
 node add-stock.js \
   --rank 11 \
   --ticker XYZ \

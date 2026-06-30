@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 SCRIPTS = ROOT / "data/scripts"
 DISTILL_LOG = ROOT / "data/scratch/distill-batch.log"
 DISTILL_LOCK = ROOT / "data/scratch/distill-batch.pid"

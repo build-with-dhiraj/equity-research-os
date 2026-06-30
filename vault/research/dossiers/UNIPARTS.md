@@ -38,7 +38,7 @@ cites_principles:
 # Uniparts India Ltd (UNIPARTS)
 
 > [!danger] Source-capture integrity — NO PUBLIC PITCH FOUND
-> The pitch was attributed to **antifragilethinking**, but an exhaustive sweep of that Substack found **zero** public mention of Uniparts. The full `body_html` + teaser + subtitle of **all 173 unique posts** (archive offsets 0/50/100/150, 2026-02-20 → 2026-06-14) plus **every full comment thread** were screened with a case-insensitive `uni\s*-?\s*part` regex — no hits. Publication identity is confirmed valid (the Sansera post resolves correctly), so this is a true negative, not an API failure. **Caveat:** `only_paid` posts return only a ~4–7k-char teaser, so a mention buried in the *paid body* of a roundup (`9-companies-in-pf`, `4-unique-companies`, `three-quality-nano-caps`, `from-chips-to-missiles`) would be invisible to anonymous capture. There is **no writer thesis and no comment signal to ground this dossier in** — the grade below rests entirely on fundamentals + the binding vault, and the pitch attribution is treated as **unverified**. Capture provenance: `/Users/pw/invest/extracted/research/source_captures/UNIPARTS.md`.
+> The pitch was attributed to **antifragilethinking**, but an exhaustive sweep of that Substack found **zero** public mention of Uniparts. The full `body_html` + teaser + subtitle of **all 173 unique posts** (archive offsets 0/50/100/150, 2026-02-20 → 2026-06-14) plus **every full comment thread** were screened with a case-insensitive `uni\s*-?\s*part` regex — no hits. Publication identity is confirmed valid (the Sansera post resolves correctly), so this is a true negative, not an API failure. **Caveat:** `only_paid` posts return only a ~4–7k-char teaser, so a mention buried in the *paid body* of a roundup (`9-companies-in-pf`, `4-unique-companies`, `three-quality-nano-caps`, `from-chips-to-missiles`) would be invisible to anonymous capture. There is **no writer thesis and no comment signal to ground this dossier in** — the grade below rests entirely on fundamentals + the binding vault, and the pitch attribution is treated as **unverified**. Capture provenance: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/UNIPARTS.md`.
 
 ## One-line thesis
 
@@ -152,7 +152,7 @@ Uniparts clears Filters 1 and 3, takes Filter 2 and 4 as *partial*, and **fails 
 
 ## Linked pipeline data
 
-- Source capture (full provenance of the NO-PITCH-FOUND result): `/Users/pw/invest/extracted/research/source_captures/UNIPARTS.md`
+- Source capture (full provenance of the NO-PITCH-FOUND result): `/Users/Dhiraj/dev/invest/extracted/research/source_captures/UNIPARTS.md`
 - Live financials (yfinance, 16-Jun-2026): price Rs 663.65 (NSE) / Rs 662.95 (BSE); 52-wk Rs 335–672.6; trailing P/E 18.9; P/B 3.26; EV/EBITDA 11.7; div yield 2.31%; EPS Rs 35.1; mcap ~Rs 2,993cr; ROE ~18%; total cash Rs 250cr vs total debt Rs 155cr (D/E 0.18)
 - Multi-year financials (yfinance): Revenue FY23 1,313 → FY24 1,096 → FY25 964 → FY26 1,170 (Rs cr); PAT 205 → 125 → 88 → 158; EBIT 273 → 168 → 123 → 216; FCF 221 → 164 → 149 → 144
 - Brain consult: capital-goods model, port :8077 (non-degraded), steps conviction / margin-of-safety / opportunity-cost / inversion — all `cites_principles` are real returned atomic slugs

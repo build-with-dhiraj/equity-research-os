@@ -9,7 +9,7 @@ created: 2026-06-10
 # Corporate Governance
 
 > [!info] This is a theme Map of Content
-> Theme: `corporate-governance` · Rubric factor in `/Users/pw/invest/stock-pick-ranker`: F6 Management
+> Theme: `corporate-governance` · Rubric factor in `/Users/Dhiraj/dev/invest/stock-pick-ranker`: F6 Management
 > Status: draft (populate as atomic notes accumulate)
 
 ## What this theme is

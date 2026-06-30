@@ -60,7 +60,7 @@
 # =============================================================================
 set -uo pipefail
 
-REPO_ROOT="/Users/pw/invest"
+REPO_ROOT="/Users/Dhiraj/dev/invest"
 DOSSIER_GLOB_DIR="vault/research/dossiers"
 STATE_DIR="${REPO_ROOT}/data/state"
 LOG="${STATE_DIR}/news_refresh.cron.log"

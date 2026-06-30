@@ -25,7 +25,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/pw/invest")
+ROOT = Path("/Users/Dhiraj/dev/invest")
 VAULT = ROOT / "vault"
 ARCHIVE = VAULT / "_archive/merged-atomics"
 BACKUP = ROOT / "backups/vault-pre-l5-20260612"

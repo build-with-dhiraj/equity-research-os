@@ -58,7 +58,7 @@ It is squarely understandable as a business — there is no technology black box
 
 ## Author's voice — what the writers actually argued
 
-This dossier is grounded in the captured sources (`/Users/pw/invest/extracted/research/source_captures/CARBORUNIV.md`). Two writers pitched CUMI; one is fully readable, one is not.
+This dossier is grounded in the captured sources (`/Users/Dhiraj/dev/invest/extracted/research/source_captures/CARBORUNIV.md`). Two writers pitched CUMI; one is fully readable, one is not.
 
 **Neel Chhabra (@NeelChhabra, neelchhabra.substack.com) — *"CUMI: Surrogate To Manufacturing Renaissance In A Technologically-Accelerating Civilization"* (2023-05-04, FREE, full ~210K-char body captured).** This is the load-bearing source. His actual argument, in his frame:
 
@@ -147,7 +147,7 @@ CUMI clears Filters 1, 2, and 4 (understandable, real-if-narrow moat, excellent 
 
 ## Linked data
 
-- Source captures: `/Users/pw/invest/extracted/research/source_captures/CARBORUNIV.md` (Neel Chhabra full free body; Sajal Kapoor framing-only, paywalled audio)
+- Source captures: `/Users/Dhiraj/dev/invest/extracted/research/source_captures/CARBORUNIV.md` (Neel Chhabra full free body; Sajal Kapoor framing-only, paywalled audio)
 - Live financials: yfinance 2026-06-13 — CARBORUNIV.NS ₹1,053.1 (.BO ₹1,054.4); MCap ₹20,061 Cr; trailing P/E 102x, fwd P/E 35.4x, P/B 5.1x; PAT FY24 ₹461Cr → FY26 ₹195Cr; ROCE 19%→7.1%; ROE 15%→5.0%
 - Brain CIO (model capital-goods, :8077): cited principles below
 
