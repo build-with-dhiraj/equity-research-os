@@ -45,7 +45,7 @@ import re
 import sqlite3
 import subprocess
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -57,9 +57,19 @@ POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
 PENDING_DIR = STATE_DIR / "pending_reviews"
 DB_FILE = STATE_DIR / "event_index.sqlite"
 RECALL_ARTIFACT = MANIFEST_DIR / "recall-lancedb-after.json"
+# The PRIMARY news dump 70 ingests (written by fetch_news.py, promoted by 73 stage 1d).
+# The freshness gate below reads its _meta.fetched_at INDEPENDENTLY of the swept table.
+NEWS_DUMP_FILE = STATE_DIR / "news_dump_auto.json"
+# A flag file 73's rollup reads to distinguish a STALE-INPUT run from a real verify failure.
+# Written when the primary dump is stale/missing/malformed; cleared when it is fresh.
+DEGRADED_FLAG = STATE_DIR / "DEGRADED"
 
 HEAD_LIMIT = 4000           # independent constant; mirrors apply_head_window_grade
 RECALL_FLOOR = 0.95         # independent constant; mirrors the skill's hard floor
+# Freshness ceiling for the primary news dump. The daily cron re-fetches every ~24h; 26h gives
+# one cron-period of slack (a late/slow run is still "fresh") while still failing CLOSED on a
+# genuinely stale input (a skipped day, a wedged fetcher). Independent of last_event_checked.
+FRESH_MAX_HOURS = 26.0
 # Valid terminal/inflight states for a MATERIAL event. 'applied' is the LEGACY Phase-1
 # MVP value (the manual BEL head-thickening round-trip) that predates the Phase-4
 # vocabulary 'applied-L1'/'queued-L2'; it is recognised here so the checker does not
@@ -195,6 +205,86 @@ def gate_recall(artifact: Path = RECALL_ARTIFACT) -> tuple[str, str]:
     if recall < RECALL_FLOOR:
         return "FAIL", f"recall_at_k={recall:.3f} < floor {RECALL_FLOOR} → signal auto-revert"
     return "PASS", f"recall_at_k={recall:.3f} ≥ floor {RECALL_FLOOR}"
+
+
+# ---------------------------------------------------------------------------
+# Freshness gate (fail-CLOSED): the primary news dump must be recent.
+#
+# WHY THIS IS SEPARATE FROM last_event_checked.
+#   71 L0-stamps the WHOLE swept universe last_event_checked=today unconditionally at the top
+#   of every cycle — so the swept-table stop-condition (evaluate() check (a)) passes even when
+#   the loop re-read a STALE dump and actually saw nothing new. That makes "checked==today" a
+#   liar on a blind cycle. This gate is the INDEPENDENT truth: it reads the dump's own
+#   _meta.fetched_at and fails CLOSED if the loop's news input is not genuinely fresh, no matter
+#   what the swept table says.
+#
+# FAIL-CLOSED, DEGRADE-SAFE. Any of {missing, unreadable, malformed, no fetched_at, unparseable
+#   timestamp, older than FRESH_MAX_HOURS} => STALE. A parse error is treated as stale, never a
+#   crash — a blind loop must report stale-input, never silently pass or explode.
+# ---------------------------------------------------------------------------
+def _parse_iso(ts: str) -> datetime | None:
+    """Parse an ISO timestamp (tz-aware or naive) to an aware datetime; None on failure.
+
+    fetch_news writes now.astimezone().isoformat(timespec='seconds') — tz-aware. A naive value
+    (defensive) is assumed LOCAL time so the age computation never raises on aware/naive mixing."""
+    try:
+        d = datetime.fromisoformat(str(ts).strip())
+    except (TypeError, ValueError):
+        return None
+    if d.tzinfo is None:
+        d = d.astimezone()          # attach the local offset
+    return d
+
+
+def check_dump_freshness(dump_path: Path = NEWS_DUMP_FILE,
+                         max_hours: float = FRESH_MAX_HOURS,
+                         now: datetime | None = None) -> tuple[bool, str]:
+    """Return (fresh, reason). fresh=False (STALE) fails the stop condition CLOSED.
+
+    INDEPENDENT of the swept table / last_event_checked. `now` is injectable for tests."""
+    now = now or datetime.now(timezone.utc)
+    if not dump_path.exists():
+        return False, f"primary news dump missing ({dump_path.name}) — loop has no fresh input"
+    try:
+        data = json.loads(dump_path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError, UnicodeDecodeError) as exc:
+        return False, f"primary news dump unreadable/malformed: {exc}"
+    if not isinstance(data, dict):
+        return False, "primary news dump is not a JSON object (malformed)"
+    fetched_at = (data.get("_meta") or {}).get("fetched_at") if isinstance(data.get("_meta"), dict) else None
+    if not fetched_at:
+        return False, "primary news dump has no _meta.fetched_at (cannot prove freshness)"
+    d = _parse_iso(fetched_at)
+    if d is None:
+        return False, f"primary news dump _meta.fetched_at unparseable: {fetched_at!r}"
+    age_h = (now - d).total_seconds() / 3600.0
+    if age_h > max_hours:
+        return False, (f"primary news dump STALE: fetched {age_h:.1f}h ago "
+                       f"(> {max_hours:.0f}h ceiling) — input not fresh, failing closed")
+    return True, f"primary news dump fresh: fetched {age_h:.1f}h ago (≤ {max_hours:.0f}h)"
+
+
+def write_degraded(reason: str, flag_path: Path = DEGRADED_FLAG,
+                   now: datetime | None = None) -> None:
+    """Write the DEGRADED flag with a short reason + ISO timestamp (degrade-safe on I/O error)."""
+    now = now or datetime.now(timezone.utc)
+    body = (f"DEGRADED (stale-input) {now.astimezone().isoformat(timespec='seconds')}\n"
+            f"reason: {reason}\n"
+            f"written_by: 72_verify_refresh.py freshness gate\n")
+    try:
+        flag_path.write_text(body, encoding="utf-8")
+    except OSError:
+        pass                         # never crash the checker over a flag-file write
+
+
+def clear_degraded(flag_path: Path = DEGRADED_FLAG) -> None:
+    """Remove a stale DEGRADED flag so a subsequent fresh run is not perpetually blocked."""
+    try:
+        flag_path.unlink()
+    except FileNotFoundError:
+        pass
+    except OSError:
+        pass
 
 
 # ---------------------------------------------------------------------------
@@ -513,7 +603,9 @@ def load_pending(pending_dir: Path) -> list[dict]:
 
 def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
              strict_slugs: bool,
-             dossiers: dict[str, tuple[Path, dict, str]] | None = None) -> dict:
+             dossiers: dict[str, tuple[Path, dict, str]] | None = None,
+             dump_path: Path = NEWS_DUMP_FILE, flag_path: Path = DEGRADED_FLAG,
+             now: datetime | None = None) -> dict:
     today_iso = date.today().isoformat()
     con = sqlite3.connect(str(db_path))
     con.row_factory = sqlite3.Row
@@ -551,6 +643,16 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
 
     con.close()
 
+    # FRESHNESS GATE (fail-CLOSED, INDEPENDENT of the swept table). A stale/missing/malformed
+    # primary dump => STALE => stop condition fails even if every other check passes. Lifecycle:
+    # STALE writes the DEGRADED flag (73's rollup reads it → status "stale-input"); FRESH clears
+    # any leftover flag so a recovered loop is not perpetually wedged by a past-stale flag.
+    dump_fresh, dump_reason = check_dump_freshness(dump_path, now=now)
+    if dump_fresh:
+        clear_degraded(flag_path)
+    else:
+        write_degraded(dump_reason, flag_path, now=now)
+
     has_pending_l2 = len(pending) > 0
     stop_done = (
         not not_checked
@@ -560,6 +662,7 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         and not cite_flags
         and not iv_flags           # any IV gate flag (ungrounded/price-dep/board/bounds/route)
         and not has_pending_l2     # outstanding L2 proposals = NOT done (await human)
+        and dump_fresh             # stale/missing/malformed primary news dump = NOT done (closed)
     )
     return {
         "today": today_iso,
@@ -572,6 +675,8 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         "cite_flags": cite_flags,
         "iv_flags": iv_flags,
         "pending_l2": [p.get("ticker") for p in pending],
+        "dump_fresh": dump_fresh,
+        "dump_reason": dump_reason,
         "stop_done": stop_done,
     }
 
@@ -596,6 +701,8 @@ def print_report(rep: dict) -> None:
     rs = rep["recall_status"]
     tag = "PASS" if rs in ("PASS", "NOT-EXERCISED") else "FAIL"
     print(f"  [{tag}] Recall canary: {rs} — {rep['recall_detail']}")
+    print(f"  [{'PASS' if rep.get('dump_fresh') else 'FAIL'}] news-input freshness "
+          f"(fail-closed) — {rep.get('dump_reason', '?')}")
     print(f"  [{'PASS' if not rep['cite_flags'] else 'FLAG'}] citation provenance  "
           f"({len(rep['cite_flags'])} flags)")
     for f in rep["cite_flags"][:10]:
@@ -613,6 +720,9 @@ def print_report(rep: dict) -> None:
     print(f"STOP CONDITION: {'DONE ✅' if rep['stop_done'] else 'NOT DONE ⏳'}")
     if not rep["stop_done"] and rep["pending_l2"]:
         print("  reason: pending L2 proposal(s) — correct, gated behavior (not a bug).")
+    if not rep["stop_done"] and not rep.get("dump_fresh"):
+        print(f"  reason: STALE INPUT — {rep.get('dump_reason', '?')} "
+              f"(DEGRADED flag written; 73 rollup will set status=stale-input).")
     print("=" * 70)
 
 
@@ -627,6 +737,16 @@ def test_mode() -> int:
     print("72_verify_refresh.py  --test  (PENDING L2 ⇒ NOT done; empty ⇒ done)")
     print("=" * 64)
     tmp = Path(tempfile.mkdtemp(prefix="verify72_test_"))
+
+    # Isolated FRESH news dump + isolated DEGRADED flag path so the freshness gate passes cleanly
+    # for the EXISTING stop-condition assertions and NEVER touches the live data/state/DEGRADED or
+    # data/state/news_dump_auto.json. (The freshness gate itself is unit-tested separately below.)
+    tmp_flag = tmp / "DEGRADED"
+    fresh_dump = tmp / "news_dump_auto.json"
+    fresh_dump.write_text(json.dumps({
+        "_meta": {"artifact": "news_dump_auto", "source": "nseindia",
+                  "fetched_at": datetime.now().astimezone().isoformat(timespec="seconds")},
+        "tickers": {}}), encoding="utf-8")
 
     # Isolated held-dossier fixture: ONE synthetic AWL dossier whose head window fits
     # HEAD_LIMIT. Decouples the synthetic stop-condition invariants from live dossier
@@ -682,7 +802,8 @@ def test_mode() -> int:
         ok &= bool(cond)
         print(f"[{'PASS' if cond else 'FAIL'}] {label}")
 
-    rep = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
+    rep = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                   dump_path=fresh_dump, flag_path=tmp_flag)
     cond = rep["stop_done"] is False and "AWL" in rep["pending_l2"]
     print(f"[{'PASS' if cond else 'FAIL'}] PENDING L2 ⇒ STOP CONDITION NOT DONE")
     ok &= cond
@@ -691,7 +812,8 @@ def test_mode() -> int:
     (pend / "AWL.json").unlink()
     con = sqlite3.connect(str(db)); con.execute(
         "UPDATE events SET applied_state='applied-L1' WHERE ticker='AWL'"); con.commit(); con.close()
-    rep2 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
+    rep2 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                    dump_path=fresh_dump, flag_path=tmp_flag)
     cond = rep2["stop_done"] is True and rep2["pending_l2"] == []
     print(f"[{'PASS' if cond else 'FAIL'}] empty queue + all stamped + valid states ⇒ DONE "
           f"(empty = success, not a bug)")
@@ -700,7 +822,8 @@ def test_mode() -> int:
     # mechanical gate catches a malformed head_patch.
     (pend / "BAD.json").write_text(json.dumps({"ticker": "BAD", "status": "PENDING",
                                                "head_patch": {"ticker": "BAD"}}))
-    rep3 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
+    rep3 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                    dump_path=fresh_dump, flag_path=tmp_flag)
     cond = any("schema" in f for f in rep3["mech_fails"]) and rep3["stop_done"] is False
     print(f"[{'PASS' if cond else 'FAIL'}] malformed head_patch ⇒ mechanical FAIL")
     ok &= cond
@@ -713,7 +836,8 @@ def test_mode() -> int:
                     "buy_below": 0, "sell_target": 0})
     (pend / "ZIV.json").write_text(json.dumps({"ticker": "ZIV", "status": "PENDING",
                                                "cites_principles": [], "head_patch": zero_hp}))
-    rep4 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture)
+    rep4 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                    dump_path=fresh_dump, flag_path=tmp_flag)
     cond = any("iv_base==0" in f for f in rep4["mech_fails"]) and rep4["stop_done"] is False
     print(f"[{'PASS' if cond else 'FAIL'}] zero-IV head_patch ⇒ mechanical FAIL (FIX 1 guard)")
     ok &= cond
@@ -731,7 +855,8 @@ def test_mode() -> int:
     of_fix = {"AWL": fixture["AWL"],
               "OVERFLOW": (of_fp, {"ticker": "OVERFLOW", "company": "Overflow Test Ltd"},
                            of_fp.read_text(encoding="utf-8"))}
-    rep5 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=of_fix)
+    rep5 = evaluate(db, pend, skip_citation=True, strict_slugs=False, dossiers=of_fix,
+                    dump_path=fresh_dump, flag_path=tmp_flag)
     overflow_flagged = any("OVERFLOW" in f and "HEAD_LIMIT" in f for f in rep5["mech_fails"])
     awl_clean = not any(f.startswith("AWL:") for f in rep5["mech_fails"])
     cond = overflow_flagged and awl_clean
@@ -753,7 +878,8 @@ def test_mode() -> int:
         "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
         "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
     con.commit(); con.close()
-    rep6 = evaluate(empty_db, empty_pend, skip_citation=True, strict_slugs=False, dossiers={})
+    rep6 = evaluate(empty_db, empty_pend, skip_citation=True, strict_slugs=False, dossiers={},
+                    dump_path=fresh_dump, flag_path=tmp_flag)
     cond = (rep6["stop_done"] is True and rep6["held"] == 0
             and not rep6["not_checked"] and not rep6["pending_l2"]
             and not rep6["mech_fails"])
@@ -981,6 +1107,113 @@ def test_mode() -> int:
           _proposal_has_iv(explicit_prop, ivd_cur) is True)
 
     iv_con.close()
+
+    # =======================================================================
+    # PIECE 2 — freshness gate (fail-CLOSED, INDEPENDENT of the swept table).
+    #   fresh fetched_at            -> PASS, no DEGRADED flag written
+    #   >26h old fetched_at         -> STALE, DEGRADED written, stop_done False
+    #   missing dump                -> STALE, DEGRADED written, stop_done False
+    #   malformed JSON              -> STALE, DEGRADED written, stop_done False
+    #   no _meta.fetched_at         -> STALE, DEGRADED written
+    #   a fresh run CLEARS a leftover DEGRADED flag (lifecycle: no perpetual wedge)
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  PIECE 2 — news-input freshness gate (fail-closed, swept-table-independent)")
+    print("-" * 64)
+    from datetime import timedelta
+    fnow = datetime.now(timezone.utc)
+    fdir = tmp / "freshness"
+    fdir.mkdir()
+
+    def _write_dump(p: Path, fetched_at, *, well_formed=True):
+        if well_formed:
+            p.write_text(json.dumps({"_meta": {"artifact": "news_dump_auto",
+                         "source": "nseindia", "fetched_at": fetched_at}, "tickers": {}}),
+                         encoding="utf-8")
+        else:
+            p.write_text("{ this is not valid json ", encoding="utf-8")
+
+    # (i) FRESH fetched_at -> fresh True, no flag.
+    fresh_p = fdir / "fresh.json"
+    _write_dump(fresh_p, (fnow - timedelta(hours=2)).astimezone().isoformat(timespec="seconds"))
+    fr, why = check_dump_freshness(fresh_p, now=fnow)
+    check(f"(i) fresh dump (2h old) -> fresh=True  [{why}]", fr is True)
+
+    # (ii) STALE (>26h) fetched_at -> fresh False.
+    stale_p = fdir / "stale.json"
+    _write_dump(stale_p, (fnow - timedelta(hours=30)).astimezone().isoformat(timespec="seconds"))
+    fr, why = check_dump_freshness(stale_p, now=fnow)
+    check(f"(ii) stale dump (30h > 26h) -> fresh=False  [{why}]",
+          fr is False and "STALE" in why)
+
+    # (iii) boundary either side of the 26h ceiling: just-inside (25h58m) is fresh, just-outside
+    # (26h2m) is stale. (We stay a couple of minutes off the exact edge so the second-truncation
+    # in fetched_at's isoformat(timespec='seconds') can't flip the assertion.)
+    edge_ok = fdir / "edge_ok.json"
+    _write_dump(edge_ok, (fnow - timedelta(hours=25, minutes=58)).astimezone().isoformat(timespec="seconds"))
+    fr_ok, _ = check_dump_freshness(edge_ok, now=fnow)
+    edge_bad = fdir / "edge_bad.json"
+    _write_dump(edge_bad, (fnow - timedelta(hours=26, minutes=2)).astimezone().isoformat(timespec="seconds"))
+    fr_bad, _ = check_dump_freshness(edge_bad, now=fnow)
+    check("(iii) boundary: 25h58m=fresh, 26h2m=stale (26h ceiling)", fr_ok is True and fr_bad is False)
+
+    # (iv) MISSING dump -> fresh False.
+    fr, why = check_dump_freshness(fdir / "does_not_exist.json", now=fnow)
+    check(f"(iv) missing dump -> fresh=False  [{why}]", fr is False and "missing" in why)
+
+    # (v) MALFORMED JSON -> fresh False (degrade-safe: treat as stale, never crash).
+    bad_p = fdir / "bad.json"
+    _write_dump(bad_p, None, well_formed=False)
+    fr, why = check_dump_freshness(bad_p, now=fnow)
+    check(f"(v) malformed JSON -> fresh=False  [{why}]",
+          fr is False and ("unreadable" in why or "malformed" in why))
+
+    # (vi) NO _meta.fetched_at -> fresh False.
+    nofa_p = fdir / "no_fetched_at.json"
+    nofa_p.write_text(json.dumps({"_meta": {"artifact": "x"}, "tickers": {}}), encoding="utf-8")
+    fr, why = check_dump_freshness(nofa_p, now=fnow)
+    check(f"(vi) no _meta.fetched_at -> fresh=False  [{why}]",
+          fr is False and "fetched_at" in why)
+
+    # (vii) END-TO-END via evaluate(): a STALE dump forces stop_done False AND writes the DEGRADED
+    #       flag, even though the swept table is fully stamped + queue empty + all valid states.
+    fdb = fdir / "event_index.sqlite"
+    fcon = sqlite3.connect(str(fdb))
+    fcon.executescript(
+        "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,severity TEXT,"
+        "source TEXT,url TEXT,headline TEXT,description TEXT,first_seen TIMESTAMP,"
+        "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
+        "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+    fcon.execute("INSERT INTO swept VALUES(?,?)", ("AWL", date.today().isoformat()))
+    fcon.commit(); fcon.close()
+    fpend = fdir / "pending_empty"; fpend.mkdir()
+    e2e_flag = fdir / "DEGRADED"
+
+    rep_stale = evaluate(fdb, fpend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                         dump_path=stale_p, flag_path=e2e_flag)
+    cond = (rep_stale["stop_done"] is False and rep_stale["dump_fresh"] is False
+            and e2e_flag.exists() and not rep_stale["not_checked"]
+            and not rep_stale["pending_l2"])
+    check("(vii) stale dump via evaluate() -> stop_done False + DEGRADED flag written "
+          "(despite swept table clean)", cond)
+    if e2e_flag.exists():
+        flag_body = e2e_flag.read_text(encoding="utf-8")
+        check("(vii) DEGRADED flag body carries a reason + timestamp",
+              "reason:" in flag_body and "DEGRADED" in flag_body)
+
+    # (viii) LIFECYCLE: a subsequent FRESH, clean run CLEARS the leftover DEGRADED flag and passes
+    #        the freshness component (no perpetual wedge). (queue empty + swept clean + fresh dump.)
+    rep_recover = evaluate(fdb, fpend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                           dump_path=fresh_p, flag_path=e2e_flag)
+    check("(viii) fresh run clears leftover DEGRADED flag (no perpetual wedge)",
+          rep_recover["dump_fresh"] is True and not e2e_flag.exists())
+
+    # (ix) MISSING dump via evaluate() also fails closed + writes the flag.
+    rep_missing = evaluate(fdb, fpend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                           dump_path=(fdir / "never.json"), flag_path=e2e_flag)
+    check("(ix) missing dump via evaluate() -> stop_done False + DEGRADED written",
+          rep_missing["stop_done"] is False and rep_missing["dump_fresh"] is False
+          and e2e_flag.exists())
 
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n" + "=" * 64)
