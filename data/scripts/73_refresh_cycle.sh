@@ -192,31 +192,42 @@ fi
 #      auto-covers newly-onboarded rows. READ-ONLY on the dashboard (a public exchange API).
 #
 #      DEGRADE-SAFE, fetch to a TEMP file then PROMOTE only on success (the whole discipline):
-#        * fetch_news.py returns 0 whenever it COMPLETES (a quiet day with 0 news is success); it
-#          only fails non-zero if the dump WRITE itself raises. It always writes a dump with a FRESH
-#          _meta.fetched_at — even on a total NSE outage, where the dump is fresh-but-EMPTY.
+#        * fetch_news.py exit codes: 0 = the run COMPLETED with at least one ticker fetched (incl. a
+#          legit QUIET DAY, where the fetch succeeded but found 0 material — that is success). It
+#          always writes a dump with a FRESH _meta.fetched_at. 4 = TOTAL FETCH FAILURE: EVERY
+#          requested ticker failed to fetch for a network/parse reason (a total NSE outage/block) —
+#          the dump it wrote is fresh-but-BLIND. Any other non-zero = the dump write itself raised.
 #        * So we DO NOT let it overwrite the live dump directly. It writes to ${NEWS_DUMP}.tmp; we
-#          PROMOTE (mv) to ${NEWS_DUMP} ONLY when it exits 0. On a non-zero exit we KEEP the last
-#          good ${NEWS_DUMP} untouched, log, and continue — 70 then re-ingests the last good dump
-#          (idempotent, 0 new rows). A fresh-but-empty dump from an outage is NOT promoted-away as
-#          fresh here (the promoted dump only replaces the live one on a clean fetch), and the
-#          freshness gate (72, Phase 3) additionally fails CLOSED on a stale/missing/all-skipped
-#          dump so a persistently-blind loop reports stale-input+alerts, never a silent no-op.
+#          PROMOTE (mv) to ${NEWS_DUMP} ONLY when it exits 0. On exit 4 (blind outage) OR any other
+#          non-zero we KEEP the last good ${NEWS_DUMP} untouched, log, and continue — 70 then
+#          re-ingests the last good dump (idempotent, 0 new rows). Because a blind-outage dump is
+#          NOT promoted, the last-good ages in place; the time-based freshness gate (72, stage 5 /
+#          the early freshness-only check) then correctly trips as the last-good ages past its 26h
+#          ceiling -> stale-input + alert, never a silent "nothing material". 72 ALSO fails CLOSED
+#          on a dump whose _meta records a total fetch failure (belt-and-braces), so even if such a
+#          dump were ever the live one, the gate catches it regardless of its timestamp.
 #
 #      ~243-ticker wall-clock: at --sleep 1.5 this is ~6-8 min of politeness-throttled GETs; well
 #      inside the daily cycle budget and deliberately gentle on the bot-hostile NSE source.
 # ---------------------------------------------------------------------------
 NEWS_DUMP="${STATE_DIR}/news_dump_auto.json"
 NEWS_DUMP_TMP="${NEWS_DUMP}.tmp"
+NEWS_TOTAL_FETCH_FAILURE_EXIT=4   # fetch_news.EXIT_TOTAL_FETCH_FAILURE (a BLIND dump — do NOT promote)
 "${PY}" "${SCRIPTS}/fetch_news.py" --out "${NEWS_DUMP_TMP}" \
     --since-hours "${NEWS_SINCE_HOURS:-48}" --sleep "${NEWS_SLEEP:-1.5}" >> "${LOG}" 2>&1
 NEWS_FETCH=$?
 if [ "${NEWS_FETCH}" -eq 0 ] && [ -s "${NEWS_DUMP_TMP}" ]; then
   mv -f "${NEWS_DUMP_TMP}" "${NEWS_DUMP}"
   log "[stage 1d] fetch_news OK — NSE corporate-announcements -> ${NEWS_DUMP} (fresh primary dump promoted)"
+elif [ "${NEWS_FETCH}" -eq "${NEWS_TOTAL_FETCH_FAILURE_EXIT}" ]; then
+  # TOTAL FETCH FAILURE (blind outage): the tmp dump is fresh-but-blind. Do NOT promote it — keep the
+  # last-good so the time-based freshness gate ages it out into stale-input, rather than serving a
+  # fresh-timestamped empty dump that would read "nothing material".
+  rm -f "${NEWS_DUMP_TMP}" 2>/dev/null
+  log "[stage 1d] fetch_news exit=${NEWS_FETCH} TOTAL FETCH FAILURE (all requested tickers failed to fetch — blind NSE outage/block) — NOT promoting the blind tmp dump; KEEPING last good ${NEWS_DUMP}; freshness gate will age it into stale-input"
 else
   rm -f "${NEWS_DUMP_TMP}" 2>/dev/null
-  log "[stage 1d] fetch_news exit=${NEWS_FETCH} (NSE outage/parse-fail/empty-write) — KEEPING last good ${NEWS_DUMP}; cycle continues degrade-safe"
+  log "[stage 1d] fetch_news exit=${NEWS_FETCH} (dump-write error/other) — KEEPING last good ${NEWS_DUMP}; cycle continues degrade-safe"
 fi
 
 # ---------------------------------------------------------------------------

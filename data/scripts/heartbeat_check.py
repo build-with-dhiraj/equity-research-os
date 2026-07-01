@@ -172,7 +172,27 @@ def collect_reasons(
             except Exception:  # noqa: BLE001 - malformed JSON
                 reasons.append("input dump stale (news_dump_auto.json malformed)")
             else:
-                fetched_at = (data.get("_meta") or {}).get("fetched_at")
+                meta = data.get("_meta") if isinstance(data.get("_meta"), dict) else {}
+                # CONTENT-STALENESS (mirrors 72's must-fix-2 belt-and-braces): a dump whose _meta
+                # records a TOTAL FETCH FAILURE is BLIND even with a current fetched_at — the
+                # fetcher reached no source. Alert regardless of timestamp age. Two signals (either):
+                #   (1) _meta.total_fetch_failure truthy (fetch_news set it), OR
+                #   (2) tickers_fetched == 0 while tickers_requested > 0 (nothing fetched at all).
+                # A genuine quiet day (tickers_fetched > 0, 0 material) trips NEITHER -> no alert.
+                req = meta.get("tickers_requested")
+                fetched = meta.get("tickers_fetched")
+                if meta.get("total_fetch_failure"):
+                    reasons.append(
+                        "input dump stale (total fetch failure — all requested tickers "
+                        "failed to fetch; blind outage despite a fresh timestamp)"
+                    )
+                elif isinstance(req, (int, float)) and isinstance(fetched, (int, float)) \
+                        and req > 0 and fetched == 0:
+                    reasons.append(
+                        "input dump stale (fetched 0 of %d requested tickers — blind fetch)"
+                        % int(req)
+                    )
+                fetched_at = meta.get("fetched_at")
                 if not fetched_at:
                     reasons.append(
                         "input dump stale (news_dump_auto.json missing _meta.fetched_at)"
@@ -395,6 +415,42 @@ def _run_tests() -> int:
             "malformed dump -> 'malformed' reason",
             bool(notifier.calls) and "malformed" in notifier.calls[0][1],
         )
+
+    # --- Test 5b: MUST-FIX 2 — a FRESH-timestamp dump whose _meta records a TOTAL FETCH FAILURE
+    #     (blind outage) alerts, even with fresh last_success + fresh timestamp + no DEGRADED flag.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        nd.write_text(json.dumps({"_meta": {"fetched_at": iso(FIXED_NOW),
+                      "tickers_requested": 3, "tickers_fetched": 3,
+                      "total_fetch_failure": True}}), encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = run_check(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("total_fetch_failure dump -> exit 1", rc == 1)
+        check(
+            "total_fetch_failure dump -> 'total fetch failure' reason",
+            bool(notifier.calls) and "total fetch failure" in notifier.calls[0][1],
+        )
+
+    # --- Test 5c: a genuine QUIET DAY (fetched>0, 0 material, no flag) does NOT alert (exit 0).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        nd.write_text(json.dumps({"_meta": {"fetched_at": iso(FIXED_NOW),
+                      "tickers_requested": 3, "tickers_fetched": 3, "tickers_with_news": 0,
+                      "total_items": 0, "total_fetch_failure": False}}), encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = run_check(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("quiet-day dump (fetched>0, 0 material) -> exit 0 (NOT an outage)", rc == 0)
+        check("quiet-day dump -> no notification", len(notifier.calls) == 0)
 
     # --- Test 6: tz-aware isoformat(timespec="seconds") with explicit offset parses OK.
     with tempfile.TemporaryDirectory() as td:

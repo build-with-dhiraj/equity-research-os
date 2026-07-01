@@ -257,7 +257,22 @@ def check_dump_freshness(dump_path: Path = NEWS_DUMP_FILE,
         return False, f"primary news dump unreadable/malformed: {exc}"
     if not isinstance(data, dict):
         return False, "primary news dump is not a JSON object (malformed)"
-    fetched_at = (data.get("_meta") or {}).get("fetched_at") if isinstance(data.get("_meta"), dict) else None
+    meta = data.get("_meta") if isinstance(data.get("_meta"), dict) else {}
+    # CONTENT-STALENESS (belt-and-braces for must-fix 2): a dump whose _meta records a TOTAL FETCH
+    # FAILURE is BLIND even if its fetched_at timestamp is current — the fetcher reached no source.
+    # Fail CLOSED regardless of age. Two independent signals (either trips):
+    #   (1) _meta.total_fetch_failure is truthy (fetch_news set it), OR
+    #   (2) tickers_fetched == 0 while tickers_requested > 0 (nothing was fetched at all).
+    # A GENUINE QUIET DAY (tickers_fetched > 0, total_items == 0) does NOT trip either -> stays fresh.
+    if meta.get("total_fetch_failure"):
+        return False, ("primary news dump _meta.total_fetch_failure=true — every requested ticker "
+                       "failed to fetch (blind outage), failing closed despite a fresh timestamp")
+    req = _to_num(meta.get("tickers_requested"))
+    fetched = _to_num(meta.get("tickers_fetched"))
+    if req > 0 and fetched == 0:
+        return False, ("primary news dump fetched 0 of %d requested tickers (blind fetch), failing "
+                       "closed despite a fresh timestamp" % int(req))
+    fetched_at = meta.get("fetched_at")
     if not fetched_at:
         return False, "primary news dump has no _meta.fetched_at (cannot prove freshness)"
     d = _parse_iso(fetched_at)
@@ -1202,6 +1217,36 @@ def test_mode() -> int:
     _write_dump(skew_p, (fnow + timedelta(hours=1)).astimezone().isoformat(timespec="seconds"))
     fr_skew, _ = check_dump_freshness(skew_p, now=fnow)
     check("(vi-b) benign +1h skew (inside 2h tolerance) -> fresh=True", fr_skew is True)
+
+    # (vi-c) MUST-FIX 2 belt-and-braces: a FRESH-timestamp dump whose _meta records a TOTAL FETCH
+    # FAILURE (blind NSE outage) must fail CLOSED despite the current timestamp. A genuine QUIET DAY
+    # (tickers_fetched>0, total_items==0) must STAY fresh.
+    fresh_ts = (fnow - timedelta(hours=1)).astimezone().isoformat(timespec="seconds")
+    tff_p = fdir / "total_fetch_failure.json"
+    tff_p.write_text(json.dumps({"_meta": {"artifact": "news_dump_auto", "source": "nseindia",
+                     "fetched_at": fresh_ts, "tickers_requested": 3, "tickers_fetched": 3,
+                     "tickers_with_news": 0, "total_fetch_failure": True}, "tickers": {}}),
+                     encoding="utf-8")
+    fr, why = check_dump_freshness(tff_p, now=fnow)
+    check(f"(vi-c) fresh-timestamp but total_fetch_failure=True -> fresh=False  [{why}]",
+          fr is False and "total_fetch_failure" in why)
+    # tickers_fetched==0 while requested>0 (nothing fetched) also fails closed (second signal).
+    zerofetch_p = fdir / "zero_fetched.json"
+    zerofetch_p.write_text(json.dumps({"_meta": {"artifact": "news_dump_auto", "source": "nseindia",
+                           "fetched_at": fresh_ts, "tickers_requested": 5, "tickers_fetched": 0},
+                           "tickers": {}}), encoding="utf-8")
+    fr, why = check_dump_freshness(zerofetch_p, now=fnow)
+    check(f"(vi-c) fresh-timestamp but fetched 0 of 5 requested -> fresh=False  [{why}]",
+          fr is False and "fetched 0" in why)
+    # QUIET DAY: fetched>0, 0 material, no total_fetch_failure flag -> MUST stay fresh.
+    quiet_p = fdir / "quiet_day.json"
+    quiet_p.write_text(json.dumps({"_meta": {"artifact": "news_dump_auto", "source": "nseindia",
+                       "fetched_at": fresh_ts, "tickers_requested": 3, "tickers_fetched": 3,
+                       "tickers_with_news": 0, "total_items": 0, "total_fetch_failure": False},
+                       "tickers": {}}), encoding="utf-8")
+    fr_quiet, why_quiet = check_dump_freshness(quiet_p, now=fnow)
+    check(f"(vi-c) genuine QUIET DAY (fetched>0, 0 material) -> fresh=True  [{why_quiet}]",
+          fr_quiet is True)
 
     # (vii) END-TO-END via evaluate(): a STALE dump forces stop_done False AND writes the DEGRADED
     #       flag, even though the swept table is fully stamped + queue empty + all valid states.
