@@ -1,6 +1,6 @@
 # 📡 Value Digest — the inverted-loudness smoke alarm
 
-*Generated 2026-07-01T02:31:28.947922+00:00 · 242 names swept · read-only beside the LOCKED 🎯 Action Dashboard.*
+*Generated 2026-07-01T02:44:30.404139+00:00 · 242 names swept · read-only beside the LOCKED 🎯 Action Dashboard.*
 
 > What the market shouts about (flows, ratings, price action) goes quiet here; what the market is silent about (a wonderful business on sale, a moat quietly eroding) goes loud.
 
@@ -48,11 +48,11 @@
 
 *Price has crossed below the frozen, price-independent buy-below. The conviction-scaled margin of safety is met **by construction**. Vitals intact, no trap flag. This is the pre-authorized moment — deploy your pre-decided tranche.*
 
-### 🆕 NEW — **UNIECOM**  ·  ₹87.62 ≤ buy-below ₹132
+### · snoozed (still in-zone) — **UNIECOM**  ·  ₹87.62 ≤ buy-below ₹132
 - **Deploy your pre-decided UNIECOM tranche.** MoS at IV_base = **+49.0%** (IV_base ₹176, conviction 3 · WATCH).
 - Trap-check: vitals intact, not a trap. Discount-to-IV = **0.50×** (price ÷ IV_base). Source: grade 2026-06-19 (12d old).
 
-### 🆕 NEW — **INDIAMART**  ·  ₹1,906 ≤ buy-below ₹2,125
+### · snoozed (still in-zone) — **INDIAMART**  ·  ₹1,906 ≤ buy-below ₹2,125
 - **Deploy your pre-decided INDIAMART tranche.** MoS at IV_base = **+16.6%** (IV_base ₹2,500, conviction 4 · WATCH).
 - Trap-check: vitals intact, not a trap. Discount-to-IV = **0.76×** (price ÷ IV_base). Source: grade 2026-06-19 (12d old).
 
@@ -63,7 +63,7 @@
 
 *Price is below buy-below, but a value-trap flag is live. The price fall is identical for a bargain and a trap — the separator is the fundamentals. Re-grill the thesis before deploying; do not buy the number.*
 
-### 🆕 NEW — **IGI**  ·  ₹355.15 ≤ buy-below ₹410
+### · snoozed (still in-zone) — **IGI**  ·  ₹355.15 ≤ buy-below ₹410
 - Why re-grill (not a buy): filter_4_management not a clean pass ('partial').
 - MoS at IV_base would be +22.8% (IV_base ₹482, conv 4 · WATCH) — but the flag caps trust in the frozen number. Source: grade 2026-06-19 (12d old).
 
@@ -74,7 +74,7 @@
 
 *A moat/ROIC/FCF trend is cracking — the decay the event-detector structurally can't see (no headline is its signature). This is a **question, not an instruction**: is the thesis actually broken, or just 1-2 soft quarters? A sell routes only through the symmetric human gate — NEVER an auto-demote.*
 
-### 🆕 NEW — **AJAX**  ·  SEVERE_EROSION
+### · snoozed (still in-zone) — **AJAX**  ·  SEVERE_EROSION
 - ❓ Is the thesis actually broken, or just 1-2 soft quarters?
     - roic cracks: streak=2 slope=-1.7368 Δvs3y=-6.5853
     - ebit_margin cracks: streak=2 slope=-0.7551 Δvs3y=-1.7453
@@ -83,18 +83,18 @@
     - incremental-ROIC negative (-0.0102) WHILE still reinvesting (invested capital rising) — value-destructive compounding
 - Current grade held UNCHANGED (conv 3 · WATCH); routing: symmetric-sell-gate (NEVER auto-demote). Source: grade 2026-06-19 (12d old).
 
-### 🆕 NEW — **ASHOKA**  ·  EROSION
+### · snoozed (still in-zone) — **ASHOKA**  ·  EROSION
 - ❓ Is the thesis actually broken, or just 1-2 soft quarters?
     - fcf_conversion cracks: streak=3 slope=-0.478 Δvs3y=-1.1298
     - rev_growth cracks: streak=2 slope=-23.4391 Δvs3y=-42.0036
 - Current grade held UNCHANGED (conv 3 · WATCH); routing: symmetric-sell-gate (NEVER auto-demote). Source: grade 2026-06-19 (12d old).
 
-### 🆕 NEW — **ANTHEM**  ·  WATCH_EROSION
+### · snoozed (still in-zone) — **ANTHEM**  ·  WATCH_EROSION
 - ❓ Is the thesis actually broken, or just 1-2 soft quarters?
     - rev_growth cracks: streak=2 slope=-9.5623 Δvs3y=-16.9563
 - Current grade held UNCHANGED (conv 3 · AVOID); routing: symmetric-sell-gate (NEVER auto-demote). Source: grade 2026-06-19 (12d old).
 
-### 🆕 NEW — **APOLLOHOSP**  ·  WATCH_EROSION
+### · snoozed (still in-zone) — **APOLLOHOSP**  ·  WATCH_EROSION
 - ❓ Is the thesis actually broken, or just 1-2 soft quarters?
     - fcf_conversion cracks: streak=2 slope=-0.129 Δvs3y=-0.2945
 - Current grade held UNCHANGED (conv 2 · WATCH); routing: symmetric-sell-gate (NEVER auto-demote). Source: grade date n/a (no at-grade snapshot).

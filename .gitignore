@@ -4,6 +4,8 @@
 vault/.lancedb/
 vault/.lancedb.snapshot-*/
 data/state/
+# brain-daemon / runtime logs (not source; *.log already covers *.log but not *.out)
+logs/
 data/apify_runs/
 data/scratch/
 # YouTube Apify JSON (large); search stub README is tracked
