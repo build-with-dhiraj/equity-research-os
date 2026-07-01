@@ -16,6 +16,44 @@ from v2_grade_schema import validate_grade
 
 HEAD_LIMIT = 4000
 
+# At-grade fundamentals snapshot store (Deliverable B — value-loop Phase-1 ch1). The
+# VALUE-TRAP test (a later chunk) compares vitals "since grade"; this freezes the graded
+# name's CURRENT vitals so it has a baseline to diff. data/state is gitignored.
+AT_GRADE_SNAPSHOT = Path("/Users/Dhiraj/dev/invest/data/state/fundamentals_at_grade.json")
+
+
+def _snapshot_at_grade_vitals(ticker: str, grade: dict) -> None:
+    """Freeze the graded name's CURRENT fundamentals vitals into fundamentals_at_grade.json.
+
+    DEGRADE-SAFE BY CONTRACT: this must NEVER break or slow a grade apply. It is called only
+    on a REAL apply (never dry-run) from inside apply_grade()'s own try/except; any failure
+    (no fundamentals data, yfinance/pandas absent, import error, disk error) is swallowed with
+    a stderr note and apply_grade returns normally.
+
+    yfinance is imported LAZILY (inside 84.fetch_one, which we import here lazily too) so
+    apply_head_window_grade.py itself keeps a ZERO import-time dependency on yfinance/pandas —
+    the live loop imports this module at start-up and must not require the fetch deps."""
+    import importlib
+    from datetime import date as _date
+
+    m84 = importlib.import_module("84_fetch_fundamentals_timeseries")
+    rec = m84.fetch_one(ticker)                       # coverage:'none' (not a crash) if unfetchable
+    snap = m84._snapshot_record(
+        rec,
+        grade_date=str(grade.get("graded") or _date.today().isoformat()),
+        baseline=False,                              # a real at-grade freeze, not the backfill
+    )
+
+    store: dict = {}
+    if AT_GRADE_SNAPSHOT.exists():
+        try:
+            store = json.loads(AT_GRADE_SNAPSHOT.read_text())
+        except (OSError, json.JSONDecodeError):
+            store = {}
+    store[ticker] = snap
+    AT_GRADE_SNAPSHOT.parent.mkdir(parents=True, exist_ok=True)
+    AT_GRADE_SNAPSHOT.write_text(json.dumps(store, indent=2))
+
 FM_KEYS_ORDER = [
     "note_type",
     "ticker",
@@ -190,6 +228,13 @@ def apply_grade(grade: dict, *, dry_run: bool = False, strict_slugs: bool = True
 
     if not dry_run:
         fp.write_text(new_text, encoding="utf-8")
+        # At-grade fundamentals snapshot (Deliverable B). Fires on EVERY real apply (both
+        # _apply_l1 and _apply_iv_regrade route through here), never on dry-run. Fully
+        # degrade-safe: a failure here must NOT break or slow the grade apply.
+        try:
+            _snapshot_at_grade_vitals(ticker, grade)
+        except Exception as exc:  # noqa: BLE001 — snapshot is best-effort, never load-bearing
+            print(f"[at-grade-snapshot][WARN] {ticker}: skipped ({exc})", file=sys.stderr)
     return fp
 
 
