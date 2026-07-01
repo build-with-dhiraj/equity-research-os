@@ -36,8 +36,13 @@ OPPORTUNITY-COST LEDGER (Revision-v2 gap #1 — the canon's #1 miss, PROMOTED in
   section ranking ALL conviction≥3 names by DISCOUNT-TO-IV = live_price ÷ iv_base (cheapest
   first) against the RF hurdle. The lead line reads:
      "Your next rupee's best home today is ___, and here's how the rest of the book ranks behind it."
-  The "deploy" pick EXCLUDES AVOID / value-traps / erosion cracks (never deploy into a flagged
-  name) but they still appear RANKED (transparency). This converts a per-name smoke alarm into a
+  The "deploy" pick is the cheapest TRULY deployable name; every other name still appears RANKED
+  (transparency). The "Deployable?" column is HONEST (Fix 2 — the old code called every non-deploy
+  name "🚫 trap", which was a lie: a name simply trading ABOVE its buy-below is not a trap, just not
+  in the zone yet). Five states, worst-first: 🚫 AVOID (verdict AVOID/TOO_HARD) · 🟧 eroding (open
+  erosion crack) · 🔶 re-grill (in the buy-zone but a REAL deterioration/value-trap flag) ·
+  ⏳ above buy-below (price > buy_below — NOT a trap, just not in the zone) · ✅ deployable (in-zone,
+  clean). Only ✅ names are deploy candidates. This converts a per-name smoke alarm into a
   capital-allocation compass — for a one-man AMC deploying a concentrated book, this ranking IS the job.
 
 BORING-DAY AFFIRMATION (required; doubles as a liveness heartbeat):
@@ -127,6 +132,16 @@ DEEPER_MOVE_DELTA = 0.05
 FIRING_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH"})
 NON_DEPLOY_VERDICTS = frozenset({"AVOID", "TOO_HARD"})
 
+# --- the honest "Deployable?" ledger labels (Fix 2: distinguish trap from merely-above-zone) ---
+# Precedence (worst state wins): AVOID → eroding → re-grill (in-zone trap) → above-buy-below → deployable.
+DEPLOY_LABELS = {
+    "deployable": "✅ deployable",
+    "regrill": "🔶 re-grill",
+    "above": "⏳ above buy-below",
+    "avoid": "🚫 AVOID",
+    "eroding": "🟧 eroding",
+}
+
 
 # --------------------------------------------------------------------------- small helpers
 def _iso_utc() -> str:
@@ -178,6 +193,46 @@ def _fmt_discount(rec: dict) -> str:
     section builder; the maker≠checker self-check is what FLAGS such a row, separately)."""
     d = _discount_to_iv(rec)
     return f"{d:.2f}×" if d is not None else "n/a"
+
+
+def _deployable_status(rec: dict) -> str:
+    """PURE. The HONEST ledger 'Deployable?' state key for one signal record (Fix 2).
+
+    The old code called every non-deployable name '🚫 trap', which was dishonest — a name simply
+    trading ABOVE its buy-below is NOT a trap, it's just not in the zone yet. Distinguish, worst
+    state first (a name can be several at once; we report the most cautionary):
+        'avoid'      — verdict AVOID / TOO_HARD (never deploy regardless of price)
+        'eroding'    — an OPEN erosion crack (§③ erosion_flag set) → human-review, not deployable
+        'regrill'    — IN the buy zone (price ≤ buy_below) BUT a REAL value-trap flag is live
+        'above'      — price is ABOVE buy_below (price_to_buy_below > 1.0) → not in the zone yet
+        'deployable' — in the zone (or at/below buy_below), clean, no trap/erosion, firing verdict
+
+    Keys on the CORRECTED 85 signal (is_trap now = real deterioration only), price_to_buy_below,
+    and verdict — never on the old blanket is_trap. Returns a key into DEPLOY_LABELS."""
+    verdict = rec.get("verdict")
+    if verdict in NON_DEPLOY_VERDICTS:
+        return "avoid"
+    if (rec.get("erosion") or {}).get("flag"):
+        return "eroding"
+    is_trap = bool(rec.get("value_trap", {}).get("is_trap"))
+    p_bb = rec.get("price_to_buy_below")
+    try:
+        in_zone = p_bb is not None and float(p_bb) <= 1.0
+    except (TypeError, ValueError):
+        in_zone = False
+    if is_trap:
+        # a real trap flag → re-grill (whether in-zone or not; if in-zone this is the RE_GRILL case)
+        return "regrill"
+    if not in_zone:
+        return "above"     # simply above the buy-below — NOT a trap
+    return "deployable"
+
+
+def _is_deployable(rec: dict) -> bool:
+    """A name is truly deployable only when its honest status is 'deployable' (in-zone, clean).
+    Mirrors the old boolean (not AVOID/trap/erosion) but ALSO requires being in the zone, so the
+    'deploy pick' can never be a name still trading above its buy-below."""
+    return _deployable_status(rec) == "deployable"
 
 
 # --------------------------------------------------------------------------- dedup / snooze (pure)
@@ -404,17 +459,14 @@ def build_ledger(signals: dict, rf: float, top_n: int | None = None) -> tuple[st
     if not ranked:
         return "## 🧭 Opportunity-cost ledger\n\n*No conviction≥3 name has a usable IV to rank today.*\n", rows
 
-    # the deploy pick: cheapest name that is deployable (not AVOID/TOO_HARD, not a trap, no erosion)
+    # the deploy pick: cheapest TRULY deployable name (in-zone AND clean — not AVOID/TOO_HARD, not a
+    # real trap, no erosion, and price at/below buy-below). A name still ABOVE its buy-below has not
+    # met its by-construction MoS, so it is the "nearest opportunity", never today's deploy pick.
     deploy_pick = None
     for tk, r, d in ranked:
-        if r.get("verdict") in NON_DEPLOY_VERDICTS:
-            continue
-        if r.get("value_trap", {}).get("is_trap"):
-            continue
-        if (r.get("erosion") or {}).get("flag"):
-            continue
-        deploy_pick = (tk, r, d)
-        break
+        if _is_deployable(r):
+            deploy_pick = (tk, r, d)
+            break
 
     lines = ["## 🧭 Opportunity-cost ledger  (your next rupee's best home)", ""]
     if deploy_pick:
@@ -428,37 +480,33 @@ def build_ledger(signals: dict, rf: float, top_n: int | None = None) -> tuple[st
             f"({_pct(r.get('margin_of_safety_pct'))} MoS, conv {r.get('conviction')} · {r.get('verdict')}){below}. "
             f"Here's how the rest of the book ranks behind it.")
     else:
-        lines.append("**No deployable name today** — every conviction≥3 name is either AVOID/TOO_HARD, "
-                     "a value-trap, or has a live erosion crack. Sit on your hands (that is a position).")
+        lines.append("**No name in its buy-zone today** — every conviction≥3 name is either above its "
+                     "buy-below, AVOID/TOO_HARD, a value-trap, or has a live erosion crack. Sit on your "
+                     "hands (that is a position); see the nearest opportunity below.")
     lines.append("")
     lines.append(f"*Hurdle: the risk-free alternative earns ≈ **{rf * 100:.1f}%** (10-yr G-sec). A name "
                  f"only deserves your rupee if its expected return clears that. Discount-to-IV = price ÷ "
-                 f"IV_base; < 1.00× means trading below intrinsic value. AVOID/trap/erosion names are shown "
-                 f"for transparency but are **not** deploy candidates (🚫).*")
+                 f"IV_base; < 1.00× means trading below intrinsic value. The 'Deployable?' column is honest: "
+                 f"✅ deployable (in-zone, clean) · ⏳ above buy-below (not in the zone yet — NOT a trap) · "
+                 f"🔶 re-grill (in-zone but a real deterioration flag) · 🟧 eroding (open erosion crack) · "
+                 f"🚫 AVOID. Only ✅ names are deploy candidates.*")
     lines.append("")
     lines.append("| # | Ticker | Price ÷ IV | MoS | Conv · Verdict | Deployable? |")
     lines.append("|--:|:--|--:|--:|:--|:--|")
     shown = ranked if top_n is None else ranked[:top_n]
     for i, (tk, r, d) in enumerate(shown, 1):
-        blocked = []
-        if r.get("verdict") in NON_DEPLOY_VERDICTS:
-            blocked.append(r.get("verdict"))
-        if r.get("value_trap", {}).get("is_trap"):
-            blocked.append("trap")
-        if (r.get("erosion") or {}).get("flag"):
-            blocked.append("erosion")
-        deployable = "✅ yes" if not blocked else f"🚫 {','.join(blocked)}"
+        deployable = DEPLOY_LABELS[_deployable_status(r)]
         star = " ⭐" if deploy_pick and tk == deploy_pick[0] else ""
         lines.append(f"| {i} | **{tk}**{star} | {d:.2f}× | {_pct(r.get('margin_of_safety_pct'))} | "
                      f"{r.get('conviction')} · {r.get('verdict')} | {deployable} |")
     lines.append("")
     for i, (tk, r, d) in enumerate(ranked, 1):
+        status = _deployable_status(r)
         rows.append({"rank": i, "ticker": tk, "discount_to_iv": round(d, 4),
                      "mos_pct": r.get("margin_of_safety_pct"), "conviction": r.get("conviction"),
                      "verdict": r.get("verdict"),
-                     "deployable": not (r.get("verdict") in NON_DEPLOY_VERDICTS
-                                        or r.get("value_trap", {}).get("is_trap")
-                                        or bool((r.get("erosion") or {}).get("flag"))),
+                     "deploy_status": status,             # the honest 5-way label key (Fix 2)
+                     "deployable": status == "deployable",  # true only when in-zone AND clean
                      "is_deploy_pick": bool(deploy_pick and tk == deploy_pick[0])})
     return "\n".join(lines), rows
 
@@ -882,6 +930,34 @@ def test_mode() -> None:
     # the deploy pick is the cheapest DEPLOYABLE name (UNIECOM), never AVOID/trap
     assert "Your next rupee's best home today is UNIECOM" in led_md, led_md[:400]
     print("[PASS] (2) ledger: conv≥3 only, sorted by price/IV, RF hurdle shown, deploy-pick deployable")
+
+    # ============ (2b) FIX 2: HONEST 'Deployable?' labels (not a blanket '🚫 trap') ============
+    # deploy_status per name, independently re-derived from price/verdict/flags:
+    #   UNIECOM 0.664 in-zone clean WATCH        → deployable
+    #   INDIAMART 0.897 in-zone clean WATCH      → deployable
+    #   IGI 0.866 in-zone + real trap flag       → regrill
+    #   CAMS 2.919 ABOVE buy-below clean WATCH    → above   (NOT a trap — the crux of the fix)
+    #   ASIANPAINT 1.616 AVOID (+trap)           → avoid   (verdict precedence over trap)
+    #   AJAX 1.688 WATCH + erosion crack         → eroding
+    #   ANTHEM 1.835 AVOID + erosion             → avoid   (AVOID beats erosion by precedence)
+    assert by_tk["UNIECOM"]["deploy_status"] == "deployable", by_tk["UNIECOM"]
+    assert by_tk["INDIAMART"]["deploy_status"] == "deployable", by_tk["INDIAMART"]
+    assert by_tk["IGI"]["deploy_status"] == "regrill", by_tk["IGI"]
+    assert by_tk["CAMS"]["deploy_status"] == "above", by_tk["CAMS"]        # not "trap"!
+    assert by_tk["CAMS"]["deployable"] is False, by_tk["CAMS"]             # above zone → not deployable
+    assert by_tk["ASIANPAINT"]["deploy_status"] == "avoid", by_tk["ASIANPAINT"]
+    assert by_tk["AJAX"]["deploy_status"] == "eroding", by_tk["AJAX"]
+    assert by_tk["ANTHEM"]["deploy_status"] == "avoid", by_tk["ANTHEM"]
+    # the rendered table shows the honest emoji labels, and NO blanket "🚫 trap" / "🚫 WATCH"
+    assert "⏳ above buy-below" in led_md, led_md
+    assert "🔶 re-grill" in led_md and "🟧 eroding" in led_md and "🚫 AVOID" in led_md, led_md
+    assert "✅ deployable" in led_md, led_md
+    assert "🚫 trap" not in led_md, "the dishonest blanket 'trap' label must be gone"
+    # a clean above-zone name (CAMS) must NOT be labelled a trap anywhere in the ledger
+    cams_row_line = [ln for ln in led_md.splitlines() if "CAMS" in ln and "×" in ln]
+    assert cams_row_line and "above buy-below" in cams_row_line[0], cams_row_line
+    print("[PASS] (2b) FIX 2: honest labels — deployable/above/re-grill/eroding/AVOID; "
+          "above-zone CAMS is '⏳ above buy-below', NOT a trap")
 
     # ============================ (3) boring-day affirmation ============================
     quiet = {"CAMS": _sig("none", None, 796.85, 273.0, 363.0, 3, "WATCH", -52.3),
