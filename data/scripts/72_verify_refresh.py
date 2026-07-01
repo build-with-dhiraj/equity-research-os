@@ -315,6 +315,34 @@ def clear_degraded(flag_path: Path = DEGRADED_FLAG) -> None:
         pass
 
 
+def freshness_only(dump_path: Path | None = None, flag_path: Path | None = None,
+                   now: datetime | None = None) -> tuple[bool, str]:
+    """LIGHTWEIGHT EARLY freshness-only check for 73 to run BEFORE the write stages (must-fix 3).
+
+    Runs ONLY check_dump_freshness on the primary news dump (no swept table, no schema/recall/IV
+    gates, no brain). Writes the DEGRADED flag iff the input is stale/blind, clears it iff fresh —
+    the SAME lifecycle as evaluate()'s freshness component. This lets 73 gate the write stages
+    (apply / re-rank / autocommit) on [ ! -f DEGRADED ] AFTER the dump is fetched but BEFORE any
+    write, closing the hole where a stale/blind input could apply an L1 + fire the guarded re-rank
+    (writing the LOCKED sheet) BEFORE the full verify ever runs. The full 72 (stage 5) still runs
+    afterward for status; this early check is idempotent with it.
+
+    Returns (fresh, reason). fresh=False => DEGRADED written (73 skips the write stages).
+
+    dump_path/flag_path default (None) resolves to the module globals AT CALL TIME so the CLI path
+    and tests can pin them."""
+    if dump_path is None:
+        dump_path = NEWS_DUMP_FILE
+    if flag_path is None:
+        flag_path = DEGRADED_FLAG
+    fresh, reason = check_dump_freshness(dump_path, now=now)
+    if fresh:
+        clear_degraded(flag_path)
+    else:
+        write_degraded(reason, flag_path, now=now)
+    return fresh, reason
+
+
 # ---------------------------------------------------------------------------
 # Gate 3: citation provenance (independent brain consult)
 # ---------------------------------------------------------------------------
@@ -1302,6 +1330,49 @@ def test_mode() -> int:
           rep_future["stop_done"] is False and rep_future["dump_fresh"] is False
           and e2e_flag.exists() and "FUTURE" in rep_future["dump_reason"])
 
+    # =======================================================================
+    # PIECE 3 — freshness_only() early gate (must-fix 3). The lightweight mode 73 runs BEFORE the
+    # write stages: check ONLY the dump's freshness, write DEGRADED iff stale/blind, clear iff fresh.
+    # This is what lets 73 gate apply / re-rank / autocommit on [ ! -f DEGRADED ] before any write.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  PIECE 3 — freshness_only() early gate (must-fix 3: gate writes on freshness)")
+    print("-" * 64)
+    fo_flag = fdir / "DEGRADED_fo"
+
+    # FRESH dump -> fresh True, no flag written (and any leftover flag cleared).
+    fo_flag.write_text("leftover", encoding="utf-8")   # seed a stale prior flag
+    fr, why = freshness_only(dump_path=fresh_p, flag_path=fo_flag, now=fnow)
+    check("freshness_only: FRESH dump -> True + DEGRADED cleared (no wedge)",
+          fr is True and not fo_flag.exists())
+
+    # STALE dump -> fresh False + DEGRADED written.
+    fr, why = freshness_only(dump_path=stale_p, flag_path=fo_flag, now=fnow)
+    check("freshness_only: STALE dump -> False + DEGRADED written",
+          fr is False and fo_flag.exists())
+
+    # A fresh run AFTER a stale one clears the flag again (lifecycle).
+    fr, why = freshness_only(dump_path=fresh_p, flag_path=fo_flag, now=fnow)
+    check("freshness_only: fresh-after-stale -> True + flag cleared", fr is True and not fo_flag.exists())
+
+    # A total-fetch-failure (blind) dump -> fresh False + DEGRADED written (content-staleness path).
+    fr, why = freshness_only(dump_path=tff_p, flag_path=fo_flag, now=fnow)
+    check("freshness_only: total-fetch-failure dump -> False + DEGRADED written",
+          fr is False and fo_flag.exists() and "total_fetch_failure" in why)
+
+    # main(['--freshness-only']) exit codes via the module CLI path (default dump/flag pinned here).
+    _saved_ndf, _saved_df = globals()["NEWS_DUMP_FILE"], globals()["DEGRADED_FLAG"]
+    try:
+        globals()["NEWS_DUMP_FILE"] = fresh_p
+        globals()["DEGRADED_FLAG"] = fdir / "DEGRADED_cli"
+        rc_fresh = main(["--freshness-only"])
+        globals()["NEWS_DUMP_FILE"] = stale_p
+        rc_stale = main(["--freshness-only"])
+    finally:
+        globals()["NEWS_DUMP_FILE"], globals()["DEGRADED_FLAG"] = _saved_ndf, _saved_df
+    check(f"main(['--freshness-only']) fresh -> exit 0 [got {rc_fresh}]", rc_fresh == 0)
+    check(f"main(['--freshness-only']) stale -> exit 1 [got {rc_stale}]", rc_stale == 1)
+
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n" + "=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
@@ -1317,11 +1388,31 @@ def main(argv: list[str]) -> int:
                     help="Mechanical + Recall only (offline; skips the brain consult).")
     ap.add_argument("--strict-slugs", action="store_true",
                     help="Treat grill-JSON slug mismatches as mechanical fails too.")
+    ap.add_argument("--freshness-only", action="store_true",
+                    help="ONLY check primary-news-dump freshness (write/clear DEGRADED), then exit "
+                         "0 (fresh) / 1 (stale). No swept-table / schema / recall / IV / brain "
+                         "gates. 73 runs this BEFORE the write stages to gate them on freshness.")
+    ap.add_argument("--dump", default=None,
+                    help="Override the news dump path for --freshness-only (default: the live "
+                         "news_dump_auto.json). Used by the offline write-path-gate test.")
+    ap.add_argument("--flag", default=None,
+                    help="Override the DEGRADED flag path for --freshness-only (default: the live "
+                         "data/state/DEGRADED). Used by the offline write-path-gate test.")
     ap.add_argument("--test", action="store_true")
     args = ap.parse_args(argv)
 
     if args.test:
         return test_mode()
+
+    if args.freshness_only:
+        fresh, reason = freshness_only(
+            dump_path=Path(args.dump) if args.dump else None,
+            flag_path=Path(args.flag) if args.flag else None)
+        tag = "FRESH" if fresh else "STALE"
+        print(f"72_verify_refresh --freshness-only: [{tag}] {reason}")
+        if not fresh:
+            print("  -> DEGRADED flag written; 73 will SKIP apply / re-rank / autocommit this cycle.")
+        return 0 if fresh else 1
 
     rep = evaluate(Path(args.db), Path(args.pending),
                    skip_citation=args.skip_citation, strict_slugs=args.strict_slugs)

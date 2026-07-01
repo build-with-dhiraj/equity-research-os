@@ -245,12 +245,40 @@ DETECT=$?
 log "[stage 2] 70 detect exit=${DETECT} (primary=${NEWS_DUMP})${OWNERSHIP_FLAG:+ (+ownership dump)}"
 
 # ---------------------------------------------------------------------------
-# (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run).
-#     71 NEVER gets --apply-sheet from here.
+# (2b) EARLY FRESHNESS GATE (must-fix 3) — evaluate news-input freshness BEFORE the write stages.
+#      WHY: stages 3 (71 --apply), 3c (82 re-rank of the LOCKED dashboard) and 6b (autocommit)
+#      all run BEFORE the full verify (stage 5). 71 has ZERO freshness awareness, so a stale/blind
+#      input could apply an L1 + fire the guarded re-rank (WRITING the sheet) before the gate ever
+#      ran. This lightweight check runs check_dump_freshness on the primary dump (no swept table /
+#      schema / recall / IV / brain) and writes the DEGRADED flag iff the input is stale/blind
+#      (clears it iff fresh). The write stages below are then gated on [ ! -f DEGRADED ].
+#
+#      ORDER MATTERS: the stage-1 clear already ran (fresh cycle resets any past flag); THIS check
+#      re-writes the flag only if THIS cycle's input is stale. Stage 5's full 72 runs afterward for
+#      status and is idempotent with this (it re-derives the same freshness verdict).
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/72_verify_refresh.py" --freshness-only >> "${LOG}" 2>&1
+FRESH_ONLY=$?
+if [ "${FRESH_ONLY}" -eq 0 ]; then
+  log "[stage 2b] early freshness gate: FRESH (input trustworthy) — write stages may run if armed"
+else
+  log "[stage 2b] early freshness gate: STALE/BLIND (DEGRADED written) — SKIPPING apply / re-rank / autocommit this cycle"
+fi
+
+# ---------------------------------------------------------------------------
+# (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run) AND by the
+#     early freshness gate: on a STALE/BLIND input (DEGRADED present) we drop --apply so 71 makes
+#     NO dossier write this cycle (it still runs dry-run to route/queue for the record). This is
+#     the must-fix-3 write-path gate — no L1 edit on untrustworthy input. 71 NEVER gets
+#     --apply-sheet from here.
 # ---------------------------------------------------------------------------
 APPLY_FLAG=""
 if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ]; then
-  APPLY_FLAG="--apply"
+  if [ ! -f "${DEGRADED_FLAG}" ]; then
+    APPLY_FLAG="--apply"
+  else
+    log "[stage 3] REFRESH_APPLY set BUT DEGRADED flag present (stale/blind input) — running 71 in DRY-RUN (no --apply); no L1 write on untrustworthy input"
+  fi
 fi
 # Capture the refresh_log line count BEFORE orchestrate so we can detect rows written by
 # THIS run only (the log is append-only). This is the robust "≥1 L1 applied" signal below.
@@ -355,6 +383,13 @@ fi
 #                                      (no point re-ranking on a no-op cycle; same signal 3b/6b use).
 #        SKIP_PUBLISH != 1           — brain healthy post-reindex (a degraded brain must NEVER
 #                                      trigger a publish/re-rank).
+#        ! -f DEGRADED               — news input FRESH (must-fix 3). A stale/blind input must NEVER
+#                                      drive a re-rank of the LOCKED dashboard. (82 ALSO refuses on
+#                                      a present DEGRADED flag as belt-and-braces; we gate here too
+#                                      so the guard is never even invoked on stale input.) With
+#                                      APPLY gated too (stage 3), APPLIED_L1_THIS_RUN is already 0 on
+#                                      a stale cycle, but this explicit gate makes the invariant
+#                                      obvious and independent of that coupling.
 #
 #      DEGRADE-SAFE: 82 returns non-zero on ABORT (e.g. a carried-cell mismatch vs the dossier
 #      oracle). The cycle LOGS the exit code and CONTINUES — it never crashes, never aborts the
@@ -362,13 +397,13 @@ fi
 #      3-tab backup + dry-run-diff + pre/post carried-cell oracle + programmatic auto-revert).
 #      The rollup (stages 5/6) still runs regardless of 82's exit.
 # ---------------------------------------------------------------------------
-if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
-  log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy — invoking 82_rerank_guard --tag headwindow"
+if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+  log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy + input fresh — invoking 82_rerank_guard --tag headwindow"
   RERANK_AUTO="${RERANK_AUTO}" "${PY}" "${SCRIPTS}/82_rerank_guard.py" --tag headwindow >> "${LOG}" 2>&1
   RERANK=$?
   log "[stage 3c] 82 rerank-guard exit=${RERANK} (0=published/dry-run-ok, non-zero=aborted-or-reverted; cycle continues degrade-safe)"
 else
-  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no))"
 fi
 
 # ---------------------------------------------------------------------------
@@ -402,17 +437,21 @@ log "[stage 6] 74 token-guard post exit=${GUARD_POST}"
 # (6b) AUTO-COMMIT — ZERO-TOUCH GitHub sync of the L1 head-window edits.
 #      Fires ONLY when this run actually applied >=1 L1 head edit (same signal
 #      stage 3b used) AND the post-reindex brain stayed healthy (SKIP_PUBLISH=0)
-#      — we never push a degraded brain to a PR. 76 stages ONLY dossiers, runs
-#      the graded-field safety assert, branches/commits/pushes, opens a PR, and
+#      AND the news input was FRESH ([ ! -f DEGRADED ], must-fix 3) — we never
+#      commit/push dossier edits produced from a stale/blind input. (On a stale
+#      cycle APPLIED_L1_THIS_RUN is already 0 because stage 3's --apply was gated,
+#      so 76 would not fire anyway; the explicit DEGRADED gate makes the
+#      write-path invariant self-evident.) 76 stages ONLY dossiers, runs the
+#      graded-field safety assert, branches/commits/pushes, opens a PR, and
 #      enables GitHub-native auto-merge (merges when brain-gate CI is green).
 #      Fire-and-forget: never blocks the loop; its exit code is logged, not gated.
 # ---------------------------------------------------------------------------
-if [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
+if [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ]; then
   bash "${SCRIPTS}/76_autocommit_refresh.sh" >> "${LOG}" 2>&1
   AUTOCOMMIT=$?
   log "[stage 6b] 76 autocommit exit=${AUTOCOMMIT} (0=noop/ok, 1=safety-abort, 2=auth, 3=git/PR)"
 else
-  log "[stage 6b] autocommit skipped (applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+  log "[stage 6b] autocommit skipped (applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no))"
 fi
 
 # ---------------------------------------------------------------------------

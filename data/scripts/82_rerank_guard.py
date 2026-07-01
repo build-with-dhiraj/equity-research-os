@@ -70,6 +70,10 @@ REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/i
 BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
 OUT_DIR = REPO_ROOT / "extracted" / "portfolio"
 BACKUP_ROOT = REPO_ROOT / "data" / "state" / "rerank_backups"
+# DEGRADED flag (written by 72's freshness gate on a stale/blind news input). If it exists at
+# run time the loop's input is NOT fresh, so a re-rank of the LOCKED dashboard must NOT happen —
+# 82 is the LAST line of defense here (belt-and-braces to 73's stage-3c gate). See run_guard().
+DEGRADED_FLAG = REPO_ROOT / "data" / "state" / "DEGRADED"
 
 SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
 # The THREE tabs a re-rank touches (backed up before any write).
@@ -468,7 +472,8 @@ def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
 # ---------------------------------------------------------------------------
 def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
               read_current=None, build_order=None, do_publish=None,
-              backup_dir: Path | None = None) -> dict:
+              backup_dir: Path | None = None,
+              degraded_flag: Path | None = None) -> dict:
     """Guarded Stage-6 publish orchestration.
 
     Steps (RERANK_AUTO default OFF):
@@ -486,6 +491,34 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     rerank_auto = os.environ.get("RERANK_AUTO", "0") == "1"
     result = {"tag": tag, "rerank_auto": rerank_auto, "wrote_live": False,
               "ok": False, "anomalies": [], "stopped_reason": None}
+
+    # ---- 0. DEGRADED-INPUT REFUSAL (belt-and-braces to 73 stage-3c) ----
+    # If the freshness gate has flagged the news input stale/blind, the loop is reasoning over
+    # untrustworthy input — a re-rank of the LOCKED dashboard must NOT run. 73 already gates
+    # stage 3c on [ ! -f DEGRADED ], but 82 refuses here too so it is safe even if invoked
+    # directly (or if a future caller forgets the gate). Abort BEFORE any backup/order/write.
+    # Resolve at call time (not a bound default) so a test can pin the module global.
+    if degraded_flag is None:
+        degraded_flag = DEGRADED_FLAG
+    try:
+        if degraded_flag.exists():
+            first = ""
+            try:
+                first = (degraded_flag.read_text(encoding="utf-8").strip().splitlines()
+                         or [""])[0]
+            except OSError:
+                first = "(flag present, body unreadable)"
+            result["degraded"] = True
+            result["stopped_reason"] = (f"DEGRADED flag present ({first}) — news input not fresh; "
+                                        f"REFUSING to re-rank the LOCKED dashboard.")
+            print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+            return result
+    except OSError as exc:  # a stat error must fail CLOSED (refuse), not silently proceed to write.
+        result["degraded"] = True
+        result["stopped_reason"] = (f"could not check DEGRADED flag ({exc}) — failing closed, "
+                                    f"REFUSING to re-rank.")
+        print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+        return result
 
     if dossiers is None:
         from dossier_fm import load_all_dossiers
@@ -796,6 +829,8 @@ def _print_order_diff(current, proposed, check: RerankCheck) -> None:
 # Self-test (NO live sheet; injected fake runner + fake grids — zero network)
 # ---------------------------------------------------------------------------
 def test_mode() -> int:
+    import tempfile as _tempfile
+
     print("=" * 70)
     print("82_rerank_guard.py --self-test  (offline; fake grids/runner; no network)")
     print("=" * 70)
@@ -805,6 +840,14 @@ def test_mode() -> int:
         nonlocal ok
         ok &= bool(cond)
         print(f"[{'PASS' if cond else 'FAIL'}] {label}")
+
+    # Pin the module DEGRADED_FLAG default to a guaranteed-ABSENT path for the whole self-test so
+    # the existing run_guard(...) calls (which use the default) never abort on a real leftover
+    # data/state/DEGRADED flag. The dedicated DEGRADED-refusal test below passes its OWN present
+    # flag explicitly. Restored in the finally at the end of test_mode.
+    _saved_degraded_default = globals()["DEGRADED_FLAG"]
+    _absent_degraded = Path(_tempfile.mkdtemp(prefix="rerank_nodegraded_")) / "DEGRADED"
+    globals()["DEGRADED_FLAG"] = _absent_degraded
 
     # A synthetic CURRENT dashboard (3 names) and the dossier oracle that matches it.
     current = [
@@ -1241,6 +1284,47 @@ def test_mode() -> int:
     check("build_expected_from_dossiers reads verdict/conv/iv from FM",
           exp["IGI"] == {"verdict": "WATCH", "conv": 4, "iv_base": 400}
           and exp["BEL"]["verdict"] == "AVOID")
+
+    # ---- (vii) MUST-FIX 3 belt-and-braces: a PRESENT DEGRADED flag -> 82 REFUSES to write ----
+    # (Even under RERANK_AUTO=1 and with a perfectly-safe order.) The refusal happens BEFORE any
+    # backup / order-build / read / publish, so publish is never called and wrote_live stays False.
+    print("\n--- (vii) DEGRADED flag present -> 82 refuses to re-rank (belt-and-braces) ---")
+    with _tempfile.TemporaryDirectory() as td:
+        deg = Path(td) / "DEGRADED"
+        deg.write_text("DEGRADED (stale-input) 2026-07-01T10:00:00+05:30\nreason: stale news dump\n",
+                       encoding="utf-8")
+        publish_called["hit"] = False
+        os.environ["RERANK_AUTO"] = "1"                 # even armed, the flag must veto the write
+        try:
+            res_deg = run_guard(tag="selftest", dossiers=fake_dossiers,
+                                read_current=lambda: current,
+                                build_order=lambda tag: pure_reorder,
+                                do_publish=fake_publish,
+                                degraded_flag=deg)       # PRESENT flag
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+        check("(vii) DEGRADED present -> ok=False (refused)", res_deg["ok"] is False)
+        check("(vii) DEGRADED present -> wrote_live=False (no write)",
+              res_deg["wrote_live"] is False)
+        check("(vii) DEGRADED present -> publish NEVER called (refused before any step)",
+              publish_called["hit"] is False)
+        check("(vii) DEGRADED present -> stopped_reason names the refusal",
+              "REFUSING to re-rank" in (res_deg.get("stopped_reason") or ""))
+        check("(vii) DEGRADED present -> result['degraded'] True", res_deg.get("degraded") is True)
+        # ABSENT flag with the same safe inputs must NOT refuse (no false veto).
+        publish_called["hit"] = False
+        os.environ.pop("RERANK_AUTO", None)
+        res_ok = run_guard(tag="selftest", dossiers=fake_dossiers,
+                           read_current=lambda: current,
+                           build_order=lambda tag: pure_reorder,
+                           do_publish=fake_publish,
+                           degraded_flag=Path(td) / "DEGRADED_ABSENT")
+        check("(vii) DEGRADED absent -> ok=True (no false refusal)", res_ok["ok"] is True)
+        check("(vii) DEGRADED absent -> result has no degraded veto",
+              res_ok.get("degraded") is not True)
+
+    # restore the pinned module DEGRADED_FLAG default.
+    globals()["DEGRADED_FLAG"] = _saved_degraded_default
 
     print("\n" + "=" * 70)
     print("ALL SELF-TESTS PASSED" if ok else "SELF-TESTS FAILED")
