@@ -43,17 +43,28 @@ THE TIERS — the v2-TRIMMED set ONLY (ACT_NOW · RE_GRILL_FIRST · ONE APPROACH
   engine NEVER emits any other tier.
 
 THE VALUE-TRAP DISCRIMINATOR — ② (downgrade ① → RE_GRILL_FIRST; signal="VALUE_TRAP" when
-  cheap-and-trapped). ANY of, computed "since grade" by diffing 84's CURRENT vitals against
-  fundamentals_at_grade.json[ticker].vitals:
+  cheap-and-trapped). The plan's rule is "INTACT vitals = BUY; DETERIORATING vitals = TRAP" —
+  so is_trap keys on REAL deterioration SINCE grade + red events, NOT on static grade-time
+  quality caveats. A HARD trap trigger (any ONE fires is_trap) is one of, computed "since grade"
+  by diffing 84's CURRENT vitals against fundamentals_at_grade.json[ticker].vitals:
     * ROIC down > 300bps            (latest ROIC vs at-grade ROIC latest)
     * gross OR EBIT margin down > 150bps
     * FCF-conversion broken         (down > 0.10 since grade, OR latest < 0.60 & declining)
     * leverage blowing out          (Total Debt / Equity up > 0.5x since grade, OR a >50% jump)
     * a GOVERNANCE-RED event since grade
     * a DOWN-direction earning-power event since grade (84.classify_direction == "down")
+    * an OPEN erosion crack (③)     (84 erosion_flag non-null, EROSION/SEVERE tiers via 84)
     * stale grade (> 90 days)
-    * filter_4_management OR filter_5_margin_of_safety NOT a clean "pass"
-    * an OPEN erosion crack (③)     (84 erosion_flag non-null)
+
+  WEAK contributor (NEVER the sole trigger): filter_5_margin_of_safety == 'fail'. It is added to
+  value_trap.reasons ONLY when at least one HARD trigger is already present; on its own it does
+  NOT make a name a trap.
+
+  INFORMATIONAL notes (NEVER a trap trigger, kept in a SEPARATE notes[] list, NOT in
+  value_trap.reasons, and NEVER affecting is_trap): filter_4_management / filter_5_margin_of_safety
+  == 'partial'/'caution' (these are NORMAL grade-time caveats on most quality names — treating
+  them as triggers flagged 230/242 names, which is meaningless), and the "no at-grade snapshot"
+  caveat (delta comparison merely unavailable).
 
   BASELINE-REF HONESTY: fundamentals_at_grade.json currently holds only baseline-backfill
   snapshots (baseline_backfill:true) for existing names — the TRUE at-grade hook only fires on
@@ -210,14 +221,21 @@ def evaluate_value_trap(
     today: date,
 ) -> dict:
     """The ② discriminator. PURE. Returns
-        {is_trap: bool, baseline_ref: bool|None, reasons: [str], evidence: {...}}.
+        {is_trap: bool, baseline_ref: bool|None, reasons: [str], notes: [str], evidence: {...}}.
 
     Compares 84's CURRENT vitals (ts_vitals) against the at-grade snapshot (at_grade["vitals"]).
     baseline_ref reflects the snapshot's baseline_backfill flag (True=weaker "since backfill"
     signal; False=true at-grade freeze; None=no snapshot → delta comparison unavailable).
-    A GOVERNANCE-RED / down-direction event since grade, a stale grade, non-clean filters, and
-    an open erosion crack are trap flags that fire even without a fundamental-delta baseline."""
-    reasons: list[str] = []
+
+    is_trap keys ONLY on REAL deterioration-since-grade / red events (the HARD triggers): a ROIC /
+    margin / FCF / leverage delta breach, a GOVERNANCE-RED or down-direction event since grade, an
+    open erosion crack, or a stale grade (>90d) — these fire even without a fundamental-delta
+    baseline. STATIC grade-time filter caveats ('partial'/'caution' on filter_4/filter_5) and the
+    "no at-grade snapshot" caveat are INFORMATIONAL only — they go in `notes[]`, NEVER in `reasons`,
+    and NEVER set is_trap (that over-broad trigger used to flag 230/242 names). A filter_5 'fail' is
+    a WEAK contributor: added to `reasons` only alongside a hard trigger, never the sole trigger."""
+    reasons: list[str] = []   # HARD trap triggers only (each one sets is_trap)
+    notes: list[str] = []     # informational caveats (never a trap trigger)
     evidence: dict = {}
 
     # ---- baseline-ref labelling (honesty about "since grade") ----
@@ -229,8 +247,8 @@ def evaluate_value_trap(
         since = "since backfill baseline" if baseline_ref else "since grade"
     else:
         since = "since grade"
-        reasons.append("no at-grade snapshot: fundamental-delta comparison unavailable "
-                       "(falling back to erosion_flag + events)")
+        notes.append("no at-grade snapshot: fundamental-delta comparison unavailable "
+                     "(falling back to erosion_flag + events) — informational, not a trap trigger")
 
     ts_trends = (ts_vitals or {}).get("trends") or {}
     snap_trends = (snap_vitals or {}).get("trends") or {} if snap_vitals is not None else {}
@@ -334,31 +352,40 @@ def evaluate_value_trap(
             reasons.append(f"stale grade: {age} days old (> {STALE_GRADE_DAYS}d) — "
                            f"re-grill before trusting the frozen number")
 
-    # ---- filter_4_management / filter_5_margin_of_safety not a clean pass ----
-    f4 = (grade.get("filter_4_management") or "").strip().lower()
-    f5 = (grade.get("filter_5_margin_of_safety") or "").strip().lower()
-    if f4 and f4 != "pass":
-        reasons.append(f"filter_4_management not a clean pass ({f4!r})")
-        evidence["filter_4_management"] = f4
-    if f5 and f5 != "pass":
-        reasons.append(f"filter_5_margin_of_safety not a clean pass ({f5!r})")
-        evidence["filter_5_margin_of_safety"] = f5
+    # Everything appended to `reasons` up to here is a HARD deterioration/red trigger. Snapshot
+    # that BEFORE the weak/informational-filter handling so the sole-trigger rule is exact.
+    hard_trigger_present = bool(reasons)
 
-    # ---- open erosion crack (§③) is itself a trap flag ----
+    # ---- open erosion crack (§③) is itself a HARD trap flag ----
     erosion_flag = (ts_vitals or {}).get("erosion_flag")
     if erosion_flag:
         reasons.append(f"open erosion crack live (§③ erosion_flag={erosion_flag})")
         evidence["erosion_flag"] = erosion_flag
+        hard_trigger_present = True
 
-    return {"is_trap": bool(reasons and any(_is_hard_trap(r) for r in reasons)),
-            "baseline_ref": baseline_ref, "reasons": reasons, "evidence": evidence}
+    # ---- filter_4 / filter_5: 'partial'/'caution' are NORMAL grade-time caveats → informational
+    #      notes only (NEVER a trap trigger). A filter_5 'fail' is a WEAK contributor: it is added
+    #      to reasons ONLY alongside a hard trigger, and is NEVER the sole trigger. ----
+    f4 = (grade.get("filter_4_management") or "").strip().lower()
+    f5 = (grade.get("filter_5_margin_of_safety") or "").strip().lower()
+    if f4 and f4 != "pass":
+        notes.append(f"filter_4_management not a clean pass ({f4!r}) — informational grade-time "
+                     f"caveat, not a trap trigger")
+        evidence["filter_4_management"] = f4
+    if f5 and f5 != "pass":
+        evidence["filter_5_margin_of_safety"] = f5
+        if f5 == "fail" and hard_trigger_present:
+            # weak contributor: only counts WHEN a hard trigger already fired (never sole)
+            reasons.append("filter_5_margin_of_safety == 'fail' (weak contributor alongside a "
+                           "deterioration trigger; never the sole trap trigger)")
+        else:
+            notes.append(f"filter_5_margin_of_safety not a clean pass ({f5!r}) — informational "
+                         f"grade-time caveat, not a trap trigger")
 
-
-def _is_hard_trap(reason: str) -> bool:
-    """Every reason in evaluate_value_trap IS a trap flag; the 'no at-grade snapshot' NOTE is
-    informational only (not itself a trap). This keeps a name with merely-missing baseline data
-    from being auto-classified VALUE_TRAP while still surfacing the note."""
-    return not reason.startswith("no at-grade snapshot")
+    # is_trap is TRUE iff a HARD deterioration/red trigger fired. The weak filter_5-'fail' line is
+    # additive-only and, by construction above, only present when a hard trigger already fired.
+    return {"is_trap": hard_trigger_present,
+            "baseline_ref": baseline_ref, "reasons": reasons, "notes": notes, "evidence": evidence}
 
 
 # --------------------------------------------------------------------------- the pure classifier
@@ -422,7 +449,7 @@ def classify_signal(
         "margin_of_safety_pct": _round(mos, 1),
         "graded": graded,
         "grade_age_days": grade_age,
-        "value_trap": {"is_trap": False, "baseline_ref": None, "reasons": []},
+        "value_trap": {"is_trap": False, "baseline_ref": None, "reasons": [], "notes": []},
         "erosion": erosion_block,
         "human_review": human_review,
         "reasons": [],
@@ -439,7 +466,7 @@ def classify_signal(
     # ---- value-trap discriminator (② — always evaluated so evidence is available) ----
     trap = evaluate_value_trap(ticker, grade, ts_vitals, at_grade, events, taxonomy, today)
     rec["value_trap"] = {"is_trap": trap["is_trap"], "baseline_ref": trap["baseline_ref"],
-                         "reasons": trap["reasons"]}
+                         "reasons": trap["reasons"], "notes": trap.get("notes", [])}
     rec["evidence"].update(trap["evidence"])
 
     # ---- if erosion is live, the dominant SELL-side state is EROSION ----
@@ -996,7 +1023,9 @@ def test_mode() -> None:
     rec_none = classify_signal("NOSNAP", _grade(buy_below=150), live_price=140, ts_vitals=intact,
                                at_grade=None, events=[], taxonomy=tax, today=today)
     assert rec_none["value_trap"]["baseline_ref"] is None, rec_none["value_trap"]
-    assert any("no at-grade snapshot" in r for r in rec_none["value_trap"]["reasons"]), rec_none
+    # the "no at-grade snapshot" caveat is INFORMATIONAL → notes[], NEVER value_trap.reasons
+    assert any("no at-grade snapshot" in n for n in rec_none["value_trap"]["notes"]), rec_none
+    assert not any("no at-grade snapshot" in r for r in rec_none["value_trap"]["reasons"]), rec_none
     # a name with no snapshot but clean → NOT auto-trapped (the note is not a hard flag)
     assert rec_none["value_trap"]["is_trap"] is False, rec_none["value_trap"]
     assert rec_none["signal"] == "DISLOCATION" and rec_none["tier"] == "ACT_NOW", rec_none
@@ -1044,13 +1073,46 @@ def test_mode() -> None:
     assert rec_stale["signal"] == "VALUE_TRAP" and rec_stale["tier"] == "RE_GRILL_FIRST", rec_stale
     print("[PASS] (extra) stale grade >90d → VALUE_TRAP / RE_GRILL_FIRST")
 
-    # ---------- extra: non-clean filter_4/filter_5 is a trap flag ----------
-    rec_filt = classify_signal("FILT", _grade(buy_below=150, f5="caution"), live_price=140,
-                               ts_vitals=intact, at_grade=_at_grade(intact, baseline_backfill=False),
-                               events=[], taxonomy=tax, today=today)
-    assert any("filter_5" in r for r in rec_filt["value_trap"]["reasons"]), rec_filt
-    assert rec_filt["signal"] == "VALUE_TRAP", rec_filt
-    print("[PASS] (extra) filter_5 != clean pass ('caution') → VALUE_TRAP / RE_GRILL_FIRST")
+    # ---------- (h) THE FIX: static grade-time filter 'partial'/'caution' + INTACT vitals → NOT a
+    #            trap. This is the bug that flagged 230/242. 'partial'/'caution' are NORMAL quality
+    #            caveats → informational notes[] only; is_trap stays False; the name stays ACT_NOW. --
+    rec_partial = classify_signal("FILTPART", _grade(buy_below=150, f4="partial", f5="caution"),
+                                  live_price=140, ts_vitals=intact,
+                                  at_grade=_at_grade(intact, baseline_backfill=False),
+                                  events=[], taxonomy=tax, today=today)
+    # INDEPENDENT: intact vitals, no events, only grade-time filter caveats → NO hard trigger.
+    assert rec_partial["value_trap"]["is_trap"] is False, rec_partial["value_trap"]
+    assert rec_partial["value_trap"]["reasons"] == [], rec_partial["value_trap"]  # no trap reasons
+    assert any("filter_4" in n for n in rec_partial["value_trap"]["notes"]), rec_partial
+    assert any("filter_5" in n for n in rec_partial["value_trap"]["notes"]), rec_partial
+    assert rec_partial["signal"] == "DISLOCATION" and rec_partial["tier"] == "ACT_NOW", rec_partial
+    print("[PASS] (h) FIX: filter_4/filter_5 'partial'/'caution' + intact vitals → NOT a trap "
+          "(informational notes only; stays ACT_NOW)")
+
+    # ---------- (h2) filter_5 'fail' ALONE (intact vitals, no hard trigger) → still NOT a trap ----
+    rec_fail_alone = classify_signal("FILTFAIL", _grade(buy_below=150, f5="fail"), live_price=140,
+                                     ts_vitals=intact,
+                                     at_grade=_at_grade(intact, baseline_backfill=False),
+                                     events=[], taxonomy=tax, today=today)
+    # INDEPENDENT: 'fail' is a WEAK contributor, NEVER the sole trigger → is_trap False here.
+    assert rec_fail_alone["value_trap"]["is_trap"] is False, rec_fail_alone["value_trap"]
+    assert not any("filter_5" in r for r in rec_fail_alone["value_trap"]["reasons"]), rec_fail_alone
+    assert any("filter_5" in n for n in rec_fail_alone["value_trap"]["notes"]), rec_fail_alone
+    assert rec_fail_alone["signal"] == "DISLOCATION", rec_fail_alone
+    print("[PASS] (h2) filter_5 'fail' ALONE (no hard trigger) → NOT a trap (never the sole trigger)")
+
+    # ---------- (h3) filter_5 'fail' ALONGSIDE a real ROIC crack → weak contributor IS recorded ---
+    rec_fail_plus = classify_signal("FILTFAILROIC", _grade(buy_below=150, f5="fail"),
+                                    live_price=140, ts_vitals=now_roic_crack, at_grade=at_b2,
+                                    events=[], taxonomy=tax, today=today)
+    # INDEPENDENT: ROIC 25 vs at-grade 30 = -5pp hard trigger → trap; filter_5 'fail' now a reason.
+    assert rec_fail_plus["value_trap"]["is_trap"] is True, rec_fail_plus["value_trap"]
+    assert any("ROIC down" in r for r in rec_fail_plus["value_trap"]["reasons"]), rec_fail_plus
+    assert any("filter_5_margin_of_safety == 'fail'" in r
+               for r in rec_fail_plus["value_trap"]["reasons"]), rec_fail_plus
+    assert rec_fail_plus["signal"] == "VALUE_TRAP", rec_fail_plus
+    print("[PASS] (h3) filter_5 'fail' + real ROIC crack → weak contributor recorded alongside the "
+          "hard trigger (never sole)")
 
     # ---------- extra: governance-RED event since grade is a trap flag ----------
     ev_gov = [{"ticker": "GOVX", "event_date": "2026-06-28", "event_type": "GOVERNANCE",
