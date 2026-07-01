@@ -276,18 +276,38 @@ NOISE_SUBSTRINGS = (
 )
 
 # A tiny allow-list of canonical subjects that are MATERIAL but that 70.classify(subject,"") still
-# lands as INFO even after the v1.5.0 taxonomy bump (i.e. keep them despite an INFO verdict). Kept
+# lands as INFO even after the v1.5.x taxonomy bump (i.e. keep them despite an INFO verdict). Kept
 # EMPTY on purpose: the taxonomy bump was the chosen home (D1) for the real container misses, so
 # there is currently nothing that must be force-kept here. Left as an explicit, documented seam for
 # a future subject that is material but that we deliberately do NOT want to widen the taxonomy for.
 KEEP_INFO_SUBJECTS = frozenset()
 
 
-def is_noise_subject(canonical_subject: str) -> bool:
-    """True if a canonical subject is administrative/price NOISE we drop at the fetcher."""
-    if canonical_subject in NOISE_SUBJECTS:
-        return True
+def is_noise_exact(canonical_subject: str) -> bool:
+    """True if the canonical subject is an EXACT-match entry in the curated NOISE_SUBJECTS set.
+
+    An exact-match noise entry is a deliberate, hand-verified 'this precise subject is always
+    administrative' decision, so it may drop a subject EVEN IF classify() would rate it material
+    (in practice these all classify INFO anyway; the exact set is the strong veto)."""
+    return canonical_subject in NOISE_SUBJECTS
+
+
+def is_noise_substring(canonical_subject: str) -> bool:
+    """True if a NOISE_SUBSTRINGS fragment occurs in the canonical subject.
+
+    A substring match is a WEAKER, fuzzier signal (NSE truncates/suffixes subjects heavily), so it
+    must NEVER override a genuinely-material classify() verdict — it may only drop INFO subjects.
+    The caller (classify_subject) enforces that ordering; see the MUST-FIX note there."""
     return any(sub in canonical_subject for sub in NOISE_SUBSTRINGS)
+
+
+def is_noise_subject(canonical_subject: str) -> bool:
+    """Back-compat convenience: True if EITHER an exact OR a substring noise rule matches.
+
+    Retained for callers/tests that just want 'is this administrative-looking at all'. The
+    materiality DECISION is made in classify_subject with the correct precedence (an exact-match
+    veto is absolute; a substring match yields to a material classify() verdict), NOT here."""
+    return is_noise_exact(canonical_subject) or is_noise_substring(canonical_subject)
 
 
 # ---------------------------------------------------------------------------
@@ -318,26 +338,47 @@ def classify_subject(canonical_subject: str, original_subject: str,
     Returns (event_type, severity) to KEEP the row, or None to DROP it. Classification is on the
     SUBJECT ONLY (never the body) — the spike proved body text trips classify() false positives.
 
-      1. NOISE subjects (is_noise_subject) -> DROP (return None).
-      2. If 70.classify() is available: classify(original_subject, "") — the SUBJECT as title, EMPTY
-         description (so no body keyword-bleed). severity == INFO -> DROP, unless the canonical
-         subject is in KEEP_INFO_SUBJECTS. Else KEEP with that (event_type, severity).
-      3. If 70.classify() is unavailable (degraded import): KEEP every non-noise subject as
-         (FILING, MATERIAL) — conservative: surface it and let 70 re-classify at ingest.
+    NOISE-vs-CLASSIFY PRECEDENCE (MUST-FIX: a substring must never silently kill a material verdict):
+      1. EXACT-match noise (is_noise_exact) -> DROP. An exact curated entry is a hand-verified,
+         absolute 'always administrative' veto and may drop even a material subject (in practice
+         these classify INFO anyway).
+      2. Else, if 70.classify() is available: classify(original_subject, "") — the SUBJECT as title,
+         EMPTY description (no body keyword-bleed). Then:
+           * NON-INFO verdict -> KEEP. A weaker SUBSTRING noise match does NOT override it. This is
+             the fix: e.g. 'Results of Postal Ballot' matches the 'postal ballot' noise substring
+             but classify() rates it RESULTS/MATERIAL (a ballot RESULT approves mergers/RPTs/capital
+             raises), so it MUST survive.
+           * INFO verdict -> DROP if it is a substring-noise subject OR not in KEEP_INFO_SUBJECTS.
+             (An INFO subject is dropped as immaterial regardless; the substring set just documents
+             the common administrative INFO shapes.)
+      3. If 70.classify() is unavailable (degraded import): fall back to the noise heuristic — DROP
+         if EITHER exact or substring noise matches; else KEEP as (FILING, MATERIAL) and let 70
+         re-classify authoritatively at ingest. (Degraded mode has no material verdict to protect,
+         so the substring veto is acceptable there.)
 
     NB we pass the ORIGINAL subject (not the canonicalized/lower-cased one) to classify() because
     classify() is case-insensitive and its keywords assume natural spacing; the canonical form is
     only our noise-map lookup key.
     """
-    if is_noise_subject(canonical_subject):
+    # (1) Exact-match noise is an absolute veto (strong, hand-curated).
+    if is_noise_exact(canonical_subject):
         return None
+
+    # (3) Degraded classifier: no material verdict to protect -> substring veto is fine.
     if classify_fn is None or taxonomy is None:
-        # Degraded: keep it, tag FILING/MATERIAL; 70 will re-classify authoritatively at ingest.
+        if is_noise_substring(canonical_subject):
+            return None
         return ("FILING", "MATERIAL")
+
+    # (2) Classify on the subject; a material verdict beats a weaker substring-noise match.
     event_type, severity, _matched = classify_fn(original_subject, "", taxonomy)
-    if severity == "INFO" and canonical_subject not in KEEP_INFO_SUBJECTS:
-        return None
-    return (event_type, severity)
+    if severity != "INFO":
+        return (event_type, severity)  # material -> KEEP even if a substring said "noise"
+    # INFO: immaterial -> drop (unless explicitly force-kept). The substring set just describes the
+    # common administrative INFO shapes; an INFO verdict is dropped either way.
+    if canonical_subject in KEEP_INFO_SUBJECTS:
+        return (event_type, severity)
+    return None
 
 
 # ---------------------------------------------------------------------------
@@ -347,8 +388,13 @@ def parse_an_dt(an_dt: str) -> datetime | None:
     """Parse NSE's an_dt 'DD-Mon-YYYY HH:MM:SS' (time optional) -> naive datetime, or None.
 
     Degrade-safe: an unparseable / empty an_dt returns None and the caller SKIPS the row (we never
-    fabricate a filed date). Returns a NAIVE datetime (NSE times are IST-local; we compare against a
-    naive `now` consistently, so the window is in wall-clock terms — good enough for an N-hour gate).
+    fabricate a filed date). Returns a NAIVE datetime.
+
+    TIMEZONE ASSUMPTION (documented, deliberately not corrected — reviewer-endorsed): NSE an_dt times
+    are IST-local, and we compare them against a naive `now` (also host-local). This repo's cron host
+    is IST, so wall-clock == IST and the N-hour window is correct. If this ever runs on a non-IST
+    host, the window would shift by the host↔IST offset — at which point parse_an_dt should localize
+    an_dt to Asia/Kolkata and compare against an aware `now`. Not needed today; noted for portability.
     """
     m = _AN_DT_RE.match(an_dt or "")
     if not m:
@@ -454,26 +500,37 @@ def _description_for(subject: str, event_type: str) -> str:
 
 def build_items_for_ticker(ticker: str, symbol: str, rows: list, *,
                            since_hours: int, now: datetime,
-                           classify_fn, taxonomy) -> tuple[list[dict], dict]:
+                           classify_fn, taxonomy,
+                           future_slack_hours: int = 24) -> tuple[list[dict], dict]:
     """Window + classify + shape one ticker's announcement rows into dump items.
 
-    Returns (items, stats) where stats counts what happened (windowed_out, noise_dropped,
-    info_dropped, no_date, no_attach, kept) for transparent per-ticker logging. REAL rows only:
-      * no an_dt / unparseable -> skipped (no_date)             (never fabricate a filed date)
-      * an_dt older than since_hours -> skipped (windowed_out)  (feed is ~1000 rolling rows)
+    Returns (items, stats) where stats counts what happened (windowed_out, future_dropped,
+    noise_dropped, info_dropped, no_date, no_attach, kept) for transparent per-ticker logging.
+    REAL rows only:
+      * no an_dt / unparseable -> skipped (no_date)              (never fabricate a filed date)
+      * an_dt older than since_hours -> skipped (windowed_out)   (feed is ~1000 rolling rows)
+      * an_dt in the FUTURE beyond now+future_slack_hours -> skipped (future_dropped)
+        (clock skew / post-dated filing; a filing 'filed tomorrow' is not a real fresh event)
       * no desc -> skipped (no_subject)
-      * no attchmntFile -> skipped (no_attach)                  (never emit an item without a real citation)
-      * noise subject -> dropped (noise_dropped)
-      * classify()=INFO (and not KEEP_INFO) -> dropped (info_dropped)
-    Dedup within this ticker/run: if two KEPT subjects share ONE attchmntFile PDF, we fold the
-    canonical subject into the url fragment so 70 keeps them DISTINCT (dedup_key = url).
+      * no attchmntFile -> skipped (no_attach)                   (never emit without a real citation)
+      * exact-match noise subject -> dropped (noise_dropped)
+      * classify()=INFO (and not KEEP_INFO) -> dropped (info_dropped; may be a substring-noise shape)
+
+    DEDUP within this ticker/run (ORDER-INDEPENDENT): if two DISTINCT canonical subjects share ONE
+    attchmntFile PDF, EVERY row in that collision group gets a deterministic `#<slug(canonical)>`
+    fragment so 70's dedup_key (= url) stays stable regardless of feed order. A PDF used by only one
+    canonical subject keeps its bare URL. (A true duplicate — same canonical subject + same PDF +
+    same date — collapses to one dedup row, which is correct.) This is a two-pass build: pass 1
+    collects kept candidates + counts distinct canonical subjects per PDF; pass 2 assigns URLs.
     """
     cutoff = now - timedelta(hours=since_hours)
-    stats = {"rows": len(rows), "no_date": 0, "windowed_out": 0, "no_subject": 0,
-             "no_attach": 0, "noise_dropped": 0, "info_dropped": 0, "kept": 0}
-    items: list[dict] = []
-    seen_urls: dict[str, int] = {}  # base attchmntFile -> count (for same-PDF fragmenting)
+    future_cutoff = now + timedelta(hours=future_slack_hours)
+    stats = {"rows": len(rows), "no_date": 0, "windowed_out": 0, "future_dropped": 0,
+             "no_subject": 0, "no_attach": 0, "noise_dropped": 0, "info_dropped": 0, "kept": 0}
 
+    # ---- Pass 1: filter + classify into kept candidates; tally distinct subjects per PDF ----
+    candidates: list[dict] = []            # {subject, canonical, attach, dt, an_dt, event_type}
+    pdf_subjects: dict[str, set] = {}       # attach -> set of distinct canonical subjects kept
     for row in rows:
         if not isinstance(row, dict):
             continue
@@ -484,6 +541,10 @@ def build_items_for_ticker(ticker: str, symbol: str, rows: list, *,
             continue
         if dt < cutoff:
             stats["windowed_out"] += 1
+            continue
+        if dt > future_cutoff:
+            # Future-dated beyond slack: skip (never surface a filing dated after 'now'+slack).
+            stats["future_dropped"] += 1
             continue
         subject = _clean_subject(row.get("desc") or "")
         if not subject:
@@ -497,28 +558,37 @@ def build_items_for_ticker(ticker: str, symbol: str, rows: list, *,
         canonical = canonicalize_subject(subject)
         verdict = classify_subject(canonical, subject, classify_fn, taxonomy)
         if verdict is None:
-            if is_noise_subject(canonical):
+            if is_noise_exact(canonical):
                 stats["noise_dropped"] += 1
             else:
+                # Dropped on an INFO verdict (may also match a noise substring, but the drop reason
+                # is 'immaterial'); count as info_dropped for honest attribution.
                 stats["info_dropped"] += 1
             continue
         event_type, _severity = verdict
+        candidates.append({"subject": subject, "canonical": canonical, "attach": attach,
+                           "dt": dt, "an_dt": an_dt, "event_type": event_type})
+        pdf_subjects.setdefault(attach, set()).add(canonical)
 
-        # Same-PDF fragmenting: keep distinct subjects sharing one PDF as DISTINCT dedup rows.
-        n = seen_urls.get(attach, 0)
-        seen_urls[attach] = n + 1
-        url = attach if n == 0 else f"{attach}#{_slug(canonical)}"
-
-        title = f"{subject} {_title_date_suffix(dt)}"
+    # ---- Pass 2: assign URLs (order-independent same-PDF fragmenting) + shape items ----
+    items: list[dict] = []
+    for c in candidates:
+        attach = c["attach"]
+        # A PDF shared by >1 DISTINCT canonical subject -> fragment EVERY such row deterministically.
+        if len(pdf_subjects.get(attach, ())) > 1:
+            url = f"{attach}#{_slug(c['canonical'])}"
+        else:
+            url = attach
+        title = f"{c['subject']} {_title_date_suffix(c['dt'])}"
         items.append({
             "title": title,
-            "description": _description_for(subject, event_type),
+            "description": _description_for(c["subject"], c["event_type"]),
             "url": url,
             "sentiment": "neutral",
             # extra provenance 70 ignores but humans/audits can read:
-            "_subject": subject,
-            "_an_dt": an_dt,
-            "_event_type_hint": event_type,
+            "_subject": c["subject"],
+            "_an_dt": c["an_dt"],
+            "_event_type_hint": c["event_type"],
         })
         stats["kept"] += 1
 
@@ -566,8 +636,11 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
     out_tickers: dict[str, dict] = {}
     skipped: list[dict] = []
     fetched = 0
-    agg = {"rows": 0, "no_date": 0, "windowed_out": 0, "no_subject": 0,
-           "no_attach": 0, "noise_dropped": 0, "info_dropped": 0, "kept": 0}
+    # Seed the aggregate counter from a fresh (empty-input) stats dict so its keys ALWAYS match
+    # build_items_for_ticker's output shape (adding a new stat there can never silently drop it here).
+    _, _empty_stats = build_items_for_ticker(
+        "", "", [], since_hours=since_hours, now=now, classify_fn=classify_fn, taxonomy=taxonomy)
+    agg = {k: 0 for k in _empty_stats}
     work = tickers[:limit] if limit else tickers
 
     for idx, ticker in enumerate(work):
@@ -587,6 +660,7 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
                 skipped.append({"ticker": ticker, "symbol": symbol,
                                 "reason": f"no_material_in_window "
                                           f"(rows={stats['rows']}, windowed_out={stats['windowed_out']}, "
+                                          f"future_dropped={stats['future_dropped']}, "
                                           f"noise={stats['noise_dropped']}, info={stats['info_dropped']})"})
                 print(f"[news][skip] {ticker}: 0 material in last {since_hours}h "
                       f"(rows={stats['rows']}, in-window kept=0)")
@@ -718,6 +792,39 @@ def _fixture_same_pdf() -> list:
     ]
 
 
+def _fixture_postal_ballot() -> list:
+    """MUST-FIX #1: 'Results of Postal Ballot' matches the 'postal ballot' NOISE SUBSTRING but
+    classify() rates it RESULTS/MATERIAL — it MUST survive (a substring never kills a material
+    verdict). The plain/notice postal-ballot subjects (INFO) must still drop."""
+    fresh = _TEST_NOW - timedelta(hours=2)
+    return [
+        {"an_dt": _an(fresh), "desc": "Results of Postal Ballot",
+         "attchmntText": "shareholders approved the scheme via postal ballot",
+         "attchmntFile": "https://nsearchives.nseindia.com/corporate/PB_RESULT.pdf"},
+        {"an_dt": _an(fresh), "desc": "Notice of Postal Ballot",
+         "attchmntText": "notice convening a postal ballot",
+         "attchmntFile": "https://nsearchives.nseindia.com/corporate/PB_NOTICE.pdf"},
+        {"an_dt": _an(fresh), "desc": "Postal Ballot",
+         "attchmntText": "postal ballot admin",
+         "attchmntFile": "https://nsearchives.nseindia.com/corporate/PB_PLAIN.pdf"},
+    ]
+
+
+def _fixture_future_dated() -> list:
+    """CHEAP-HARDENING #2: a future-dated an_dt beyond now+slack must be dropped (clock skew /
+    post-dated filing). A row exactly inside the slack window is kept."""
+    within_slack = _TEST_NOW + timedelta(hours=6)     # inside +24h slack -> KEEP
+    far_future = _TEST_NOW + timedelta(hours=72)       # beyond +24h slack -> DROP
+    return [
+        {"an_dt": _an(within_slack), "desc": "Audited quarterly results",
+         "attchmntText": "results filed with a slightly-ahead timestamp",
+         "attchmntFile": "https://nsearchives.nseindia.com/corporate/FUT_OK.pdf"},
+        {"an_dt": _an(far_future), "desc": "Audited quarterly results",
+         "attchmntText": "impossibly future-dated",
+         "attchmntFile": "https://nsearchives.nseindia.com/corporate/FUT_BAD.pdf"},
+    ]
+
+
 def _test() -> int:
     import tempfile
     import shutil
@@ -844,6 +951,79 @@ def _test() -> int:
     check("same-PDF items have DISTINCT urls (fragment fold)",
           sp_items[0]["url"] != sp_items[1]["url"])
 
+    # ---- MUST-FIX #1: a NOISE SUBSTRING must NOT override a material classify() verdict ----
+    # classify_subject unit-level:
+    check("#1 'Results of Postal Ballot' SURVIVES (substring 'postal ballot' does not kill "
+          "the RESULTS verdict)",
+          cs("Results of Postal Ballot") is not None and cs("Results of Postal Ballot")[1] != "INFO"
+          and cs("Results of Postal Ballot")[0] == "RESULTS")
+    check("#1 plain 'Postal Ballot' still DROPS (INFO)", cs("Postal Ballot") is None)
+    check("#1 'Notice of Postal Ballot' still DROPS (INFO)", cs("Notice of Postal Ballot") is None)
+    # And prove an EXACT-match noise entry still vetoes even if (hypothetically) material: 'Trading
+    # Window' is an exact-noise entry and must always drop.
+    check("#1 exact-noise 'Trading Window' always drops (exact veto intact)",
+          cs("Trading Window") is None and is_noise_exact(canonicalize_subject("Trading Window")))
+    pb_items, pb_stats = build_items_for_ticker(
+        "PBALLOT", "PBALLOT", _fixture_postal_ballot(), since_hours=48, now=_TEST_NOW,
+        classify_fn=classify_fn, taxonomy=taxonomy)
+    pb_kept = {it["_subject"] for it in pb_items}
+    check("#1 end-to-end: only 'Results of Postal Ballot' kept from the 3 ballot rows",
+          pb_kept == {"Results of Postal Ballot"})
+
+    # ---- MUST-FIX #1 (review-round taxonomy rescues): the v1.5.1 additions land material ----
+    for subj, exp_type in [("Rights Issue", "DEAL"),
+                           ("Qualified Institutional Placement", "DEAL"),
+                           ("Preferential Issue", "DEAL"),
+                           ("Offer for sale", "DEAL"),
+                           ("Sale or disposal", "DEAL"),
+                           ("Defaults on Payment of Interest/Principal", "GOVERNANCE")]:
+        v = cs(subj)
+        check(f"#4 taxonomy rescue: '{subj}' -> {exp_type} (material)",
+              v is not None and v[1] != "INFO" and v[0] == exp_type)
+    check("#4 'Defaults on Payment...' is RED (debt default = credit-integrity RED)",
+          cs("Defaults on Payment of Interest/Principal") == ("GOVERNANCE", "RED"))
+    check("#4 guard: routine 'Sale of Shares' still DROPS (not elevated by 'sale or disposal')",
+          cs("Sale of Shares") is None)
+
+    # ---- CHEAP-HARDENING #2: future-dated beyond +24h slack is dropped; within-slack kept ----
+    fut_items, fut_stats = build_items_for_ticker(
+        "FUTX", "FUTX", _fixture_future_dated(), since_hours=48, now=_TEST_NOW,
+        classify_fn=classify_fn, taxonomy=taxonomy)
+    fut_urls = {it["url"] for it in fut_items}
+    check("#2 within-slack (+6h) future row KEPT",
+          "https://nsearchives.nseindia.com/corporate/FUT_OK.pdf" in fut_urls)
+    check("#2 far-future (+72h) row DROPPED",
+          "https://nsearchives.nseindia.com/corporate/FUT_BAD.pdf" not in fut_urls)
+    check("#2 future_dropped stat counted the far-future row", fut_stats["future_dropped"] == 1)
+    check("#2 future_dropped surfaces in the aggregate row_stats",
+          "future_dropped" in fetch_universe(
+              ["FUTX"], since_hours=48, sleep_s=0,
+              fetch_fn=lambda s: (_fixture_future_dated(), "ok"), now=_TEST_NOW,
+              classify_fn=classify_fn, taxonomy=taxonomy)["_meta"]["row_stats"])
+
+    # ---- CHEAP-HARDENING #3: same-PDF fragment fold is ORDER-INDEPENDENT ----
+    # Build the dedup keys (urls) for the collision group in feed order AND reversed; the
+    # per-subject url MUST be identical regardless of order (stable dedup_key across a feed reorder).
+    base_rows = _fixture_same_pdf()
+    fwd_items, _ = build_items_for_ticker("O1", "O1", base_rows, since_hours=48, now=_TEST_NOW,
+                                          classify_fn=classify_fn, taxonomy=taxonomy)
+    rev_items, _ = build_items_for_ticker("O2", "O2", list(reversed(base_rows)), since_hours=48,
+                                          now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    fwd_map = {it["_subject"]: it["url"] for it in fwd_items}
+    rev_map = {it["_subject"]: it["url"] for it in rev_items}
+    check("#3 same-PDF url is order-INDEPENDENT (subject->url identical fwd vs reversed)",
+          fwd_map == rev_map and len(fwd_map) == 2)
+    check("#3 both collision rows are fragmented (neither keeps the bare shared PDF)",
+          all("#" in u for u in fwd_map.values()))
+    # A PDF used by only ONE subject keeps its bare url (no needless fragment).
+    solo_items, _ = build_items_for_ticker(
+        "SOLO", "SOLO",
+        [{"an_dt": _an(_TEST_NOW - timedelta(hours=1)), "desc": "Audited quarterly results",
+          "attchmntText": "x", "attchmntFile": "https://nsearchives.nseindia.com/corporate/SOLO.pdf"}],
+        since_hours=48, now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    check("#3 single-subject PDF keeps its BARE url (no needless fragment)",
+          solo_items and solo_items[0]["url"] == "https://nsearchives.nseindia.com/corporate/SOLO.pdf")
+
     # ---- fetch_universe with an injected fixture fetcher (NO network) ----
     def fake_fetch(symbol):
         if symbol == "GOODX":
@@ -941,6 +1121,26 @@ def _test() -> int:
     mat = m70.query_material(con, "GOODX", "2026-06-01")
     con.close()
     check("70 --query surfaces the material rows", len(mat) == 4)
+
+    # ---- MUST-FIX #1 END-TO-END: 'Results of Postal Ballot' survives through the REAL 70 ----
+    pb_dump = fetch_universe(
+        ["PBALLOT"], since_hours=48, sleep_s=0,
+        fetch_fn=lambda s: (_fixture_postal_ballot(), "ok"), now=_TEST_NOW,
+        classify_fn=classify_fn, taxonomy=taxonomy)
+    pb_path = tmp / "pb.json"
+    pb_path.write_text(json.dumps(pb_dump), encoding="utf-8")
+    pb_db = tmp / "pb.sqlite"
+    m70.main(["--db", str(pb_db), str(pb_path)])
+    con = m70.connect(pb_db)
+    pb_rows = con.execute(
+        "SELECT event_type, severity, headline FROM events WHERE ticker='PBALLOT'").fetchall()
+    con.close()
+    pb_heads = {r["headline"]: (r["event_type"], r["severity"]) for r in pb_rows}
+    print(f"      70 ingested PBALLOT rows: {pb_heads}")
+    check("#1 e2e: 'Results of Postal Ballot' landed RESULTS/MATERIAL in the REAL 70 index",
+          pb_heads.get("Results of Postal Ballot") == ("RESULTS", "MATERIAL"))
+    check("#1 e2e: the noise/notice postal-ballot rows did NOT reach the index",
+          "Notice of Postal Ballot" not in pb_heads and "Postal Ballot" not in pb_heads)
 
     shutil.rmtree(tmp, ignore_errors=True)
 
