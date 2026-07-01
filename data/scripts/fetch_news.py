@@ -1084,13 +1084,12 @@ def _test() -> int:
         print(f"        {r['event_date']} | {r['event_type']:<10} | {r['severity']:<8} | "
               f"src={r['source']:<8} | {r['headline']}")
     check("70 ingested exactly the 4 material rows", len(rows) == 4)
-    # NB the DB `source` column reflects HOW 70 is INVOKED (its --source-less primary tag defaults
-    # to 'indmoney'); 70 does NOT read the dump's _meta.source. So a plain `70 <dump>` tags these
-    # 'indmoney' today. Our dump's OWN provenance is _meta.source='nseindia' (asserted above). Teaching
-    # 70/73 to tag the primary dump 'nseindia' is a Phase-2 wiring decision, OUT OF SCOPE here — we
-    # assert the accurate in-scope contract: 70 stamps its default primary source on these rows.
-    check("70 stamps its primary source tag on the rows (default 'indmoney' via a plain invocation)",
-          all(r["source"] == m70.SOURCE for r in rows))
+    # Phase-2 WIRED (make-it-real): 70 now resolves the PRIMARY dump's row-source from the dump's
+    # OWN _meta.source (USE_DUMP_META_SOURCE), so a plain `70 <dump>` on a fetch_news.py dump tags
+    # these rows 'nseindia' (their true origin) — NOT the legacy hardcoded 'indmoney'. Our dump's
+    # _meta.source is NEWS_SOURCE='nseindia' (asserted above), so the ingested rows carry 'nseindia'.
+    check("70 tags the primary dump's rows with the dump's _meta.source ('nseindia', Phase-2)",
+          all(r["source"] == NEWS_SOURCE for r in rows))
     check("all 4 GOODX rows MATERIAL/RED (none INFO)",
           all(r["severity"] in ("MATERIAL", "RED") for r in rows))
     check("all 4 GOODX rows dated to the filed date (2026-07-01)",

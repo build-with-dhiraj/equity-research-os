@@ -105,6 +105,35 @@ TAXONOMY_FILE = CONFIG_DIR / "event_taxonomy.json"
 
 SOURCE = "indmoney"
 
+# Sentinel: pass this as `source` to ingest_dump / in the ingest_dumps list to mean
+# "tag rows with the dump's OWN _meta.source, falling back to SOURCE when absent". This is
+# how the PRIMARY news dump gets its honest provenance: a plain `70 <dump>` used to hardcode
+# every row's source to the invocation default ("indmoney") and IGNORE the dump's real
+# _meta.source. A dump written by fetch_news.py carries _meta.source="nseindia"; with the
+# sentinel those rows are tagged "nseindia" (their true origin), while a legacy dump with no
+# _meta.source still falls back to "indmoney" (unchanged behavior). Ownership dumps keep their
+# explicit "indmoney:ownership" tag and are NOT resolved from _meta (a distinct semantic feed).
+USE_DUMP_META_SOURCE = "__dump_meta_source__"
+
+
+def resolve_source(dump: dict, requested: str) -> str:
+    """Resolve the row `source` tag for a dump.
+
+    * requested == USE_DUMP_META_SOURCE -> read dump["_meta"]["source"] (a non-empty string),
+      else fall back to the module default SOURCE. This is the primary/news-dump path: honor the
+      dump's real provenance (e.g. "nseindia" from fetch_news.py) instead of hardcoding "indmoney".
+    * any explicit string (e.g. "indmoney:ownership", or a caller-forced tag) -> used verbatim.
+
+    Degrade-safe: a missing/blank/non-string _meta.source falls back to SOURCE; never raises."""
+    if requested != USE_DUMP_META_SOURCE:
+        return requested
+    meta = dump.get("_meta") if isinstance(dump, dict) else None
+    src = (meta or {}).get("source") if isinstance(meta, dict) else None
+    if isinstance(src, str) and src.strip():
+        return src.strip()
+    return SOURCE
+
+
 # Shared, snapshot-backed sweep universe (FULL Action Dashboard ∪ held). The detector
 # PROCESSES whatever news the dump carries; the sweep universe defines which names SHOULD be
 # covered (and is what 71/72 sweep/verify). Used for --universe coverage reporting and to tag
@@ -416,15 +445,19 @@ def ingest_dump(con: sqlite3.Connection, dump: dict, taxonomy: dict,
     Classify + UPSERT every news item in the dump.
     Returns a summary dict with counts and the per-ticker rows for reporting.
 
-    `source` tags every row's `source` column (default SOURCE="indmoney" for the
-    news-segment dump). The SAME idempotent UPSERT serves additional dumps folded in
-    via the multi-dump path in main() (see --extra-dump / --ownership-dump): a future
-    SHAREHOLDING dump would be ingested here with source="indmoney:ownership". That
-    ownership-DELTA data is NOT available from the current INDmoney MCP (analyst+news
-    segments only) and is therefore DEFERRED to a future source (BSE/NSE shareholding
-    filings, screener.in); the taxonomy (v1.2.0) is already READY to classify such
+    `source` tags every row's `source` column. It may be:
+      * USE_DUMP_META_SOURCE (the sentinel) -> resolve from the dump's OWN _meta.source
+        (e.g. "nseindia" for a fetch_news.py dump), falling back to SOURCE="indmoney" when
+        the dump carries no _meta.source. This is the PRIMARY/news-dump path: it gives each
+        row its honest provenance instead of hardcoding "indmoney" regardless of origin.
+      * an explicit string -> used verbatim (e.g. "indmoney:ownership" for a shareholding
+        dump folded in via --ownership-dump; that ownership-DELTA feed is a distinct semantic
+        source and is NOT resolved from _meta).
+    The SAME idempotent UPSERT serves additional dumps folded in via the multi-dump path in
+    main() (see --extra-dump / --ownership-dump); the taxonomy (v1.2.0+) classifies ownership
     signals as FILING/MATERIAL. No fabrication: this path only ingests dumps that exist.
     """
+    source = resolve_source(dump, source)
     now_iso = datetime.now().isoformat(timespec="seconds")
     tickers = dump.get("tickers", {})
 
@@ -553,10 +586,15 @@ def ingest_dumps(con: sqlite3.Connection, taxonomy: dict,
         data = _load_dump_safe(path)
         if data is None:
             continue
-        s = ingest_dump(con, data, taxonomy, source=source)
+        # Resolve the row-source tag ONCE (so the log line shows the RESOLVED provenance, e.g.
+        # "nseindia" for a fetch_news.py primary dump, not the internal sentinel). ingest_dump
+        # re-resolves the same value idempotently.
+        resolved = resolve_source(data, source)
+        s = ingest_dump(con, data, taxonomy, source=resolved)
         ingested += 1
-        # Per-dump line so a partial multi-dump run is visible in the log.
-        tag = f" [{source}]" if source != SOURCE else ""
+        # Per-dump line so a partial multi-dump run is visible in the log. Tag when the resolved
+        # source differs from the default (an nseindia primary or an indmoney:ownership dump).
+        tag = f" [{resolved}]" if resolved != SOURCE else ""
         print(f"[70_detect] ingested{tag} {path}: "
               f"{s['new_rows']} new / {s['dup_rows']} dup "
               f"({s['total_items']} items, {s['material_rows']} material)")
@@ -1166,8 +1204,12 @@ def main(argv: list[str]) -> int:
     ownership = list(args.ownership_dump or [])
     has_secondary = bool(extra or ownership)
 
-    dumps: list[tuple[Path, str]] = [(Path(args.dump), SOURCE)]
-    dumps += [(Path(p), SOURCE) for p in extra]
+    # PRIMARY + extra news dumps resolve their row-source from the dump's OWN _meta.source
+    # (USE_DUMP_META_SOURCE), so a fetch_news.py dump (_meta.source="nseindia") is tagged
+    # "nseindia" while a legacy dump with no _meta.source still falls back to "indmoney".
+    # Ownership dumps keep the explicit "indmoney:ownership" tag (a distinct semantic feed).
+    dumps: list[tuple[Path, str]] = [(Path(args.dump), USE_DUMP_META_SOURCE)]
+    dumps += [(Path(p), USE_DUMP_META_SOURCE) for p in extra]
     dumps += [(Path(p), "indmoney:ownership") for p in ownership]
 
     print(f"[70_detect] taxonomy v{taxonomy['version']}  "
