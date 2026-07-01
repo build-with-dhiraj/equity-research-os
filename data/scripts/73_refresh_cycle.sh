@@ -28,9 +28,20 @@
 #   separate, explicit human action). The LOCKED 🎯 Action Dashboard is never written.
 # ---------------------------------------------------------------------------
 # EXIT CODES
-#   0  cycle ran; stop condition evaluated (last_status = done|incomplete|paused)
+#   0  cycle ran; stop condition evaluated
+#      (last_status = done | stale-input | incomplete | paused | budget-exhausted)
 #   3  token budget exhausted (pre-check tripped) — cycle aborted before any work
-#   (any non-zero from a stage is logged but the rollup keys final status on 72)
+#   (any non-zero from a stage is logged but the rollup keys final status on 72 + freshness)
+#
+#   last_status semantics (data/state/news_refresh.last_status):
+#     done         clean AND fresh — 72 stop condition satisfied, news input fresh.
+#     stale-input  72's freshness gate wrote data/state/DEGRADED (dump stale/missing/malformed).
+#                  NOT a verify bug — the loop had no fresh news to reason over (make-it-real
+#                  safety signal). Distinct from `incomplete`.
+#     incomplete   a real 72 stop-condition failure (pending L2 / schema / recall / board / …).
+#     paused       kill-switch active (loop-pause-all in STATE.md).
+#     budget-exhausted  token budget spent before any work (exit 3).
+#   HEARTBEAT (data/state/news_refresh.last_success): ISO ts written ONLY on a `done` cycle.
 # =============================================================================
 set -uo pipefail   # NOT -e: we want every stage to run and be logged, then roll up.
 
@@ -53,6 +64,12 @@ LOG="${STATE_DIR}/news_refresh.cron.log"
 STATUS_FILE="${STATE_DIR}/news_refresh.last_status"
 STATE_MD="${REPO_ROOT}/STATE.md"
 TRIPPED="${STATE_DIR}/token_budget.json.tripped"
+# DEGRADED flag: written by 72's freshness gate (stage 5) when the primary news dump is
+# stale/missing/malformed. The rollup reads it to set status=stale-input (distinct from a real
+# verify failure) and to withhold the last_success heartbeat. LAST_SUCCESS is the heartbeat a
+# later watchdog reads — written ONLY on a clean AND fresh cycle.
+DEGRADED_FLAG="${STATE_DIR}/DEGRADED"
+LAST_SUCCESS_FILE="${STATE_DIR}/news_refresh.last_success"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -107,6 +124,15 @@ if [ "${GUARD_PRE}" -ne 0 ]; then
   log "[done] last_status=budget-exhausted"
   exit 3
 fi
+
+# --- DEGRADED flag lifecycle: clear ANY stale flag at the START of a real cycle ---------------
+# We only reach here once past BOTH early-exits (kill-switch, token budget), i.e. we are
+# committed to running the full detect→…→verify pipeline. Clearing the flag now means THIS
+# cycle's freshness verdict is decided solely by 72's freshness gate at stage 5 (which re-writes
+# the flag iff the just-fetched dump is still stale) — a past-stale flag can never perpetually
+# wedge the loop into stale-input once the input recovers. (72 also clears on fresh; this is the
+# belt-and-braces reset that also covers the case where 72 crashes before its own gate runs.)
+rm -f "${DEGRADED_FLAG}" 2>/dev/null && log "[stage 1] cleared stale DEGRADED flag (fresh cycle; 72 will re-set it iff input still stale)" || true
 
 # ---------------------------------------------------------------------------
 # (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
@@ -405,13 +431,43 @@ VALUE_DIGEST=$?
 log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals; cycle continues degrade-safe)"
 
 # ---------------------------------------------------------------------------
-# (7) ROLLUP — final status keyed on 72's stop condition.
+# (7) ROLLUP — final status keyed on 72's stop condition AND input freshness.
+#
+#   72's freshness gate (stage 5) writes ${DEGRADED_FLAG} iff the primary news dump was
+#   stale/missing/malformed THIS cycle. We read that flag here to distinguish a STALE-INPUT run
+#   (the loop ran but had no fresh news to reason over — a make-it-real safety signal) from a
+#   genuine verify failure. Both are non-`done`, but they mean different things and a later
+#   watchdog / the user must be able to tell them apart:
+#
+#     done         VERIFY==0 AND no DEGRADED flag   — clean, fresh, stop condition satisfied.
+#     stale-input  DEGRADED flag present            — input not fresh; 72 failed CLOSED. NOT a
+#                                                     verify bug. (Takes precedence: a stale input
+#                                                     makes any "pass" untrustworthy, and VERIFY is
+#                                                     forced non-zero in this case anyway.)
+#     incomplete   VERIFY!=0 AND no DEGRADED flag   — a real stop-condition failure (pending L2,
+#                                                     schema, recall, board, etc.).
+#
+#   last_success (the heartbeat a later watchdog reads) is written ONLY on a fully-clean cycle:
+#   VERIFY==0 AND no DEGRADED flag. Nowhere else — a stale-input or incomplete cycle must NOT
+#   advance the heartbeat, so a wedged/blind loop is detectable by a staleness check on the file.
 # ---------------------------------------------------------------------------
-if [ "${VERIFY}" -eq 0 ]; then
+if [ -f "${DEGRADED_FLAG}" ]; then
+  set_status "stale-input"
+  log "[stage 7] DEGRADED flag present ($(head -n1 "${DEGRADED_FLAG}" 2>/dev/null)) — status=stale-input (input not fresh; NOT a verify failure)"
+elif [ "${VERIFY}" -eq 0 ]; then
   set_status "done"
 else
   set_status "incomplete"
 fi
+
+# Heartbeat: ONLY on a clean AND fresh cycle (VERIFY==0 AND no DEGRADED flag).
+if [ "${VERIFY}" -eq 0 ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+  date '+%Y-%m-%dT%H:%M:%S%z' > "${LAST_SUCCESS_FILE}"
+  log "[stage 7] heartbeat written → ${LAST_SUCCESS_FILE} ($(cat "${LAST_SUCCESS_FILE}"))"
+else
+  log "[stage 7] heartbeat NOT written (verify=${VERIFY}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no)) — last_success left unchanged"
+fi
+
 FINAL=$(cat "${STATUS_FILE}")
 log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST})"
 exit 0
