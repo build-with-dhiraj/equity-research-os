@@ -149,6 +149,36 @@ DEFAULT_OUT = STATE_DIR / "news_dump_auto.json"
 # shareholding fetcher which kept the legacy "indmoney:ownership" tag for contract reasons).
 NEWS_SOURCE = "nseindia"
 
+# Exit code for a TRUE TOTAL FETCH FAILURE (every requested ticker skipped for a NETWORK/fetch
+# reason: 403/404/timeout/urlerror/parse). DISTINCT from exit 0 (a normal run, incl. a legit quiet
+# day where the fetch SUCCEEDED but found 0 material). 73 stage 1d keys on this exact code to NOT
+# promote the blind dump; the time-based freshness gate (72) then correctly ages out the last-good.
+EXIT_TOTAL_FETCH_FAILURE = 4
+
+# The status notes fetch_announcements() returns as the second tuple element on a FETCH FAILURE
+# (rows is None). Any skip carrying one of these reasons is a NETWORK/fetch failure for that ticker
+# — NOT a "fetched fine but 0 material" quiet skip (which uses the 'no_material_in_window' reason).
+# Used to distinguish a TOTAL outage (all requested skipped for a fetch reason) from a quiet day.
+FETCH_FAILURE_REASON_PREFIXES = (
+    "http_",        # HTTP 4xx/5xx incl. 403/404 (fetch_announcements: f"http_{e.code}")
+    "urlerror:",    # URLError (DNS / connection refused / TLS)
+    "neterror:",    # TimeoutError / OSError at the socket layer
+    "empty_body",   # 200 but empty body (source served nothing usable)
+    "non_json",     # 200 but body isn't JSON (block/interstitial page)
+    "unexpected_shape",  # 200, JSON, but not the list/{"data":[...]} contract
+)
+
+
+def is_fetch_failure_reason(reason: str) -> bool:
+    """True if a skip `reason` denotes a NETWORK/fetch failure (rows came back None), as opposed to
+    a successful fetch that simply had 0 material in-window ('no_material_in_window ...').
+
+    This is the load-bearing discriminator for TOTAL-FETCH-FAILURE detection: a fetched-fine quiet
+    day must NEVER be misread as an outage (it stays exit 0 / fresh)."""
+    r = (reason or "").strip()
+    return any(r.startswith(p) for p in FETCH_FAILURE_REASON_PREFIXES)
+
+
 # Shared sweep universe (FULL dashboard ∪ held). Degrade-safe inside held_universe.
 sys.path.insert(0, str(SCRIPT_DIR))
 from held_universe import sweep_tickers, held_tickers  # noqa: E402
@@ -636,6 +666,7 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
     out_tickers: dict[str, dict] = {}
     skipped: list[dict] = []
     fetched = 0
+    fetch_failures = 0        # requested tickers whose FETCH returned None (network/parse failure)
     # Seed the aggregate counter from a fresh (empty-input) stats dict so its keys ALWAYS match
     # build_items_for_ticker's output shape (adding a new stat there can never silently drop it here).
     _, _empty_stats = build_items_for_ticker(
@@ -648,6 +679,7 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
         rows, note = fetch_fn(symbol)
         fetched += 1
         if rows is None:
+            fetch_failures += 1        # a NETWORK/fetch failure for this ticker (rows came back None)
             skipped.append({"ticker": ticker, "symbol": symbol, "reason": note})
             print(f"[news][skip] {ticker} (symbol={symbol}): fetch {note}", file=sys.stderr)
         else:
@@ -674,6 +706,13 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
             time.sleep(sleep_s)
 
     total_items = sum(len(v["news"]) for v in out_tickers.values())
+    # TOTAL FETCH FAILURE = at least one requested ticker AND every requested ticker's FETCH failed
+    # (rows None) for a network/parse reason. This is the "blind" outage (a total NSE block/outage):
+    # the dump would otherwise be written fresh-but-empty and slip the time-based freshness gate. A
+    # QUIET DAY (some/all fetches SUCCEEDED but found 0 material) is NOT a total fetch failure —
+    # fetch_failures < len(work) there — so it stays exit 0 / fresh. Guard len(work)>0 so an EMPTY
+    # universe (nothing requested) is not spuriously flagged as an outage.
+    total_fetch_failure = bool(work) and fetch_failures >= len(work)
     dump = {
         "_meta": {
             "artifact": "news_dump_auto",
@@ -692,6 +731,8 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
             "tickers_fetched": fetched,
             "tickers_with_news": len(out_tickers),
             "tickers_skipped": len(skipped),
+            "fetch_failures": fetch_failures,
+            "total_fetch_failure": total_fetch_failure,
             "total_items": total_items,
             "row_stats": agg,
             "skipped": skipped,
@@ -1048,6 +1089,78 @@ def _test() -> int:
     check("_meta.source is nseindia", dump["_meta"]["source"] == NEWS_SOURCE)
     check("_meta.fetched_at present", bool(dump["_meta"]["fetched_at"]))
     check("_meta.since_hours recorded", dump["_meta"]["since_hours"] == 48)
+    # MUST-FIX 2: the MIXED run above (GOODX fetched fine) is NOT a total fetch failure.
+    check("mixed run (some fetched) -> _meta.total_fetch_failure False",
+          dump["_meta"]["total_fetch_failure"] is False)
+    check("mixed run -> _meta.fetch_failures counts only the network-failed tickers (GONE+FLAKY=2)",
+          dump["_meta"]["fetch_failures"] == 2)
+
+    # =======================================================================
+    # MUST-FIX 2 — TOTAL FETCH FAILURE (blind NSE outage) vs a legit QUIET DAY.
+    #   * all tickers fail to fetch (403/404/timeout)  -> total_fetch_failure True, main() exit 4
+    #   * all tickers fetch OK but 0 material (quiet)   -> total_fetch_failure False, main() exit 0
+    # The distinction is the whole point: a quiet day must NEVER be misread as an outage.
+    # =======================================================================
+    print("\n" + "-" * 66)
+    print("  MUST-FIX 2 — total-fetch-failure (blind outage) vs quiet-day discrimination")
+    print("-" * 66)
+
+    # is_fetch_failure_reason unit-level: network reasons True, quiet-skip reason False.
+    check("is_fetch_failure_reason('http_403') True", is_fetch_failure_reason("http_403"))
+    check("is_fetch_failure_reason('http_404') True", is_fetch_failure_reason("http_404"))
+    check("is_fetch_failure_reason('neterror:Timeout') True",
+          is_fetch_failure_reason("neterror:Timeout"))
+    check("is_fetch_failure_reason('urlerror:...') True",
+          is_fetch_failure_reason("urlerror:[Errno 8] nodename"))
+    check("is_fetch_failure_reason('no_material_in_window ...') False (quiet skip, NOT a failure)",
+          is_fetch_failure_reason("no_material_in_window (rows=0, ...)") is False)
+
+    # (A) TOTAL OUTAGE: every requested ticker 403s -> total_fetch_failure True.
+    def all_fail_403(symbol):
+        return None, "http_403"
+    outage = fetch_universe(["A", "B", "C"], since_hours=48, sleep_s=0, fetch_fn=all_fail_403,
+                            now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    check("(A) all-403 outage -> _meta.total_fetch_failure True",
+          outage["_meta"]["total_fetch_failure"] is True)
+    check("(A) all-403 outage -> fetch_failures == tickers_requested (3)",
+          outage["_meta"]["fetch_failures"] == 3 and outage["_meta"]["tickers_requested"] == 3)
+    check("(A) all-403 outage -> still writes a FRESH fetched_at (fresh-but-blind)",
+          bool(outage["_meta"]["fetched_at"]))
+
+    # (B) QUIET DAY: every ticker fetches OK ([] rows) but 0 material -> NOT a total fetch failure.
+    def all_quiet(symbol):
+        return [], "ok"
+    quiet = fetch_universe(["A", "B", "C"], since_hours=48, sleep_s=0, fetch_fn=all_quiet,
+                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    check("(B) quiet day (all fetch OK, 0 material) -> _meta.total_fetch_failure False",
+          quiet["_meta"]["total_fetch_failure"] is False)
+    check("(B) quiet day -> fetch_failures == 0 (nothing failed to fetch)",
+          quiet["_meta"]["fetch_failures"] == 0)
+    check("(B) quiet day -> tickers_with_news 0 but that is NOT an outage",
+          quiet["_meta"]["tickers_with_news"] == 0)
+
+    # (C) EMPTY UNIVERSE: nothing requested -> not spuriously flagged as an outage.
+    empty = fetch_universe([], since_hours=48, sleep_s=0, fetch_fn=all_fail_403,
+                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    check("(C) empty universe -> total_fetch_failure False (guarded by len(work)>0)",
+          empty["_meta"]["total_fetch_failure"] is False)
+
+    # (D) main() EXIT CODES via a monkeypatched fetch_universe (no network). A total outage returns
+    #     EXIT_TOTAL_FETCH_FAILURE (4); a quiet day returns 0. This is the exact signal 73 stage 1d
+    #     keys on to NOT promote the blind tmp dump.
+    _saved_fu = globals()["fetch_universe"]
+    main_tmp = Path(tempfile.mkdtemp(prefix="news_main_exit_"))
+    try:
+        globals()["fetch_universe"] = lambda *a, **k: outage
+        rc_outage = main(["--tickers", "A", "B", "C", "--out", str(main_tmp / "o.json"), "--sleep", "0"])
+        globals()["fetch_universe"] = lambda *a, **k: quiet
+        rc_quiet = main(["--tickers", "A", "B", "C", "--out", str(main_tmp / "q.json"), "--sleep", "0"])
+    finally:
+        globals()["fetch_universe"] = _saved_fu
+        shutil.rmtree(main_tmp, ignore_errors=True)
+    check(f"(D) main() on a total outage -> exit {EXIT_TOTAL_FETCH_FAILURE} [got {rc_outage}]",
+          rc_outage == EXIT_TOTAL_FETCH_FAILURE)
+    check(f"(D) main() on a quiet day -> exit 0 [got {rc_quiet}]", rc_quiet == 0)
 
     # ---- windowing knob: since_hours=6 keeps only the <6h rows ----
     dump6 = fetch_universe(["GOODX"], since_hours=6, sleep_s=0, fetch_fn=fake_fetch,
@@ -1084,13 +1197,12 @@ def _test() -> int:
         print(f"        {r['event_date']} | {r['event_type']:<10} | {r['severity']:<8} | "
               f"src={r['source']:<8} | {r['headline']}")
     check("70 ingested exactly the 4 material rows", len(rows) == 4)
-    # NB the DB `source` column reflects HOW 70 is INVOKED (its --source-less primary tag defaults
-    # to 'indmoney'); 70 does NOT read the dump's _meta.source. So a plain `70 <dump>` tags these
-    # 'indmoney' today. Our dump's OWN provenance is _meta.source='nseindia' (asserted above). Teaching
-    # 70/73 to tag the primary dump 'nseindia' is a Phase-2 wiring decision, OUT OF SCOPE here — we
-    # assert the accurate in-scope contract: 70 stamps its default primary source on these rows.
-    check("70 stamps its primary source tag on the rows (default 'indmoney' via a plain invocation)",
-          all(r["source"] == m70.SOURCE for r in rows))
+    # Phase-2 WIRED (make-it-real): 70 now resolves the PRIMARY dump's row-source from the dump's
+    # OWN _meta.source (USE_DUMP_META_SOURCE), so a plain `70 <dump>` on a fetch_news.py dump tags
+    # these rows 'nseindia' (their true origin) — NOT the legacy hardcoded 'indmoney'. Our dump's
+    # _meta.source is NEWS_SOURCE='nseindia' (asserted above), so the ingested rows carry 'nseindia'.
+    check("70 tags the primary dump's rows with the dump's _meta.source ('nseindia', Phase-2)",
+          all(r["source"] == NEWS_SOURCE for r in rows))
     check("all 4 GOODX rows MATERIAL/RED (none INFO)",
           all(r["severity"] in ("MATERIAL", "RED") for r in rows))
     check("all 4 GOODX rows dated to the filed date (2026-07-01)",
@@ -1212,12 +1324,25 @@ def main(argv: list[str]) -> int:
     print("=" * 70)
     print(f"[news] wrote {out}")
     print(f"[news] tickers_with_news={m['tickers_with_news']}  total_items={m['total_items']}  "
-          f"skipped={m['tickers_skipped']}  (taxonomy v{m['taxonomy_version']})")
+          f"skipped={m['tickers_skipped']}  fetch_failures={m['fetch_failures']}  "
+          f"(taxonomy v{m['taxonomy_version']})")
     print(f"[news] row_stats={m['row_stats']}")
+    # TOTAL FETCH FAILURE -> DISTINCT non-zero exit (4). Every requested ticker failed to fetch for
+    # a network/parse reason (a total NSE outage/block): the dump is fresh-but-BLIND. 73 stage 1d
+    # keys on exit 4 to NOT promote this blind tmp dump (keep the last-good), so the time-based
+    # freshness gate correctly ages the last-good past its ceiling -> stale-input + alert, never a
+    # silent "nothing material". A QUIET DAY (fetch ok, 0 material) is NOT this case -> exit 0/fresh.
+    if m.get("total_fetch_failure"):
+        print(f"[news] TOTAL FETCH FAILURE: all {m['tickers_requested']} requested ticker(s) failed "
+              f"to fetch (network/parse) — returning exit {EXIT_TOTAL_FETCH_FAILURE} (BLIND dump; "
+              f"73 will NOT promote it).")
+        print("=" * 70)
+        return EXIT_TOTAL_FETCH_FAILURE
     print(f"[news] NEXT: 70_detect_material_events.py {out}")
     print("=" * 70)
-    # Success even if 0 news (degrade-safe: a quiet day / a source down is not an error). Only the
-    # dump write itself failing would be a problem, and that raises above.
+    # Success even if 0 news (degrade-safe: a quiet day / a source down is not an error, as long as
+    # SOME ticker fetched). Only the dump write failing, or a TOTAL fetch failure (handled above), is
+    # a non-zero exit.
     return 0
 
 

@@ -4,7 +4,7 @@
 #
 # Drives one full cycle: kill-switch → token guard → build-sweep-universe →
 # detect → orchestrate → publish → verify → token accounting. It is the single
-# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 17:00.
+# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 10:00.
 #
 # The sweep universe is re-derived from the LIVE Action Dashboard (~241 names) at the start
 # of every cycle (stage 1b), so a newly-onboarded dashboard row auto-joins the sweep with no
@@ -28,9 +28,20 @@
 #   separate, explicit human action). The LOCKED 🎯 Action Dashboard is never written.
 # ---------------------------------------------------------------------------
 # EXIT CODES
-#   0  cycle ran; stop condition evaluated (last_status = done|incomplete|paused)
+#   0  cycle ran; stop condition evaluated
+#      (last_status = done | stale-input | incomplete | paused | budget-exhausted)
 #   3  token budget exhausted (pre-check tripped) — cycle aborted before any work
-#   (any non-zero from a stage is logged but the rollup keys final status on 72)
+#   (any non-zero from a stage is logged but the rollup keys final status on 72 + freshness)
+#
+#   last_status semantics (data/state/news_refresh.last_status):
+#     done         clean AND fresh — 72 stop condition satisfied, news input fresh.
+#     stale-input  72's freshness gate wrote data/state/DEGRADED (dump stale/missing/malformed).
+#                  NOT a verify bug — the loop had no fresh news to reason over (make-it-real
+#                  safety signal). Distinct from `incomplete`.
+#     incomplete   a real 72 stop-condition failure (pending L2 / schema / recall / board / …).
+#     paused       kill-switch active (loop-pause-all in STATE.md).
+#     budget-exhausted  token budget spent before any work (exit 3).
+#   HEARTBEAT (data/state/news_refresh.last_success): ISO ts written ONLY on a `done` cycle.
 # =============================================================================
 set -uo pipefail   # NOT -e: we want every stage to run and be logged, then roll up.
 
@@ -53,6 +64,12 @@ LOG="${STATE_DIR}/news_refresh.cron.log"
 STATUS_FILE="${STATE_DIR}/news_refresh.last_status"
 STATE_MD="${REPO_ROOT}/STATE.md"
 TRIPPED="${STATE_DIR}/token_budget.json.tripped"
+# DEGRADED flag: written by 72's freshness gate (stage 5) when the primary news dump is
+# stale/missing/malformed. The rollup reads it to set status=stale-input (distinct from a real
+# verify failure) and to withhold the last_success heartbeat. LAST_SUCCESS is the heartbeat a
+# later watchdog reads — written ONLY on a clean AND fresh cycle.
+DEGRADED_FLAG="${STATE_DIR}/DEGRADED"
+LAST_SUCCESS_FILE="${STATE_DIR}/news_refresh.last_success"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -108,6 +125,15 @@ if [ "${GUARD_PRE}" -ne 0 ]; then
   exit 3
 fi
 
+# --- DEGRADED flag lifecycle: clear ANY stale flag at the START of a real cycle ---------------
+# We only reach here once past BOTH early-exits (kill-switch, token budget), i.e. we are
+# committed to running the full detect→…→verify pipeline. Clearing the flag now means THIS
+# cycle's freshness verdict is decided solely by 72's freshness gate at stage 5 (which re-writes
+# the flag iff the just-fetched dump is still stale) — a past-stale flag can never perpetually
+# wedge the loop into stale-input once the input recovers. (72 also clears on fresh; this is the
+# belt-and-braces reset that also covers the case where 72 crashes before its own gate runs.)
+rm -f "${DEGRADED_FLAG}" 2>/dev/null && log "[stage 1] cleared stale DEGRADED flag (fresh cycle; 72 will re-set it iff input still stale)" || true
+
 # ---------------------------------------------------------------------------
 # (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
 #      dashboard col B into data/manifests/dashboard_universe.json. This runs FIRST (before
@@ -155,22 +181,108 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# (2) DETECT — process the news dump into the event index (no live touch). When the optional
-#     shareholding step above produced a dump, fold it in via the SAME idempotent 70 path
-#     (--ownership-dump, degrade-safe: a missing dump is warned+skipped, the news dump still
-#     ingests). With no flag this is byte-identical to the original plain invocation.
+# (1d) FETCH NEWS (make-it-real Phase 2) — pull REAL dated+cited corporate announcements from the
+#      NSE corporate-announcements API into the PRIMARY news dump 70 ingests below. This is the
+#      headless "FETCH" half the loop was missing: without it an unattended cron re-read a STALE
+#      dump and reported "nothing material" whether or not anything happened. fetch_news.py is
+#      stdlib-only, degrade-safe per-ticker/source, and NEVER fabricates a date/number/citation.
+#
+#      Runs UNCONDITIONALLY every cycle (unlike quarterly 1c) — news is the daily signal the loop
+#      exists to watch. It sweeps the SAME universe (dashboard ∪ held) via sweep_tickers(), so it
+#      auto-covers newly-onboarded rows. READ-ONLY on the dashboard (a public exchange API).
+#
+#      DEGRADE-SAFE, fetch to a TEMP file then PROMOTE only on success (the whole discipline):
+#        * fetch_news.py exit codes: 0 = the run COMPLETED with at least one ticker fetched (incl. a
+#          legit QUIET DAY, where the fetch succeeded but found 0 material — that is success). It
+#          always writes a dump with a FRESH _meta.fetched_at. 4 = TOTAL FETCH FAILURE: EVERY
+#          requested ticker failed to fetch for a network/parse reason (a total NSE outage/block) —
+#          the dump it wrote is fresh-but-BLIND. Any other non-zero = the dump write itself raised.
+#        * So we DO NOT let it overwrite the live dump directly. It writes to ${NEWS_DUMP}.tmp; we
+#          PROMOTE (mv) to ${NEWS_DUMP} ONLY when it exits 0. On exit 4 (blind outage) OR any other
+#          non-zero we KEEP the last good ${NEWS_DUMP} untouched, log, and continue — 70 then
+#          re-ingests the last good dump (idempotent, 0 new rows). Because a blind-outage dump is
+#          NOT promoted, the last-good ages in place; the time-based freshness gate (72, stage 5 /
+#          the early freshness-only check) then correctly trips as the last-good ages past its 26h
+#          ceiling -> stale-input + alert, never a silent "nothing material". 72 ALSO fails CLOSED
+#          on a dump whose _meta records a total fetch failure (belt-and-braces), so even if such a
+#          dump were ever the live one, the gate catches it regardless of its timestamp.
+#
+#      ~243-ticker wall-clock: at --sleep 1.5 this is ~6-8 min of politeness-throttled GETs; well
+#      inside the daily cycle budget and deliberately gentle on the bot-hostile NSE source.
 # ---------------------------------------------------------------------------
-"${PY}" "${SCRIPTS}/70_detect_material_events.py" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
-DETECT=$?
-log "[stage 2] 70 detect exit=${DETECT}${OWNERSHIP_FLAG:+ (+ownership dump)}"
+NEWS_DUMP="${STATE_DIR}/news_dump_auto.json"
+NEWS_DUMP_TMP="${NEWS_DUMP}.tmp"
+NEWS_TOTAL_FETCH_FAILURE_EXIT=4   # fetch_news.EXIT_TOTAL_FETCH_FAILURE (a BLIND dump — do NOT promote)
+"${PY}" "${SCRIPTS}/fetch_news.py" --out "${NEWS_DUMP_TMP}" \
+    --since-hours "${NEWS_SINCE_HOURS:-48}" --sleep "${NEWS_SLEEP:-1.5}" >> "${LOG}" 2>&1
+NEWS_FETCH=$?
+if [ "${NEWS_FETCH}" -eq 0 ] && [ -s "${NEWS_DUMP_TMP}" ]; then
+  mv -f "${NEWS_DUMP_TMP}" "${NEWS_DUMP}"
+  log "[stage 1d] fetch_news OK — NSE corporate-announcements -> ${NEWS_DUMP} (fresh primary dump promoted)"
+elif [ "${NEWS_FETCH}" -eq "${NEWS_TOTAL_FETCH_FAILURE_EXIT}" ]; then
+  # TOTAL FETCH FAILURE (blind outage): the tmp dump is fresh-but-blind. Do NOT promote it — keep the
+  # last-good so the time-based freshness gate ages it out into stale-input, rather than serving a
+  # fresh-timestamped empty dump that would read "nothing material".
+  rm -f "${NEWS_DUMP_TMP}" 2>/dev/null
+  log "[stage 1d] fetch_news exit=${NEWS_FETCH} TOTAL FETCH FAILURE (all requested tickers failed to fetch — blind NSE outage/block) — NOT promoting the blind tmp dump; KEEPING last good ${NEWS_DUMP}; freshness gate will age it into stale-input"
+else
+  rm -f "${NEWS_DUMP_TMP}" 2>/dev/null
+  log "[stage 1d] fetch_news exit=${NEWS_FETCH} (dump-write error/other) — KEEPING last good ${NEWS_DUMP}; cycle continues degrade-safe"
+fi
 
 # ---------------------------------------------------------------------------
-# (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run).
-#     71 NEVER gets --apply-sheet from here.
+# (2) DETECT — process the news dump into the event index (no live touch). We pass the freshly
+#     fetched ${NEWS_DUMP} (stage 1d) as 70's PRIMARY POSITIONAL dump — 70 then tags its rows
+#     with the dump's own _meta.source ('nseindia', via the USE_DUMP_META_SOURCE resolve) instead
+#     of the legacy DEFAULT_DUMP (news_dump_mvp.json). Degrade-safe: if stage 1d kept a last-good
+#     dump it re-ingests idempotently (0 new rows).
+#     EXIT-CODE NOTE: 70's contract is that a PLAIN run (no --ownership-dump) with a MISSING primary
+#     dump AND 0 rows ingested returns 2 (a hard "missing primary dump" error), NOT 0 — so a
+#     first-ever run with no last-good dump logs DETECT=2. That non-zero is LOGGED only; the rollup
+#     keys final status on 72 + the freshness gate, not on DETECT, so a missing dump surfaces as
+#     stale-input (via the freshness gate), which is the correct signal. When the optional
+#     shareholding step produced an --ownership-dump, a missing primary instead DEGRADES to 0 (the
+#     run ingests whatever dumps are present). Either way the cycle continues.
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/70_detect_material_events.py" "${NEWS_DUMP}" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
+DETECT=$?
+log "[stage 2] 70 detect exit=${DETECT} (primary=${NEWS_DUMP})${OWNERSHIP_FLAG:+ (+ownership dump)}"
+
+# ---------------------------------------------------------------------------
+# (2b) EARLY FRESHNESS GATE (must-fix 3) — evaluate news-input freshness BEFORE the write stages.
+#      WHY: stages 3 (71 --apply), 3c (82 re-rank of the LOCKED dashboard) and 6b (autocommit)
+#      all run BEFORE the full verify (stage 5). 71 has ZERO freshness awareness, so a stale/blind
+#      input could apply an L1 + fire the guarded re-rank (WRITING the sheet) before the gate ever
+#      ran. This lightweight check runs check_dump_freshness on the primary dump (no swept table /
+#      schema / recall / IV / brain) and writes the DEGRADED flag iff the input is stale/blind
+#      (clears it iff fresh). The write stages below are then gated on [ ! -f DEGRADED ].
+#
+#      ORDER MATTERS: the stage-1 clear already ran (fresh cycle resets any past flag); THIS check
+#      re-writes the flag only if THIS cycle's input is stale. Stage 5's full 72 runs afterward for
+#      status and is idempotent with this (it re-derives the same freshness verdict).
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/72_verify_refresh.py" --freshness-only >> "${LOG}" 2>&1
+FRESH_ONLY=$?
+if [ "${FRESH_ONLY}" -eq 0 ]; then
+  log "[stage 2b] early freshness gate: FRESH (input trustworthy) — write stages may run if armed"
+else
+  log "[stage 2b] early freshness gate: STALE/BLIND (DEGRADED written) — SKIPPING apply / re-rank / autocommit this cycle"
+fi
+
+# ---------------------------------------------------------------------------
+# (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run) AND by the
+#     early freshness gate: on a STALE/BLIND input (DEGRADED present) we drop --apply so 71 makes
+#     NO dossier write this cycle (it still runs dry-run to route/queue for the record). This is
+#     the must-fix-3 write-path gate — no L1 edit on untrustworthy input. 71 NEVER gets
+#     --apply-sheet from here.
 # ---------------------------------------------------------------------------
 APPLY_FLAG=""
 if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ]; then
-  APPLY_FLAG="--apply"
+  if [ ! -f "${DEGRADED_FLAG}" ]; then
+    APPLY_FLAG="--apply"
+  else
+    log "[stage 3] REFRESH_APPLY set BUT DEGRADED flag present (stale/blind input) — running 71 in DRY-RUN (no --apply); no L1 write on untrustworthy input"
+  fi
 fi
 # Capture the refresh_log line count BEFORE orchestrate so we can detect rows written by
 # THIS run only (the log is append-only). This is the robust "≥1 L1 applied" signal below.
@@ -275,6 +387,13 @@ fi
 #                                      (no point re-ranking on a no-op cycle; same signal 3b/6b use).
 #        SKIP_PUBLISH != 1           — brain healthy post-reindex (a degraded brain must NEVER
 #                                      trigger a publish/re-rank).
+#        ! -f DEGRADED               — news input FRESH (must-fix 3). A stale/blind input must NEVER
+#                                      drive a re-rank of the LOCKED dashboard. (82 ALSO refuses on
+#                                      a present DEGRADED flag as belt-and-braces; we gate here too
+#                                      so the guard is never even invoked on stale input.) With
+#                                      APPLY gated too (stage 3), APPLIED_L1_THIS_RUN is already 0 on
+#                                      a stale cycle, but this explicit gate makes the invariant
+#                                      obvious and independent of that coupling.
 #
 #      DEGRADE-SAFE: 82 returns non-zero on ABORT (e.g. a carried-cell mismatch vs the dossier
 #      oracle). The cycle LOGS the exit code and CONTINUES — it never crashes, never aborts the
@@ -282,13 +401,13 @@ fi
 #      3-tab backup + dry-run-diff + pre/post carried-cell oracle + programmatic auto-revert).
 #      The rollup (stages 5/6) still runs regardless of 82's exit.
 # ---------------------------------------------------------------------------
-if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
-  log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy — invoking 82_rerank_guard --tag headwindow"
+if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+  log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy + input fresh — invoking 82_rerank_guard --tag headwindow"
   RERANK_AUTO="${RERANK_AUTO}" "${PY}" "${SCRIPTS}/82_rerank_guard.py" --tag headwindow >> "${LOG}" 2>&1
   RERANK=$?
   log "[stage 3c] 82 rerank-guard exit=${RERANK} (0=published/dry-run-ok, non-zero=aborted-or-reverted; cycle continues degrade-safe)"
 else
-  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no))"
 fi
 
 # ---------------------------------------------------------------------------
@@ -322,17 +441,21 @@ log "[stage 6] 74 token-guard post exit=${GUARD_POST}"
 # (6b) AUTO-COMMIT — ZERO-TOUCH GitHub sync of the L1 head-window edits.
 #      Fires ONLY when this run actually applied >=1 L1 head edit (same signal
 #      stage 3b used) AND the post-reindex brain stayed healthy (SKIP_PUBLISH=0)
-#      — we never push a degraded brain to a PR. 76 stages ONLY dossiers, runs
-#      the graded-field safety assert, branches/commits/pushes, opens a PR, and
+#      AND the news input was FRESH ([ ! -f DEGRADED ], must-fix 3) — we never
+#      commit/push dossier edits produced from a stale/blind input. (On a stale
+#      cycle APPLIED_L1_THIS_RUN is already 0 because stage 3's --apply was gated,
+#      so 76 would not fire anyway; the explicit DEGRADED gate makes the
+#      write-path invariant self-evident.) 76 stages ONLY dossiers, runs the
+#      graded-field safety assert, branches/commits/pushes, opens a PR, and
 #      enables GitHub-native auto-merge (merges when brain-gate CI is green).
 #      Fire-and-forget: never blocks the loop; its exit code is logged, not gated.
 # ---------------------------------------------------------------------------
-if [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ]; then
+if [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ]; then
   bash "${SCRIPTS}/76_autocommit_refresh.sh" >> "${LOG}" 2>&1
   AUTOCOMMIT=$?
   log "[stage 6b] 76 autocommit exit=${AUTOCOMMIT} (0=noop/ok, 1=safety-abort, 2=auth, 3=git/PR)"
 else
-  log "[stage 6b] autocommit skipped (applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH})"
+  log "[stage 6b] autocommit skipped (applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no))"
 fi
 
 # ---------------------------------------------------------------------------
@@ -362,13 +485,43 @@ VALUE_DIGEST=$?
 log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals; cycle continues degrade-safe)"
 
 # ---------------------------------------------------------------------------
-# (7) ROLLUP — final status keyed on 72's stop condition.
+# (7) ROLLUP — final status keyed on 72's stop condition AND input freshness.
+#
+#   72's freshness gate (stage 5) writes ${DEGRADED_FLAG} iff the primary news dump was
+#   stale/missing/malformed THIS cycle. We read that flag here to distinguish a STALE-INPUT run
+#   (the loop ran but had no fresh news to reason over — a make-it-real safety signal) from a
+#   genuine verify failure. Both are non-`done`, but they mean different things and a later
+#   watchdog / the user must be able to tell them apart:
+#
+#     done         VERIFY==0 AND no DEGRADED flag   — clean, fresh, stop condition satisfied.
+#     stale-input  DEGRADED flag present            — input not fresh; 72 failed CLOSED. NOT a
+#                                                     verify bug. (Takes precedence: a stale input
+#                                                     makes any "pass" untrustworthy, and VERIFY is
+#                                                     forced non-zero in this case anyway.)
+#     incomplete   VERIFY!=0 AND no DEGRADED flag   — a real stop-condition failure (pending L2,
+#                                                     schema, recall, board, etc.).
+#
+#   last_success (the heartbeat a later watchdog reads) is written ONLY on a fully-clean cycle:
+#   VERIFY==0 AND no DEGRADED flag. Nowhere else — a stale-input or incomplete cycle must NOT
+#   advance the heartbeat, so a wedged/blind loop is detectable by a staleness check on the file.
 # ---------------------------------------------------------------------------
-if [ "${VERIFY}" -eq 0 ]; then
+if [ -f "${DEGRADED_FLAG}" ]; then
+  set_status "stale-input"
+  log "[stage 7] DEGRADED flag present ($(head -n1 "${DEGRADED_FLAG}" 2>/dev/null)) — status=stale-input (input not fresh; NOT a verify failure)"
+elif [ "${VERIFY}" -eq 0 ]; then
   set_status "done"
 else
   set_status "incomplete"
 fi
+
+# Heartbeat: ONLY on a clean AND fresh cycle (VERIFY==0 AND no DEGRADED flag).
+if [ "${VERIFY}" -eq 0 ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+  date '+%Y-%m-%dT%H:%M:%S%z' > "${LAST_SUCCESS_FILE}"
+  log "[stage 7] heartbeat written → ${LAST_SUCCESS_FILE} ($(cat "${LAST_SUCCESS_FILE}"))"
+else
+  log "[stage 7] heartbeat NOT written (verify=${VERIFY}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no)) — last_success left unchanged"
+fi
+
 FINAL=$(cat "${STATUS_FILE}")
 log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST})"
 exit 0
