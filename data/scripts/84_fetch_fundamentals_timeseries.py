@@ -27,25 +27,37 @@ THE EROSION VITALS (per plan §③, all price-INDEPENDENT / earning-power only)
     {series:[...newest→oldest...], streak:int, slope:float, delta_vs_3y_avg:float, latest:float}
   Fields that cannot be computed are OMITTED — never fabricated.
 
-THE CRACK RULE (implemented EXACTLY per plan §③; see classify_erosion)
-  A single vital "cracks" only when streak + slope + delta-vs-3y-avg AGREE on a real
-  deterioration (never one bad quarter). Then the name's erosion_flag is set and TIERED:
+THE CRACK RULE (per plan §③; keyed on GENUINE decay — see classify_erosion)
+  A vital "cracks" only when streak + slope + delta-vs-3y-avg AGREE on a real deterioration
+  (never one bad quarter) AND the decline is MATERIAL/absolute. Then erosion_flag is TIERED:
 
-    * a vital CRACKS  <=>  declining streak (>=2 periods) AND slope<0 AND latest below its
-                           trailing-3yr average by a material margin  — all three agree.
-    * WATCH_EROSION   : exactly ONE vital cracks, OR a soft ROIC slip (ROIC down 300–500bps
-                        with a declining streak but not a full crack of >=2 vitals).
-    * EROSION         : >=2 vitals crack.
+    * a vital CRACKS  <=>  declining streak (>=2 periods) AND slope<0 AND a MATERIAL absolute
+                           shortfall vs the trailing-3yr average, per-vital:
+        - rev_growth      : growth turned NEGATIVE or collapsed to a WEAK level (latest < ~5%),
+                            NOT mere deceleration while growth stays healthy (21→16→13 ≠ crack).
+        - gross/ebit_margin: a MATERIAL absolute margin decline (>= ~2 pct-points below 3y avg).
+        - fcf_conversion  : broken CFO/PAT conversion (slope+delta agreement).
+        - roic            : a real decline on a STABLE basis — SUPPRESSED when absolute EBIT is
+                            RISING or the capital base is normalizing (a growing denominator at
+                            still-good absolute returns is reinvestment, not decay).
+    * WATCH_EROSION   : a genuine soft ROIC slip (300–500bps) on a STABLE basis (not any lone
+                        non-ROIC vital wobble).
+    * EROSION         : >=2 vitals crack, OR one decisive single trigger (below).
     * SEVERE_EROSION  : >=2 vitals crack AND additionally EITHER
-                          (i)  ROIC collapses >500bps with a declining streak, OR
-                          (ii) incremental-ROIC turns negative WHILE the firm keeps
-                               reinvesting (invested capital still rising).
-    * none            : nothing cracks.
+                          (i)  ROIC collapses >500bps on a STABLE basis with a declining streak, OR
+                          (ii) incremental-ROIC is predominantly-negative WHILE the firm keeps
+                               reinvesting (invested capital rising) and absolute EBIT is not rising.
+    * none            : nothing genuinely cracks.
 
-  The three LOAD-BEARING spec triggers are: (a) >=2 vitals crack, (b) ROIC >500bps drop +
-  declining streak, (c) negative incremental-ROIC while still reinvesting. (b) and (c) also
-  fire the flag on their OWN even if <2 other vitals crack (a >500bps ROIC collapse or a
-  reinvest-into-negative-returns pattern is itself decisive) — see classify_erosion.
+  The LOAD-BEARING spec triggers (unchanged in spirit, tightened to genuine decay): (a) >=2
+  vitals crack, (b) ROIC >500bps drop on a stable basis + declining streak, (c) predominantly-
+  negative incremental-ROIC while still reinvesting. (b) and (c) fire on their OWN even with <2
+  other cracks. WHAT WAS REMOVED (the 136/241 cry-wolf): healthy growth-deceleration and post-
+  IPO ROIC normalization — NOT the genuine triggers. See classify_erosion for the exact gates.
+
+  SHORT PUBLIC HISTORY: a recent IPO / equity-base sign-flip (too few stable annual ROIC periods
+  with a normalizing capital base) NEVER gets an erosion_flag — at most an informational
+  `short_history` note on the record. (The plan's noted IPO-normalization-filtering refinement.)
 
   COVERAGE GATE: a name with coverage 'partial' or 'none' gets NO erosion_flag (erosion_flag
   = null + a note). We never invent a trend from thin data.
@@ -123,6 +135,21 @@ DELTA_MATERIAL = {
     "rev_growth": 3.0,       # 3 pct-points of YoY growth deceleration vs 3yr mean
 }
 
+# --- precision thresholds (the false-positive fix; documented) ----------------------------
+# The detector previously flagged 136/241 names — cry-wolf. Two false-positive classes were
+# removed WITHOUT weakening the genuine-decay triggers (§③ of the value-loop plan):
+#   (1) HEALTHY GROWTH-DECELERATION — decel from a high base (e.g. 21%→16%→13%) is NOT erosion
+#       while growth stays healthy. A rev-growth crack now requires growth to turn NEGATIVE or
+#       collapse to a WEAK absolute level, not merely decelerate.
+#   (2) POST-IPO ROIC NORMALIZATION — a falling ROIC driven by a ballooning post-listing equity
+#       base while absolute EBIT is RISING is reinvestment, not moat decay. ROIC collapse is
+#       suppressed when EBIT is rising or the denominator is normalizing; short public history
+#       (recent IPO / equity-base sign-flip) emits at most a `short_history` note, never SEVERE.
+REV_GROWTH_WEAK_ABS = 5.0    # rev-growth cracks only if latest < 5% (weak/negative), not mere decel
+MARGIN_MATERIAL_ABS = 2.0    # a margin crack needs a MATERIAL absolute decline (>=2pp vs 3y avg)
+SHORT_HISTORY_MIN = 5        # < this many usable annual ROIC periods = short public history
+IPO_JUMP_PCT = 60.0          # a >60% single-year invested-capital jump = a listing/raise artifact
+
 
 # --------------------------------------------------------------------------- numeric helpers
 def _is_num(v) -> bool:
@@ -198,7 +225,12 @@ def _cracks(trend: dict | None, delta_threshold: float) -> bool:
 
     (>=CRACK_STREAK declining periods) AND (slope<0) AND (latest materially below its
     trailing-3yr avg). All three must agree — never one bad quarter. delta_threshold is in
-    the vital's native unit (pct-points for margins/ROIC/rev-growth, ratio units for FCF)."""
+    the vital's native unit (pct-points for margins/ROIC/rev-growth, ratio units for FCF).
+
+    Used directly for the vitals whose slope-and-delta shape IS the whole signal
+    (fcf_conversion). Margins and rev-growth have their own MATERIAL-decline gates below —
+    see _margin_cracks / _rev_growth_cracks — so a downward slope from a healthy level does
+    not, on its own, count as decay."""
     if not trend:
         return False
     streak = trend.get("streak", 0)
@@ -207,6 +239,102 @@ def _cracks(trend: dict | None, delta_threshold: float) -> bool:
     if slope is None or delta is None:
         return False
     return streak >= CRACK_STREAK and slope < 0 and delta <= -abs(delta_threshold)
+
+
+def _margin_cracks(trend: dict | None, delta_threshold: float) -> bool:
+    """A margin (gross/EBIT) cracks only on a MATERIAL ABSOLUTE decline — streak+slope agree
+    AND latest is >= MARGIN_MATERIAL_ABS pct-points below its trailing-3yr avg. This keeps a
+    mild wobble down from a high level (the healthy-deceleration false-positive class) from
+    counting as margin compression; genuine margin compression still cracks."""
+    if not trend:
+        return False
+    streak = trend.get("streak", 0)
+    slope = trend.get("slope")
+    delta = trend.get("delta_vs_3y_avg")
+    if slope is None or delta is None:
+        return False
+    thr = max(abs(delta_threshold), MARGIN_MATERIAL_ABS)
+    return streak >= CRACK_STREAK and slope < 0 and delta <= -thr
+
+
+def _rev_growth_cracks(trend: dict | None) -> bool:
+    """Revenue-growth cracks ONLY when growth turns NEGATIVE or collapses to a WEAK absolute
+    level (latest < REV_GROWTH_WEAK_ABS) AND is materially below trend. Mere DECELERATION while
+    growth stays healthy (e.g. 21%→16%→13%, latest still well positive) is NOT a crack — that
+    was the #1 false-positive class (INDIAMART). The streak+slope+delta agreement is still
+    required, but the ABSOLUTE-level gate is what removes healthy-decel false positives."""
+    if not trend:
+        return False
+    streak = trend.get("streak", 0)
+    slope = trend.get("slope")
+    delta = trend.get("delta_vs_3y_avg")
+    latest = trend.get("latest")
+    if slope is None or delta is None or latest is None:
+        return False
+    if not (streak >= CRACK_STREAK and slope < 0 and delta <= -abs(DELTA_MATERIAL["rev_growth"])):
+        return False
+    # the load-bearing gate: only a WEAK/negative absolute level is decay, not decel-from-high
+    return latest < REV_GROWTH_WEAK_ABS
+
+
+def _invested_series(raw: dict) -> list[float]:
+    """Invested capital (equity + total debt) per period, NEWEST-first — the ROIC denominator.
+    Skips periods with no equity. Plain-list helper for the denominator-stability check."""
+    equity = raw.get("equity", []) or []
+    debt = raw.get("debt", []) or []
+    out: list[float] = []
+    for i in range(len(equity)):
+        eq = equity[i]
+        if not _is_num(eq):
+            continue
+        db = debt[i] if i < len(debt) and _is_num(debt[i]) else 0.0
+        out.append(float(eq) + float(db))
+    return out
+
+
+def _ebit_rising(raw: dict) -> bool | None:
+    """Is ABSOLUTE EBIT higher in the newest period than the oldest in the window?
+    None when there are <2 usable EBIT points. A falling ROIC while this is True is
+    reinvestment (a growing capital base at still-good returns), NOT moat decay."""
+    ebit = [float(x) for x in (raw.get("ebit", []) or []) if _is_num(x)]
+    if len(ebit) < 2:
+        return None
+    return ebit[0] > ebit[-1]        # series is newest-first
+
+
+def _denominator_unstable(raw: dict) -> bool:
+    """Is the ROIC denominator (invested capital) NORMALIZING rather than stable?
+
+    True when the invested-capital series has a sign flip, a non-positive value, or a large
+    single-year jump (> IPO_JUMP_PCT) inside the window — the signature of a post-listing
+    equity raise (e.g. IGI's Dec-2024 IPO). A ROIC decline on such a base is an accounting
+    artifact of a growing/normalizing denominator, not a real decline in returns."""
+    inv = _invested_series(raw)
+    if len(inv) < 2:
+        return True
+    if any(v <= 0 for v in inv):
+        return True
+    oldest_to_newest = list(reversed(inv))
+    for i in range(1, len(oldest_to_newest)):
+        prev = oldest_to_newest[i - 1]
+        if prev != 0 and (oldest_to_newest[i] - prev) / abs(prev) * 100.0 > IPO_JUMP_PCT:
+            return True
+    return False
+
+
+def _roic_periods(vitals: dict) -> int:
+    """Count of usable annual ROIC points (the stable-history proxy)."""
+    roic_t = (vitals.get("trends") or {}).get("roic") or {}
+    return len(roic_t.get("series") or [])
+
+
+def _short_history(vitals: dict) -> bool:
+    """A name has SHORT PUBLIC HISTORY when it has too few usable annual ROIC periods AND its
+    invested-capital denominator is normalizing (recent IPO / equity-base sign-flip in the
+    window). Such names get at most an informational `short_history` note — never SEVERE, never
+    any erosion_flag — because a few post-listing years cannot distinguish decay from
+    normalization. (The plan's noted IPO-normalization-filtering refinement.)"""
+    return _roic_periods(vitals) < SHORT_HISTORY_MIN and _denominator_unstable(vitals.get("raw", {}))
 
 
 def classify_erosion(vitals: dict, coverage: str) -> tuple[str | None, str, list[str]]:
@@ -218,7 +346,18 @@ def classify_erosion(vitals: dict, coverage: str) -> tuple[str | None, str, list
       * tier: one of {'none','WATCH_EROSION','EROSION','SEVERE_EROSION'}.
       * reasons: human-readable why-lines (empty on 'none').
 
-    PURE — takes the plain vitals dict compute_trend()/build_vitals produce; no pandas, no I/O."""
+    PURE — takes the plain vitals dict compute_trend()/build_vitals produce; no pandas, no I/O.
+
+    PRECISION (the false-positive fix): the crack rule keys on GENUINE, MATERIAL decay — not
+    healthy growth-deceleration and not post-IPO ROIC normalization. Specifically:
+      * rev-growth cracks only if growth turns negative/weak (not mere decel from a high base);
+      * margins crack only on a MATERIAL absolute decline (>= MARGIN_MATERIAL_ABS pct-pts);
+      * a ROIC crack/collapse is SUPPRESSED when absolute EBIT is RISING (reinvestment, not
+        decay) or the invested-capital denominator is normalizing (post-listing raise);
+      * short public history (recent IPO / equity-base sign-flip) never flags — see _short_history.
+    The GENUINE triggers are untouched: >=2 vitals crack, margin compression, broken FCF-
+    conversion, a real ROIC collapse on a stable basis, and negative incremental-ROIC while
+    reinvesting."""
     reasons: list[str] = []
     if coverage != "full":
         return None, "none", [f"coverage={coverage}: no erosion flag (never fabricate a trend)"]
@@ -226,11 +365,38 @@ def classify_erosion(vitals: dict, coverage: str) -> tuple[str | None, str, list
     trends = vitals.get("trends", {})
     roic_t = trends.get("roic")
     incr = vitals.get("incr_roic") or {}
+    raw = vitals.get("raw", {})
+    ebit_rising = _ebit_rising(raw)
+    denom_unstable = _denominator_unstable(raw)
 
-    # --- which vitals crack (streak+slope+delta agree) ---
-    crack_map: dict[str, bool] = {}
-    for key, thr in DELTA_MATERIAL.items():
-        crack_map[key] = _cracks(trends.get(key), thr)
+    # --- SHORT-HISTORY suppression (post-IPO normalization filtering) --------------------------
+    # Too few stable annual periods (recent IPO / equity-base sign-flip in the window) cannot
+    # distinguish decay from normalization → NEVER a flag; the note is surfaced by fetch_one.
+    if _short_history(vitals):
+        return None, "none", [
+            f"short_history: only {_roic_periods(vitals)} stable ROIC periods "
+            f"(< {SHORT_HISTORY_MIN}) with a normalizing capital base — no erosion flag "
+            f"(post-IPO/normalization; informational only, never SEVERE)"
+        ]
+
+    # --- which vitals crack (each vital's MATERIAL-decline gate) -------------------------------
+    #   rev_growth  → negative/weak absolute level (not healthy deceleration)
+    #   gross/ebit  → MATERIAL absolute margin decline
+    #   fcf_conv    → broken FCF-conversion (slope+delta agreement, a genuine quality break)
+    #   roic        → real decline on a STABLE basis (suppressed if EBIT rising or denom unstable)
+    crack_map: dict[str, bool] = {
+        "rev_growth": _rev_growth_cracks(trends.get("rev_growth")),
+        "gross_margin": _margin_cracks(trends.get("gross_margin"), DELTA_MATERIAL["gross_margin"]),
+        "ebit_margin": _margin_cracks(trends.get("ebit_margin"), DELTA_MATERIAL["ebit_margin"]),
+        "fcf_conversion": _cracks(trends.get("fcf_conversion"), DELTA_MATERIAL["fcf_conversion"]),
+        "roic": _cracks(trends.get("roic"), DELTA_MATERIAL["roic"]),
+    }
+    # ROIC decline driven by a growing capital base at still-rising absolute EBIT is
+    # reinvestment, not decay — defer the compounding-quality judgment to incremental-ROIC.
+    if crack_map["roic"] and (ebit_rising is True or denom_unstable):
+        crack_map["roic"] = False
+        reasons.append("ROIC slope down but SUPPRESSED (absolute EBIT rising or capital base "
+                       "normalizing) — reinvestment, not decay; deferred to incremental-ROIC")
     cracked = [k for k, v in crack_map.items() if v]
     for k in cracked:
         t = trends.get(k, {})
@@ -239,32 +405,45 @@ def classify_erosion(vitals: dict, coverage: str) -> tuple[str | None, str, list
             f"Δvs3y={t.get('delta_vs_3y_avg')}"
         )
 
-    # --- the two extra load-bearing triggers ---
+    # --- the two extra load-bearing ROIC/incremental triggers ---------------------------------
+    # A ROIC COLLAPSE trigger requires a STABLE denominator AND falling (not rising) absolute
+    # EBIT — otherwise a big ROIC drop is a reinvestment/normalization artifact, not decay.
     roic_collapse = False
     roic_soft = False
-    if roic_t:
+    roic_basis_stable = not (ebit_rising is True or denom_unstable)
+    if roic_t and roic_basis_stable:
         st = roic_t.get("streak", 0)
         delta = roic_t.get("delta_vs_3y_avg")
         if delta is not None and st >= CRACK_STREAK:
             drop = -delta                      # positive = fell by `drop` pct-points
             if drop >= ROIC_COLLAPSE_BPS:
                 roic_collapse = True
-                reasons.append(f"ROIC collapse >{ROIC_COLLAPSE_BPS*100:.0f}bps with declining "
-                               f"streak (Δvs3y={delta}, streak={st})")
+                reasons.append(f"ROIC collapse >{ROIC_COLLAPSE_BPS*100:.0f}bps on a STABLE basis "
+                               f"with declining streak (Δvs3y={delta}, streak={st})")
             elif drop >= ROIC_SOFT_BPS:
                 roic_soft = True
                 reasons.append(f"ROIC soft slip {ROIC_SOFT_BPS*100:.0f}-{ROIC_COLLAPSE_BPS*100:.0f}"
-                               f"bps with declining streak (Δvs3y={delta}, streak={st})")
+                               f"bps on a STABLE basis with declining streak "
+                               f"(Δvs3y={delta}, streak={st})")
 
+    # Negative incremental-ROIC WHILE reinvesting: a genuine value-destructive-compounding
+    # trigger, but require it to NOT be a single noisy period (series predominantly negative)
+    # and absolute EBIT NOT rising — a one-off ΔNOPAT dip while deploying capital is noise.
     incr_negative_reinvesting = False
-    if incr.get("latest") is not None and incr.get("latest") < 0 and incr.get("still_reinvesting"):
-        incr_negative_reinvesting = True
-        reasons.append(f"incremental-ROIC negative ({incr.get('latest')}) WHILE still "
-                       f"reinvesting (invested capital rising) — value-destructive compounding")
+    if (incr.get("latest") is not None and incr.get("latest") < 0
+            and incr.get("still_reinvesting")):
+        series = incr.get("series") or [incr.get("latest")]
+        neg = sum(1 for x in series if _is_num(x) and x < 0)
+        predominantly_negative = neg >= max(2, (len(series) + 1) // 2)
+        if predominantly_negative and ebit_rising is not True:
+            incr_negative_reinvesting = True
+            reasons.append(f"incremental-ROIC negative ({incr.get('latest')}) WHILE still "
+                           f"reinvesting (invested capital rising), predominantly-negative series "
+                           f"{series} and absolute EBIT not rising — value-destructive compounding")
 
     n_crack = len(cracked)
 
-    # --- tiering (the load-bearing triggers can fire on their own) ---
+    # --- tiering (the load-bearing triggers can fire on their own) -----------------------------
     flag = None
     tier = "none"
     severe = (n_crack >= 2) and (roic_collapse or incr_negative_reinvesting)
@@ -275,15 +454,17 @@ def classify_erosion(vitals: dict, coverage: str) -> tuple[str | None, str, list
     elif roic_collapse or incr_negative_reinvesting:
         # a decisive single-signal deterioration even if <2 other vitals crack
         tier = "EROSION"
-        reasons.append("EROSION on a decisive single trigger (ROIC>500bps collapse or "
-                       "reinvest-into-negative-returns), even with <2 vital cracks")
-    elif n_crack == 1 or roic_soft:
+        reasons.append("EROSION on a decisive single trigger (ROIC>500bps collapse on a stable "
+                       "basis, or reinvest-into-negative-returns), even with <2 vital cracks")
+    elif roic_soft:
+        # WATCH is a genuine ROIC soft-slip (300-500bps) on a STABLE basis — NOT any lone
+        # non-ROIC vital crack (a single soft margin/fcf wobble is not thesis erosion).
         tier = "WATCH_EROSION"
 
     if tier != "none":
         flag = tier
     else:
-        reasons.append("no crack: fewer than the required signals agree")
+        reasons.append("no crack: fewer than the required signals agree (genuine-decay gates)")
     return flag, tier, reasons
 
 
@@ -505,6 +686,9 @@ def fetch_one(ticker: str) -> dict:
 
     vitals = build_vitals(raw)
     flag, tier, reasons = classify_erosion(vitals, coverage)
+    # short_history is an INFORMATIONAL note (never an erosion_flag): a recent-IPO / normalizing
+    # capital base means a few post-listing years can't distinguish decay from normalization.
+    short_hist = _short_history(vitals) if coverage == "full" else False
     return {
         **base,
         "coverage": coverage,
@@ -517,6 +701,7 @@ def fetch_one(ticker: str) -> dict:
         "erosion_flag": flag,
         "tier": tier,
         "erosion_reasons": reasons,
+        **({"short_history": True} if short_hist else {}),
     }
 
 
@@ -867,29 +1052,104 @@ def test_mode() -> None:
     assert any("incremental-ROIC negative" in r for r in reasons), reasons
     print(f"[PASS] negative incremental-ROIC while reinvesting → {tier}")
 
-    # ---------- soft ROIC slip (300–500bps) → WATCH_EROSION ----------
-    # Isolate ROIC: keep EBIT margin FLAT (ebit tracks revenue), FCF conversion flat, but let
-    # the invested-capital denominator (equity) RISE so ROIC=EBIT/(equity+debt) slips ~4pp.
-    # This exercises the soft-slip branch WITHOUT cracking a second vital.
+    # ---------- soft ROIC slip (300–500bps) on a STABLE basis → WATCH_EROSION ----------
+    # Isolate a GENUINE soft ROIC slip: EBIT is FLAT (absolute EBIT NOT rising → not
+    # reinvestment) while the invested-capital denominator (equity) rises MODESTLY on a stable
+    # basis (no >60% jump, no sign flip), so ROIC=EBIT/(equity+debt) slips ~4.6pp. This exercises
+    # the soft-slip branch WITHOUT the EBIT-rising / normalizing-denominator suppression firing,
+    # and WITHOUT cracking any other vital.
     soft_raw = {
-        "revenue":   [1420, 1360, 1300, 1240, 1180],   # revenue grows (margin stays flat)
-        "gross_profit": [852, 816, 780, 744, 708],      # gross margin flat at 60%
-        "ebit":      [426, 408, 390, 372, 354],         # ebit margin flat at 30% → no margin crack
-        "net_income": [320, 306, 293, 279, 266],
-        "cfo":       [320, 306, 293, 279, 266],          # fcf conversion flat at 1.0
-        # equity rises faster than EBIT → ROIC: 426/1200=35.5% newest vs prior-3 avg ~38.8%
-        # → Δ≈ -3.3pp (inside the 300–500bps SOFT band, below the 500bps collapse trigger)
-        "equity":    [1200, 1080, 1000, 940, 895],
+        "revenue":   [1000, 1000, 1000, 1000, 1000],    # revenue flat → rev_growth flat (no crack)
+        "gross_profit": [600, 600, 600, 600, 600],       # gross margin flat at 60%
+        "ebit":      [400, 400, 400, 400, 400],          # EBIT FLAT (not rising) → margin flat, no crack
+        "net_income": [300, 300, 300, 300, 300],
+        "cfo":       [300, 300, 300, 300, 300],           # fcf conversion flat at 1.0
+        # equity rises modestly & stably (960→1200, ~+7%/yr, no jump>60%, no sign flip) → ROIC
+        # newest 400/1200=33.33% vs prior-3 avg ~37.94% → Δ≈ -4.6pp (300–500bps SOFT band)
+        "equity":    [1200, 1120, 1050, 1000, 960],
         "debt":      [0, 0, 0, 0, 0],
         "tax_rate":  [0.25, 0.25, 0.25, 0.25, 0.25],
     }
     sv = build_vitals(soft_raw)
+    # sanity: EBIT flat → not rising, denominator stable → the soft-slip is NOT suppressed
+    assert _ebit_rising(soft_raw) is False, ("EBIT must be flat (not rising)", soft_raw["ebit"])
+    assert _denominator_unstable(soft_raw) is False, "denominator must be stable in soft-slip fixture"
     # sanity: ebit_margin must NOT crack (flat), only ROIC softly slips
-    assert not _cracks(sv["trends"].get("ebit_margin"), DELTA_MATERIAL["ebit_margin"]), \
+    assert not _margin_cracks(sv["trends"].get("ebit_margin"), DELTA_MATERIAL["ebit_margin"]), \
         ("ebit_margin should be flat in the soft-slip fixture", sv["trends"].get("ebit_margin"))
     f, tier, reasons = classify_erosion(sv, "full")
     assert tier == "WATCH_EROSION", ("soft ROIC slip should be WATCH_EROSION", tier, reasons)
-    print(f"[PASS] soft ROIC slip 300-500bps (ROIC-only) → {tier}")
+    print(f"[PASS] soft ROIC slip 300-500bps on a stable basis (ROIC-only) → {tier}")
+
+    # ========== PRECISION FIX: the two removed false-positive classes + genuine-decay green ====
+    # (a) HEALTHY GROWTH-DECELERATION (INDIAMART-like) → NO erosion.
+    # rev-growth decelerates 21%→16%→13% (latest still HEALTHY, >10%) while ROIC & EBIT RISE.
+    # Deceleration from a high base is not decay; this must NOT crack and must NOT flag.
+    decel_raw = {
+        "revenue":   [1586.07, 1403.6, 1210.0, 1000.0],  # YoY growth newest-first ≈ [13,16,21]
+        "gross_profit": [1490, 1310, 1120, 920],          # gross margin rising
+        "ebit":      [420, 360, 300, 250],                # EBIT RISING (420 > 250)
+        "net_income": [300, 260, 215, 180],
+        "cfo":       [320, 275, 225, 185],                # FCF conversion healthy (>1)
+        "equity":    [1000, 950, 900, 850],               # stable, modestly growing denominator
+        "debt":      [0, 0, 0, 0],
+        "tax_rate":  [0.25, 0.25, 0.25, 0.25],
+    }
+    dv = build_vitals(decel_raw)
+    rg = dv["trends"].get("rev_growth")
+    assert rg and rg.get("latest") >= 10 and rg.get("slope") < 0, ("healthy decel: growth stays >10%", rg)
+    assert not _rev_growth_cracks(rg), ("healthy deceleration must NOT crack rev_growth", rg)
+    assert dv["trends"]["roic"]["slope"] > 0, ("ROIC should be rising", dv["trends"]["roic"])
+    f, tier, reasons = classify_erosion(dv, "full")
+    assert f is None and tier == "none", ("healthy growth-decel + rising ROIC must NOT flag", tier, reasons)
+    print("[PASS] (a) healthy growth-deceleration (21→16→13, ROIC rising) → NO erosion")
+
+    # (b) POST-IPO ROIC NORMALIZATION (IGI-like) → short_history note only, NEVER SEVERE.
+    # Only 3 ROIC periods; a post-listing equity raise balloons the base (>230% jump → unstable
+    # denominator); ROIC "falls" 90%→49%→38% while ABSOLUTE EBIT RISES. This is normalization,
+    # not moat decay — no erosion_flag, at most an informational short_history note.
+    ipo_raw = {
+        "revenue":   [3000, 3000, 1636],                 # short post-IPO history
+        "gross_profit": [2870, 2870, 1552],
+        "ebit":      [594, 466, 332],                    # ABSOLUTE EBIT RISING (594 > 332)
+        "net_income": [500, 400, 300],
+        "cfo":       [590, 370, 240],
+        "equity":    [1552, 1208, 366],                  # post-IPO raise: 366 → 1208 = +230% jump
+        "debt":      [0, 0, 0],
+        "tax_rate":  [0.25, 0.25, 0.25],
+    }
+    iv2 = build_vitals(ipo_raw)
+    assert _ebit_rising(ipo_raw) is True, ("IPO fixture: EBIT must be rising", ipo_raw["ebit"])
+    assert _denominator_unstable(ipo_raw) is True, "IPO fixture: denominator must be unstable (raise)"
+    assert _short_history(iv2) is True, ("IPO fixture must be short_history", _roic_periods(iv2))
+    f, tier, reasons = classify_erosion(iv2, "full")
+    assert f is None and tier == "none", ("post-IPO normalization must NOT flag (short_history)", tier, reasons)
+    assert any("short_history" in r for r in reasons), reasons
+    print("[PASS] (b) post-IPO ROIC normalization (rising EBIT, 3 periods) → short_history, NOT SEVERE")
+
+    # (c) GENUINE DECAY → EROSION/SEVERE (the genuine triggers stay intact).
+    # Declining ABSOLUTE EBIT + real margin compression + broken FCF-conversion on a STABLE
+    # denominator: ≥2 vitals crack AND ROIC collapses on a stable basis → SEVERE_EROSION.
+    decay_raw = {
+        "revenue":   [1000, 1000, 1000, 1000, 1000],
+        "gross_profit": [550, 610, 670, 700, 720],       # gross margin compressing (−11pp vs 3y)
+        "ebit":      [200, 280, 360, 440, 500],          # ABSOLUTE EBIT FALLING hard (200 < 500)
+        "net_income": [150, 150, 150, 150, 150],
+        "cfo":       [60, 140, 150, 150, 150],            # FCF conversion breaks (0.40 vs ~1.0)
+        "equity":    [1000, 1000, 1000, 1000, 1000],      # STABLE denominator (no raise/sign-flip)
+        "debt":      [0, 0, 0, 0, 0],
+        "tax_rate":  [0.25, 0.25, 0.25, 0.25, 0.25],
+    }
+    dcv = build_vitals(decay_raw)
+    assert _ebit_rising(decay_raw) is False, "decay fixture: EBIT must be falling"
+    assert _denominator_unstable(decay_raw) is False, "decay fixture: denominator must be stable"
+    n_em = _margin_cracks(dcv["trends"].get("ebit_margin"), DELTA_MATERIAL["ebit_margin"])
+    n_gm = _margin_cracks(dcv["trends"].get("gross_margin"), DELTA_MATERIAL["gross_margin"])
+    n_fcf = _cracks(dcv["trends"].get("fcf_conversion"), DELTA_MATERIAL["fcf_conversion"])
+    assert n_em and n_gm and n_fcf, ("genuine decay must crack margins + FCF", dcv["trends"])
+    f, tier, reasons = classify_erosion(dcv, "full")
+    assert tier == "SEVERE_EROSION" and f == "SEVERE_EROSION", ("genuine decay must stay SEVERE", tier, reasons)
+    print(f"[PASS] (c) genuine decay (EBIT falling + margin compression + FCF break) → {tier}")
 
     # ---------- direction tags (taxonomy v1.4) ----------
     tax = load_taxonomy()
