@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/Dhiraj</string>
+		<key>PATH</key>
+		<string>/Users/Dhiraj/dev/invest/.venv/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PUBLISH_SHEET</key>
+		<string>1</string>
+		<key>REFRESH_APPLY</key>
+		<string>0</string>
+		<key>REFRESH_SHAREHOLDING</key>
+		<string>1</string>
+		<key>REFRESH_TOKEN_CEILING</key>
+		<string>200000</string>
+		<key>RERANK_AUTO</key>
+		<string>0</string>
+	</dict>
+	<key>Label</key>
+	<string>com.invest.news-refresh</string>
+	<key>ProcessType</key>
+	<string>Standard</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>/Users/Dhiraj/dev/invest/data/scripts/73_refresh_cycle.sh</string>
+	</array>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>StandardErrorPath</key>
+	<string>/Users/Dhiraj/dev/invest/data/state/news_refresh.cron.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/Dhiraj/dev/invest/data/state/news_refresh.cron.log</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>10</integer>
+		<key>Minute</key>
+		<integer>0</integer>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>/Users/Dhiraj/dev/invest</string>
+</dict>
+</plist>
