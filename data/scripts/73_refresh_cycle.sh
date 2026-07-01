@@ -155,14 +155,57 @@ else
 fi
 
 # ---------------------------------------------------------------------------
-# (2) DETECT — process the news dump into the event index (no live touch). When the optional
-#     shareholding step above produced a dump, fold it in via the SAME idempotent 70 path
-#     (--ownership-dump, degrade-safe: a missing dump is warned+skipped, the news dump still
-#     ingests). With no flag this is byte-identical to the original plain invocation.
+# (1d) FETCH NEWS (make-it-real Phase 2) — pull REAL dated+cited corporate announcements from the
+#      NSE corporate-announcements API into the PRIMARY news dump 70 ingests below. This is the
+#      headless "FETCH" half the loop was missing: without it an unattended cron re-read a STALE
+#      dump and reported "nothing material" whether or not anything happened. fetch_news.py is
+#      stdlib-only, degrade-safe per-ticker/source, and NEVER fabricates a date/number/citation.
+#
+#      Runs UNCONDITIONALLY every cycle (unlike quarterly 1c) — news is the daily signal the loop
+#      exists to watch. It sweeps the SAME universe (dashboard ∪ held) via sweep_tickers(), so it
+#      auto-covers newly-onboarded rows. READ-ONLY on the dashboard (a public exchange API).
+#
+#      DEGRADE-SAFE, fetch to a TEMP file then PROMOTE only on success (the whole discipline):
+#        * fetch_news.py returns 0 whenever it COMPLETES (a quiet day with 0 news is success); it
+#          only fails non-zero if the dump WRITE itself raises. It always writes a dump with a FRESH
+#          _meta.fetched_at — even on a total NSE outage, where the dump is fresh-but-EMPTY.
+#        * So we DO NOT let it overwrite the live dump directly. It writes to ${NEWS_DUMP}.tmp; we
+#          PROMOTE (mv) to ${NEWS_DUMP} ONLY when it exits 0. On a non-zero exit we KEEP the last
+#          good ${NEWS_DUMP} untouched, log, and continue — 70 then re-ingests the last good dump
+#          (idempotent, 0 new rows). A fresh-but-empty dump from an outage is NOT promoted-away as
+#          fresh here (the promoted dump only replaces the live one on a clean fetch), and the
+#          freshness gate (72, Phase 3) additionally fails CLOSED on a stale/missing/all-skipped
+#          dump so a persistently-blind loop reports stale-input+alerts, never a silent no-op.
+#
+#      ~243-ticker wall-clock: at --sleep 1.5 this is ~6-8 min of politeness-throttled GETs; well
+#      inside the daily cycle budget and deliberately gentle on the bot-hostile NSE source.
 # ---------------------------------------------------------------------------
-"${PY}" "${SCRIPTS}/70_detect_material_events.py" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
+NEWS_DUMP="${STATE_DIR}/news_dump_auto.json"
+NEWS_DUMP_TMP="${NEWS_DUMP}.tmp"
+"${PY}" "${SCRIPTS}/fetch_news.py" --out "${NEWS_DUMP_TMP}" \
+    --since-hours "${NEWS_SINCE_HOURS:-48}" --sleep "${NEWS_SLEEP:-1.5}" >> "${LOG}" 2>&1
+NEWS_FETCH=$?
+if [ "${NEWS_FETCH}" -eq 0 ] && [ -s "${NEWS_DUMP_TMP}" ]; then
+  mv -f "${NEWS_DUMP_TMP}" "${NEWS_DUMP}"
+  log "[stage 1d] fetch_news OK — NSE corporate-announcements -> ${NEWS_DUMP} (fresh primary dump promoted)"
+else
+  rm -f "${NEWS_DUMP_TMP}" 2>/dev/null
+  log "[stage 1d] fetch_news exit=${NEWS_FETCH} (NSE outage/parse-fail/empty-write) — KEEPING last good ${NEWS_DUMP}; cycle continues degrade-safe"
+fi
+
+# ---------------------------------------------------------------------------
+# (2) DETECT — process the news dump into the event index (no live touch). We pass the freshly
+#     fetched ${NEWS_DUMP} (stage 1d) as 70's PRIMARY POSITIONAL dump — 70 then tags its rows
+#     with the dump's own _meta.source ('nseindia', via the USE_DUMP_META_SOURCE resolve) instead
+#     of the legacy DEFAULT_DUMP (news_dump_mvp.json). Degrade-safe: if stage 1d kept a last-good
+#     dump it re-ingests idempotently (0 new rows); if the dump is MISSING (first-ever run, no
+#     last-good) 70 warns+skips it and still returns 0 (a missing primary dump = 0 rows = success).
+#     When the optional shareholding step produced a dump, it is folded in via the SAME idempotent
+#     70 path (--ownership-dump, kept tagged indmoney:ownership).
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/70_detect_material_events.py" "${NEWS_DUMP}" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
 DETECT=$?
-log "[stage 2] 70 detect exit=${DETECT}${OWNERSHIP_FLAG:+ (+ownership dump)}"
+log "[stage 2] 70 detect exit=${DETECT} (primary=${NEWS_DUMP})${OWNERSHIP_FLAG:+ (+ownership dump)}"
 
 # ---------------------------------------------------------------------------
 # (3) ORCHESTRATE — route events. apply gated by REFRESH_APPLY (default OFF = dry-run).
