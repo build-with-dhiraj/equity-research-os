@@ -4,7 +4,7 @@
 #
 # Drives one full cycle: kill-switch → token guard → build-sweep-universe →
 # detect → orchestrate → publish → verify → token accounting. It is the single
-# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 17:00.
+# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 10:00.
 #
 # The sweep universe is re-derived from the LIVE Action Dashboard (~241 names) at the start
 # of every cycle (stage 1b), so a newly-onboarded dashboard row auto-joins the sweep with no
@@ -235,10 +235,14 @@ fi
 #     fetched ${NEWS_DUMP} (stage 1d) as 70's PRIMARY POSITIONAL dump — 70 then tags its rows
 #     with the dump's own _meta.source ('nseindia', via the USE_DUMP_META_SOURCE resolve) instead
 #     of the legacy DEFAULT_DUMP (news_dump_mvp.json). Degrade-safe: if stage 1d kept a last-good
-#     dump it re-ingests idempotently (0 new rows); if the dump is MISSING (first-ever run, no
-#     last-good) 70 warns+skips it and still returns 0 (a missing primary dump = 0 rows = success).
-#     When the optional shareholding step produced a dump, it is folded in via the SAME idempotent
-#     70 path (--ownership-dump, kept tagged indmoney:ownership).
+#     dump it re-ingests idempotently (0 new rows).
+#     EXIT-CODE NOTE: 70's contract is that a PLAIN run (no --ownership-dump) with a MISSING primary
+#     dump AND 0 rows ingested returns 2 (a hard "missing primary dump" error), NOT 0 — so a
+#     first-ever run with no last-good dump logs DETECT=2. That non-zero is LOGGED only; the rollup
+#     keys final status on 72 + the freshness gate, not on DETECT, so a missing dump surfaces as
+#     stale-input (via the freshness gate), which is the correct signal. When the optional
+#     shareholding step produced an --ownership-dump, a missing primary instead DEGRADES to 0 (the
+#     run ingests whatever dumps are present). Either way the cycle continues.
 # ---------------------------------------------------------------------------
 "${PY}" "${SCRIPTS}/70_detect_material_events.py" "${NEWS_DUMP}" ${OWNERSHIP_FLAG} >> "${LOG}" 2>&1
 DETECT=$?

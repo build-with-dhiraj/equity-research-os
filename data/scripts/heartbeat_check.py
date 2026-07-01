@@ -47,6 +47,11 @@ NEWS_DUMP = STATE / "news_dump_auto.json"
 HEARTBEAT_LOG = STATE / "heartbeat.log"
 
 DEFAULT_MAX_AGE_HOURS = 30
+# Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
+# FUTURE-dated last_success / dump fetched_at (clock skew / bad server date / corrupt file) yields
+# a NEGATIVE age that would slip the "> max_age" staleness check and silently pass. We tolerate a
+# small benign skew, then ALERT: a future-dated signal is implausible and must fail closed.
+SKEW_TOLERANCE_HOURS = 2.0
 
 
 # ---------------------------------------------------------------------------
@@ -72,11 +77,14 @@ def mac_notify(title: str, body: str) -> None:
 
 
 def _parse_iso(raw: str) -> datetime | None:
-    """Parse an ISO timestamp; return a tz-aware datetime (UTC-assumed if naive).
+    """Parse a tz-AWARE ISO timestamp; return an aware datetime. None on failure OR if NAIVE.
 
-    Handles the tz-aware ``isoformat(timespec="seconds")`` strings that 73 and
-    fetch_news write (which include an explicit offset), as well as any naive or
-    'Z'-suffixed variants. Returns None on failure (caller treats as alert).
+    UNIFIED with 72_verify_refresh._parse_iso (correctness-3): 73 and fetch_news ALWAYS write
+    ``now.astimezone().isoformat(timespec="seconds")`` — a tz-aware offset. A NAIVE (offset-less)
+    timestamp is anomalous, and the two parsers previously disagreed (72 attached the LOCAL/IST
+    offset, this one assumed UTC — a 5.5h skew). We now treat a naive value as UNPARSEABLE in BOTH:
+    return None so the caller fails CLOSED (alert). 'Z' is still accepted (it IS an explicit UTC
+    offset). Fail-closed + consistent.
     """
     raw = raw.strip()
     if not raw:
@@ -88,7 +96,7 @@ def _parse_iso(raw: str) -> datetime | None:
     except (ValueError, TypeError):
         return None
     if dt.tzinfo is None:
-        dt = dt.replace(tzinfo=timezone.utc)
+        return None            # naive => unparseable (fail-closed + consistent with 72)
     return dt
 
 
@@ -140,7 +148,14 @@ def collect_reasons(
                 reasons.append("loop missed/wedged (last success unparseable)")
             else:
                 age = _age_hours(dt, now)
-                if age > max_age_hours:
+                if age < -SKEW_TOLERANCE_HOURS:
+                    # failclosed-4: a future-dated last_success (clock skew / corrupt file) would
+                    # otherwise slip the staleness check. Alert.
+                    reasons.append(
+                        f"loop missed/wedged (last success is in the FUTURE {_fmt_age(age)} — "
+                        f"implausible clock skew)"
+                    )
+                elif age > max_age_hours:
                     reasons.append(
                         f"loop missed/wedged (last success {_fmt_age(age)} ago)"
                     )
@@ -205,7 +220,13 @@ def collect_reasons(
                         )
                     else:
                         age = _age_hours(dt, now)
-                        if age > max_age_hours:
+                        if age < -SKEW_TOLERANCE_HOURS:
+                            # failclosed-4: future-dated fetched_at (clock skew / corrupt dump).
+                            reasons.append(
+                                f"input dump stale (fetched_at is in the FUTURE {_fmt_age(age)} — "
+                                f"implausible clock skew)"
+                            )
+                        elif age > max_age_hours:
                             reasons.append(
                                 f"input dump stale (fetched {_fmt_age(age)} ago)"
                             )
@@ -467,6 +488,65 @@ def _run_tests() -> int:
         )
         check("tz-aware offset last_success parses -> exit 0", rc == 0)
         check("tz-aware offset last_success -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 7 (failclosed-4): a FUTURE-dated last_success -> alert / exit 1.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW + timedelta(hours=100)), encoding="utf-8")  # +100h future
+        write_fresh_dump(nd, FIXED_NOW)                                          # dump fresh
+        notifier = FakeNotifier()
+        rc = run_check(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("(failclosed-4) future-dated last_success -> exit 1", rc == 1)
+        check(
+            "(failclosed-4) future-dated last_success -> 'FUTURE' reason",
+            bool(notifier.calls) and "FUTURE" in notifier.calls[0][1],
+        )
+
+    # --- Test 7b (failclosed-4): a FUTURE-dated dump fetched_at -> alert / exit 1.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")                          # last_success fresh
+        write_fresh_dump(nd, FIXED_NOW + timedelta(hours=100))                   # dump +100h future
+        notifier = FakeNotifier()
+        rc = run_check(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("(failclosed-4) future-dated dump fetched_at -> exit 1", rc == 1)
+        check(
+            "(failclosed-4) future-dated dump -> 'FUTURE' reason",
+            bool(notifier.calls) and "FUTURE" in notifier.calls[0][1],
+        )
+
+    # --- Test 8 (correctness-3): a NAIVE (offset-less) last_success is UNPARSEABLE -> alert.
+    #     Unified with 72: naive timestamps fail closed in BOTH (no 5.5h IST-vs-UTC disagreement).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text("2026-07-01T12:00:00", encoding="utf-8")                   # NAIVE, no offset
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = run_check(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("(correctness-3) naive last_success -> exit 1 (unparseable, fail-closed)", rc == 1)
+        check(
+            "(correctness-3) naive last_success -> 'unparseable' reason",
+            bool(notifier.calls) and "unparseable" in notifier.calls[0][1],
+        )
+        # Both parsers must agree: 72._parse_iso on the SAME naive value also returns None.
+        import importlib.util as _ilu
+        _spec = _ilu.spec_from_file_location("_m72_tzcheck", SCRIPT_DIR / "72_verify_refresh.py")
+        _m72 = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m72)
+        check("(correctness-3) 72._parse_iso AND heartbeat._parse_iso both reject a naive value",
+              _m72._parse_iso("2026-07-01T12:00:00") is None
+              and _parse_iso("2026-07-01T12:00:00") is None)
 
     print()
     if failed == 0:

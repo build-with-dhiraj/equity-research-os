@@ -229,16 +229,20 @@ def gate_recall(artifact: Path = RECALL_ARTIFACT) -> tuple[str, str]:
 #   crash — a blind loop must report stale-input, never silently pass or explode.
 # ---------------------------------------------------------------------------
 def _parse_iso(ts: str) -> datetime | None:
-    """Parse an ISO timestamp (tz-aware or naive) to an aware datetime; None on failure.
+    """Parse a tz-AWARE ISO timestamp to an aware datetime; None on failure OR if NAIVE.
 
-    fetch_news writes now.astimezone().isoformat(timespec='seconds') — tz-aware. A naive value
-    (defensive) is assumed LOCAL time so the age computation never raises on aware/naive mixing."""
+    UNIFIED with heartbeat_check._parse_iso (correctness-3): 73 and fetch_news ALWAYS write
+    now.astimezone().isoformat(timespec='seconds') — a tz-aware offset. A NAIVE (offset-less)
+    timestamp is therefore anomalous, and the two parsers previously disagreed on how to interpret
+    it — 72 attached the LOCAL offset (IST +05:30) while heartbeat assumed UTC — a 5.5h skew that
+    could flip a freshness verdict. We now treat a naive timestamp as UNPARSEABLE in BOTH: return
+    None so the caller fails CLOSED (stale/alert). This is the fail-closed AND consistent choice."""
     try:
         d = datetime.fromisoformat(str(ts).strip())
     except (TypeError, ValueError):
         return None
     if d.tzinfo is None:
-        d = d.astimezone()          # attach the local offset
+        return None                 # naive => unparseable (fail-closed + consistent with heartbeat)
     return d
 
 
@@ -1275,6 +1279,20 @@ def test_mode() -> int:
     fr_quiet, why_quiet = check_dump_freshness(quiet_p, now=fnow)
     check(f"(vi-c) genuine QUIET DAY (fetched>0, 0 material) -> fresh=True  [{why_quiet}]",
           fr_quiet is True)
+
+    # (vi-d) correctness-3: a NAIVE (offset-less) fetched_at is UNPARSEABLE -> STALE (fail-closed).
+    # Unified with heartbeat: 73/fetch_news always write tz-aware offsets, so a naive value is
+    # anomalous and both parsers reject it (no 5.5h IST-vs-UTC disagreement).
+    check("(vi-d) _parse_iso rejects a NAIVE timestamp (returns None)",
+          _parse_iso("2026-07-01T12:00:00") is None)
+    check("(vi-d) _parse_iso ACCEPTS a tz-aware timestamp",
+          _parse_iso("2026-07-01T12:00:00+05:30") is not None)
+    naive_p = fdir / "naive.json"
+    naive_p.write_text(json.dumps({"_meta": {"artifact": "news_dump_auto",
+                       "fetched_at": "2026-07-01T12:00:00"}, "tickers": {}}), encoding="utf-8")
+    fr, why = check_dump_freshness(naive_p, now=fnow)
+    check(f"(vi-d) naive fetched_at -> fresh=False (unparseable, fail-closed)  [{why}]",
+          fr is False and "unparseable" in why)
 
     # (vii) END-TO-END via evaluate(): a STALE dump forces stop_done False AND writes the DEGRADED
     #       flag, even though the swept table is fully stamped + queue empty + all valid states.
