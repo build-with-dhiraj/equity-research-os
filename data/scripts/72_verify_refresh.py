@@ -70,6 +70,12 @@ RECALL_FLOOR = 0.95         # independent constant; mirrors the skill's hard flo
 # one cron-period of slack (a late/slow run is still "fresh") while still failing CLOSED on a
 # genuinely stale input (a skipped day, a wedged fetcher). Independent of last_event_checked.
 FRESH_MAX_HOURS = 26.0
+# Lower bound on plausible dump age. A FUTURE-dated _meta.fetched_at (clock skew / a bad server
+# date / a corrupted dump) yields a NEGATIVE age that would otherwise (a) pass the upper-bound
+# "fresh" check AND (b) let clear_degraded() erase a legitimately-set DEGRADED flag. We tolerate a
+# small benign skew (host clock vs the writer's clock), then fail CLOSED: an age below
+# -SKEW_TOLERANCE_HOURS is implausible and must be treated as STALE, never as fresh.
+SKEW_TOLERANCE_HOURS = 2.0
 # Valid terminal/inflight states for a MATERIAL event. 'applied' is the LEGACY Phase-1
 # MVP value (the manual BEL head-thickening round-trip) that predates the Phase-4
 # vocabulary 'applied-L1'/'queued-L2'; it is recognised here so the checker does not
@@ -258,6 +264,13 @@ def check_dump_freshness(dump_path: Path = NEWS_DUMP_FILE,
     if d is None:
         return False, f"primary news dump _meta.fetched_at unparseable: {fetched_at!r}"
     age_h = (now - d).total_seconds() / 3600.0
+    # LOWER BOUND (fail-CLOSED on a FUTURE-dated fetched_at). A negative age means the dump claims
+    # to have been fetched in the future — clock skew, a bad server date, or a corrupted dump. Left
+    # unguarded this both slips the upper-bound "fresh" check AND lets clear_degraded() erase a
+    # legitimately-set DEGRADED flag. We allow a small benign skew, then fail closed.
+    if age_h < -SKEW_TOLERANCE_HOURS:
+        return False, (f"primary news dump fetched_at is in the FUTURE ({age_h:.1f}h) — "
+                       f"implausible (clock skew / corrupt dump), failing closed")
     if age_h > max_hours:
         return False, (f"primary news dump STALE: fetched {age_h:.1f}h ago "
                        f"(> {max_hours:.0f}h ceiling) — input not fresh, failing closed")
@@ -1175,6 +1188,21 @@ def test_mode() -> int:
     check(f"(vi) no _meta.fetched_at -> fresh=False  [{why}]",
           fr is False and "fetched_at" in why)
 
+    # (vi-b) MUST-FIX 1: a FUTURE-dated fetched_at (beyond the benign skew tolerance) fails CLOSED.
+    # A negative age used to slip the upper-bound "fresh" check AND let clear_degraded() erase a
+    # legitimately-set DEGRADED flag. +100h => fresh=False with a "FUTURE" reason. (This closes the
+    # failclosed-1 AND failclosed-5 test-gap.)
+    fut_p = fdir / "future.json"
+    _write_dump(fut_p, (fnow + timedelta(hours=100)).astimezone().isoformat(timespec="seconds"))
+    fr, why = check_dump_freshness(fut_p, now=fnow)
+    check(f"(vi-b) future-dated dump (+100h) -> fresh=False  [{why}]",
+          fr is False and "FUTURE" in why)
+    # a small benign skew (+1h, inside the 2h tolerance) must STILL be fresh (not over-strict).
+    skew_p = fdir / "benign_skew.json"
+    _write_dump(skew_p, (fnow + timedelta(hours=1)).astimezone().isoformat(timespec="seconds"))
+    fr_skew, _ = check_dump_freshness(skew_p, now=fnow)
+    check("(vi-b) benign +1h skew (inside 2h tolerance) -> fresh=True", fr_skew is True)
+
     # (vii) END-TO-END via evaluate(): a STALE dump forces stop_done False AND writes the DEGRADED
     #       flag, even though the swept table is fully stamped + queue empty + all valid states.
     fdb = fdir / "event_index.sqlite"
@@ -1214,6 +1242,20 @@ def test_mode() -> int:
     check("(ix) missing dump via evaluate() -> stop_done False + DEGRADED written",
           rep_missing["stop_done"] is False and rep_missing["dump_fresh"] is False
           and e2e_flag.exists())
+
+    # (x) MUST-FIX 1 END-TO-END: a FUTURE-dated dump via evaluate() -> stop_done False + DEGRADED
+    #     written, EVEN THOUGH the swept table is fully stamped + queue empty. Also proves the
+    #     future-dated dump does NOT clear a DEGRADED flag (the clear_degraded() erase path is shut).
+    #     Seed a leftover flag first (as if a prior stale run set it) to prove it is NOT cleared.
+    e2e_flag.write_text("DEGRADED (leftover)\nreason: prior stale\n", encoding="utf-8")
+    fut_e2e = fdir / "future_e2e.json"
+    _write_dump(fut_e2e, (fnow + timedelta(hours=100)).astimezone().isoformat(timespec="seconds"))
+    rep_future = evaluate(fdb, fpend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                          dump_path=fut_e2e, flag_path=e2e_flag, now=fnow)
+    check("(x) future-dated dump via evaluate() -> stop_done False + DEGRADED written "
+          "(swept table clean; future does NOT clear the flag)",
+          rep_future["stop_done"] is False and rep_future["dump_fresh"] is False
+          and e2e_flag.exists() and "FUTURE" in rep_future["dump_reason"])
 
     shutil.rmtree(tmp, ignore_errors=True)
     print("\n" + "=" * 64)
