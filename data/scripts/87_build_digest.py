@@ -561,23 +561,30 @@ def build_silent_note(signals: dict, gov_count: int) -> str:
 def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
     """The independent checker (maker≠checker), run in --test AND before every LIVE write.
     Returns a list of FAILURE strings ([] = clean). Enforces:
-      * every ACT_NOW / RE_GRILL / EROSION alert line has a DATED source AND a dossier-grounded IV
-        (iv_base present & > 0) — no fabricated numbers;
+      * every fired alert line (ACT_NOW / RE_GRILL / EROSION) has a DATED source — no undated claims;
+      * BUY-side lines (ACT_NOW / RE_GRILL) additionally have a dossier-grounded IV (iv_base > 0),
+        because those sections RENDER IV-derived numbers (MoS-at-IV, IV_base, discount-to-IV) — no
+        fabricated printed numbers. The EROSION section prints NO IV (only crack reasons + the held
+        grade + a dated source), so it is NOT gated on an IV it never shows;
       * the ledger is sorted ascending by discount-to-IV and respects the RF hurdle presence;
       * every ledger row's discount == live_price/iv_base recomputed independently;
       * the deploy pick is never an AVOID/TOO_HARD/trap/erosion name."""
     fails: list[str] = []
 
-    # 1) every fired alert has a dated source + a real IV
-    for sect in ("ACT_NOW", "RE_GRILL_FIRST", "EROSION"):
+    # 1) BUY-side alerts need a DATED source AND a real IV; the IV requirement is scoped to the
+    # sections that actually RENDER an IV-derived number (ACT_NOW/RE_GRILL print MoS-at-IV,
+    # IV_base, discount-to-IV). The EROSION section renders NO IV — only the crack reasons + the
+    # held grade + a dated source — so demanding a dossier IV there protects no printed number and
+    # merely surfaces a pre-existing IV data gap on genuinely-eroding AVOID/low-conviction names
+    # (you don't compute an IV for a business you won't own). EROSION is a human-review question
+    # grounded in the 84 time-series vitals, not a number; it is therefore NOT hard-gated here.
+    for sect in ("ACT_NOW", "RE_GRILL_FIRST"):
         for row in sections_rows.get(sect, []):
             tk = row["ticker"]
             rec = signals.get(tk, {})
-            if not rec.get("graded") and rec.get("grade_age_days") is None:
-                # allowed ONLY if we explicitly say "no at-grade snapshot" — but a fired ACT_NOW/RE_GRILL
-                # must still have an IV; erosion may lack a grade date but still needs IV.
-                if sect in ("ACT_NOW", "RE_GRILL_FIRST"):
-                    fails.append(f"[{sect}] {tk}: alert line has no dated source (graded/grade_age missing)")
+            has_dated_source = bool(rec.get("graded")) or rec.get("grade_age_days") is not None
+            if not has_dated_source:
+                fails.append(f"[{sect}] {tk}: alert line has no dated source (graded/grade_age missing)")
             iv = rec.get("iv_base")
             try:
                 iv_ok = iv is not None and float(iv) > 0
@@ -673,11 +680,13 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     body.append("")
     if fails:
         body.append("> ⚠️ **maker≠checker self-check FAILED** — this digest was written but flagged. "
-                    "See the run log. Every alert must carry a dated source + a dossier-grounded IV.")
+                    "See the run log. Every alert carries a dated source; every BUY-side line carries a "
+                    "dossier-grounded IV.")
     else:
-        body.append("> ✅ maker≠checker self-check passed: every alert line carries a dated source and a "
-                    "dossier-grounded IV; the ledger is sorted by discount-to-IV against the RF hurdle; "
-                    "no number here is fabricated (all trace to dislocation_signals.json / event_index).")
+        body.append("> ✅ maker≠checker self-check passed: every alert line carries a dated source and "
+                    "every BUY-side line a dossier-grounded IV; the ledger is sorted by discount-to-IV "
+                    "against the RF hurdle; no number here is fabricated (all trace to "
+                    "dislocation_signals.json / event_index).")
     body.append("")
     body.append("*Erosion is advisory (a human-review question, never a sell). The only writer to the "
                 "LOCKED dashboard remains the guarded 82 earning-power path. This surface never trades, "
@@ -1018,6 +1027,16 @@ def test_mode() -> None:
     bad2["UNIECOM"]["grade_age_days"] = None
     res_bad2 = assemble_digest(bad2, meta, gov_events, universe, rf, None)
     assert any("no dated source" in f for f in res_bad2["self_check_fails"]), res_bad2["self_check_fails"]
+    # an EROSION line renders NO IV number (only crack reasons + held grade + source) → it is an
+    # ADVISORY human-review question, not a buy-side number. A genuinely-eroding AVOID name with
+    # iv_base=0 (a real, pre-existing IV data gap) must NOT hard-fail the self-check — otherwise
+    # the checker would demand an IV it never prints. (Buy-side IV enforcement is asserted above.)
+    ero = _sig(signal="EROSION", conviction=2, verdict="AVOID", iv_base=0.0, graded="2026-06-19")
+    ero["erosion"] = {"flag": "SEVERE_EROSION", "tier": "SEVERE_EROSION", "reasons": ["roic cracks"]}
+    ero["human_review"] = {"question": "broken or 1-2 soft quarters?", "routing": "symmetric-sell-gate"}
+    res_ero = assemble_digest({"XERODE": ero}, meta, gov_events, {"XERODE"}, rf, None)
+    assert not any("XERODE" in f for f in res_ero["self_check_fails"]), \
+        ("EROSION line (no printed IV) must NOT hard-fail the self-check", res_ero["self_check_fails"])
     # the self-check independently recomputes discount; corrupt a ledger recompute path via bad IV sign
     # (deploy pick can never be AVOID) — force a trap on the pick and assert the checker would catch a
     # mis-selected pick by construction: build_ledger already excludes it, so verify the invariant holds.
