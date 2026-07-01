@@ -336,6 +336,32 @@ else
 fi
 
 # ---------------------------------------------------------------------------
+# (6c) VALUE-DIGEST — refresh the inverted-loudness DIGEST.md (Phase-1 value loop).
+#      Runs the 84 -> 85 -> 87 sequence: multi-period vitals + erosion_flag, then the
+#      dislocation/value-trap/erosion classifier, then the digest + opportunity-cost ledger.
+#
+#      This runs UNCONDITIONALLY every cycle (unlike the L1-gated stages above) because the
+#      digest is a price-AWARE surface: a dislocation can appear purely because the price
+#      crossed buy_below, with NO L1/event and NO grade change this run — so it must recompute
+#      even on an otherwise-quiet cycle. It piggybacks the fresh event_index (stage 2 detect)
+#      for the governance-RED section.
+#
+#      CHEAP + SAFE by construction (see build_value_digest.sh / 84 / 85 / 87 invariants):
+#        * READ-ONLY on the LOCKED Action Dashboard — 84/85/87 write ONLY their own state files
+#          + DIGEST.md + value_digest.jsonl. NO sheets/drive MCP, NO 71/80/82 write path, NO
+#          dossier edits. IV stays earning-power-only (this plane never feeds 80_estimate_iv).
+#        * price-only fetches (yfinance) + arithmetic — ZERO brain consults, so it never eats
+#          the token budget and needs no token-guard gating.
+#      DEGRADE-SAFE: wrapped so ANY failure is logged and the cycle CONTINUES to the rollup —
+#      a digest-build failure must never break the refresh cycle or its status. Fire-and-forget:
+#      the exit code is logged, never gated. (Kept AFTER the token-guard post accounting so the
+#      digest's price fetches are outside the consult budget, and its own exit can't perturb it.)
+# ---------------------------------------------------------------------------
+bash "${SCRIPTS}/build_value_digest.sh" >> "${LOG}" 2>&1
+VALUE_DIGEST=$?
+log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals; cycle continues degrade-safe)"
+
+# ---------------------------------------------------------------------------
 # (7) ROLLUP — final status keyed on 72's stop condition.
 # ---------------------------------------------------------------------------
 if [ "${VERIFY}" -eq 0 ]; then
@@ -344,5 +370,5 @@ else
   set_status "incomplete"
 fi
 FINAL=$(cat "${STATUS_FILE}")
-log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} verify=${VERIFY} guard_post=${GUARD_POST})"
+log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST})"
 exit 0
