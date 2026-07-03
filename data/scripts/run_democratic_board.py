@@ -1,5 +1,23 @@
 #!/usr/bin/env python3
-"""Batch round-1 democratic board votes with checkpoint/resume."""
+"""Batch round-1 "democratic board" keyword-alignment ballots with checkpoint/resume.
+
+================================================================================
+DEPRECATED as a scheduled mechanism — PW-30 (2026-07-03). DO NOT WIRE INTO THE LOOP.
+================================================================================
+  This driver runs the FULL 56-folder keyword-alignment screen (board_vote.cast_vote:
+  a keyword-regex screen over each folder's vault prose — NOT per-director reasoning)
+  across the held-sell-sweep set. It was NEVER wired into the daily loop, BY DESIGN,
+  and is scheduled by NOTHING. It ran ONCE (output frozen at
+  extracted/portfolio/democratic_board/democratic_decisions.json, generated 2026-06-20)
+  and that cache is a FROZEN HISTORICAL ARTIFACT (see the sibling README there).
+
+  The LIVE mechanism is the cheap 3-folder screen in coln_director_panel.py
+  (Munger + Buffett + one model-matched perspective folder, gated by
+  MIN_DIRECTOR_NOTES) — NOT this 56-folder batch. Per the PW-30 deprecate-not-delete
+  decision this module is RETAINED for provenance / one-off manual reproduction only;
+  it is intentionally left runnable but must not be scheduled or auto-invoked.
+================================================================================
+"""
 from __future__ import annotations
 
 import argparse

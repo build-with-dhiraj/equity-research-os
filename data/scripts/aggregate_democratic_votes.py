@@ -1,5 +1,24 @@
 #!/usr/bin/env python3
-"""Aggregate democratic board votes: plurality, runoff, tiers, CSV."""
+"""Aggregate the 56-folder "democratic board" keyword ballots: plurality, runoff, tiers, CSV.
+
+================================================================================
+DEPRECATED as a scheduled mechanism — PW-30 (2026-07-03). DO NOT WIRE INTO THE LOOP.
+================================================================================
+  This aggregator collapses the per-folder keyword-alignment ballots written by
+  run_democratic_board.py (each a keyword-regex screen over a vault folder's prose —
+  NOT per-director reasoning) into the consensus written to
+  extracted/portfolio/democratic_board/democratic_decisions.json. That whole 56-folder
+  pipeline was NEVER wired into the daily loop, BY DESIGN, and is scheduled by NOTHING.
+  It ran ONCE (cache frozen 2026-06-20 — a FROZEN HISTORICAL ARTIFACT; see the sibling
+  README beside that JSON).
+
+  The LIVE mechanism is the cheap 3-folder screen in coln_director_panel.py
+  (Munger + Buffett + one model-matched perspective folder, gated by
+  MIN_DIRECTOR_NOTES) — NOT this 56-folder aggregate. Per the PW-30 deprecate-not-delete
+  decision this module is RETAINED for provenance / one-off manual reproduction only;
+  it is intentionally left runnable but must not be scheduled or auto-invoked.
+================================================================================
+"""
 from __future__ import annotations
 
 import argparse
