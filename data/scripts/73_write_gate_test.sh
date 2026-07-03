@@ -139,6 +139,64 @@ chk "$(grep 'RERANK_AUTO:-0' "${CYCLE}" | grep 'APPLIED_L1_THIS_RUN' | grep -q '
 chk "$(grep 'APPLIED_L1_THIS_RUN.*-ge 1.*SKIP_PUBLISH' "${CYCLE}" | grep -q '! -f "${DEGRADED_FLAG}"' && echo 1 || echo 0)" \
     "stage 6b: autocommit gated on [ ! -f DEGRADED_FLAG ]"
 
+# ---- (5) PW-19: a sanctioned sheet-write failure (stage 4 publish 75 OR stage 3c re-rank 82
+#          exits non-zero) makes the FINAL last_status "degraded" — never a lying "done". A dead
+#          OAuth publish exits 2 (2026-07-02) yet the old rollup keyed status on 72 alone and still
+#          wrote last_status=done. This proves the new rollup precedence both BEHAVIORALLY (mirror
+#          73's exact if/elif chain over simulated exit codes) and STATICALLY (73 carries the branch).
+say "------------------------------------------------------------------"
+say " PW-19: sanctioned sheet-write failure -> final last_status=degraded"
+say "------------------------------------------------------------------"
+
+# rollup_status: the EXACT precedence 73's stage-7 rollup applies, over simulated inputs.
+#   $1 = DEGRADED flag present? (1/0)   $2 = PUBLISH exit   $3 = RERANK exit (unset->0)   $4 = VERIFY exit
+# Mirrors 73: stale-input (DEGRADED) FIRST, then degraded (any sanctioned write !=0), then done
+# (VERIFY==0), else incomplete.
+rollup_status() {
+  local degraded="$1" publish="$2" rerank="${3:-0}" verify="$4"
+  local swf=0
+  [ "${publish}" -ne 0 ] && swf=1
+  [ "${rerank}" -ne 0 ] && swf=1
+  if [ "${degraded}" = "1" ]; then echo "stale-input"
+  elif [ "${swf}" -eq 1 ]; then echo "degraded"
+  elif [ "${verify}" -eq 0 ]; then echo "done"
+  else echo "incomplete"; fi
+}
+
+# publish=2 (dead OAuth), verify=0 -> the historical bug case: must be degraded, NOT done.
+chk "$([ "$(rollup_status 0 2 0 0)" = "degraded" ] && echo 1 || echo 0)" \
+    "publish exit=2 (dead OAuth) + verify=0 -> last_status=degraded (was the 'done' bug)"
+# re-rank aborted (82 exit=1), publish ok, verify ok -> degraded (sanctioned write failed).
+chk "$([ "$(rollup_status 0 0 1 0)" = "degraded" ] && echo 1 || echo 0)" \
+    "re-rank exit=1 (82 aborted) + publish=0 + verify=0 -> last_status=degraded"
+# all sanctioned writes ok, verify ok -> done (no false degraded).
+chk "$([ "$(rollup_status 0 0 0 0)" = "done" ] && echo 1 || echo 0)" \
+    "publish=0 + rerank=0 + verify=0 -> last_status=done (clean cycle)"
+# stale-input takes PRECEDENCE over a publish fail (stale input is the more fundamental signal).
+chk "$([ "$(rollup_status 1 2 0 1)" = "stale-input" ] && echo 1 || echo 0)" \
+    "DEGRADED flag present -> last_status=stale-input even if publish!=0 (precedence)"
+# verify fail with all writes ok -> incomplete (unchanged legacy behavior).
+chk "$([ "$(rollup_status 0 0 0 1)" = "incomplete" ] && echo 1 || echo 0)" \
+    "publish=0 + rerank=0 + verify=1 -> last_status=incomplete (real stop-condition failure)"
+
+# STATIC: 73's rollup actually sets status "degraded" on a sanctioned sheet-write failure, and
+# gates the heartbeat (last_success) on the sheet-write-fail flag too.
+chk "$(grep -q 'set_status "degraded"' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 rollup contains set_status \"degraded\" (sanctioned sheet-write-fail branch)"
+chk "$(grep -q 'SHEET_WRITE_FAILED' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 rollup keys the degraded branch on a SHEET_WRITE_FAILED signal (publish/re-rank exit)"
+# heartbeat must NOT advance on a sheet-write-failed cycle: the last_success write guard carries
+# the [ SHEET_WRITE_FAILED -eq 0 ] condition (it sits one line above the `> LAST_SUCCESS_FILE`,
+# so we assert the guard line directly rather than requiring both tokens on one line).
+chk "$(grep -q '\[ "\${SHEET_WRITE_FAILED}" -eq 0 \]' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 heartbeat (last_success) gated on [ SHEET_WRITE_FAILED -eq 0 ] (blind loop stays detectable)"
+# the degraded branch must be checked AFTER stale-input, BEFORE done (precedence in the file).
+STALE_LINE=$(grep -n 'set_status "stale-input"' "${CYCLE}" | head -1 | cut -d: -f1)
+DEGR_LINE=$(grep -n 'set_status "degraded"' "${CYCLE}" | head -1 | cut -d: -f1)
+DONE_LINE=$(grep -n 'set_status "done"' "${CYCLE}" | head -1 | cut -d: -f1)
+chk "$([ -n "${STALE_LINE}" ] && [ -n "${DEGR_LINE}" ] && [ -n "${DONE_LINE}" ] && [ "${STALE_LINE}" -lt "${DEGR_LINE}" ] && [ "${DEGR_LINE}" -lt "${DONE_LINE}" ] && echo 1 || echo 0)" \
+    "rollup precedence in file: stale-input(${STALE_LINE}) < degraded(${DEGR_LINE}) < done(${DONE_LINE})"
+
 say "=================================================================="
 if [ "${FAIL}" -eq 0 ]; then
   say "ALL TESTS PASSED (${PASS} assertions)"
