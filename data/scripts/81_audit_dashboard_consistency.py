@@ -23,7 +23,7 @@ maker≠checker (HARD)
   78's *gate helpers* as a library — exactly as 78 itself reuses those mechanical
   contracts. Every expectation below is recomputed here.
 
-THE 7 CHECKS (each finding is classified by class 1..7)
+THE CHECKS (each finding is classified by class 1..10)
   1. Cell == render. The live col-N cell must equal 79's expected render from the
      CURRENT dossier structured block (parse_structured_block(_thesis_body) -> render_col_n).
      Legacy prose on BOTH sides is NOT a contradiction (info note). A structured block
@@ -59,6 +59,36 @@ THE 7 CHECKS (each finding is classified by class 1..7)
      was built from — it does NOT recompute a buy-below formula and does NOT import the writer)
      and flags any drift. E/H are NOT rank inputs (rank uses verdict/conv/frozen-MoS only), so a
      class-7 finding never implies a rank problem. NON-GATING by default (see below).
+  8. Placeholder leak (REPORT-ONLY, PW-6). A PUBLISHED col-N cell (a structured render, not
+     legacy prose) that contains the literal token 'NEEDS_REVIEW' is a synthesis placeholder
+     that leaked to the LOCKED board. 79 is SUPPOSED to skip a NEEDS_REVIEW name (leaving legacy
+     prose), so a NEEDS_REVIEW word inside a *structured* published cell means a placeholder
+     survived into a render. class-8 REPORTS this; it does NOT gate (see the PW-25 deferral note
+     under GATING below).
+  9. Verdict-token contradiction (REPORT-ONLY, PW-6). The LIVE col-D verdict word and the LIVE
+     col-N leading verdict word must agree. This is DISTINCT from class-2: class-2 compares the
+     col-N leading word against the FRONTMATTER-derived word (is the cell's word right?); class-9
+     compares the two LIVE cells against each other (do col-D and col-N tell the operator the
+     same thing?). A board can be internally self-contradictory (col-D says AVOID, col-N leads
+     BUY) even when neither individually drifted from its own source — that is what class-9
+     catches. col-D uses the RAW dashboard verdict vocabulary (FOREVER/COMPOUND/WATCH/AVOID/
+     TOO_HARD/NEEDS_REVIEW); col-N leads with the PLAIN word (BUY/WATCH/SELL/AVOID/…). We map
+     both onto the shared plain vocabulary (cvw.PLAIN_FROM_WORD) before comparing, so BUY-vs-WATCH
+     is a real contradiction but WATCH(col-D)-vs-WATCH(col-N) is not. class-9 REPORTS; does NOT
+     gate (PW-25 deferral).
+ 10. Published-row grade-completeness invariant (REPORT-ONLY, PW-6). A PUBLISHED row (joined to
+     a dossier, carrying a non-legacy structured col-N cell) whose dossier frontmatter is MISSING
+     any of {verdict_v2, graded, conviction_level, margin_of_safety_pct} has been ranked/published
+     off an incompletely-stamped dossier. The whole-set re-rank freezes verdict/conviction/MoS at
+     grade time; a published row that lacks those fields (or the graded stamp / verdict_v2 the v2
+     machinery writes) is a data-hygiene regression the backfill (backfill_v2_stamps.py) exists to
+     close. class-10 REPORTS the missing fields per row; does NOT gate (PW-25 deferral).
+
+  DEFERRED PUBLISH-GATE ESCALATION (PW-25): classes 8/9/10 are REPORT-ONLY for now — they never
+  flip the exit code, not even under --strict. Escalating any of them into a publish-BLOCKING gate
+  depends on a founder decision about col-D semantics (Linear PW-25: is col-D a raw grade or a
+  news-aware verdict, and may col-D and col-N legitimately differ?). Until PW-25 lands we only
+  surface these; we do not block. See GATING_CLASSES / REPORT_ONLY_CLASSES below and exit_code_for.
 
 THE RANK-MoS BASIS (the single most important correctness requirement)
   The ranker (build_consolidation_publish.py:152) FREEZES margin-of-safety at grade time:
@@ -86,12 +116,12 @@ KNOWN-HELD vs NEW drift
   SEPARATELY from NEW drift, so the operator can tell expected-skips from real regressions.
 
 OUTPUT + EXIT CODES
-  * A structured report JSON (generated_at, n_rows, by_class{1..7}, unresolved,
+  * A structured report JSON (generated_at, n_rows, by_class{1..10}, unresolved,
     legacy_notes, summary) written to data/state/dashboard_consistency_report.json (and
     --json-out PATH), plus a human-readable stdout summary.
   * EXIT NON-ZERO if any class-1, class-2, or class-5 contradiction is found (the gating
     classes — they prove the cell / verdict / rank is wrong). Classes 3/4/6/7 are warnings
-    that do NOT change the exit code unless --strict is given (then ALL classes gate).
+    that do NOT change the exit code unless --strict is given (then those classes gate).
   * GATING CHOICE for class 7 (E/H value drift): NON-GATING by default, gates under --strict.
     Rationale — these are grade-derived VALUE columns, not rank/verdict corruption, and they can
     legitimately LAG for the short window between an L2 re-grade and the sanctioned D/E/H/M sync
@@ -100,6 +130,10 @@ OUTPUT + EXIT CODES
     warn-by-default / --strict-gates philosophy as classes 3/4/6. A stale E/H is still a real
     regression worth surfacing every run — and it DOES gate under --strict — but it is not a
     silent verdict/rank wrongness, so it does not block the default daily check.
+  * REPORT-ONLY classes 8/9/10 (PW-6) NEVER gate — not by default and NOT under --strict. They
+    are surfaced in the report + stdout but the publish-BLOCKING escalation is DEFERRED to the
+    PW-25 founder decision on col-D semantics (see REPORT_ONLY_CLASSES). --strict widens gating to
+    the warn classes (3/4/6/7) only; 8/9/10 stay report-only in both modes.
   * NEVER auto-fixes anything.
 
 CLI
@@ -152,12 +186,26 @@ COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_SELL, COL_CONV, COL_WHY = 0, 1, 
 
 COL_N_MAX = 320            # independent constant; mirrors the extractor/78 clamp
 DEFAULT_STALE_DAYS = 14
-N_CLASSES = 7              # classes are numbered 1..7
+N_CLASSES = 10             # classes are numbered 1..10 (8/9/10 added PW-6, report-only)
 
-# The gating classes — a finding in any of these flips the exit code (unless --strict
-# widens it to ALL classes). Class 7 (E/H value drift) is NON-gating by default (warn-only,
-# like 3/4/6) and gates only under --strict — see the module docstring for the rationale.
+# The gating classes — a NEW finding in any of these flips the exit code by DEFAULT.
+# Class 7 (E/H value drift) is NON-gating by default (warn-only, like 3/4/6) and gates only
+# under --strict — see the module docstring for the rationale.
 GATING_CLASSES = (1, 2, 5)
+# Warn classes that additionally gate under --strict (but NOT by default). (Report-only classes
+# 8/9/10 are intentionally EXCLUDED here — see REPORT_ONLY_CLASSES.)
+STRICT_EXTRA_CLASSES = (3, 4, 6, 7)
+# REPORT-ONLY classes (PW-6): surfaced in the report + stdout but NEVER gate the exit code, not
+# even under --strict. The publish-BLOCKING escalation for these is DEFERRED until the PW-25
+# founder decision on col-D semantics lands (is col-D a raw grade or a news-aware verdict; may
+# col-D and col-N legitimately differ?). Do NOT add these to GATING_CLASSES/STRICT_EXTRA_CLASSES
+# until PW-25 resolves — that is a deliberate, ticket-scoped deferral, not an oversight.
+REPORT_ONLY_CLASSES = (8, 9, 10)
+# The placeholder token that must never appear inside a PUBLISHED (structured) col-N cell (class 8).
+PLACEHOLDER_TOKEN = "NEEDS_REVIEW"
+# The frontmatter fields a PUBLISHED row's dossier must carry (class-10 completeness invariant).
+# These are exactly the fields the whole-set re-rank freezes at grade time + the v2-machinery stamps.
+REQUIRED_PUBLISHED_FIELDS = ("verdict_v2", "graded", "conviction_level", "margin_of_safety_pct")
 
 # Re-declared here so the auditor owns its own copy of the rank oracle (no import of a
 # decision module). MUST equal build_consolidation_publish.VERDICT_ORDER.
@@ -603,6 +651,109 @@ def _check_value_cols(ticker: str, live_row: dict, fm: dict, verdict: str) -> li
 
 
 # ===========================================================================
+# CHECK 8 (PW-6, REPORT-ONLY) — placeholder leak: 'NEEDS_REVIEW' inside a PUBLISHED col-N cell.
+# ===========================================================================
+def _check_placeholder_leak(ticker: str, cell: str, *, live_is_legacy: bool) -> list[dict]:
+    """class-8 findings: the literal token 'NEEDS_REVIEW' appears in a PUBLISHED (structured,
+    non-legacy) col-N cell.
+
+    79 is SUPPOSED to SKIP a NEEDS_REVIEW name and leave legacy prose, so a NEEDS_REVIEW token
+    inside a *structured* render means a synthesis placeholder survived into the LOCKED board.
+    We only flag when the live cell is a STRUCTURED render (live_is_legacy False) — a legacy
+    prose cell that happens to contain the phrase is not a leaked placeholder render, and the
+    NEEDS_REVIEW-verdict / NEEDS_REVIEW-clause cases are already the known_held skip states
+    class-1 handles. REPORT-ONLY: never gates (PW-25 deferral)."""
+    if not cell or live_is_legacy:
+        return []
+    if PLACEHOLDER_TOKEN in cell:
+        return [{"class": 8, "ticker": ticker, "kind": "placeholder_leak",
+                 "detail": f"PUBLISHED col-N cell contains the synthesis placeholder "
+                           f"{PLACEHOLDER_TOKEN!r} — a NEEDS_REVIEW placeholder leaked into a "
+                           f"structured render (79 should have skipped this name)",
+                 "live": cell}]
+    return []
+
+
+# ===========================================================================
+# CHECK 9 (PW-6, REPORT-ONLY) — verdict-token contradiction: LIVE col-D word vs LIVE col-N word.
+# ===========================================================================
+# The DIRECTLY-OPPOSING (col-D grade, col-N plain-word) pairs — a self-contradiction that no
+# price/status can reconcile. col-D carries the GRADE vocabulary (FOREVER/COMPOUND/WATCH/AVOID/
+# TOO_HARD/NEEDS_REVIEW); col-N LEADS with a plain ACTION word (BUY/WATCH/SELL/AVOID/HOLD). These
+# are DIFFERENT alphabets, so a plain string compare would false-positive on legitimate pairs like
+# col-D FOREVER ↔ col-N BUY (a keeper below buy_below correctly shows BUY). We therefore flag ONLY
+# the hard contradictions below, and leave the exhaustive col-D↔col-N reconciliation rule to the
+# PW-25 founder decision on col-D semantics (REPORT-ONLY until then). Keys are col-D grade words
+# (upper); values are the set of col-N plain leading words that hard-contradict that grade.
+_COLD_COLN_CONTRADICTIONS = {
+    "AVOID": {"BUY"},                 # you never BUY an AVOID
+    "TOO_HARD": {"BUY"},             # a TOO_HARD name is not a BUY
+    "FOREVER": {"SELL", "AVOID"},   # you don't SELL/AVOID a lifelong keeper
+    "COMPOUND": {"SELL", "AVOID"},  # nor a compounder you mean to hold
+}
+
+
+def _cold_grade_word(col_d_cell: str) -> str | None:
+    """The RAW col-D grade word (FOREVER/COMPOUND/WATCH/AVOID/TOO_HARD/NEEDS_REVIEW), upper-cased,
+    or None. col-D is a plain verdict cell, so we read the leading ALL-CAPS token."""
+    if not col_d_cell:
+        return None
+    m = re.match(r"^\s*([A-Z_]+)\b", str(col_d_cell).strip().upper())
+    if not m:
+        return None
+    w = m.group(1)
+    known = set(VERDICT_ORDER) | {PLACEHOLDER_TOKEN}
+    return w if w in known else None
+
+
+def _check_verdict_token_contradiction(ticker: str, col_d_cell: str, cell: str) -> list[dict]:
+    """class-9 findings: the LIVE col-D grade word and the LIVE col-N leading word carry
+    DIRECTLY-OPPOSING signals (see _COLD_COLN_CONTRADICTIONS).
+
+    DISTINCT from class-2 (which compares col-N's leading word to the FRONTMATTER-derived word):
+    class-9 compares the two LIVE cells against EACH OTHER, catching a board that is internally
+    self-contradictory even when neither cell individually drifted from its own source. REPORT-ONLY;
+    never gates (PW-25 deferral). Conservative by design — only the hard, price/status-independent
+    contradictions fire; the full reconciliation rule awaits PW-25."""
+    grade = _cold_grade_word(col_d_cell)
+    lead = _leading_word(cell)               # col-N plain leading word (BUY/WATCH/SELL/AVOID/HOLD)
+    if grade is None or lead is None:
+        return []
+    bad = _COLD_COLN_CONTRADICTIONS.get(grade, set())
+    if lead in bad:
+        return [{"class": 9, "ticker": ticker, "kind": "verdict_token_contradiction",
+                 "detail": f"col-D grade {grade!r} contradicts col-N leading word {lead!r} "
+                           f"(the two live cells disagree on direction — internal board "
+                           f"self-contradiction; col-D semantics pending PW-25)",
+                 "col_d": grade, "col_n_word": lead}]
+    return []
+
+
+# ===========================================================================
+# CHECK 10 (PW-6, REPORT-ONLY) — published-row grade-completeness invariant.
+# ===========================================================================
+def _check_grade_completeness(ticker: str, fm: dict, *, live_is_legacy: bool) -> list[dict]:
+    """class-10 findings: a PUBLISHED row (joined + carrying a non-legacy structured col-N cell)
+    whose dossier frontmatter is MISSING any of REQUIRED_PUBLISHED_FIELDS.
+
+    The whole-set re-rank FREEZES verdict/conviction/MoS at grade time and the v2 machinery stamps
+    verdict_v2 + graded; a published row lacking those fields was ranked/published off an
+    incompletely-stamped dossier — the exact hygiene gap backfill_v2_stamps.py closes. We only
+    exercise this on a PUBLISHED (non-legacy) row: a legacy-prose row is a KNOWN 79-skip and its
+    completeness is not a publish-time guarantee. REPORT-ONLY; never gates (PW-25 deferral)."""
+    if live_is_legacy:
+        return []
+    missing = [k for k in REQUIRED_PUBLISHED_FIELDS
+               if str(fm.get(k) or "").strip() == ""]
+    if not missing:
+        return []
+    return [{"class": 10, "ticker": ticker, "kind": "published_row_missing_grade_fields",
+             "detail": f"PUBLISHED row's dossier is MISSING {missing} — ranked/published off an "
+                       f"incompletely-stamped dossier (run backfill_v2_stamps.py)",
+             "missing": missing}]
+
+
+# ===========================================================================
 # Per-row audit (classes 1,2,3,4,6,7 — class 5 is computed across the whole set after).
 # ===========================================================================
 def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver,
@@ -708,6 +859,16 @@ def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver
 
     # ---- CHECK 7 — value cols (E buy_below / H sell) == dossier frozen frontmatter ----
     res["findings"] += _check_value_cols(ticker, live_row, fm, res["verdict"])
+
+    # ---- CHECK 8 (PW-6, report-only) — 'NEEDS_REVIEW' placeholder leaked into a published cell ----
+    res["findings"] += _check_placeholder_leak(ticker, cell, live_is_legacy=live_is_legacy)
+
+    # ---- CHECK 9 (PW-6, report-only) — LIVE col-D grade vs LIVE col-N leading word contradiction ----
+    res["findings"] += _check_verdict_token_contradiction(
+        ticker, live_row.get("verdict") or "", cell)
+
+    # ---- CHECK 10 (PW-6, report-only) — published row whose dossier lacks the grade-stamp fields ----
+    res["findings"] += _check_grade_completeness(ticker, fm, live_is_legacy=live_is_legacy)
 
     # tag every finding with the row's known_held flag (for separate reporting)
     for f in res["findings"]:
@@ -862,17 +1023,27 @@ CLASS_NAMES = {
     5: "Rank consistency",
     6: "Staleness",
     7: "Value cols (E/H) == dossier",
+    8: "Placeholder leak (report-only)",
+    9: "Verdict-token contradiction (report-only)",
+    10: "Grade completeness (report-only)",
 }
+
+
+def _gating_classes_for(strict: bool) -> tuple[int, ...]:
+    """The classes that gate the exit code under the given policy. Default: GATING_CLASSES (1/2/5).
+    --strict ADDS the warn classes (3/4/6/7). REPORT_ONLY_CLASSES (8/9/10, PW-6) are EXCLUDED in
+    BOTH modes — their publish-blocking escalation is deferred to the PW-25 col-D decision."""
+    return GATING_CLASSES + STRICT_EXTRA_CLASSES if strict else GATING_CLASSES
 
 
 def exit_code_for(report: dict, *, strict: bool) -> int:
     """0 = clean (for the gating policy); 1 = a gating contradiction exists.
 
-    Default: only NEW findings in classes 1/2/5 gate. --strict: NEW findings in ANY class
-    gate (known-held expected-skips never gate, in either mode — they are not regressions)."""
+    Default: only NEW findings in classes 1/2/5 gate. --strict: ADDS the warn classes 3/4/6/7.
+    REPORT-ONLY classes 8/9/10 NEVER gate (not even under --strict — PW-25 deferral). Known-held
+    expected-skips never gate, in either mode — they are not regressions."""
     by_class = {int(k): v for k, v in report["by_class"].items()}
-    classes = range(1, N_CLASSES + 1) if strict else GATING_CLASSES
-    for c in classes:
+    for c in _gating_classes_for(strict):
         if any(not f.get("known_held") for f in by_class.get(c, [])):
             return 1
     return 0
@@ -893,11 +1064,17 @@ def print_report(report: dict, *, strict: bool) -> None:
     print("-" * 78)
     print("per-class findings (NEW drift / known-held expected-skips):")
     by_class = {int(k): v for k, v in report["by_class"].items()}
+    gating = _gating_classes_for(strict)
     for c in range(1, N_CLASSES + 1):
         newc = s["new_drift_counts"][c]
         heldc = s["known_held_counts"][c]
-        gate = " [GATES]" if (c in GATING_CLASSES or strict) else ""
-        print(f"  class {c} — {CLASS_NAMES[c]:<28} NEW={newc:<3} known-held={heldc:<3}{gate}")
+        if c in REPORT_ONLY_CLASSES:
+            gate = " [REPORT-ONLY · PW-25]"
+        elif c in gating:
+            gate = " [GATES]"
+        else:
+            gate = ""
+        print(f"  class {c} — {CLASS_NAMES[c]:<42} NEW={newc:<3} known-held={heldc:<3}{gate}")
 
     # detailed listing: NEW first (these matter), then known-held
     def emit(findings, header):
@@ -931,10 +1108,23 @@ def print_report(report: dict, *, strict: bool) -> None:
         for f in report["citations_unverifiable"]:
             print(f"  - {f['ticker']}: {f['detail']}")
 
+    # REPORT-ONLY classes 8/9/10 (PW-6): surface the counts explicitly — they never gate, but the
+    # operator must still see a placeholder leak / verdict-token contradiction / grade-completeness
+    # gap. The publish-blocking escalation for these is deferred to PW-25 (col-D semantics).
+    ro_total = sum(s["by_class_counts"][c] for c in REPORT_ONLY_CLASSES)
+    if ro_total:
+        print("-" * 78)
+        print(f"REPORT-ONLY findings ({ro_total}) — surfaced, NOT gating (publish-gate deferred to PW-25):")
+        for c in REPORT_ONLY_CLASSES:
+            for f in by_class.get(c, []):
+                print(f"  [c{c}] {f.get('ticker','?')}: {f.get('detail','')}")
+
     print("-" * 78)
     code = exit_code_for(report, strict=strict)
     verdict = "CLEAN ✅" if code == 0 else "DRIFT FOUND ❌"
-    policy = "ALL classes gate (--strict)" if strict else f"classes {GATING_CLASSES} gate"
+    policy = (f"classes {_gating_classes_for(True)} gate (--strict); {REPORT_ONLY_CLASSES} report-only"
+              if strict else
+              f"classes {GATING_CLASSES} gate; {REPORT_ONLY_CLASSES} report-only (PW-25)")
     print(f"RESULT: {verdict}   ({policy}; exit {code})")
     print("=" * 78)
 
@@ -1039,11 +1229,14 @@ def _test() -> int:
     con.close()
 
     # ---- helper to build a dossier (+ structured block) on disk ----
+    # `graded` defaults to a real stamp so a make_dossier-built PUBLISHED row satisfies the
+    # class-10 grade-completeness invariant by default (PW-6). Pass graded=None to OMIT it (used
+    # by the class-10 fixture to prove a missing-graded published row is reported).
     def make_dossier(tk, *, verdict_v2, status, conviction, mos, req=None,
                      best="wide moat with high ROCE", worst="priced above a generous IV",
                      best_slugs=("return-on-capital",), worst_slugs=("price-matters",),
                      news=None, last_event_checked=None, structured=True, company=None,
-                     buy_below=None, sell_target=None):
+                     buy_below=None, sell_target=None, graded="2026-06-19"):
         req = req if req is not None else dossier_fm.required_mos(conviction)
         fm_lines = [
             f"ticker: {tk}", f"company: {company or (tk + ' Co')}",
@@ -1051,6 +1244,8 @@ def _test() -> int:
             f"conviction_level: {conviction}", f"status: {status}",
             f"margin_of_safety_pct: {mos}", f"required_mos_pct: {req}",
         ]
+        if graded is not None:
+            fm_lines.append(f"graded: {graded}")
         if buy_below is not None:
             fm_lines.append(f"buy_below: {buy_below}")
         if sell_target is not None:
@@ -1408,6 +1603,99 @@ def _test() -> int:
           len(rep7n["by_class"]["7"]) == 0)
 
     # =====================================================================
+    # CLASS 8 (PW-6, REPORT-ONLY) — placeholder leak: 'NEEDS_REVIEW' in a PUBLISHED col-N cell.
+    # =====================================================================
+    # ISOLATED leak: a dossier whose **Worst:** clause is itself NEEDS_REVIEW renders to
+    #   "WATCH · ✅ best: … · ⚠️ worst: NEEDS_REVIEW" — a STRUCTURED cell carrying the placeholder.
+    # 79 SHOULD have skipped this name (left legacy prose), so a structured render leaking the token
+    # is exactly the class-8 scenario. Building the live cell == that render ISOLATES class-8 (no
+    # class-1 cell≠render), proving class-8 fires AND is report-only (exit 0 in BOTH modes) ON ITS OWN.
+    ph = make_dossier("PHLEAK", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      best="wide moat", worst=cvw.NEEDS_REVIEW, worst_slugs=())
+    leak_cell = expected_cell(*ph)   # the dossier's OWN render — which leaks NEEDS_REVIEW
+    live8 = [{"rank": 1, "ticker": "PHLEAK", "why": leak_cell}]
+    rep8 = run_audit(live_rows=live8, dossiers={"PHLEAK": ph}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls8 = rep8["by_class"]["8"]
+    check("(8) 'NEEDS_REVIEW' in a PUBLISHED structured cell -> class 8 placeholder_leak caught",
+          any(f["kind"] == "placeholder_leak" for f in cls8) and PLACEHOLDER_TOKEN in leak_cell)
+    check("(8-iso) class 8 fires with NO co-firing class 1 (cell == dossier render)",
+          len(rep8["by_class"]["1"]) == 0 and len(cls8) >= 1)
+    check("(8) class 8 alone does NOT gate by default -> exit 0",
+          exit_code_for(rep8, strict=False) == 0)
+    check("(8) class 8 does NOT gate even under --strict (report-only, PW-25 deferral) -> exit 0",
+          exit_code_for(rep8, strict=True) == 0 and 8 not in _gating_classes_for(True))
+    # control: a LEGACY prose cell containing the phrase is NOT a leaked render -> no class 8.
+    live8_legacy = [{"rank": 1, "ticker": "PHLEAK",
+                     "why": "a legacy prose blurb mentioning NEEDS_REVIEW inline, no structure"}]
+    rep8l = run_audit(live_rows=live8_legacy, dossiers={"PHLEAK": ph}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(8-control) NEEDS_REVIEW inside a LEGACY prose cell -> NO class 8 (not a render leak)",
+          len(rep8l["by_class"]["8"]) == 0)
+
+    # =====================================================================
+    # CLASS 9 (PW-6, REPORT-ONLY) — verdict-token contradiction: LIVE col-D vs LIVE col-N word.
+    # =====================================================================
+    # col-D grade AVOID but col-N leads BUY -> a hard, price-independent self-contradiction. The
+    # dossier is a clean AVOID (so col-N's render leads AVOID from frontmatter — no class-1/2); we
+    # inject the CONTRADICTORY col-D/col-N cells directly to isolate class-9. Report-only: no gate.
+    v9 = make_dossier("VTOK9", verdict_v2="AVOID", status="watch", conviction=2, mos=40)
+    live9 = [{"rank": 1, "ticker": "VTOK9", "verdict": "AVOID",   # col-D says AVOID
+              "why": "BUY · ✅ best: x · ⚠️ worst: y"}]            # col-N leads BUY -> contradiction
+    rep9 = run_audit(live_rows=live9, dossiers={"VTOK9": v9}, check_citations=False,
+                     resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls9 = rep9["by_class"]["9"]
+    check("(9) col-D AVOID vs col-N BUY -> class 9 verdict_token_contradiction caught",
+          any(f["kind"] == "verdict_token_contradiction" and f["col_d"] == "AVOID"
+              and f["col_n_word"] == "BUY" for f in cls9))
+    check("(9) class 9 does NOT gate even under --strict (report-only, PW-25 deferral)",
+          9 not in _gating_classes_for(True))
+    # control-a: col-D FOREVER vs col-N BUY is a LEGITIMATE pair (keeper below buy_below) -> NO class 9.
+    v9ok = make_dossier("VTOK9OK", verdict_v2="FOREVER", status="watch", conviction=5, mos=30, req=10)
+    live9ok = [{"rank": 1, "ticker": "VTOK9OK", "verdict": "FOREVER",
+                "why": "BUY · ✅ best: x · ⚠️ worst: y"}]
+    rep9ok = run_audit(live_rows=live9ok, dossiers={"VTOK9OK": v9ok}, check_citations=False,
+                       resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(9-control) col-D FOREVER vs col-N BUY (legit keeper-below-buy) -> NO class 9",
+          len(rep9ok["by_class"]["9"]) == 0)
+    # control-b: col-D WATCH vs col-N WATCH (same word, different alphabets overlap) -> NO class 9.
+    v9w = make_dossier("VTOK9W", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    live9w = [{"rank": 1, "ticker": "VTOK9W", "verdict": "WATCH", "why": expected_cell(*v9w)}]
+    rep9w = run_audit(live_rows=live9w, dossiers={"VTOK9W": v9w}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(9-control) col-D WATCH vs col-N WATCH -> NO class 9 (agree)",
+          len(rep9w["by_class"]["9"]) == 0)
+
+    # =====================================================================
+    # CLASS 10 (PW-6, REPORT-ONLY) — published row whose dossier lacks a grade-stamp field.
+    # =====================================================================
+    # A PUBLISHED (structured, clean) row whose dossier is MISSING `graded` (graded=None) -> class 10
+    # reports the missing field. Report-only: never gates. (The rest of the frontmatter is complete
+    # so ONLY `graded` is missing, proving the per-field report.)
+    v10 = make_dossier("GRD10", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                       graded=None)   # omit the graded stamp
+    live10 = [{"rank": 1, "ticker": "GRD10", "why": expected_cell(*v10)}]
+    rep10 = run_audit(live_rows=live10, dossiers={"GRD10": v10}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls10 = rep10["by_class"]["10"]
+    check("(10) published row missing `graded` -> class 10 published_row_missing_grade_fields",
+          any(f["kind"] == "published_row_missing_grade_fields" and "graded" in f["missing"]
+              for f in cls10))
+    check("(10) class 10 does NOT gate even under --strict (report-only, PW-25 deferral)",
+          10 not in _gating_classes_for(True))
+    check("(10) a fully-stamped published row (graded present) -> NO class 10",
+          len(rep7n["by_class"]["10"]) == 0)   # VAL7N (7f) has the default graded stamp -> clean
+    # control: a LEGACY-prose row missing graded is a KNOWN 79-skip, not a publish-time guarantee
+    # -> class 10 NOT exercised on legacy rows.
+    v10l = make_dossier("GRD10L", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                        graded=None, structured=False)
+    live10l = [{"rank": 1, "ticker": "GRD10L", "why": "a legacy prose blurb without structure"}]
+    rep10l = run_audit(live_rows=live10l, dossiers={"GRD10L": v10l}, check_citations=False,
+                       resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(10-control) legacy-prose row missing graded -> NO class 10 (not a published guarantee)",
+          len(rep10l["by_class"]["10"]) == 0)
+
+    # =====================================================================
     # DEGRADE-SAFE: missing event index -> news + staleness simply not exercised, no crash.
     # =====================================================================
     missing_db = tmp / "no_such_index.sqlite"
@@ -1437,6 +1725,7 @@ def _test() -> int:
     alias_text = (
         "---\nticker: ALIASCAN\ncompany: Alias Co\nbrain_model: general\n"
         "verdict: WATCH\nverdict_v2: WATCH\nconviction_level: 4\nstatus: owned\n"
+        "graded: 2026-06-19\n"  # PW-6: satisfy the class-10 grade-completeness invariant
         "margin_of_safety_pct: 22.8\nrequired_mos_pct: 15\naliases: [ZED]\n---\n\n"
         "## One-line thesis\n\n")
     alias_blk = cvw.render_structured_block(
