@@ -90,6 +90,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
 import subprocess
 import sys
@@ -186,8 +187,15 @@ def _rupee(x):
 
 def _parse_rupee(x):
     """PW-11. Parse a rupee amount that may arrive as a float OR a string like '₹85' / '1,234' /
-    '₹1,232.50'. Returns a float, or None if unparseable. (The adjudication file stores buy_below
-    as a ₹-prefixed string; value_decisions.json stores a plain number.)"""
+    '₹1,232.50' / '~₹150' (approx) / '₹130-172' (range). Returns a float, or None only for
+    genuinely non-numeric prose. (The adjudication file stores buy_below as a ₹-prefixed string —
+    sometimes a RANGE or a ~approx; value_decisions.json stores a plain number.)
+
+    Review fix (PR #76): a range parses to its LOW end ('₹130-172' → 130.0) and '~' is stripped
+    ('~₹150' → 150.0). Rationale: decision_gate treats a None trigger as stay-quiet-FOREVER, which
+    silently disabled re-firing for RAILTEL/STLTECH/SWIGGY; the LOW end is the CONSERVATIVE trigger
+    (price must reach the bottom of the adjudicated band before the name returns loud). Prose like
+    RVNL's 'avoid (no defensible buy-below — …)' still returns None — nothing is fabricated."""
     if x is None:
         return None
     if isinstance(x, (int, float)):
@@ -195,10 +203,20 @@ def _parse_rupee(x):
     s = str(x).strip().replace("₹", "").replace(",", "").replace(" ", "")
     if not s:
         return None
+    s = s.lstrip("~")  # approx marker: '~150' → '150'
     try:
         return float(s)
     except (TypeError, ValueError):
-        return None
+        pass
+    # a RANGE like '130-172' (hyphen or en-dash) → the LOW end. Anchored at ^ so prose that merely
+    # CONTAINS digits (e.g. 'avoid (no defensible buy-below…)') can never match.
+    m = re.match(r"^(\d+(?:\.\d+)?)[-–]", s)
+    if m:
+        try:
+            return float(m.group(1))
+        except (TypeError, ValueError):
+            return None
+    return None
 
 
 def _discount_to_iv(rec: dict):
@@ -1562,6 +1580,14 @@ def test_mode() -> None:
     assert real_dec["GODREJIND"]["buy_below_at_decision"] == 554.0, real_dec["GODREJIND"]
     assert _parse_rupee("₹1,232.50") == 1232.5 and _parse_rupee("1,234") == 1234.0
     assert _parse_rupee(None) is None and _parse_rupee("n/a") is None
+    # PR #76 review fix: RANGE/approx buy-below strings from the REAL adjudication file (RAILTEL
+    # '₹130-172', STLTECH '~₹150', SWIGGY '₹130-140') parse to the LOW end / the approx value —
+    # so a decided name with a range trigger can still RE-FIRE on a genuine cross (a None trigger
+    # means stay-quiet-forever in decision_gate).
+    assert (_parse_rupee("₹130-172") == 130.0 and _parse_rupee("₹130–172") == 130.0  # en-dash too
+            and _parse_rupee("~₹150") == 150.0 and _parse_rupee("₹1,130-1,172") == 1130.0)
+    # …while genuinely non-numeric prose stays None (RVNL's real entry) — nothing is fabricated.
+    assert _parse_rupee("avoid (no defensible buy-below — thesis is structurally weak margins)") is None
     # UNIECOM price 87.62 vs trigger 132 → BELOW the trigger by a lot → decision_gate = LOUD.
     g_uni = decision_gate(signals["UNIECOM"], decisions["UNIECOM"])
     assert g_uni["loud"] is True, g_uni
