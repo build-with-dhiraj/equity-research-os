@@ -25,8 +25,10 @@ GATES
 
 STOP CONDITION (boolean; printed clearly; exit 0/1)
   Every held ticker last_event_checked == today AND ingest clean AND no schema/Recall
-  failure AND every MATERIAL event is in {stamped | applied-L1 | queued-L2}. An empty
-  result set is SUCCESS (empty ≠ bug).
+  failure AND every MATERIAL event is in {stamped | applied-L1 | queued-L2} AND no
+  MATERIAL/RED event is still applied_state='new' past the PW-20 grace window (a dropped
+  backlog). An empty result set is SUCCESS (empty ≠ bug). The total un-triaged MATERIAL/RED
+  backlog count is emitted on EVERY run (pass or fail).
 
 CLI
   python 72_verify_refresh.py                 # verify the real state
@@ -45,7 +47,7 @@ import re
 import sqlite3
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -81,6 +83,19 @@ SKEW_TOLERANCE_HOURS = 2.0
 # vocabulary 'applied-L1'/'queued-L2'; it is recognised here so the checker does not
 # false-FAIL on already-done MVP work. 'new' = detected, not yet swept by 71.
 VALID_STATES = {"stamped", "new", "applied", "applied-L1", "queued-L2"}
+# PW-20 STALE-BACKLOG GATE. 'new' is a VALID transient state (a just-detected event legitimately
+# sits at 'new' for the cycle or two before 71 routes it), so it stays in VALID_STATES above — the
+# check (b) NOT-IN-VALID_STATES test must NOT fail on a fresh 'new'. But an event that is STILL
+# 'new' AFTER a grace window has been SILENTLY DROPPED by the maker (the exact 461-event cursor
+# bug: 71 stamped the swept cursor to today and then the since-window hid the older 'new' events
+# from triage forever). THIS gate re-derives that failure INDEPENDENTLY from the db: any MATERIAL/
+# RED event whose applied_state is 'new' AND whose event_date is older than STALE_NEW_GRACE_DAYS
+# is a STOP-CONDITION FAILURE (the loop claims done while material events rot un-triaged). The
+# grace window is what distinguishes a healthy just-detected event from a dropped one. A 'new'
+# MATERIAL/RED with a NULL event_date cannot be aged, and an un-triaged undatable material event
+# is itself anomalous → treated as stale (fail-CLOSED), reported on its own line so the count is
+# honest. This gate shares NO decision code with 71 — it reads the events table directly.
+STALE_NEW_GRACE_DAYS = 2
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from v2_grade_schema import validate_grade  # mechanical gate only
@@ -647,6 +662,49 @@ def gate_iv_regrades(pending: list[dict], dossiers: dict, con: sqlite3.Connectio
 
 
 # ---------------------------------------------------------------------------
+# PW-20: stale-'new' backlog re-derivation (INDEPENDENT of 71 — reads events directly).
+# ---------------------------------------------------------------------------
+def backlog_counts(con: sqlite3.Connection, *, grace_days: int = STALE_NEW_GRACE_DAYS,
+                   today: date | None = None) -> dict:
+    """Re-derive the un-triaged MATERIAL/RED backlog from the events table (maker≠checker).
+
+    Returns:
+      total          — every event still applied_state='new' with severity!='INFO' (the headline
+                        "backlog count" every run prints, matching the PW-20 461-event figure).
+      by_severity    — {'RED': n, 'MATERIAL': n} of that total.
+      stale          — the STOP-CONDITION failures: 'new' MATERIAL/RED whose event_date is OLDER
+                        than `grace_days` before today (i.e. dropped by the maker, not merely
+                        fresh-and-pending). NULL-dated 'new' material is included (undatable →
+                        fail-CLOSED). Each item is a dict(ticker,event_date,severity,event_type,
+                        headline) for an honest, non-truncated report. Ordered RED-first then
+                        oldest-first (the same drain order the maker now works).
+      stale_null     — count of the stale items that had a NULL event_date (reported separately so
+                        the "older than N days" line stays literally true).
+    A purely-fresh backlog (everything 'new' but within the grace window) yields total>0 yet
+    stale==[] → NOT a stop-condition failure (the loop is allowed a cycle or two to route)."""
+    today = today or date.today()
+    cutoff = (today - timedelta(days=grace_days)).isoformat()
+    rows = con.execute(
+        "SELECT ticker,event_date,severity,event_type,headline FROM events "
+        "WHERE applied_state='new' AND severity!='INFO' "
+        "ORDER BY CASE severity WHEN 'RED' THEN 0 WHEN 'MATERIAL' THEN 1 ELSE 2 END ASC, "
+        "(event_date IS NULL) ASC, event_date ASC, ticker ASC, headline ASC"
+    ).fetchall()
+    by_sev = {"RED": 0, "MATERIAL": 0}
+    stale: list[dict] = []
+    stale_null = 0
+    for r in rows:
+        by_sev[r["severity"]] = by_sev.get(r["severity"], 0) + 1
+        ed = r["event_date"]
+        if ed is None:
+            stale.append(dict(r)); stale_null += 1
+        elif str(ed)[:10] < cutoff:
+            stale.append(dict(r))
+    return {"total": len(rows), "by_severity": by_sev, "stale": stale,
+            "stale_null": stale_null, "cutoff": cutoff, "grace_days": grace_days}
+
+
+# ---------------------------------------------------------------------------
 # Stop condition (boolean)
 # ---------------------------------------------------------------------------
 def load_pending(pending_dir: Path) -> list[dict]:
@@ -693,6 +751,13 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         tuple(VALID_STATES),
     ).fetchall()
 
+    # (b') PW-20 STALE-BACKLOG: 'new' is a VALID transient state, so check (b) never catches the
+    # 461-event backlog (they all sit at the valid 'new'). Re-derive the backlog directly and fail
+    # the stop condition on any MATERIAL/RED event STILL 'new' past the grace window (dropped by
+    # the maker). This is the load-bearing PW-20 checker change: verify no longer says DONE over a
+    # rotting backlog. The total count is reported every run regardless of pass/fail.
+    backlog = backlog_counts(con)
+
     # gates
     mech_fails = gate_mechanical(pending, dossiers, con, strict_slugs)
     recall_status, recall_detail = gate_recall()
@@ -714,9 +779,11 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         write_degraded(dump_reason, flag_path, now=now)
 
     has_pending_l2 = len(pending) > 0
+    stale_backlog = backlog["stale"]
     stop_done = (
         not not_checked
         and not bad_state
+        and not stale_backlog      # PW-20: MATERIAL/RED still 'new' past the grace window = NOT done
         and not mech_fails
         and recall_status != "FAIL"
         and not cite_flags
@@ -729,6 +796,11 @@ def evaluate(db_path: Path, pending_dir: Path, *, skip_citation: bool,
         "held": len(dossiers),
         "not_checked": not_checked,
         "bad_state": [dict(r) for r in bad_state],
+        "backlog_total": backlog["total"],
+        "backlog_by_severity": backlog["by_severity"],
+        "stale_backlog": stale_backlog,
+        "stale_backlog_null": backlog["stale_null"],
+        "backlog_grace_days": backlog["grace_days"],
         "mech_fails": mech_fails,
         "recall_status": recall_status,
         "recall_detail": recall_detail,
@@ -754,6 +826,20 @@ def print_report(rep: dict) -> None:
           f"{{stamped|applied-L1|queued-L2}}  ({len(rep['bad_state'])} bad)")
     for r in rep["bad_state"][:10]:
         print(f"        - {r['ticker']} {r['event_date']} state={r['applied_state']}")
+    # PW-20 STALE-BACKLOG: the un-triaged MATERIAL/RED count is printed EVERY run (pass or fail);
+    # a non-empty stale set (still 'new' past the grace window) FAILS the stop condition.
+    bysev = rep.get("backlog_by_severity", {})
+    stale = rep.get("stale_backlog", [])
+    grace = rep.get("backlog_grace_days", STALE_NEW_GRACE_DAYS)
+    print(f"  [{'PASS' if not stale else 'FAIL'}] no MATERIAL/RED stuck 'new' past {grace}d grace "
+          f"— backlog: {rep.get('backlog_total', 0)} 'new' MATERIAL/RED "
+          f"(RED={bysev.get('RED', 0)} MATERIAL={bysev.get('MATERIAL', 0)}); "
+          f"{len(stale)} stale ({rep.get('stale_backlog_null', 0)} undated)")
+    for r in stale[:15]:               # first 15 stale (oldest/most-severe first); count is above
+        print(f"        - {r['severity']:<8} {r['event_date'] or '????-??-??'} {r['ticker']:<12} "
+              f"{(r['headline'] or '')[:48]}")
+    if len(stale) > 15:
+        print(f"        … and {len(stale) - 15} more stale (see --drain-dry-run for the full order).")
     print(f"  [{'PASS' if not rep['mech_fails'] else 'FAIL'}] mechanical (schema / head≤"
           f"{HEAD_LIMIT} / dated source)  ({len(rep['mech_fails'])} fails)")
     for f in rep["mech_fails"]:        # show ALL fails (count above); never truncate a verification list
@@ -778,6 +864,10 @@ def print_report(rep: dict) -> None:
         print(f"OUTSTANDING L2 proposals (await human approval): {rep['pending_l2']}")
     print("-" * 70)
     print(f"STOP CONDITION: {'DONE ✅' if rep['stop_done'] else 'NOT DONE ⏳'}")
+    if not rep["stop_done"] and rep.get("stale_backlog"):
+        print(f"  reason: {len(rep['stale_backlog'])} MATERIAL/RED event(s) STILL 'new' past the "
+              f"{rep.get('backlog_grace_days', STALE_NEW_GRACE_DAYS)}d grace — the maker dropped "
+              f"them (PW-20 cursor bug). Run 71 --drain-dry-run to plan the drain.")
     if not rep["stop_done"] and rep["pending_l2"]:
         print("  reason: pending L2 proposal(s) — correct, gated behavior (not a bug).")
     if not rep["stop_done"] and not rep.get("dump_fresh"):
@@ -977,6 +1067,119 @@ def test_mode() -> int:
     cond = demanded == {"INSNAP"}
     print(f"[{'PASS' if cond else 'FAIL'}] held_dossiers() = sweep set only "
           f"(stale status:owned NOT in sweep set is NOT demanded) — demanded={sorted(demanded)}")
+    ok &= cond
+
+    # =======================================================================
+    # PW-20 — STALE-'new' BACKLOG GATE (spec test b). A MATERIAL/RED event STILL applied_state='new'
+    # past the 2-day grace window is a STOP-CONDITION FAILURE (the maker dropped it — the 461-event
+    # cursor bug). A FRESH 'new' event inside the grace window is NOT a failure (the loop is allowed
+    # a cycle or two to route). The total backlog count is reported every run. This gate re-derives
+    # from the events table directly (maker≠checker: it imports NO 71 code).
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  PW-20 — stale-'new' MATERIAL/RED backlog gate (checked ≠ processed)")
+    print("-" * 64)
+    bk_db = tmp / "backlog.sqlite"
+    bcon = sqlite3.connect(str(bk_db))
+    bcon.row_factory = sqlite3.Row      # backlog_counts reads rows by column name (as evaluate does)
+    bcon.executescript(
+        "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,severity TEXT,"
+        "source TEXT,url TEXT,headline TEXT,description TEXT,first_seen TIMESTAMP,"
+        "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
+        "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+    today_d = date.today()
+    d5 = (today_d - timedelta(days=5)).isoformat()      # 5d old -> STALE (> 2d grace)
+    d10 = (today_d - timedelta(days=10)).isoformat()    # 10d old RED -> STALE
+    d0 = today_d.isoformat()                            # today -> FRESH (inside grace)
+    # AWL is in the fixture (swept today) so the swept-cursor check (a) passes and does not mask
+    # the backlog failure. Stamp it today.
+    bcon.execute("INSERT INTO swept VALUES(?,?)", ("AWL", d0))
+    rows = [
+        # (ticker, date, type, sev, headline, applied_state)
+        ("STALEMAT", d5, "RESULTS", "MATERIAL", "backdated material 5d old still new", "new"),
+        ("STALERED", d10, "GOVERNANCE", "RED", "backdated RED 10d old still new", "new"),
+        ("FRESHMAT", d0, "RESULTS", "MATERIAL", "just-detected material today still new", "new"),
+        ("ROUTED", d5, "RESULTS", "MATERIAL", "old but already routed", "applied-L1"),
+        ("NOISE", d5, "FILING", "INFO", "info severity never counts", "new"),
+    ]
+    for tk_, dt_, ty_, sv_, hl_, st_ in rows:
+        bcon.execute("INSERT INTO events(ticker,event_date,event_type,severity,source,url,"
+                     "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?,?)",
+                     (tk_, dt_, ty_, sv_, "indmoney", None, hl_, "x", d0, st_))
+    bcon.commit()
+
+    # (b1) backlog_counts re-derivation: 3 'new' MATERIAL/RED total (2 stale + 1 fresh), INFO and
+    #      the already-routed event both excluded; stale set = the 5d MATERIAL + 10d RED only.
+    bc = backlog_counts(bcon)
+    stale_tks = {r["ticker"] for r in bc["stale"]}
+    cond = (bc["total"] == 3 and bc["by_severity"] == {"RED": 1, "MATERIAL": 2}
+            and stale_tks == {"STALEMAT", "STALERED"} and "FRESHMAT" not in stale_tks)
+    print(f"[{'PASS' if cond else 'FAIL'}] backlog_counts: total=3 (RED1/MAT2), stale={sorted(stale_tks)} "
+          f"(fresh 'new' NOT stale; routed + INFO excluded)")
+    ok &= cond
+    bcon.close()
+
+    # (b2) stale set is ordered RED-first then oldest-first (drain order) — the 10d RED precedes
+    #      the 5d MATERIAL.
+    cond = (len(bc["stale"]) == 2 and bc["stale"][0]["ticker"] == "STALERED"
+            and bc["stale"][1]["ticker"] == "STALEMAT")
+    print(f"[{'PASS' if cond else 'FAIL'}] stale backlog ordered RED-first then oldest-first "
+          f"(order={[r['ticker'] for r in bc['stale']]})")
+    ok &= cond
+
+    # (b3) END-TO-END via evaluate(): the stale backlog forces stop_done=False AND the report
+    #      carries the backlog count — EVEN THOUGH the swept table is clean, the queue is empty,
+    #      and the dump is fresh (proving 'new' no longer reads as DONE, the core PW-20 fix).
+    bk_pend = tmp / "pending_backlog"; bk_pend.mkdir()
+    rep_bk = evaluate(bk_db, bk_pend, skip_citation=True, strict_slugs=False, dossiers=fixture,
+                      dump_path=fresh_dump, flag_path=tmp_flag)
+    cond = (rep_bk["stop_done"] is False and rep_bk["backlog_total"] == 3
+            and len(rep_bk["stale_backlog"]) == 2 and not rep_bk["not_checked"]
+            and not rep_bk["pending_l2"] and rep_bk["dump_fresh"] is True)
+    print(f"[{'PASS' if cond else 'FAIL'}] evaluate(): stale backlog ⇒ stop_done=False + backlog "
+          f"count reported (swept clean, queue empty, dump fresh)")
+    ok &= cond
+
+    # (b4) exit code: main() over the stale-backlog db returns 1 (non-zero → the loop's verify FAILS
+    #      instead of silently exiting 0 over the backlog). Pin the live dump/flag to the fixtures.
+    _sv_ndf, _sv_df = globals()["NEWS_DUMP_FILE"], globals()["DEGRADED_FLAG"]
+    try:
+        globals()["NEWS_DUMP_FILE"] = fresh_dump
+        globals()["DEGRADED_FLAG"] = tmp_flag
+        # inject the isolated fixture universe so main() doesn't hit live dossiers/snapshots.
+        _sv_hd = globals()["held_dossiers"]
+        globals()["held_dossiers"] = lambda *a, **k: fixture
+        rc_backlog = main(["--db", str(bk_db), "--pending", str(bk_pend), "--skip-citation"])
+    finally:
+        globals()["NEWS_DUMP_FILE"], globals()["DEGRADED_FLAG"] = _sv_ndf, _sv_df
+        globals()["held_dossiers"] = _sv_hd
+    print(f"[{'PASS' if rc_backlog == 1 else 'FAIL'}] main() over stale backlog ⇒ exit 1 "
+          f"(non-zero; verify FAILS, not silent-DONE) [got {rc_backlog}]")
+    ok &= (rc_backlog == 1)
+
+    # (b5) a purely-FRESH backlog (everything 'new' but inside the grace window) is NOT a failure:
+    #      total>0 yet stale==[] ⇒ the freshly-detected events don't trip the gate (no false-FAIL
+    #      on a normal day where 71 hasn't routed this cycle yet). Queue empty + swept clean + fresh.
+    fresh_bk_db = tmp / "fresh_backlog.sqlite"
+    fbcon = sqlite3.connect(str(fresh_bk_db))
+    fbcon.executescript(
+        "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,severity TEXT,"
+        "source TEXT,url TEXT,headline TEXT,description TEXT,first_seen TIMESTAMP,"
+        "applied_state TEXT DEFAULT 'new',UNIQUE(ticker,event_date,headline));"
+        "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+    fbcon.execute("INSERT INTO swept VALUES(?,?)", ("AWL", d0))
+    d1 = (today_d - timedelta(days=1)).isoformat()      # 1d old -> inside 2d grace -> FRESH
+    fbcon.execute("INSERT INTO events(ticker,event_date,event_type,severity,source,url,"
+                  "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?,'new')",
+                  ("FRESH1", d1, "RESULTS", "MATERIAL", "indmoney", None, "1d old still new", "x", d0))
+    fbcon.commit(); fbcon.close()
+    fresh_bk_pend = tmp / "pending_fresh_backlog"; fresh_bk_pend.mkdir()
+    rep_fbk = evaluate(fresh_bk_db, fresh_bk_pend, skip_citation=True, strict_slugs=False,
+                       dossiers=fixture, dump_path=fresh_dump, flag_path=tmp_flag)
+    cond = (rep_fbk["backlog_total"] == 1 and rep_fbk["stale_backlog"] == []
+            and rep_fbk["stop_done"] is True)
+    print(f"[{'PASS' if cond else 'FAIL'}] purely-FRESH 'new' backlog (1d old, inside grace) ⇒ "
+          f"total=1 but stale=[] ⇒ stop_done=True (no false-FAIL)")
     ok &= cond
 
     # =======================================================================
@@ -1180,7 +1383,6 @@ def test_mode() -> int:
     print("\n" + "-" * 64)
     print("  PIECE 2 — news-input freshness gate (fail-closed, swept-table-independent)")
     print("-" * 64)
-    from datetime import timedelta
     fnow = datetime.now(timezone.utc)
     fdir = tmp / "freshness"
     fdir.mkdir()
