@@ -15,6 +15,8 @@ It reads these state files (all under data/state/, plus one manifest under data/
                                  FROZEN if build_sweep_universe.py can't resolve node (PW-19).
   - news_refresh.last_status   — the last cycle's rollup status; "degraded" == a sanctioned
                                  sheet-write stage failed (73 also writes news_refresh.sheet_write_fail).
+  - news_refresh.dashboard_drift — marker (reason + ts) written by 73's stage 6d when the read-only
+                                 whole-board audit (81) finds GATING drift (classes 1/2/5). PW-6.
 
 Alert reasons (any one fires an alert):
   (a) last_success MISSING or older than max_age  -> "loop missed/wedged ..."
@@ -22,6 +24,7 @@ Alert reasons (any one fires an alert):
   (c) news_dump_auto.json missing or _meta.fetched_at older than max_age -> "input dump stale"
   (d) dashboard_universe.json missing or generated_at older than max_age -> "universe-stale ..."
   (e) last_status == "degraded" (sanctioned sheet-write failed last cycle) -> "sheet-write-failed ..."
+  (f) news_refresh.dashboard_drift present (81 found gating board drift last cycle) -> "dashboard-drift ..."
 
 Degrade-safe: any missing / malformed / unparseable file is TREATED AS AN ALERT
 REASON, never a crash. This is a watchdog — failing silent is the one thing it
@@ -58,6 +61,13 @@ HEARTBEAT_LOG = STATE / "heartbeat.log"
 UNIVERSE_MANIFEST = MANIFESTS / "dashboard_universe.json"
 LAST_STATUS = STATE / "news_refresh.last_status"
 SHEET_WRITE_FAIL = STATE / "news_refresh.sheet_write_fail"
+# PW-6 probe: the dashboard-drift marker 73's stage 6d writes when the read-only whole-board audit
+# (81_audit_dashboard_consistency) finds GATING drift (its classes 1/2/5: cell≠dossier render /
+# verdict-word mismatch / rank inversion). Its presence == the LOCKED board drifted from the dossier
+# source of truth. Distinct from DEGRADED (stale input) and the sheet-write-fail (a failed write):
+# a drift is a data-hygiene alert, not a loop stop-condition — 73 writes it WITHOUT touching
+# last_status. This probe fires on the marker's presence and is quiet when it's absent (clean board).
+DASHBOARD_DRIFT = STATE / "news_refresh.dashboard_drift"
 
 DEFAULT_MAX_AGE_HOURS = 30
 # Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
@@ -169,6 +179,7 @@ def collect_reasons(
     universe_manifest_path: Path = UNIVERSE_MANIFEST,
     last_status_path: Path = LAST_STATUS,
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
+    dashboard_drift_path: Path = DASHBOARD_DRIFT,
 ) -> list[str]:
     """Return the list of alert reasons. Empty list == healthy.
 
@@ -328,6 +339,25 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"sheet-write-failed (status check failed: {e})")
 
+    # (f) DASHBOARD DRIFT (PW-6): 73's stage 6d wrote news_refresh.dashboard_drift because the
+    #     read-only whole-board audit (81) found GATING drift (its classes 1/2/5 — cell≠dossier
+    #     render / verdict-word mismatch / rank inversion). The marker's PRESENCE is the alert; we
+    #     surface its first line (the reason 73 wrote). Marker ABSENT == clean board (73 clears it at
+    #     cycle start and only re-writes it on a gating-drift audit). Mirrors the DEGRADED (b) /
+    #     sheet-write-fail (e) marker-presence pattern; degrade-safe on an unreadable body.
+    try:
+        if dashboard_drift_path.exists():
+            first_line = ""
+            try:
+                body = dashboard_drift_path.read_text(encoding="utf-8").strip()
+                first_line = body.splitlines()[0].strip() if body else ""
+            except Exception:  # noqa: BLE001
+                first_line = "(marker present, body unreadable)"
+            first_line = first_line or "(marker present, empty)"
+            reasons.append(f"dashboard-drift: {first_line}")
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"dashboard-drift (marker check failed: {e})")
+
     return reasons
 
 
@@ -343,6 +373,7 @@ def run_check(
     universe_manifest_path: Path = UNIVERSE_MANIFEST,
     last_status_path: Path = LAST_STATUS,
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
+    dashboard_drift_path: Path = DASHBOARD_DRIFT,
 ) -> int:
     """Run the watchdog. Returns exit code (0 healthy, 1 alert)."""
     if now is None:
@@ -357,6 +388,7 @@ def run_check(
         universe_manifest_path=universe_manifest_path,
         last_status_path=last_status_path,
         sheet_write_fail_path=sheet_write_fail_path,
+        dashboard_drift_path=dashboard_drift_path,
     )
 
     # Best-effort read of last_success age for the healthy message.
@@ -437,12 +469,13 @@ def _run_tests() -> int:
         path.write_text(json.dumps({"_meta": {"fetched_at": iso(dt)}}), encoding="utf-8")
 
     def _run(**kw) -> int:
-        """run_check wrapper that ISOLATES the three PW-19 probe paths by default.
+        """run_check wrapper that ISOLATES the PW-19 (d/e) + PW-6 (f) probe paths by default.
 
-        The existing tests only inject the original 4 paths; without this, the new probes (d/e)
-        would read the LIVE manifest/status and break isolation + those tests. So unless a test
-        overrides them, we seed HEALTHY fixtures (fresh manifest, status='done', no sheet-write-fail)
-        in the SAME isolated state dir the test's log_path lives in — keeping every test hermetic.
+        The original tests only inject the first 4 paths; without this, the newer probes (d/e/f)
+        would read the LIVE manifest/status/marker and break isolation + those tests. So unless a
+        test overrides them, we seed a HEALTHY state (fresh manifest, status='done', no
+        sheet-write-fail, no dashboard-drift marker) in the SAME isolated state dir the test's
+        log_path lives in — keeping every test hermetic.
         """
         state = Path(kw["log_path"]).parent
         if "universe_manifest_path" not in kw:
@@ -458,6 +491,8 @@ def _run_tests() -> int:
             kw["last_status_path"] = st
         if "sheet_write_fail_path" not in kw:
             kw["sheet_write_fail_path"] = state / "news_refresh.sheet_write_fail"  # absent
+        if "dashboard_drift_path" not in kw:
+            kw["dashboard_drift_path"] = state / "news_refresh.dashboard_drift"  # absent == clean
         return run_check(**kw)
 
     # --- Test 1: fresh last_success + fresh dump -> OK / exit 0 / no notify.
@@ -774,6 +809,86 @@ def _run_tests() -> int:
         )
         check("(PW-19 e) last_status=done -> exit 0 (no sheet-write alert)", rc == 0)
         check("(PW-19 e) last_status=done -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 11 (PW-6 probe f): dashboard-drift MARKER present (81 found gating board drift)
+    #     alerts, and the marker's first line is surfaced. Everything else healthy -> ONLY (f) fires.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        drift = tmp / "news_refresh.dashboard_drift"
+        # 73's stage 6d writes the header line first ('dashboard-drift <ts>'), then the reason line.
+        # The probe surfaces the FIRST line (mirroring the DEGRADED/sheet-write-fail probes), so the
+        # header line — which carries the 'dashboard-drift' marker + timestamp — is what gets shown.
+        drift.write_text("dashboard-drift 2026-07-04T10:00:00+05:30\n"
+                         "reason: 81 audit found gating drift (classes 1/2/5) — see report\n",
+                         encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            dashboard_drift_path=drift,
+        )
+        check("(PW-6 f) dashboard-drift marker present -> exit 1", rc == 1)
+        check("(PW-6 f) dashboard-drift marker present -> notified", len(notifier.calls) == 1)
+        check(
+            "(PW-6 f) dashboard-drift marker -> 'dashboard-drift' reason + first line surfaced",
+            bool(notifier.calls) and "dashboard-drift:" in notifier.calls[0][1]
+            and "2026-07-04T10:00:00+05:30" in notifier.calls[0][1],
+        )
+
+    # --- Test 11b (PW-6 probe f): NO drift marker (clean board) -> quiet (exit 0, no notify).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            dashboard_drift_path=tmp / "absent.dashboard_drift",  # clean board == no marker
+        )
+        check("(PW-6 f) no drift marker (clean board) -> exit 0 (no alert)", rc == 0)
+        check("(PW-6 f) no drift marker -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 11c (PW-6 probe f): marker present but EMPTY body -> still alerts (degrade-safe),
+    #     with a fallback reason (never silent, never a crash).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        drift = tmp / "news_refresh.dashboard_drift"
+        drift.write_text("", encoding="utf-8")   # present but empty
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            dashboard_drift_path=drift,
+        )
+        check("(PW-6 f) empty drift marker -> still exit 1 (degrade-safe, never silent)", rc == 1)
+        check(
+            "(PW-6 f) empty drift marker -> 'dashboard-drift' reason with fallback body",
+            bool(notifier.calls) and "dashboard-drift" in notifier.calls[0][1],
+        )
+
+    # --- Test 11d (PW-6 integration): a fully-healthy loop (fresh success/dump/manifest,
+    #     status=done, no sheet-write-fail, NO drift marker) -> exit 0, quiet. Proves the drift
+    #     probe adds NO false positive to an otherwise-green watchdog run.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(  # _run seeds fresh manifest/status/absent-fail/absent-drift by default
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+        )
+        check("(PW-6 f) all-green loop incl. clean board -> exit 0", rc == 0)
+        check("(PW-6 f) all-green loop -> no notification", len(notifier.calls) == 0)
 
     print()
     if failed == 0:
