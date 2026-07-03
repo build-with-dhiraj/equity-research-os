@@ -1,8 +1,16 @@
 // Multi-insert into 🔍 Conviction & MoS v2 (gid 1264181600), plain-values 21 cols A..U.
-// Reads current data rows, builds the new companion order (/tmp/order7_comp.json, includes PW),
-// inserting the 7 new rows (/tmp/conv7_rows.json — 20 values B..U; rank prepended from order),
-// then rewrites the whole data block A2.. in rank order. Values only (USER_ENTERED) so per-row
-// formatting is preserved.
+// Reads current data rows, builds the new companion order, inserting the new rows (20 values
+// B..U; rank prepended from order), then rewrites the whole data block A2.. in rank order.
+// Values only (USER_ENTERED) so per-row formatting is preserved.
+//
+// PW-10 (E1/E2): the companion ORDER is read from the CANONICAL, tag-named order file
+//   extracted/portfolio/comp_order_<tag>.json
+// via COMP_ORDER_FILE (set by 82_rerank_guard.js _live_publish) or a positional arg — NOT the
+// mutable /tmp/order31_comp.json. A stale/left-over /tmp order file (from an earlier or aborted
+// run) could otherwise silently re-order this tab against a DIFFERENT order than the dashboard.
+// The legacy /tmp path is kept ONLY as a last-resort fallback for ad-hoc manual runs.
+//   node multi_insert_conv.js [orderFile] [newRowsFile] [--dry-run]
+//   COMP_ORDER_FILE=/abs/comp_order_<tag>.json CONV_ROWS_FILE=/abs/conv_new_<tag>.json node multi_insert_conv.js
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
 import path from "node:path";
@@ -15,8 +23,17 @@ const auth = new google.auth.OAuth2(c.client_id, c.client_secret);
 auth.setCredentials({ refresh_token: c.refresh_token });
 const sheets = google.sheets({ version: "v4", auth });
 
-const order = JSON.parse(await fs.readFile("/tmp/order31_comp.json", "utf8"));
-const newRows = JSON.parse(await fs.readFile("/tmp/conv31_rows.json", "utf8")); // {TICKER:[20 vals B..U]}
+// Resolve the order file: positional arg > COMP_ORDER_FILE env > legacy /tmp fallback.
+const nonFlagArgs = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const ORDER_FILE = nonFlagArgs[0] || process.env.COMP_ORDER_FILE || "/tmp/order31_comp.json";
+const CONV_ROWS_FILE = nonFlagArgs[1] || process.env.CONV_ROWS_FILE || "/tmp/conv31_rows.json";
+if (ORDER_FILE === "/tmp/order31_comp.json") {
+  console.error("[multi_insert_conv][warn] falling back to legacy /tmp/order31_comp.json — " +
+    "prefer COMP_ORDER_FILE=extracted/portfolio/comp_order_<tag>.json (the canonical order).");
+}
+console.log(`order file: ${ORDER_FILE}`);
+const order = JSON.parse(await fs.readFile(ORDER_FILE, "utf8"));
+const newRows = JSON.parse(await fs.readFile(CONV_ROWS_FILE, "utf8")); // {TICKER:[20 vals B..U]}
 
 // read current rows (rank 1..N at sheet rows 2..N+1)
 const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:U400`, valueRenderOption: "UNFORMATTED_VALUE" });

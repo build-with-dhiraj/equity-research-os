@@ -1,8 +1,17 @@
 // Multi-insert into Buffett-Munger Deep Ranking (gid 508986127), 23 cols A..W.
-// Re-stamps col A rank for shifted rows, adds the 7 new rows (C&W prose, /tmp/deep7_rows.json
-// = 22 vals B..W; rank prepended), and writes the whole block in rank order (= the sort, so
-// dashboard view-links resolve: row = rank+1). Values only (USER_ENTERED) preserves formatting.
+// Re-stamps col A rank for shifted rows, adds the new rows (C&W prose, 22 vals B..W; rank
+// prepended), and writes the whole block in rank order (= the sort, so dashboard view-links
+// resolve: row = rank+1). Values only (USER_ENTERED) preserves formatting.
 // Col I (verdict/tier) for existing rows is unchanged (carried byte-for-byte; no grade changes).
+//
+// PW-10 (E1/E2): the companion ORDER is read from the CANONICAL, tag-named order file
+//   extracted/portfolio/comp_order_<tag>.json
+// via COMP_ORDER_FILE (set by 82_rerank_guard.js _live_publish) or a positional arg — NOT the
+// mutable /tmp/order31_comp.json. A stale/left-over /tmp order file (from an earlier or aborted
+// run) could otherwise silently re-order this tab against a DIFFERENT order than the dashboard.
+// The legacy /tmp path is kept ONLY as a last-resort fallback for ad-hoc manual runs.
+//   node multi_insert_deep.js [orderFile] [newRowsFile] [--dry-run]
+//   COMP_ORDER_FILE=/abs/comp_order_<tag>.json DEEP_ROWS_FILE=/abs/deep_new_<tag>.json node multi_insert_deep.js
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
 import path from "node:path";
@@ -15,8 +24,17 @@ const auth = new google.auth.OAuth2(c.client_id, c.client_secret);
 auth.setCredentials({ refresh_token: c.refresh_token });
 const sheets = google.sheets({ version: "v4", auth });
 
-const order = JSON.parse(await fs.readFile("/tmp/order31_comp.json", "utf8"));
-const newRows = JSON.parse(await fs.readFile("/tmp/deep31_rows.json", "utf8")); // {TICKER:[22 vals B..W]}
+// Resolve the order file: positional arg > COMP_ORDER_FILE env > legacy /tmp fallback.
+const nonFlagArgs = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const ORDER_FILE = nonFlagArgs[0] || process.env.COMP_ORDER_FILE || "/tmp/order31_comp.json";
+const DEEP_ROWS_FILE = nonFlagArgs[1] || process.env.DEEP_ROWS_FILE || "/tmp/deep31_rows.json";
+if (ORDER_FILE === "/tmp/order31_comp.json") {
+  console.error("[multi_insert_deep][warn] falling back to legacy /tmp/order31_comp.json — " +
+    "prefer COMP_ORDER_FILE=extracted/portfolio/comp_order_<tag>.json (the canonical order).");
+}
+console.log(`order file: ${ORDER_FILE}`);
+const order = JSON.parse(await fs.readFile(ORDER_FILE, "utf8"));
+const newRows = JSON.parse(await fs.readFile(DEEP_ROWS_FILE, "utf8")); // {TICKER:[22 vals B..W]}
 
 const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:W400`, valueRenderOption: "UNFORMATTED_VALUE" });
 const rows = (cur.data.values || []).filter(r => r.length && /^\d+$/.test(String(r[0]))).map(r => { const x = r.slice(); while (x.length < 23) x.push(""); return x; });
