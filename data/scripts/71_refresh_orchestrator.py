@@ -57,7 +57,7 @@ import re
 import sqlite3
 import subprocess
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -81,6 +81,21 @@ from coln_iv_event_gate import is_earning_power_event  # noqa: E402  (pure logic
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
 # Conviction → required MoS (mirrors dossier_fm.REQ_MOS_BY_CONV; used to build head_patch).
 REQ_MOS_BY_CONV = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
+
+# ---------------------------------------------------------------------------
+# PW-20: event-lifecycle constants (checked ≠ processed; onboard backfill; drain).
+# ---------------------------------------------------------------------------
+# ONBOARDING BACKFILL (dossier_since): a freshly-graded name whose dossier `graded` is within
+# ONBOARD_RECENT_DAYS and that has NO prior swept `last_event_checked` gets a fetch/triage window
+# that starts BACKFILL_DAYS before its grade date, so the pre-onboard filings that justified
+# onboarding are visible on the first cycle instead of being cut off at `graded`. This bounds the
+# FETCH window only — the regrade queue (open_triage_events) is NOT event_date-gated at all.
+ONBOARD_RECENT_DAYS = 7        # "freshly onboarded" = graded within this many days
+BACKFILL_DAYS = 90             # first-cycle window starts graded − this many days
+# DRAIN (--drain-dry-run): the founder-gated backlog planner. RED first, then MATERIAL, oldest
+# event_date first within severity; sliced into ~DRAIN_BUDGET consults/day. The dry-run consults
+# NOTHING; an actual drain start is gated behind DRAIN_GO=1 (default OFF).
+DRAIN_BUDGET = 25              # ~consults/day the founder-gated drain would spend
 
 
 # ---------------------------------------------------------------------------
@@ -140,11 +155,70 @@ def connect(db_path: Path) -> sqlite3.Connection:
     return con
 
 
-def dossier_since(fm: dict, con: sqlite3.Connection, ticker: str) -> str:
-    """Recency lower bound = max(graded, last_event_checked) for the ticker.
+def ensure_processed_column(con: sqlite3.Connection) -> None:
+    """Idempotently add the PW-20 `last_event_processed` column to the `swept` table.
 
-    Reads the dossier frontmatter (graded / last_event_checked) and the event-index
-    `swept` cursor, returning the latest ISO date (date-only)."""
+    PW-20 introduces a per-ticker PROCESSED watermark that is DISTINCT from the `swept`
+    "checked" stamp (`last_event_checked`). The checked stamp advances every cycle (proves
+    "we looked"); the processed watermark advances ONLY when an event is actually routed
+    (applied-L1 / queued-L2) — so it records "we acted through here", not merely "we looked".
+
+    Guarded so it is a no-op on an already-migrated DB and safe on the throwaway `swept`
+    tables that 71/72/83 create with only (ticker, last_event_checked): a missing column is
+    added; an existing one is left alone. Never raises on a table that lacks the column."""
+    cols = {r["name"] for r in con.execute("PRAGMA table_info(swept)").fetchall()}
+    if "last_event_processed" not in cols:
+        con.execute("ALTER TABLE swept ADD COLUMN last_event_processed TIMESTAMP")
+        con.commit()
+
+
+def _onboard_backfill_floor(fm: dict, con: sqlite3.Connection, ticker: str) -> str | None:
+    """Return the graded−BACKFILL_DAYS floor for a FRESHLY-ONBOARDED name, else None.
+
+    A name qualifies iff: (a) its dossier `graded` date parses AND is within
+    ONBOARD_RECENT_DAYS of today, AND (b) it has NO prior swept `last_event_checked` row
+    (never swept before → this is its first cycle). Then the FETCH/triage window starts
+    BACKFILL_DAYS before the grade date so the pre-onboard filings that justified onboarding
+    are visible on the first cycle instead of being truncated at `graded`.
+
+    Returns an ISO date string (graded − BACKFILL_DAYS) or None when the name is not a
+    fresh onboard (so dossier_since falls back to its normal max()-of-candidates)."""
+    graded = (fm.get("graded") or "").strip()[:10]
+    if not re.match(r"\d{4}-\d{2}-\d{2}", graded):
+        return None
+    try:
+        graded_d = date.fromisoformat(graded)
+    except ValueError:
+        return None
+    # Only "freshly graded" names qualify (an old dossier re-swept must not reopen a 90-day
+    # window every time it happens to lack a swept row).
+    if (date.today() - graded_d).days > ONBOARD_RECENT_DAYS:
+        return None
+    row = con.execute(
+        "SELECT last_event_checked FROM swept WHERE ticker = ?", (ticker,)
+    ).fetchone()
+    if row and row["last_event_checked"]:
+        return None                       # already swept once → not a first cycle
+    return (graded_d - timedelta(days=BACKFILL_DAYS)).isoformat()
+
+
+def dossier_since(fm: dict, con: sqlite3.Connection, ticker: str) -> str:
+    """FETCH-freshness lower bound for the ticker (NOT the regrade-queue gate — PW-20).
+
+    Normal case: max(graded, last_event_checked-fm, swept.last_event_checked) — the latest
+    ISO date the loop has already covered. ONBOARDING BACKFILL: a freshly-graded name (graded
+    within ONBOARD_RECENT_DAYS) that has NEVER been swept instead starts at graded−BACKFILL_DAYS
+    so its pre-onboard filings are visible on the first cycle (see _onboard_backfill_floor).
+
+    IMPORTANT (PW-20): this window bounds what the loop FETCHES/looks at; it NO LONGER gates
+    which 'new' events are eligible for triage. The regrade queue is open_triage_events(), which
+    keys purely on applied_state='new' AND severity!='INFO' regardless of event_date — so a
+    backdated MATERIAL event that predates this window is still caught."""
+    backfill = _onboard_backfill_floor(fm, con, ticker)
+    if backfill is not None:
+        # Fresh onboard, never swept: the −90d backfill floor IS the window (a fresh-onboard
+        # dossier has graded ≈ today with no prior coverage, so there is nothing later to beat).
+        return backfill
     candidates = []
     for key in ("graded", "last_event_checked"):
         v = (fm.get(key) or "").strip()[:10]
@@ -158,11 +232,43 @@ def dossier_since(fm: dict, con: sqlite3.Connection, ticker: str) -> str:
     return max(candidates) if candidates else "0001-01-01"
 
 
-def open_material_events(con: sqlite3.Connection, ticker: str, since_iso: str) -> list:
-    """MATERIAL/RED events for a ticker since `since_iso`, NOT already routed.
+def open_triage_events(con: sqlite3.Connection, ticker: str) -> list:
+    """PW-20 REGRADE QUEUE: every un-routed MATERIAL/RED event for a ticker, ANY date.
 
-    Idempotency: rows whose applied_state is already 'applied-L1' or 'queued-L2' are
-    excluded so re-runs never re-route them."""
+    This is the load-bearing decoupling. The OLD open_material_events() gated candidates on
+    `event_date >= since`, so once the swept cursor advanced to today, any event older than
+    the run day became permanently invisible to triage (the 461-event backlog). The regrade
+    queue must be bounded by what has been ROUTED, not by the fetch cursor: an event is a
+    triage candidate iff its applied_state is still 'new' AND it is material (severity != INFO),
+    regardless of event_date vs the fetch window.
+
+    Idempotency is preserved by keying on applied_state (rows already 'applied-L1'/'queued-L2'
+    are excluded), and per-ticker forward progress is recorded by the PROCESSED watermark
+    (stamp_processed) — NOT by the swept 'checked' stamp. Ordered RED-first, then oldest
+    event_date first (drain order), so the single event picked per cycle is the most severe /
+    oldest still open. NULL event_date sorts last within its severity (never fabricated)."""
+    return con.execute(
+        """
+        SELECT * FROM events
+        WHERE ticker = ?
+          AND severity != 'INFO'
+          AND applied_state = 'new'
+        ORDER BY
+          CASE severity WHEN 'RED' THEN 0 WHEN 'MATERIAL' THEN 1 ELSE 2 END ASC,
+          (event_date IS NULL) ASC,
+          event_date ASC,
+          headline ASC
+        """,
+        (ticker,),
+    ).fetchall()
+
+
+def open_material_events(con: sqlite3.Connection, ticker: str, since_iso: str) -> list:
+    """DEPRECATED by PW-20 (kept for back-compat / external callers).
+
+    The since-window gate this applied is exactly the cursor bug: it hid every event older
+    than the fetch cursor from triage. run() now uses open_triage_events() (no date gate).
+    Retained only so any out-of-tree caller does not break; NOT used by the orchestrator."""
     return con.execute(
         """
         SELECT * FROM events
@@ -178,6 +284,11 @@ def open_material_events(con: sqlite3.Connection, ticker: str, since_iso: str) -
 
 
 def stamp_swept(con: sqlite3.Connection, ticker: str, today_iso: str) -> None:
+    """Advance the per-ticker 'checked' stamp (proves "we looked this cycle").
+
+    PW-20: this is the CHECKED record only. It advances every cycle for every swept name and
+    NO LONGER gates triage (open_triage_events ignores it). Forward progress on actually
+    routing an event is recorded separately by stamp_processed()."""
     con.execute(
         """
         INSERT INTO swept (ticker, last_event_checked) VALUES (?, ?)
@@ -187,12 +298,128 @@ def stamp_swept(con: sqlite3.Connection, ticker: str, today_iso: str) -> None:
     )
 
 
+def stamp_processed(con: sqlite3.Connection, ticker: str, iso: str) -> None:
+    """Advance the per-ticker PROCESSED watermark — ONLY when an event was actually routed.
+
+    PW-20: distinct from stamp_swept. Callers invoke this after an event transitions to
+    applied-L1 or queued-L2, so the watermark records "we acted through here". It monotonically
+    advances (keeps the max of the existing value and `iso`). Degrade-safe: it ensures the
+    column exists first, so it is a no-op-safe on a throwaway swept table."""
+    ensure_processed_column(con)
+    con.execute(
+        """
+        INSERT INTO swept (ticker, last_event_checked, last_event_processed)
+        VALUES (?, ?, ?)
+        ON CONFLICT(ticker) DO UPDATE SET
+          last_event_processed = MAX(
+            COALESCE(swept.last_event_processed, ''), excluded.last_event_processed)
+        """,
+        (ticker, iso, iso),
+    )
+
+
 def mark_event_state(con: sqlite3.Connection, ev: sqlite3.Row, new_state: str) -> None:
     con.execute(
         "UPDATE events SET applied_state = ? "
         "WHERE ticker = ? AND event_date = ? AND headline = ?",
         (new_state, ev["ticker"], ev["event_date"], ev["headline"]),
     )
+
+
+# ---------------------------------------------------------------------------
+# PW-20: DRAIN mechanics — founder-gated backlog planner.
+#
+# The 461-event backlog cannot be drained in one cycle (each MATERIAL/RED event that needs a
+# regrade costs a binding consult, bounded by 74_token_guard's budget). The DRAIN is the plan to
+# work it down over several days, RED-first / oldest-first, ~DRAIN_BUDGET consults/day.
+#
+# --drain-dry-run: list the CURRENT backlog in drain order + the day-bucket slicing, consulting
+# NOTHING and writing NOTHING (a read-only SELECT against the event index). Founder reviews it,
+# then starts the real drain by exporting DRAIN_GO=1 (default OFF; refuses politely otherwise).
+# We build ONLY the dry-run + the gate here — the actual drain execution is out of scope for PW-20.
+# ---------------------------------------------------------------------------
+def drain_backlog_rows(con: sqlite3.Connection,
+                       universe: set[str] | None = None) -> list[sqlite3.Row]:
+    """READ-ONLY: the current 'new' MATERIAL/RED backlog in DRAIN order.
+
+    Order = RED before MATERIAL, then oldest event_date first within each severity (NULL dates
+    last), then ticker/headline for a stable tie-break. Optionally restrict to `universe` (the
+    swept set) so off-universe rows are not planned. Consults nothing, writes nothing."""
+    rows = con.execute(
+        """
+        SELECT ticker, event_date, event_type, severity, source, headline
+        FROM events
+        WHERE applied_state = 'new' AND severity != 'INFO'
+        ORDER BY
+          CASE severity WHEN 'RED' THEN 0 WHEN 'MATERIAL' THEN 1 ELSE 2 END ASC,
+          (event_date IS NULL) ASC,
+          event_date ASC,
+          ticker ASC,
+          headline ASC
+        """
+    ).fetchall()
+    if universe is not None:
+        rows = [r for r in rows if (r["ticker"] or "").upper() in universe]
+    return rows
+
+
+def drain_plan(con: sqlite3.Connection, *, budget: int = DRAIN_BUDGET,
+               universe: set[str] | None = None) -> dict:
+    """Assemble the drain plan (counts by severity, ordered rows, day-bucket slicing).
+
+    Pure read-model over drain_backlog_rows — NO consult, NO write. `budget` slices the ordered
+    backlog into ~budget-sized day buckets (day 1 = the first `budget` rows, etc.)."""
+    rows = drain_backlog_rows(con, universe=universe)
+    by_sev = {"RED": 0, "MATERIAL": 0}
+    for r in rows:
+        by_sev[r["severity"]] = by_sev.get(r["severity"], 0) + 1
+    n = len(rows)
+    days = (n + budget - 1) // budget if budget > 0 else (1 if n else 0)
+    return {
+        "total": n,
+        "by_severity": by_sev,
+        "budget_per_day": budget,
+        "days_to_drain": days,
+        "rows": rows,
+        "span": ((rows[0]["event_date"] if rows else None),
+                 (rows[-1]["event_date"] if rows else None)),
+    }
+
+
+def print_drain_plan(plan: dict, *, top: int = 10) -> None:
+    """Print the drain plan (read-only). Shows counts, the ~budget/day slicing, and the first
+    `top` rows in drain order (RED first, oldest first)."""
+    print("=" * 78)
+    print(f"71_refresh_orchestrator — DRAIN DRY-RUN  ({datetime.now():%Y-%m-%d %H:%M})  "
+          f"[read-only; consulted NOTHING]")
+    print("=" * 78)
+    bysev = plan["by_severity"]
+    print(f"backlog (applied_state='new', severity!=INFO): {plan['total']} events  "
+          f"(RED={bysev.get('RED', 0)}  MATERIAL={bysev.get('MATERIAL', 0)})")
+    lo, hi = plan.get("span", (None, None))
+    print(f"event_date span: {lo or '—'} .. {hi or '—'}")
+    print(f"drain rate: ~{plan['budget_per_day']} consults/day  →  "
+          f"~{plan['days_to_drain']} day(s) to fully drain")
+    print("-" * 78)
+    print(f"DRAIN ORDER (RED first, then MATERIAL; oldest event_date first) — top {top}:")
+    budget = max(1, plan["budget_per_day"])
+    for i, r in enumerate(plan["rows"][:top]):
+        day = i // budget + 1
+        subj = (r["headline"] or "")[:64]
+        print(f"  {i+1:>3}. [day {day}] {r['severity']:<8} {r['event_date'] or '????-??-??'}  "
+              f"{r['ticker']:<12} {r['event_type']:<10} {subj}")
+    if plan["total"] > top:
+        print(f"  … and {plan['total'] - top} more (full order available in the query).")
+    print("-" * 78)
+    print("This is a PLAN ONLY. No consult ran, no state changed. To START the real drain, set "
+          "DRAIN_GO=1 (default OFF).")
+    print("=" * 78)
+
+
+def drain_go_enabled() -> bool:
+    """True iff the founder has explicitly armed the real drain (env DRAIN_GO=1). Default OFF."""
+    import os
+    return os.environ.get("DRAIN_GO", "0") == "1"
 
 
 # ---------------------------------------------------------------------------
@@ -669,6 +896,7 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         return {"paused": True, "stamped": [], "applied_l1": [], "queued_l2": []}
 
     con = connect(db_path)
+    ensure_processed_column(con)   # PW-20: guarantee the processed-watermark column exists
     dossiers = load_all_dossiers()
     universe = sweep_tickers()
     if only_ticker:
@@ -685,10 +913,15 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         fp, fm, text = dossiers[ticker]
         body = text  # full text; get_iv_triple/extract operate on body-only internally
 
+        # PW-20: `since` is the FETCH-freshness lower bound (for logging / onboarding backfill);
+        # it NO LONGER gates the regrade queue. Triage candidates come from open_triage_events,
+        # which keys purely on applied_state='new' AND severity!='INFO' — so a backdated MATERIAL
+        # event older than the fetch cursor is still caught (this is the 461-backlog fix).
         since = dossier_since(fm, con, ticker)
-        events = open_material_events(con, ticker, since)
+        events = open_triage_events(con, ticker)
 
-        # L0: stamp the cursor for EVERY swept held name (proves "checked").
+        # L0: stamp the CHECKED cursor for EVERY swept held name (proves "we looked"). This is
+        # distinct from the PROCESSED watermark (stamped only when an event is actually routed).
         stamp_swept(con, ticker, today_iso)
         summary["stamped"].append(ticker)
         stale = days_stale(fm, today)
@@ -697,11 +930,13 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
             log_row({"ts": today_iso, "ticker": ticker, "status": "stamped",
                      "event_date": None, "event_type": None, "severity": None,
                      "source": None, "days_stale": stale, "proposed_delta": None,
-                     "mode": summary["mode"]}, log_path)
+                     "since": since, "mode": summary["mode"]}, log_path)
             continue
 
-        # Process the single most-recent open MATERIAL event (highest precision first).
-        ev = max(events, key=lambda r: (r["event_date"], SEVERITY_RANK[r["severity"]]))
+        # Process ONE open MATERIAL event per ticker/cycle in DRAIN order: open_triage_events
+        # already returns RED-first, then oldest event_date first, so the head of the list is the
+        # most-severe / oldest still-open event — exactly the one the drain would pick next.
+        ev = events[0]
 
         # ---- Phase-3 IV-EVENT branch (ADDITIVE; fires before the generic delta) ----
         # An EARNING-POWER event re-enters the Stage-3 machinery (binding consult + 80 +
@@ -747,6 +982,9 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
                 continue
             out = write_pending(ticker, ev, decision, head_patch, pending_dir)
             mark_event_state(con, ev, "queued-L2")
+            # PW-20: an event was actually ROUTED → advance the processed watermark (distinct
+            # from the checked stamp). Use the event's own date (today when it is undated).
+            stamp_processed(con, ticker, ev["event_date"] or today_iso)
             con.commit()
             summary["queued_l2"].append((ticker, str(out)))
             log_row({"ts": today_iso, "ticker": ticker, "status": "queued-L2",
@@ -775,6 +1013,8 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         if apply:
             _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
             mark_event_state(con, ev, "applied-L1")
+            # PW-20: routed (applied-L1) → advance the processed watermark.
+            stamp_processed(con, ticker, ev["event_date"] or today_iso)
             con.commit()
             status = "applied-L1"
         else:
@@ -879,6 +1119,8 @@ def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
         out = write_pending(ticker, ev, decision, head_patch, pending_dir)
         try:
             mark_event_state(con, ev, "queued-L2")
+            # PW-20: IV-event routed to pending (queued-L2) → advance processed watermark.
+            stamp_processed(con, ticker, ev["event_date"] or today_iso)
         except Exception:
             pass
         summary["queued_l2"].append((ticker, str(out)))
@@ -915,6 +1157,8 @@ def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
         _apply_iv_regrade(ticker, fm, body, decision, thesis, head_patch)
         try:
             mark_event_state(con, ev, "applied-L1")
+            # PW-20: IV-event auto-applied (applied-L1) → advance processed watermark.
+            stamp_processed(con, ticker, ev["event_date"] or today_iso)
         except Exception:
             pass
         status = "iv-event-applied"
@@ -1612,6 +1856,190 @@ def test_mode() -> int:
           f"ROIC<12->2({c2}), weakFCF->2({c3}), bankROE<Ke->2({c4}), healthy keeps 4({c5})")
     ok &= cond
 
+    # =======================================================================
+    # PW-20 — event-lifecycle repair: checked ≠ processed, onboarding backfill, drain planner.
+    # All offline (throwaway DBs, injected decisions, captured stdout). NO consult, NO drain,
+    # NO real dossier/sheet write. Covers spec tests (a) backdated selection, (c) onboard −90d
+    # window, (d) --drain-dry-run RED-first / zero consults. The assertions above stay green.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  PW-20 — checked≠processed / onboard backfill / drain dry-run (offline)")
+    print("-" * 64)
+    today_iso_t = date.today().isoformat()
+    d5_t = (date.today() - timedelta(days=5)).isoformat()    # 5 days old
+    d40_t = (date.today() - timedelta(days=40)).isoformat()
+
+    # ---- (a) BACKDATED SELECTION: a 5-day-old MATERIAL event, applied_state='new', with the
+    #          swept CURSOR ALREADY AT TODAY, is STILL selected for triage. This is the core
+    #          decoupling: pre-diff, stamp_swept(today) + the since-window hid it forever; now
+    #          open_triage_events keys on 'new' regardless of event_date vs the cursor. The
+    #          injected decision stubs the consult path (no brain). ----
+    db_bd = tmp / "pw20_backdated.sqlite"
+    _fresh_db(db_bd)
+    cbd = connect(db_bd)
+    # cursor already advanced to today (the exact condition that used to drop the event).
+    cbd.execute("INSERT INTO swept(ticker,last_event_checked) VALUES(?,?)", (tk, today_iso_t))
+    cbd.execute(
+        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+        (tk, d5_t, "RESULTS", "MATERIAL", "indmoney", None,
+         "BACKDATED MATERIAL 5d old (cursor already at today)", "test fixture",
+         datetime.now().isoformat(timespec="seconds")))
+    cbd.commit()
+    # open_triage_events must return the backdated event even though the cursor == today.
+    sel = open_triage_events(cbd, tk)
+    cbd.close()
+    cond = (len(sel) == 1 and sel[0]["event_date"] == d5_t
+            and sel[0]["applied_state"] == "new")
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) backdated 'new' MATERIAL (cursor@today) IS "
+          f"selected by open_triage_events (date-gate decoupled)")
+    ok &= cond
+    # and run() routes it (injected forced-L2 decision → queued-L2), proving end-to-end triage.
+    before_bd = dpath.read_bytes()
+    pend_bd = tmp / "pending_pw20_backdated"
+    summ_bd = run(db_bd, apply=False, apply_sheet=False, injected=injected, only_ticker=tk,
+                  pending_dir=pend_bd, log_path=tmp / "log_pw20_bd.jsonl")
+    cbd = connect(db_bd)
+    st_bd = cbd.execute("SELECT applied_state FROM events WHERE ticker=? AND event_date=?",
+                        (tk, d5_t)).fetchone()
+    cbd.close()
+    cond = (st_bd and st_bd["applied_state"] == "queued-L2"
+            and any(t == tk for t, _ in summ_bd.get("queued_l2", []))
+            and dpath.read_bytes() == before_bd)
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) run() routes the backdated event to queued-L2 "
+          f"(dossier byte-identical in dry-run)")
+    ok &= cond
+
+    # ---- (a2) PROCESSED WATERMARK is distinct from the CHECKED stamp: routing the event
+    #           advances last_event_processed while last_event_checked stays the swept stamp.
+    #           (Use --apply so the applied-L1 path also exercises stamp_processed; here the L2
+    #           path already advanced it in (a). Assert the column moved to the event date.) ----
+    cbd = connect(db_bd)
+    ensure_processed_column(cbd)
+    wm = cbd.execute("SELECT last_event_checked, last_event_processed FROM swept WHERE ticker=?",
+                     (tk,)).fetchone()
+    cbd.close()
+    cond = (wm is not None and str(wm["last_event_processed"])[:10] == d5_t
+            and str(wm["last_event_checked"])[:10] == today_iso_t)
+    print(f"[{'PASS' if cond else 'FAIL'}] (a2) processed watermark={str(wm['last_event_processed'])[:10] if wm else None} "
+          f"(event date) ≠ checked stamp={str(wm['last_event_checked'])[:10] if wm else None} (today)")
+    ok &= cond
+
+    # ---- (c) ONBOARDING BACKFILL: a freshly-graded name (graded==today) that has NEVER been
+    #          swept gets its window backfilled to graded−90d, so its pre-onboard filings are
+    #          visible on the first cycle. An OLD dossier (graded long ago) or an already-swept
+    #          one does NOT get the backfill. Pure-function test on dossier_since. ----
+    db_ob = tmp / "pw20_onboard.sqlite"
+    _fresh_db(db_ob)
+    cob = connect(db_ob)   # empty swept table → the onboard is "never swept"
+    fresh_fm = {"ticker": "NEWCO", "graded": today_iso_t}
+    since_fresh = dossier_since(fresh_fm, cob, "NEWCO")
+    expected_floor = (date.today() - timedelta(days=BACKFILL_DAYS)).isoformat()
+    cond = since_fresh == expected_floor
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) fresh-onboard (graded today, never swept) window "
+          f"= graded−{BACKFILL_DAYS}d ({since_fresh}, expected {expected_floor})")
+    ok &= cond
+    # an OLD dossier (graded 40d ago, > ONBOARD_RECENT_DAYS) does NOT get the backfill: window is
+    # just its graded date (normal max()-of-candidates behavior), NOT graded−90d.
+    old_fm = {"ticker": "OLDCO", "graded": d40_t}
+    since_old = dossier_since(old_fm, cob, "OLDCO")
+    cond = (since_old == d40_t)
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) old dossier (graded {d40_t}, >{ONBOARD_RECENT_DAYS}d) "
+          f"gets NO backfill (window={since_old}, not graded−90d)")
+    ok &= cond
+    # a freshly-graded name that HAS already been swept (has a last_event_checked row) does NOT
+    # re-open the 90d window — its window is the swept stamp (later than graded−90d).
+    cob.execute("INSERT INTO swept(ticker,last_event_checked) VALUES(?,?)", ("SWEPTCO", today_iso_t))
+    cob.commit()
+    swept_fm = {"ticker": "SWEPTCO", "graded": today_iso_t}
+    since_swept = dossier_since(swept_fm, cob, "SWEPTCO")
+    cob.close()
+    cond = (since_swept == today_iso_t)   # swept stamp (today) beats graded−90d
+    print(f"[{'PASS' if cond else 'FAIL'}] (c) freshly-graded but ALREADY-swept name gets NO "
+          f"backfill (window={since_swept} = swept stamp, not graded−90d)")
+    ok &= cond
+
+    # ---- (d) DRAIN DRY-RUN: the planner lists the backlog RED-first then oldest-first, slices
+    #          by the ~25/day budget, and CONSULTS NOTHING. Build a throwaway backlog and assert
+    #          the plan order + that the print path writes NO state and spawns NO subprocess.
+    #          drain_go_enabled() defaults OFF. ----
+    db_dr = tmp / "pw20_drain.sqlite"
+    _fresh_db(db_dr)
+    cdr = connect(db_dr)
+    drain_rows = [
+        ("REDCO", d40_t, "GOVERNANCE", "RED", "RED governance event (oldest RED)"),
+        ("REDCO2", d5_t, "GOVERNANCE", "RED", "RED event (newer RED)"),
+        ("MATCO", d40_t, "RESULTS", "MATERIAL", "MATERIAL oldest"),
+        ("MATCO2", d5_t, "RESULTS", "MATERIAL", "MATERIAL newer"),
+        ("INFOCO", d40_t, "FILING", "INFO", "INFO never appears in the drain"),
+    ]
+    for tk_, dt_, ty_, sv_, hl_ in drain_rows:
+        cdr.execute(
+            "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+            "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+            (tk_, dt_, ty_, sv_, "indmoney", None, hl_, "x",
+             datetime.now().isoformat(timespec="seconds")))
+    cdr.commit()
+    plan = drain_plan(cdr, budget=DRAIN_BUDGET)
+    cdr.close()
+    order = [(r["severity"], r["ticker"]) for r in plan["rows"]]
+    # expected: both REDs first (oldest→newest), then both MATERIALs (oldest→newest); INFO absent.
+    expected_order = [("RED", "REDCO"), ("RED", "REDCO2"),
+                      ("MATERIAL", "MATCO"), ("MATERIAL", "MATCO2")]
+    cond = (order == expected_order and plan["total"] == 4
+            and plan["by_severity"] == {"RED": 2, "MATERIAL": 2})
+    print(f"[{'PASS' if cond else 'FAIL'}] (d) drain_plan RED-first then oldest-first, INFO "
+          f"excluded (order={order})")
+    ok &= cond
+    # print_drain_plan runs read-only and consults NOTHING: patch subprocess.run in THIS module's
+    # namespace to a tripwire that fails the test if the drain path spawns anything.
+    import io
+    from contextlib import redirect_stdout
+    _spawned = {"hit": False}
+    _saved_run = globals().get("subprocess")
+    class _NoSpawn:
+        def run(self, *a, **k):
+            _spawned["hit"] = True
+            raise AssertionError("drain dry-run spawned a subprocess (must consult NOTHING)")
+        def __getattr__(self, n):
+            return getattr(_saved_run, n)
+    globals()["subprocess"] = _NoSpawn()
+    buf = io.StringIO()
+    try:
+        with redirect_stdout(buf):
+            print_drain_plan(plan)
+    finally:
+        globals()["subprocess"] = _saved_run
+    out = buf.getvalue()
+    cond = (_spawned["hit"] is False and "DRAIN DRY-RUN" in out
+            and "consulted NOTHING" in out and "REDCO" in out
+            and "DRAIN_GO=1" in out)
+    print(f"[{'PASS' if cond else 'FAIL'}] (d) print_drain_plan is read-only (no subprocess "
+          f"spawned; header says consulted NOTHING; RED listed first)")
+    ok &= cond
+    # drain_go_enabled() default OFF (env not set) — the polite refusal path.
+    import os as _os
+    _saved_go = _os.environ.pop("DRAIN_GO", None)
+    try:
+        cond = drain_go_enabled() is False
+    finally:
+        if _saved_go is not None:
+            _os.environ["DRAIN_GO"] = _saved_go
+    print(f"[{'PASS' if cond else 'FAIL'}] (d) drain_go_enabled() defaults OFF (DRAIN_GO unset)")
+    ok &= cond
+    # DRAIN_GO=1 arms it (but the executor is still NOT run here — PW-20 ships planner + gate only).
+    _saved_go2 = _os.environ.get("DRAIN_GO")
+    _os.environ["DRAIN_GO"] = "1"
+    try:
+        cond = drain_go_enabled() is True
+    finally:
+        if _saved_go2 is None:
+            _os.environ.pop("DRAIN_GO", None)
+        else:
+            _os.environ["DRAIN_GO"] = _saved_go2
+    print(f"[{'PASS' if cond else 'FAIL'}] (d) drain_go_enabled() True only when DRAIN_GO=1")
+    ok &= cond
+
     # ---- publish ONE documented example proposal (the only intentional real-state write;
     # the README references it as the live schema example). The test ticker's live proposal
     # stayed in the throwaway dir, so real pending_reviews/<TICKER>.json is never created. ----
@@ -1648,12 +2076,37 @@ def main(argv: list[str]) -> int:
                     help="Kill-switch file (override for isolated tests).")
     ap.add_argument("--inject-decision", default=None,
                     help="Path to a JSON decision fixture (testing only; fabricated path).")
+    ap.add_argument("--drain-dry-run", action="store_true",
+                    help="PW-20: print the current 'new' MATERIAL/RED backlog in DRAIN order "
+                         "(RED first, oldest first) + the ~25-consults/day slicing, then exit. "
+                         "READ-ONLY — consults NOTHING, writes NOTHING. The real drain is gated "
+                         "behind env DRAIN_GO=1 (default OFF).")
     ap.add_argument("--test", action="store_true",
                     help="Forced-L2 self-test on a throwaway DB; real state untouched.")
     args = ap.parse_args(argv)
 
     if args.test:
         return test_mode()
+
+    # PW-20: founder-gated drain. The dry-run plan is always available (read-only). An ACTUAL
+    # drain start requires DRAIN_GO=1; without it we print the plan and refuse to start, politely.
+    if args.drain_dry_run:
+        con = connect(Path(args.db))
+        ensure_processed_column(con)   # harmless; keeps a fresh DB consistent
+        try:
+            universe = sweep_tickers()
+        except Exception:
+            universe = None
+        plan = drain_plan(con, universe=universe)
+        con.close()
+        print_drain_plan(plan)
+        if not drain_go_enabled():
+            print("[drain] DRAIN_GO is not set — this was a DRY-RUN only. No consult ran and no "
+                  "state changed. Re-run with DRAIN_GO=1 to authorize the real drain.")
+        else:
+            print("[drain] DRAIN_GO=1 detected. (PW-20 ships the planner + gate only; the actual "
+                  "drain executor is a separate, founder-supervised step — NOT run here.)")
+        return 0
 
     injected = None
     if args.inject_decision:
