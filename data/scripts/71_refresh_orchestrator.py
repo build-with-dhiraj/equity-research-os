@@ -29,6 +29,11 @@ SAFETY
   * Kill-switch: an active `loop-pause-all` line in STATE.md → no-op, exit 0.
   * Default mode is DRY-RUN: compute + route + write pending proposals, but make NO
     head-window edits and NO Sheet writes unless --apply / --apply-sheet are passed.
+  * Consult budget (PW-20 review fix): one cycle consults at most CYCLE_CONSULT_BUDGET
+    events — FRESH events (event_date within FRESH_EVENT_GRACE_DAYS) first, RED-first
+    oldest-first across the run; BACKLOG events (older, or NULL-dated) ONLY under env
+    DRAIN_GO=1, filling the remaining budget. Un-consulted names still get the L0
+    checked stamp; held backlog stays applied_state='new' so 72 reports it honestly.
   * Idempotent: events already in {applied-L1, queued-L2} are skipped; pending proposals
     are not duplicated; re-running advances the cursor without re-applying.
   * Never fabricates an event, grade, or citation. Empty result set = success.
@@ -96,6 +101,25 @@ BACKFILL_DAYS = 90             # first-cycle window starts graded − this many 
 # event_date first within severity; sliced into ~DRAIN_BUDGET consults/day. The dry-run consults
 # NOTHING; an actual drain start is gated behind DRAIN_GO=1 (default OFF).
 DRAIN_BUDGET = 25              # ~consults/day the founder-gated drain would spend
+# ---------------------------------------------------------------------------
+# PW-20 review fix (PR #70): the decoupled triage queue must NOT turn the armed daily cron into
+# an un-gated drain (pre-fix, one `71 --apply` pass would have consulted EVERY backlog-bearing
+# ticker — ~181 consults ≈ 1.45M tokens in one un-interruptible run). Two constants bound run():
+#
+# FRESH_EVENT_GRACE_DAYS — an event is FRESH iff its event_date is present AND within this many
+# days of today; anything older, or NULL-dated, is BACKLOG. Mirrors 72_verify_refresh.py's
+# STALE_NEW_GRACE_DAYS (deliberately DUPLICATED, never imported: maker≠checker — 72 re-derives
+# pass/fail sharing zero code with this file). FRESH events are the normal daily path; BACKLOG
+# events are consulted ONLY under env DRAIN_GO=1 (the founder-gated drain), otherwise held at
+# applied_state='new' — which 72's stale-backlog gate keeps reporting NOT DONE. That is the
+# intended honest state until the founder flips the flag.
+FRESH_EVENT_GRACE_DAYS = 2
+# CYCLE_CONSULT_BUDGET — hard cap on consult-bearing events processed in ONE run() cycle, SHARED
+# across the fresh phase and the drain phase. 74_token_guard is a PRE/POST gate only (it blocks
+# the NEXT cycle after an overrun; it cannot stop THIS one mid-run), so this in-run cap is what
+# actually bounds a single pass: ~8k tokens/consult × 25 ≈ 200k ≈ 74's per-cycle ceiling. Kept
+# equal to DRAIN_BUDGET so the dry-run planner's "days to drain" math matches what run() does.
+CYCLE_CONSULT_BUDGET = 25
 
 
 # ---------------------------------------------------------------------------
@@ -163,10 +187,17 @@ def ensure_processed_column(con: sqlite3.Connection) -> None:
     "we looked"); the processed watermark advances ONLY when an event is actually routed
     (applied-L1 / queued-L2) — so it records "we acted through here", not merely "we looked".
 
-    Guarded so it is a no-op on an already-migrated DB and safe on the throwaway `swept`
-    tables that 71/72/83 create with only (ticker, last_event_checked): a missing column is
-    added; an existing one is left alone. Never raises on a table that lacks the column."""
-    cols = {r["name"] for r in con.execute("PRAGMA table_info(swept)").fetchall()}
+    Guarded so it NEVER raises (review fix 🟡): a db with NO `swept` table at all (a brand-new
+    or foreign index that 70 has not initialised yet) is a NO-OP — there is nothing to migrate
+    and 70 owns schema creation; ALTERing a missing table would otherwise raise OperationalError
+    and brick the whole cycle at run() start. On the throwaway `swept` tables 71/72/83 create
+    with only (ticker, last_event_checked), the missing column is added; an existing one is left
+    alone. Column names are read positionally (r[1]) so a row_factory-less connection works."""
+    has_swept = con.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='swept'").fetchone()
+    if not has_swept:
+        return                          # nothing to migrate; never raise (70 owns schema creation)
+    cols = {r[1] for r in con.execute("PRAGMA table_info(swept)").fetchall()}
     if "last_event_processed" not in cols:
         con.execute("ALTER TABLE swept ADD COLUMN last_event_processed TIMESTAMP")
         con.commit()
@@ -263,6 +294,28 @@ def open_triage_events(con: sqlite3.Connection, ticker: str) -> list:
     ).fetchall()
 
 
+def _split_fresh_backlog(events: list, today: date) -> tuple[list, list]:
+    """Partition one ticker's triage candidates into (fresh, backlog) — PW-20 review fix.
+
+    FRESH = event_date present AND within FRESH_EVENT_GRACE_DAYS of today — the same window 72's
+    stale-backlog gate treats as legitimately-pending, so the maker consults exactly the events
+    the checker does not yet count as dropped. BACKLOG = older than the grace window, OR
+    NULL-dated (undatable → never silently consulted). A FUTURE-dated event (test fixtures use
+    2099) is FRESH — the window bounds AGE, not the future. Input order (RED-first, oldest-first
+    from open_triage_events) is preserved within both halves, so [0] of each half is that
+    ticker's most-urgent candidate."""
+    cutoff = (today - timedelta(days=FRESH_EVENT_GRACE_DAYS)).isoformat()
+    fresh: list = []
+    backlog: list = []
+    for ev in events:
+        ed = ev["event_date"]
+        if ed is not None and str(ed)[:10] >= cutoff:
+            fresh.append(ev)
+        else:
+            backlog.append(ev)
+    return fresh, backlog
+
+
 def open_material_events(con: sqlite3.Connection, ticker: str, since_iso: str) -> list:
     """DEPRECATED by PW-20 (kept for back-compat / external callers).
 
@@ -327,16 +380,20 @@ def mark_event_state(con: sqlite3.Connection, ev: sqlite3.Row, new_state: str) -
 
 
 # ---------------------------------------------------------------------------
-# PW-20: DRAIN mechanics — founder-gated backlog planner.
+# PW-20: DRAIN mechanics — founder-gated backlog planner + the run() drain phase.
 #
-# The 461-event backlog cannot be drained in one cycle (each MATERIAL/RED event that needs a
-# regrade costs a binding consult, bounded by 74_token_guard's budget). The DRAIN is the plan to
-# work it down over several days, RED-first / oldest-first, ~DRAIN_BUDGET consults/day.
+# The 461-event backlog cannot be drained in one cycle: each MATERIAL/RED event that needs a
+# regrade costs a binding consult. NOTE (review fix): 74_token_guard does NOT bound a running
+# cycle — it is a PRE/POST gate that can only block the NEXT cycle after an overrun. The in-run
+# bound is CYCLE_CONSULT_BUDGET, enforced by run() itself across its fresh + drain phases. The
+# DRAIN works the backlog down over ~19 days, RED-first / oldest-first, ~DRAIN_BUDGET/day.
 #
 # --drain-dry-run: list the CURRENT backlog in drain order + the day-bucket slicing, consulting
 # NOTHING and writing NOTHING (a read-only SELECT against the event index). Founder reviews it,
-# then starts the real drain by exporting DRAIN_GO=1 (default OFF; refuses politely otherwise).
-# We build ONLY the dry-run + the gate here — the actual drain execution is out of scope for PW-20.
+# then arms the real drain by exporting DRAIN_GO=1 (default OFF). Execution: run()'s BACKLOG
+# phase consults backlog events ONLY when drain_go_enabled(), RED-first oldest-first, filling
+# whatever consult budget remains after the fresh events. Without the flag, backlog events are
+# held at applied_state='new' (72 keeps failing NOT DONE over them — intended and honest).
 # ---------------------------------------------------------------------------
 def drain_backlog_rows(con: sqlite3.Connection,
                        universe: set[str] | None = None) -> list[sqlite3.Row]:
@@ -904,8 +961,20 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
 
     summary = {"paused": False, "mode": "apply" if apply else "dry-run",
                "stamped": [], "applied_l1": [], "queued_l2": [], "skipped": [],
-               "coln_refreshed": []}
+               "coln_refreshed": [], "consults": 0, "processed": [],
+               "budget_deferred": [], "backlog_held": []}
 
+    # =======================================================================
+    # PHASE A (PW-20 review fix): sweep + stamp CHECKED + collect triage candidates.
+    # Every swept name is stamped exactly as before (checked ≠ processed); the consult-bearing
+    # work is deferred to the budgeted phases below so ONE cycle can never consult unbounded.
+    # Pre-fix, this loop consulted inline per ticker — with the date-gate decoupled that meant
+    # ~181 backlog consults (~1.45M tokens) in a single un-interruptible armed pass. Now: FRESH
+    # events (within FRESH_EVENT_GRACE_DAYS) are the normal daily path; BACKLOG events drain
+    # only under DRAIN_GO=1; both phases share CYCLE_CONSULT_BUDGET.
+    # =======================================================================
+    fresh_q: list[tuple] = []       # (ticker, fm, body, stale, ev) — per-ticker FRESH head
+    backlog_q: list[tuple] = []     # (ticker, fm, body, stale, ev) — per-ticker BACKLOG head
     for ticker in sorted(universe):
         if ticker not in dossiers:
             summary["skipped"].append((ticker, "no-dossier"))
@@ -914,13 +983,14 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         body = text  # full text; get_iv_triple/extract operate on body-only internally
 
         # PW-20: `since` is the FETCH-freshness lower bound (for logging / onboarding backfill);
-        # it NO LONGER gates the regrade queue. Triage candidates come from open_triage_events,
+        # it does NOT gate the regrade queue. Triage candidates come from open_triage_events,
         # which keys purely on applied_state='new' AND severity!='INFO' — so a backdated MATERIAL
         # event older than the fetch cursor is still caught (this is the 461-backlog fix).
         since = dossier_since(fm, con, ticker)
         events = open_triage_events(con, ticker)
 
-        # L0: stamp the CHECKED cursor for EVERY swept held name (proves "we looked"). This is
+        # L0: stamp the CHECKED cursor for EVERY swept held name (proves "we looked") — always,
+        # whether or not this name's event gets consulted this cycle (review-fix item 4). This is
         # distinct from the PROCESSED watermark (stamped only when an event is actually routed).
         stamp_swept(con, ticker, today_iso)
         summary["stamped"].append(ticker)
@@ -933,126 +1003,222 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
                      "since": since, "mode": summary["mode"]}, log_path)
             continue
 
-        # Process ONE open MATERIAL event per ticker/cycle in DRAIN order: open_triage_events
-        # already returns RED-first, then oldest event_date first, so the head of the list is the
-        # most-severe / oldest still-open event — exactly the one the drain would pick next.
-        ev = events[0]
+        # ONE event per ticker per cycle (pending_reviews/<TICKER>.json is one file per name —
+        # two routings in a cycle would clobber the first proposal). A ticker with BOTH fresh
+        # and backlog events enters the FRESH queue only (the daily job outranks the drain);
+        # its backlog surfaces on a later cycle once no fresh event remains. The [0] heads
+        # keep open_triage_events' RED-first / oldest-first per-ticker order.
+        fresh, backlog = _split_fresh_backlog(events, today)
+        if fresh:
+            fresh_q.append((ticker, fm, body, stale, fresh[0]))
+        elif backlog:
+            backlog_q.append((ticker, fm, body, stale, backlog[0]))
+    con.commit()                    # CHECKED stamps are durable before any consult fires
 
-        # ---- Phase-3 IV-EVENT branch (ADDITIVE; fires before the generic delta) ----
-        # An EARNING-POWER event re-enters the Stage-3 machinery (binding consult + 80 +
-        # conviction gates + board check) and carries the NEW price-free IV. A MATERIAL
-        # event that is NOT earning-power (price/FII/etc.) falls through to the EXISTING
-        # decide_delta path and leaves IV untouched. The injected-decision test path skips
-        # the IV branch (injected decisions are explicit fixtures, never auto-IV).
-        is_ep, ep_reason = (False, "")
-        if injected is None:
-            is_ep, ep_reason = is_earning_power_event(ev)
-        if is_ep:
-            handled = _handle_iv_event(
-                ticker, fm, body, ev, con=con, apply=apply, pending_dir=pending_dir,
-                log_path=log_path, today_iso=today_iso, stale=stale, summary=summary,
-                ep_reason=ep_reason,
-                estimator=iv_estimator, board_checker=board_checker,
-                panel_runner=panel_runner, fundamentals=iv_fundamentals)
-            con.commit()
+    # Global drain-order key ACROSS tickers (mirrors drain_backlog_rows' ORDER BY: RED first,
+    # NULL event_date last, oldest first, ticker tie-break).
+    def _queue_key(item: tuple):
+        ev = item[4]
+        return (0 if ev["severity"] == "RED" else 1,
+                ev["event_date"] is None,
+                str(ev["event_date"] or ""),
+                item[0])
+    fresh_q.sort(key=_queue_key)
+    backlog_q.sort(key=_queue_key)
+
+    # =======================================================================
+    # PHASE B: FRESH events — the normal daily path, budget-capped. Each processed event costs
+    # exactly ONE consult in a real run (the IV-event estimator+binding consult, or
+    # decide_delta's binding consult), so counting processed events == counting consults; the
+    # counter charges BEFORE the consult so a mid-event crash can never under-count. A fresh
+    # event deferred by the budget stays 'new'; if deferral persists past the grace window it
+    # ages into 72's stale-backlog gate → NOT DONE — the honest signal that fresh inflow
+    # exceeds the daily budget.
+    # =======================================================================
+    for ticker, fm, body, stale, ev in fresh_q:
+        if summary["consults"] >= CYCLE_CONSULT_BUDGET:
+            summary["budget_deferred"].append((ticker, ev["event_date"], ev["severity"]))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "budget-deferred",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": None,
+                     "mode": summary["mode"]}, log_path)
             continue
+        summary["consults"] += 1
+        summary["processed"].append((ticker, ev["severity"], ev["event_date"], "fresh"))
+        _triage_one(ticker, fm, body, stale, ev, con=con, apply=apply,
+                    apply_sheet=apply_sheet, injected=injected, pending_dir=pending_dir,
+                    log_path=log_path, today_iso=today_iso, summary=summary,
+                    coln_runner=coln_runner, iv_estimator=iv_estimator,
+                    board_checker=board_checker, panel_runner=panel_runner,
+                    iv_fundamentals=iv_fundamentals)
 
-        decision = decide_delta(ticker, fm, ev, injected)
-        thesis = (decision["rationale"] or
-                  f"Refresh: {ev['event_type']} on {ev['event_date']}.")[:240]
-        delta = {"verdict_v2": [decision["current"]["verdict_v2"],
-                                decision["proposed"]["verdict_v2"]],
-                 "conviction_level": [decision["current"]["conviction_level"],
-                                      decision["proposed"]["conviction_level"]]}
-
-        if decision["tier"] == "L2":
-            head_patch = build_head_patch(ticker, fm, decision["proposed"], body,
-                                          decision["cites_principles"], thesis)
-            if head_patch is None:
-                # No usable IV → cannot build a valid proposal. Do NOT emit zeros and do
-                # NOT advance the event past 'new'; flag for a manual dossier and move on.
-                summary["skipped"].append((ticker, "no-IV"))
-                log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+    # =======================================================================
+    # PHASE C: BACKLOG events — the founder-gated drain. Consulted ONLY under DRAIN_GO=1,
+    # RED-first oldest-first, filling whatever budget remains after fresh. Without the flag:
+    # NOT consulted, NOT stamped processed, left at applied_state='new' — 72 keeps failing
+    # NOT DONE with the backlog count, the intended honest state until the founder arms it.
+    # =======================================================================
+    if backlog_q and drain_go_enabled():
+        for ticker, fm, body, stale, ev in backlog_q:
+            if summary["consults"] >= CYCLE_CONSULT_BUDGET:
+                summary["budget_deferred"].append((ticker, ev["event_date"], ev["severity"]))
+                log_row({"ts": today_iso, "ticker": ticker, "status": "budget-deferred",
                          "event_date": ev["event_date"], "event_type": ev["event_type"],
                          "severity": ev["severity"], "source": ev["source"],
-                         "days_stale": stale, "proposed_delta": delta,
+                         "days_stale": stale, "proposed_delta": None,
                          "mode": summary["mode"]}, log_path)
-                print(f"[SKIP] {ticker}: no usable IV in dossier — cannot propose a grade. "
-                      f"Needs a manual dossier/IV before this event can be routed.")
                 continue
-            out = write_pending(ticker, ev, decision, head_patch, pending_dir)
-            mark_event_state(con, ev, "queued-L2")
-            # PW-20: an event was actually ROUTED → advance the processed watermark (distinct
-            # from the checked stamp). Use the event's own date (today when it is undated).
-            stamp_processed(con, ticker, ev["event_date"] or today_iso)
-            con.commit()
-            summary["queued_l2"].append((ticker, str(out)))
-            log_row({"ts": today_iso, "ticker": ticker, "status": "queued-L2",
-                     "event_date": ev["event_date"], "event_type": ev["event_type"],
-                     "severity": ev["severity"], "source": ev["source"],
-                     "days_stale": stale, "proposed_delta": delta,
-                     "mode": summary["mode"]}, log_path)
-            print(f"[L2] {ticker}: verdict/conviction delta → PENDING proposal {out.name} "
-                  f"(NOT applied; dossier head & Sheet untouched)")
-            continue
-
-        # ---- L1: one-line refresh, no rank change ----
-        # Guard: even an L1 refresh writes a head patch (one-line thesis + stamp); if the
-        # dossier has no usable IV the patch would carry zeros, so skip + flag instead.
-        if build_head_patch(ticker, fm, decision["proposed"], body,
-                            decision["cites_principles"], thesis) is None:
-            summary["skipped"].append((ticker, "no-IV"))
-            log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+            summary["consults"] += 1
+            summary["processed"].append((ticker, ev["severity"], ev["event_date"], "drain"))
+            _triage_one(ticker, fm, body, stale, ev, con=con, apply=apply,
+                        apply_sheet=apply_sheet, injected=injected, pending_dir=pending_dir,
+                        log_path=log_path, today_iso=today_iso, summary=summary,
+                        coln_runner=coln_runner, iv_estimator=iv_estimator,
+                        board_checker=board_checker, panel_runner=panel_runner,
+                        iv_fundamentals=iv_fundamentals)
+    elif backlog_q:
+        for ticker, fm, body, stale, ev in backlog_q:
+            summary["backlog_held"].append((ticker, ev["event_date"], ev["severity"]))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "backlog-held",
                      "event_date": ev["event_date"], "event_type": ev["event_type"],
                      "severity": ev["severity"], "source": ev["source"],
                      "days_stale": stale, "proposed_delta": None,
                      "mode": summary["mode"]}, log_path)
-            print(f"[SKIP] {ticker}: no usable IV in dossier — cannot apply L1 refresh. "
-                  f"Needs a manual dossier/IV.")
-            continue
-        if apply:
-            _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
-            mark_event_state(con, ev, "applied-L1")
-            # PW-20: routed (applied-L1) → advance the processed watermark.
-            stamp_processed(con, ticker, ev["event_date"] or today_iso)
-            con.commit()
-            status = "applied-L1"
-        else:
-            status = "applied-L1(dry-run)"
-        summary["applied_l1"].append((ticker, status))
-        log_row({"ts": today_iso, "ticker": ticker, "status": status,
-                 "event_date": ev["event_date"], "event_type": ev["event_type"],
-                 "severity": ev["severity"], "source": ev["source"],
-                 "days_stale": stale, "proposed_delta": None,
-                 "mode": summary["mode"]}, log_path)
-        print(f"[L1] {ticker}: one-line refresh ({status})")
+        print(f"[71_refresh] {len(backlog_q)} backlog ticker(s) HELD un-consulted "
+              f"(DRAIN_GO not set; 72 keeps reporting them until the founder arms the drain).")
 
-        # ---- wire the missing link: refresh THIS ticker's col-N 📰 segment ----
-        # Fire the 77 re-synth → 79 re-publish chain ONLY on a real apply (a dry-run
-        # orchestrator run must NOT spawn a real re-synth/publish). The chain is
-        # L1-SAFE: single ticker, never re-ranks, never touches verdict/conviction,
-        # writes only col N. A chain failure does NOT revert the already-applied L1
-        # edit — it is logged and the orchestrator keeps going (never crashes).
-        if apply:
-            chain = enqueue_coln_refresh(ticker, apply_sheet=apply_sheet,
-                                         runner=coln_runner)
-            summary.setdefault("coln_refreshed", []).append((ticker, chain))
-            log_row({"ts": today_iso, "ticker": ticker, "status": "coln-refresh",
-                     "event_date": ev["event_date"], "event_type": ev["event_type"],
-                     "severity": ev["severity"], "source": ev["source"],
-                     "days_stale": stale, "proposed_delta": None,
-                     "coln_chain": chain, "mode": summary["mode"]}, log_path)
-            if chain.get("ok"):
-                print(f"[L1→colN] {ticker}: 77 re-synth → 79 re-publish "
-                      f"(dry_run={chain.get('dry_run')}, wrote={chain.get('wrote')})")
-            else:
-                print(f"[L1→colN] {ticker}: chain FAILED at stage "
-                      f"{chain.get('stage')} — {chain.get('error')} "
-                      f"(L1 edit stands; not reverted)", file=sys.stderr)
+    if summary["consults"] or summary["budget_deferred"]:
+        print(f"[71_refresh] consults this cycle: {summary['consults']} "
+              f"(budget {CYCLE_CONSULT_BUDGET}; deferred {len(summary['budget_deferred'])})")
 
     con.commit()
     con.close()
     return summary
+
+
+def _triage_one(ticker: str, fm: dict, body: str, stale: int, ev, *, con, apply: bool,
+                apply_sheet: bool, injected: dict | None, pending_dir: Path,
+                log_path: Path, today_iso: str, summary: dict, coln_runner,
+                iv_estimator=None, board_checker=None, panel_runner=None,
+                iv_fundamentals: dict | None = None) -> None:
+    """Process ONE selected triage event for one ticker (run()'s old inline loop body, extracted
+    verbatim for the PW-20 review fix). In a REAL run this costs exactly ONE consult — either the
+    IV-event estimator + binding consult, or decide_delta's binding consult — which is why run()
+    charges CYCLE_CONSULT_BUDGET before calling it. Every routing invariant lives here unchanged:
+    the IV-event branch, L2 gating to pending_reviews, L1 apply + col-N chain, the FOREVER human
+    gate (inside _handle_iv_event), and stamp_processed on actual routing."""
+    # ---- Phase-3 IV-EVENT branch (ADDITIVE; fires before the generic delta) ----
+    # An EARNING-POWER event re-enters the Stage-3 machinery (binding consult + 80 +
+    # conviction gates + board check) and carries the NEW price-free IV. A MATERIAL
+    # event that is NOT earning-power (price/FII/etc.) falls through to the EXISTING
+    # decide_delta path and leaves IV untouched. The injected-decision test path skips
+    # the IV branch (injected decisions are explicit fixtures, never auto-IV).
+    is_ep, ep_reason = (False, "")
+    if injected is None:
+        is_ep, ep_reason = is_earning_power_event(ev)
+    if is_ep:
+        _handle_iv_event(
+            ticker, fm, body, ev, con=con, apply=apply, pending_dir=pending_dir,
+            log_path=log_path, today_iso=today_iso, stale=stale, summary=summary,
+            ep_reason=ep_reason,
+            estimator=iv_estimator, board_checker=board_checker,
+            panel_runner=panel_runner, fundamentals=iv_fundamentals)
+        con.commit()
+        return
+
+    decision = decide_delta(ticker, fm, ev, injected)
+    thesis = (decision["rationale"] or
+              f"Refresh: {ev['event_type']} on {ev['event_date']}.")[:240]
+    delta = {"verdict_v2": [decision["current"]["verdict_v2"],
+                            decision["proposed"]["verdict_v2"]],
+             "conviction_level": [decision["current"]["conviction_level"],
+                                  decision["proposed"]["conviction_level"]]}
+
+    if decision["tier"] == "L2":
+        head_patch = build_head_patch(ticker, fm, decision["proposed"], body,
+                                      decision["cites_principles"], thesis)
+        if head_patch is None:
+            # No usable IV → cannot build a valid proposal. Do NOT emit zeros and do
+            # NOT advance the event past 'new'; flag for a manual dossier and move on.
+            summary["skipped"].append((ticker, "no-IV"))
+            log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+                     "event_date": ev["event_date"], "event_type": ev["event_type"],
+                     "severity": ev["severity"], "source": ev["source"],
+                     "days_stale": stale, "proposed_delta": delta,
+                     "mode": summary["mode"]}, log_path)
+            print(f"[SKIP] {ticker}: no usable IV in dossier — cannot propose a grade. "
+                  f"Needs a manual dossier/IV before this event can be routed.")
+            return
+        out = write_pending(ticker, ev, decision, head_patch, pending_dir)
+        mark_event_state(con, ev, "queued-L2")
+        # PW-20: an event was actually ROUTED → advance the processed watermark (distinct
+        # from the checked stamp). Use the event's own date (today when it is undated).
+        stamp_processed(con, ticker, ev["event_date"] or today_iso)
+        con.commit()
+        summary["queued_l2"].append((ticker, str(out)))
+        log_row({"ts": today_iso, "ticker": ticker, "status": "queued-L2",
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"],
+                 "days_stale": stale, "proposed_delta": delta,
+                 "mode": summary["mode"]}, log_path)
+        print(f"[L2] {ticker}: verdict/conviction delta → PENDING proposal {out.name} "
+              f"(NOT applied; dossier head & Sheet untouched)")
+        return
+
+    # ---- L1: one-line refresh, no rank change ----
+    # Guard: even an L1 refresh writes a head patch (one-line thesis + stamp); if the
+    # dossier has no usable IV the patch would carry zeros, so skip + flag instead.
+    if build_head_patch(ticker, fm, decision["proposed"], body,
+                        decision["cites_principles"], thesis) is None:
+        summary["skipped"].append((ticker, "no-IV"))
+        log_row({"ts": today_iso, "ticker": ticker, "status": "skipped-no-IV",
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"],
+                 "days_stale": stale, "proposed_delta": None,
+                 "mode": summary["mode"]}, log_path)
+        print(f"[SKIP] {ticker}: no usable IV in dossier — cannot apply L1 refresh. "
+              f"Needs a manual dossier/IV.")
+        return
+    if apply:
+        _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
+        mark_event_state(con, ev, "applied-L1")
+        # PW-20: routed (applied-L1) → advance the processed watermark.
+        stamp_processed(con, ticker, ev["event_date"] or today_iso)
+        con.commit()
+        status = "applied-L1"
+    else:
+        status = "applied-L1(dry-run)"
+    summary["applied_l1"].append((ticker, status))
+    log_row({"ts": today_iso, "ticker": ticker, "status": status,
+             "event_date": ev["event_date"], "event_type": ev["event_type"],
+             "severity": ev["severity"], "source": ev["source"],
+             "days_stale": stale, "proposed_delta": None,
+             "mode": summary["mode"]}, log_path)
+    print(f"[L1] {ticker}: one-line refresh ({status})")
+
+    # ---- wire the missing link: refresh THIS ticker's col-N 📰 segment ----
+    # Fire the 77 re-synth → 79 re-publish chain ONLY on a real apply (a dry-run
+    # orchestrator run must NOT spawn a real re-synth/publish). The chain is
+    # L1-SAFE: single ticker, never re-ranks, never touches verdict/conviction,
+    # writes only col N. A chain failure does NOT revert the already-applied L1
+    # edit — it is logged and the orchestrator keeps going (never crashes).
+    if apply:
+        chain = enqueue_coln_refresh(ticker, apply_sheet=apply_sheet,
+                                     runner=coln_runner)
+        summary.setdefault("coln_refreshed", []).append((ticker, chain))
+        log_row({"ts": today_iso, "ticker": ticker, "status": "coln-refresh",
+                 "event_date": ev["event_date"], "event_type": ev["event_type"],
+                 "severity": ev["severity"], "source": ev["source"],
+                 "days_stale": stale, "proposed_delta": None,
+                 "coln_chain": chain, "mode": summary["mode"]}, log_path)
+        if chain.get("ok"):
+            print(f"[L1→colN] {ticker}: 77 re-synth → 79 re-publish "
+                  f"(dry_run={chain.get('dry_run')}, wrote={chain.get('wrote')})")
+        else:
+            print(f"[L1→colN] {ticker}: chain FAILED at stage "
+                  f"{chain.get('stage')} — {chain.get('error')} "
+                  f"(L1 edit stands; not reverted)", file=sys.stderr)
 
 
 def _is_forever_promotion(current: dict, proposed: dict) -> bool:
@@ -1857,36 +2023,67 @@ def test_mode() -> int:
     ok &= cond
 
     # =======================================================================
-    # PW-20 — event-lifecycle repair: checked ≠ processed, onboarding backfill, drain planner.
-    # All offline (throwaway DBs, injected decisions, captured stdout). NO consult, NO drain,
-    # NO real dossier/sheet write. Covers spec tests (a) backdated selection, (c) onboard −90d
-    # window, (d) --drain-dry-run RED-first / zero consults. The assertions above stay green.
+    # PW-20 — event-lifecycle repair: checked ≠ processed, onboarding backfill, drain planner,
+    # and the REVIEW-FIX consult budget (fresh-first, backlog behind DRAIN_GO). All offline:
+    # explicit EMPTY-SCHEMA throwaway DBs (never a copy of the live index, so these pass
+    # identically whether or not data/state/event_index.sqlite exists), injected decisions,
+    # monkeypatched universe, captured stdout. NO consult, NO real drain, NO dossier/sheet write.
     # =======================================================================
     print("\n" + "-" * 64)
-    print("  PW-20 — checked≠processed / onboard backfill / drain dry-run (offline)")
+    print("  PW-20 — checked≠processed / consult budget / DRAIN_GO / backfill / drain (offline)")
     print("-" * 64)
+    import os as _os
+
+    def _empty_db(path):
+        c0 = connect(path)
+        c0.executescript(
+            "CREATE TABLE events(ticker TEXT,event_date DATE,event_type TEXT,"
+            "severity TEXT,source TEXT,url TEXT,headline TEXT,description TEXT,"
+            "first_seen TIMESTAMP,applied_state TEXT DEFAULT 'new',"
+            "UNIQUE(ticker,event_date,headline));"
+            "CREATE TABLE swept(ticker TEXT PRIMARY KEY,last_event_checked TIMESTAMP);")
+        c0.commit(); c0.close()
+
+    def _ins_event(path, tkr, date_, etype, sev, headline):
+        c = connect(path)
+        c.execute(
+            "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
+            "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
+            (tkr, date_, etype, sev, "indmoney", None, headline, "test fixture",
+             datetime.now().isoformat(timespec="seconds")))
+        c.commit(); c.close()
+
+    def _drain_env(value):
+        """Force DRAIN_GO to `value` (None = unset); returns the saved prior value."""
+        saved = _os.environ.pop("DRAIN_GO", None)
+        if value is not None:
+            _os.environ["DRAIN_GO"] = value
+        return saved
+
+    def _drain_restore(saved):
+        _os.environ.pop("DRAIN_GO", None)
+        if saved is not None:
+            _os.environ["DRAIN_GO"] = saved
+
     today_iso_t = date.today().isoformat()
-    d5_t = (date.today() - timedelta(days=5)).isoformat()    # 5 days old
+    d1_t = (date.today() - timedelta(days=1)).isoformat()    # 1 day old  -> FRESH (≤ grace)
+    d5_t = (date.today() - timedelta(days=5)).isoformat()    # 5 days old -> BACKLOG
+    d10_t = (date.today() - timedelta(days=10)).isoformat()
     d40_t = (date.today() - timedelta(days=40)).isoformat()
 
-    # ---- (a) BACKDATED SELECTION: a 5-day-old MATERIAL event, applied_state='new', with the
-    #          swept CURSOR ALREADY AT TODAY, is STILL selected for triage. This is the core
-    #          decoupling: pre-diff, stamp_swept(today) + the since-window hid it forever; now
-    #          open_triage_events keys on 'new' regardless of event_date vs the cursor. The
-    #          injected decision stubs the consult path (no brain). ----
+    # ---- (a) BACKDATED SELECTION (unit): a 5-day-old MATERIAL event, applied_state='new',
+    #          with the swept CURSOR ALREADY AT TODAY, IS returned by open_triage_events —
+    #          the load-bearing decoupling (pre-PW-20 the since-window hid it forever) — and
+    #          _split_fresh_backlog classifies it BACKLOG (older than the grace window). ----
     db_bd = tmp / "pw20_backdated.sqlite"
-    _fresh_db(db_bd)
+    _empty_db(db_bd)
     cbd = connect(db_bd)
     # cursor already advanced to today (the exact condition that used to drop the event).
     cbd.execute("INSERT INTO swept(ticker,last_event_checked) VALUES(?,?)", (tk, today_iso_t))
-    cbd.execute(
-        "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
-        "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
-        (tk, d5_t, "RESULTS", "MATERIAL", "indmoney", None,
-         "BACKDATED MATERIAL 5d old (cursor already at today)", "test fixture",
-         datetime.now().isoformat(timespec="seconds")))
-    cbd.commit()
-    # open_triage_events must return the backdated event even though the cursor == today.
+    cbd.commit(); cbd.close()
+    _ins_event(db_bd, tk, d5_t, "RESULTS", "MATERIAL",
+               "BACKDATED MATERIAL 5d old (cursor already at today)")
+    cbd = connect(db_bd)
     sel = open_triage_events(cbd, tk)
     cbd.close()
     cond = (len(sel) == 1 and sel[0]["event_date"] == d5_t
@@ -1894,35 +2091,202 @@ def test_mode() -> int:
     print(f"[{'PASS' if cond else 'FAIL'}] (a) backdated 'new' MATERIAL (cursor@today) IS "
           f"selected by open_triage_events (date-gate decoupled)")
     ok &= cond
-    # and run() routes it (injected forced-L2 decision → queued-L2), proving end-to-end triage.
+    fr_ev, bk_ev = _split_fresh_backlog(sel, date.today())
+    cond = fr_ev == [] and len(bk_ev) == 1
+    print(f"[{'PASS' if cond else 'FAIL'}] (a) 5d-old event splits to BACKLOG "
+          f"(fresh={len(fr_ev)}, backlog={len(bk_ev)})")
+    ok &= cond
+
+    # ---- (b) REVIEW-FIX: backlog-only + DRAIN_GO UNSET => ZERO consults; the event stays
+    #          'new' (NOT routed, NOT stamped processed); the swept CHECKED stamp still
+    #          advances (review-fix item 4). 72 keeps counting it — intended honest state. ----
+    saved_go = _drain_env(None)
+    try:
+        pend_b = tmp / "pending_pw20_held"
+        summ_b = run(db_bd, apply=False, apply_sheet=False, injected=injected,
+                     only_ticker=tk, pending_dir=pend_b,
+                     log_path=tmp / "log_pw20_held.jsonl")
+    finally:
+        _drain_restore(saved_go)
+    cbd = connect(db_bd)
+    st_b = cbd.execute("SELECT applied_state FROM events WHERE ticker=? AND event_date=?",
+                       (tk, d5_t)).fetchone()
+    wm_b = cbd.execute("SELECT last_event_checked, last_event_processed FROM swept "
+                       "WHERE ticker=?", (tk,)).fetchone()
+    cbd.close()
+    cond = (summ_b.get("consults") == 0
+            and st_b and st_b["applied_state"] == "new"
+            and not (pend_b / f"{tk}.json").exists()
+            and any(t == tk for t, *_ in summ_b.get("backlog_held", []))
+            and wm_b and str(wm_b["last_event_checked"])[:10] == today_iso_t
+            and not wm_b["last_event_processed"])
+    print(f"[{'PASS' if cond else 'FAIL'}] (b) backlog + DRAIN_GO unset => ZERO consults, event "
+          f"stays 'new', swept CHECKED still stamped today, processed watermark empty")
+    ok &= cond
+
+    # ---- (a') REVIEW-FIX: DRAIN_GO=1 => the SAME backlog event IS consulted (1 consult,
+    #           phase=drain) + routed queued-L2; dossier byte-identical in dry-run. ----
     before_bd = dpath.read_bytes()
     pend_bd = tmp / "pending_pw20_backdated"
-    summ_bd = run(db_bd, apply=False, apply_sheet=False, injected=injected, only_ticker=tk,
-                  pending_dir=pend_bd, log_path=tmp / "log_pw20_bd.jsonl")
+    saved_go = _drain_env("1")
+    try:
+        summ_bd = run(db_bd, apply=False, apply_sheet=False, injected=injected,
+                      only_ticker=tk, pending_dir=pend_bd,
+                      log_path=tmp / "log_pw20_bd.jsonl")
+    finally:
+        _drain_restore(saved_go)
     cbd = connect(db_bd)
     st_bd = cbd.execute("SELECT applied_state FROM events WHERE ticker=? AND event_date=?",
                         (tk, d5_t)).fetchone()
+    wm = cbd.execute("SELECT last_event_checked, last_event_processed FROM swept "
+                     "WHERE ticker=?", (tk,)).fetchone()
     cbd.close()
     cond = (st_bd and st_bd["applied_state"] == "queued-L2"
+            and summ_bd.get("consults") == 1
             and any(t == tk for t, _ in summ_bd.get("queued_l2", []))
+            and any(p[3] == "drain" for p in summ_bd.get("processed", []))
             and dpath.read_bytes() == before_bd)
-    print(f"[{'PASS' if cond else 'FAIL'}] (a) run() routes the backdated event to queued-L2 "
-          f"(dossier byte-identical in dry-run)")
+    print(f"[{'PASS' if cond else 'FAIL'}] (a') DRAIN_GO=1 => backlog event consulted (1 consult, "
+          f"phase=drain) + routed queued-L2 (dossier byte-identical in dry-run)")
     ok &= cond
 
-    # ---- (a2) PROCESSED WATERMARK is distinct from the CHECKED stamp: routing the event
-    #           advances last_event_processed while last_event_checked stays the swept stamp.
-    #           (Use --apply so the applied-L1 path also exercises stamp_processed; here the L2
-    #           path already advanced it in (a). Assert the column moved to the event date.) ----
-    cbd = connect(db_bd)
-    ensure_processed_column(cbd)
-    wm = cbd.execute("SELECT last_event_checked, last_event_processed FROM swept WHERE ticker=?",
-                     (tk,)).fetchone()
-    cbd.close()
+    # ---- (a2) PROCESSED WATERMARK distinct from the CHECKED stamp: the drain routing above
+    #           advanced last_event_processed to the EVENT's date; last_event_checked stays
+    #           the sweep stamp (today). ----
     cond = (wm is not None and str(wm["last_event_processed"])[:10] == d5_t
             and str(wm["last_event_checked"])[:10] == today_iso_t)
     print(f"[{'PASS' if cond else 'FAIL'}] (a2) processed watermark={str(wm['last_event_processed'])[:10] if wm else None} "
           f"(event date) ≠ checked stamp={str(wm['last_event_checked'])[:10] if wm else None} (today)")
+    ok &= cond
+
+    # ---- (d') REVIEW-FIX: a FRESH (1d-old, ≤ grace) MATERIAL event IS consulted WITHOUT
+    #           DRAIN_GO — the ticket's original acceptance criterion survives the budget. ----
+    db_fr = tmp / "pw20_fresh.sqlite"
+    _empty_db(db_fr)
+    _ins_event(db_fr, tk, d1_t, "RESULTS", "MATERIAL", "FRESH MATERIAL 1d old")
+    pend_fr = tmp / "pending_pw20_fresh"
+    saved_go = _drain_env(None)
+    try:
+        summ_fr = run(db_fr, apply=False, apply_sheet=False, injected=injected,
+                      only_ticker=tk, pending_dir=pend_fr,
+                      log_path=tmp / "log_pw20_fresh.jsonl")
+    finally:
+        _drain_restore(saved_go)
+    cfr = connect(db_fr)
+    st_fr = cfr.execute("SELECT applied_state FROM events WHERE ticker=? AND event_date=?",
+                        (tk, d1_t)).fetchone()
+    cfr.close()
+    cond = (summ_fr.get("consults") == 1
+            and any(p[3] == "fresh" for p in summ_fr.get("processed", []))
+            and st_fr and st_fr["applied_state"] == "queued-L2"
+            and summ_fr.get("backlog_held") == [])
+    print(f"[{'PASS' if cond else 'FAIL'}] (d') fresh (1d ≤ {FRESH_EVENT_GRACE_DAYS}d grace) "
+          f"MATERIAL consulted WITHOUT DRAIN_GO (phase=fresh, routed queued-L2)")
+    ok &= cond
+
+    # ---- (bud) REVIEW-FIX: the consult budget caps ONE cycle. 30 synthetic tickers with
+    #            FRESH events (>= budget+5) => exactly CYCLE_CONSULT_BUDGET consulted, the
+    #            rest budget-deferred, ALL still stamped checked. Universe + dossiers are
+    #            monkeypatched module globals (the 72-suite pattern); consult path is the
+    #            injected decision (no brain anywhere). ----
+    n_syn = CYCLE_CONSULT_BUDGET + 5
+    syn_doss = {}
+    for i in range(n_syn):
+        tkr = f"SYN{i:02d}"
+        syn_fm = {"ticker": tkr, "company": f"Synthetic {i} Ltd", "verdict_v2": "WATCH",
+                  "conviction_level": "3", "iv_low": "200", "iv_base": "260",
+                  "iv_high": "340", "current_price": "240", "graded": today_iso_t}
+        syn_doss[tkr] = (tmp / f"{tkr}.md", syn_fm,
+                         f"---\nticker: {tkr}\n---\n\n## One-line thesis\nx\n")
+    db_bud = tmp / "pw20_budget.sqlite"
+    _empty_db(db_bud)
+    for i in range(n_syn):
+        _ins_event(db_bud, f"SYN{i:02d}", d1_t, "RESULTS", "MATERIAL",
+                   f"fresh synthetic event {i}")
+    _saved_lad, _saved_st = globals()["load_all_dossiers"], globals()["sweep_tickers"]
+    saved_go = _drain_env(None)
+    try:
+        globals()["load_all_dossiers"] = lambda *a, **k: syn_doss
+        globals()["sweep_tickers"] = lambda *a, **k: set(syn_doss.keys())
+        summ_bud = run(db_bud, apply=False, apply_sheet=False, injected=injected,
+                       pending_dir=tmp / "pending_pw20_budget",
+                       log_path=tmp / "log_pw20_budget.jsonl")
+    finally:
+        globals()["load_all_dossiers"], globals()["sweep_tickers"] = _saved_lad, _saved_st
+        _drain_restore(saved_go)
+    cond = (summ_bud.get("consults") == CYCLE_CONSULT_BUDGET
+            and len(summ_bud.get("budget_deferred", [])) == n_syn - CYCLE_CONSULT_BUDGET
+            and len(summ_bud.get("stamped", [])) == n_syn)
+    print(f"[{'PASS' if cond else 'FAIL'}] (bud) {n_syn} fresh events vs budget "
+          f"{CYCLE_CONSULT_BUDGET} => consults={summ_bud.get('consults')}, deferred="
+          f"{len(summ_bud.get('budget_deferred', []))}, all {n_syn} stamped checked")
+    ok &= cond
+
+    # ---- (c') REVIEW-FIX: the DRAIN. 30 synthetic BACKLOG tickers (5 RED@10d + 25
+    #            MATERIAL@40d). Flag OFF => ZERO consults, all 30 held. Flag ON => exactly
+    #            the budget consulted in DRAIN order (all 5 REDs first), rest deferred. ----
+    db_drn = tmp / "pw20_drain_run.sqlite"
+    _empty_db(db_drn)
+    for i in range(5):
+        _ins_event(db_drn, f"SYN{i:02d}", d10_t, "GOVERNANCE", "RED", f"backlog RED {i}")
+    for i in range(5, n_syn):
+        _ins_event(db_drn, f"SYN{i:02d}", d40_t, "RESULTS", "MATERIAL",
+                   f"backlog MATERIAL {i}")
+    _saved_lad, _saved_st = globals()["load_all_dossiers"], globals()["sweep_tickers"]
+    saved_go = _drain_env(None)
+    try:
+        globals()["load_all_dossiers"] = lambda *a, **k: syn_doss
+        globals()["sweep_tickers"] = lambda *a, **k: set(syn_doss.keys())
+        summ_off = run(db_drn, apply=False, apply_sheet=False, injected=injected,
+                       pending_dir=tmp / "pending_pw20_drain_off",
+                       log_path=tmp / "log_pw20_drain_off.jsonl")
+    finally:
+        globals()["load_all_dossiers"], globals()["sweep_tickers"] = _saved_lad, _saved_st
+        _drain_restore(saved_go)
+    cond = (summ_off.get("consults") == 0
+            and len(summ_off.get("backlog_held", [])) == n_syn
+            and len(summ_off.get("stamped", [])) == n_syn)
+    print(f"[{'PASS' if cond else 'FAIL'}] (c') flag OFF: 0 consults, {n_syn} backlog held, "
+          f"all stamped checked")
+    ok &= cond
+    _saved_lad, _saved_st = globals()["load_all_dossiers"], globals()["sweep_tickers"]
+    saved_go = _drain_env("1")
+    try:
+        globals()["load_all_dossiers"] = lambda *a, **k: syn_doss
+        globals()["sweep_tickers"] = lambda *a, **k: set(syn_doss.keys())
+        summ_on = run(db_drn, apply=False, apply_sheet=False, injected=injected,
+                      pending_dir=tmp / "pending_pw20_drain_on",
+                      log_path=tmp / "log_pw20_drain_on.jsonl")
+    finally:
+        globals()["load_all_dossiers"], globals()["sweep_tickers"] = _saved_lad, _saved_st
+        _drain_restore(saved_go)
+    procd = summ_on.get("processed", [])
+    cond = (summ_on.get("consults") == CYCLE_CONSULT_BUDGET
+            and len(procd) == CYCLE_CONSULT_BUDGET
+            and all(p[1] == "RED" for p in procd[:5])
+            and all(p[3] == "drain" for p in procd)
+            and len(summ_on.get("budget_deferred", [])) == n_syn - CYCLE_CONSULT_BUDGET)
+    print(f"[{'PASS' if cond else 'FAIL'}] (c') DRAIN_GO=1: consults={summ_on.get('consults')} "
+          f"in DRAIN order (first5={[p[1] for p in procd[:5]]}), deferred="
+          f"{len(summ_on.get('budget_deferred', []))}")
+    ok &= cond
+
+    # ---- (e) REVIEW-FIX 🟡: ensure_processed_column NEVER raises — a db with NO swept table
+    #          (a brand-new/foreign index 70 has not initialised) is a NO-OP instead of an
+    #          OperationalError that would brick the whole cycle at run() start. ----
+    db_nosw = tmp / "pw20_noswept.sqlite"
+    cns = sqlite3.connect(str(db_nosw))       # raw connection: NO row_factory, NO swept table
+    cns.execute("CREATE TABLE events(ticker TEXT)")
+    cns.commit()
+    try:
+        ensure_processed_column(cns)
+        cond = True
+    except Exception as exc:  # noqa: BLE001
+        cond = False
+        print(f"        raised: {exc}")
+    cns.close()
+    print(f"[{'PASS' if cond else 'FAIL'}] (e) ensure_processed_column on a NO-swept-table db "
+          f"does NOT raise (no-op)")
     ok &= cond
 
     # ---- (c) ONBOARDING BACKFILL: a freshly-graded name (graded==today) that has NEVER been
@@ -1930,7 +2294,7 @@ def test_mode() -> int:
     #          visible on the first cycle. An OLD dossier (graded long ago) or an already-swept
     #          one does NOT get the backfill. Pure-function test on dossier_since. ----
     db_ob = tmp / "pw20_onboard.sqlite"
-    _fresh_db(db_ob)
+    _empty_db(db_ob)
     cob = connect(db_ob)   # empty swept table → the onboard is "never swept"
     fresh_fm = {"ticker": "NEWCO", "graded": today_iso_t}
     since_fresh = dossier_since(fresh_fm, cob, "NEWCO")
@@ -1964,22 +2328,16 @@ def test_mode() -> int:
     #          the plan order + that the print path writes NO state and spawns NO subprocess.
     #          drain_go_enabled() defaults OFF. ----
     db_dr = tmp / "pw20_drain.sqlite"
-    _fresh_db(db_dr)
-    cdr = connect(db_dr)
-    drain_rows = [
+    _empty_db(db_dr)
+    for tk_, dt_, ty_, sv_, hl_ in [
         ("REDCO", d40_t, "GOVERNANCE", "RED", "RED governance event (oldest RED)"),
         ("REDCO2", d5_t, "GOVERNANCE", "RED", "RED event (newer RED)"),
         ("MATCO", d40_t, "RESULTS", "MATERIAL", "MATERIAL oldest"),
         ("MATCO2", d5_t, "RESULTS", "MATERIAL", "MATERIAL newer"),
         ("INFOCO", d40_t, "FILING", "INFO", "INFO never appears in the drain"),
-    ]
-    for tk_, dt_, ty_, sv_, hl_ in drain_rows:
-        cdr.execute(
-            "INSERT OR IGNORE INTO events(ticker,event_date,event_type,severity,source,url,"
-            "headline,description,first_seen,applied_state) VALUES(?,?,?,?,?,?,?,?,?, 'new')",
-            (tk_, dt_, ty_, sv_, "indmoney", None, hl_, "x",
-             datetime.now().isoformat(timespec="seconds")))
-    cdr.commit()
+    ]:
+        _ins_event(db_dr, tk_, dt_, ty_, sv_, hl_)
+    cdr = connect(db_dr)
     plan = drain_plan(cdr, budget=DRAIN_BUDGET)
     cdr.close()
     order = [(r["severity"], r["ticker"]) for r in plan["rows"]]
@@ -2102,10 +2460,13 @@ def main(argv: list[str]) -> int:
         print_drain_plan(plan)
         if not drain_go_enabled():
             print("[drain] DRAIN_GO is not set — this was a DRY-RUN only. No consult ran and no "
-                  "state changed. Re-run with DRAIN_GO=1 to authorize the real drain.")
+                  "state changed. Export DRAIN_GO=1 to arm the drain: subsequent 71 runs will "
+                  f"then consult backlog events RED-first, oldest-first, ≤{CYCLE_CONSULT_BUDGET} "
+                  "consults/cycle (after fresh events).")
         else:
-            print("[drain] DRAIN_GO=1 detected. (PW-20 ships the planner + gate only; the actual "
-                  "drain executor is a separate, founder-supervised step — NOT run here.)")
+            print("[drain] DRAIN_GO=1 is armed. The NEXT 71 run's backlog phase will consult "
+                  f"backlog events RED-first, oldest-first, ≤{CYCLE_CONSULT_BUDGET}/cycle after "
+                  "fresh events. This dry-run itself still consulted NOTHING.")
         return 0
 
     injected = None
