@@ -38,6 +38,10 @@
 #     stale-input  72's freshness gate wrote data/state/DEGRADED (dump stale/missing/malformed).
 #                  NOT a verify bug — the loop had no fresh news to reason over (make-it-real
 #                  safety signal). Distinct from `incomplete`.
+#     degraded     a SANCTIONED sheet-write stage failed (stage 4 publish 75 exit≠0, or the
+#                  stage 3c re-rank 82 exit≠0). The cycle is NOT aborted (degrade-safe) but the
+#                  status must never lie `done` when a sanctioned write to the sheet failed
+#                  (e.g. dead OAuth on publish). Reason persisted to news_refresh.sheet_write_fail.
 #     incomplete   a real 72 stop-condition failure (pending L2 / schema / recall / board / …).
 #     paused       kill-switch active (loop-pause-all in STATE.md).
 #     budget-exhausted  token budget spent before any work (exit 3).
@@ -70,6 +74,11 @@ TRIPPED="${STATE_DIR}/token_budget.json.tripped"
 # later watchdog reads — written ONLY on a clean AND fresh cycle.
 DEGRADED_FLAG="${STATE_DIR}/DEGRADED"
 LAST_SUCCESS_FILE="${STATE_DIR}/news_refresh.last_success"
+# Sheet-write-fail reason file: written by the rollup when a SANCTIONED sheet-write stage
+# (stage 4 publish 75, stage 3c re-rank 82) exits non-zero. Distinct from the DEGRADED
+# (stale-input) flag — a failed sanctioned write is NOT a stale input. The heartbeat watchdog
+# reads last_status=="degraded" and surfaces this reason. Cleared at the START of each cycle.
+SHEET_WRITE_FAIL_FILE="${STATE_DIR}/news_refresh.sheet_write_fail"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -133,6 +142,10 @@ fi
 # wedge the loop into stale-input once the input recovers. (72 also clears on fresh; this is the
 # belt-and-braces reset that also covers the case where 72 crashes before its own gate runs.)
 rm -f "${DEGRADED_FLAG}" 2>/dev/null && log "[stage 1] cleared stale DEGRADED flag (fresh cycle; 72 will re-set it iff input still stale)" || true
+# Same lifecycle for the sheet-write-fail reason: clear it now so THIS cycle's rollup decides it
+# solely from this run's stage-4/3c exit codes — a past sheet-write failure never perpetually
+# wedges the watchdog into "sheet-write-failed" once the write path recovers.
+rm -f "${SHEET_WRITE_FAIL_FILE}" 2>/dev/null || true
 
 # ---------------------------------------------------------------------------
 # (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
@@ -493,35 +506,65 @@ log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flag
 #   genuine verify failure. Both are non-`done`, but they mean different things and a later
 #   watchdog / the user must be able to tell them apart:
 #
-#     done         VERIFY==0 AND no DEGRADED flag   — clean, fresh, stop condition satisfied.
+#     done         VERIFY==0 AND no DEGRADED flag AND no sheet-write failure — clean, fresh,
+#                                                     stop condition satisfied, sanctioned writes OK.
 #     stale-input  DEGRADED flag present            — input not fresh; 72 failed CLOSED. NOT a
 #                                                     verify bug. (Takes precedence: a stale input
 #                                                     makes any "pass" untrustworthy, and VERIFY is
-#                                                     forced non-zero in this case anyway.)
-#     incomplete   VERIFY!=0 AND no DEGRADED flag   — a real stop-condition failure (pending L2,
+#                                                     forced non-zero in this case anyway. Note a
+#                                                     stale cycle already gated the write stages OFF,
+#                                                     so publish/re-rank ran dry-run/skip = exit 0.)
+#     degraded     a SANCTIONED sheet-write stage failed (stage 4 publish ${PUBLISH}!=0, or the
+#                                                     stage 3c re-rank ${RERANK}!=0). The cycle is
+#                                                     degrade-safe (never aborted) but must NOT lie
+#                                                     `done` when a sanctioned write to the sheet
+#                                                     failed. Checked AFTER stale-input, BEFORE done.
+#     incomplete   VERIFY!=0 AND none of the above  — a real stop-condition failure (pending L2,
 #                                                     schema, recall, board, etc.).
 #
 #   last_success (the heartbeat a later watchdog reads) is written ONLY on a fully-clean cycle:
-#   VERIFY==0 AND no DEGRADED flag. Nowhere else — a stale-input or incomplete cycle must NOT
-#   advance the heartbeat, so a wedged/blind loop is detectable by a staleness check on the file.
+#   VERIFY==0 AND no DEGRADED flag AND no sheet-write failure. Nowhere else — a stale-input,
+#   degraded, or incomplete cycle must NOT advance the heartbeat, so a wedged/blind/write-broken
+#   loop is detectable by a staleness check on the file.
 # ---------------------------------------------------------------------------
+# SANCTIONED sheet-write failure signal: stage 4 publish (75) OR stage 3c re-rank (82) exited
+# non-zero. ${RERANK} is only set when stage 3c actually ran (default to 0 when it was skipped,
+# under set -u). A dead-OAuth publish exits 2 (75 REFUSED); a reverted/aborted re-rank exits
+# non-zero from 82. Either means a sanctioned write to the sheet did NOT succeed this cycle.
+SHEET_WRITE_FAILED=0
+SHEET_WRITE_FAIL_REASON=""
+if [ "${PUBLISH}" -ne 0 ]; then
+  SHEET_WRITE_FAILED=1
+  SHEET_WRITE_FAIL_REASON="stage 4 publish (75) exit=${PUBLISH}"
+fi
+if [ "${RERANK:-0}" -ne 0 ]; then
+  SHEET_WRITE_FAILED=1
+  SHEET_WRITE_FAIL_REASON="${SHEET_WRITE_FAIL_REASON:+${SHEET_WRITE_FAIL_REASON}; }stage 3c re-rank (82) exit=${RERANK}"
+fi
+
 if [ -f "${DEGRADED_FLAG}" ]; then
   set_status "stale-input"
   log "[stage 7] DEGRADED flag present ($(head -n1 "${DEGRADED_FLAG}" 2>/dev/null)) — status=stale-input (input not fresh; NOT a verify failure)"
+elif [ "${SHEET_WRITE_FAILED}" -eq 1 ]; then
+  set_status "degraded"
+  # Persist the reason for the heartbeat watchdog (reason + ts; mirrors the DEGRADED flag body).
+  printf 'sheet-write-failed %s\nreason: %s\nwritten_by: 73_refresh_cycle.sh rollup\n' \
+    "$(date '+%Y-%m-%dT%H:%M:%S%z')" "${SHEET_WRITE_FAIL_REASON}" > "${SHEET_WRITE_FAIL_FILE}" 2>/dev/null || true
+  log "[stage 7] SANCTIONED sheet-write FAILED (${SHEET_WRITE_FAIL_REASON}) — status=degraded (cycle NOT aborted; status must not lie 'done')"
 elif [ "${VERIFY}" -eq 0 ]; then
   set_status "done"
 else
   set_status "incomplete"
 fi
 
-# Heartbeat: ONLY on a clean AND fresh cycle (VERIFY==0 AND no DEGRADED flag).
-if [ "${VERIFY}" -eq 0 ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+# Heartbeat: ONLY on a fully-clean cycle (VERIFY==0 AND no DEGRADED flag AND no sheet-write fail).
+if [ "${VERIFY}" -eq 0 ] && [ ! -f "${DEGRADED_FLAG}" ] && [ "${SHEET_WRITE_FAILED}" -eq 0 ]; then
   date '+%Y-%m-%dT%H:%M:%S%z' > "${LAST_SUCCESS_FILE}"
   log "[stage 7] heartbeat written → ${LAST_SUCCESS_FILE} ($(cat "${LAST_SUCCESS_FILE}"))"
 else
-  log "[stage 7] heartbeat NOT written (verify=${VERIFY}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no)) — last_success left unchanged"
+  log "[stage 7] heartbeat NOT written (verify=${VERIFY}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no), sheet_write_failed=${SHEET_WRITE_FAILED}) — last_success left unchanged"
 fi
 
 FINAL=$(cat "${STATUS_FILE}")
-log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST})"
+log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} rerank=${RERANK:-n/a} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST} sheet_write_failed=${SHEET_WRITE_FAILED})"
 exit 0

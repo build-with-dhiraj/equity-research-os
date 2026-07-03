@@ -7,15 +7,21 @@ would notice, because the loop itself only reports when it runs. This watchdog r
 on its OWN schedule (twice daily via a separate LaunchAgent) and alerts if the loop
 looks missed, wedged, or fed stale input.
 
-It reads three state files (all under data/state/):
+It reads these state files (all under data/state/, plus one manifest under data/manifests/):
   - news_refresh.last_success  — ISO ts, written by 73 ONLY on a clean+fresh run.
   - DEGRADED                   — flag file (reason + ts) written by 72 on stale input.
   - news_dump_auto.json        — _meta.fetched_at ISO, the headless news input.
+  - dashboard_universe.json    — generated_at ISO, the sweep-universe manifest (data/manifests/).
+                                 FROZEN if build_sweep_universe.py can't resolve node (PW-19).
+  - news_refresh.last_status   — the last cycle's rollup status; "degraded" == a sanctioned
+                                 sheet-write stage failed (73 also writes news_refresh.sheet_write_fail).
 
 Alert reasons (any one fires an alert):
   (a) last_success MISSING or older than max_age  -> "loop missed/wedged ..."
   (b) DEGRADED present                            -> "last run stale-input: ..."
   (c) news_dump_auto.json missing or _meta.fetched_at older than max_age -> "input dump stale"
+  (d) dashboard_universe.json missing or generated_at older than max_age -> "universe-stale ..."
+  (e) last_status == "degraded" (sanctioned sheet-write failed last cycle) -> "sheet-write-failed ..."
 
 Degrade-safe: any missing / malformed / unparseable file is TREATED AS AN ALERT
 REASON, never a crash. This is a watchdog — failing silent is the one thing it
@@ -40,11 +46,18 @@ from pathlib import Path
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent.parent
 STATE = ROOT / "data" / "state"
+MANIFESTS = ROOT / "data" / "manifests"
 
 LAST_SUCCESS = STATE / "news_refresh.last_success"
 DEGRADED = STATE / "DEGRADED"
 NEWS_DUMP = STATE / "news_dump_auto.json"
 HEARTBEAT_LOG = STATE / "heartbeat.log"
+# PW-19 probes: the sweep-universe manifest (frozen if build_sweep_universe can't resolve node)
+# and the last-cycle status + sheet-write-fail reason 73's rollup persists on a sanctioned
+# sheet-write failure (status=="degraded").
+UNIVERSE_MANIFEST = MANIFESTS / "dashboard_universe.json"
+LAST_STATUS = STATE / "news_refresh.last_status"
+SHEET_WRITE_FAIL = STATE / "news_refresh.sheet_write_fail"
 
 DEFAULT_MAX_AGE_HOURS = 30
 # Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
@@ -100,6 +113,29 @@ def _parse_iso(raw: str) -> datetime | None:
     return dt
 
 
+def _parse_iso_local_ok(raw: str) -> datetime | None:
+    """Parse an ISO ts, TOLERATING a naive value by interpreting it as LOCAL time.
+
+    Unlike _parse_iso (which fails closed on naive, matching 72's tz-aware writes), the
+    sweep-universe manifest's generated_at is written by build_sweep_universe.py as
+    ``datetime.now().isoformat(timespec="seconds")`` — a LOCAL NAIVE ts with no offset. Treating
+    that as unparseable would make a HEALTHY manifest always alert. So here we attach the local
+    offset to a naive value (via .astimezone()) and return an aware datetime. None only on a truly
+    malformed/empty value.
+    """
+    raw = (raw or "").strip()
+    if not raw:
+        return None
+    candidate = raw.replace("Z", "+00:00")
+    try:
+        dt = datetime.fromisoformat(candidate)
+    except (ValueError, TypeError):
+        return None
+    if dt.tzinfo is None:
+        return dt.astimezone()   # naive -> attach the local offset (matches the writer's clock)
+    return dt
+
+
 def _age_hours(then: datetime, now: datetime) -> float:
     return (now - then).total_seconds() / 3600.0
 
@@ -130,6 +166,9 @@ def collect_reasons(
     last_success_path: Path,
     degraded_path: Path,
     news_dump_path: Path,
+    universe_manifest_path: Path = UNIVERSE_MANIFEST,
+    last_status_path: Path = LAST_STATUS,
+    sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
 ) -> list[str]:
     """Return the list of alert reasons. Empty list == healthy.
 
@@ -233,6 +272,62 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"input dump stale (unreadable: {e})")
 
+    # (d) dashboard_universe.json missing or generated_at too old (PW-19: build_sweep_universe
+    #     froze the manifest when it couldn't resolve node — the sweep universe silently stopped
+    #     refreshing). generated_at is written LOCAL-NAIVE by build_sweep_universe.py, so parse it
+    #     with the naive-tolerant helper (NOT _parse_iso, which fails closed on naive).
+    try:
+        if not universe_manifest_path.exists():
+            reasons.append("universe-stale (dashboard_universe.json missing)")
+        else:
+            raw = universe_manifest_path.read_text(encoding="utf-8")
+            try:
+                data = json.loads(raw)
+            except Exception:  # noqa: BLE001 - malformed JSON
+                reasons.append("universe-stale (dashboard_universe.json malformed)")
+            else:
+                gen = data.get("generated_at")
+                if not gen:
+                    reasons.append("universe-stale (dashboard_universe.json missing generated_at)")
+                else:
+                    dt = _parse_iso_local_ok(str(gen))
+                    if dt is None:
+                        reasons.append("universe-stale (generated_at unparseable)")
+                    else:
+                        age = _age_hours(dt, now)
+                        if age < -SKEW_TOLERANCE_HOURS:
+                            reasons.append(
+                                f"universe-stale (generated_at is in the FUTURE {_fmt_age(age)} — "
+                                f"implausible clock skew)"
+                            )
+                        elif age > max_age_hours:
+                            reasons.append(
+                                f"universe-stale (dashboard_universe.json generated {_fmt_age(age)} "
+                                f"ago — build_sweep_universe not refreshing; node unresolvable?)"
+                            )
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"universe-stale (dashboard_universe.json unreadable: {e})")
+
+    # (e) last cycle recorded a SANCTIONED sheet-write failure. 73's rollup writes
+    #     news_refresh.last_status == "degraded" and a reason to news_refresh.sheet_write_fail
+    #     when stage 4 publish (75) or stage 3c re-rank (82) exits non-zero (e.g. dead OAuth).
+    try:
+        status = ""
+        if last_status_path.exists():
+            status = last_status_path.read_text(encoding="utf-8").strip()
+        if status == "degraded":
+            detail = ""
+            try:
+                if sheet_write_fail_path.exists():
+                    body = sheet_write_fail_path.read_text(encoding="utf-8").strip()
+                    detail = body.splitlines()[0].strip() if body else ""
+            except Exception:  # noqa: BLE001
+                detail = "(reason file unreadable)"
+            detail = detail or "(no reason recorded)"
+            reasons.append(f"sheet-write-failed: {detail}")
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"sheet-write-failed (status check failed: {e})")
+
     return reasons
 
 
@@ -245,6 +340,9 @@ def run_check(
     degraded_path: Path = DEGRADED,
     news_dump_path: Path = NEWS_DUMP,
     log_path: Path = HEARTBEAT_LOG,
+    universe_manifest_path: Path = UNIVERSE_MANIFEST,
+    last_status_path: Path = LAST_STATUS,
+    sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
 ) -> int:
     """Run the watchdog. Returns exit code (0 healthy, 1 alert)."""
     if now is None:
@@ -256,6 +354,9 @@ def run_check(
         last_success_path=last_success_path,
         degraded_path=degraded_path,
         news_dump_path=news_dump_path,
+        universe_manifest_path=universe_manifest_path,
+        last_status_path=last_status_path,
+        sheet_write_fail_path=sheet_write_fail_path,
     )
 
     # Best-effort read of last_success age for the healthy message.
@@ -335,6 +436,30 @@ def _run_tests() -> int:
     def write_fresh_dump(path: Path, dt: datetime) -> None:
         path.write_text(json.dumps({"_meta": {"fetched_at": iso(dt)}}), encoding="utf-8")
 
+    def _run(**kw) -> int:
+        """run_check wrapper that ISOLATES the three PW-19 probe paths by default.
+
+        The existing tests only inject the original 4 paths; without this, the new probes (d/e)
+        would read the LIVE manifest/status and break isolation + those tests. So unless a test
+        overrides them, we seed HEALTHY fixtures (fresh manifest, status='done', no sheet-write-fail)
+        in the SAME isolated state dir the test's log_path lives in — keeping every test hermetic.
+        """
+        state = Path(kw["log_path"]).parent
+        if "universe_manifest_path" not in kw:
+            um = state / "dashboard_universe.json"
+            # naive local ts like build_sweep_universe.py writes (fresh relative to FIXED_NOW).
+            fresh_local = (FIXED_NOW - timedelta(hours=1)).astimezone().isoformat(timespec="seconds")
+            um.write_text(json.dumps({"generated_at": fresh_local, "resolved": ["X"]}),
+                          encoding="utf-8")
+            kw["universe_manifest_path"] = um
+        if "last_status_path" not in kw:
+            st = state / "news_refresh.last_status"
+            st.write_text("done", encoding="utf-8")
+            kw["last_status_path"] = st
+        if "sheet_write_fail_path" not in kw:
+            kw["sheet_write_fail_path"] = state / "news_refresh.sheet_write_fail"  # absent
+        return run_check(**kw)
+
     # --- Test 1: fresh last_success + fresh dump -> OK / exit 0 / no notify.
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
@@ -342,7 +467,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW), encoding="utf-8")  # 0h old
         write_fresh_dump(nd, FIXED_NOW)                  # 0h old
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -357,7 +482,7 @@ def _run_tests() -> int:
         # ls not written -> missing.
         write_fresh_dump(nd, FIXED_NOW)
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -375,7 +500,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW - timedelta(hours=40)), encoding="utf-8")
         write_fresh_dump(nd, FIXED_NOW)  # keep dump fresh so only (a) fires
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -393,7 +518,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW - timedelta(hours=20)), encoding="utf-8")
         write_fresh_dump(nd, FIXED_NOW - timedelta(hours=20))
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -408,7 +533,7 @@ def _run_tests() -> int:
         write_fresh_dump(nd, FIXED_NOW)
         dg.write_text("stale news input: fetched_at 55h ago\n2026-07-01T11:00:00+00:00\n", encoding="utf-8")
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -426,7 +551,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW), encoding="utf-8")
         nd.write_text("{ this is not valid json ", encoding="utf-8")
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -447,7 +572,7 @@ def _run_tests() -> int:
                       "tickers_requested": 3, "tickers_fetched": 3,
                       "total_fetch_failure": True}}), encoding="utf-8")
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -466,7 +591,7 @@ def _run_tests() -> int:
                       "tickers_requested": 3, "tickers_fetched": 3, "tickers_with_news": 0,
                       "total_items": 0, "total_fetch_failure": False}}), encoding="utf-8")
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -482,7 +607,7 @@ def _run_tests() -> int:
         ls.write_text(FIXED_NOW.astimezone(ist).isoformat(timespec="seconds"), encoding="utf-8")
         write_fresh_dump(nd, FIXED_NOW)
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -496,7 +621,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW + timedelta(hours=100)), encoding="utf-8")  # +100h future
         write_fresh_dump(nd, FIXED_NOW)                                          # dump fresh
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -513,7 +638,7 @@ def _run_tests() -> int:
         ls.write_text(iso(FIXED_NOW), encoding="utf-8")                          # last_success fresh
         write_fresh_dump(nd, FIXED_NOW + timedelta(hours=100))                   # dump +100h future
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -531,7 +656,7 @@ def _run_tests() -> int:
         ls.write_text("2026-07-01T12:00:00", encoding="utf-8")                   # NAIVE, no offset
         write_fresh_dump(nd, FIXED_NOW)
         notifier = FakeNotifier()
-        rc = run_check(
+        rc = _run(
             max_age_hours=30, notifier=notifier, now=FIXED_NOW,
             last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
         )
@@ -547,6 +672,108 @@ def _run_tests() -> int:
         check("(correctness-3) 72._parse_iso AND heartbeat._parse_iso both reject a naive value",
               _m72._parse_iso("2026-07-01T12:00:00") is None
               and _parse_iso("2026-07-01T12:00:00") is None)
+
+    # --- Test 9 (PW-19 probe d): universe manifest STALE (generated_at older than max_age) alerts.
+    #     build_sweep_universe froze the manifest (couldn't resolve node) and it aged out. Everything
+    #     ELSE is healthy (fresh last_success/dump seeded by _run) so ONLY the universe probe fires.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        um = tmp / "dashboard_universe.json"
+        # generated_at 40h old, LOCAL-NAIVE like build_sweep_universe.py writes it.
+        stale_local = (FIXED_NOW - timedelta(hours=40)).astimezone().isoformat(timespec="seconds")
+        um.write_text(json.dumps({"generated_at": stale_local, "resolved": ["X"]}), encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            universe_manifest_path=um,
+        )
+        check("(PW-19 d) stale universe manifest -> exit 1", rc == 1)
+        check(
+            "(PW-19 d) stale universe manifest -> 'universe-stale' reason",
+            bool(notifier.calls) and "universe-stale" in notifier.calls[0][1],
+        )
+
+    # --- Test 9b (PW-19 probe d): MISSING universe manifest alerts (build_sweep_universe never ran).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            universe_manifest_path=tmp / "does-not-exist.json",
+        )
+        check("(PW-19 d) missing universe manifest -> exit 1", rc == 1)
+        check(
+            "(PW-19 d) missing universe manifest -> 'missing' reason",
+            bool(notifier.calls) and "universe-stale" in notifier.calls[0][1]
+            and "missing" in notifier.calls[0][1],
+        )
+
+    # --- Test 9c (PW-19 probe d): a FRESH naive-local manifest does NOT alert (no false positive).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        um = tmp / "dashboard_universe.json"
+        fresh_local = (FIXED_NOW - timedelta(hours=2)).astimezone().isoformat(timespec="seconds")
+        um.write_text(json.dumps({"generated_at": fresh_local, "resolved": ["X"]}), encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            universe_manifest_path=um,
+        )
+        check("(PW-19 d) fresh naive-local manifest -> exit 0 (no false alert)", rc == 0)
+        check("(PW-19 d) fresh naive-local manifest -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 10 (PW-19 probe e): last_status=="degraded" (sanctioned sheet-write failed) alerts,
+    #     and the persisted sheet_write_fail reason's first line is surfaced. Everything else healthy.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        st = tmp / "news_refresh.last_status"
+        st.write_text("degraded", encoding="utf-8")
+        swf = tmp / "news_refresh.sheet_write_fail"
+        swf.write_text("sheet-write-failed 2026-07-02T10:00:00+05:30\n"
+                       "reason: stage 4 publish (75) exit=2\n", encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            last_status_path=st, sheet_write_fail_path=swf,
+        )
+        check("(PW-19 e) last_status=degraded -> exit 1", rc == 1)
+        check(
+            "(PW-19 e) last_status=degraded -> 'sheet-write-failed' reason surfaced",
+            bool(notifier.calls) and "sheet-write-failed" in notifier.calls[0][1],
+        )
+
+    # --- Test 10b (PW-19 probe e): last_status=="done" does NOT alert on the sheet-write probe.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        st = tmp / "news_refresh.last_status"
+        st.write_text("done", encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            last_status_path=st, sheet_write_fail_path=tmp / "absent.sheet_write_fail",
+        )
+        check("(PW-19 e) last_status=done -> exit 0 (no sheet-write alert)", rc == 0)
+        check("(PW-19 e) last_status=done -> no notification", len(notifier.calls) == 0)
 
     print()
     if failed == 0:

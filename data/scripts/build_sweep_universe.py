@@ -66,7 +66,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import shutil
 import subprocess
 import sys
 from datetime import datetime
@@ -188,6 +190,33 @@ process.stdout.write(JSON.stringify(rows));
 """
 
 
+# Homebrew / /usr/local node locations to probe when the resolved binary isn't on PATH.
+# Under launchd the plist PATH (.venv/bin:/usr/local/bin:/usr/bin:/bin) lacks /opt/homebrew/bin,
+# so a bare `node` raises FileNotFoundError and this builder froze the manifest for days. Mirror
+# 75_publish_refresh_log.py's NODE_BIN override, PLUS these fallbacks so the read still resolves.
+_NODE_FALLBACKS = ("/opt/homebrew/bin/node", "/usr/local/bin/node")
+
+
+def resolve_node_bin() -> str:
+    """Resolve an executable `node`. Honour NODE_BIN (like 75), else probe PATH, else fallbacks.
+
+    Order: (1) NODE_BIN env if it resolves (absolute path exists, or a name found on PATH),
+    (2) a bare `node` on PATH, (3) the Homebrew / /usr/local fallbacks. Raises FileNotFoundError
+    with a clear message if none resolve — the caller turns that into keep-old-manifest."""
+    env_bin = os.environ.get("NODE_BIN", "node")
+    # NODE_BIN may be an absolute path or a bare name; shutil.which resolves both (returns the
+    # path unchanged if it is already an executable absolute path).
+    resolved = shutil.which(env_bin)
+    if resolved:
+        return resolved
+    for cand in _NODE_FALLBACKS:
+        if os.access(cand, os.X_OK):
+            return cand
+    raise FileNotFoundError(
+        f"node not found: NODE_BIN={env_bin!r} did not resolve on PATH and none of "
+        f"{_NODE_FALLBACKS} are executable. Install node or set NODE_BIN to its path.")
+
+
 def read_dashboard_colb_raw(bridge_dir: Path = BRIDGE_DIR,
                             spreadsheet_id: str = SPREADSHEET_ID,
                             tab: str = SHEET_TAB,
@@ -195,8 +224,9 @@ def read_dashboard_colb_raw(bridge_dir: Path = BRIDGE_DIR,
     """Read col B from the LIVE dashboard as [(row_number, value), ...]. READ-ONLY.
 
     Raises on any failure (caller turns that into a degrade-safe keep-old-manifest path)."""
+    node_bin = resolve_node_bin()
     out = subprocess.check_output(
-        ["node", "--input-type=module", "-e", _NODE_READ_SCRIPT,
+        [node_bin, "--input-type=module", "-e", _NODE_READ_SCRIPT,
          "--", str(bridge_dir), spreadsheet_id, tab, read_range],
         cwd=str(bridge_dir),
         text=True,
@@ -377,6 +407,67 @@ def test_mode() -> None:
     # IGI matched exactly even though IGIL is also present -> IGI appears ONCE, not duplicated.
     assert snap["resolved"].count("IGI") == 1
     print("[PASS] resolution (exact + dossier-alias + alias-map + no_dossier + held flags)")
+
+    # ---- node-binary resolution (env override / fallback probe / clear error) --------------
+    # NEVER invokes real node — resolve_node_bin() only resolves a PATH. We use a FAKE executable
+    # file + a scrubbed PATH so the test is deterministic regardless of any system node.
+    node_dir = tmp / "nodebin"
+    node_dir.mkdir()
+    fake_node = node_dir / "node"
+    fake_node.write_text("#!/bin/sh\nexit 0\n", encoding="utf-8")
+    fake_node.chmod(0o755)
+
+    _saved_env = os.environ.get("NODE_BIN")
+    _saved_path = os.environ.get("PATH", "")
+    _saved_fallbacks = _NODE_FALLBACKS
+    try:
+        # (a) NODE_BIN override honoured (absolute path to the fake node) — like 75's NODE_BIN.
+        os.environ["NODE_BIN"] = str(fake_node)
+        os.environ["PATH"] = "/nonexistent-dir-xyz"       # scrub PATH so only NODE_BIN can win
+        assert resolve_node_bin() == str(fake_node), resolve_node_bin()
+        print("[PASS] resolve_node_bin honours NODE_BIN override (absolute path)")
+
+        # (b) fallback probe: NODE_BIN bogus + no `node` on PATH -> a probed fallback wins.
+        os.environ["NODE_BIN"] = "definitely-not-a-real-binary-xyz"
+        globals()["_NODE_FALLBACKS"] = (str(fake_node),)  # point the fallback at the fake node
+        assert resolve_node_bin() == str(fake_node), resolve_node_bin()
+        print("[PASS] resolve_node_bin falls back to a probed location when PATH lacks node")
+
+        # (c) clear error when nothing resolves (bogus NODE_BIN, scrubbed PATH, no fallbacks).
+        globals()["_NODE_FALLBACKS"] = ("/nonexistent/node-a", "/nonexistent/node-b")
+        raised = False
+        try:
+            resolve_node_bin()
+        except FileNotFoundError as exc:
+            raised = True
+            assert "node not found" in str(exc), exc
+        assert raised, "expected FileNotFoundError when node cannot be resolved"
+        print("[PASS] resolve_node_bin raises a clear FileNotFoundError when node is unresolvable")
+    finally:
+        globals()["_NODE_FALLBACKS"] = _saved_fallbacks
+        if _saved_env is None:
+            os.environ.pop("NODE_BIN", None)
+        else:
+            os.environ["NODE_BIN"] = _saved_env
+        os.environ["PATH"] = _saved_path
+
+    # ---- keep-last-good-manifest on a failed live read (degrade-safe) -----------------------
+    # main() must return 1 and NOT overwrite the existing manifest when the live read raises.
+    good_manifest = {"generated_at": "2020-01-01T00:00:00", "resolved": ["KEEP"], "stats": {}}
+    out_path = tmp / "dashboard_universe.json"
+    out_path.write_text(json.dumps(good_manifest), encoding="utf-8")
+    _saved_reader = globals()["read_dashboard_colb_raw"]
+    try:
+        def _boom(*_a, **_k):
+            raise FileNotFoundError("simulated: node unresolvable")
+        globals()["read_dashboard_colb_raw"] = _boom
+        rc = main(["--out", str(out_path)])
+    finally:
+        globals()["read_dashboard_colb_raw"] = _saved_reader
+    assert rc == 1, f"expected exit 1 on failed live read, got {rc}"
+    kept = json.loads(out_path.read_text())
+    assert kept == good_manifest, "manifest was OVERWRITTEN on a failed read (must keep last good)"
+    print("[PASS] failed live read keeps the last-good manifest (never shrinks the universe)")
 
     import shutil
     shutil.rmtree(tmp)
