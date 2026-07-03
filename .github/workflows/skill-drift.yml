@@ -1,0 +1,70 @@
+# =============================================================================
+# skill-drift — SKILL.md ↔ 32_consult_brain.py argparse drift tripwire (PW-29).
+# =============================================================================
+# Runs data/scripts/test_skill_commands.py, which dry-parses every
+# `32_consult_brain.py …` invocation found in ~/.claude/skills/*/SKILL.md against
+# the REAL argparse surface of data/scripts/32_consult_brain.py. No secrets, no
+# vault, no network — pure offline arg-validation.
+#
+# ─── THE ASYMMETRY (read this) ───────────────────────────────────────────────
+# The SKILL.md files live OUTSIDE this repo, in the maintainer's ~/.claude/skills
+# on their machine — they are NOT tracked here and are NOT present on a CI runner.
+# So this CI job can ONLY guard the ONE side it can see: the 32_consult_brain.py
+# argparse surface. It triggers on changes to that script (and to the test / this
+# workflow) and, on a runner, will find NO skills dir → the test exits 2 (skipped)
+# rather than red. Its REAL value in CI is narrow-but-genuine: if a future commit
+# to 32_consult_brain.py were paired with a checked-in fixture of skill commands,
+# or the test is later pointed at an in-repo mirror, this catches script-side
+# breakage automatically. The authoritative, both-sides check is the LOCAL run
+# the maintainer does on their own machine (where ~/.claude/skills exists):
+#
+#     .venv/bin/python data/scripts/test_skill_commands.py
+#
+# That local run is what actually caught the PW-28 rot (`--role`, `--step moat`).
+# CI is the backstop for the half of the contract that lives in this repo.
+# =============================================================================
+
+name: skill-drift
+
+on:
+  push:
+    paths:
+      - 'data/scripts/32_consult_brain.py'
+      - 'data/scripts/test_skill_commands.py'
+      - '.github/workflows/skill-drift.yml'
+  pull_request:
+    paths:
+      - 'data/scripts/32_consult_brain.py'
+      - 'data/scripts/test_skill_commands.py'
+      - '.github/workflows/skill-drift.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  skill-drift:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # The test is stdlib-only (importlib/argparse/shlex/re/pathlib) — no pip
+      # install needed. It imports 32_consult_brain.py only to READ its argparse
+      # constants (MODELS/STEP_FILTERS/STEP_ALIASES/CORPORA); main()/consult are
+      # never called, so the heavy vault/LanceDB deps are not imported.
+      - name: Skill-command argparse drift check
+        run: |
+          python data/scripts/test_skill_commands.py
+          rc=$?
+          if [ "$rc" -eq 2 ]; then
+            echo "::notice::skill-drift SKIPPED — ~/.claude/skills not present on "\
+                 "the runner (expected in CI; skills are not tracked in this repo). "\
+                 "The authoritative both-sides check is the maintainer's LOCAL run."
+            exit 0
+          fi
+          exit "$rc"
