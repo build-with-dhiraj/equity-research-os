@@ -84,19 +84,27 @@ TABS = {
 }
 
 # Full-grid backup/restore range per tab — must COVER the whole data block each
-# multi_insert_*.js writes, so a restore can put every captured row back verbatim.
-#   dashboard: multi_insert_dashboard.js writes A4:P (HEADER_ROWS=4 → data row 4 = rowIndex 3),
-#              16 cols A..P, via updateCells (value+format).
+# multi_insert_*.js writes AND every column the rest of the runbook touches, so a
+# restore can put every captured row back verbatim.
+#   dashboard: multi_insert_dashboard.js writes A4:P (HEADER_ROWS=3 → data row 4 = rowIndex 3),
+#              16 cols A..P, via updateCells (value+format). BUT sync_dashboard_extras.js ALSO
+#              rewrites col N (13) + cols P/Q/R (15..17) in the SAME runbook, and the LIVE
+#              dashboard is 19 cols A..S — so the backup MUST span A..S (not A..P) or a mid-
+#              runbook failure/revert would drop Q/R/S (C2). Col S is a GOOGLEFINANCE live cell
+#              but is still captured/restored verbatim (a live formula round-trips fine).
 #   conviction: multi_insert_conv.js writes A2:U (data row 2 = rowIndex 1), 21 cols A..U.
 #   deep: multi_insert_deep.js writes A2:W (data row 2 = rowIndex 1), 23 cols A..W.
-# The read window is generously sized (covers the largest plausible data block); empty
-# trailing rows are simply skipped on capture (rows with a blank col A are not backed up
-# and never restored), so the upper bound only needs to be >= the real data block.
+# The read window's LAST ROW is derived from the tab's live gridProperties.rowCount at backup
+# time (see _sheet_row_count), NOT a static cap — a thin static cap (the old 400) would silently
+# fail to back up / restore any data row past it if the sheet ever grows (C2). The value below is
+# only a DEGRADE-SAFE FALLBACK used when the rowCount read fails. Empty trailing rows are skipped
+# on capture (rows with a blank col A are not backed up and never restored), so reading MORE rows
+# than the real data block is always safe.
 FULL_GRID_RANGES = {
-    # key: (last_col_letter, first_data_row_1based, last_row_1based)
-    "dashboard": ("P", 4, 400),
-    "conviction": ("U", 2, 400),
-    "deep": ("W", 2, 400),
+    # key: (last_col_letter, first_data_row_1based, fallback_last_row_1based)
+    "dashboard": ("S", 4, 600),
+    "conviction": ("U", 2, 600),
+    "deep": ("W", 2, 600),
 }
 
 VERDICT_ORDER = {"FOREVER": 0, "COMPOUND": 1, "WATCH": 2, "AVOID": 3, "TOO_HARD": 4}
@@ -278,6 +286,150 @@ def assert_after_matches_oracle(after_rows: list[dict], expected: dict) -> Reran
     return RerankCheck(ok=ok, anomalies=anomalies, note=note)
 
 
+# ---------------------------------------------------------------------------
+# COL-N ORACLE (B1) — an INDEPENDENT re-derivation of the col-N "Why" string from
+# the dossiers, using the SAME canonical contract the writer targets
+# (coln_verdict_word via extract_dashboard_why.extract_why_from_dossier). This is
+# the maker≠checker sibling for col N: sync_dashboard_extras.js WRITES col N inside
+# the sanctioned runbook with no single-column assert of its own, and the existing
+# post-write oracle only checks verdict+conv — so a corrupted col N (wrong ticker's
+# "why", a drifted render, a stale carry) would slip through. We re-render the
+# expected col-N string from each dossier and assert the LIVE col N matches.
+# ---------------------------------------------------------------------------
+def build_coln_oracle(tickers, dossiers) -> dict:
+    """{ticker: expected_col_n_string} re-derived INDEPENDENTLY from the dossiers via
+    extract_dashboard_why.extract_why_from_dossier (the SAME renderer 77/78/sync target —
+    a shared MECHANICAL contract, not shared judgment). Keyed by the LIVE label (aliases
+    resolved to the canonical dossier the same way build_expected_from_dossiers does), so a
+    col-B "ZOMATO" row is checked against the ETERNAL dossier's render. A ticker whose dossier
+    yields an EMPTY col-N (un-migrated / no `## One-line thesis`) is OMITTED — the assert only
+    fires where there is a canonical string to compare, so it never false-positives on a legacy
+    row. Degrade-safe: if the extractor is unavailable the oracle is empty (assert becomes a
+    no-op) rather than crashing the guard."""
+    try:
+        from extract_dashboard_why import extract_why_from_dossier
+    except Exception as exc:  # noqa: BLE001 — never crash the guard on a missing extractor.
+        print(f"[82][warn] col-N extractor unavailable ({exc}); col-N oracle disabled.",
+              file=sys.stderr)
+        return {}
+    by_alias: dict = {}
+    try:
+        from build_sweep_universe import build_dossier_authority
+        by_alias = build_dossier_authority().get("by_alias", {}) or {}
+    except Exception:  # noqa: BLE001 — alias-map failure must NOT crash the guard.
+        pass
+    out: dict = {}
+    for t in tickers:
+        rec = dossiers.get(t)
+        if rec is None:
+            canon = by_alias.get(str(t).upper())
+            if canon:
+                rec = dossiers.get(canon)
+        if not rec:
+            continue
+        _fp, _fm, text = rec
+        rendered = extract_why_from_dossier(text or "")
+        if rendered:                      # only assert where there IS a canonical string
+            out[str(t).upper()] = rendered
+    return out
+
+
+def assert_after_matches_coln_oracle(after_rows: list[dict], coln_oracle: dict) -> RerankCheck:
+    """POST-WRITE-ONLY col-N check (B1): assert each live row's col N ("why") equals the col-N
+    string re-derived from its dossier. PURE (no I/O). Only tickers present in `coln_oracle`
+    (non-empty canonical render) are checked, so a legacy/un-migrated row never trips it. A
+    mismatch means the writer put the wrong/drifted col-N on the grid — run_guard auto-reverts.
+
+    The comparison is on the rendered string verbatim (the writer and this oracle use the SAME
+    renderer, so a clean write is byte-identical). Whitespace is stripped on both sides to absorb
+    only trailing-space noise from the sheet read."""
+    anomalies: list[str] = []
+    after = {str(r["ticker"]).upper(): r for r in after_rows}
+    for t in sorted(coln_oracle):
+        exp = (coln_oracle.get(t) or "").strip()
+        row = after.get(t)
+        if row is None:
+            # a ticker with an oracle but no live row is a set-integrity issue reported
+            # elsewhere (assert_rerank_safe); stay silent here to avoid duplicate noise.
+            continue
+        live = str(row.get("why") or "").strip()
+        if live != exp:
+            anomalies.append(
+                f"{t}: live col-N {live!r} != dossier col-N oracle {exp!r} "
+                f"(the write corrupted / drifted the col-N 'why' on the grid)")
+    ok = not anomalies
+    note = ("post-write col N matches the dossier col-N oracle"
+            if ok else f"{len(anomalies)} post-write col-N anomaly/anomalies — ABORT+REVERT")
+    return RerankCheck(ok=ok, anomalies=anomalies, note=note)
+
+
+# ---------------------------------------------------------------------------
+# ALL-3-TABS ORDER EQUALITY (E1/E2) — the companion tabs (Conviction & MoS v2,
+# Buffett-Munger Deep Ranking) are re-ordered by multi_insert_conv/deep.js from the
+# SAME order the dashboard uses. Their per-rank ticker sequence MUST equal the
+# dashboard's after a write, or a stale/mismatched order file (the /tmp poisoning
+# risk this ticket also fixes) silently desynced the tabs. This pure assert compares
+# the ticker ORDER of all three tabs against the PROPOSED order.
+# ---------------------------------------------------------------------------
+def assert_all_tabs_order(proposed_rows: list[dict], tab_rows: dict) -> RerankCheck:
+    """Assert every companion tab's ticker ORDER equals the proposed order. PURE (no I/O).
+
+    Args:
+      proposed_rows: the proposed dashboard order [{rank,ticker,...}] (rank-sorted authority).
+      tab_rows:      {tab_key: [{rank?,ticker,...}, ...]} for the companion tabs to check
+                     (e.g. {"conviction": [...], "deep": [...]}). Each list is compared by its
+                     ticker sequence (rank-sorted if a rank is present, else as given).
+    A tab whose ticker sequence != the proposed ticker sequence is an anomaly (LOUD, names the
+    first divergence). An empty/missing tab list is itself an anomaly (we cannot confirm it
+    tracked the dashboard)."""
+    def _seq(rows):
+        rs = list(rows or [])
+        if rs and all("rank" in r and r.get("rank") is not None for r in rs):
+            rs = sorted(rs, key=lambda r: int(r["rank"]))
+        return [str(r["ticker"]).upper() for r in rs]
+
+    want = _seq(proposed_rows)
+    anomalies: list[str] = []
+    for key, rows in tab_rows.items():
+        got = _seq(rows)
+        if not got:
+            anomalies.append(f"{key}: empty/unreadable tab — cannot confirm it tracks the dashboard order")
+            continue
+        if got != want:
+            # find the first index that diverges for a precise message
+            n = min(len(got), len(want))
+            first = next((i for i in range(n) if got[i] != want[i]), n)
+            g = got[first] if first < len(got) else "(end)"
+            w = want[first] if first < len(want) else "(end)"
+            anomalies.append(
+                f"{key}: ticker order != dashboard at rank {first + 1} "
+                f"(tab={g!r} vs dashboard={w!r}; tab_len={len(got)} dashboard_len={len(want)})")
+    ok = not anomalies
+    note = ("all companion tabs match the dashboard ticker order"
+            if ok else f"{len(anomalies)} tab-order anomaly/anomalies — ABORT+REVERT")
+    return RerankCheck(ok=ok, anomalies=anomalies, note=note)
+
+
+def _orphan_row_indexes(first_row: int, last_row: int, backed_row_indexes) -> list[int]:
+    """PURE (C3): the 0-based ABSOLUTE row indexes a revert must CLEAR — every data row from
+    (max backed-up rowIndex + 1) through the sheet extent recorded at backup time (last_row,
+    1-based), i.e. the rows a bad write appended past the backed-up block. Returns [] when the
+    write did not extend past the backup (the common clean case).
+
+    Args:
+      first_row:          1-based first data row of the tab (from the backup).
+      last_row:           1-based sheet extent captured at backup time.
+      backed_row_indexes: the 0-based rowIndexes present in the backup (the rows being restored).
+    Keeping this in Python (not the node string) makes the orphan math unit-testable offline;
+    the node helper just clears whatever indexes this returns (maker owns the logic)."""
+    idxs = [int(i) for i in (backed_row_indexes or [])]
+    # 0-based max backed row; if the backup is somehow empty, anchor just above first_row.
+    max_backed = max(idxs) if idxs else (int(first_row) - 2)
+    last = int(last_row or 0)
+    # clear (0-based) from max_backed+1 .. last-1 inclusive (last_row is a 1-based extent).
+    return list(range(max_backed + 1, last))
+
+
 def _norm(v, field_name: str):
     """Normalize a cell value for comparison (verdict upper; conv/iv int; else str)."""
     if v is None:
@@ -336,6 +488,56 @@ console.log(JSON.stringify(rows));
         return json.loads(out.stdout)
     except Exception as exc:  # noqa: BLE001
         print(f"[82][warn] live grid read raised: {exc}", file=sys.stderr)
+        return []
+    finally:
+        try:
+            helper.unlink()
+        except OSError:
+            pass
+
+
+def _read_tab_tickers(tab_title: str, first_row: int, runner=subprocess.run) -> list[dict]:
+    """Read a companion tab's per-rank [{rank, ticker}] (col A rank + col B ticker) via a small
+    node helper, for the E1/E2 all-3-tabs order check. Live-mode only. Rows with a blank/non-
+    numeric col A are skipped. Returns [] on failure (the tab-order assert then reports the tab
+    as unreadable — which itself trips the post-write check, so a read failure never passes
+    silently)."""
+    node = r"""
+import { google } from "googleapis";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+const ROOT="%ROOT%";
+const SS="%SS%";
+const TAB="%TAB%";
+const FIRST=%FIRST%;
+const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
+const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
+auth.setCredentials({refresh_token:c.refresh_token});
+const sheets=google.sheets({version:"v4",auth});
+const r=await sheets.spreadsheets.values.get({spreadsheetId:SS,range:`'${TAB}'!A${FIRST}:B600`,valueRenderOption:"FORMULA"});
+const rows=[];
+for (const row of (r.data.values||[])){
+  const a=row[0]; if(a===''||a==null||!/^\d+$/.test(String(a))) continue;
+  let tk=row[1]; if(typeof tk==="string"){const m=tk.match(/,\s*"([^"]+)"\)\s*$/); if(m) tk=m[1];}
+  if(tk===''||tk==null) continue;
+  rows.push({rank:Number(a), ticker:tk});
+}
+console.log(JSON.stringify(rows));
+"""
+    node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
+                .replace("%TAB%", tab_title).replace("%FIRST%", str(first_row)))
+    helper = BRIDGE / "_rerank_read_tabtk.mjs"
+    try:
+        helper.write_text(node)
+        out = runner(["node", str(helper)], cwd=str(BRIDGE), capture_output=True,
+                     text=True, timeout=120)
+        if getattr(out, "returncode", 1) != 0:
+            print(f"[82][warn] tab-ticker read of '{tab_title}' failed rc={out.returncode}: "
+                  f"{(out.stderr or '')[-200:]}", file=sys.stderr)
+            return []
+        return json.loads(out.stdout)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[82][warn] tab-ticker read of '{tab_title}' raised: {exc}", file=sys.stderr)
         return []
     finally:
         try:
@@ -444,15 +646,73 @@ console.log(JSON.stringify(out));
             pass
 
 
+def _sheet_row_count(gid: int, runner=subprocess.run) -> int | None:
+    """Read a tab's live gridProperties.rowCount via a node helper. Used to derive the
+    full-grid backup's last row from the ACTUAL sheet extent instead of a static cap (C2:
+    a thin static cap would silently miss any data row past it if the sheet grows). Returns
+    the integer rowCount, or None on any failure (caller falls back to the static cap)."""
+    node = r"""
+import { google } from "googleapis";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+const ROOT="%ROOT%";
+const SS="%SS%";
+const GID=%GID%;
+const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
+const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
+auth.setCredentials({refresh_token:c.refresh_token});
+const sheets=google.sheets({version:"v4",auth});
+const got=await sheets.spreadsheets.get({spreadsheetId:SS,
+  fields:"sheets.properties(sheetId,gridProperties.rowCount)"});
+const s=(got.data.sheets||[]).map(x=>x.properties).find(p=>String(p.sheetId)===String(GID));
+console.log(JSON.stringify(s && s.gridProperties ? s.gridProperties.rowCount : null));
+"""
+    node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
+                .replace("%GID%", str(gid)))
+    helper = BRIDGE / "_rerank_rowcount.mjs"
+    try:
+        helper.write_text(node)
+        out = runner(["node", str(helper)], cwd=str(BRIDGE), capture_output=True,
+                     text=True, timeout=120)
+        if getattr(out, "returncode", 1) != 0:
+            print(f"[82][warn] rowCount read for gid {gid} failed rc={out.returncode}: "
+                  f"{(out.stderr or '')[-200:]}", file=sys.stderr)
+            return None
+        val = json.loads(out.stdout)
+        return int(val) if val is not None else None
+    except Exception as exc:  # noqa: BLE001
+        print(f"[82][warn] rowCount read for gid {gid} raised: {exc}", file=sys.stderr)
+        return None
+    finally:
+        try:
+            helper.unlink()
+        except OSError:
+            pass
+
+
 def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
     """Dump ALL 3 tabs' FULL grids (values+formats, every column) to
     backup_dir/<key>_before_grid.json BEFORE any write. This is the RESTORABLE backup
     _auto_revert reads. Returns {key: rows}. On ANY failure/empty for ANY tab returns {}
-    (caller STOPS — never write without a complete restorable backup of all 3 tabs)."""
+    (caller STOPS — never write without a complete restorable backup of all 3 tabs).
+
+    The read window's LAST ROW is the tab's live gridProperties.rowCount (C2), so the
+    backup can never thin-read past the real data block; the static FULL_GRID_RANGES value
+    is only a degrade-safe fallback when the rowCount read fails. The RESOLVED last_row is
+    persisted into the backup JSON (`last_row`) so _auto_revert's orphan-row clear (C3) knows
+    exactly how far the sheet extended when the backup was taken."""
     backup_dir.mkdir(parents=True, exist_ok=True)
     dumps = {}
     for key, (title, gid) in TABS.items():
-        last_col, first_row, last_row = FULL_GRID_RANGES[key]
+        last_col, first_row, fallback_last_row = FULL_GRID_RANGES[key]
+        # derive the read extent from the LIVE rowCount; fall back to the static cap.
+        rc = _sheet_row_count(gid, runner=runner)
+        last_row = rc if (rc and rc >= first_row) else fallback_last_row
+        if rc and rc >= first_row:
+            print(f"[82] '{title}' live rowCount={rc} -> backup window A{first_row}:{last_col}{last_row}")
+        else:
+            print(f"[82][warn] '{title}' rowCount unavailable/too-small ({rc}); "
+                  f"falling back to static cap {fallback_last_row}", file=sys.stderr)
         rows = _read_full_grid(title, last_col, first_row, last_row, runner=runner)
         if not rows:
             print(f"[82][warn] FULL-GRID backup of '{title}' came back empty — refusing to "
@@ -460,7 +720,7 @@ def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
             return {}
         (backup_dir / f"{key}_before_grid.json").write_text(json.dumps(
             {"tab": title, "gid": gid, "last_col": last_col,
-             "first_row": first_row, "rows": rows}, ensure_ascii=False))
+             "first_row": first_row, "last_row": last_row, "rows": rows}, ensure_ascii=False))
         dumps[key] = rows
         print(f"[82] full-grid backup '{title}': {len(rows)} rows "
               f"-> {key}_before_grid.json")
@@ -472,6 +732,7 @@ def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
 # ---------------------------------------------------------------------------
 def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
               read_current=None, build_order=None, do_publish=None,
+              read_tabs=None,
               backup_dir: Path | None = None,
               degraded_flag: Path | None = None) -> dict:
     """Guarded Stage-6 publish orchestration.
@@ -480,14 +741,16 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
       1. backup all 3 tabs (live mode) — skipped if read_current is injected (test path).
       2. build the proposed order (build_consolidation_publish --tag) -> proposed rows.
       3. read the CURRENT live dashboard rows.
-      4. build the expected {ticker:(verdict,conv,iv_base)} oracle from the re-graded dossiers
-         and AUGMENT proposed rows with the oracle iv_base (the order file lacks it).
+      4. build the expected {ticker:(verdict,conv,iv_base)} oracle + the col-N oracle from the
+         re-graded dossiers and AUGMENT proposed rows with the oracle iv_base (order file lacks it).
       5. assert_rerank_safe(current, proposed, expected). Print the order-diff.
       6. if NOT RERANK_AUTO -> STOP (dry-run only). if RERANK_AUTO=1 AND ok -> publish, then
-         re-read + re-assert, auto-revert on anomaly.
+         re-read + re-assert (dashboard verdict/conv + col N + all-3-tabs order), auto-revert on
+         anomaly.
 
-    Injectables (`read_current`, `build_order`, `do_publish`, dossiers) let the self-test run
-    fully offline. In production they default to the real node/py runbook steps."""
+    Injectables (`read_current`, `build_order`, `do_publish`, `read_tabs`, dossiers) let the
+    self-test run fully offline. In production they default to the real node/py runbook steps.
+    `read_tabs()` -> {"conviction": [{rank,ticker}], "deep": [...]} for the E1/E2 tab-order check."""
     rerank_auto = os.environ.get("RERANK_AUTO", "0") == "1"
     result = {"tag": tag, "rerank_auto": rerank_auto, "wrote_live": False,
               "ok": False, "anomalies": [], "stopped_reason": None}
@@ -577,6 +840,9 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     tickers = {str(r["ticker"]).upper() for r in proposed} | {
         str(r["ticker"]).upper() for r in current}
     expected = build_expected_from_dossiers(tickers, dossiers)
+    # B1: independent col-N oracle (re-rendered from the dossiers via the shared contract) —
+    # used post-write to assert the LIVE col N ("why") the sanctioned sync writer produced.
+    coln_oracle = build_coln_oracle(tickers, dossiers)
     for r in proposed:
         t = str(r["ticker"]).upper()
         if "iv_base" not in r and t in expected:
@@ -627,16 +893,37 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
         do_publish(tag, runner=runner)
         result["wrote_live"] = True
     except Exception as exc:  # noqa: BLE001
-        result["stopped_reason"] = f"live publish raised: {exc} — investigate; backup is at {result.get('backup_dir')}"
+        # C1: a mid-runbook failure (e.g. multi_insert_conv/deep/sync fails AFTER
+        # multi_insert_dashboard.js already reordered the dashboard) leaves the LOCKED
+        # dashboard reordered with a partial/inconsistent write and NO revert. ANY publish-step
+        # exception must therefore AUTO-REVERT all touched columns A..S from the full-grid backup,
+        # not just record the failure. We mark wrote_live=True (a write DID land before the raise)
+        # so the state is honest. Only attempt the revert when a real backup was taken (live path:
+        # read_current is None); the injected-test path has no backup dir.
+        result["wrote_live"] = True
+        result["stopped_reason"] = (f"live publish raised: {exc} — mid-runbook failure; "
+                                    f"AUTO-REVERTING from backup at {result.get('backup_dir')}")
         print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+        result["anomalies"] += [f"PUBLISH-STEP-FAILED: {exc}"]
+        if read_current is None:
+            restored = _auto_revert(result.get("backup_dir"), runner=runner)
+            result["reverted"] = True
+            result["revert_ok"] = bool(restored)
+        result["ok"] = False
         return result
 
-    # re-read + re-assert ticker-keyed consistency after the write. TWO independent post-write
-    # checks (either failing aborts + reverts):
+    # re-read + re-assert consistency after the write. FOUR independent post-write checks
+    # (any failing aborts + reverts):
     #   (a) assert_rerank_safe(after, proposed, ...) — set integrity + non-grade column drift.
     #   (b) assert_after_matches_oracle(after, expected) — the AFTER grid's verdict+conv match
     #       the dossier oracle DIRECTLY (closes the verdict/conv post-write blind spot that
     #       (a) cannot see, since (a) compares after-vs-proposed and excludes the grades).
+    #   (c) assert_after_matches_coln_oracle(after, coln_oracle) — the AFTER grid's col N ("why")
+    #       matches the dossier col-N render (B1: sync_dashboard_extras.js writes col N with no
+    #       single-column assert of its own; this is the independent post-write oracle for it).
+    #   (d) assert_all_tabs_order(proposed, {conviction, deep}) — the two companion tabs were
+    #       re-ordered to the SAME ticker sequence as the dashboard (E1/E2: they read the order
+    #       file — a stale/poisoned one would desync them; this catches that).
     after = (_read_live_grid(TABS["dashboard"][0], runner=runner)
              if read_current is None else read_current())
     if not after:
@@ -644,7 +931,23 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     else:
         after_check = assert_rerank_safe(after, proposed, expected)
         oracle_check = assert_after_matches_oracle(after, expected)
-        after_anoms = after_check.anomalies + oracle_check.anomalies
+        coln_check = assert_after_matches_coln_oracle(after, coln_oracle)
+        # (d) all-3-tabs ticker-order equality: read the companion tabs' order, compare to proposed.
+        if read_tabs is not None:
+            tab_rows = read_tabs()
+        elif read_current is None:
+            tab_rows = {
+                "conviction": _read_tab_tickers(TABS["conviction"][0],
+                                                FULL_GRID_RANGES["conviction"][1], runner=runner),
+                "deep": _read_tab_tickers(TABS["deep"][0],
+                                          FULL_GRID_RANGES["deep"][1], runner=runner),
+            }
+        else:
+            tab_rows = None
+        tab_check = (assert_all_tabs_order(proposed, tab_rows) if tab_rows is not None
+                     else RerankCheck(ok=True, anomalies=[]))
+        after_anoms = (after_check.anomalies + oracle_check.anomalies
+                       + coln_check.anomalies + tab_check.anomalies)
     if after_anoms:
         result["anomalies"] += ["POST-WRITE: " + a for a in after_anoms]
         result["stopped_reason"] = ("POST-WRITE anomaly — AUTO-REVERT required from backup "
@@ -656,8 +959,8 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
         result["ok"] = False
         return result
 
-    print("[82] LIVE publish OK; post-write ticker-keyed consistency re-asserted PASS "
-          "(set integrity + verdict/conv vs oracle).")
+    print("[82] LIVE publish OK; post-write consistency re-asserted PASS "
+          "(set integrity + verdict/conv vs oracle + col-N vs oracle + all-3-tabs order).")
     return result
 
 
@@ -665,7 +968,13 @@ def _live_publish(tag: str, runner=subprocess.run) -> None:
     """Run the real publish runbook (live writes). Only reached under RERANK_AUTO=1."""
     order_file = str(OUT_DIR / f"dashboard_order_{tag}.json")
     new_file = str(OUT_DIR / f"new_stocks_{tag}.json")
+    # E1/E2: the canonical, tag-named companion order file build_companion_publish.py writes.
+    # multi_insert_conv/deep.js read COMP_ORDER_FILE (this exact path) instead of the mutable
+    # /tmp/order31_comp.json, so a stale/poisoned /tmp file can no longer silently reorder the
+    # companion tabs against a different order than the dashboard.
+    comp_order_file = str(OUT_DIR / f"comp_order_{tag}.json")
     env = dict(os.environ)
+    env["COMP_ORDER_FILE"] = comp_order_file
     steps = [
         ["node", "multi_insert_dashboard.js", order_file, new_file],
         [sys.executable, str(SCRIPT_DIR / "build_companion_publish.py"), "--tag", tag],
@@ -730,13 +1039,38 @@ def _auto_revert(backup_dir, runner=subprocess.run) -> bool:
                 return False
             payloads[key] = data
 
+        # C3 orphan-row clear: compute (IN PYTHON, so it is unit-testable offline) the absolute
+        # 0-based rows a bad write may have appended PAST the backed-up extent — every data row
+        # from (max backed rowIndex + 1) through the sheet extent captured at backup time
+        # (last_row). The node helper below just clears the exact indexes we compute here (across
+        # the tab's full column span A..last_col), so the restore is a faithful row-for-row image
+        # AND nothing survives past the real data block. maker≠checker: Python owns the logic.
+        def _end_col_index(letter: str) -> int:
+            n = 0
+            for ch in str(letter or "P").upper():
+                n = n * 26 + (ord(ch) - 64)
+            return n  # 1-based count == exclusive end index for a 0-based start of 0
+
+        clear_plan = {}
+        for key, (title, gid) in TABS.items():
+            data = payloads[key]
+            rows = data.get("rows") or []
+            backed = [r.get("rowIndex") for r in rows if r.get("rowIndex") is not None]
+            orphans = _orphan_row_indexes(int(data.get("first_row") or 1),
+                                          int(data.get("last_row") or 0), backed)
+            clear_plan[key] = {"gid": gid, "endCol": _end_col_index(data.get("last_col")),
+                               "rowIndexes": orphans}
+
         print("[82][REVERT] AUTO-REVERT starting — restoring all 3 tabs from full-grid "
               f"backup at {bdir}:", file=sys.stderr)
         for key, (title, _gid) in TABS.items():
-            print(f"[82][REVERT]   '{title}': {len(payloads[key]['rows'])} rows to restore",
+            n_orphans = len(clear_plan[key]["rowIndexes"])
+            print(f"[82][REVERT]   '{title}': {len(payloads[key]['rows'])} rows to restore"
+                  f"{f', {n_orphans} orphan row(s) to clear' if n_orphans else ''}",
                   file=sys.stderr)
 
-        # The node helper restores each captured row to its absolute rowIndex via updateCells.
+        # The node helper (a dumb executor) restores each captured row to its absolute rowIndex
+        # via updateCells, then clears the exact orphan indexes CLEAR tells it to.
         node = r"""
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
@@ -745,6 +1079,7 @@ const ROOT="%ROOT%";
 const SS="%SS%";
 const BDIR="%BDIR%";
 const KEYS=%KEYS%;          // [["dashboard", gid], ["conviction", gid], ["deep", gid]]
+const CLEAR=%CLEAR%;        // {key:{gid,endCol,rowIndexes:[...]}} — orphan rows to blank (C3)
 const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
 auth.setCredentials({refresh_token:c.refresh_token});
@@ -760,15 +1095,25 @@ for(const [key,gid] of KEYS){
       start:{sheetId:gid, rowIndex:r.rowIndex, columnIndex:0},
     },
   }));
-  if(requests.length===0){ report[key]={written:0, replies:0}; continue; }
+  // C3 orphan-row clear: blank the exact rows Python computed (past the backed-up extent).
+  const plan=CLEAR[key]||{endCol:16, rowIndexes:[]};
+  for(const ri of (plan.rowIndexes||[])){
+    requests.push({updateCells:{
+      range:{sheetId:gid, startRowIndex:ri, endRowIndex:ri+1, startColumnIndex:0, endColumnIndex:plan.endCol},
+      fields:"userEnteredValue,userEnteredFormat",
+      rows:[{values:[]}],
+    }});
+  }
+  if(requests.length===0){ report[key]={written:0, cleared:0, replies:0}; continue; }
   const res=await sheets.spreadsheets.batchUpdate({spreadsheetId:SS, requestBody:{requests}});
-  report[key]={written:requests.length, replies:(res.data.replies||[]).length};
+  report[key]={written:rows.length, cleared:(plan.rowIndexes||[]).length, replies:(res.data.replies||[]).length};
 }
 console.log(JSON.stringify(report));
 """
         keys_json = json.dumps([[k, gid] for k, (_t, gid) in TABS.items()])
         node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
-                    .replace("%BDIR%", str(bdir)).replace("%KEYS%", keys_json))
+                    .replace("%BDIR%", str(bdir)).replace("%KEYS%", keys_json)
+                    .replace("%CLEAR%", json.dumps(clear_plan)))
         helper = BRIDGE / "_rerank_restore.mjs"
         try:
             helper.write_text(node)
@@ -791,10 +1136,14 @@ console.log(JSON.stringify(report));
         except (json.JSONDecodeError, TypeError):
             report = {}
         for key, (title, _gid) in TABS.items():
-            wrote = (report.get(key) or {}).get("written")
-            print(f"[82][REVERT]   restored '{title}': {wrote} rows written.",
+            rep = report.get(key) or {}
+            wrote = rep.get("written")
+            cleared = rep.get("cleared", 0)
+            print(f"[82][REVERT]   restored '{title}': {wrote} rows written"
+                  f"{f', {cleared} orphan row(s) cleared' if cleared else ''}.",
                   file=sys.stderr)
-        print(f"[82][REVERT] AUTO-REVERT SUCCEEDED — all 3 tabs restored from {bdir}. "
+        print(f"[82][REVERT] AUTO-REVERT SUCCEEDED — all 3 tabs restored from {bdir} "
+              f"(orphan rows past the backed-up extent cleared). "
               f"The dashboard is back to its pre-write state.", file=sys.stderr)
         return True
     except Exception as exc:  # noqa: BLE001 — _auto_revert must NEVER raise to its caller.
@@ -1089,7 +1438,8 @@ def test_mode() -> int:
             self.stderr = stderr
 
     def _write_fake_full_grid_backups(bdir: Path):
-        """Simulate the full-grid backup files _backup_tabs_full would have written."""
+        """Simulate the full-grid backup files _backup_tabs_full would have written (incl. the
+        resolved `last_row` extent so the C3 orphan-clear has a bound to work against)."""
         bdir.mkdir(parents=True, exist_ok=True)
         for key, (title, gid) in TABS.items():
             last_col, first_row, _last = FULL_GRID_RANGES[key]
@@ -1102,8 +1452,8 @@ def test_mode() -> int:
                             {"userEnteredValue": {"stringValue": "BEL"}}]},
             ]
             (bdir / f"{key}_before_grid.json").write_text(json.dumps(
-                {"tab": title, "gid": gid, "last_col": last_col,
-                 "first_row": first_row, "rows": rows}, ensure_ascii=False))
+                {"tab": title, "gid": gid, "last_col": last_col, "first_row": first_row,
+                 "last_row": first_row + 1, "rows": rows}, ensure_ascii=False))
 
     # (vi-a) SUCCESS: fake runner returns a per-tab written-count report; expect True + 1 call.
     revert_calls = {"restore": 0, "argv": []}
@@ -1322,6 +1672,373 @@ def test_mode() -> int:
         check("(vii) DEGRADED absent -> ok=True (no false refusal)", res_ok["ok"] is True)
         check("(vii) DEGRADED absent -> result has no degraded veto",
               res_ok.get("degraded") is not True)
+
+    # =======================================================================
+    # PW-10 HARDENING TESTS (C1 mid-runbook revert, C2 full-width A..S backup +
+    # rowCount extent, C3 orphan-row clear, B1 col-N oracle, E1/E2 order file +
+    # all-3-tabs order). All offline via injected fakes; zero network.
+    # =======================================================================
+
+    # ---- (P10-C2) full-width A..S backup: FULL_GRID_RANGES spans S, and _backup_tabs_full
+    #      derives the read extent from the LIVE rowCount (not the static cap) and persists it. ----
+    print("\n--- (P10-C2) full-width A..S backup + rowCount-derived extent ---")
+    check("(P10-C2) dashboard backup range spans col S (covers N + P/Q/R, live A..S)",
+          FULL_GRID_RANGES["dashboard"][0] == "S")
+    check("(P10-C2) conviction/deep ranges still span U/W (>= their write width)",
+          FULL_GRID_RANGES["conviction"][0] == "U" and FULL_GRID_RANGES["deep"][0] == "W")
+
+    c2 = {"rowcount_reads": 0, "fullgrid_ranges": [], "backup_last_rows": {}}
+
+    def fake_runner_c2(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            c2["rowcount_reads"] += 1
+            # simulate a sheet that grew to 512 rows (well past the old 400 static cap)
+            return _FakeProc(0, json.dumps(512), "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            # capture the RANGE the helper was built with (proves S + rowCount extent)
+            try:
+                src = Path(cmd[-1]).read_text()
+                import re as _re
+                mm = _re.search(r'const RANGE="([^"]+)"', src)
+                if mm:
+                    c2["fullgrid_ranges"].append(mm.group(1))
+            except OSError:
+                pass
+            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}},
+                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            return _FakeProc(0, json.dumps(current), "")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        bdir = Path(td) / "c2"
+        full = _backup_tabs_full(bdir, runner=fake_runner_c2)
+        for key in TABS:
+            try:
+                data = json.loads((bdir / f"{key}_before_grid.json").read_text())
+                c2["backup_last_rows"][key] = data.get("last_row")
+            except OSError:
+                c2["backup_last_rows"][key] = None
+    check("(P10-C2) _backup_tabs_full read the live rowCount for all 3 tabs",
+          c2["rowcount_reads"] == 3)
+    check("(P10-C2) backup read window uses the rowCount extent (512), not the 400/600 cap",
+          len(c2["fullgrid_ranges"]) == 3
+          and all(str(r).endswith("512") for r in c2["fullgrid_ranges"]))
+    check("(P10-C2) dashboard read window is A4:S512 (full width + live extent)",
+          "A4:S512" in c2["fullgrid_ranges"])
+    check("(P10-C2) resolved last_row (512) is persisted into every backup JSON (for C3)",
+          all(c2["backup_last_rows"][k] == 512 for k in TABS))
+
+    # rowCount UNAVAILABLE -> fall back to the static cap (never crash / never thin past data).
+    def fake_runner_c2_norc(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(1, "", "boom")           # rowCount read fails
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            try:
+                src = Path(cmd[-1]).read_text()
+                import re as _re
+                mm = _re.search(r'const RANGE="([^"]+)"', src)
+                if mm:
+                    c2.setdefault("fallback_ranges", []).append(mm.group(1))
+            except OSError:
+                pass
+            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}}]}]), "")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        full2 = _backup_tabs_full(Path(td) / "c2b", runner=fake_runner_c2_norc)
+    check("(P10-C2) rowCount unavailable -> falls back to the static cap 600 (dashboard A4:S600)",
+          "A4:S600" in c2.get("fallback_ranges", []))
+    check("(P10-C2) rowCount-fallback still produced a non-empty backup (degrade-safe)",
+          bool(full2))
+
+    # ---- (P10-C3) orphan-row clear: _auto_revert blanks rows past the backed-up extent. ----
+    print("\n--- (P10-C3) _auto_revert clears orphan rows past the backed-up extent ---")
+    # (P10-C3-pure) the orphan-index math (Python-owned, unit-testable):
+    #   backup covered rows 4..10 (0-based 3..9); the sheet extended to 15 (1-based) after a bad
+    #   write -> orphans are 0-based 10..14. Clean case (extent == last backed row) -> no orphans.
+    check("(P10-C3) _orphan_row_indexes: rows appended past the extent are all cleared",
+          _orphan_row_indexes(4, 15, [3, 4, 5, 6, 7, 8, 9]) == [10, 11, 12, 13, 14])
+    check("(P10-C3) _orphan_row_indexes: NO orphans when extent == last backed row (clean write)",
+          _orphan_row_indexes(4, 10, [3, 4, 5, 6, 7, 8, 9]) == [])
+    check("(P10-C3) _orphan_row_indexes: NO orphans when the write SHRANK the block",
+          _orphan_row_indexes(4, 6, [3, 4, 5, 6, 7, 8, 9]) == [])
+    check("(P10-C3) _orphan_row_indexes: empty backup anchors the clear at first_row",
+          _orphan_row_indexes(4, 6, []) == [3, 4, 5])
+
+    # (P10-C3-plumbing) _auto_revert must EMIT the computed orphan indexes into the node CLEAR
+    # plan. Backup rows at 0-based 3 & 4, sheet extent last_row=8 -> orphans 0-based 5,6,7.
+    c3 = {"clear_plan": None}
+
+    def _write_c3_backups_with_orphans(bdir: Path):
+        bdir.mkdir(parents=True, exist_ok=True)
+        for key, (title, gid) in TABS.items():
+            last_col, first_row, _ = FULL_GRID_RANGES[key]
+            rows = [
+                {"rowIndex": first_row - 1, "values": [{"userEnteredValue": {"numberValue": 1}}]},
+                {"rowIndex": first_row, "values": [{"userEnteredValue": {"numberValue": 2}}]},
+            ]
+            # extent 5 rows past first_row => 3 orphan rows beyond the 2 backed-up rows.
+            (bdir / f"{key}_before_grid.json").write_text(json.dumps(
+                {"tab": title, "gid": gid, "last_col": last_col, "first_row": first_row,
+                 "last_row": first_row + 4, "rows": rows}, ensure_ascii=False))
+
+    def fake_runner_c3(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_restore.mjs"):
+            # capture the emitted node source so we can assert the CLEAR plan is embedded
+            try:
+                src = Path(cmd[-1]).read_text()
+                import re as _re
+                mm = _re.search(r"const CLEAR=(\{.*?\});", src, _re.S)
+                if mm:
+                    c3["clear_plan"] = json.loads(mm.group(1))
+            except (OSError, json.JSONDecodeError):
+                c3["clear_plan"] = None
+            report = {k: {"written": 2, "cleared": 3, "replies": 2} for k in TABS}
+            return _FakeProc(0, json.dumps(report), "")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        bdir = Path(td) / "c3"
+        _write_c3_backups_with_orphans(bdir)
+        restored_c3 = _auto_revert(str(bdir), runner=fake_runner_c3)
+    check("(P10-C3) _auto_revert succeeds with orphan-clear enabled", restored_c3 is True)
+    check("(P10-C3) restore helper received a CLEAR plan for all 3 tabs",
+          c3["clear_plan"] is not None and set(c3["clear_plan"]) == set(TABS))
+    # for the dashboard tab: first_row=4 -> backed 0-based [3,4], extent last_row=8 -> orphans [5,6,7]
+    check("(P10-C3) CLEAR plan lists exactly the orphan rows past the backed-up extent",
+          c3["clear_plan"] and c3["clear_plan"]["dashboard"]["rowIndexes"] == [5, 6, 7])
+    check("(P10-C3) CLEAR plan spans the tab's full width (dashboard endCol=19 for A..S)",
+          c3["clear_plan"] and c3["clear_plan"]["dashboard"]["endCol"] == 19)
+
+    # ---- (P10-C1) mid-runbook publish failure -> run_guard auto-reverts (not just records). ----
+    print("\n--- (P10-C1) mid-runbook publish failure -> auto-revert all touched cols A..S ---")
+    c1 = {"published_steps": 0, "restore_calls": 0, "fullgrid_reads": 0}
+
+    def fake_runner_c1(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(0, json.dumps(300), "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            c1["fullgrid_reads"] += 1
+            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}},
+                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            return _FakeProc(0, json.dumps(current), "")
+        if leaf.endswith("_rerank_restore.mjs"):
+            c1["restore_calls"] += 1
+            return _FakeProc(0, json.dumps({k: {"written": 1, "cleared": 0} for k in TABS}), "")
+        return _FakeProc(0, "[]", "")
+
+    def fake_publish_raises_midway(tag, runner=None):
+        # models multi_insert_conv.js failing AFTER multi_insert_dashboard.js already reordered.
+        c1["published_steps"] += 1
+        raise RuntimeError("multi_insert_conv.js rc=1: boom mid-runbook (step 3)")
+
+    os.environ["RERANK_AUTO"] = "1"
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            res_c1 = run_guard(tag="selftest", dossiers=fake_dossiers, runner=fake_runner_c1,
+                               read_current=None,                    # REAL backup + revert path
+                               build_order=lambda tag: pure_reorder,
+                               do_publish=fake_publish_raises_midway,
+                               backup_dir=Path(td) / "c1")
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+    check("(P10-C1) mid-runbook failure -> ok=False", res_c1["ok"] is False)
+    check("(P10-C1) mid-runbook failure -> wrote_live=True (a partial write DID land)",
+          res_c1["wrote_live"] is True)
+    check("(P10-C1) mid-runbook failure -> reverted=True (auto-revert invoked, not just recorded)",
+          res_c1.get("reverted") is True)
+    check("(P10-C1) mid-runbook failure -> real _auto_revert ran the restore writer",
+          c1["restore_calls"] == 1)
+    check("(P10-C1) mid-runbook failure -> revert_ok=True", res_c1.get("revert_ok") is True)
+    check("(P10-C1) full-grid backup (all cols A..S) was taken before the publish (>=3 reads)",
+          c1["fullgrid_reads"] >= 3)
+    check("(P10-C1) anomaly names the failed publish step",
+          any("PUBLISH-STEP-FAILED" in a for a in res_c1.get("anomalies", [])))
+
+    # ---- (P10-B1) col-N oracle: a corrupted col N on the after-grid is CAUGHT. ----
+    print("\n--- (P10-B1) col-N oracle catches a corrupted col N post-write ---")
+    # dossiers WITH a `## One-line thesis` structured block so extract_why_from_dossier renders a
+    # real col-N string (the fake FM-only dossiers above have empty text -> empty oracle).
+    coln_text_igi = ("## One-line thesis\n\n**Verdict:** WATCH (WATCH, conviction 4/5)\n"
+                     "**Best:** wide trust-franchise moat\n**Worst:** cyclical pricing\n")
+    coln_text_bel = ("## One-line thesis\n\n**Verdict:** AVOID (AVOID, conviction 3/5)\n"
+                     "**Best:** strong order book\n**Worst:** rich price vs IV\n")
+    coln_dossiers = {
+        "IGI": (Path("/x/IGI.md"), {"verdict": "WATCH", "conviction_level": "4",
+                                    "iv_base": "400"}, coln_text_igi),
+        "BEL": (Path("/x/BEL.md"), {"verdict": "AVOID", "conviction_level": "3",
+                                    "iv_base": "235"}, coln_text_bel),
+    }
+    coln_oracle = build_coln_oracle({"IGI", "BEL"}, coln_dossiers)
+    from extract_dashboard_why import extract_why_from_dossier as _exw
+    check("(P10-B1) build_coln_oracle renders a non-empty col-N string from dossier text",
+          coln_oracle.get("IGI", "").startswith("WATCH · ") and "✅ best:" in coln_oracle["IGI"])
+    check("(P10-B1) col-N oracle equals the shared extractor's render (maker≠checker contract)",
+          coln_oracle["IGI"] == _exw(coln_text_igi) and coln_oracle["BEL"] == _exw(coln_text_bel))
+    # a CLEAN after-grid (col N == the oracle render) does NOT trip the check.
+    clean_after_coln = [
+        {"ticker": "IGI", "rank": 1, "why": coln_oracle["IGI"]},
+        {"ticker": "BEL", "rank": 2, "why": coln_oracle["BEL"]},
+    ]
+    check("(P10-B1) clean after-grid col N matches oracle -> ok (no false positive)",
+          assert_after_matches_coln_oracle(clean_after_coln, coln_oracle).ok is True)
+    # a CORRUPTED col N (IGI carries BEL's why — the classic carry-drift symptom) is CAUGHT.
+    corrupt_after_coln = [
+        {"ticker": "IGI", "rank": 1, "why": coln_oracle["BEL"]},   # wrong ticker's col N
+        {"ticker": "BEL", "rank": 2, "why": coln_oracle["BEL"]},
+    ]
+    rc_coln = assert_after_matches_coln_oracle(corrupt_after_coln, coln_oracle)
+    check("(P10-B1) corrupted col N (IGI carries BEL's why) -> caught",
+          (not rc_coln.ok) and any("IGI" in a and "col-N" in a for a in rc_coln.anomalies))
+    # un-migrated dossier (empty col-N render) is OMITTED from the oracle -> never false-positives.
+    check("(P10-B1) empty-render dossier omitted from oracle (legacy row never trips it)",
+          "IGI" not in build_coln_oracle({"IGI"}, fake_dossiers))
+
+    # end-to-end: RERANK_AUTO=1 + safe pre-write but the post-write grid corrupts col N -> revert.
+    b1 = {"published": False, "restore_calls": 0}
+
+    def fake_runner_b1(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(0, json.dumps(300), "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}},
+                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            # pre-write: clean col N; post-write: IGI's col N corrupted to BEL's.
+            if b1["published"]:
+                return _FakeProc(0, json.dumps([
+                    {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
+                     "why": coln_oracle["BEL"]},                      # corrupted col N
+                    {"ticker": "BEL", "rank": 2, "verdict": "AVOID", "conv": 3, "iv_base": 235,
+                     "why": coln_oracle["BEL"]}]), "")
+            return _FakeProc(0, json.dumps([
+                {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
+                 "why": coln_oracle["IGI"]},
+                {"ticker": "BEL", "rank": 2, "verdict": "AVOID", "conv": 3, "iv_base": 235,
+                 "why": coln_oracle["BEL"]}]), "")
+        if leaf.endswith("_rerank_read_tabtk.mjs"):
+            # tabs are in-order (this test isolates col N); return the proposed order.
+            return _FakeProc(0, json.dumps([{"rank": 1, "ticker": "IGI"},
+                                            {"rank": 2, "ticker": "BEL"}]), "")
+        if leaf.endswith("_rerank_restore.mjs"):
+            b1["restore_calls"] += 1
+            return _FakeProc(0, json.dumps({k: {"written": 1, "cleared": 0} for k in TABS}), "")
+        return _FakeProc(0, "[]", "")
+
+    coln_proposed = [{"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400},
+                     {"ticker": "BEL", "rank": 2, "verdict": "AVOID", "conv": 3, "iv_base": 235}]
+
+    def fake_publish_b1(tag, runner=None):
+        b1["published"] = True
+
+    os.environ["RERANK_AUTO"] = "1"
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            res_b1 = run_guard(tag="selftest", dossiers=coln_dossiers, runner=fake_runner_b1,
+                               read_current=None, build_order=lambda tag: coln_proposed,
+                               do_publish=fake_publish_b1, backup_dir=Path(td) / "b1")
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+    check("(P10-B1) end-to-end: post-write col-N corruption -> ok=False", res_b1["ok"] is False)
+    check("(P10-B1) end-to-end: post-write col-N corruption -> reverted=True",
+          res_b1.get("reverted") is True)
+    check("(P10-B1) end-to-end: real _auto_revert ran on the col-N corruption",
+          b1["restore_calls"] == 1)
+    check("(P10-B1) end-to-end: anomaly names the col-N corruption",
+          any("POST-WRITE" in a and "col-N" in a for a in res_b1.get("anomalies", [])))
+
+    # ---- (P10-E1/E2) all-3-tabs order equality + canonical order-file source guard. ----
+    print("\n--- (P10-E1/E2) all-3-tabs ticker-order equality + order-file source guard ---")
+    want_order = [{"rank": 1, "ticker": "IGI"}, {"rank": 2, "ticker": "BEL"},
+                  {"rank": 3, "ticker": "AWL"}]
+    # IN-ORDER tabs pass.
+    good_tabs = {"conviction": [{"rank": 1, "ticker": "IGI"}, {"rank": 2, "ticker": "BEL"},
+                                {"rank": 3, "ticker": "AWL"}],
+                 "deep": [{"rank": 3, "ticker": "AWL"}, {"rank": 1, "ticker": "IGI"},
+                          {"rank": 2, "ticker": "BEL"}]}   # unsorted input, rank-sorted internally
+    check("(P10-E1/E2) all tabs in dashboard order -> ok",
+          assert_all_tabs_order(want_order, good_tabs).ok is True)
+    # A DESYNCED tab (deep re-ordered against a stale order file) is CAUGHT.
+    bad_tabs = {"conviction": [{"rank": 1, "ticker": "IGI"}, {"rank": 2, "ticker": "BEL"},
+                               {"rank": 3, "ticker": "AWL"}],
+                "deep": [{"rank": 1, "ticker": "BEL"}, {"rank": 2, "ticker": "IGI"},
+                         {"rank": 3, "ticker": "AWL"}]}    # BEL/IGI swapped vs dashboard
+    rt = assert_all_tabs_order(want_order, bad_tabs)
+    check("(P10-E1/E2) a desynced companion tab (stale order) -> caught",
+          (not rt.ok) and any("deep" in a and "order" in a for a in rt.anomalies))
+    # An empty/unreadable tab is itself an anomaly (cannot confirm it tracked the dashboard).
+    check("(P10-E1/E2) empty/unreadable tab -> anomaly",
+          not assert_all_tabs_order(want_order, {"conviction": [], "deep": good_tabs["deep"]}).ok)
+
+    # end-to-end: RERANK_AUTO=1, clean dashboard/col-N, but a companion tab desynced -> revert.
+    e1 = {"published": False, "restore_calls": 0}
+
+    def fake_runner_e1(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(0, json.dumps(300), "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
+                {"userEnteredValue": {"numberValue": 1}},
+                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            return _FakeProc(0, json.dumps(current), "")     # dashboard clean (IGI/BEL/AWL)
+        if leaf.endswith("_rerank_read_tabtk.mjs"):
+            # DEEP tab desynced: return a swapped order for the deep read.
+            src = Path(cmd[-1]).read_text() if Path(cmd[-1]).exists() else ""
+            if "Buffett-Munger Deep Ranking" in src:
+                return _FakeProc(0, json.dumps([{"rank": 1, "ticker": "BEL"},
+                                                {"rank": 2, "ticker": "IGI"},
+                                                {"rank": 3, "ticker": "AWL"}]), "")
+            return _FakeProc(0, json.dumps([{"rank": 1, "ticker": "IGI"},
+                                            {"rank": 2, "ticker": "BEL"},
+                                            {"rank": 3, "ticker": "AWL"}]), "")
+        if leaf.endswith("_rerank_restore.mjs"):
+            e1["restore_calls"] += 1
+            return _FakeProc(0, json.dumps({k: {"written": 1, "cleared": 0} for k in TABS}), "")
+        return _FakeProc(0, "[]", "")
+
+    def fake_publish_e1(tag, runner=None):
+        e1["published"] = True
+
+    os.environ["RERANK_AUTO"] = "1"
+    with tempfile.TemporaryDirectory() as td:
+        try:
+            res_e1 = run_guard(tag="selftest", dossiers=fake_dossiers, runner=fake_runner_e1,
+                               read_current=None, build_order=lambda tag: pure_reorder,
+                               do_publish=fake_publish_e1, backup_dir=Path(td) / "e1")
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+    check("(P10-E1/E2) end-to-end: desynced deep tab -> ok=False", res_e1["ok"] is False)
+    check("(P10-E1/E2) end-to-end: desynced deep tab -> reverted=True",
+          res_e1.get("reverted") is True)
+    check("(P10-E1/E2) end-to-end: anomaly names the tab-order mismatch",
+          any("deep" in a and "order" in a for a in res_e1.get("anomalies", [])))
+
+    # SOURCE GUARD: the companion writers must read the CANONICAL order file (COMP_ORDER_FILE),
+    # NOT hardcode /tmp/order31_comp.json as their PRIMARY source.
+    for fname in ("multi_insert_conv.js", "multi_insert_deep.js"):
+        src = (BRIDGE / fname).read_text()
+        check(f"(P10-E1/E2) {fname} reads COMP_ORDER_FILE (canonical order file)",
+              "COMP_ORDER_FILE" in src)
+        check(f"(P10-E1/E2) {fname} does NOT hardcode-read /tmp/order31_comp.json as primary",
+              'readFile("/tmp/order31_comp.json"' not in src)
+    # And _live_publish must EXPORT COMP_ORDER_FILE pointing at the canonical comp_order_<tag>.json.
+    _lp_src = Path(__file__).read_text()
+    check("(P10-E1/E2) _live_publish exports COMP_ORDER_FILE = comp_order_<tag>.json",
+          'env["COMP_ORDER_FILE"] = comp_order_file' in _lp_src
+          and 'comp_order_{tag}.json' in _lp_src)
 
     # restore the pinned module DEGRADED_FLAG default.
     globals()["DEGRADED_FLAG"] = _saved_degraded_default
