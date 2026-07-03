@@ -197,6 +197,42 @@ DONE_LINE=$(grep -n 'set_status "done"' "${CYCLE}" | head -1 | cut -d: -f1)
 chk "$([ -n "${STALE_LINE}" ] && [ -n "${DEGR_LINE}" ] && [ -n "${DONE_LINE}" ] && [ "${STALE_LINE}" -lt "${DEGR_LINE}" ] && [ "${DEGR_LINE}" -lt "${DONE_LINE}" ] && echo 1 || echo 0)" \
     "rollup precedence in file: stale-input(${STALE_LINE}) < degraded(${DEGR_LINE}) < done(${DONE_LINE})"
 
+# ---- (6) PW-6: stage 6d runs the read-only drift audit (81) as the TERMINAL stage, writes the
+#          drift marker ONLY on gating drift (exit 1), and NEVER touches last_status. ----
+say "------------------------------------------------------------------"
+say " PW-6: stage 6d drift-audit — read-only, terminal, status-neutral"
+say "------------------------------------------------------------------"
+
+# stage 6d invokes 81 read-only
+chk "$(grep -q '81_audit_dashboard_consistency.py' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 stage 6d invokes 81_audit_dashboard_consistency.py (read-only drift audit)"
+
+# stage 6d runs AFTER every sheet-write path: after stage 4 publish (75) AND stage 3c re-rank (82).
+AUDIT_LINE=$(grep -n '81_audit_dashboard_consistency.py' "${CYCLE}" | head -1 | cut -d: -f1)
+PUB_LINE=$(grep -n '75_publish_refresh_log.py' "${CYCLE}" | head -1 | cut -d: -f1)
+RERANK_LINE=$(grep -n '82_rerank_guard.py' "${CYCLE}" | head -1 | cut -d: -f1)
+chk "$([ -n "${AUDIT_LINE}" ] && [ -n "${PUB_LINE}" ] && [ "${AUDIT_LINE}" -gt "${PUB_LINE}" ] && echo 1 || echo 0)" \
+    "stage 6d 81 audit runs AFTER stage 4 publish 75 (line ${AUDIT_LINE} > ${PUB_LINE}) — never delays a sheet write"
+chk "$([ -n "${AUDIT_LINE}" ] && [ -n "${RERANK_LINE}" ] && [ "${AUDIT_LINE}" -gt "${RERANK_LINE}" ] && echo 1 || echo 0)" \
+    "stage 6d 81 audit runs AFTER stage 3c re-rank 82 (line ${AUDIT_LINE} > ${RERANK_LINE})"
+
+# the drift marker is written ONLY on 81 gating drift (AUDIT81 -eq 1), not on a read failure (exit 2).
+chk "$(grep -q 'AUDIT81.*-eq 1' "${CYCLE}" && echo 1 || echo 0)" \
+    "stage 6d writes the drift marker ONLY on 81 exit=1 (gating drift), not on a read failure"
+chk "$(grep -q 'DASHBOARD_DRIFT_MARKER' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 references the DASHBOARD_DRIFT_MARKER (heartbeat probe-f input)"
+
+# the drift marker is CLEARED at cycle start (stage 1), like DEGRADED / sheet-write-fail.
+chk "$(grep -q 'rm -f "\${DASHBOARD_DRIFT_MARKER}"' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 clears the drift marker at cycle start (a past drift never perpetually wedges the probe)"
+
+# STATUS-NEUTRAL: the stage-6d 81 invocation region must contain NO set_status — the audit must
+# never flip last_status. We slice the file from the 81 audit line to the rollup's first set_status
+# and assert set_status appears 0 times in that window.
+ROLLUP_FIRST_STATUS=$(grep -n 'set_status "stale-input"' "${CYCLE}" | head -1 | cut -d: -f1)
+chk "$([ -n "${AUDIT_LINE}" ] && [ -n "${ROLLUP_FIRST_STATUS}" ] && [ "$(sed -n "${AUDIT_LINE},$((ROLLUP_FIRST_STATUS-1))p" "${CYCLE}" | grep -c 'set_status')" -eq 0 ] && echo 1 || echo 0)" \
+    "stage 6d region (81 audit -> rollup) contains NO set_status — 81 never flips last_status"
+
 say "=================================================================="
 if [ "${FAIL}" -eq 0 ]; then
   say "ALL TESTS PASSED (${PASS} assertions)"

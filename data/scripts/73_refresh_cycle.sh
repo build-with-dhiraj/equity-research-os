@@ -3,8 +3,9 @@
 # 73_refresh_cycle.sh — Phase-5 WRAPPER for the News & Results Refresh Loop.
 #
 # Drives one full cycle: kill-switch → token guard → build-sweep-universe →
-# detect → orchestrate → publish → verify → token accounting. It is the single
-# entry point the LaunchAgent (com.invest.news-refresh) invokes once per day at 10:00.
+# detect → orchestrate → publish → verify → token accounting → value-digest →
+# dashboard-drift audit (read-only, PW-6). It is the single entry point the
+# LaunchAgent (com.invest.news-refresh) invokes once per day at 10:00.
 #
 # The sweep universe is re-derived from the LIVE Action Dashboard (~241 names) at the start
 # of every cycle (stage 1b), so a newly-onboarded dashboard row auto-joins the sweep with no
@@ -79,6 +80,15 @@ LAST_SUCCESS_FILE="${STATE_DIR}/news_refresh.last_success"
 # (stale-input) flag — a failed sanctioned write is NOT a stale input. The heartbeat watchdog
 # reads last_status=="degraded" and surfaces this reason. Cleared at the START of each cycle.
 SHEET_WRITE_FAIL_FILE="${STATE_DIR}/news_refresh.sheet_write_fail"
+# Dashboard-drift marker + report (PW-6): the read-only whole-board drift auditor (81) runs at the
+# TERMINAL stage 6d (after ALL sheet writes + token accounting) and writes its report JSON here. If
+# 81 finds GATING drift (its classes 1/2/5 — cell≠dossier / verdict-word / rank inversion), the
+# stage writes the DRIFT_MARKER file the heartbeat's dashboard-drift probe reads. This marker is
+# DELIBERATELY SEPARATE from DEGRADED/SHEET_WRITE_FAIL — 81 must NEVER flip last_status by itself
+# (it is pure observability; a drift is a data-hygiene alert, not a loop stop-condition). Both are
+# cleared at the START of each cycle so THIS run's audit alone decides them.
+DASHBOARD_DRIFT_MARKER="${STATE_DIR}/news_refresh.dashboard_drift"
+DASHBOARD_CONSISTENCY_REPORT="${STATE_DIR}/dashboard_consistency_report.json"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -146,6 +156,10 @@ rm -f "${DEGRADED_FLAG}" 2>/dev/null && log "[stage 1] cleared stale DEGRADED fl
 # solely from this run's stage-4/3c exit codes — a past sheet-write failure never perpetually
 # wedges the watchdog into "sheet-write-failed" once the write path recovers.
 rm -f "${SHEET_WRITE_FAIL_FILE}" 2>/dev/null || true
+# Same lifecycle for the dashboard-drift marker (PW-6): clear it now so THIS cycle's stage-6d 81
+# audit alone decides it — a past drift never perpetually wedges the drift probe once the board is
+# reconciled. (Only the MARKER is cleared here; the report JSON is overwritten in place by 81.)
+rm -f "${DASHBOARD_DRIFT_MARKER}" 2>/dev/null || true
 
 # ---------------------------------------------------------------------------
 # (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
@@ -498,6 +512,46 @@ VALUE_DIGEST=$?
 log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals; cycle continues degrade-safe)"
 
 # ---------------------------------------------------------------------------
+# (6d) DASHBOARD DRIFT AUDIT (PW-6) — run 81_audit_dashboard_consistency's FAST path (citations
+#      SKIPPED) READ-ONLY over the LIVE board and write its report JSON. 81 INDEPENDENTLY re-derives
+#      what every col-N cell / verdict-word / rank-position / freshness SHOULD be from the current
+#      dossiers + event index and reports every drift. It WRITES NOTHING to the dashboard or any
+#      dossier — the ONLY artifact it produces is the report JSON under data/state.
+#
+#      PLACEMENT — deliberately the TERMINAL stage, AFTER 6c and AFTER every sheet-write path
+#      (stage 4 publish 75, stage 3c re-rank 82) and the token accounting: a read-only observability
+#      probe must NEVER be able to delay or perturb a sheet write. Running it last guarantees the
+#      audit reflects the FINAL post-write board state and can only ever add read-only latency to an
+#      already-finished cycle.
+#
+#      DEGRADE-SAFE + STATUS-NEUTRAL (both load-bearing):
+#        * 81 crashing / raising / being unable to read the live grid NEVER aborts the cycle
+#          (set -uo pipefail, NOT -e) and NEVER flips last_status. Its exit code is LOGGED, not gated.
+#        * 81 exit semantics: 0 = clean (no gating drift); 1 = GATING drift found (its classes 1/2/5
+#          — cell≠dossier render / verdict-word mismatch / rank inversion); 2 = OPERATIONAL failure
+#          (could not read the live grid — NOT a drift verdict). We write the DASHBOARD_DRIFT_MARKER
+#          ONLY on exit 1 (real drift). Exit 2 (or any other non-1 non-0) is logged but writes NO
+#          marker — an unreadable grid is a read failure, not board drift, and must not raise a false
+#          drift alert. The marker is what the heartbeat's dashboard-drift probe fires on.
+#        * The report's REPORT-ONLY classes 8/9/10 (placeholder leak / verdict-token contradiction /
+#          published-row grade-completeness) are SURFACED in the JSON but do NOT gate 81's exit and
+#          so never set the marker — their publish-blocking escalation is DEFERRED to PW-25 (the
+#          founder decision on col-D semantics). They are visible for review, not alerting, for now.
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/81_audit_dashboard_consistency.py" --json-out "${DASHBOARD_CONSISTENCY_REPORT}" >> "${LOG}" 2>&1
+AUDIT81=$?
+if [ "${AUDIT81}" -eq 1 ]; then
+  # GATING drift (81 classes 1/2/5) — record the marker for the heartbeat dashboard-drift probe.
+  printf 'dashboard-drift %s\nreason: 81 audit found gating drift (classes 1/2/5) — see %s\nwritten_by: 73_refresh_cycle.sh stage 6d\n' \
+    "$(date '+%Y-%m-%dT%H:%M:%S%z')" "${DASHBOARD_CONSISTENCY_REPORT}" > "${DASHBOARD_DRIFT_MARKER}" 2>/dev/null || true
+  log "[stage 6d] 81 drift-audit exit=1 — GATING drift found; wrote drift marker ${DASHBOARD_DRIFT_MARKER} (last_status UNAFFECTED; report ${DASHBOARD_CONSISTENCY_REPORT})"
+elif [ "${AUDIT81}" -eq 0 ]; then
+  log "[stage 6d] 81 drift-audit exit=0 — board CLEAN (no gating drift); no marker (report ${DASHBOARD_CONSISTENCY_REPORT})"
+else
+  log "[stage 6d] 81 drift-audit exit=${AUDIT81} — could NOT audit (e.g. unreadable live grid) or non-drift error; NO drift marker written (a read failure is not board drift); cycle continues degrade-safe"
+fi
+
+# ---------------------------------------------------------------------------
 # (7) ROLLUP — final status keyed on 72's stop condition AND input freshness.
 #
 #   72's freshness gate (stage 5) writes ${DEGRADED_FLAG} iff the primary news dump was
@@ -566,5 +620,5 @@ else
 fi
 
 FINAL=$(cat "${STATUS_FILE}")
-log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} rerank=${RERANK:-n/a} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST} sheet_write_failed=${SHEET_WRITE_FAILED})"
+log "[done] last_status=${FINAL}  (detect=${DETECT} orch=${ORCH} publish=${PUBLISH} rerank=${RERANK:-n/a} verify=${VERIFY} guard_post=${GUARD_POST} value_digest=${VALUE_DIGEST} audit81=${AUDIT81:-n/a} drift=$([ -f "${DASHBOARD_DRIFT_MARKER}" ] && echo yes || echo no) sheet_write_failed=${SHEET_WRITE_FAILED})"
 exit 0
