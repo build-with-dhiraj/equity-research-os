@@ -4,7 +4,7 @@ kind: technical
 mentor: desk-synthesis
 themes: ["[[intrinsic-value]]", "[[owner-earnings]]", "[[capital-allocation]]"]
 source_note: "[[damodaran-reits-source]]"
-status: draft
+status: reviewed
 created: 2026-07-03
 distillation_path: pw-34-fund-valuation
 source_layer: desk-synthesis
