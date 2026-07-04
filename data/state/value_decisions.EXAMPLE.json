@@ -1,0 +1,21 @@
+{
+  "_README": "Example only — copy to value_decisions.json (gitignored) and edit. See value_decisions.README.md. This file is NOT read by the digest.",
+  "INDIAMART": {
+    "decision": "WATCH",
+    "date": "2026-06-26",
+    "buy_below_at_decision": 2125,
+    "note": "good business, right price only below buy-below — do not re-ask ACT_NOW daily"
+  },
+  "UNIECOM": {
+    "decision": "DECIDED",
+    "date": "2026-06-30",
+    "buy_below_at_decision": "₹132",
+    "note": "decided; only re-open if it dislocates a further 15% below the level at decision time"
+  },
+  "GODREJIND": {
+    "decision": "WATCH",
+    "date": "2026-06-26",
+    "buy_below_at_decision": 554,
+    "note": "overrides the board adjudication — holdco at NAV discount only"
+  }
+}

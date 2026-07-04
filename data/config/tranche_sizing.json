@@ -1,0 +1,39 @@
+{
+  "_README": [
+    "tranche_sizing.json — the ONE tunable source for the digest's 'deploy up to ₹X' tranche ceiling.",
+    "",
+    "WHY THIS FILE EXISTS (PW-11 reconciliation — read before editing):",
+    "  The PW-11 ticket asked to 'carry the dashboard col-M max-size through so every ACT_NOW line",
+    "  ends with a rupee figure'. But the live LOCKED 🎯 Action Dashboard has NO 'Max size' column:",
+    "  it was DELETED on 2026-06-17 (columnCount:15; the letter M is now 'Conv', N='Why', O='Dossier').",
+    "  There is NO per-name rupee max-size in any dossier frontmatter, tracked state, or snapshot to",
+    "  carry. So instead of fabricating a per-name sheet number that does not exist, 85 DERIVES the",
+    "  tranche ceiling from the ONLY documented source of truth for max-size: the conviction-scaled",
+    "  % ceiling in the `portfolio-sizing` skill, applied to the founder's deployable-capital base.",
+    "  Every ACT_NOW line then reads 'deploy up to ₹X (conv-N ceiling · Y% of ₹Z base)', which is",
+    "  transparent about its inputs and never invents a number. Tune the base or the caps HERE.",
+    "",
+    "  This is a CEILING (the most a single position may grow to), not a buy order size. It informs",
+    "  the digest's ACT_NOW line ONLY — it never sets verdict, conviction, rank, or IV, and it never",
+    "  writes the LOCKED dashboard. The digest stays READ-ONLY and ZERO-consult.",
+    "",
+    "FIELDS:",
+    "  deployable_capital_inr : the capital base the % ceiling is applied to (₹). Founder-tunable.",
+    "                           Default ₹2,450,000 = the ~₹24.5L net-worth / current book base",
+    "                           (see memory user-income-and-situation). Raise it as the book grows.",
+    "  conviction_max_size_pct: conviction level (1-5) → max fraction of the base a single position",
+    "                           may reach. Mirrors the portfolio-sizing skill's hard caps EXACTLY",
+    "                           (5→25%, 4→20%, 3→12%, 2→6%, 1→3%). These are CEILINGS, not targets.",
+    "  label                  : short provenance string rendered in the digest so the founder always",
+    "                           sees this is a conviction-derived ceiling, not a sheet value."
+  ],
+  "deployable_capital_inr": 2450000,
+  "conviction_max_size_pct": {
+    "1": 3,
+    "2": 6,
+    "3": 12,
+    "4": 20,
+    "5": 25
+  },
+  "label": "conviction-scaled ceiling (portfolio-sizing skill) × deployable base — NOT a sheet col"
+}

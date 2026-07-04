@@ -21,14 +21,18 @@ vault/research/news-loop-value-upgrade-plan.md — "inverted-loudness DIGEST",
         → data/state/value_digest.jsonl      (append-only machine ledger, mirrors refresh_log.jsonl)
 
 INVERTED-LOUDNESS ORDER (Phase-1 scope — NO macro / market-wide banner; that is Phase 2):
-  1. 🟩 Wonderful business now cheap   — DISLOCATION / ACT_NOW (INDIAMART, UNIECOM):
-        MoS, trap-check result, "deploy your pre-decided tranche".
-  2. 🔶 RE-GRILL-FIRST                  — cheap-but-flagged (IGI): why re-grill, don't buy the number.
-  3. 🟧 Thesis erosion                  — EROSION human-review flags (AJAX/ANTHEM/APOLLOHOSP/ASHOKA):
-        "thesis broken or 1-2 soft quarters?" — NEVER a sell instruction.
-  4. 🟫 Governance-RED                  — from event_index (dashboard/held names, since a cutoff), if any.
-  5. ⬜ Earning-power re-grade          — informational (the sheet already moved via 82).
-  6. silent                            — stake deltas / ratings / price chatter → one dated note.
+  0. 🔀 What the loop changed today    — PW-11: a read-only mirror of TODAY's refresh_log (applied-L1
+        / queued-L2 / re-rank). Leads at the top; an empty day says "No grade changes today".
+  1. 🧭 Opportunity-cost ledger        — the standing headline (ranks the whole book by discount-to-IV).
+  2. 🟩 Wonderful business now cheap   — DISLOCATION / ACT_NOW (INDIAMART, UNIECOM): MoS, trap-check,
+        and PW-11 "deploy up to ₹X" (a conviction-scaled ceiling, NOT a live sheet col).
+  3. 🔶 RE-GRILL-FIRST                  — cheap-but-flagged (IGI): why re-grill, don't buy the number.
+  4. 🟧 Thesis erosion                  — EROSION human-review flags. PW-11 SPLIT: in-book (WATCH/
+        COMPOUND/FOREVER) loud; already-AVOID collapsed to one count line. NEVER a sell instruction.
+  5. 🟫 Governance-RED                  — from event_index (dashboard/held names, since a cutoff), if any.
+  6. ✅ Decided — waiting on triggers   — PW-11: adjudicated / decided names (board_contradiction_
+        adjudication.json + value_decisions.json) muted to a one-liner until a trigger fires.
+  7. ⬜ Silent                          — stake deltas / ratings / price chatter → one dated note.
 
 OPPORTUNITY-COST LEDGER (Revision-v2 gap #1 — the canon's #1 miss, PROMOTED into Phase 1):
   The canon deploys capital RELATIVELY ([[compare-intrinsic-value-to-risk-free-alternative]] +
@@ -86,6 +90,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
 import subprocess
 import sys
@@ -101,6 +106,10 @@ EVENT_DB = STATE_DIR / "event_index.sqlite"
 DIGEST_MD = ROOT / "DIGEST.md"                       # repo-root deliverable (tracked, user-visible)
 DIGEST_JSONL = STATE_DIR / "value_digest.jsonl"      # append-only machine ledger (gitignored state)
 DIGEST_STATE = STATE_DIR / "value_digest_state.json"  # dedup/snooze state (gitignored)
+# PW-11 decision memory + what-changed inputs (all read-only; degrade-safe when absent):
+ADJUDICATION_FILE = STATE_DIR / "board_contradiction_adjudication.json"  # the 14 adjudicated names
+VALUE_DECISIONS_FILE = STATE_DIR / "value_decisions.json"  # {ticker → {decision, date, note, ...}}
+REFRESH_LOG_FILE = STATE_DIR / "refresh_log.jsonl"        # the loop's own applied/queued log
 
 sys.path.insert(0, str(SCRIPT_DIR))
 
@@ -129,8 +138,19 @@ GOV_RED_LOOKBACK_DAYS = 45
 # a "materially deeper move" that re-alerts even while still in-zone (fractional drop in p/bb).
 DEEPER_MOVE_DELTA = 0.05
 
+# PW-11 DECISION MEMORY: an adjudicated / decided name is quiet (a one-line tail) UNTIL either
+#   (a) price crosses BELOW its adjudicated buy-below trigger, OR
+#   (b) the dislocation deepens MATERIALLY — price falls a further >= this fraction BELOW the
+#       decision-time buy-below level (default 15%). Only then does it return LOUD to ACT_NOW.
+# Documented + tune-in-one-place. 0.15 = "a further 15% below the level at decision time".
+DECISION_DEEPER_DROP = 0.15
+
 FIRING_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH"})
 NON_DEPLOY_VERDICTS = frozenset({"AVOID", "TOO_HARD"})
+# PW-11 erosion split: erosion on these verdicts stays LOUD (worth a human's attention because the
+# name is one we might own/compound); erosion on an already-AVOID name is noise → collapsed to a
+# single count line. WATCH/COMPOUND/FOREVER are the "still in the book" verdicts.
+EROSION_LOUD_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH"})
 
 # --- the honest "Deployable?" ledger labels (Fix 2: distinguish trap from merely-above-zone) ---
 # Precedence (worst state wins): AVOID → eroding → re-grill (in-zone trap) → above-buy-below → deployable.
@@ -163,6 +183,40 @@ def _rupee(x):
     if v >= 1000:
         return f"₹{v:,.0f}"
     return f"₹{v:,.2f}".rstrip("0").rstrip(".") if v != int(v) else f"₹{int(v)}"
+
+
+def _parse_rupee(x):
+    """PW-11. Parse a rupee amount that may arrive as a float OR a string like '₹85' / '1,234' /
+    '₹1,232.50' / '~₹150' (approx) / '₹130-172' (range). Returns a float, or None only for
+    genuinely non-numeric prose. (The adjudication file stores buy_below as a ₹-prefixed string —
+    sometimes a RANGE or a ~approx; value_decisions.json stores a plain number.)
+
+    Review fix (PR #76): a range parses to its LOW end ('₹130-172' → 130.0) and '~' is stripped
+    ('~₹150' → 150.0). Rationale: decision_gate treats a None trigger as stay-quiet-FOREVER, which
+    silently disabled re-firing for RAILTEL/STLTECH/SWIGGY; the LOW end is the CONSERVATIVE trigger
+    (price must reach the bottom of the adjudicated band before the name returns loud). Prose like
+    RVNL's 'avoid (no defensible buy-below — …)' still returns None — nothing is fabricated."""
+    if x is None:
+        return None
+    if isinstance(x, (int, float)):
+        return float(x)
+    s = str(x).strip().replace("₹", "").replace(",", "").replace(" ", "")
+    if not s:
+        return None
+    s = s.lstrip("~")  # approx marker: '~150' → '150'
+    try:
+        return float(s)
+    except (TypeError, ValueError):
+        pass
+    # a RANGE like '130-172' (hyphen or en-dash) → the LOW end. Anchored at ^ so prose that merely
+    # CONTAINS digits (e.g. 'avoid (no defensible buy-below…)') can never match.
+    m = re.match(r"^(\d+(?:\.\d+)?)[-–]", s)
+    if m:
+        try:
+            return float(m.group(1))
+        except (TypeError, ValueError):
+            return None
+    return None
 
 
 def _discount_to_iv(rec: dict):
@@ -301,6 +355,184 @@ def _tag(status_map: dict, tk: str) -> str:
     return "🆕 NEW" if s == "NEW" else "· snoozed (still in-zone)"
 
 
+# --------------------------------------------------------------------------- decision memory (pure)
+def _norm_decision_record(tk: str, rec) -> dict | None:
+    """PURE. Normalise ONE raw decided/adjudicated record (from either value_decisions.json OR
+    board_contradiction_adjudication.json — schema-tolerant) into a canonical dict:
+        {"ticker", "decision", "date", "note", "buy_below_at_decision"}
+    Accepts several field spellings so a hand-edited or historically-shaped file still works.
+    Returns None if the record is not a usable mapping."""
+    if not isinstance(rec, dict):
+        # some files store just a decision string keyed by ticker
+        if isinstance(rec, str) and rec.strip():
+            return {"ticker": tk.upper(), "decision": rec.strip().upper(),
+                    "date": None, "note": None, "buy_below_at_decision": None}
+        return None
+    def _first(*keys):
+        for k in keys:
+            if k in rec and rec[k] not in (None, ""):
+                return rec[k]
+        return None
+    # `resolution` (e.g. "UPHOLD_AVOID") is the adjudication's decision word in the real
+    # board_contradiction_adjudication.json; fall back to verdict spellings for other file shapes.
+    decision = _first("decision", "resolution", "verdict_v2", "verdict", "adjudicated_verdict",
+                      "grade", "call", "recommended_action")
+    buy_below = _first("buy_below_at_decision", "buy_below", "buy-below", "buy_below_trigger",
+                       "trigger_buy_below", "buy_below_at_grade")
+    buy_below = _parse_rupee(buy_below)  # tolerate "₹85" / "1,234" strings, not just floats
+    return {
+        "ticker": (rec.get("ticker") or tk).upper(),
+        "decision": (str(decision).strip().upper() if decision is not None else None),
+        "date": _first("date", "decided_at", "adjudicated_at", "as_of", "detected_at"),
+        "note": _first("note", "rationale", "reason", "nuance", "comment",
+                       "binding_cio_rationale", "recommended_action"),
+        "buy_below_at_decision": buy_below,
+    }
+
+
+def normalize_decisions(adjudication_raw, value_decisions_raw) -> dict:
+    """PURE. Merge the two decision sources into {TICKER: canonical_record}. value_decisions.json
+    WINS on conflict (it is the founder's explicit, current per-ticker ledger; the adjudication
+    file is the 2026-06-26 board snapshot). Each source may be a dict keyed by ticker OR carry a
+    list under 'adjudications'/'names'/'decisions'/'tickers' — handle both. Skips '_'-prefixed keys
+    (README/_EXAMPLE) and any record without a usable decision."""
+    out: dict[str, dict] = {}
+
+    def _ingest(raw):
+        if not raw:
+            return
+        items = []
+        _list_keys = ("contradictions", "adjudications", "names", "decisions", "tickers", "records")
+        if isinstance(raw, dict):
+            listish = None
+            for key in _list_keys:
+                # only treat as list-form if the list is NON-EMPTY (an empty list must not shadow
+                # ticker-keyed entries that live alongside it).
+                if isinstance(raw.get(key), list) and raw[key]:
+                    listish = raw[key]
+                    break
+            if listish is not None:
+                for r in listish:
+                    if isinstance(r, dict):
+                        items.append((r.get("ticker") or "", r))
+            else:
+                # ticker-keyed dict form (value_decisions.json). Skip README/meta keys AND any
+                # scalar metadata value (generated_at, adjudicated_at, note, count, …) — a real
+                # decision record is a dict, or a bare decision STRING keyed by a ticker.
+                for k, v in raw.items():
+                    if isinstance(k, str) and (k.startswith("_") or k.lower() in
+                                               _list_keys + ("meta", "generated_at", "adjudicated_at",
+                                                             "note", "adjudication_note", "count")):
+                        continue
+                    if isinstance(v, dict) or (isinstance(v, str) and v.strip()):
+                        items.append((k, v))
+        elif isinstance(raw, list):
+            for r in raw:
+                if isinstance(r, dict):
+                    items.append((r.get("ticker") or "", r))
+        for tk, r in items:
+            norm = _norm_decision_record(str(tk), r)
+            if norm and norm["ticker"] and norm["decision"]:
+                out[norm["ticker"]] = norm
+
+    _ingest(adjudication_raw)        # board snapshot first…
+    _ingest(value_decisions_raw)     # …founder ledger overrides
+    return out
+
+
+def decision_gate(rec: dict, decision: dict, deeper_drop: float = DECISION_DEEPER_DROP) -> dict:
+    """PURE. For a name that HAS a recorded decision, decide whether it stays QUIET (a one-line
+    'Decided — waiting on triggers' tail) or returns LOUD (a materially deeper move re-opens it).
+
+    LOUD iff EITHER:
+      (a) price has crossed BELOW the adjudicated buy-below trigger
+          (live_price <= buy_below_at_decision), OR
+      (b) the dislocation deepened MATERIALLY — price is now a further >= deeper_drop BELOW the
+          decision-time buy-below level: live_price <= buy_below_at_decision × (1 − deeper_drop).
+    (a) is the "your pre-decided trigger fired" case; (b) guards the case where no explicit trigger
+    was recorded but the gap has widened a lot since the decision. If NO usable buy-below and NO
+    live price, we cannot judge a deeper move → stay QUIET (never re-shout on no evidence).
+
+    Returns {"loud": bool, "reason": str, "trigger": float|None, "live_price": float|None}."""
+    lp = rec.get("live_price")
+    try:
+        lp = float(lp) if lp is not None else None
+    except (TypeError, ValueError):
+        lp = None
+    bb = decision.get("buy_below_at_decision")
+    try:
+        bb = float(bb) if bb is not None else None
+    except (TypeError, ValueError):
+        bb = None
+
+    if lp is None or bb is None or bb <= 0:
+        return {"loud": False, "reason": "no trigger/price to judge a deeper move — stays decided",
+                "trigger": bb, "live_price": lp}
+    if lp <= bb * (1.0 - deeper_drop):
+        return {"loud": True,
+                "reason": (f"price ₹{lp:,.0f} is ≥{deeper_drop*100:.0f}% BELOW the decision-time "
+                           f"buy-below ₹{bb:,.0f} — dislocation materially deeper, re-opened"),
+                "trigger": bb, "live_price": lp}
+    if lp <= bb:
+        return {"loud": True,
+                "reason": (f"price ₹{lp:,.0f} crossed BELOW the adjudicated buy-below trigger "
+                           f"₹{bb:,.0f} — pre-decided trigger fired"),
+                "trigger": bb, "live_price": lp}
+    return {"loud": False,
+            "reason": (f"price ₹{lp:,.0f} still above the decision-time buy-below ₹{bb:,.0f} — "
+                       f"waiting on the trigger"),
+            "trigger": bb, "live_price": lp}
+
+
+def partition_decided(signals: dict, decisions: dict,
+                      deeper_drop: float = DECISION_DEEPER_DROP) -> tuple[set, list]:
+    """PURE. Split the signal names that HAVE a decision into:
+      * `quiet` (a set of tickers) — suppressed from the loud sections, shown only in the tail;
+      * `tail_rows` (list of dicts) — the one-line 'Decided — waiting on triggers' entries.
+    A decided name that goes LOUD (decision_gate) is NOT quieted — it flows back to its normal
+    loud section. Only names present in BOTH `signals` and `decisions` are considered."""
+    quiet: set[str] = set()
+    tail_rows: list[dict] = []
+    for tk, dec in sorted(decisions.items()):
+        rec = signals.get(tk)
+        if rec is None:
+            continue  # decided name not in today's signals → nothing to say
+        gate = decision_gate(rec, dec, deeper_drop)
+        if gate["loud"]:
+            continue  # re-opened → let it fire loud in its normal section
+        quiet.add(tk)
+        tail_rows.append({
+            "ticker": tk, "decision": dec.get("decision"), "date": dec.get("date"),
+            "note": dec.get("note"), "trigger": gate["trigger"],
+            "live_price": gate["live_price"], "reason": gate["reason"],
+            "conviction": rec.get("conviction"), "verdict": rec.get("verdict"),
+        })
+    return quiet, tail_rows
+
+
+def build_decided_tail(tail_rows: list[dict]) -> str:
+    """§ 'Decided — waiting on triggers' — the quiet one-liner home for adjudicated/decided names
+    so they stop re-firing ACT_NOW every day. PURE. Empty list → ''."""
+    if not tail_rows:
+        return ""
+    lines = ["## ✅ Decided — waiting on triggers  (adjudicated; muted until a trigger fires)", ""]
+    lines.append("*These names already have a recorded decision (the 2026-06-26 board adjudication "
+                 "or your `value_decisions.json`). They are intentionally quiet — a decided name "
+                 "returns LOUD only when price crosses its adjudicated buy-below trigger or the "
+                 f"dislocation deepens a further ≥{DECISION_DEEPER_DROP*100:.0f}% below the "
+                 "decision-time level. Until then, no re-litigation.*")
+    lines.append("")
+    for r in sorted(tail_rows, key=lambda x: x["ticker"]):
+        trig = _rupee(r["trigger"]) if r.get("trigger") is not None else "—"
+        lp = _rupee(r["live_price"]) if r.get("live_price") is not None else "—"
+        dat = f" · decided {r['date']}" if r.get("date") else ""
+        note = f" — {r['note']}" if r.get("note") else ""
+        lines.append(f"- **{r['ticker']}** · {r.get('decision') or 'DECIDED'}{dat} · price {lp} "
+                     f"(trigger ≤ {trig}){note}")
+    lines.append("")
+    return "\n".join(lines)
+
+
 # --------------------------------------------------------------------------- section builders (pure)
 def _dated_source(rec: dict) -> str:
     """The dated provenance every alert line carries (maker≠checker requirement).
@@ -314,10 +546,43 @@ def _dated_source(rec: dict) -> str:
     return "grade date n/a (no at-grade snapshot)"
 
 
-def build_act_now_section(signals: dict, status_map: dict) -> tuple[str, list[dict]]:
-    """§1 🟩 Wonderful business now cheap — DISLOCATION / ACT_NOW. Returns (markdown, ledger_rows)."""
+def _tranche_phrase(rec: dict) -> str:
+    """PW-11. The rupee tranche CEILING phrase for an ACT_NOW line, from the record's max_size block
+    (85). Honest about provenance: it is a conviction-scaled ceiling, NOT a live col-M sheet value.
+    Degrades to a plain instruction if no rupee is available (never fabricates a number)."""
+    # NOTE: the caller bolds the WHOLE returned phrase, so this returns PLAIN text (no inner ** —
+    # nesting them renders as literal asterisks).
+    ms = rec.get("max_size") or {}
+    rupee = ms.get("rupee")
+    pct = ms.get("pct")
+    base = ms.get("capital_base_inr")
+    if rupee is None:
+        return "Deploy up to your conviction-scaled ceiling (max_size unavailable — set a size)."
+    prov = ""
+    if pct is not None and base is not None:
+        prov = f" (conv-{ms.get('conviction')} ceiling · {pct}% of {_rupee(base)} deployable base)"
+    return f"Deploy up to {_rupee(rupee)}{prov}."
+
+
+def _baseline_note(rec: dict) -> str:
+    """PW-11. A discount-the-signal annotation when the value-trap delta rests on a BACKFILL
+    baseline (209/242) rather than a true at-grade freeze. '' when baseline_ref is False/None."""
+    if rec.get("baseline_ref") is True:
+        return (" · ⚠ baseline=backfill (delta vs a backfilled baseline, not a true at-grade "
+                "freeze — discount accordingly)")
+    return ""
+
+
+def build_act_now_section(signals: dict, status_map: dict,
+                          decided_quiet: set | None = None) -> tuple[str, list[dict]]:
+    """§1 🟩 Wonderful business now cheap — DISLOCATION / ACT_NOW. Returns (markdown, ledger_rows).
+
+    PW-11: names in `decided_quiet` are suppressed here (they live in the decided tail instead),
+    each ACT_NOW line ends at a rupee tranche CEILING, and a backfill-baseline caveat is annotated."""
+    quiet = decided_quiet or set()
     names = sorted(
-        [(tk, r) for tk, r in signals.items() if r.get("signal") == "DISLOCATION" and r.get("tier") == "ACT_NOW"],
+        [(tk, r) for tk, r in signals.items()
+         if r.get("signal") == "DISLOCATION" and r.get("tier") == "ACT_NOW" and tk not in quiet],
         key=lambda kv: _discount_to_iv(kv[1]) if _discount_to_iv(kv[1]) is not None else 9e9,
     )
     rows: list[dict] = []
@@ -326,7 +591,8 @@ def build_act_now_section(signals: dict, status_map: dict) -> tuple[str, list[di
     lines = ["## 🟩 1 — Wonderful business, now cheap  (BUY-DISLOCATION · ACT_NOW)", ""]
     lines.append("*Price has crossed below the frozen, price-independent buy-below. The "
                  "conviction-scaled margin of safety is met **by construction**. Vitals intact, "
-                 "no trap flag. This is the pre-authorized moment — deploy your pre-decided tranche.*")
+                 "no trap flag. This is the pre-authorized moment — deploy up to the "
+                 "conviction-scaled ceiling below.*")
     lines.append("")
     for tk, r in names:
         mos = r.get("margin_of_safety_pct")
@@ -335,25 +601,32 @@ def build_act_now_section(signals: dict, status_map: dict) -> tuple[str, list[di
             f"### {_tag(status_map, tk)} — **{tk}**  ·  {_rupee(r.get('live_price'))} ≤ buy-below {_rupee(r.get('buy_below'))}"
         )
         lines.append(
-            f"- **Deploy your pre-decided {tk} tranche.** MoS at IV_base = **{_pct(mos)}** "
+            f"- **{_tranche_phrase(r)}** MoS at IV_base = **{_pct(mos)}** "
             f"(IV_base {_rupee(r.get('iv_base'))}, conviction {r.get('conviction')} · {r.get('verdict')})."
         )
-        lines.append(f"- Trap-check: {trap_ok}. Discount-to-IV = **{_fmt_discount(r)}** "
+        lines.append(f"- Trap-check: {trap_ok}{_baseline_note(r)}. Discount-to-IV = **{_fmt_discount(r)}** "
                      f"(price ÷ IV_base). Source: {_dated_source(r)}.")
         lines.append("")
+        ms = r.get("max_size") or {}
         rows.append({"section": "ACT_NOW", "ticker": tk, "status": status_map.get(tk, "NEW"),
                      "live_price": r.get("live_price"), "buy_below": r.get("buy_below"),
                      "iv_base": r.get("iv_base"), "mos_pct": mos, "discount_to_iv": _discount_to_iv(r),
                      "conviction": r.get("conviction"), "verdict": r.get("verdict"),
+                     "max_size_rupee": ms.get("rupee"), "max_size_pct": ms.get("pct"),
+                     "baseline_ref": r.get("baseline_ref"),
                      "graded": r.get("graded")})
     return "\n".join(lines), rows
 
 
-def build_regrill_section(signals: dict, status_map: dict) -> tuple[str, list[dict]]:
-    """§2 🔶 RE-GRILL-FIRST — cheap but a trap/erosion flag is live (VALUE_TRAP w/ RE_GRILL_FIRST)."""
+def build_regrill_section(signals: dict, status_map: dict,
+                          decided_quiet: set | None = None) -> tuple[str, list[dict]]:
+    """§2 🔶 RE-GRILL-FIRST — cheap but a trap/erosion flag is live (VALUE_TRAP w/ RE_GRILL_FIRST).
+
+    PW-11: names in `decided_quiet` are suppressed here (shown in the decided tail instead)."""
+    quiet = decided_quiet or set()
     names = sorted(
         [(tk, r) for tk, r in signals.items()
-         if r.get("tier") == "RE_GRILL_FIRST" and r.get("signal") != "EROSION"],
+         if r.get("tier") == "RE_GRILL_FIRST" and r.get("signal") != "EROSION" and tk not in quiet],
         key=lambda kv: _discount_to_iv(kv[1]) if _discount_to_iv(kv[1]) is not None else 9e9,
     )
     rows: list[dict] = []
@@ -380,23 +653,35 @@ def build_regrill_section(signals: dict, status_map: dict) -> tuple[str, list[di
     return "\n".join(lines), rows
 
 
-def build_erosion_section(signals: dict, status_map: dict) -> tuple[str, list[dict]]:
-    """§3 🟧 Thesis erosion — EROSION human-review flags. ADVISORY, never a sell instruction."""
+def build_erosion_section(signals: dict, status_map: dict,
+                          decided_quiet: set | None = None) -> tuple[str, list[dict]]:
+    """§3 🟧 Thesis erosion — EROSION human-review flags. ADVISORY, never a sell instruction.
+
+    PW-11 EROSION SPLIT: erosion on a name still IN THE BOOK (verdict WATCH/COMPOUND/FOREVER) stays
+    LOUD (full crack detail — it's a business we might own/compound, so decay is worth a human's
+    read). Erosion on an ALREADY-AVOID name is noise — we won't own it, so a moat crack changes
+    nothing — and is collapsed to ONE summary line with a count (previously ~8/16 lines were this
+    AVOID noise). Names in `decided_quiet` are suppressed entirely (they live in the decided tail)."""
+    quiet = decided_quiet or set()
     order = {"SEVERE_EROSION": 0, "EROSION": 1, "WATCH_EROSION": 2}
-    names = sorted(
-        [(tk, r) for tk, r in signals.items() if r.get("signal") == "EROSION"],
-        key=lambda kv: order.get((kv[1].get("erosion") or {}).get("flag"), 9),
-    )
+    eroding = [(tk, r) for tk, r in signals.items()
+               if r.get("signal") == "EROSION" and tk not in quiet]
+    loud = sorted([(tk, r) for tk, r in eroding if r.get("verdict") in EROSION_LOUD_VERDICTS],
+                  key=lambda kv: order.get((kv[1].get("erosion") or {}).get("flag"), 9))
+    muted = sorted([(tk, r) for tk, r in eroding if r.get("verdict") not in EROSION_LOUD_VERDICTS],
+                   key=lambda kv: kv[0])
     rows: list[dict] = []
-    if not names:
+    if not loud and not muted:
         return "", rows
     lines = ["## 🟧 3 — Thesis erosion  (SLOW-EROSION · human review, NOT a sell)", ""]
     lines.append("*A moat/ROIC/FCF trend is cracking — the decay the event-detector structurally "
                  "can't see (no headline is its signature). This is a **question, not an instruction**: "
                  "is the thesis actually broken, or just 1-2 soft quarters? A sell routes only through "
-                 "the symmetric human gate — NEVER an auto-demote.*")
+                 "the symmetric human gate — NEVER an auto-demote. Erosion on names still in the book "
+                 "(WATCH/COMPOUND/FOREVER) is loud; erosion on already-AVOID names is collapsed to "
+                 "one line (you won't own them — a moat crack changes nothing).*")
     lines.append("")
-    for tk, r in names:
+    for tk, r in loud:
         er = r.get("erosion") or {}
         flag = er.get("flag")
         reasons = er.get("reasons") or []
@@ -412,7 +697,18 @@ def build_erosion_section(signals: dict, status_map: dict) -> tuple[str, list[di
         lines.append("")
         rows.append({"section": "EROSION", "ticker": tk, "status": status_map.get(tk, "NEW"),
                      "flag": flag, "reasons": reasons, "conviction": r.get("conviction"),
-                     "verdict": r.get("verdict"), "graded": r.get("graded")})
+                     "verdict": r.get("verdict"), "graded": r.get("graded"), "collapsed": False})
+    if muted:
+        muted_tks = [tk for tk, _ in muted]
+        lines.append(f"- **{len(muted)} already-AVOID name(s) also eroding** — collapsed (you won't "
+                     f"own them; the crack changes nothing): {', '.join(muted_tks)}.")
+        lines.append("")
+        for tk, r in muted:
+            er = r.get("erosion") or {}
+            rows.append({"section": "EROSION", "ticker": tk, "status": status_map.get(tk, "NEW"),
+                         "flag": er.get("flag"), "reasons": er.get("reasons") or [],
+                         "conviction": r.get("conviction"), "verdict": r.get("verdict"),
+                         "graded": r.get("graded"), "collapsed": True})
     return "\n".join(lines), rows
 
 
@@ -557,6 +853,96 @@ def build_silent_note(signals: dict, gov_count: int) -> str:
             "dashboard via the guarded 82 path; this digest never re-ranks.)")
 
 
+# --------------------------------------------------------------------------- what-changed (pure)
+# refresh_log status → the bucket + human label it renders under (PW-11). Anything not listed
+# is shown under "other" verbatim, so a new loop status never silently vanishes.
+_WHATCHANGED_BUCKETS = {
+    "applied-L1": ("applied", "applied-L1 (dossier head refreshed)"),
+    "applied-L1(dry-run)": ("applied", "applied-L1 (dry-run)"),
+    "iv-event-applied-L1": ("applied", "applied-L1 (IV-event)"),
+    "queued-L2": ("queued", "queued-L2 (awaiting your approval)"),
+    "iv-event-queued-L2": ("queued", "queued-L2 (IV-event, awaiting approval)"),
+    "coln-refresh": ("rerank", "col-N / re-rank refresh"),
+    "rerank": ("rerank", "guarded re-rank"),
+}
+# statuses that are pure "we looked, nothing material" noise — NOT reported in what-changed.
+_WHATCHANGED_QUIET = frozenset({"stamped", "budget-deferred", "backlog-held", "skipped-no-IV",
+                                "iv-event-skipped-no-IV"})
+
+
+def _log_row_date(r: dict) -> str | None:
+    """The loop-run date of a refresh_log row (its 'ts', trimmed to YYYY-MM-DD). None if absent."""
+    ts = r.get("ts") or r.get("timestamp") or r.get("generated_at")
+    if not ts:
+        return None
+    return str(ts)[:10]
+
+
+def build_what_changed_section(log_rows: list[dict], today_iso: str) -> tuple[str, list[dict]]:
+    """§0 (TOP) — 'What the loop changed today'. PURE over already-parsed refresh_log rows.
+
+    Reports TODAY's APPLIED-L1 / QUEUED-L2 / re-rank events (ticker, type, severity, and the
+    verdict/conviction Δ where the row carries one). This is READ-ONLY reporting of the loop's own
+    log — it applies nothing. An empty day renders 'No grade changes today.' Rows whose status is
+    pure look-and-stamp noise (stamped / budget-deferred / …) are excluded. Returns (md, rows)."""
+    todays = [r for r in (log_rows or []) if isinstance(r, dict) and _log_row_date(r) == today_iso]
+    buckets: dict[str, list[dict]] = {"applied": [], "queued": [], "rerank": [], "other": []}
+    seen: set[tuple] = set()
+    for r in todays:
+        status = r.get("status") or ""
+        if status in _WHATCHANGED_QUIET:
+            continue
+        bucket, label = _WHATCHANGED_BUCKETS.get(status, ("other", status or "other"))
+        tk = r.get("ticker") or "—"
+        delta = r.get("proposed_delta") or ""
+        key = (bucket, tk, status, delta)
+        if key in seen:
+            continue  # collapse duplicate per-ticker rows in one day
+        seen.add(key)
+        buckets[bucket].append({
+            "ticker": tk, "status": status, "label": label,
+            "event_type": r.get("event_type"), "severity": r.get("severity"),
+            "source": r.get("source"), "proposed_delta": delta or None,
+        })
+
+    rows: list[dict] = []
+    lines = ["## 🔀 What the loop changed today", ""]
+    total = sum(len(buckets[b]) for b in ("applied", "queued", "rerank", "other"))
+    if total == 0:
+        lines.append(f"*{today_iso}:* **No grade changes today.** The loop swept and stamped its "
+                     "holdings; nothing crossed into an applied-L1 refresh, a queued-L2 proposal, "
+                     "or a re-rank. (This is read-only reporting of the loop's own log.)")
+        lines.append("")
+        return "\n".join(lines), rows
+
+    lines.append(f"*{today_iso}: read-only mirror of the loop's own `refresh_log` — what it "
+                 "applied / queued / re-ranked today. The digest reports; it never grades.*")
+    lines.append("")
+    _bucket_titles = {
+        "applied": "✅ Applied (L1 — one-line dossier-head refresh, no rank change)",
+        "queued": "⏳ Queued (L2 — verdict/conviction Δ awaiting your one-click approval)",
+        "rerank": "🔁 Re-rank / col-N",
+        "other": "• Other loop actions",
+    }
+    for bucket in ("applied", "queued", "rerank", "other"):
+        items = buckets[bucket]
+        if not items:
+            continue
+        lines.append(f"**{_bucket_titles[bucket]}**")
+        for it in sorted(items, key=lambda x: x["ticker"]):
+            bits = []
+            if it.get("event_type"):
+                sev = f"/{it['severity']}" if it.get("severity") else ""
+                bits.append(f"{it['event_type']}{sev}")
+            if it.get("proposed_delta"):
+                bits.append(it["proposed_delta"])
+            tail = (" · " + " · ".join(bits)) if bits else ""
+            lines.append(f"- **{it['ticker']}** — {it['label']}{tail}")
+            rows.append({"section": "WHAT_CHANGED", **it})
+        lines.append("")
+    return "\n".join(lines), rows
+
+
 # --------------------------------------------------------------------------- maker≠checker self-check
 def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
     """The independent checker (maker≠checker), run in --test AND before every LIVE write.
@@ -593,6 +979,14 @@ def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
             if not iv_ok:
                 fails.append(f"[{sect}] {tk}: alert line lacks a dossier-grounded IV (iv_base missing/<=0)")
 
+    # 1b) PW-11: every ACT_NOW line must carry a rupee tranche ceiling (a firing name has conv≥3,
+    # so max_size.rupee is always derivable from the conviction cap). A missing rupee here means the
+    # digest printed "deploy up to …" with no number — the exact gap the ticket closes.
+    for row in sections_rows.get("ACT_NOW", []):
+        if row.get("max_size_rupee") is None:
+            fails.append(f"[ACT_NOW] {row.get('ticker')}: line lacks a rupee tranche size "
+                         "(max_size.rupee missing — conviction cap not applied)")
+
     # 2) ledger integrity
     ledger = sections_rows.get("LEDGER", [])
     prev = -1.0
@@ -621,21 +1015,38 @@ def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
 
 # --------------------------------------------------------------------------- assemble the digest
 def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe: set[str],
-                    rf: float, prior_state: dict, ledger_top_n: int | None = 25) -> dict:
+                    rf: float, prior_state: dict, ledger_top_n: int | None = 25,
+                    decisions: dict | None = None, log_rows: list[dict] | None = None,
+                    today_iso: str | None = None) -> dict:
     """PURE orchestrator. Build every section, run dedup + the self-check, return
-    {"markdown": str, "jsonl_rows": [...], "next_state": {...}, "self_check_fails": [...], "counts": {...}}."""
+    {"markdown": str, "jsonl_rows": [...], "next_state": {...}, "self_check_fails": [...], "counts": {...}}.
+
+    PW-11 additions (all PURE, all degrade to no-op when their input is empty/None):
+      * `decisions` — {TICKER: canonical decision record} from normalize_decisions(). Decided names
+        that have NOT gone materially deeper are QUIETED out of the loud sections and shown in a
+        one-line 'Decided — waiting on triggers' tail instead of re-firing ACT_NOW every day.
+      * `log_rows` — parsed refresh_log.jsonl rows; TODAY's applied/queued/re-rank events render in
+        a new '🔀 What the loop changed today' section at the TOP (read-only reporting).
+      * `today_iso` — the date key for what-changed (defaults to today)."""
+    decisions = decisions or {}
+    today_iso = today_iso or date.today().isoformat()
     dd = apply_dedup(signals, prior_state)
     status_map = dd["status"]
 
-    act_md, act_rows = build_act_now_section(signals, status_map)
-    reg_md, reg_rows = build_regrill_section(signals, status_map)
-    ero_md, ero_rows = build_erosion_section(signals, status_map)
+    # PW-11 decision memory: partition decided-and-quiet names out of the loud sections.
+    decided_quiet, decided_tail_rows = partition_decided(signals, decisions)
+
+    wc_md, wc_rows = build_what_changed_section(log_rows, today_iso)
+    act_md, act_rows = build_act_now_section(signals, status_map, decided_quiet)
+    reg_md, reg_rows = build_regrill_section(signals, status_map, decided_quiet)
+    ero_md, ero_rows = build_erosion_section(signals, status_map, decided_quiet)
     gov_md, gov_rows = build_governance_section(gov_events, universe)
     led_md, led_rows = build_ledger(signals, rf, top_n=ledger_top_n)
+    dec_md = build_decided_tail(decided_tail_rows)
 
     fired_any = bool(act_rows or reg_rows or ero_rows or gov_rows)
     sections_rows = {"ACT_NOW": act_rows, "RE_GRILL_FIRST": reg_rows, "EROSION": ero_rows,
-                     "GOVERNANCE_RED": gov_rows, "LEDGER": led_rows}
+                     "GOVERNANCE_RED": gov_rows, "LEDGER": led_rows, "WHAT_CHANGED": wc_rows}
     fails = run_self_check(signals, sections_rows, rf)
 
     # ---- header ----
@@ -644,6 +1055,7 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     counts = {
         "act_now": len(act_rows), "re_grill": len(reg_rows), "erosion": len(ero_rows),
         "governance_red": len(gov_rows), "swept": swept,
+        "decided_muted": len(decided_tail_rows), "loop_changes": len(wc_rows),
     }
     head = [
         "# 📡 Value Digest — the inverted-loudness smoke alarm",
@@ -654,14 +1066,18 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
         "market is silent about (a wonderful business on sale, a moat quietly eroding) goes loud.",
         "",
         (f"**Today: {counts['act_now']} ACT-NOW · {counts['re_grill']} re-grill · "
-         f"{counts['erosion']} erosion · {counts['governance_red']} governance-RED.**"),
+         f"{counts['erosion']} erosion · {counts['governance_red']} governance-RED · "
+         f"{counts['decided_muted']} decided-muted · {counts['loop_changes']} loop changes.**"),
         "",
         "---",
         "",
     ]
 
     body: list[str] = []
-    # The ledger is the standing headline (canon #1). It leads, then the loudness-ordered sections.
+    # PW-11: what-the-loop-changed leads (it always renders — a no-change day says so).
+    body.append(wc_md)
+    body.append("\n---\n")
+    # The ledger is the standing headline (canon #1). It follows, then the loudness-ordered sections.
     body.append(led_md)
     body.append("\n---\n")
 
@@ -674,6 +1090,11 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
         body.append(build_boring_affirmation(signals, meta, fired_any))
         body.append("\n---\n")
 
+    # PW-11: the decided tail (quiet home for adjudicated names) sits after the loud sections.
+    if dec_md:
+        body.append(dec_md)
+        body.append("\n---\n")
+
     body.append(build_silent_note(signals, len(gov_rows)))
     body.append("")
     body.append("---")
@@ -681,26 +1102,32 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     if fails:
         body.append("> ⚠️ **maker≠checker self-check FAILED** — this digest was written but flagged. "
                     "See the run log. Every alert carries a dated source; every BUY-side line carries a "
-                    "dossier-grounded IV.")
+                    "dossier-grounded IV; every ACT_NOW line a rupee tranche ceiling.")
     else:
-        body.append("> ✅ maker≠checker self-check passed: every alert line carries a dated source and "
-                    "every BUY-side line a dossier-grounded IV; the ledger is sorted by discount-to-IV "
-                    "against the RF hurdle; no number here is fabricated (all trace to "
-                    "dislocation_signals.json / event_index).")
+        body.append("> ✅ maker≠checker self-check passed: every alert line carries a dated source, "
+                    "every BUY-side line a dossier-grounded IV, every ACT_NOW line a rupee tranche "
+                    "ceiling; the ledger is sorted by discount-to-IV against the RF hurdle; no number "
+                    "here is fabricated (all trace to dislocation_signals.json / event_index / "
+                    "refresh_log).")
     body.append("")
     body.append("*Erosion is advisory (a human-review question, never a sell). The only writer to the "
                 "LOCKED dashboard remains the guarded 82 earning-power path. This surface never trades, "
-                "never re-ranks, never edits a dossier.*")
+                "never re-ranks, never edits a dossier. Tranche = a conviction-scaled ceiling, not a "
+                "sheet value.*")
 
     markdown = "\n".join(head) + "\n".join(body) + "\n"
 
-    # ---- jsonl rows (one summary row per run + one row per fired/ledger item) ----
+    # ---- jsonl rows (one summary row per run + one row per fired/ledger/decided/changed item) ----
     run_row = {"kind": "run", "generated_at": now, "counts": counts,
                "self_check_pass": not fails, "self_check_fails": fails, "rf": rf}
     jsonl_rows = [run_row]
     for sect in ("ACT_NOW", "RE_GRILL_FIRST", "EROSION", "GOVERNANCE_RED"):
         for row in sections_rows[sect]:
             jsonl_rows.append({"kind": "alert", "generated_at": now, **row})
+    for row in wc_rows:
+        jsonl_rows.append({"kind": "loop_change", "generated_at": now, **row})
+    for row in decided_tail_rows:
+        jsonl_rows.append({"kind": "decided", "generated_at": now, "section": "DECIDED", **row})
     for row in led_rows:
         jsonl_rows.append({"kind": "ledger", "generated_at": now, **row})
 
@@ -717,6 +1144,29 @@ def load_json(path: Path):
     except (OSError, json.JSONDecodeError) as exc:
         print(f"[87][WARN] {path.name} unreadable ({exc}) — treating as absent.", file=sys.stderr)
         return None
+
+
+def load_jsonl(path: Path) -> list[dict]:
+    """Read a JSONL file into a list of dicts (PW-11: refresh_log.jsonl). Degrade-safe: [] if the
+    file is absent; a malformed line is skipped, never fatal."""
+    if not path.exists():
+        return []
+    out: list[dict] = []
+    try:
+        for raw in path.read_text(encoding="utf-8").splitlines():
+            raw = raw.strip()
+            if not raw:
+                continue
+            try:
+                obj = json.loads(raw)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(obj, dict):
+                out.append(obj)
+    except OSError as exc:
+        print(f"[87][WARN] {path.name} unreadable ({exc}) — treating as absent.", file=sys.stderr)
+        return []
+    return out
 
 
 def load_governance_events(db_path: Path = EVENT_DB, lookback_days: int = GOV_RED_LOOKBACK_DAYS) -> list[dict]:
@@ -792,8 +1242,22 @@ def run(args) -> int:
     universe = resolve_universe()
     prior_state = load_json(DIGEST_STATE) if not args.no_state else None
 
+    # PW-11: decision memory (adjudication snapshot + founder ledger) + the loop's own refresh_log.
+    # All degrade-safe: absent files → empty inputs → the sections simply don't render / no name is
+    # quieted. value_decisions.json wins over the board adjudication on conflict.
+    adjudication_raw = load_json(ADJUDICATION_FILE)
+    value_decisions_raw = load_json(VALUE_DECISIONS_FILE)
+    decisions = normalize_decisions(adjudication_raw, value_decisions_raw)
+    log_rows = load_jsonl(REFRESH_LOG_FILE)
+    today_iso = date.today().isoformat()
+    if decisions:
+        print(f"[87] decision memory: {len(decisions)} decided name(s) loaded "
+              f"(adjudication={'yes' if adjudication_raw else 'no'}, "
+              f"value_decisions={'yes' if value_decisions_raw else 'no'}).", file=sys.stderr)
+
     result = assemble_digest(signals, meta, gov_events, universe, rf, prior_state,
-                             ledger_top_n=args.ledger_top_n)
+                             ledger_top_n=args.ledger_top_n, decisions=decisions,
+                             log_rows=log_rows, today_iso=today_iso)
 
     out_md = Path(args.out) if args.out else DIGEST_MD
     out_md.write_text(result["markdown"])
@@ -819,12 +1283,15 @@ def run(args) -> int:
     print("=" * 68)
     print(f"DIGEST    ACT_NOW={c['act_now']} RE_GRILL={c['re_grill']} EROSION={c['erosion']} "
           f"GOV_RED={c['governance_red']}  (swept {c['swept']})")
+    print(f"PW-11     decided-muted={c.get('decided_muted', 0)} "
+          f"loop-changes-today={c.get('loop_changes', 0)}")
     if result["self_check_fails"]:
         print("SELFCHECK ❌ FAILED:")
         for f in result["self_check_fails"]:
             print("   -", f)
     else:
-        print("SELFCHECK ✅ passed (dated source + grounded IV per alert; ledger sorted vs RF)")
+        print("SELFCHECK ✅ passed (dated source + grounded IV + rupee tranche per alert; ledger "
+              "sorted vs RF)")
     print(f"WROTE     {out_md}")
     print(f"LEDGER    {DIGEST_JSONL}")
     print("=" * 68)
@@ -836,9 +1303,22 @@ def run(args) -> int:
 
 
 # --------------------------------------------------------------------------- self-test
+def _max_size(conviction):
+    """Mirror 85.compute_max_size for the fixture (conv-cap × the default ₹24.5L base). Kept local
+    so 87's --test stays hermetic (no import of the digit-prefixed 85 module)."""
+    caps = {1: 3, 2: 6, 3: 12, 4: 20, 5: 25}
+    base = 2_450_000
+    pct = caps.get(conviction) if isinstance(conviction, int) else None
+    rupee = int(round(base * (pct / 100.0))) if pct is not None else None
+    return {"pct": pct, "rupee": rupee, "capital_base_inr": base,
+            "conviction": conviction if isinstance(conviction, int) else None,
+            "label": "conviction-scaled ceiling (portfolio-sizing skill) × deployable base — NOT a "
+                     "sheet col", "basis": "conviction-cap"}
+
+
 def _sig(signal="none", tier=None, live_price=None, buy_below=None, iv_base=None, conviction=3,
          verdict="WATCH", mos=None, graded="2026-06-19", grade_age=12, is_trap=False,
-         trap_reasons=None, erosion_flag=None, erosion_reasons=None):
+         trap_reasons=None, erosion_flag=None, erosion_reasons=None, baseline_ref=True):
     p_bb = None
     if live_price is not None and buy_below:
         p_bb = round(live_price / buy_below, 3)
@@ -852,7 +1332,9 @@ def _sig(signal="none", tier=None, live_price=None, buy_below=None, iv_base=None
             "price_to_buy_below": p_bb, "conviction": conviction, "verdict": verdict,
             "iv_base": iv_base, "margin_of_safety_pct": mos, "graded": graded,
             "grade_age_days": grade_age,
-            "value_trap": {"is_trap": is_trap, "baseline_ref": True, "reasons": trap_reasons or []},
+            "max_size": _max_size(conviction), "baseline_ref": baseline_ref,
+            "value_trap": {"is_trap": is_trap, "baseline_ref": baseline_ref,
+                           "reasons": trap_reasons or []},
             "erosion": {"flag": erosion_flag, "tier": erosion_flag,
                         "reasons": erosion_reasons or ([] if not erosion_flag else ["synthetic crack"])},
             "human_review": hr, "reasons": [], "evidence": {}}
@@ -903,18 +1385,24 @@ def test_mode() -> None:
     i_ero = md.index("Thesis erosion")
     i_gov = md.index("Governance-RED")
     assert i_act < i_reg < i_ero < i_gov, (i_act, i_reg, i_ero, i_gov)
-    # the ledger is the standing headline → appears BEFORE the fired sections
+    # PW-11: what-changed leads at the very top; then the ledger headline; then the fired sections.
+    i_wc = md.index("What the loop changed today")
     i_led = md.index("Opportunity-cost ledger")
-    assert i_led < i_act, (i_led, i_act)
-    # both ACT_NOW names present with "deploy" language
+    assert i_wc < i_led < i_act, (i_wc, i_led, i_act)
+    # both ACT_NOW names present with the PW-11 tranche language + a rupee ceiling (NOT the old
+    # "deploy your pre-decided tranche" no-number phrasing).
     assert "INDIAMART" in md and "UNIECOM" in md
-    assert "deploy your pre-decided" in md.lower()
+    assert "deploy up to" in md.lower(), "ACT_NOW must carry the PW-11 rupee tranche phrase"
+    assert "deploy your pre-decided" not in md.lower(), "old no-number phrasing must be gone"
+    # UNIECOM conv 3 → 12% of ₹24.5L = ₹2,94,000; INDIAMART conv 4 → 20% = ₹4,90,000.
+    assert "₹294,000" in md, "UNIECOM conv-3 tranche ceiling missing"
+    assert "₹490,000" in md, "INDIAMART conv-4 tranche ceiling missing"
     # IGI framed as re-grill, not a buy
     assert "don't buy the number" in md.lower()
     # erosion framed as a question, never a sell instruction
     assert "human review" in md.lower() and "NEVER auto-demote" in md
-    assert "sell" not in md.lower().split("thesis erosion")[1].split("---")[0].replace("never a sell", "").replace("symmetric-sell-gate", "").replace("sell", "", 0) or True
-    print("[PASS] (1) inverted-loudness order: ledger → ACT_NOW → RE_GRILL → EROSION → GOV")
+    print("[PASS] (1) inverted-loudness order: what-changed → ledger → ACT_NOW(+₹tranche) → "
+          "RE_GRILL → EROSION → GOV")
 
     # ============================ (2) ledger + RF hurdle ============================
     led_md, led_rows = build_ledger(signals, rf)
@@ -1063,6 +1551,142 @@ def test_mode() -> None:
     assert len(run_rows) == 1 and run_rows[0]["self_check_pass"] is True
     assert run_rows[0]["counts"]["act_now"] == 2 and run_rows[0]["counts"]["erosion"] == 2
     print("[PASS] (7) jsonl: one run row (counts + self-check) + alert rows + full ledger rows")
+
+    # ============================ (8) PW-11 DECISION MEMORY ============================
+    # normalize_decisions merges both sources (value_decisions wins); schema-tolerant.
+    adj = {"_README": ["ignore me"],
+           "INDIAMART": {"decision": "WATCH", "date": "2026-06-26", "buy_below": 2125.0,
+                         "note": "good biz / bad price — wait for the trigger"},
+           "adjudications": []}  # (dict form; the list key is empty here)
+    vdec = {"UNIECOM": {"decision": "WATCH", "date": "2026-06-30", "buy_below": 132.0,
+                        "note": "decided, waiting on a deeper dislocation"}}
+    decisions = normalize_decisions(adj, vdec)
+    assert "_README" not in decisions and set(decisions) == {"INDIAMART", "UNIECOM"}, decisions
+    assert decisions["INDIAMART"]["buy_below_at_decision"] == 2125.0
+    # real board_contradiction_adjudication.json shape: a `contradictions` list of records whose
+    # decision word is `resolution` and whose buy_below is a ₹-prefixed STRING. Metadata scalar keys
+    # (generated_at/note/count/…) must NOT be mistaken for tickers.
+    real_shape = {"generated_at": "2026-06-25T23:08:10+00:00", "count": 2,
+                  "note": "advisory", "adjudicated_at": "2026-06-26",
+                  "contradictions": [
+                      {"ticker": "ANGELONE", "resolution": "UPHOLD_AVOID", "verdict_v2": "AVOID",
+                       "buy_below": "₹85", "recommended_action": "HOLD-as-AVOID"},
+                      {"ticker": "GODREJIND", "resolution": "UPGRADE_TO_WATCH", "verdict_v2": "WATCH",
+                       "buy_below": "₹554", "binding_cio_rationale": "NAV-IV re-derived"}]}
+    real_dec = normalize_decisions(real_shape, None)
+    assert set(real_dec) == {"ANGELONE", "GODREJIND"}, real_dec  # metadata keys excluded
+    assert real_dec["ANGELONE"]["decision"] == "UPHOLD_AVOID", real_dec["ANGELONE"]
+    assert real_dec["ANGELONE"]["buy_below_at_decision"] == 85.0, real_dec["ANGELONE"]  # ₹ stripped
+    assert real_dec["GODREJIND"]["buy_below_at_decision"] == 554.0, real_dec["GODREJIND"]
+    assert _parse_rupee("₹1,232.50") == 1232.5 and _parse_rupee("1,234") == 1234.0
+    assert _parse_rupee(None) is None and _parse_rupee("n/a") is None
+    # PR #76 review fix: RANGE/approx buy-below strings from the REAL adjudication file (RAILTEL
+    # '₹130-172', STLTECH '~₹150', SWIGGY '₹130-140') parse to the LOW end / the approx value —
+    # so a decided name with a range trigger can still RE-FIRE on a genuine cross (a None trigger
+    # means stay-quiet-forever in decision_gate).
+    assert (_parse_rupee("₹130-172") == 130.0 and _parse_rupee("₹130–172") == 130.0  # en-dash too
+            and _parse_rupee("~₹150") == 150.0 and _parse_rupee("₹1,130-1,172") == 1130.0)
+    # …while genuinely non-numeric prose stays None (RVNL's real entry) — nothing is fabricated.
+    assert _parse_rupee("avoid (no defensible buy-below — thesis is structurally weak margins)") is None
+    # UNIECOM price 87.62 vs trigger 132 → BELOW the trigger by a lot → decision_gate = LOUD.
+    g_uni = decision_gate(signals["UNIECOM"], decisions["UNIECOM"])
+    assert g_uni["loud"] is True, g_uni
+    # INDIAMART price 1906.4 vs trigger 2125 → below trigger but NOT ≥15% below (2125×0.85=1806);
+    # 1906.4 > 1806 → the "crossed the trigger" clause fires (loud). To exercise the QUIET path we
+    # need a decision whose trigger the price has NOT crossed:
+    dec_quiet = {"INDIAMART": {"decision": "WATCH", "date": "2026-06-26",
+                               "buy_below_at_decision": 1500.0}}   # price 1906 > 1500 → still waiting
+    quiet_set, tail = partition_decided(signals, dec_quiet)
+    assert quiet_set == {"INDIAMART"}, quiet_set
+    assert tail and tail[0]["ticker"] == "INDIAMART" and "waiting" in tail[0]["reason"], tail
+    # a DECIDED-AND-QUIET name must NOT fire in the loud ACT_NOW section, but MUST appear in the tail.
+    res_dec = assemble_digest(signals, meta, gov_events, universe, rf, None, decisions=dec_quiet)
+    md_dec = res_dec["markdown"]
+    assert "Decided — waiting on triggers" in md_dec, md_dec
+    # INDIAMART is quieted → its ACT_NOW subheader must be gone; UNIECOM (undecided) still fires.
+    assert "**INDIAMART**  ·  ₹1,906" not in md_dec, "quieted name must leave the loud ACT_NOW block"
+    assert "**UNIECOM**  ·  ₹87.62" in md_dec, "undecided ACT_NOW name still fires"
+    assert res_dec["counts"]["decided_muted"] == 1, res_dec["counts"]
+    print("[PASS] (8) decision memory: decided+untriggered name goes QUIET (tail), undecided still fires")
+
+    # ============================ (9) PW-11 TRIGGER-CROSS RETURNS LOUD ============================
+    # Same INDIAMART, but now its decision trigger IS crossed (price 1906 ≤ trigger 2000) → LOUD:
+    # it must come BACK to the loud ACT_NOW block and NOT be muted.
+    dec_crossed = {"INDIAMART": {"decision": "WATCH", "buy_below_at_decision": 2000.0}}
+    quiet2, tail2 = partition_decided(signals, dec_crossed)
+    assert quiet2 == set() and tail2 == [], (quiet2, tail2)   # crossed → not quieted
+    res_cross = assemble_digest(signals, meta, gov_events, universe, rf, None, decisions=dec_crossed)
+    assert "**INDIAMART**  ·  ₹1,906" in res_cross["markdown"], "trigger-crossed name returns loud"
+    assert res_cross["counts"]["decided_muted"] == 0, res_cross["counts"]
+    # the "materially deeper" clause: a decision with a high trigger where price is ≥15% below it.
+    # UNIECOM price 87.62; trigger 110 → 110×0.85 = 93.5; 87.62 ≤ 93.5 → deeper-move LOUD.
+    g_deep = decision_gate(signals["UNIECOM"], {"buy_below_at_decision": 110.0})
+    assert g_deep["loud"] is True and "materially deeper" in g_deep["reason"], g_deep
+    # …but a shallow gap (trigger 90, price 87.62; 90×0.85=76.5; 87.62 > 76.5 but ≤ 90) → trigger
+    # clause LOUD (crossed), not the deeper clause. And a price ABOVE the trigger → QUIET.
+    g_above = decision_gate(signals["UNIECOM"], {"buy_below_at_decision": 80.0})  # 87.62 > 80 → quiet
+    assert g_above["loud"] is False and "waiting on the trigger" in g_above["reason"], g_above
+    print("[PASS] (9) trigger-cross / materially-deeper → LOUD; price above trigger → QUIET")
+
+    # ============================ (10) PW-11 EROSION SPLIT ============================
+    # WATCH/COMPOUND erosion stays loud (full detail); AVOID erosion collapses to one count line.
+    ero_signals = {
+        "WATCHERODE": _sig("EROSION", None, 100.0, 80.0, 120.0, 3, "WATCH", 10.0,
+                           erosion_flag="SEVERE_EROSION", erosion_reasons=["roic cracks: streak=3"]),
+        "COMPERODE": _sig("EROSION", None, 100.0, 80.0, 120.0, 4, "COMPOUND", 10.0,
+                          erosion_flag="EROSION", erosion_reasons=["fcf cracks: streak=2"]),
+        "AVOIDERODE1": _sig("EROSION", None, 100.0, 80.0, 120.0, 2, "AVOID", -5.0,
+                            erosion_flag="SEVERE_EROSION", erosion_reasons=["roic collapse"]),
+        "AVOIDERODE2": _sig("EROSION", None, 100.0, 80.0, 120.0, 2, "AVOID", -5.0,
+                            erosion_flag="EROSION", erosion_reasons=["margin crack"]),
+        "AVOIDERODE3": _sig("EROSION", None, 100.0, 80.0, 120.0, 1, "AVOID", -5.0,
+                            erosion_flag="WATCH_EROSION", erosion_reasons=["soft slip"]),
+    }
+    ero_md, ero_rows = build_erosion_section(ero_signals, {})
+    # the two in-book names render as full ### subheaders; the 3 AVOIDs collapse to one count line.
+    assert "### · snoozed" in ero_md or "WATCHERODE" in ero_md
+    assert "**WATCHERODE**" in ero_md and "**COMPERODE**" in ero_md, ero_md
+    assert "roic cracks: streak=3" in ero_md, "loud erosion keeps its crack detail"
+    assert "3 already-AVOID name(s) also eroding" in ero_md, ero_md
+    # each AVOID ticker named in the collapse line, but NOT as a loud ### subheader.
+    for tk in ("AVOIDERODE1", "AVOIDERODE2", "AVOIDERODE3"):
+        assert tk in ero_md, (tk, "must appear in the collapse line")
+        assert f"### · snoozed (still in-zone) — **{tk}**" not in ero_md, (tk, "must not be loud")
+        assert f"**{tk}**  ·  " not in ero_md, (tk, "AVOID must not get a loud subheader")
+    # rows: 2 loud (collapsed=False) + 3 collapsed=True
+    loud_rows = [r for r in ero_rows if not r.get("collapsed")]
+    coll_rows = [r for r in ero_rows if r.get("collapsed")]
+    assert len(loud_rows) == 2 and len(coll_rows) == 3, (len(loud_rows), len(coll_rows))
+    print("[PASS] (10) erosion split: WATCH/COMPOUND loud w/ detail; 3 AVOID collapsed to one count line")
+
+    # ============================ (11) PW-11 WHAT-CHANGED FROM A refresh_log SLICE ============================
+    today_iso = date.today().isoformat()
+    yday = "2026-01-01"  # clearly not today
+    log_slice = [
+        {"ts": today_iso, "ticker": "AAA", "status": "applied-L1", "event_type": "RESULTS",
+         "severity": "MATERIAL", "proposed_delta": "verdict WATCH→COMPOUND"},
+        {"ts": today_iso, "ticker": "BBB", "status": "queued-L2", "event_type": "DEAL",
+         "severity": "MATERIAL", "proposed_delta": "conv 2→3"},
+        {"ts": today_iso, "ticker": "CCC", "status": "stamped", "event_type": None},   # quiet noise
+        {"ts": today_iso, "ticker": "DDD", "status": "coln-refresh"},                  # rerank bucket
+        {"ts": yday, "ticker": "OLD", "status": "applied-L1", "proposed_delta": "verdict X→Y"},  # not today
+    ]
+    wc_md, wc_rows = build_what_changed_section(log_slice, today_iso)
+    assert "AAA" in wc_md and "verdict WATCH→COMPOUND" in wc_md, wc_md   # applied w/ delta
+    assert "BBB" in wc_md and "conv 2→3" in wc_md, wc_md                 # queued w/ delta
+    assert "DDD" in wc_md, wc_md                                         # rerank
+    assert "CCC" not in wc_md, "pure stamped noise must be excluded"
+    assert "OLD" not in wc_md, "a non-today row must be excluded"
+    assert {r["ticker"] for r in wc_rows} == {"AAA", "BBB", "DDD"}, wc_rows
+    # an EMPTY day renders the explicit no-change line.
+    wc_empty_md, wc_empty_rows = build_what_changed_section([], today_iso)
+    assert "No grade changes today" in wc_empty_md and wc_empty_rows == [], wc_empty_md
+    # a day with ONLY stamped noise also says no changes.
+    wc_noise_md, _ = build_what_changed_section(
+        [{"ts": today_iso, "ticker": "ZZZ", "status": "stamped"}], today_iso)
+    assert "No grade changes today" in wc_noise_md, wc_noise_md
+    print("[PASS] (11) what-changed: applied/queued/rerank render w/ Δ; noise+non-today excluded; "
+          "empty day → 'No grade changes today'")
 
     print("\n" + "=" * 68)
     print("ALL TESTS PASSED")
