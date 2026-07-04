@@ -96,6 +96,11 @@ DASHBOARD_CONSISTENCY_REPORT="${STATE_DIR}/dashboard_consistency_report.json"
 # it. Like DEGRADED / dashboard-drift it is CLEARED at cycle start so only THIS run's rebuild
 # decides it. Distinct from DEGRADED (stale INPUT) — this is a degraded OUTPUT (bad rebuild).
 BRAIN_REVERTED_MARKER="${STATE_DIR}/news_refresh.brain_reverted"
+# Rerank-corrupt marker (PW-37): written by 82 when _auto_revert fails after a re-rank
+# write anomaly — LOCKED sheet may be mid-corruption. NOT cleared at cycle start;
+# operator must manually restore + clear before re-rank resumes. 73 stage-3c refuses
+# re-rank while present; heartbeat probe (i) alarms.
+RERANK_CORRUPT_MARKER="${STATE_DIR}/news_refresh.rerank_corrupt"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -515,13 +520,13 @@ fi
 #      3-tab backup + dry-run-diff + pre/post carried-cell oracle + programmatic auto-revert).
 #      The rollup (stages 5/6) still runs regardless of 82's exit.
 # ---------------------------------------------------------------------------
-if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ]; then
+if [ "${RERANK_AUTO:-0}" != "0" ] && [ -n "${RERANK_AUTO:-}" ] && [ "${APPLIED_L1_THIS_RUN}" -ge 1 ] && [ "${SKIP_PUBLISH}" != "1" ] && [ ! -f "${DEGRADED_FLAG}" ] && [ ! -f "${RERANK_CORRUPT_MARKER}" ]; then
   log "[stage 3c] RERANK_AUTO=1 + ${APPLIED_L1_THIS_RUN} L1 applied + brain healthy + input fresh — invoking 82_rerank_guard --tag headwindow"
   RERANK_AUTO="${RERANK_AUTO}" "${PY}" "${SCRIPTS}/82_rerank_guard.py" --tag headwindow >> "${LOG}" 2>&1
   RERANK=$?
   log "[stage 3c] 82 rerank-guard exit=${RERANK} (0=published/dry-run-ok, non-zero=aborted-or-reverted; cycle continues degrade-safe)"
 else
-  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no))"
+  log "[stage 3c] re-rank skipped (RERANK_AUTO=${RERANK_AUTO:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN}, skip_publish=${SKIP_PUBLISH}, degraded=$([ -f "${DEGRADED_FLAG}" ] && echo yes || echo no), rerank_corrupt=$([ -f "${RERANK_CORRUPT_MARKER}" ] && echo yes || echo no))"
 fi
 
 # ---------------------------------------------------------------------------

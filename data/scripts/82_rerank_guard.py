@@ -63,6 +63,7 @@ import os
 import subprocess
 import sys
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -74,6 +75,16 @@ BACKUP_ROOT = REPO_ROOT / "data" / "state" / "rerank_backups"
 # run time the loop's input is NOT fresh, so a re-rank of the LOCKED dashboard must NOT happen —
 # 82 is the LAST line of defense here (belt-and-braces to 73's stage-3c gate). See run_guard().
 DEGRADED_FLAG = REPO_ROOT / "data" / "state" / "DEGRADED"
+# PW-37: written when _auto_revert returns False (LOCKED sheet may be mid-corruption).
+# 73 stage-3c + run_guard refuse a subsequent re-rank while this marker is present; heartbeat
+# probe (i) alarms on its presence (mirrors brain-reverted / dashboard-drift pattern).
+RERANK_CORRUPT_FLAG = REPO_ROOT / "data" / "state" / "news_refresh.rerank_corrupt"
+# Thin dashboard read window (A4:P{last_row}). Aligned with FULL_GRID_RANGES fallback (600).
+THIN_GRID_FIRST_ROW = 4
+THIN_GRID_LAST_ROW = 600
+# When gridProperties.rowCount is unavailable, fail-closed if the thin backup is this close to
+# the static cap (would mean a growing sheet could extend past an unprobed backup window).
+THIN_NEAR_CAP_MARGIN = 20
 
 
 def _default_ledger_emit():
@@ -465,10 +476,14 @@ def _norm(v, field_name: str):
 # Node helpers (live mode only) — read the live grid + parse the dry-run plan.
 # These are isolated so the self-test (which injects fakes) never touches them.
 # ---------------------------------------------------------------------------
-def _read_live_grid(tab_title: str, runner=subprocess.run) -> list[dict]:
+def _read_live_grid(tab_title: str, runner=subprocess.run,
+                    *, last_row: int = THIN_GRID_LAST_ROW) -> list[dict]:
     """Read the live dashboard rows as [{ticker,rank,verdict,conv,iv_base,why,...}] via a
     small node helper. Live-mode only. Returns [] on failure (caller treats as 'cannot read'
-    and STOPS — never writes on an unreadable grid)."""
+    and STOPS — never writes on an unreadable grid).
+
+    `last_row` is the 1-based sheet row for the thin read's bottom edge (default 600, aligned
+    with the full-grid backup fallback — NOT the old static 300 cap)."""
     node = r"""
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
@@ -476,11 +491,12 @@ import path from "node:path";
 const ROOT="%ROOT%";
 const SS="%SS%";
 const TAB="%TAB%";
+const LAST=%LAST%;
 const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
 auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:"v4",auth});
-const r=await sheets.spreadsheets.values.get({spreadsheetId:SS,range:`'${TAB}'!A4:P300`,valueRenderOption:"FORMULA"});
+const r=await sheets.spreadsheets.values.get({spreadsheetId:SS,range:`'${TAB}'!A4:P${LAST}`,valueRenderOption:"FORMULA"});
 const rows=[];
 for (const row of (r.data.values||[])){
   const a=row[0]; if(a===''||a==null) continue;
@@ -492,7 +508,7 @@ for (const row of (r.data.values||[])){
 console.log(JSON.stringify(rows));
 """
     node = (node.replace("%ROOT%", str(BRIDGE)).replace("%SS%", SPREADSHEET_ID)
-                .replace("%TAB%", tab_title))
+                .replace("%TAB%", tab_title).replace("%LAST%", str(last_row)))
     helper = BRIDGE / "_rerank_read_grid.mjs"
     try:
         helper.write_text(node)
@@ -577,13 +593,14 @@ def _parse_order_file(order_path: Path) -> list[dict]:
         return []
 
 
-def _backup_tabs(backup_dir: Path, runner=subprocess.run) -> dict:
+def _backup_tabs(backup_dir: Path, runner=subprocess.run, *,
+                 thin_last_row: int = THIN_GRID_LAST_ROW) -> dict:
     """Dump all 3 tabs' grids to backup_dir BEFORE anything. Returns {tab:rows}. On any
     failure returns {} (caller STOPS — no write without a backup)."""
     backup_dir.mkdir(parents=True, exist_ok=True)
     dumps = {}
     for key, (title, _gid) in TABS.items():
-        rows = _read_live_grid(title, runner=runner)
+        rows = _read_live_grid(title, runner=runner, last_row=thin_last_row)
         if not rows:
             print(f"[82][warn] backup of '{title}' came back empty — refusing to proceed.",
                   file=sys.stderr)
@@ -707,7 +724,8 @@ console.log(JSON.stringify(s && s.gridProperties ? s.gridProperties.rowCount : n
             pass
 
 
-def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
+def _backup_tabs_full(backup_dir: Path, runner=subprocess.run,
+                      *, thin_counts: dict[str, int] | None = None) -> dict:
     """Dump ALL 3 tabs' FULL grids (values+formats, every column) to
     backup_dir/<key>_before_grid.json BEFORE any write. This is the RESTORABLE backup
     _auto_revert reads. Returns {key: rows}. On ANY failure/empty for ANY tab returns {}
@@ -715,25 +733,43 @@ def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
 
     The read window's LAST ROW is the tab's live gridProperties.rowCount (C2), so the
     backup can never thin-read past the real data block; the static FULL_GRID_RANGES value
-    is only a degrade-safe fallback when the rowCount read fails. The RESOLVED last_row is
+    is only a degrade-safe fallback when the rowCount read fails — and ONLY when the thin
+    backup is NOT near that cap (PW-37 fail-closed). The full-grid row count MUST be ≥
+    the thin backup row count for the same tab (cross-check). The RESOLVED last_row is
     persisted into the backup JSON (`last_row`) so _auto_revert's orphan-row clear (C3) knows
     exactly how far the sheet extended when the backup was taken."""
     backup_dir.mkdir(parents=True, exist_ok=True)
+    thin_counts = thin_counts or {}
     dumps = {}
     for key, (title, gid) in TABS.items():
         last_col, first_row, fallback_last_row = FULL_GRID_RANGES[key]
-        # derive the read extent from the LIVE rowCount; fall back to the static cap.
+        thin_n = int(thin_counts.get(key) or 0)
+        # derive the read extent from the LIVE rowCount; fail-closed on probe failure near cap.
         rc = _sheet_row_count(gid, runner=runner)
-        last_row = rc if (rc and rc >= first_row) else fallback_last_row
         if rc and rc >= first_row:
+            last_row = rc
             print(f"[82] '{title}' live rowCount={rc} -> backup window A{first_row}:{last_col}{last_row}")
         else:
+            cap_data_rows = fallback_last_row - first_row + 1
+            if thin_n >= cap_data_rows - THIN_NEAR_CAP_MARGIN:
+                print(f"[82][FATAL] '{title}' rowCount probe failed/unavailable ({rc}) AND "
+                      f"thin backup has {thin_n} rows (near static cap {fallback_last_row}) — "
+                      f"REFUSING fallback backup (fail-closed; sheet may extend past cap).",
+                      file=sys.stderr)
+                return {}
+            last_row = fallback_last_row
             print(f"[82][warn] '{title}' rowCount unavailable/too-small ({rc}); "
-                  f"falling back to static cap {fallback_last_row}", file=sys.stderr)
+                  f"falling back to static cap {fallback_last_row} (thin_n={thin_n})",
+                  file=sys.stderr)
         rows = _read_full_grid(title, last_col, first_row, last_row, runner=runner)
         if not rows:
             print(f"[82][warn] FULL-GRID backup of '{title}' came back empty — refusing to "
                   f"proceed (cannot guarantee a faithful restore).", file=sys.stderr)
+            return {}
+        if thin_n > 0 and len(rows) < thin_n:
+            print(f"[82][FATAL] FULL-GRID backup of '{title}' captured {len(rows)} rows but "
+                  f"thin backup had {thin_n} — truncated backup; STOP (fail-closed).",
+                  file=sys.stderr)
             return {}
         (backup_dir / f"{key}_before_grid.json").write_text(json.dumps(
             {"tab": title, "gid": gid, "last_col": last_col,
@@ -747,11 +783,48 @@ def _backup_tabs_full(backup_dir: Path, runner=subprocess.run) -> dict:
 # ---------------------------------------------------------------------------
 # Orchestration
 # ---------------------------------------------------------------------------
+def _write_rerank_corrupt_marker(*, backup_dir: str | None, reason: str,
+                                 degraded_flag: Path | None = None,
+                                 corrupt_flag: Path | None = None) -> None:
+    """Cross-cycle observability when _auto_revert fails (PW-37).
+
+    Writes news_refresh.rerank_corrupt (heartbeat probe) AND refreshes DEGRADED so 73's
+    stage-3c gate refuses the NEXT re-rank until an operator clears both flags."""
+    if degraded_flag is None:
+        degraded_flag = DEGRADED_FLAG
+    if corrupt_flag is None:
+        corrupt_flag = RERANK_CORRUPT_FLAG
+    ts = datetime.now().astimezone().isoformat(timespec="seconds")
+    body = (f"RERANK_CORRUPT {ts}\n"
+            f"reason: {reason}\n"
+            f"backup_dir: {backup_dir or '(unknown)'}\n")
+    try:
+        corrupt_flag.parent.mkdir(parents=True, exist_ok=True)
+        corrupt_flag.write_text(body, encoding="utf-8")
+        degraded_flag.write_text(
+            f"RERANK_CORRUPT — programmatic restore failed; sheet may be mid-corruption\n{body}",
+            encoding="utf-8")
+        print(f"[82][RERANK_CORRUPT] wrote {corrupt_flag.name} + DEGRADED — "
+              f"NEXT cycle must NOT re-rank until operator clears.\n{body}", file=sys.stderr)
+    except OSError as exc:  # noqa: BLE001 — best-effort; still loud
+        print(f"[82][RERANK_CORRUPT][WARN] could not write corrupt marker ({exc}); "
+              f"reason was: {reason}", file=sys.stderr)
+
+
+def _resolve_thin_last_row(gid: int, runner=subprocess.run) -> int:
+    """Dashboard thin-read extent from live rowCount, else THIN_GRID_LAST_ROW."""
+    rc = _sheet_row_count(gid, runner=runner)
+    if rc and rc >= THIN_GRID_FIRST_ROW:
+        return rc
+    return THIN_GRID_LAST_ROW
+
+
 def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
               read_current=None, build_order=None, do_publish=None,
               read_tabs=None,
               backup_dir: Path | None = None,
               degraded_flag: Path | None = None,
+              rerank_corrupt_flag: Path | None = None,
               ledger_emit=None) -> dict:
     """Guarded Stage-6 publish orchestration.
 
@@ -801,6 +874,29 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
         print(f"[82] {result['stopped_reason']}", file=sys.stderr)
         return result
 
+    # ---- 0b. RERANK_CORRUPT refusal (PW-37) — prior cycle left the sheet mid-corruption ----
+    if rerank_corrupt_flag is None:
+        rerank_corrupt_flag = RERANK_CORRUPT_FLAG
+    try:
+        if rerank_corrupt_flag.exists():
+            first = ""
+            try:
+                first = (rerank_corrupt_flag.read_text(encoding="utf-8").strip().splitlines()
+                         or [""])[0]
+            except OSError:
+                first = "(marker present, body unreadable)"
+            result["rerank_corrupt"] = True
+            result["stopped_reason"] = (f"RERANK_CORRUPT marker present ({first}) — prior "
+                                        f"auto-revert failed; REFUSING to re-rank.")
+            print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+            return result
+    except OSError as exc:
+        result["rerank_corrupt"] = True
+        result["stopped_reason"] = (f"could not check RERANK_CORRUPT marker ({exc}) — "
+                                    f"failing closed, REFUSING to re-rank.")
+        print(f"[82] {result['stopped_reason']}", file=sys.stderr)
+        return result
+
     if dossiers is None:
         from dossier_fm import load_all_dossiers
         dossiers = load_all_dossiers()
@@ -808,16 +904,18 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     # ---- 1. backup (live only) ----
     if read_current is None:
         bdir = backup_dir or (BACKUP_ROOT / tag)
+        thin_last_row = _resolve_thin_last_row(TABS["dashboard"][1], runner=runner)
         # 1a. thin 8-col projection (the checksum oracle path may rely on it) — keep as-is.
-        backups = _backup_tabs(bdir, runner=runner)
+        backups = _backup_tabs(bdir, runner=runner, thin_last_row=thin_last_row)
         if not backups:
             result["stopped_reason"] = "backup-failed (could not dump all 3 tabs) — STOP"
             print(f"[82] {result['stopped_reason']}", file=sys.stderr)
             return result
+        thin_counts = {k: len(v) for k, v in backups.items()}
         # 1b. FULL-GRID dump (all cols + values + formats) — the RESTORABLE backup that
         #     _auto_revert reads. If ANY of the 3 full dumps fails/empty, STOP: we never
         #     write the live sheet without a complete restorable backup of all 3 tabs.
-        full = _backup_tabs_full(bdir, runner=runner)
+        full = _backup_tabs_full(bdir, runner=runner, thin_counts=thin_counts)
         if not full:
             result["stopped_reason"] = ("full-grid-backup-failed (could not dump all 3 tabs "
                                         "WITH values+formats) — STOP (no restorable backup)")
@@ -846,7 +944,9 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
 
     # ---- 3. read current ----
     if read_current is None:
-        current = _read_live_grid(TABS["dashboard"][0], runner=runner)
+        current = _read_live_grid(TABS["dashboard"][0], runner=runner,
+                                  last_row=_resolve_thin_last_row(TABS["dashboard"][1],
+                                                                  runner=runner))
     else:
         current = read_current()
     if not current:
@@ -927,6 +1027,12 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
             restored = _auto_revert(result.get("backup_dir"), runner=runner)
             result["reverted"] = True
             result["revert_ok"] = bool(restored)
+            if not restored:
+                _write_rerank_corrupt_marker(
+                    backup_dir=result.get("backup_dir"),
+                    reason=f"mid-runbook publish failure; auto-revert failed ({exc})",
+                    degraded_flag=degraded_flag,
+                    corrupt_flag=rerank_corrupt_flag)
         result["ok"] = False
         return result
 
@@ -942,7 +1048,9 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
     #   (d) assert_all_tabs_order(proposed, {conviction, deep}) — the two companion tabs were
     #       re-ordered to the SAME ticker sequence as the dashboard (E1/E2: they read the order
     #       file — a stale/poisoned one would desync them; this catches that).
-    after = (_read_live_grid(TABS["dashboard"][0], runner=runner)
+    thin_last = (_resolve_thin_last_row(TABS["dashboard"][1], runner=runner)
+                 if read_current is None else THIN_GRID_LAST_ROW)
+    after = (_read_live_grid(TABS["dashboard"][0], runner=runner, last_row=thin_last)
              if read_current is None else read_current())
     if not after:
         after_anoms = ["post-write grid unreadable"]
@@ -974,6 +1082,12 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
         restored = _auto_revert(result.get("backup_dir"), runner=runner)
         result["reverted"] = True
         result["revert_ok"] = bool(restored)
+        if not restored:
+            _write_rerank_corrupt_marker(
+                backup_dir=result.get("backup_dir"),
+                reason="post-write anomaly; auto-revert failed",
+                degraded_flag=degraded_flag,
+                corrupt_flag=rerank_corrupt_flag)
         result["ok"] = False
         return result
 
@@ -1016,6 +1130,8 @@ def _live_publish(tag: str, runner=subprocess.run) -> None:
     comp_order_file = str(OUT_DIR / f"comp_order_{tag}.json")
     env = dict(os.environ)
     env["COMP_ORDER_FILE"] = comp_order_file
+    env["CONV_ROWS_FILE"] = str(OUT_DIR / f"conv_new_{tag}.json")
+    env["DEEP_ROWS_FILE"] = str(OUT_DIR / f"deep_new_{tag}.json")
     steps = [
         ["node", "multi_insert_dashboard.js", order_file, new_file],
         [sys.executable, str(SCRIPT_DIR / "build_companion_publish.py"), "--tag", tag],
@@ -1213,6 +1329,19 @@ def _print_order_diff(current, proposed, check: RerankCheck) -> None:
     print("-" * 70)
     print(f"VERDICT: {'SAFE (order+rank only)' if check.ok else 'UNSAFE — ABORT'}")
     print("=" * 70)
+
+
+
+def _selftest_fullgrid_rows(n: int, *, first_row: int = 4) -> list:
+    """Fake full-grid backup rows; count must match thin backup (PW-37 cross-check)."""
+    tickers = ["IGI", "BEL", "AWL", "TEXRAIL", "X"]
+    out = []
+    for i in range(max(n, 0)):
+        tk = tickers[i] if i < len(tickers) else f"T{i}"
+        out.append({"rowIndex": first_row - 1 + i, "values": [
+            {"userEnteredValue": {"numberValue": i + 1}},
+            {"userEnteredValue": {"stringValue": tk}}]})
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -1622,10 +1751,7 @@ def test_mode() -> int:
         if leaf.endswith("_rerank_read_fullgrid.mjs"):
             # full-grid backup read: return a tiny faithful grid for whichever tab
             flow["fullgrid_reads"] += 1
-            rows = [{"rowIndex": 3, "values": [
-                {"userEnteredValue": {"numberValue": 1}},
-                {"userEnteredValue": {"stringValue": "IGI"}}]}]
-            return _FakeProc(0, json.dumps(rows), "")
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
         if leaf.endswith("_rerank_read_grid.mjs"):
             # thin grid: pre-publish = clean; post-publish = tampered (the "after" read)
             flow["thin_reads"] += 1
@@ -1678,10 +1804,7 @@ def test_mode() -> int:
             leaf = str(cmd[-1])
             if leaf.endswith("_rerank_read_fullgrid.mjs"):
                 st["fullgrid_reads"] += 1
-                rows = [{"rowIndex": 3, "values": [
-                    {"userEnteredValue": {"numberValue": 1}},
-                    {"userEnteredValue": {"stringValue": "IGI"}}]}]
-                return _FakeProc(0, json.dumps(rows), "")
+                return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
             if leaf.endswith("_rerank_read_grid.mjs"):
                 payload = tampered_after if st["published"] else current
                 return _FakeProc(0, json.dumps(payload), "")
@@ -1804,9 +1927,7 @@ def test_mode() -> int:
                     c2["fullgrid_ranges"].append(mm.group(1))
             except OSError:
                 pass
-            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
-                {"userEnteredValue": {"numberValue": 1}},
-                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
         if leaf.endswith("_rerank_read_grid.mjs"):
             return _FakeProc(0, json.dumps(current), "")
         return _FakeProc(0, "[]", "")
@@ -1925,9 +2046,7 @@ def test_mode() -> int:
             return _FakeProc(0, json.dumps(300), "")
         if leaf.endswith("_rerank_read_fullgrid.mjs"):
             c1["fullgrid_reads"] += 1
-            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
-                {"userEnteredValue": {"numberValue": 1}},
-                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
         if leaf.endswith("_rerank_read_grid.mjs"):
             return _FakeProc(0, json.dumps(current), "")
         if leaf.endswith("_rerank_restore.mjs"):
@@ -2010,9 +2129,7 @@ def test_mode() -> int:
         if leaf.endswith("_rerank_rowcount.mjs"):
             return _FakeProc(0, json.dumps(300), "")
         if leaf.endswith("_rerank_read_fullgrid.mjs"):
-            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
-                {"userEnteredValue": {"numberValue": 1}},
-                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
         if leaf.endswith("_rerank_read_grid.mjs"):
             # pre-write: clean col N; post-write: IGI's col N corrupted to BEL's.
             if b1["published"]:
@@ -2088,9 +2205,7 @@ def test_mode() -> int:
         if leaf.endswith("_rerank_rowcount.mjs"):
             return _FakeProc(0, json.dumps(300), "")
         if leaf.endswith("_rerank_read_fullgrid.mjs"):
-            return _FakeProc(0, json.dumps([{"rowIndex": 3, "values": [
-                {"userEnteredValue": {"numberValue": 1}},
-                {"userEnteredValue": {"stringValue": "IGI"}}]}]), "")
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
         if leaf.endswith("_rerank_read_grid.mjs"):
             return _FakeProc(0, json.dumps(current), "")     # dashboard clean (IGI/BEL/AWL)
         if leaf.endswith("_rerank_read_tabtk.mjs"):
@@ -2138,6 +2253,101 @@ def test_mode() -> int:
     check("(P10-E1/E2) _live_publish exports COMP_ORDER_FILE = comp_order_<tag>.json",
           'env["COMP_ORDER_FILE"] = comp_order_file' in _lp_src
           and 'comp_order_{tag}.json' in _lp_src)
+
+
+    # ---- (PW-37-a) post-write anomaly + revert FAILS -> RERANK_CORRUPT + DEGRADED markers ----
+    print("\n--- (PW-37-a) revert failure -> corrupt marker + next-cycle refusal ---")
+    flow_rf = {"published": False}
+
+    def fake_runner_rf(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(0, json.dumps(600), "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            return _FakeProc(0, json.dumps(_selftest_fullgrid_rows(3)), "")
+        if leaf.endswith("_rerank_read_grid.mjs"):
+            payload = tampered_thin if flow_rf["published"] else clean_thin
+            return _FakeProc(0, json.dumps(payload), "")
+        if leaf.endswith("_rerank_restore.mjs"):
+            return _FakeProc(1, "", "boom: revert failed")
+        return _FakeProc(0, "[]", "")
+
+    def fake_publish_rf(tag, runner=None):
+        flow_rf["published"] = True
+
+    with tempfile.TemporaryDirectory() as td:
+        tdpath = Path(td)
+        corrupt_f = tdpath / "rerank_corrupt"
+        degraded_f = tdpath / "DEGRADED"
+        os.environ["RERANK_AUTO"] = "1"
+        try:
+            res_rf = run_guard(tag="selftest", dossiers=fake_dossiers,
+                               runner=fake_runner_rf, read_current=None,
+                               build_order=lambda tag: pure_reorder,
+                               do_publish=fake_publish_rf,
+                               backup_dir=tdpath / "bk",
+                               rerank_corrupt_flag=corrupt_f,
+                               degraded_flag=degraded_f)
+            check("(PW-37-a) wrote RERANK_CORRUPT marker", corrupt_f.exists())
+            check("(PW-37-a) wrote DEGRADED marker", degraded_f.exists())
+            degraded_f.unlink(missing_ok=True)  # isolate the RERANK_CORRUPT gate (not DEGRADED)
+            res_refuse = run_guard(tag="selftest", dossiers=fake_dossiers,
+                                   read_current=lambda: current,
+                                   build_order=lambda tag: pure_reorder,
+                                   rerank_corrupt_flag=corrupt_f,
+                                   degraded_flag=degraded_f)
+        finally:
+            os.environ.pop("RERANK_AUTO", None)
+        check("(PW-37-a) post-write revert failure -> revert_ok=False",
+              res_rf.get("revert_ok") is False)
+        check("(PW-37-a) post-write revert failure -> ok=False", res_rf["ok"] is False)
+        check("(PW-37-a) next cycle refuses re-rank (rerank_corrupt=True)",
+              res_refuse.get("rerank_corrupt") is True)
+        check("(PW-37-a) next cycle stopped_reason mentions RERANK_CORRUPT",
+              "RERANK_CORRUPT" in (res_refuse.get("stopped_reason") or ""))
+
+    # ---- (PW-37-b) truncated full-grid backup -> hard STOP (fail-closed) ----
+    print("\n--- (PW-37-b) truncated backup vs thin count -> hard STOP ---")
+    c37 = {"full_reads": 0}
+
+    def fake_runner_trunc(cmd, **kw):
+        leaf = str(cmd[-1])
+        if leaf.endswith("_rerank_rowcount.mjs"):
+            return _FakeProc(0, "600", "")
+        if leaf.endswith("_rerank_read_fullgrid.mjs"):
+            c37["full_reads"] += 1
+            # return only ONE row while thin backup claimed 5
+            rows = [{"rowIndex": 3, "values": [{"userEnteredValue": {"numberValue": 1}}]}]
+            return _FakeProc(0, json.dumps(rows), "")
+        return _FakeProc(0, "[]", "")
+
+    with tempfile.TemporaryDirectory() as td:
+        full_trunc = _backup_tabs_full(Path(td) / "trunc", runner=fake_runner_trunc,
+                                       thin_counts={"dashboard": 5, "conviction": 2, "deep": 2})
+    check("(PW-37-b) truncated full-grid vs thin_n -> empty dumps (hard STOP)",
+          full_trunc == {})
+
+    # ---- (PW-37-c) rowCount probe fail + thin near cap -> fail-closed (no fallback backup) ----
+    print("\n--- (PW-37-c) rowCount fail near cap -> fail-closed ---")
+    with tempfile.TemporaryDirectory() as td:
+        full_near = _backup_tabs_full(Path(td) / "nearcap", runner=fake_runner_c2_norc,
+                                      thin_counts={"dashboard": 590, "conviction": 10, "deep": 10})
+    check("(PW-37-c) rowCount unavailable + thin near cap -> hard STOP (empty dumps)",
+          full_near == {})
+
+    # ---- (PW-37-d) build_companion_publish.py does NOT write /tmp order copies ----
+    bcp = (SCRIPT_DIR / "build_companion_publish.py").read_text()
+    check("(PW-37-d) build_companion_publish has no /tmp/order31_comp.json write",
+          "/tmp/order31_comp.json" not in bcp)
+    check("(PW-37-d) build_companion_publish has no /tmp/order_headwindow_comp.json write",
+          "/tmp/order_headwindow_comp.json" not in bcp)
+    check("(PW-37-d) _live_publish exports CONV_ROWS_FILE + DEEP_ROWS_FILE",
+          'env["CONV_ROWS_FILE"]' in _lp_src and 'env["DEEP_ROWS_FILE"]' in _lp_src)
+
+    # companion writers use >=600 thin read
+    for fname, col in (("multi_insert_conv.js", "U600"), ("multi_insert_deep.js", "W600")):
+        src = (BRIDGE / fname).read_text()
+        check(f"(PW-37-d) {fname} thin read uses {col}", f":{col}" in src)
 
     # restore the pinned module DEGRADED_FLAG + PW-21 ledger-resolver defaults.
     globals()["DEGRADED_FLAG"] = _saved_degraded_default
