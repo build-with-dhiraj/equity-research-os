@@ -25,7 +25,6 @@ conviction: 3
 data_quality: OK
 live_price: 2047.30
 live_price_date: 2026-06-16
-sell: 1502
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
