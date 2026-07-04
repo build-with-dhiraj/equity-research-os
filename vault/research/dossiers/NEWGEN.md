@@ -36,6 +36,7 @@ expected_irr_pct: 12.6
 required_margin_of_safety_pct: 25
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
   - "[[seek-businesses-with-durable-moats]]"
 ---
 
@@ -52,8 +53,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Recurring subscription revenue and high switching costs anchor a durable platform moat [[seek-moats-and-owner-minded-management]]
-**Worst:** AI-native automation could erode the platform's moat and compress renewal pricing [[seek-businesses-with-durable-moats]]
+**Best:** Recurring subscription revenue and high switching costs create a durable moat [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** AI-native automation could erode the platform's competitive advantage [[seek-businesses-with-durable-moats]]
 **News:** 2026-07-02 — Outcome of Board Meeting
 
 

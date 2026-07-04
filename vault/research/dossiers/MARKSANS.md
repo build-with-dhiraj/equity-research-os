@@ -31,7 +31,6 @@ clears_bar: false
 created: 2026-06-16
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[focus-on-long-term-brand-value]]"
 ---
 
 # Marksans Pharma Ltd (MARKSANS)
@@ -46,8 +45,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Entrenched low-cost supplier with regulatory credentials to major US and UK retailers [[seek-moats-and-owner-minded-management]]
-**Worst:** No pricing power in a price-eroding, easily-switchable OTC generics market [[focus-on-long-term-brand-value]]
+**Best:** Entrenched US store-brand OTC franchise with regulatory credentials and steady high margins [[seek-moats-and-owner-minded-management]]
+**Worst:** Structurally weak pricing power in a price-eroding, competitive OTC/generic category [[seek-moats-and-owner-minded-management]]
 **News:** 2026-07-03 — Outcome of Board Meeting
 
 

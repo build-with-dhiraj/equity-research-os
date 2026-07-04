@@ -52,8 +52,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** ER&D and software segments have narrow moats with recurring revenue and owner-minded management [[seek-moats-and-owner-minded-management]]
-**Worst:** AI-native delivery threatens to erode ITBS margins and compress the overall moat [[moats-are-hard-to-maintain]]
+**Best:** ER&D and software segments have narrow but defensible moats with recurring revenue streams [[seek-moats-and-owner-minded-management]]
+**Worst:** AI-native delivery threatens to erode ITBS margins and the overall moat is narrowing [[moats-are-hard-to-maintain]]
 **News:** 2026-07-03 — Bagging/Receiving of orders/contracts
 
 

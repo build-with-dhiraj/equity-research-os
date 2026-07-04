@@ -31,6 +31,7 @@ clears_bar: false
 created: 2026-06-12
 cites_principles:
   - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
   - "[[actively-seek-disconfirming-evidence]]"
   - "[[moats-are-hard-to-maintain]]"
 ---
@@ -49,8 +50,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics [[seek-enduring-moats]]
-**Worst:** Stock trades far above intrinsic value with no pricing power and high customer concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
+**Best:** Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Stock trades 55% above base value with no pricing power and high customer concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
 **News:** 2026-07-03 — SEBI filing
 
 

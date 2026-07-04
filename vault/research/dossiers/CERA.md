@@ -31,7 +31,6 @@ clears_bar: false
 created: 2026-06-12
 cites_principles:
   - "[[focus-on-long-term-brand-value]]"
-  - "[[intangible-assets-can-be-as-real-as-tangible-assets]]"
   - "[[seek-moats-and-owner-minded-management]]"
 ---
 
@@ -48,8 +47,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Cera's strong brand and distribution depth support premium pricing over unorganised players [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
-**Worst:** Faucetware moat is thin since quality depends on third-party vendors, not Cera's control [[seek-moats-and-owner-minded-management]]
+**Best:** Brand and distribution depth let Cera command a premium over unorganised players [[focus-on-long-term-brand-value]]
+**Worst:** Faucetware moat is thin since quality depends on third-party vendors, not Cera [[seek-moats-and-owner-minded-management]]
 **News:** 2026-07-03 — Credit Rating
 
 

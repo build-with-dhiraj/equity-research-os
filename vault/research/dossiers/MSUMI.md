@@ -34,7 +34,7 @@ kill_criteria:
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[margin-of-safety]]"
+  - "[[prepare-for-disaster-with-cash-and-clarity]]"
 ---
 
 # Motherson Sumi Wiring India Ltd (MSUMI)
@@ -48,7 +48,7 @@ cites_principles:
 
 **Verdict:** SELL (AVOID, conviction 3/5)
 **Best:** Growing competitive advantage supports long-term earnings power [[competitive-advantages-increase-value-over-time]]
-**Worst:** Stock price far exceeds intrinsic value with no margin of safety [[margin-of-safety]]
+**Worst:** Stock trades far above intrinsic value, leaving no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
 **News:** 2026-07-02 — Credit Rating
 
 

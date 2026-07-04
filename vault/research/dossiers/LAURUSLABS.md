@@ -34,7 +34,7 @@ cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[advantages-of-scale-and-moats]]"
   - "[[actively-seek-disconfirming-evidence]]"
-  - "[[moats-are-hard-to-maintain]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Laurus Labs Ltd (LAURUSLABS)
@@ -49,8 +49,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Global scale and regulatory approvals anchor Laurus as the leading ARV API supplier [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
-**Worst:** Stock trades far above intrinsic value with high ARV and CDMO concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
+**Best:** Global scale and regulatory approvals anchor Laurus as the top ARV API supplier [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Stock trades far above intrinsic value with heavy ARV donor concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-constantly-under-threat]]
 **News:** 2026-07-03 — Credit Rating
 
 

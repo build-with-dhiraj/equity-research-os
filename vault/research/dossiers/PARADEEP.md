@@ -6,7 +6,7 @@ sector: "Phosphatic fertilizers (commodity-cyclical, backward-integrated)"
 brain_model: commodity-cyclical
 model: commodity-cyclical
 machinery: v2
-graded: 2026-07-04
+graded: 2026-06-19
 last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
@@ -30,7 +30,6 @@ margin_of_safety_pct: -9.6
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
-graded: 2026-06-19
 kill_criteria:
   - "Government subsidy/NBS policy change that compresses phosphatic spreads for 2+ years — fertilizer economics are policy-set; a structural subsidy cut is an earnings cliff, not a wobble."
   - "FY27 FCF stays deeply negative after MCL merger integration — FY26 FCF was −Rs 1,878cr and CFO −Rs 1,012cr; if working-capital build persists, the 'turnaround' is accounting profit without owner cash."
@@ -54,7 +53,7 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Backward integration and scale give a real low-cost edge in an essential industry [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Best:** Backward integration and scale give a real low-cost edge in essential fertilizers [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
 **Worst:** Earnings and cash flow depend on government subsidy policy beyond the company's control [[avoid-commoditized-businesses]]
 **News:** 2026-07-02 — Reply to Clarification- Financial results
 

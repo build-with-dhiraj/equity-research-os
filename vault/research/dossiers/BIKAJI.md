@@ -32,14 +32,8 @@ created: 2026-06-12
 - "Founder-death succession risk: "family fragmentation or strategic disagreement among Agarwal heirs erodes operational focus — watch for executive attrition or promoter entity complexity."
 - "Governance deterioration: "MD penalty for insider trading (minor, already occurred) escalates to SEBI enforcement action / promoter pledge / significant related-party abuse."
 cites_principles:
-  - "[[avoid-commoditized-businesses]]"
-  - "[[technology-can-destroy-commodity-businesses]]"
-  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
-  - "[[moats-matter-in-commodity-industries]]"
-  - "[[avoid-easy-lending-bubbles]]"
-  - "[[low-cost-producer-as-strong-moat]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
   - "[[underappreciated-moats-in-commodity-businesses]]"
+  - "[[avoid-commoditized-businesses]]"
 ---
 
 # Bikaji Foods International Ltd (BIKAJI)
@@ -54,7 +48,10 @@ cites_principles:
 
 ## One-line thesis
 
-IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV ₹93 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
+**Verdict:** AVOID (AVOID, conviction 3/5)
+**Best:** A trusted regional brand turns a simple snack into a daily habit with pricing power and loyalty [[underappreciated-moats-in-commodity-businesses]]
+**Worst:** Heroic valuation prices in a wide moat not yet proven in a tough, commoditized market [[avoid-commoditized-businesses]]
+**News:** 2026-07-02 — acquisition / M&A
 
 
 ## What the business actually does (in plain terms)

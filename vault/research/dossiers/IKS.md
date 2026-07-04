@@ -30,14 +30,8 @@ required_mos_pct: 25
 clears_bar: false
 created: 2026-06-11
 cites_principles:
-  - "[[intrinsic-value-estimation-is-imprecise]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[avoid-false-precision]]"
-  - "[[calculate-intrinsic-value-using-discounted-earnings]]"
-  - "[[focus-on-owners-earnings]]"
-  - "[[avoid-false-precision-in-analysis]]"
+  - "[[seek-enduring-moats]]"
+  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Inventurus Knowledge Solutions Ltd (IKS Health) (IKS)
@@ -50,7 +44,10 @@ cites_principles:
 
 ## One-line thesis
 
-IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV ₹588 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
+**Verdict:** SELL (AVOID, conviction 3/5)
+**Best:** Deep workflow integration creates high switching costs for clients [[seek-enduring-moats]]
+**Worst:** AI could erode the labour-based moat and compress margins [[moats-are-constantly-under-threat]]
+**News:** 2026-07-03 — acquisition / M&A
 
 
 ## What the business actually does (in plain terms)

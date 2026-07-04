@@ -39,7 +39,7 @@ cites_principles:
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
 **Best:** Owner-minded management with a real but narrow regional brand moat [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
-**Worst:** Thin, regional, and replicable moat with weak pricing power and overstretched valuation [[seek-businesses-with-sticky-products-and-wide-moats]] [[quality-vs-price-value-proposition]]
+**Worst:** Thin, regional, easily replicated moat and price far above fair value [[seek-businesses-with-sticky-products-and-wide-moats]] [[quality-vs-price-value-proposition]]
 **News:** 2026-07-02 — SEBI filing
 
 

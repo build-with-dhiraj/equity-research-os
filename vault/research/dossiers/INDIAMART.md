@@ -35,20 +35,18 @@ created: 2026-06-16
 - "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: "even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
 sell: 3040
 cites_principles:
-  - "[[stability-required-for-intrinsic-value-estimation]]"
-  - "[[demand-margin-of-safety-in-valuations]]"
-  - "[[intrinsic-value-over-accounting-figures]]"
-  - "[[use-long-term-averages-and-conservative-estimates]]"
-  - "[[intrinsic-value-over-formulas]]"
-  - "[[thoughtful-analysis-trumps-automated-calculators]]"
-  - "[[focus-on-intrinsic-business-value]]"
-  - "[[focus-on-intrinsic-value-over-accounting-metrics]]"
+  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # IndiaMART InterMESH (INDIAMART) — v2 dossier
 ## One-line thesis
 
-IV-event re-grade: FILING (MATERIAL) 2026-07-03: Disclosure under SEBI Takeover Regulations. new IV ₹1156 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
+**Verdict:** AVOID (AVOID, conviction 4/5)
+**Best:** Strong network-effect moat with high returns and owner-minded management [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
+**Worst:** Moat is vulnerable to disruption from new technology and competition [[moats-are-hard-to-maintain]]
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business is (circle gate: PASS)

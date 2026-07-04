@@ -5,7 +5,7 @@ company: "HealthCare Global Enterprises Ltd"
 sector: "Specialty healthcare — oncology hospital chain + diagnostics (capital-heavy roll-up)"
 brain_model: general
 machinery: v2
-graded: 2026-07-04
+graded: 2026-06-16
 last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
@@ -29,7 +29,6 @@ margin_of_safety_pct: -51.3
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-16
-graded: 2026-06-16
 - "Oncology demand thesis is real but the cash never reaches the owner: "revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
 kill_criteria:
   - "ROCE stays stuck below ~12% cost of capital while the company keeps raising equity (another rights issue / QIP) to fund growth — i.e. growth that destroys, not creates, per-share value. The FY26 ₹425cr rights issue is the warning shot."
@@ -38,6 +37,9 @@ kill_criteria:
   - "Single-asset / key-doctor concentration or a clinical-quality / regulatory event in a trust-sensitive specialty (oncology) impairs the brand the moat rests on."
 cites_principles:
   - "[[seek-enduring-moats]]"
+  - "[[advantages-of-scale-and-moats]]"
+  - "[[seek-disconfirming-evidence]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # HealthCare Global Enterprises Ltd (HCG)
@@ -53,8 +55,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Brand and clinical reputation in oncology create patient stickiness and referral-network advantages [[seek-enduring-moats]]
-**Worst:** NEEDS_REVIEW
+**Best:** Brand and clinical reputation in oncology create a narrow but real moat [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Growth funded by equity raises destroys per-share value if returns stay low [[seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
 **News:** 2026-07-03 — SEBI filing
 
 

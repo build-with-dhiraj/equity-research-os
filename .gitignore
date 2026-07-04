@@ -59,6 +59,9 @@ extracted/portfolio/_mcp_holdings_raw_*.json
 extracted/portfolio/why_synthesis/
 # Source chat export (large binary dump, not committed)
 WhatsApp Chat - The Wealth Compass - Unified.zip
+# Runtime-generated transcribe helper (written by 16_ytdlp_whisper_transcribe.py at run time; not source)
+data/scripts/_whisper_once.py
+
 # One-off scratch helpers (hardcoded local paths / sheet IDs; not reusable tools)
 data/scripts/_split_etf_reit_vs_stocks.py
 extracted/dengine/_pnlclean_build_requests.py

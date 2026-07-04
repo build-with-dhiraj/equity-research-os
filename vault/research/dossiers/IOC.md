@@ -32,7 +32,6 @@ created: 2026-06-12
 cites_principles:
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[seek-predictable-businesses]]"
 ---
 
 # Indian Oil Corporation Ltd (IOC)
@@ -47,7 +46,7 @@ cites_principles:
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
 **Best:** Essential to India's fuel supply with a vast refining and distribution network [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Government price freezes can instantly wipe out profits and are impossible to predict [[beware-of-unsustainable-government-dependency]] [[seek-predictable-businesses]]
+**Worst:** Government price freezes can instantly wipe out a full year's profit [[beware-of-unsustainable-government-dependency]]
 **News:** 2026-07-02 — SEBI filing
 
 

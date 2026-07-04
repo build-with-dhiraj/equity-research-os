@@ -49,7 +49,7 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Peptide and commercial-stage CDMO work create high-margin, sticky customer relationships [[seek-moats-and-owner-minded-management]]
+**Best:** Peptide and commercial-stage CDMO work create sticky, high-margin customer relationships [[seek-moats-and-owner-minded-management]]
 **Worst:** Price is far above intrinsic value, so even best-case returns lag the index [[moats-are-hard-to-maintain]]
 **News:** 2026-07-02 — SEBI filing
 

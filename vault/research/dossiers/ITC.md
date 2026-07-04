@@ -35,7 +35,6 @@ intrinsic_value_base: 290
 cites_principles:
   - "[[seek-businesses-with-durable-competitive-advantages]]"
   - "[[beware-of-unsustainable-government-dependency]]"
-  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # ITC Ltd (ITC)
@@ -43,8 +42,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Cigarettes enjoy near-total pricing power and a dominant 75% market share in India [[seek-businesses-with-durable-competitive-advantages]]
-**Worst:** Earnings rely on one product vulnerable to sudden tax hikes and regulatory shocks [[beware-of-unsustainable-government-dependency]] [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**Best:** Cigarettes enjoy near-total pricing power and dominant market share with high margins [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Government tax hikes and regulation can sharply disrupt the core profit engine [[beware-of-unsustainable-government-dependency]]
 **News:** 2026-07-03 — SEBI filing
 
 

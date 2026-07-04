@@ -47,8 +47,8 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** High-margin, sticky contracts from unique fermentation and synthetic biology capabilities [[seek-enduring-moats]]
-**Worst:** Stock trades far above intrinsic value with no margin of safety [[margin-of-safety]]
+**Best:** High-margin, sticky relationships from end-to-end drug development and unique fermentation expertise [[seek-enduring-moats]]
+**Worst:** Shares trade far above intrinsic value, leaving no margin of safety for new buyers [[margin-of-safety]]
 **News:** 2026-07-03 — Credit Rating
 
 
