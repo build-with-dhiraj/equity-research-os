@@ -1,0 +1,13 @@
+---
+description: Vault note schema — required before editing vault markdown
+globs: vault/**/*.md
+alwaysApply: false
+---
+
+Before editing any file under `vault/`, read `vault/CLAUDE.md`.
+
+- Respect `note_type` ontology and Section 4 frontmatter schemas.
+- Wikilinks: kebab-case slugs (`[[circle-of-competence]]`).
+- Dossiers: `cites_principles` must link ≥1 atomic note; obey head-window contract.
+- No fabricated quotes. No new theme MOCs without human approval.
+- Tags are signals only — structure lives in `themes:` wikilinks.
