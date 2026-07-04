@@ -5,6 +5,7 @@ company: "Power Finance Corporation Ltd"
 sector: "Power-sector NBFC / infrastructure financier (PSU, Govt of India majority-owned)"
 model: bank
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: watchlist
 filter_1_circle: partial
@@ -21,6 +22,7 @@ current_price: 413.55
 margin_of_safety_pct: 14.4
 required_mos_pct: 25
 created: 2026-06-13
+graded: 2026-06-13
 - "DISCOM-default cycle returns: "a state-utility / power-sector counterparty default wave (as in 2018-20) re-spikes GNPA and forces large credit-cost provisions — leverage at ~7.6x magnifies even a small loss-rate shock into the equity."
 - "PSU-owner abuse: "Government of India (majority owner) directs lending toward uneconomic political projects, mandates a dilutive capital raise at <1x book, or strips capital via special dividends / OFS that breaks the compounding base — the owner's incentives are not the minority shareholder's (`align-incentives-with-downside-risk` fails for a PSU)."
 - "Re-rating reverses, not extends: "the 2023-24 re-rate from ~0.6x to ~1.0x book unwinds back toward PSU-discount 0.7-0.8x book on governance or asset-quality fears, turning the thin margin of safety into a loss."

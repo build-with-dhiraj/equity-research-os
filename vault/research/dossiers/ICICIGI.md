@@ -20,6 +20,7 @@ required_mos_pct: 40
 buy_below: 565
 sell: "Price reaches 5x+ justified P/B on sub-15% ROE or combined ratio structurally worsens above 105% with no path to recovery"
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[cost-of-float-over-size]]"
@@ -43,6 +44,7 @@ kill_criteria:
   - "Digital aggregators (Policybazaar, Coverfox) capture enough renewal flow to compress the combined ratio further or compress the investment float per rupee of premium — the commoditisation risk becoming financially visible."
   - "IRDAI imposes price controls or rate freezes in motor TP or health that structurally impair the ability to improve the combined ratio."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # ICICI Lombard General Insurance Company Ltd (ICICIGI)

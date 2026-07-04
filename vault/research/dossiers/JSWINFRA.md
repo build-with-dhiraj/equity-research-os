@@ -20,6 +20,7 @@ required_mos_pct: 40
 buy_below: 99
 sell: 200
 verdict: AVOID
+verdict_v2: AVOID
 forensic_verdict: CAUTION
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
@@ -55,6 +56,7 @@ kill_criteria:
   - "A major concession renewal dispute or PPP renegotiation — the structural risk embedded in 30-year concessions coming up for extension."
   - "Promoter selling accelerates beyond the SEBI-MPS 2% tranche — signalling promoter-level liquidity or governance concerns."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # JSW Infrastructure Ltd (JSWINFRA)

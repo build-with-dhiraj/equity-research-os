@@ -4,6 +4,7 @@ ticker: ANGELONE
 company: "Angel One Ltd"
 sector: "Retail Broking / Fintech Platform / NBFC"
 verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
 forensic_verdict: CAUTION
 status: researched
@@ -20,6 +21,7 @@ current_price: 354
 margin_of_safety_pct: -60
 required_mos_pct: 40
 created: 2026-06-18
+graded: 2026-06-18
 intrinsic_value_base: 142
 sell: 175
 source_of_idea: "WhatsApp swing-trade tip channel (NOT a credentialed Substack analyst)"

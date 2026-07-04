@@ -41,6 +41,7 @@ kill_criteria:
   - "FCF stays negative for a third/fourth consecutive year while debt keeps climbing past ₹754 cr — the capex build never converts to free cash, signalling capacity-for-capacity's-sake."
   - "Multiple stays at 30x+ on single-digit ROE — the price never offers a margin of safety, so opportunity cost permanently fails versus the next-best idea (e.g. IGI)."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Aarti Pharmalabs Ltd (AARTIPHARM)

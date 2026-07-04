@@ -4,6 +4,7 @@ ticker: HDFCLIFE
 company: "HDFC Life Insurance Company Ltd"
 sector: "Private life insurance (protection + savings; float economics)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: studied
 filter_1_circle: partial
@@ -18,6 +19,7 @@ intrinsic_value_high: 654.0
 current_price: 574.4
 margin_of_safety_pct: -2.2
 created: 2026-06-16
+graded: 2026-06-16
 - "Persistency / lapse deterioration or aggressive reserving assumptions surface — EV is an actuarial estimate built on management's own persistency, mortality and discount assumptions (Munger: "precise knowledge of a financial's condition is impossible)."
 - "VNB margin keeps eroding below ~24% (regulatory: "surrender-value rules, GST, distribution-commission caps) so the engine that converts premium float into shareholder value de-rates structurally, not cyclically."
 kill_criteria:

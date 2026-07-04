@@ -17,6 +17,7 @@ intrinsic_value_high: 8500
 current_price: 10650
 margin_of_safety_pct: -54.7
 verdict: AVOID
+verdict_v2: AVOID
 model: capital-goods
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
@@ -39,6 +40,7 @@ kill_criteria:
   - "Debt/EBITDA ~3.7x in a cyclical, working-capital-heavy business: an aerospace order slippage or auto downcycle turns leverage from manageable to dangerous."
   - "Aerospace ramp (A220 doors, Dassault fuselage, Boeing, AMCA) failing to lift consolidated ROCE above cost of capital — i.e. growth that does not convert to returns."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Dynamatic Technologies Ltd (DYNAMATECH)

@@ -4,6 +4,7 @@ ticker: INOXINDIA
 company: "INOX India Limited"
 sector: "Cryogenic equipment & industrial-gas storage/transport (capital goods); extending into LNG / clean-energy / aerospace cryo"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: watch
 filter_1_circle: pass
@@ -22,6 +23,7 @@ current_price: 1808.0
 margin_of_safety_pct: -62.8
 required_mos_pct: 40.0
 created: 2026-06-16
+graded: 2026-06-16
 - "Margin structure breaks the wrong way: "PAT/EBITDA growth keeps lagging revenue (input-cost or mix pressure), so the high-ROCE signature that justifies the quality rating erodes below ~15% ROCE."
 beats_index_hurdle: false
 expected_irr_pct: 1.6

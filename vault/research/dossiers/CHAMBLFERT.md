@@ -35,6 +35,7 @@ kill_criteria:
   - "Author's own follow-up (antifragilethinking, 13-Apr-2026) flags the Chambal/Coal thesis as 'disturbed' within ~1 month of pitching it — the pitch is not clean even from its originator."
   - "Subsidy/regulatory regime change (Nutrient-Based Subsidy or urea-policy shift, disbursement-timing change) that compresses the subsidy floor the entire Talebian-robustness thesis rests on."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Chambal Fertilisers & Chemicals Ltd (CHAMBLFERT)

@@ -4,6 +4,7 @@ ticker: ASTERDM
 company: "Aster DM Healthcare Ltd"
 sector: "Hospitals (multi-specialty hospital chain, India — post-GCC-divestiture)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: study
 filter_1_circle: pass

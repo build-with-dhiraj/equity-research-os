@@ -4,6 +4,7 @@ ticker: CGRAPHICS
 company: "Creative Graphics Solutions India Ltd"
 sector: "Specialty packaging — flexographic printing plates + high-barrier pharma packaging (Alu-Alu / PVDC)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: researched
 filter_1_circle: pass
@@ -16,6 +17,7 @@ intrinsic_value_estimate: 127.0
 current_price: 147.4
 margin_of_safety_pct: -16.2
 created: 2026-06-16
+graded: 2026-06-16
 - "Debt-funded roll-up breaks: "net debt has climbed from ~Rs 24cr (FY23) to ~Rs 95cr gross (FY26) while OCF turned negative — a financing-led growth model that snaps if credit tightens or a single customer/segment disappoints."
 - "Pharma-packaging (now ~60% of revenue) commoditizes: "Alu-Alu cold-form foil and PVDC films are capital-equipment-driven barriers, not brand/IP moats — if peers add capacity, margins compress toward commodity-converter economics (the vault's central warning for this business)."
 - "SME-listing governance / promoter realisation: "recently IPO'd (Apr-2024) NSE-SME first-generation-promoter company; a promoter exit, related-party leakage (Wahren India subsidiary), or aggressive accounting would impair a thinly-traded micro-cap fast."

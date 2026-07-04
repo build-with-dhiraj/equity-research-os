@@ -20,6 +20,7 @@ required_mos_pct: 25.0
 buy_below: 369
 sell: 651
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -42,6 +43,7 @@ kill_criteria:
   - "Diageo plc (parent) initiates a buyout at a thin premium or a related-party transaction that disadvantages minority shareholders — corporate governance risk from a majority-promoter-controlled company."
   - "Craft/premium spirits disruption accelerates: domestic craft brands capture >10% of Prestige & Above NSV within 5 years, indicating the brand moat is losing pricing power in the highest-margin tier."
 created: 2026-06-18
+graded: 2026-06-18
 source: "WhatsApp swing-trade tip channel — NO Substack analyst; fresh research"
 ---
 

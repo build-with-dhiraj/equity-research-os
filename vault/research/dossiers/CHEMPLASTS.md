@@ -8,6 +8,7 @@ model: general
 captured: 2026-06-15
 graded: 2026-06-16
 verdict: AVOID
+verdict_v2: AVOID
 conviction: 1
 tags:
   - dossier

@@ -34,6 +34,7 @@ kill_criteria:
   - "ROCE sustained above cost of capital (~12%+) across a full cycle, not just one good year — the 13-year record is sub-CoC even at the top."
   - "A management that stops the jam-tomorrow narrative and never skips an earnings call in a bad cycle (the Laurus/Neuland/Atul standard the writer demands)."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Hikal Ltd (HIKAL)

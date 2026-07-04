@@ -43,6 +43,7 @@ kill_criteria:
   - "Capex keeps swamping operating cash flow (capex Rs 1,140-1,200cr/yr vs OCF ~Rs 540-870cr) into FY27/FY28, turning a 'growth investment' into chronic cash burn financed by the balance sheet."
   - "A clean, full-text, owner-earnings-grounded thesis from a credentialed analyst never materialises — the only signal here remains an empty image-note and an ungated-then-gated comment thread, i.e. no real conviction source exists."
 created: 2026-06-15
+graded: 2026-06-15
 ---
 
 # Deepak Nitrite Ltd (DEEPAKNTR)

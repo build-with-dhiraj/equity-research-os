@@ -15,6 +15,7 @@ intrinsic_value_estimate: 1915
 current_price: 2156.6
 margin_of_safety_pct: -11.2
 verdict: AVOID
+verdict_v2: AVOID
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
   - "[[circle-of-competence-and-simplicity]]"
@@ -44,6 +45,7 @@ kill_criteria:
   - "EBITDA margin normalizes below the guided 21-22% (FY26's 26.9% was settlement/low-R&D flattered) — the operating economics of the branded-generic + US-generic mix are structurally mid-teens-to-low-20s, not the FY26 optics."
   - "US generic pricing pressure / FDA observation at a key plant (Glenmark has a long history of USFDA warning letters and Monroe NC issues) re-impairs the US segment, as it did in the FY24 loss year."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Glenmark Pharmaceuticals Ltd (GLENMARK)

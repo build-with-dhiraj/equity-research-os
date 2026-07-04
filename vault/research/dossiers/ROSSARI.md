@@ -46,6 +46,7 @@ kill_criteria:
   - "EBITDA margin keeps compressing below ~11% (already 12.7%→11.9%). Falling margins are the direct disproof of the writer's pricing-power thesis."
   - "Promoter stake-sale rumour converts into actual sustained promoter selling / loss of owner alignment — the overhang that is already pressuring the stock becomes a structural distribution."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Rossari Biotech Ltd (ROSSARI)

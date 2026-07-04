@@ -44,6 +44,7 @@ kill_criteria:
   - "Any SEBI action against Bajaj group entities that impairs the investee values (Bajaj Auto / Finance / Finserv)."
   - "A governance event where MSL's CIC mandate is used to fund non-listed Bajaj entities at the expense of minority shareholders."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Maharashtra Scooters Ltd (MAHSCOOTER)

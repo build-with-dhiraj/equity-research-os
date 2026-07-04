@@ -4,6 +4,7 @@ ticker: METROPOLIS
 company: "Metropolis Healthcare Ltd"
 sector: "Diagnostics / pathology-laboratory chain (specialty + routine testing)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: researched
 filter_1_circle: pass
@@ -16,6 +17,7 @@ intrinsic_value_estimate: 312.0
 current_price: 549.0
 margin_of_safety_pct: -76.0
 created: 2026-06-16
+graded: 2026-06-16
 - "Multiple-compression risk crystallising: "the thesis only works at today's ~60x P/E if growth re-accelerates to 18%+; if growth stays ~10-13% the stock de-rates regardless of business performance."
 kill_criteria:
   - "Sustained gross-margin / realisation-per-test erosion from online aggregator price wars (Tata 1mg, PharmEasy, Orange Health, regional discount labs) — the narrow brand moat being out-competed on price, showing up in revenue/test, not just headline revenue."

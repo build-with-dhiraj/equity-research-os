@@ -48,6 +48,7 @@ kill_criteria:
   - "Sustained CC revenue decline: two consecutive fiscal years of negative CC growth would indicate market-share loss to Accenture or AI substitution beyond cyclical softness — this, not any single quarter, is the kill signal."
   - "Management integrity departure: K Krithivasan or successor executes dilutive M&A (large non-IT acquisition) or capital is deployed below cost of capital — TCS's capital discipline is load-bearing for the conviction; its breach caps conviction at 1."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Tata Consultancy Services Ltd (TCS)

@@ -38,6 +38,7 @@ kill_criteria:
   - "Customer concentration shock — loss or de-prioritisation by one of the small set of MNC agro/specialty customers the contract book depends on."
   - "A rights issue / equity raise to plug the negative-FCF + leverage gap, diluting holders at a depressed-earnings, near-52w-high valuation."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Anupam Rasayan India Limited (ANURAS)

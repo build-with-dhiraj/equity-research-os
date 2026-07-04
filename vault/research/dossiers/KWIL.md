@@ -20,6 +20,7 @@ required_mos_pct: 55
 buy_below: 6.75
 sell: na
 verdict: TOO_HARD
+verdict_v2: TOO_HARD
 forensic_verdict: CAUTION
 cites_principles:
   - "[[seek-predictable-businesses]]"
@@ -39,6 +40,7 @@ kill_criteria:
   - "Magnum Ice Cream Company (global promoter) divests stake or restructures India operations, removing the one source of global R&D and brand support."
   - "GST or food-safety regulatory change that structurally impairs impulse-purchase economics (the dominant revenue driver)."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Kwality Wall's (India) Ltd (KWIL)

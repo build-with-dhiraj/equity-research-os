@@ -4,6 +4,7 @@ ticker: HAVELLS
 company: "Havells India Ltd"
 sector: "Consumer electricals / electrical goods (cables & wires, switchgear, lighting, fans, appliances, Lloyd ACs)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: studied
 filter_1_circle: pass
@@ -16,6 +17,7 @@ intrinsic_value_estimate: 600.0
 current_price: 1177.4
 margin_of_safety_pct: -69.4
 created: 2026-06-16
+graded: 2026-06-16
 kill_criteria:
   - "Permanent margin compression / share loss to lower-cost or faster channel rivals (Polycab, Crompton, Orient, new D2C brands) — the moat is brand + distribution, not a hard barrier."
   - "Lloyd never reaches durable profitability — a structurally loss-making, working-capital-hungry, seasonal AC business that keeps consuming the group's free cash flow and dragging blended ROCE."
