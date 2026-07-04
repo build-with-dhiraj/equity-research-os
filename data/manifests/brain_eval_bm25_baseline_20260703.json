@@ -1,0 +1,138 @@
+{
+  "date": "2026-07-03",
+  "run_at": "2026-07-04T01:5x+05:30 (asia/kolkata; same-day apples-to-apples, both backends run back-to-back)",
+  "ticket": "PW-35",
+  "purpose": "First-ever BM25 baseline for the vault. obsidian-brain-eval's methodology gate ('if your hybrid stack does not beat BM25, it is wrong') had NEVER run against this vault because rank_bm25 could not be installed. This run installs it and records the baseline; it is the input to PW-36 rerank work.",
+  "tool": {
+    "cli": "obsidian-brain-eval score",
+    "version": "0.1.0",
+    "install": "pipx (isolated venv, Python 3.11.15), bin at ~/.local/bin/obsidian-brain-eval",
+    "command_template": "obsidian-brain-eval score --vault vault --gold <gold.jsonl> --backend <naive|lancedb> [--db vault/.lancedb --table items] --json-out <out.json>",
+    "k": 10,
+    "target": 0.85
+  },
+  "backends": {
+    "naive": {
+      "description": "BM25Okapi over (title+body) of every markdown file. rank_bm25 0.2.2. Zero infra, lexical only.",
+      "gold40": {
+        "recall_at_10": 0.675,
+        "hits": 27,
+        "n_questions": 40,
+        "pass_at_0_85": false
+      },
+      "scoped25": {
+        "recall_at_10": 0.08,
+        "hits": 2,
+        "n_questions": 25,
+        "pass_at_0_85": false
+      }
+    },
+    "lancedb": {
+      "description": "Hybrid FTS + vector (BAAI/bge-small-en-v1.5) against vault/.lancedb table 'items'. lancedb 0.34.0 / fastembed 0.8.0. Queries a pre-built index; no rebuild.",
+      "gold40": {
+        "recall_at_10": 0.95,
+        "hits": 38,
+        "n_questions": 40,
+        "pass_at_0_85": true
+      },
+      "scoped25": {
+        "recall_at_10": 0.64,
+        "hits": 16,
+        "n_questions": 25,
+        "pass_at_0_85": false
+      }
+    }
+  },
+  "verdict": {
+    "hybrid_beats_bm25_on_both_sets": true,
+    "methodology_gate": "PASS — hybrid > BM25 on BOTH gold-sets, so the hybrid stack is not misconfigured relative to the lexical floor. First time this gate has been verified for this vault.",
+    "gold40": {
+      "naive_recall": 0.675,
+      "hybrid_recall": 0.95,
+      "hybrid_margin": 0.275,
+      "note": "Hybrid 0.95 matches the known 2026-07-03 figure — validates a clean same-day run."
+    },
+    "scoped25": {
+      "naive_recall": 0.08,
+      "hybrid_recall": 0.64,
+      "hybrid_margin": 0.56,
+      "note": "BM25 collapses to 0.08 on the scoped set: the scoped questions are deliberately paraphrased away from note vocabulary, which is exactly where lexical retrieval fails and embeddings win. Hybrid 0.64 matches the known figure. This is the widest hybrid advantage and confirms the scoped set is the semantic-hard slice PW-36 should target."
+    }
+  },
+  "misses_overlap": {
+    "note": "Keyed on source_note. 'hybrid_hits_bm25_misses' = hybrid's semantic edge (paraphrase-heavy concept queries -> atomic mentor notes). 'bm25_hits_hybrid_misses' = the rare literal-phrase cases where lexical exact-match beats the embedding (candidate lexical-signal to re-inject in PW-36 rerank). 'both_miss' = the true hard cases neither backend gets — the highest-value PW-36 rerank targets.",
+    "gold40": {
+      "bm25_hits_hybrid_misses": [
+        "vault/mentors/warren-buffett/atomic/stocks-are-businesses.md"
+      ],
+      "hybrid_hits_bm25_misses": [
+        "vault/_moc/themes/compounding.md",
+        "vault/_moc/themes/intrinsic-value.md",
+        "vault/mentors/charlie-munger/atomic/evaluate-process-not-outcome.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/charlie-munger/atomic/intrinsic-value-determines-long-term-returns.md",
+        "vault/mentors/charlie-munger/atomic/take-advantage-of-volatility-with-patience.md",
+        "vault/mentors/warren-buffett/atomic/avoid-emotional-investment-decisions.md",
+        "vault/mentors/warren-buffett/atomic/buybacks-only-below-intrinsic-value.md",
+        "vault/mentors/warren-buffett/atomic/focus-on-long-term-business-value.md",
+        "vault/mentors/warren-buffett/atomic/love-the-business-not-just-the-money.md",
+        "vault/mentors/warren-buffett/atomic/quality-of-management-matters.md",
+        "vault/mentors/warren-buffett/atomic/quality-over-price.md"
+      ],
+      "both_miss": [
+        "vault/mentors/warren-buffett/atomic/customer-love-as-moat.md"
+      ]
+    },
+    "scoped25": {
+      "bm25_hits_hybrid_misses": [],
+      "hybrid_hits_bm25_misses": [
+        "vault/mentors/charlie-munger/atomic/accept-uncertainty-and-avoid-overconfidence.md",
+        "vault/mentors/charlie-munger/atomic/avoid-fads-and-bad-loans-in-banking.md",
+        "vault/mentors/charlie-munger/atomic/avoid-false-precision-in-analysis.md",
+        "vault/mentors/charlie-munger/atomic/be-willing-to-miss-opportunities-outside-your-understanding.md",
+        "vault/mentors/charlie-munger/atomic/circle-of-competence-and-moat-filter.md",
+        "vault/mentors/charlie-munger/atomic/culture-controls-risk.md",
+        "vault/mentors/charlie-munger/raw/8-most-important-lessons-from-the-2023-berkshire-hathaway-annual-meeting.md",
+        "vault/mentors/charlie-munger/raw/charles-munger-interview-the-power-of-partnership-with-warren-buffett.md",
+        "vault/mentors/charlie-munger/raw/charlie-munger-s-advice-on-investing-and-life-choices-that-make-a-person-wealthy.md",
+        "vault/mentors/charlie-munger/raw/watch-legendary-investor-charlie-munger-s-final-interview-with-cnbc.md",
+        "vault/mentors/warren-buffett/atomic/capital-allocation-from-insurance-float.md",
+        "vault/mentors/warren-buffett/atomic/seek-businesses-with-sticky-products-and-customer-loyalty.md"
+      ],
+      "both_miss": [
+        "vault/mentors/charlie-munger/atomic/beware-institutional-monopolies.md",
+        "vault/mentors/charlie-munger/atomic/evaluate-multiple-business-factors.md",
+        "vault/mentors/charlie-munger/atomic/focus-on-operating-earnings-not-short-term-market-fluctuations.md",
+        "vault/mentors/charlie-munger/atomic/underappreciated-moats-in-commodity-businesses.md",
+        "vault/mentors/charlie-munger/raw/timesaver-edit-2004-berkshire-hathaway-annual-meeting-full-q-a-with-warren-buffe.md",
+        "vault/mentors/warren-buffett/atomic/conservative-reserving-in-insurance.md",
+        "vault/mentors/warren-buffett/raw/berkshire-cnbc-meeting-2018.md"
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.11.15",
+    "pip_restored_in_project_venv": "26.1.2 (via ensurepip; setuptools left at 82.0.1, numpy at 2.4.6 — no existing package upgraded)",
+    "project_venv_additions": [
+      "pip==26.1.2",
+      "rank-bm25==0.2.2"
+    ],
+    "project_venv_note": "/Users/Dhiraj/dev/invest/.venv — ONLY pip + rank_bm25 added. This venv drives the armed production loop; nothing else touched.",
+    "pipx_env_brain_eval": {
+      "obsidian-brain-eval": "0.1.0",
+      "rank-bm25": "0.2.2",
+      "lancedb": "0.34.0",
+      "fastembed": "0.8.0",
+      "pyyaml": "6.0.3",
+      "numpy": "2.4.6",
+      "pyarrow": "24.0.0"
+    }
+  },
+  "vault_safety": {
+    "backends_read_only": true,
+    "lancedb_index_rebuilt": false,
+    "lancedb_files_modified_during_eval": 0,
+    "note": "Eval is read-only (verified in backend source + zero lancedb file writes during the run). A CONCURRENT, UNRELATED session ran 'git checkout FETCH_HEAD' mid-session, moving HEAD to 365e8608 and rewriting the positions/ files at 01:53:23 — that git-state change is NOT from this eval. Clean git before/after could therefore not be asserted; safety is instead proven by the read-only code path + unchanged lancedb index mtimes (Jun 26 12:26).",
+    "head_at_write": "365e86085be796ce5b9b6256cbd220e373e682ee"
+  }
+}
