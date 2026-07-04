@@ -246,6 +246,40 @@ def perspective_for_model(brain_model: str | None,
     return slug
 
 
+# Deterministic fall-back chain for the model-matched (3rd) panel seat when the
+# primary perspective folder is too THIN to screen (PW-30 MIN_DIRECTOR_NOTES gate,
+# enforced in coln_director_panel.panel_members). Order: the model's primary
+# perspective first, then the generalist chain, then EVERY other perspective folder
+# alphabetically (a fully deterministic, registry-independent tail).
+_PERSPECTIVE_FALLBACK_TAIL: tuple[str, ...] = ("guy-spier", "saurabh-mukherjea")
+
+
+def perspective_candidates_for_model(
+    brain_model: str | None,
+    available: set[str] | None = None,
+) -> list[str]:
+    """Ordered, de-duplicated perspective-slug candidates for the 3rd panel seat.
+
+    Returns the model's primary perspective slug FIRST, then a DETERMINISTIC
+    fall-back chain (generalist voices, then all remaining MODEL_TO_PERSPECTIVE
+    values alphabetically). The caller (coln_director_panel) walks this list and
+    picks the first candidate that (a) exists in the registry AND (b) has
+    >= MIN_DIRECTOR_NOTES markdown files under its path_prefix. If `available` is
+    given, candidates absent from it are dropped up front. Mentor seats (Munger /
+    Buffett) are NOT part of this list — they are fixed and never gated."""
+    primary = perspective_for_model(brain_model, available=available)
+    ordered: list[str] = [primary]
+    for cand in _PERSPECTIVE_FALLBACK_TAIL:
+        if cand not in ordered:
+            ordered.append(cand)
+    for cand in sorted(set(MODEL_TO_PERSPECTIVE.values())):
+        if cand not in ordered:
+            ordered.append(cand)
+    if available is not None:
+        ordered = [c for c in ordered if c in available]
+    return ordered
+
+
 # ---------------------------------------------------------------------------
 # Self-test (offline; pure logic, no board file / network)
 # ---------------------------------------------------------------------------
@@ -340,6 +374,22 @@ def _test() -> int:
     # availability fallback
     check("unavailable slug -> registry fallback",
           perspective_for_model("platform", available={"warren-buffett"}) == "warren-buffett")
+
+    # --- perspective_candidates_for_model: ordered, deterministic, primary-first ---
+    cands = perspective_candidates_for_model("platform")
+    check("candidates: primary (soic) is first for platform", cands[0] == "soic")
+    check("candidates: de-duplicated (no repeats)", len(cands) == len(set(cands)))
+    check("candidates: include the generalist fall-backs",
+          "guy-spier" in cands and "saurabh-mukherjea" in cands)
+    check("candidates: deterministic across calls",
+          perspective_candidates_for_model("platform") == cands)
+    check("candidates: bank primary (sajal-kapoor) is first for bank",
+          perspective_candidates_for_model("bank")[0] == "sajal-kapoor")
+    # availability filter drops absent slugs but keeps order
+    av = {"soic", "guy-spier"}
+    filt = perspective_candidates_for_model("platform", available=av)
+    check("candidates: availability filter keeps only present slugs, order intact",
+          filt == ["soic", "guy-spier"])
 
     # --- load_board on a missing file -> empty (never throws) ---
     check("load_board(missing) -> {}", load_board("/nonexistent/board.json") == {})
