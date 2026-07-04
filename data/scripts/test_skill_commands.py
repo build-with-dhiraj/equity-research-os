@@ -58,8 +58,19 @@ import shlex
 import sys
 from pathlib import Path
 
-# --- locations --------------------------------------------------------------
-SCRIPT_DIR = Path(__file__).resolve().parent            # …/invest/data/scripts
+# Canonical invocations representative of live skills — always dry-parsed even
+# when ~/.claude/skills is absent (CI script-side guard; see PW-39).
+CANONICAL_INVOCATIONS: list[tuple[str, str]] = [
+    ("stock-onboarding", "--company TestCo --model general --step circle --corpus binding"),
+    ("bank-valuation", "--company TestBank --model bank --step intrinsic-value --corpus binding-desk"),
+    ("moat-analysis", "--company TestCo --model consumer-brand --step conviction --json"),
+    ("capital-allocation-judge", "--company TestCo --model general --step capital-allocation"),
+    ("portfolio-sizing", "--company TestCo --model general --step sizing"),
+    ("decision-journal", "--company TestCo --model general --step verdict --corpus blended"),
+    ("forensic-accounting", "--company TestCo --model general --step inversion --corpus binding"),
+]
+
+
 CONSULT_PATH = SCRIPT_DIR / "32_consult_brain.py"
 # The skills live OUTSIDE this repo (~/.claude/skills). They are NOT tracked
 # here, which is the whole reason this test is script-side (see the CI note in
@@ -333,6 +344,23 @@ def _make_nonexiting(parser: argparse.ArgumentParser) -> argparse.ArgumentParser
 # Driver
 # ---------------------------------------------------------------------------
 
+def validate_parser_surface(cb) -> list[tuple[str, str, str]]:
+    """Dry-parse canonical in-repo invocations (runs on CI without ~/.claude/skills)."""
+    failures: list[tuple[str, str, str]] = []
+    for skill, tail in CANONICAL_INVOCATIONS:
+        tokens = _safe_split(tail)
+        if tokens is None:
+            failures.append((skill, tail, "unshlexable canonical command"))
+            continue
+        argv, unknown = normalize_to_argv(tokens)
+        parser = _build_parser(cb)
+        err = _dry_parse(parser, argv)
+        if err is not None:
+            offending = ", ".join(unknown) if unknown else "(bad choice/value)"
+            failures.append((skill, tail, f"{err}   [offending: {offending}]"))
+    return failures
+
+
 def _dry_parse(parser: argparse.ArgumentParser, argv: list[str]) -> str | None:
     """Return None on clean parse, else the argparse error message."""
     parser = _make_nonexiting(parser)
@@ -349,12 +377,27 @@ def main() -> int:
     if not CONSULT_PATH.exists():
         print(f"FATAL: {CONSULT_PATH} not found", file=sys.stderr)
         return 2
-    if not SKILLS_DIR.is_dir():
-        print(f"FATAL: skills dir {SKILLS_DIR} not found — this test must run on "
-              f"a machine with ~/.claude/skills present", file=sys.stderr)
-        return 2
 
     cb = _load_consult_module()
+    surface_failures = validate_parser_surface(cb)
+    if surface_failures:
+        print("=" * 78)
+        print("FAIL — canonical parser-surface invocations do NOT parse:")
+        print()
+        for skill, tail, err in surface_failures:
+            print(f"  ✗ {skill}")
+            print(f"      cmd  : {CONSULT_MARKER} {tail}")
+            print(f"      error: {err}")
+            print()
+        return 1
+
+    skills_present = SKILLS_DIR.is_dir()
+    if not skills_present:
+        print("skills not present on runner — skipped "
+              "(script-side argparse validated by offline-self-tests)")
+        print(f"PASS — parser surface: {len(CANONICAL_INVOCATIONS)} canonical "
+              f"invocations parse against 32_consult_brain.py.")
+        return 0
 
     skill_files = sorted(SKILLS_DIR.glob("*/SKILL.md"))
     total_invocations = 0

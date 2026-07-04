@@ -73,6 +73,7 @@ jobs:
           $PY "$ROOT/data/scripts/discover_candidates.py" --test
           $PY "$ROOT/data/scripts/decision_ledger.py" --test
           $PY "$ROOT/data/scripts/coln_verdict_word.py" --test
+          $PY "$ROOT/data/scripts/test_skill_commands.py"
 
           echo "=== Bash: 73 write-gate regression ==="
           bash "$ROOT/data/scripts/73_write_gate_test.sh"

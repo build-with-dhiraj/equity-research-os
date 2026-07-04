@@ -59,12 +59,12 @@ jobs:
       # never called, so the heavy vault/LanceDB deps are not imported.
       - name: Skill-command argparse drift check
         run: |
+          set +e
           python data/scripts/test_skill_commands.py
           rc=$?
+          set -e
           if [ "$rc" -eq 2 ]; then
-            echo "::notice::skill-drift SKIPPED — ~/.claude/skills not present on "\
-                 "the runner (expected in CI; skills are not tracked in this repo). "\
-                 "The authoritative both-sides check is the maintainer's LOCAL run."
+            echo "skills not present on runner — skipped (script-side argparse validated by offline-self-tests)"
             exit 0
           fi
           exit "$rc"
