@@ -50,7 +50,7 @@ Auto-populates via Obsidian backlinks; or use the `_system/vault.base` "By theme
 
 ## Positions citing this theme
 
-(Empty stub. As you write position notes in `positions/`, add a backlink here OR rely on Bases dashboard auto-aggregation.)
+(Empty stub. As you write dossiers in `research/dossiers/`, add a backlink here OR rely on Bases dashboard auto-aggregation.)
 
 ## Source pointers (where Munger/Buffett developed this most clearly)
 
