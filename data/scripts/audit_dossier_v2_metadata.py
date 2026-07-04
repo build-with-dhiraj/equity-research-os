@@ -1,16 +1,26 @@
 #!/usr/bin/env python3
 """Audit dossiers for v2 ranking metadata completeness (dashboard scope)."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import node_sheet_vars  # noqa: E402
+
 import json
 import re
 import subprocess
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-DOSSIER_DIR = ROOT / "vault/research/dossiers"
-OUT = ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
+OUT = REPO_ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
 
 VALID_VERDICTS = {"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"}
-GDRIVE = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge")
+GDRIVE = BRIDGE
 
 # Fields required for automated v2 rank (build_consolidation_publish.py)
 RANK_REQUIRED = [
@@ -44,27 +54,20 @@ RANKING_HELPERS = {
 
 
 def fetch_dashboard():
-    raw = subprocess.check_output(
-        [
-            "node",
-            "-e",
-            """
+    node = node_sheet_vars(bridge=GDRIVE) + """
 import { google } from 'googleapis'; import { readFileSync } from 'fs';
 const c=JSON.parse(readFileSync('credentials.json'));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
 auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:'v4',auth});
 const g=await sheets.spreadsheets.values.get({
-  spreadsheetId:'1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY',
-  range:"'🎯 Action Dashboard'!A4:M300",
+  spreadsheetId:SS,
+  range:`'${TAB}'!A4:M300`,
   valueRenderOption:'UNFORMATTED_VALUE'
 });
 console.log(JSON.stringify(g.data.values||[]));
-""",
-        ],
-        cwd=GDRIVE,
-        text=True,
-    )
+"""
+    raw = subprocess.check_output(["node", "-e", node], cwd=GDRIVE, text=True)
     rows = json.loads(raw)
     out = {}
     for r in rows:

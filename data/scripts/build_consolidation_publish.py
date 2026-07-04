@@ -1,13 +1,23 @@
 #!/usr/bin/env python3
 """Build v2 re-grade order + newStocks for dashboard publish."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import node_sheet_vars, spreadsheet_id, tab_title  # noqa: E402
 import json
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from dossier_fm import (
     MOS_MISSING,
@@ -23,9 +33,8 @@ from dossier_fm import (
 from extract_dashboard_why import extract_why_from_dossier
 from build_sweep_universe import build_dossier_authority
 
-DOSSIER_DIR = ROOT / "vault/research/dossiers"
-OUT = ROOT / "extracted/portfolio"
-HOLDINGS_AVG = ROOT / "extracted/portfolio/holdings_inventory_held34.json"
+OUT = PORTFOLIO_DIR
+HOLDINGS_AVG = REPO_ROOT / "extracted/portfolio/holdings_inventory_held34.json"
 
 
 def load_avg_costs() -> dict[str, float]:
@@ -91,35 +100,22 @@ def load_dossier_grades(skip_missing_verdict: bool = False, universe: list[str] 
 
 
 def fetch_dashboard_tickers():
-    node = """
+    node = node_sheet_vars(bridge=BRIDGE) + """
 import { google } from "googleapis";
 import { promises as fs } from "node:fs";
 import path from "node:path";
-const ROOT="/Users/Dhiraj/dev/invest/tools/sheets-bridge";
-const SS="1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY";
-const TAB="🎯 Action Dashboard";
 const c=JSON.parse(await fs.readFile(path.join(ROOT,"credentials.json"),"utf8"));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
 auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:"v4",auth});
 const r=await sheets.spreadsheets.values.get({spreadsheetId:SS,range:`'${TAB}'!B4:B300`});
-const seen=new Set();
-const out=[];
-for (const row of (r.data.values||[])) {
-  const t=row[0];
-  if (!t||seen.has(t)) continue;
-  seen.add(t);
-  out.push(t);
-}
+const seen=new Set(); const out=[];
+for (const row of (r.data.values||[])) { const t=row[0]; if (!t||seen.has(t)) continue; seen.add(t); out.push(t); }
 console.log(JSON.stringify(out));
 """
-    p = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/_fetch_dash_tickers.mjs")
+    p = BRIDGE / "_fetch_dash_tickers.mjs"
     p.write_text(node)
-    return json.loads(
-        subprocess.check_output(
-            ["node", str(p)], cwd="/Users/Dhiraj/dev/invest/tools/sheets-bridge", text=True
-        )
-    )
+    return json.loads(subprocess.check_output(["node", str(p)], cwd=str(BRIDGE), text=True))
 
 
 def main():

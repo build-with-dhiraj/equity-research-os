@@ -20,12 +20,22 @@ Execution discipline:
     logged in the ledger and skipped on later runs unless --retry-failures.
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
   .venv/bin/python data/scripts/42_typed_edges.py --limit 100
   .venv/bin/python data/scripts/42_typed_edges.py --retry-failures
   .venv/bin/python data/scripts/42_typed_edges.py --report
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
@@ -36,11 +46,10 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 from azure_llm import chat  # noqa: E402
 
-LEDGER = ROOT / "data/state/typed_edges_progress.json"
+LEDGER = REPO_ROOT / "data/state/typed_edges_progress.json"
 TYPED_KEYS = ["supports", "refines", "tension_with", "prerequisite_of", "example_of", "generalizes"]
 RELATIONS = set(TYPED_KEYS) | {"unrelated"}
 MAX_NEIGHBORS = 6

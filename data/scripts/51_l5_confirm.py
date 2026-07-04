@@ -21,10 +21,20 @@ Resumable: ledger at data/state/l5_dedup_progress.json keyed by unit id;
 per-unit try/except; --limit N for chunked runs.
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
   .venv/bin/python data/scripts/51_l5_confirm.py [--limit 50] [--retry-failures]
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
@@ -34,13 +44,12 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 from azure_llm import chat  # noqa: E402
 
-CLUSTERS = ROOT / "data/state/l5_clusters.json"
-LEDGER = ROOT / "data/state/l5_dedup_progress.json"
-DB = ROOT / "vault/.lancedb"
+CLUSTERS = REPO_ROOT / "data/state/l5_clusters.json"
+LEDGER = REPO_ROOT / "data/state/l5_dedup_progress.json"
+DB = REPO_ROOT / "vault/.lancedb"
 MAX_UNIT = 8
 THRESHOLD = 0.92
 

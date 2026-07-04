@@ -19,20 +19,29 @@ This is conservative: it only touches an explicit denylist (no heuristic guessin
 that could nuke a real company). Real companies that happen to be one-offs are kept.
 
 Usage:
-  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py --apply
+  .venv/bin/python data/scripts/42_clean_entity_noise.py --apply
   /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/42_clean_entity_noise.py        # dry-run
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-VAULT = ROOT / "vault"
+VAULT = REPO_ROOT / "vault"
 ENTITIES_DIR = VAULT / "entities"
-GRAPH = ROOT / "data/state/raw_entity_graph.json"
+GRAPH = REPO_ROOT / "data/state/raw_entity_graph.json"
 
 # Curated denylist of slugs that are NOT investment case-studies. Grouped for the report.
 MEDIA = {

@@ -14,7 +14,7 @@ wait leg's continuation value reuses the same NPV function as the buy-now leg
 (absorbed-density terminal value included after a fill). A cash-equivalent
 asset (mu_total = rf) scores exactly 0 on both legs (selftests 12-14).
 
-Math spec / derivations: /Users/Dhiraj/dev/invest/dashboards/d-engine-spec.md
+Math spec / derivations: <repo>/dashboards/d-engine-spec.md
 Spec section references in comments below ("Spec S<n>") point at that document.
 
 Determinism contract: output is a pure function of the three input JSONs.
@@ -29,6 +29,16 @@ CLI:
   ... --selftest      # run the 7 closed-form checks (+ extras); exit !=0 on failure
   ... --tau 0.10      # prior-sd override for sensitivity analysis (Spec S2.3)
 """
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import hashlib

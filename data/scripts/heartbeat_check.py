@@ -35,6 +35,17 @@ CLI:  heartbeat_check.py [--max-age-hours N] [--test]
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from thresholds import DEFAULT_MAX_AGE_HOURS, PRICE_ALERT_MAX_AGE_HOURS, SKEW_TOLERANCE_HOURS  # noqa: E402
 import argparse
 import json
 import subprocess
@@ -48,8 +59,8 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent.parent
-STATE = ROOT / "data" / "state"
-MANIFESTS = ROOT / "data" / "manifests"
+STATE = REPO_ROOT / "data" / "state"
+MANIFESTS = REPO_ROOT / "data" / "manifests"
 
 LAST_SUCCESS = STATE / "news_refresh.last_success"
 DEGRADED = STATE / "DEGRADED"
@@ -81,14 +92,11 @@ RERANK_CORRUPT = STATE / "news_refresh.rerank_corrupt"
 # PW-12 probe: 44_price_alerts daily buy-zone crossing checker (com.invest.price-alerts @ 16:00 IST).
 PRICE_ALERT_STATE = STATE / "price_alert_state.json"
 PRICE_ALERT_CRON_LOG = STATE / "price_alerts.cron.log"
-PRICE_ALERT_MAX_AGE_HOURS = 26.0  # daily schedule + ~10h buffer for a missed/missed-laptop run
 
-DEFAULT_MAX_AGE_HOURS = 30
 # Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
 # FUTURE-dated last_success / dump fetched_at (clock skew / bad server date / corrupt file) yields
 # a NEGATIVE age that would slip the "> max_age" staleness check and silently pass. We tolerate a
 # small benign skew, then ALERT: a future-dated signal is implausible and must fail closed.
-SKEW_TOLERANCE_HOURS = 2.0
 
 
 # ---------------------------------------------------------------------------

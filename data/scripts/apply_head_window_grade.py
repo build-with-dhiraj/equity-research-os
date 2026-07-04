@@ -2,6 +2,17 @@
 """Patch dossier head window (frontmatter + ## One-line thesis) from a v2 grade record."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from thresholds import HEAD_LIMIT  # noqa: E402
 import argparse
 import json
 import re
@@ -14,12 +25,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dossier_fm import load_all_dossiers, parse_frontmatter
 from v2_grade_schema import validate_grade
 
-HEAD_LIMIT = 4000
 
 # At-grade fundamentals snapshot store (Deliverable B — value-loop Phase-1 ch1). The
 # VALUE-TRAP test (a later chunk) compares vitals "since grade"; this freezes the graded
 # name's CURRENT vitals so it has a baseline to diff. data/state is gitignored.
-AT_GRADE_SNAPSHOT = Path("/Users/Dhiraj/dev/invest/data/state/fundamentals_at_grade.json")
+AT_GRADE_SNAPSHOT = STATE_DIR / "fundamentals_at_grade.json"
 
 
 def _snapshot_at_grade_vitals(ticker: str, grade: dict) -> None:

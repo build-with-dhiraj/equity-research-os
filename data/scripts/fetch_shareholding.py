@@ -84,12 +84,23 @@ CLI
   coln_news_segment.py --ticker BEL
 
 ENV/VENV (repo pattern): run under the repo venv
-  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/fetch_shareholding.py
+  .venv/bin/python data/scripts/fetch_shareholding.py
   No creds needed (public page). STANDARD LIBRARY ONLY (urllib, json, re, html, argparse,
   datetime, time, pathlib) — no new deps, mirrors 70/44/coln_news_segment.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import screener_slug  # noqa: E402
 import argparse
 import html as _html
 import json
@@ -105,8 +116,6 @@ from pathlib import Path
 # Paths (mirror 70_detect_material_events.py / coln_news_segment.py)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
 DEFAULT_OUT = STATE_DIR / "shareholding_dump.json"
 
 # The source-tag 70/78/coln already key ownership rows on. Kept stable on purpose.
@@ -123,10 +132,6 @@ _UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 # Dashboard-ticker -> screener-slug overrides for the handful where the slug differs from the
 # NSE symbol the dashboard uses. EXTEND as real mismatches are found; a missing/unknown slug is
 # SKIPPED + logged, never guessed. (IGI confirmed: NSE symbol IGIL is the screener slug.)
-KNOWN_SLUG_ALIASES = {
-    "IGI": "IGIL",
-}
-
 # screener row-label (after tag-strip + +/- strip) -> canonical shareholder class we emit.
 # We only surface the institutional / promoter classes that move IV-relevant ownership.
 _CLASS_LABELS = {
@@ -367,7 +372,7 @@ def build_items_for_ticker(ticker: str, slug: str, parsed: dict,
 # Orchestrate the sweep (degrade-safe, rate-limited)
 # ---------------------------------------------------------------------------
 def resolve_slug(ticker: str) -> str:
-    return KNOWN_SLUG_ALIASES.get(ticker.upper(), ticker.upper())
+    return screener_slug(ticker)
 
 
 def fetch_universe(tickers: list[str], *, min_delta: float, sleep_s: float,

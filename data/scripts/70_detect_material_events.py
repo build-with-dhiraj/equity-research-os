@@ -75,13 +75,23 @@ CLI
   python 70_detect_material_events.py --test                # self-contained unit test (temp db)
 
 ENV/VENV (repo pattern, mirrors 44_price_alerts.py)
-  Run under the repo venv:  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/70_detect_material_events.py
+  Run under the repo venv:  .venv/bin/python data/scripts/70_detect_material_events.py
   No creds needed here (the MCP fetch is done by the agent, not this script). If a future
   fetch-in-script path needs .env, follow the repo pattern: `set -a && source .env`.
 
 STANDARD LIBRARY ONLY (sqlite3, json, argparse, datetime, re) — no new deps.
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
@@ -95,9 +105,6 @@ from pathlib import Path
 # Paths (mirror 44_price_alerts.py / 61_harvest_primary_research.py)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
-CONFIG_DIR = REPO_ROOT / "data" / "config"
 
 DEFAULT_DUMP = STATE_DIR / "news_dump_auto.json"
 DB_FILE = STATE_DIR / "event_index.sqlite"

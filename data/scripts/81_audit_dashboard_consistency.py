@@ -178,6 +178,17 @@ shelled out via 78's helper (an independent process), exactly like 78.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import spreadsheet_id, tab_gid, tab_title  # noqa: E402
 import argparse
 import json
 import re
@@ -187,14 +198,11 @@ from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
 DEFAULT_REPORT = STATE_DIR / "dashboard_consistency_report.json"
 
 # LOCKED Action Dashboard identity (mirrors 79). col N is the cell we AUDIT (never write).
-SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
-DASHBOARD_TAB = "🎯 Action Dashboard"
-BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
+SPREADSHEET_ID = spreadsheet_id()
+DASHBOARD_TAB = tab_title("dashboard")
 
 # Dashboard column map (0-based) within A4:P300 (mirrors 82._read_live_grid):
 #   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  F(5)=my_avg  H(7)=sell  M(12)=conv  N(13)=why

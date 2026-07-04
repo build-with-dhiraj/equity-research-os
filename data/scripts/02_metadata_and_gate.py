@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
 """Phase 2 — fetch video metadata and apply pre-flight gate."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import os
 import re
@@ -9,8 +19,8 @@ import urllib.request
 from datetime import datetime, timezone
 
 API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
-ENUM_PATH = "/Users/Dhiraj/dev/invest/data/manifests/youtube-playlists-enumerated.json"
-OUT_PATH = "/Users/Dhiraj/dev/invest/data/manifests/youtube-videos-gated.json"
+ENUM_PATH = str(MANIFESTS_DIR / "youtube-playlists-enumerated.json")
+OUT_PATH = str(MANIFESTS_DIR / "youtube-videos-gated.json")
 
 MIN_DURATION_SEC = 300      # 5 min — drop shorts/fluff
 MAX_DURATION_SEC = 28800    # 8 hr — keep full Berkshire meetings

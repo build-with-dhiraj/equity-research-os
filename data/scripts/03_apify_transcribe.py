@@ -11,7 +11,7 @@ Actor: supreme_coder/youtube-transcript-scraper
   - Transcribes even when auto-captions are missing (uses speech-to-text fallback).
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
 
   # Smoke test (3 videos)
   python3 data/scripts/03_apify_transcribe.py --smoke
@@ -27,6 +27,16 @@ Usage:
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import os
@@ -38,11 +48,10 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-GATED_MANIFEST = ROOT / "data/manifests/youtube-videos-gated.json"
-TRANSCRIPTS_DIR = ROOT / "data/transcripts"
-APIFY_RUNS_DIR = ROOT / "data/apify_runs"
-PROGRESS_FILE = ROOT / "data/manifests/transcription-progress.json"
+GATED_MANIFEST = REPO_ROOT / "data/manifests/youtube-videos-gated.json"
+TRANSCRIPTS_DIR = REPO_ROOT / "data/transcripts"
+APIFY_RUNS_DIR = REPO_ROOT / "data/apify_runs"
+PROGRESS_FILE = REPO_ROOT / "data/manifests/transcription-progress.json"
 
 ACTOR_ID = "supreme_coder/youtube-transcript-scraper"
 APIFY_BASE = "https://api.apify.com/v2"

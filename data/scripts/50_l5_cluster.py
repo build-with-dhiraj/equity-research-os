@@ -18,9 +18,19 @@ Output: data/state/l5_clusters.json
     "cross_mentor_pairs": [...], "known_example_check": {...} }
 
 Usage:
-  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/50_l5_cluster.py [--threshold 0.92]
+  .venv/bin/python data/scripts/50_l5_cluster.py [--threshold 0.92]
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
@@ -32,10 +42,9 @@ from pathlib import Path
 import numpy as np
 import yaml
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-VAULT = ROOT / "vault"
+VAULT = REPO_ROOT / "vault"
 DB = VAULT / ".lancedb"
-OUT = ROOT / "data/state/l5_clusters.json"
+OUT = REPO_ROOT / "data/state/l5_clusters.json"
 
 TYPED_EDGE_KEYS = ("supports", "refines", "tension_with", "example_of",
                    "generalizes", "prerequisite_of")

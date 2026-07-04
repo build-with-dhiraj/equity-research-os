@@ -2,15 +2,24 @@
 """Refresh sell_list and sell_hold_decisions after held34 onboarding."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-INV = ROOT / "extracted/portfolio/holdings_inventory_held34.json"
-GRADES = ROOT / "extracted/portfolio/v2_regrade_held34.json"
-OUT_SELL = ROOT / "extracted/portfolio/sell_list_held34.json"
-OUT_DEC = ROOT / "extracted/portfolio/sell_hold_decisions_held34.json"
+INV = REPO_ROOT / "extracted/portfolio/holdings_inventory_held34.json"
+GRADES = REPO_ROOT / "extracted/portfolio/v2_regrade_held34.json"
+OUT_SELL = REPO_ROOT / "extracted/portfolio/sell_list_held34.json"
+OUT_DEC = REPO_ROOT / "extracted/portfolio/sell_hold_decisions_held34.json"
 
 
 def action_for(verdict: str, mos: float, mv: float, on_dash: bool) -> str:

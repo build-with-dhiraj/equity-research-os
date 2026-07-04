@@ -2,6 +2,16 @@
 """Build brain_model + live price map for head-window upgrade targets."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import sys
 import time
@@ -11,9 +21,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from dossier_fm import load_all_dossiers, normalize_brain_model, parse_float
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCOPE = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
-OUT = ROOT / "extracted/portfolio/head_window_model_map.json"
+SCOPE = REPO_ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
+OUT = REPO_ROOT / "extracted/portfolio/head_window_model_map.json"
 
 VAL_HINTS = {
     "bank": "justified-P/B",

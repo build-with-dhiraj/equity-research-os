@@ -2,15 +2,24 @@
 """Loop tick: monitor distill, run next batch, report whether to continue looping."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCRIPTS = ROOT / "data/scripts"
-DISTILL_LOG = ROOT / "data/scratch/distill-batch.log"
-DISTILL_LOCK = ROOT / "data/scratch/distill-batch.pid"
+SCRIPTS = REPO_ROOT / "data/scripts"
+DISTILL_LOG = REPO_ROOT / "data/scratch/distill-batch.log"
+DISTILL_LOCK = REPO_ROOT / "data/scratch/distill-batch.pid"
 
 
 def distill_running() -> bool:

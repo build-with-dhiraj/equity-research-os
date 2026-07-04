@@ -28,7 +28,7 @@ HALT signals (stop the whole runner, write FAILED marker, exit non-zero):
   * its logged result is ``error``.
 
 Launch (detached, survives the launching shell/turn):
-    cd /Users/Dhiraj/dev/invest && set -a && source .env && set +a && \
+    cd <repo> && set -a && source .env && set +a && \
       PYTHONPATH=. nohup .venv/bin/python data/scripts/63_run_scope_c.py \
       >> data/manifests/scope-c-run.log 2>&1 &
 
@@ -37,6 +37,16 @@ re-run: done channels are skipped, the in-flight channel (if any) replays its
 cached transcripts for free.
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import json
 import os
@@ -47,7 +57,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-REPO_ROOT = Path("/Users/Dhiraj/dev/invest")
+
 PY = str(REPO_ROOT / ".venv/bin/python")
 HARNESS = str(REPO_ROOT / "data/scripts/62_ingest_youtube_channel.py")
 MANIFEST_PATH = REPO_ROOT / "data/manifests/youtube-scope-c.json"

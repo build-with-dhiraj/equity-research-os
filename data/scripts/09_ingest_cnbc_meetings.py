@@ -2,6 +2,16 @@
 """Ingest CNBC / buffett.cnbc.com Berkshire annual meeting transcripts as vault raw notes."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import hashlib
 import json
 import re
@@ -9,15 +19,14 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import enqueue_failure, load_token, run_chain_for_task  # noqa: E402
 from azure_llm import extract_transcript_from_markdown  # noqa: E402
 
-MANIFEST = ROOT / "data/manifests/cnbc-meetings.json"
-RAW_DIR = ROOT / "vault/mentors/warren-buffett/raw"
-OUT_MANIFEST = ROOT / "data/manifests/cnbc-meetings-ingested.json"
+MANIFEST = REPO_ROOT / "data/manifests/cnbc-meetings.json"
+RAW_DIR = REPO_ROOT / "vault/mentors/warren-buffett/raw"
+OUT_MANIFEST = REPO_ROOT / "data/manifests/cnbc-meetings-ingested.json"
 MIN_CHARS = 5000
 
 CNBC_LIVE_UPDATES = {

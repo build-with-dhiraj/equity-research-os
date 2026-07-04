@@ -57,6 +57,17 @@ STANDARD LIBRARY + repo modules only.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import spreadsheet_id, rerank_tabs_dict  # noqa: E402
 import argparse
 import json
 import os
@@ -67,9 +78,7 @@ from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
-BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
-OUT_DIR = REPO_ROOT / "extracted" / "portfolio"
+OUT_DIR = PORTFOLIO_DIR
 BACKUP_ROOT = REPO_ROOT / "data" / "state" / "rerank_backups"
 # DEGRADED flag (written by 72's freshness gate on a stale/blind news input). If it exists at
 # run time the loop's input is NOT fresh, so a re-rank of the LOCKED dashboard must NOT happen —
@@ -103,13 +112,9 @@ def _default_ledger_emit():
               f"skipping ledger (re-rank already published + verified)", file=sys.stderr)
         return None
 
-SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
+SPREADSHEET_ID = spreadsheet_id()
 # The THREE tabs a re-rank touches (backed up before any write).
-TABS = {
-    "dashboard": ("🎯 Action Dashboard", 1722681272),
-    "conviction": ("🔍 Conviction & MoS v2", 1264181600),
-    "deep": ("Buffett-Munger Deep Ranking", 508986127),
-}
+TABS = rerank_tabs_dict()
 
 # Full-grid backup/restore range per tab — must COVER the whole data block each
 # multi_insert_*.js writes AND every column the rest of the runbook touches, so a

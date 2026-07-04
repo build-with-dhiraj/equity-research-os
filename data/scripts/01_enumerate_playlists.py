@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
 """Phase 1 — enumerate 22 Munger/Buffett YouTube playlists."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import os
 import sys
@@ -142,7 +152,7 @@ def main():
             "videos_in_multiple_playlists": sum(1 for v in videos_by_id.values() if len(v["parent_playlists"]) > 1),
         },
     }
-    out_path = "/Users/Dhiraj/dev/invest/data/manifests/youtube-playlists-enumerated.json"
+    out_path = str(MANIFESTS_DIR / "youtube-playlists-enumerated.json")
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w") as f:
         json.dump(out, f, indent=2)

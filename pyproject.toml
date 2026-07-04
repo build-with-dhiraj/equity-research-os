@@ -1,0 +1,13 @@
+[project]
+name = "invest-os"
+version = "0.1.0"
+description = "Paise se Paisa — personal equity investing OS"
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[tool.setuptools]
+py-modules = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

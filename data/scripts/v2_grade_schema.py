@@ -1,12 +1,22 @@
 """v2 Stage-3 head-window grade schema validation."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 from pathlib import Path
 
 VALID_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"})
-GRILL_DIR = Path("/Users/Dhiraj/dev/invest/extracted/grilling")
+GRILL_DIR = EXTRACTED_DIR / "grilling"
 
 REQUIRED_FIELDS = (
     "ticker",

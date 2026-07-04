@@ -29,6 +29,16 @@ Usage: .venv/bin/python data/scripts/53_l5_links_weights.py [--apply]
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import re
@@ -37,11 +47,10 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-VAULT = ROOT / "vault"
-PLAN = ROOT / "data/state/l5_merge_plan.json"
-BASELINE = ROOT / "data/state/l5_dangling_baseline.json"
-OUT = ROOT / "data/state/l5_rewrite_report.json"
+VAULT = REPO_ROOT / "vault"
+PLAN = REPO_ROOT / "data/state/l5_merge_plan.json"
+BASELINE = REPO_ROOT / "data/state/l5_dangling_baseline.json"
+OUT = REPO_ROOT / "data/state/l5_rewrite_report.json"
 GOLD_FILES = [ROOT / "data/manifests/vault-gold.jsonl",
               ROOT / "data/manifests/vault-gold-scoped.jsonl"]
 
