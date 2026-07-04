@@ -6,6 +6,7 @@ sector: "IT Services, Engineering R&D, Enterprise Software (model: platform)"
 brain_model: platform
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 2
@@ -24,10 +25,10 @@ iv_high: 1750
 intrinsic_value_estimate: 1312
 intrinsic_value_low: 1100
 intrinsic_value_high: 1750
-buy_below: 788
+buy_below: 787
 sell_target: 1750
 current_price: 1117.9
-margin_of_safety_pct: -16.7
+margin_of_safety_pct: 14.8
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-18
@@ -51,8 +52,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** ER&D and software segments have narrow but defensible moats with recurring revenue streams [[seek-moats-and-owner-minded-management]]
-**Worst:** AI and margin pressure are eroding the main business moat and threaten long-term returns [[moats-are-hard-to-maintain]]
+**Best:** ER&D and software segments have narrow moats with recurring revenue and owner-minded management [[seek-moats-and-owner-minded-management]]
+**Worst:** AI-native delivery threatens to erode ITBS margins and compress the overall moat [[moats-are-hard-to-maintain]]
+**News:** 2026-07-03 — Bagging/Receiving of orders/contracts
 
 
 ## What the business actually does (in plain terms)

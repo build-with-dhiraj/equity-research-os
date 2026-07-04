@@ -7,6 +7,7 @@ brain_model: consumer-brand
 model: consumer-brand
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 3
@@ -18,7 +19,7 @@ intrinsic_value_estimate: 803
 buy_below: 602
 sell_target: 930
 current_price: 1114.9
-margin_of_safety_pct: -36.0
+margin_of_safety_pct: -38.8
 required_mos_pct: 25
 clears_bar: false
 beats_index: false
@@ -37,8 +38,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Owner-minded management and real regional brand give a modest but genuine moat [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
-**Worst:** Thin, regional, and replicable moat with weak customer stickiness and overvalued price [[seek-businesses-with-sticky-products-and-wide-moats]] [[quality-vs-price-value-proposition]]
+**Best:** Owner-minded management with a real but narrow regional brand moat [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Worst:** Thin, regional, and replicable moat with weak pricing power and overstretched valuation [[seek-businesses-with-sticky-products-and-wide-moats]] [[quality-vs-price-value-proposition]]
+**News:** 2026-07-02 — SEBI filing
 
 
 ## 1. Business / understanding gate

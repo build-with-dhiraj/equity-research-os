@@ -6,6 +6,7 @@ sector: "Affordable housing finance (HFC) — Tier 2/3, self-employed, first-hom
 brain_model: bank
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
@@ -47,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** In-house origination and underwriting align incentives for disciplined lending [[skin-in-the-game-in-lending]] [[discipline-in-lending-creates-extraordinary-returns]]
-**Worst:** ALM stress or rising funding costs could quickly erode spreads and threaten solvency [[limit-leverage-and-complexity-in-banking]]
+**Best:** In-house origination and underwriting align incentives and support lending discipline [[skin-in-the-game-in-lending]] [[discipline-in-lending-creates-extraordinary-returns]]
+**Worst:** A liquidity crunch or funding stress could quickly erode spreads and threaten survival [[limit-leverage-and-complexity-in-banking]]
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

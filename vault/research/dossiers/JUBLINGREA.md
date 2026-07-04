@@ -6,6 +6,7 @@ sector: "Life-science & specialty chemicals + CDMO (chemical intermediates, nutr
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 2
@@ -30,7 +31,7 @@ clears_bar: false
 created: 2026-06-16
 - "Sub-cost-of-capital ROIC confirmed structural: "if post-tax ROIC stays in the 6-8% band (below the ~9-10% Nifty hurdle) for several more years, this is a price-taking commodity-chemicals compounder of capital DESTRUCTION, not a temporary FY24-trough, and the 'ambidextrous pivot' thesis is falsified."
 cites_principles:
-  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[moats-matter-in-commodity-industries]]"
   - "[[avoid-commoditized-businesses]]"
 ---
 
@@ -47,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Global scale in pyridine-chain chemicals gives some cost advantage in a tough industry [[low-cost-producer-as-strong-moat]]
-**Worst:** Core business earns below its cost of capital and remains exposed to commodity cycles [[avoid-commoditized-businesses]]
+**Best:** Global scale in pyridine-chain chemicals gives some cost advantage in a tough market [[moats-matter-in-commodity-industries]]
+**Worst:** Returns on capital remain below the cost of capital in a cyclical, price-taking business [[avoid-commoditized-businesses]]
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

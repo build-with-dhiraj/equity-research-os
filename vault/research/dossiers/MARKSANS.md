@@ -6,6 +6,7 @@ sector: "Pharmaceuticals — OTC & generic formulations (US/UK/Australia regulat
 brain_model: consumer-brand
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 3
@@ -24,12 +25,13 @@ intrinsic_value_estimate: 148
 buy_below: 111
 sell_target: 200
 current_price: 259.73
-margin_of_safety_pct: -40.4
+margin_of_safety_pct: -75.5
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-16
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
+  - "[[focus-on-long-term-brand-value]]"
 ---
 
 # Marksans Pharma Ltd (MARKSANS)
@@ -44,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Entrenched US store-brand OTC position with regulatory credentials and high margins [[seek-moats-and-owner-minded-management]]
-**Worst:** Regulatory action on a core site could break the business's moat overnight [[seek-moats-and-owner-minded-management]]
+**Best:** Entrenched low-cost supplier with regulatory credentials to major US and UK retailers [[seek-moats-and-owner-minded-management]]
+**Worst:** No pricing power in a price-eroding, easily-switchable OTC generics market [[focus-on-long-term-brand-value]]
+**News:** 2026-07-03 — Outcome of Board Meeting
 
 
 ## What the business actually does (in plain terms)

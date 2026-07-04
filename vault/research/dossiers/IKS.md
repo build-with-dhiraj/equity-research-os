@@ -6,8 +6,9 @@ sector: "US healthcare revenue-cycle-management (RCM) / physician care-enablemen
 brain_model: general
 machinery: v2
 graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
+last_event_checked: 2026-07-04
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 3
 understanding: in
 status: owned
@@ -17,21 +18,26 @@ filter_3_owner_earnings: pass
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: partial
-iv_low: 939
-iv_base: 1251
-iv_high: 1690
-intrinsic_value_estimate: 1251
-buy_below: 939
-sell_target: 1690
+iv_low: 471
+iv_base: 588
+iv_high: 736
+intrinsic_value_estimate: 588
+buy_below: 441
+sell_target: 736
 current_price: 1678.4
-margin_of_safety_pct: -24.5
+margin_of_safety_pct: -185.4
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-11
 cites_principles:
-  - "[[seek-enduring-moats]]"
-  - "[[moats-are-constantly-under-threat]]"
-  - "[[moats-are-hard-to-maintain]]"
+  - "[[intrinsic-value-estimation-is-imprecise]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[avoid-false-precision]]"
+  - "[[calculate-intrinsic-value-using-discounted-earnings]]"
+  - "[[focus-on-owners-earnings]]"
+  - "[[avoid-false-precision-in-analysis]]"
 ---
 
 # Inventurus Knowledge Solutions Ltd (IKS Health) (IKS)
@@ -44,9 +50,7 @@ cites_principles:
 
 ## One-line thesis
 
-**Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Deep workflow integration creates painful switching costs for US healthcare clients [[seek-enduring-moats]]
-**Worst:** AI-driven automation threatens to erode the labour-based moat [[moats-are-constantly-under-threat]] [[moats-are-hard-to-maintain]]
+IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV ₹588 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
 
 
 ## What the business actually does (in plain terms)

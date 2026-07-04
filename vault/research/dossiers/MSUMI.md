@@ -6,6 +6,7 @@ sector: "Consumer Cyclical"
 brain_model: capital-goods
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -33,7 +34,7 @@ kill_criteria:
   - "Forensic or governance RED flag — immediate AVOID re-grade."
 cites_principles:
   - "[[competitive-advantages-increase-value-over-time]]"
-  - "[[prepare-for-disaster-with-cash-and-clarity]]"
+  - "[[margin-of-safety]]"
 ---
 
 # Motherson Sumi Wiring India Ltd (MSUMI)
@@ -46,8 +47,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 3/5)
-**Best:** Business passes moat and quality tests for long-term value [[competitive-advantages-increase-value-over-time]]
-**Worst:** Stock trades far above intrinsic value with no margin of safety [[prepare-for-disaster-with-cash-and-clarity]]
+**Best:** Growing competitive advantage supports long-term earnings power [[competitive-advantages-increase-value-over-time]]
+**Worst:** Stock price far exceeds intrinsic value with no margin of safety [[margin-of-safety]]
+**News:** 2026-07-02 — Credit Rating
 
 
 ## What the business actually does (in plain terms)

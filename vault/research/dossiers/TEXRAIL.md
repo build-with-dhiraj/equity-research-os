@@ -6,7 +6,7 @@ sector: Industrials
 brain_model: capital-goods
 machinery: v2
 graded: 2026-06-22
-last_event_checked: 2026-06-22
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 2
@@ -26,7 +26,7 @@ intrinsic_value_estimate: 75
 buy_below: 45
 sell_target: 103
 current_price: 114.24
-margin_of_safety_pct: -52.0
+margin_of_safety_pct: -52.3
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
@@ -36,6 +36,8 @@ kill_criteria:
   - "Order-book conversion stalls (book-to-bill <1, revenue keeps declining YoY) while the stock holds a >20x P/E on tax-flattered EPS — the cyclical-peak-on-narrative setup; sell into it (Rule 8)."
   - "Promoter pledge re-appears or rises, related-party / JV (Touax/TrinityRail, Adventz group) terms turn extractive, or debtor days blow past ~130 — governance / working-capital break, demote and exit."
 cites_principles:
+  - "[[competitive-advantages-increase-value-over-time]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
 ---
 
 # Texmaco Rail & Engineering Ltd (TEXRAIL)
@@ -47,8 +49,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** SELL (AVOID, conviction 2/5)
-**Best:** NEEDS_REVIEW
-**Worst:** NEEDS_REVIEW
+**Best:** Rail-infra EPC and signalling are growing, higher-margin segments diversifying the business [[competitive-advantages-increase-value-over-time]]
+**Worst:** Through-cycle returns stay low while the market prices in a cyclical super-cycle [[reasonable-returns-are-acceptable-in-essential-industries]]
+**News:** 2026-07-02 — Bagging/Receiving of orders/contracts
 
 
 ## What the business actually does (in plain terms)

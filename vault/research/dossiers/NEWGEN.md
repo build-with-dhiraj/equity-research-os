@@ -6,6 +6,7 @@ sector: "Enterprise software — low-code platform, ECM/content services, BPM/pr
 brain_model: platform
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 3
@@ -26,7 +27,7 @@ intrinsic_value_high: 660.0
 buy_below: 400
 sell_target: 660
 current_price: 473.85
-margin_of_safety_pct: 11.7
+margin_of_safety_pct: 11.1
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-16
@@ -35,7 +36,6 @@ expected_irr_pct: 12.6
 required_margin_of_safety_pct: 25
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
   - "[[seek-businesses-with-durable-moats]]"
 ---
 
@@ -52,8 +52,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 3/5)
-**Best:** Recurring subscription revenue and painful switching costs anchor a durable moat [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
-**Worst:** AI-native automation could erode the moat and compress renewal pricing [[seek-businesses-with-durable-moats]]
+**Best:** Recurring subscription revenue and high switching costs anchor a durable platform moat [[seek-moats-and-owner-minded-management]]
+**Worst:** AI-native automation could erode the platform's moat and compress renewal pricing [[seek-businesses-with-durable-moats]]
+**News:** 2026-07-02 — Outcome of Board Meeting
 
 
 ## What the business actually does (in plain terms)
