@@ -189,17 +189,25 @@ def _quarter_label(qhdr: str) -> str:
 # ---------------------------------------------------------------------------
 # Fetch (degrade-safe single GET)
 # ---------------------------------------------------------------------------
-def _fetch_html(slug: str, *, timeout: int = 20) -> tuple[str | None, str]:
+def _fetch_html(slug: str, *, timeout: int = 20, min_interval: float = 1.5) -> tuple[str | None, str]:
     """GET the screener company page. Returns (html_or_None, status_note).
 
     Degrade-safe: any HTTP error / timeout / network error returns (None, reason) — NEVER raises.
-    A 404 means the slug is wrong/unknown for screener; the caller skips + logs it."""
+    A 404 means the slug is wrong/unknown for screener; the caller skips + logs it.
+
+    Shares the cross-script screener.in politeness budget with fetch_news.py (PW-12) via
+    screener_polite.wait_turn / mark_request so stage-1c shareholding and stage-1d news do not
+    double-hit the domain inside the minimum interval."""
+    from screener_polite import mark_request, wait_turn
+
+    wait_turn(min_interval=min_interval)
     url = SCREENER_URL.format(slug=slug)
     req = urllib.request.Request(url, headers={"User-Agent": _UA,
                                                "Accept-Language": "en-US,en;q=0.9"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             doc = r.read().decode("utf-8", "ignore")
+        mark_request()
         return doc, "ok"
     except urllib.error.HTTPError as e:
         return None, f"http_{e.code}"

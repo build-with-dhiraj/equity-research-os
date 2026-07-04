@@ -74,6 +74,10 @@ DASHBOARD_DRIFT = STATE / "news_refresh.dashboard_drift"
 # or flagged). Distinct from DEGRADED (stale INPUT): this is a degraded OUTPUT (bad rebuild). Cleared
 # at cycle start; fires on presence, quiet when absent (healthy rebuild). Same marker-probe pattern.
 BRAIN_REVERTED = STATE / "news_refresh.brain_reverted"
+# PW-12 probe: 44_price_alerts daily buy-zone crossing checker (com.invest.price-alerts @ 16:00 IST).
+PRICE_ALERT_STATE = STATE / "price_alert_state.json"
+PRICE_ALERT_CRON_LOG = STATE / "price_alerts.cron.log"
+PRICE_ALERT_MAX_AGE_HOURS = 26.0  # daily schedule + ~10h buffer for a missed/missed-laptop run
 
 DEFAULT_MAX_AGE_HOURS = 30
 # Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
@@ -187,6 +191,9 @@ def collect_reasons(
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
     brain_reverted_path: Path = BRAIN_REVERTED,
+    price_alert_state_path: Path = PRICE_ALERT_STATE,
+    price_alert_cron_log_path: Path = PRICE_ALERT_CRON_LOG,
+    price_alert_max_age_hours: float = PRICE_ALERT_MAX_AGE_HOURS,
 ) -> list[str]:
     """Return the list of alert reasons. Empty list == healthy.
 
@@ -384,6 +391,41 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"brain-reverted (marker check failed: {e})")
 
+    # (h) PRICE ALERTS STALE (PW-12): 44_price_alerts has not run recently. The LaunchAgent
+    #     com.invest.price-alerts fires daily at 16:00 IST and writes price_alert_state.json
+    #     (`updated` = local naive 'YYYY-MM-DD HH:MM'). We also accept a fresh cron-log mtime as
+    #     a fallback signal. Either missing/stale -> alert (degrade-safe; never silent).
+    try:
+        fresh = False
+        if price_alert_state_path.exists():
+            try:
+                data = json.loads(price_alert_state_path.read_text(encoding="utf-8"))
+                updated = (data or {}).get("updated")
+                if updated:
+                    dt = _parse_iso_local_ok(str(updated))
+                    if dt is not None:
+                        age = _age_hours(dt, now)
+                        if age <= price_alert_max_age_hours and age >= -SKEW_TOLERANCE_HOURS:
+                            fresh = True
+            except Exception:  # noqa: BLE001
+                pass
+        if not fresh and price_alert_cron_log_path.exists():
+            try:
+                mtime = datetime.fromtimestamp(
+                    price_alert_cron_log_path.stat().st_mtime, tz=timezone.utc)
+                age = _age_hours(mtime, now)
+                if age <= price_alert_max_age_hours and age >= -SKEW_TOLERANCE_HOURS:
+                    fresh = True
+            except Exception:  # noqa: BLE001
+                pass
+        if not fresh:
+            detail = "state missing/stale"
+            if price_alert_state_path.exists():
+                detail = "last run older than %.0fh or unparseable" % price_alert_max_age_hours
+            reasons.append(f"price-alerts stale/missed ({detail}; 44_price_alerts / com.invest.price-alerts)")
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"price-alerts stale/missed (check failed: {e})")
+
     return reasons
 
 
@@ -401,6 +443,9 @@ def run_check(
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
     brain_reverted_path: Path = BRAIN_REVERTED,
+    price_alert_state_path: Path = PRICE_ALERT_STATE,
+    price_alert_cron_log_path: Path = PRICE_ALERT_CRON_LOG,
+    price_alert_max_age_hours: float = PRICE_ALERT_MAX_AGE_HOURS,
 ) -> int:
     """Run the watchdog. Returns exit code (0 healthy, 1 alert)."""
     if now is None:
@@ -417,6 +462,9 @@ def run_check(
         sheet_write_fail_path=sheet_write_fail_path,
         dashboard_drift_path=dashboard_drift_path,
         brain_reverted_path=brain_reverted_path,
+        price_alert_state_path=price_alert_state_path,
+        price_alert_cron_log_path=price_alert_cron_log_path,
+        price_alert_max_age_hours=price_alert_max_age_hours,
     )
 
     # Best-effort read of last_success age for the healthy message.
@@ -523,6 +571,16 @@ def _run_tests() -> int:
             kw["dashboard_drift_path"] = state / "news_refresh.dashboard_drift"  # absent == clean
         if "brain_reverted_path" not in kw:
             kw["brain_reverted_path"] = state / "news_refresh.brain_reverted"  # absent == healthy rebuild
+        if "price_alert_state_path" not in kw:
+            # Fresh price-alert state (naive local ts like 44_price_alerts writes).
+            pa = state / "price_alert_state.json"
+            fresh_local = (FIXED_NOW - timedelta(hours=2)).astimezone().strftime("%Y-%m-%d %H:%M")
+            pa.write_text(json.dumps({"updated": fresh_local}), encoding="utf-8")
+            kw["price_alert_state_path"] = pa
+        if "price_alert_cron_log_path" not in kw:
+            pl = state / "price_alerts.cron.log"
+            pl.write_text("ok\n", encoding="utf-8")
+            kw["price_alert_cron_log_path"] = pl
         return run_check(**kw)
 
     # --- Test 1: fresh last_success + fresh dump -> OK / exit 0 / no notify.
@@ -960,6 +1018,42 @@ def _run_tests() -> int:
         )
         check("(PW-7 g) no brain-reverted marker (healthy rebuild) -> exit 0 (no alert)", rc == 0)
         check("(PW-7 g) no brain-reverted marker -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 13 (PW-12 probe h): stale/missing price-alert run alerts; fresh state is quiet.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            price_alert_state_path=tmp / "missing_price_alert_state.json",
+            price_alert_cron_log_path=tmp / "missing_price_alerts.cron.log",
+        )
+        check("(PW-12 h) missing price-alert state -> exit 1", rc == 1)
+        check(
+            "(PW-12 h) missing price-alert state -> 'price-alerts' reason",
+            bool(notifier.calls) and "price-alerts" in notifier.calls[0][1],
+        )
+
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        pa = tmp / "price_alert_state.json"
+        pa.write_text(json.dumps({"updated": "2026-06-20 10:00"}), encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            price_alert_state_path=pa,
+            price_alert_cron_log_path=tmp / "missing.cron.log",
+            price_alert_max_age_hours=26,
+        )
+        check("(PW-12 h) 40h-old price-alert state -> exit 1", rc == 1)
 
     print()
     if failed == 0:

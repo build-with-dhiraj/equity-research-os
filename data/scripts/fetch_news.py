@@ -196,6 +196,28 @@ KNOWN_SYMBOL_ALIASES = {
     "IGI": "IGIL",
 }
 
+# Screener.in second source (PW-12): per-company announcements HTML on the company page.
+# Slug aliases mirror fetch_shareholding.KNOWN_SLUG_ALIASES (dashboard ticker -> screener slug).
+SCREENER_SOURCE = "screener.in"
+SCREENER_URL = "https://www.screener.in/company/{slug}/"
+KNOWN_SLUG_ALIASES = {
+    "IGI": "IGIL",
+}
+
+# Parse screener announcement list items (company page or /announcements/recent/<id>/ fragment).
+_SCREENER_ANN_LI_RE = re.compile(
+    r'<li class="overflow-wrap-anywhere">\s*'
+    r'<a href="([^"]+)"[^>]*>\s*'
+    r'([^<]+)'
+    r'(?:\s*<div class="ink-600 smaller">([^<]*?)</div>)?',
+    re.S,
+)
+# Screener date line prefix inside the smaller div: "1 Jul - description..."
+_SCREENER_DATE_PREFIX_RE = re.compile(
+    r"^\s*(\d{1,2})\s+([A-Za-z]{3})\s*-\s*",
+    re.I,
+)
+
 # Month-name -> number, for parsing NSE's an_dt "DD-Mon-YYYY HH:MM:SS".
 _MONTHS = {
     "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
@@ -528,6 +550,12 @@ def _description_for(subject: str, event_type: str) -> str:
     return f"NSE corporate announcement: {subj}. Filed disclosure; see linked exchange PDF."
 
 
+def _description_for_screener(subject: str) -> str:
+    """Neutral one-liner for screener-sourced items (no body text; citation is the PDF url)."""
+    subj = _collapse_ws(subject)
+    return f"Screener.in corporate announcement: {subj}. Filed disclosure; see linked PDF."
+
+
 def build_items_for_ticker(ticker: str, symbol: str, rows: list, *,
                            since_hours: int, now: datetime,
                            classify_fn, taxonomy,
@@ -630,6 +658,151 @@ def _slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")[:40] or "item"
 
 
+def resolve_slug(ticker: str) -> str:
+    """Dashboard ticker -> screener.in company slug (mirrors fetch_shareholding.resolve_slug)."""
+    return KNOWN_SLUG_ALIASES.get(ticker.upper(), ticker.upper())
+
+
+def parse_screener_smaller_date(detail: str, *, now: datetime) -> datetime | None:
+    """Parse the leading 'DD Mon -' prefix from a screener announcement detail line.
+
+    Screener omits the year on recent announcements; infer it from `now` (host-local, IST cron).
+    If the inferred date lands implausibly far in the future, roll back one year."""
+    line = (detail or "").strip().split("\n")[0]
+    m = _SCREENER_DATE_PREFIX_RE.match(line)
+    if not m:
+        return None
+    day, mon_raw = int(m.group(1)), m.group(2).lower()
+    mon = _MONTHS.get(mon_raw) or _MONTHS.get(mon_raw[:3])
+    if not mon:
+        return None
+    year = now.year
+    try:
+        dt = datetime(year, mon, day)
+    except ValueError:
+        return None
+    if dt > now + timedelta(hours=24) and mon > now.month:
+        try:
+            dt = datetime(year - 1, mon, day)
+        except ValueError:
+            return None
+    return dt
+
+
+def parse_screener_announcements(html: str) -> list[dict]:
+    """Extract announcement rows from screener company-page HTML (pure parse; no network)."""
+    rows: list[dict] = []
+    if not html:
+        return rows
+    for m in _SCREENER_ANN_LI_RE.finditer(html):
+        url = (m.group(1) or "").strip()
+        subject = _clean_subject(m.group(2) or "")
+        detail = (m.group(3) or "").strip()
+        if url and subject:
+            rows.append({"url": url, "subject": subject, "detail": detail})
+    return rows
+
+
+def fetch_screener_page(slug: str, *, timeout: int = 20, min_interval: float = 1.5) -> tuple[str | None, str]:
+    """GET screener.in company page for announcements. Degrade-safe; shares screener_polite budget."""
+    from screener_polite import mark_request, wait_turn
+
+    wait_turn(min_interval=min_interval)
+    url = SCREENER_URL.format(slug=slug)
+    req = urllib.request.Request(url, headers={"User-Agent": _UA,
+                                               "Accept-Language": "en-US,en;q=0.9"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            doc = r.read().decode("utf-8", "ignore")
+        mark_request()
+        return doc, "ok"
+    except urllib.error.HTTPError as e:
+        return None, f"http_{e.code}"
+    except urllib.error.URLError as e:
+        return None, f"urlerror:{getattr(e, 'reason', e)}"
+    except (TimeoutError, OSError) as e:
+        return None, f"neterror:{type(e).__name__}"
+
+
+def build_screener_items_for_ticker(ticker: str, slug: str, rows: list[dict], *,
+                                    since_hours: int, now: datetime,
+                                    classify_fn, taxonomy,
+                                    future_slack_hours: int = 24) -> tuple[list[dict], dict]:
+    """Window + classify + shape screener announcement rows into dump items."""
+    cutoff = now - timedelta(hours=since_hours)
+    future_cutoff = now + timedelta(hours=future_slack_hours)
+    stats = {"rows": len(rows), "no_date": 0, "windowed_out": 0, "future_dropped": 0,
+             "no_subject": 0, "no_attach": 0, "noise_dropped": 0, "info_dropped": 0, "kept": 0}
+
+    candidates: list[dict] = []
+    pdf_subjects: dict[str, set] = {}
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        subject = _clean_subject(row.get("subject") or "")
+        if not subject:
+            stats["no_subject"] += 1
+            continue
+        attach = (row.get("url") or "").strip()
+        if not attach:
+            stats["no_attach"] += 1
+            continue
+        dt = parse_screener_smaller_date(row.get("detail") or "", now=now)
+        if dt is None:
+            stats["no_date"] += 1
+            continue
+        if dt < cutoff:
+            stats["windowed_out"] += 1
+            continue
+        if dt > future_cutoff:
+            stats["future_dropped"] += 1
+            continue
+        canonical = canonicalize_subject(subject)
+        verdict = classify_subject(canonical, subject, classify_fn, taxonomy)
+        if verdict is None:
+            if is_noise_exact(canonical):
+                stats["noise_dropped"] += 1
+            else:
+                stats["info_dropped"] += 1
+            continue
+        event_type, _severity = verdict
+        candidates.append({"subject": subject, "canonical": canonical, "attach": attach,
+                           "dt": dt, "event_type": event_type})
+        pdf_subjects.setdefault(attach, set()).add(canonical)
+
+    items: list[dict] = []
+    for c in candidates:
+        attach = c["attach"]
+        if len(pdf_subjects.get(attach, ())) > 1:
+            url = f"{attach}#{_slug(c['canonical'])}"
+        else:
+            url = attach
+        title = f"{c['subject']} {_title_date_suffix(c['dt'])}"
+        items.append({
+            "title": title,
+            "description": _description_for_screener(c["subject"]),
+            "url": url,
+            "sentiment": "neutral",
+            "_subject": c["subject"],
+            "_event_type_hint": c["event_type"],
+            "_source_provider": SCREENER_SOURCE,
+        })
+        stats["kept"] += 1
+    return items, stats
+
+
+def _merge_news_items(primary: list[dict], secondary: list[dict]) -> list[dict]:
+    """Merge two item lists, deduping on url (primary wins on collision)."""
+    seen = {it.get("url") for it in primary if it.get("url")}
+    merged = list(primary)
+    for it in secondary:
+        url = it.get("url")
+        if url and url not in seen:
+            merged.append(it)
+            seen.add(url)
+    return merged
+
+
 # ---------------------------------------------------------------------------
 # Orchestrate the sweep (degrade-safe, rate-limited) — mirrors fetch_shareholding.fetch_universe
 # ---------------------------------------------------------------------------
@@ -640,6 +813,8 @@ def resolve_symbol(ticker: str) -> str:
 def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
                    limit: int | None = None,
                    fetch_fn=None,
+                   screener_fetch_fn=None,
+                   screener_enabled: bool = True,
                    now: datetime | None = None,
                    classify_fn=None, taxonomy=None) -> dict:
     """Fetch + window + classify + shape items for each ticker. Returns the full dump dict.
@@ -647,8 +822,9 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
     DEGRADE-SAFE per ticker: a fetch failure / empty feed / no material row is recorded in
     `_meta.skipped` with a reason and the ticker is omitted from `tickers` — NEVER fabricated.
     `fetch_fn(symbol)` is injectable so --test drives it with fixture JSON (no network); the default
-    builds ONE cookie-primed opener and reuses it across the sweep. `now` is injectable for
-    deterministic windowing in tests. `classify_fn`/`taxonomy` default to the live 70 classifier.
+    builds ONE cookie-primed opener and reuses it across the sweep. `screener_fetch_fn(slug)` is
+    similarly injectable for offline screener tests. `now` is injectable for deterministic windowing
+    in tests. `classify_fn`/`taxonomy` default to the live 70 classifier.
     """
     if now is None:
         now = datetime.now()
@@ -663,10 +839,17 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
         def fetch_fn(symbol):  # noqa: E306 — local binding on purpose
             return fetch_announcements(symbol, opener=opener)
 
+    if screener_enabled and screener_fetch_fn is None:
+        def screener_fetch_fn(slug):  # noqa: E306
+            return fetch_screener_page(slug, min_interval=sleep_s)
+
     out_tickers: dict[str, dict] = {}
     skipped: list[dict] = []
     fetched = 0
-    fetch_failures = 0        # requested tickers whose FETCH returned None (network/parse failure)
+    fetch_failures = 0        # requested tickers whose NSE FETCH returned None
+    screener_fetch_failures = 0
+    screener_items_total = 0
+    nse_items_total = 0
     # Seed the aggregate counter from a fresh (empty-input) stats dict so its keys ALWAYS match
     # build_items_for_ticker's output shape (adding a new stat there can never silently drop it here).
     _, _empty_stats = build_items_for_ticker(
@@ -676,53 +859,74 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
 
     for idx, ticker in enumerate(work):
         symbol = resolve_symbol(ticker)
+        slug = resolve_slug(ticker)
         rows, note = fetch_fn(symbol)
         fetched += 1
+        nse_items: list[dict] = []
         if rows is None:
-            fetch_failures += 1        # a NETWORK/fetch failure for this ticker (rows came back None)
-            skipped.append({"ticker": ticker, "symbol": symbol, "reason": note})
-            print(f"[news][skip] {ticker} (symbol={symbol}): fetch {note}", file=sys.stderr)
+            fetch_failures += 1
+            print(f"[news][skip] {ticker} (symbol={symbol}): NSE fetch {note}", file=sys.stderr)
         else:
-            items, stats = build_items_for_ticker(
+            nse_items, stats = build_items_for_ticker(
                 ticker, symbol, rows, since_hours=since_hours, now=now,
                 classify_fn=classify_fn, taxonomy=taxonomy)
             for k in agg:
                 agg[k] += stats.get(k, 0)
-            if not items:
-                skipped.append({"ticker": ticker, "symbol": symbol,
-                                "reason": f"no_material_in_window "
-                                          f"(rows={stats['rows']}, windowed_out={stats['windowed_out']}, "
-                                          f"future_dropped={stats['future_dropped']}, "
-                                          f"noise={stats['noise_dropped']}, info={stats['info_dropped']})"})
-                print(f"[news][skip] {ticker}: 0 material in last {since_hours}h "
-                      f"(rows={stats['rows']}, in-window kept=0)")
+        nse_items_total += len(nse_items)
+
+        screener_items: list[dict] = []
+        html: str | None = None
+        s_note = ""
+        if screener_enabled and screener_fetch_fn is not None:
+            html, s_note = screener_fetch_fn(slug)
+            if html is None:
+                screener_fetch_failures += 1
+                print(f"[news][screener-skip] {ticker} (slug={slug}): fetch {s_note}",
+                      file=sys.stderr)
             else:
-                out_tickers[ticker] = {"symbol": symbol, "news": items}
-                subjects = ", ".join(sorted({it["_event_type_hint"] for it in items}))
-                print(f"[news][ok]   {ticker}: {len(items)} material announcement(s) "
-                      f"in last {since_hours}h [{subjects}]")
-        # politeness: sleep BETWEEN requests, not after the last one
+                scr_rows = parse_screener_announcements(html)
+                screener_items, _scr_stats = build_screener_items_for_ticker(
+                    ticker, slug, scr_rows, since_hours=since_hours, now=now,
+                    classify_fn=classify_fn, taxonomy=taxonomy)
+                screener_items_total += len(screener_items)
+
+        items = _merge_news_items(nse_items, screener_items)
+        if not items:
+            reason_parts = []
+            if rows is None:
+                reason_parts.append(f"nse_fetch={note}")
+            elif not nse_items:
+                reason_parts.append("nse_no_material_in_window")
+            if screener_enabled and screener_fetch_fn is not None:
+                if html is None:
+                    reason_parts.append(f"screener_fetch={s_note}")
+                elif not screener_items:
+                    reason_parts.append("screener_no_material_in_window")
+            skipped.append({"ticker": ticker, "symbol": symbol, "slug": slug,
+                            "reason": "; ".join(reason_parts) or "no_material_in_window"})
+            print(f"[news][skip] {ticker}: 0 material in last {since_hours}h "
+                  f"(nse={len(nse_items)}, screener={len(screener_items)})")
+        else:
+            out_tickers[ticker] = {"symbol": symbol, "slug": slug, "news": items}
+            subjects = ", ".join(sorted({it["_event_type_hint"] for it in items}))
+            print(f"[news][ok]   {ticker}: {len(items)} material announcement(s) "
+                  f"in last {since_hours}h [{subjects}]")
+        # politeness: sleep BETWEEN tickers (NSE spacing; screener.in spacing is cross-script)
         if sleep_s > 0 and idx < len(work) - 1:
             time.sleep(sleep_s)
 
     total_items = sum(len(v["news"]) for v in out_tickers.values())
-    # TOTAL FETCH FAILURE = at least one requested ticker AND every requested ticker's FETCH failed
-    # (rows None) for a network/parse reason. This is the "blind" outage (a total NSE block/outage):
-    # the dump would otherwise be written fresh-but-empty and slip the time-based freshness gate. A
-    # QUIET DAY (some/all fetches SUCCEEDED but found 0 material) is NOT a total fetch failure —
-    # fetch_failures < len(work) there — so it stays exit 0 / fresh. Guard len(work)>0 so an EMPTY
-    # universe (nothing requested) is not spuriously flagged as an outage.
     total_fetch_failure = bool(work) and fetch_failures >= len(work)
     dump = {
         "_meta": {
             "artifact": "news_dump_auto",
             "source": NEWS_SOURCE,
             "source_tag": NEWS_SOURCE,
-            "description": ("Headless Tier-0 corporate-announcement dump from the NSE "
-                            "corporate-announcements API. REAL dated+cited filings only; windowed "
-                            "to the last N hours; classified on the SUBJECT via 70.classify(); "
-                            "NOISE subjects dropped. Primary news dump for 70_detect_material_events. "
-                            "Never fabricates a date, number, or citation."),
+            "description": ("Headless Tier-0 corporate-announcement dump from NSE + screener.in. "
+                            "REAL dated+cited filings only; windowed to the last N hours; classified "
+                            "on the SUBJECT via 70.classify(); NOISE subjects dropped. Primary news "
+                            "dump for 70_detect_material_events. Never fabricates a date, number, or "
+                            "citation."),
             "fetched_at": now.astimezone().isoformat(timespec="seconds"),
             "fetched_by": "fetch_news.py",
             "since_hours": since_hours,
@@ -736,9 +940,18 @@ def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,
             "total_items": total_items,
             "row_stats": agg,
             "skipped": skipped,
+            "provenance": {
+                "nse": {"source": NEWS_SOURCE, "items": nse_items_total},
+                "screener": {
+                    "source": SCREENER_SOURCE,
+                    "items": screener_items_total,
+                    "fetch_failures": screener_fetch_failures,
+                    "enabled": screener_enabled,
+                },
+            },
             "item_shape": ("{title, description, url, sentiment} — date embedded at end of title "
-                           "as '- DD Mon, YYYY' (the REAL an_dt filed date); url = the real "
-                           "attchmntFile PDF; description is keyword-bleed-free (NOT attchmntText)"),
+                           "as '- DD Mon, YYYY' (the REAL filed date); url = the real PDF; "
+                           "description is keyword-bleed-free (NOT body text)"),
         },
         "tickers": out_tickers,
     }
@@ -1040,7 +1253,7 @@ def _test() -> int:
           "future_dropped" in fetch_universe(
               ["FUTX"], since_hours=48, sleep_s=0,
               fetch_fn=lambda s: (_fixture_future_dated(), "ok"), now=_TEST_NOW,
-              classify_fn=classify_fn, taxonomy=taxonomy)["_meta"]["row_stats"])
+              classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)["_meta"]["row_stats"])
 
     # ---- CHEAP-HARDENING #3: same-PDF fragment fold is ORDER-INDEPENDENT ----
     # Build the dedup keys (urls) for the collision group in feed order AND reversed; the
@@ -1076,16 +1289,16 @@ def _test() -> int:
         return None, "neterror:Timeout"           # FLAKY -> skip
     dump = fetch_universe(["GOODX", "EMPTYX", "GONE", "FLAKY"],
                           since_hours=48, sleep_s=0, fetch_fn=fake_fetch, now=_TEST_NOW,
-                          classify_fn=classify_fn, taxonomy=taxonomy)
+                          classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     check("only GOODX has news", list(dump["tickers"].keys()) == ["GOODX"])
     check("GOODX has 4 material items", len(dump["tickers"]["GOODX"]["news"]) == 4)
     check("3 tickers skipped (empty/404/neterror)", dump["_meta"]["tickers_skipped"] == 3)
     skip_reasons = {s["ticker"]: s["reason"] for s in dump["_meta"]["skipped"]}
-    check("404 ticker skipped with http_404", skip_reasons.get("GONE") == "http_404")
+    check("404 ticker skipped with http_404", "http_404" in skip_reasons.get("GONE", ""))
     check("net-error ticker skipped (no fabrication)",
-          skip_reasons.get("FLAKY", "").startswith("neterror"))
+          "neterror" in skip_reasons.get("FLAKY", ""))
     check("empty-feed ticker skipped (no_material_in_window)",
-          skip_reasons.get("EMPTYX", "").startswith("no_material_in_window"))
+          "nse_no_material_in_window" in skip_reasons.get("EMPTYX", ""))
     check("_meta.source is nseindia", dump["_meta"]["source"] == NEWS_SOURCE)
     check("_meta.fetched_at present", bool(dump["_meta"]["fetched_at"]))
     check("_meta.since_hours recorded", dump["_meta"]["since_hours"] == 48)
@@ -1119,7 +1332,7 @@ def _test() -> int:
     def all_fail_403(symbol):
         return None, "http_403"
     outage = fetch_universe(["A", "B", "C"], since_hours=48, sleep_s=0, fetch_fn=all_fail_403,
-                            now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+                            now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     check("(A) all-403 outage -> _meta.total_fetch_failure True",
           outage["_meta"]["total_fetch_failure"] is True)
     check("(A) all-403 outage -> fetch_failures == tickers_requested (3)",
@@ -1131,7 +1344,7 @@ def _test() -> int:
     def all_quiet(symbol):
         return [], "ok"
     quiet = fetch_universe(["A", "B", "C"], since_hours=48, sleep_s=0, fetch_fn=all_quiet,
-                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     check("(B) quiet day (all fetch OK, 0 material) -> _meta.total_fetch_failure False",
           quiet["_meta"]["total_fetch_failure"] is False)
     check("(B) quiet day -> fetch_failures == 0 (nothing failed to fetch)",
@@ -1141,7 +1354,7 @@ def _test() -> int:
 
     # (C) EMPTY UNIVERSE: nothing requested -> not spuriously flagged as an outage.
     empty = fetch_universe([], since_hours=48, sleep_s=0, fetch_fn=all_fail_403,
-                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     check("(C) empty universe -> total_fetch_failure False (guarded by len(work)>0)",
           empty["_meta"]["total_fetch_failure"] is False)
 
@@ -1164,7 +1377,7 @@ def _test() -> int:
 
     # ---- windowing knob: since_hours=6 keeps only the <6h rows ----
     dump6 = fetch_universe(["GOODX"], since_hours=6, sleep_s=0, fetch_fn=fake_fetch,
-                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+                           now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     # In _fixture_rows, the fresh (3h) rows survive 6h; the 10h DEAL is now windowed out.
     kept6 = {it["_subject"] for it in dump6["tickers"].get("GOODX", {}).get("news", [])}
     check("since_hours=6 drops the 10h-old order (tighter window)",
@@ -1238,7 +1451,7 @@ def _test() -> int:
     pb_dump = fetch_universe(
         ["PBALLOT"], since_hours=48, sleep_s=0,
         fetch_fn=lambda s: (_fixture_postal_ballot(), "ok"), now=_TEST_NOW,
-        classify_fn=classify_fn, taxonomy=taxonomy)
+        classify_fn=classify_fn, taxonomy=taxonomy, screener_enabled=False)
     pb_path = tmp / "pb.json"
     pb_path.write_text(json.dumps(pb_dump), encoding="utf-8")
     pb_db = tmp / "pb.sqlite"
@@ -1253,6 +1466,56 @@ def _test() -> int:
           pb_heads.get("Results of Postal Ballot") == ("RESULTS", "MATERIAL"))
     check("#1 e2e: the noise/notice postal-ballot rows did NOT reach the index",
           "Notice of Postal Ballot" not in pb_heads and "Postal Ballot" not in pb_heads)
+
+    # ---- PW-12: screener.in second provider (offline fixture; degrade-safe) ----
+    def _fixture_screener_html() -> str:
+        return '''
+        <ul class="list-links">
+          <li class="overflow-wrap-anywhere">
+            <a href="https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=scr_obm.pdf"
+               target="_blank" rel="noopener noreferrer">
+              Outcome of Board Meeting
+              <div class="ink-600 smaller">30 Jun - Board approved unaudited Q1 results.</div>
+            </a>
+          </li>
+          <li class="overflow-wrap-anywhere">
+            <a href="https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=scr_tw.pdf"
+               target="_blank" rel="noopener noreferrer">
+              Closure of Trading Window
+              <div class="ink-600 smaller">28 Jun - Trading window closed until results.</div>
+            </a>
+          </li>
+        </ul>'''
+
+    scr_rows = parse_screener_announcements(_fixture_screener_html())
+    check("screener parse finds 2 announcement rows", len(scr_rows) == 2)
+    scr_items, scr_stats = build_screener_items_for_ticker(
+        "SCRX", "SCRX", scr_rows, since_hours=48, now=_TEST_NOW,
+        classify_fn=classify_fn, taxonomy=taxonomy)
+    check("screener keeps material Outcome of Board Meeting", len(scr_items) == 1)
+    check("screener drops Trading Window noise",
+          scr_items and "Outcome of Board Meeting" in scr_items[0]["title"])
+    check("screener item cites real PDF url",
+          scr_items[0]["url"].startswith("https://www.bseindia.com/stockinfo/"))
+    check("screener description is neutral (no body bleed)",
+          "Q1 results" not in scr_items[0]["description"])
+
+    def fake_screener_only(slug):
+        if slug == "SCONLY":
+            return _fixture_screener_html(), "ok"
+        return None, "http_404"
+
+    scr_dump = fetch_universe(
+        ["SCONLY"], since_hours=48, sleep_s=0,
+        fetch_fn=lambda s: ([], "ok"),
+        screener_fetch_fn=fake_screener_only, screener_enabled=True,
+        now=_TEST_NOW, classify_fn=classify_fn, taxonomy=taxonomy)
+    check("screener-only ticker surfaces via 2nd provider",
+          "SCONLY" in scr_dump["tickers"] and len(scr_dump["tickers"]["SCONLY"]["news"]) == 1)
+    check("_meta.provenance.screener items recorded",
+          scr_dump["_meta"]["provenance"]["screener"]["items"] == 1)
+    check("_meta.provenance.nse items recorded (0 here)",
+          scr_dump["_meta"]["provenance"]["nse"]["items"] == 0)
 
     shutil.rmtree(tmp, ignore_errors=True)
 

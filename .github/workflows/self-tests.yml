@@ -69,6 +69,7 @@ jobs:
           $PY "$ROOT/data/scripts/70_detect_material_events.py" --test
           $PY "$ROOT/data/scripts/72_verify_refresh.py" --test
           $PY "$ROOT/data/scripts/heartbeat_check.py" --test
+          $PY "$ROOT/data/scripts/fetch_news.py" --test
           $PY "$ROOT/data/scripts/decision_ledger.py" --test
           $PY "$ROOT/data/scripts/coln_verdict_word.py" --test
 
@@ -82,5 +83,5 @@ jobs:
       #   32_consult_brain.py --self-test (brain daemon)
       #   78_verify_dashboard_why.py --test (heavy synthesis fixtures)
       #   77_synthesize_dashboard_why.py --test (brain path)
-      #   fetch_*.py --test (network)
+      #   fetch_news.py --test — in CI (offline fixtures only)
       #   87_build_digest.py --test (large fixture I/O)
