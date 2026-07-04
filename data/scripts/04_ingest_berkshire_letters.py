@@ -8,6 +8,16 @@ Output: vault/mentors/warren-buffett/raw/berkshire-letter-YYYY.md
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import gzip
 import hashlib
@@ -23,14 +33,13 @@ import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import enqueue_failure, load_token, run_chain_for_task  # noqa: E402
 
-RAW_DIR = ROOT / "vault/mentors/warren-buffett/raw"
-PDF_CACHE = ROOT / "data/scratch/berkshire-letters"
-MANIFEST = ROOT / "data/manifests/berkshire-letters.json"
+RAW_DIR = REPO_ROOT / "vault/mentors/warren-buffett/raw"
+PDF_CACHE = REPO_ROOT / "data/scratch/berkshire-letters"
+MANIFEST = REPO_ROOT / "data/manifests/berkshire-letters.json"
 
 # Letters published annually; skip 2025 until published
 YEARS = list(range(1977, 2025))

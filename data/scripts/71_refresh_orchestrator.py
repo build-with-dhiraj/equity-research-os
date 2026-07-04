@@ -56,6 +56,17 @@ STANDARD LIBRARY + repo modules only.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from thresholds import REQ_MOS_BY_CONV, ONBOARD_RECENT_DAYS, BACKFILL_DAYS, DRAIN_BUDGET, FRESH_EVENT_GRACE_DAYS, CYCLE_CONSULT_BUDGET  # noqa: E402
 import argparse
 import json
 import re
@@ -66,9 +77,6 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
 PENDING_DIR = STATE_DIR / "pending_reviews"
 REFRESH_LOG = STATE_DIR / "refresh_log.jsonl"
@@ -89,7 +97,6 @@ import decision_ledger  # noqa: E402
 # Severity ordering, mirrors 70_detect_material_events.py.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
 # Conviction → required MoS (mirrors dossier_fm.REQ_MOS_BY_CONV; used to build head_patch).
-REQ_MOS_BY_CONV = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
 
 # ---------------------------------------------------------------------------
 # PW-20: event-lifecycle constants (checked ≠ processed; onboard backfill; drain).
@@ -99,12 +106,9 @@ REQ_MOS_BY_CONV = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
 # that starts BACKFILL_DAYS before its grade date, so the pre-onboard filings that justified
 # onboarding are visible on the first cycle instead of being cut off at `graded`. This bounds the
 # FETCH window only — the regrade queue (open_triage_events) is NOT event_date-gated at all.
-ONBOARD_RECENT_DAYS = 7        # "freshly onboarded" = graded within this many days
-BACKFILL_DAYS = 90             # first-cycle window starts graded − this many days
 # DRAIN (--drain-dry-run): the founder-gated backlog planner. RED first, then MATERIAL, oldest
 # event_date first within severity; sliced into ~DRAIN_BUDGET consults/day. The dry-run consults
 # NOTHING; an actual drain start is gated behind DRAIN_GO=1 (default OFF).
-DRAIN_BUDGET = 25              # ~consults/day the founder-gated drain would spend
 # ---------------------------------------------------------------------------
 # PW-20 review fix (PR #70): the decoupled triage queue must NOT turn the armed daily cron into
 # an un-gated drain (pre-fix, one `71 --apply` pass would have consulted EVERY backlog-bearing
@@ -117,13 +121,11 @@ DRAIN_BUDGET = 25              # ~consults/day the founder-gated drain would spe
 # events are consulted ONLY under env DRAIN_GO=1 (the founder-gated drain), otherwise held at
 # applied_state='new' — which 72's stale-backlog gate keeps reporting NOT DONE. That is the
 # intended honest state until the founder flips the flag.
-FRESH_EVENT_GRACE_DAYS = 2
 # CYCLE_CONSULT_BUDGET — hard cap on consult-bearing events processed in ONE run() cycle, SHARED
 # across the fresh phase and the drain phase. 74_token_guard is a PRE/POST gate only (it blocks
 # the NEXT cycle after an overrun; it cannot stop THIS one mid-run), so this in-run cap is what
 # actually bounds a single pass: ~8k tokens/consult × 25 ≈ 200k ≈ 74's per-cycle ceiling. Kept
 # equal to DRAIN_BUDGET so the dry-run planner's "days to drain" math matches what run() does.
-CYCLE_CONSULT_BUDGET = 25
 
 
 # ---------------------------------------------------------------------------

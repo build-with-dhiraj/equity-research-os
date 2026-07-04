@@ -2,15 +2,24 @@
 """Compare CIO Core execution vs democratic board outcomes."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import csv
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent.parent
-CORE_CSV = ROOT / "extracted/portfolio/sell_sweep_execution_core.csv"
-DEMO_JSON = ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
-OUT = ROOT / "extracted/portfolio/cio_vs_democratic_diff.csv"
+CORE_CSV = REPO_ROOT / "extracted/portfolio/sell_sweep_execution_core.csv"
+DEMO_JSON = REPO_ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
+OUT = REPO_ROOT / "extracted/portfolio/cio_vs_democratic_diff.csv"
 
 
 def load_core() -> dict[str, dict]:

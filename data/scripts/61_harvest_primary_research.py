@@ -47,6 +47,16 @@ the Reddit-MCP / synthesis TODOs so the agent can finish by hand.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import html
 import importlib.util
@@ -60,7 +70,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                      # /Users/Dhiraj/dev/invest
 CAPTURES_DIR = REPO_ROOT / "extracted/research/source_captures"
 RAW_CACHE_ROOT = REPO_ROOT / "data/apify_runs/_primary_research"
 

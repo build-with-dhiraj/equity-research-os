@@ -29,6 +29,16 @@ snapshot is a louder warning.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 import sys
@@ -36,9 +46,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
 POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 SNAPSHOT = REPO_ROOT / "data" / "manifests" / "held_universe.json"
 DASHBOARD_SNAPSHOT = REPO_ROOT / "data" / "manifests" / "dashboard_universe.json"
 

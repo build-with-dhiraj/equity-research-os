@@ -34,6 +34,17 @@ CLI
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import spreadsheet_id, tab_gid, tab_title  # noqa: E402
 import argparse
 import json
 import os
@@ -44,14 +55,11 @@ import tempfile
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
-BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
 NODE_BIN = os.environ.get("NODE_BIN", "node")
 WRITER = BRIDGE / "patch_deep_cells.mjs"
 
-SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
-DEEP_GID = "508986127"
+SPREADSHEET_ID = spreadsheet_id()
+DEEP_GID = str(tab_gid("deep"))
 DEEP_TAB = "Buffett-Munger Deep Ranking"
 
 # Deep sheet column map (0-based) — pinned against the live header row:

@@ -1,14 +1,22 @@
 """Shared dossier frontmatter parse/load utilities."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from thresholds import REQ_MOS_BY_CONV  # noqa: E402
 import re
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-DOSSIER_DIR = ROOT / "vault/research/dossiers"
 VALID_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"})
 MOS_MISSING = -9999.0
-REQ_MOS_BY_CONV = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
 
 
 def parse_frontmatter(text: str) -> dict[str, str]:

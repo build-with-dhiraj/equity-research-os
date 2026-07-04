@@ -85,6 +85,18 @@ USAGE
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import yahoo_symbol, yahoo_overrides
+NSE_OVERRIDES = yahoo_overrides()  # noqa: E402
 import argparse
 import json
 import math
@@ -96,10 +108,8 @@ from pathlib import Path
 
 warnings.filterwarnings("ignore")
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCRIPT_DIR = ROOT / "data" / "scripts"
-STATE_DIR = ROOT / "data" / "state"
-CONFIG_DIR = ROOT / "data" / "config"
+STATE_DIR = REPO_ROOT / "data" / "state"
+CONFIG_DIR = REPO_ROOT / "data" / "config"
 OUT = STATE_DIR / "fundamentals_timeseries.json"
 AT_GRADE_OUT = STATE_DIR / "fundamentals_at_grade.json"
 TAXONOMY_FILE = CONFIG_DIR / "event_taxonomy.json"
@@ -109,17 +119,6 @@ sys.path.insert(0, str(SCRIPT_DIR))
 # NSE symbol overrides (verbatim from fetch_fundamentals_sweep — where the dashboard ticker
 # != "<ticker>.NS" on Yahoo). Each verified against the dossier company name; a wrong listing
 # would fabricate the wrong company's fundamentals.
-NSE_OVERRIDES = {
-    "M&M": "M&M.NS",
-    "IGI": "IGIL.NS",            # International Gemological Institute (India) Ltd (FOREVER hold)
-    "AJAX": "AJAXENGG.NS",       # Ajax Engineering Ltd
-    "ECOS": "ECOSMOBLTY.NS",     # ECOS (India) Mobility & Hospitality Ltd
-    "MSTC": "MSTCLTD.NS",        # MSTC Ltd (PSU e-commerce/e-auction)
-    "SHARDA": "SHARDACROP.NS",   # Sharda Cropchem Ltd (agrochem; NOT SHARDAMOTR)
-    "SHILCHAR": "SHILCTECH.NS",  # Shilchar Technologies Ltd
-    "TINNA": "TINNARUBR.NS",     # Tinna Rubber & Infrastructure Ltd
-}
-
 # --- crack-rule thresholds (documented; tune-in-one-place) --------------------------------
 MIN_SERIES = 3               # need >=3 annual points to judge a trend at all
 CRACK_STREAK = 2             # a "declining streak" means >=2 consecutive down periods
@@ -665,7 +664,7 @@ def fetch_one(ticker: str) -> dict:
     yfinance/pandas (mirrors fetch_fundamentals_sweep)."""
     import yfinance as yf                       # LAZY — pure logic + --test never import this
 
-    sym = NSE_OVERRIDES.get(ticker.upper(), f"{ticker.upper()}.NS")
+    sym = yahoo_symbol(ticker)
     as_of = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     base = {"symbol": sym, "source": "yfinance-statements", "as_of": as_of}
 

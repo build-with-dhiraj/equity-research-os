@@ -27,6 +27,16 @@ USAGE:
   python 44_price_alerts.py --reset   # wipe state (force re-notify everything)
 """
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import os
@@ -39,8 +49,6 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-REPO_ROOT = Path(__file__).resolve().parent.parent.parent  # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
 STATE_FILE = STATE_DIR / "price_alert_state.json"
 LOG_FILE = STATE_DIR / "price_alerts.log"
 

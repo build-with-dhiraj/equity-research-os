@@ -9,14 +9,23 @@ State: data/state/screener_polite.json  {last_request_at: ISO-with-offset}
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import time
 from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
-DEFAULT_STATE = REPO_ROOT / "data" / "state" / "screener_polite.json"
+DEFAULT_STATE = STATE_DIR / "screener_polite.json"
 DEFAULT_MIN_INTERVAL_S = 1.5
 
 

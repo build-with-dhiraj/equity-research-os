@@ -2,19 +2,28 @@
 """Regenerate sell-sweep.canvas.tsx DATA from sell_sweep_decisions.json."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-DEC = ROOT / "extracted/portfolio/sell_sweep_decisions.json"
-BRAIN = ROOT / "extracted/portfolio/sell_sweep_brain_notes.json"
-DEMO = ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
-DEMO_SUM = ROOT / "extracted/portfolio/democratic_sell_summary.json"
+DEC = REPO_ROOT / "extracted/portfolio/sell_sweep_decisions.json"
+BRAIN = REPO_ROOT / "extracted/portfolio/sell_sweep_brain_notes.json"
+DEMO = REPO_ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
+DEMO_SUM = REPO_ROOT / "extracted/portfolio/democratic_sell_summary.json"
 # NOTE: the original Cursor-canvas host (~/.cursor/projects/.../canvases/) is DEFUNCT —
 # Cursor was uninstalled and that path no longer exists. This script now writes the
 # regenerated canvas data to an in-repo location so it still produces an artifact;
 # the live .tsx canvas viewer feature is no longer wired up.
-CANVAS = Path("/Users/Dhiraj/dev/invest/extracted/portfolio/sell-sweep.canvas.tsx")
+CANVAS = EXTRACTED_DIR / "portfolio/sell-sweep.canvas.tsx"
 
 
 def pnl(d: dict) -> float | None:

@@ -46,6 +46,17 @@ STANDARD LIBRARY ONLY.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import held_company_aliases  # noqa: E402
 import argparse
 import json
 import re
@@ -54,46 +65,14 @@ from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
-MANIFEST_DIR = REPO_ROOT / "data" / "manifests"
-SNAPSHOT = MANIFEST_DIR / "held_universe.json"
+SNAPSHOT = MANIFESTS_DIR / "held_universe.json"
 
 # Held names whose INDmoney `investment` string does NOT normalize-match the dossier
 # `company:` field, but which DO have repo research (a positions/*.md or dossier under the
 # given ticker). Verified 2026-06-22 against vault/positions/*.md company fields. Extend
 # this map only with a verified ticker — never guess.
-ALIAS_MAP = {
-    "Billionbrains Garage Ventures Ltd": "GROWW",
-    # Zomato→Eternal rename (canonical migration complete): the dossier now lives at
-    # vault/research/dossiers/ETERNAL.md (ticker ETERNAL, company "Eternal Ltd (formerly
-    # Zomato)", aliases:[ZOMATO]). The held INDmoney name is "Eternal Ltd", which normalizes
-    # to `eternal` and does NOT match the dossier company `eternalformerlyzomato`, so the
-    # dossier-authority path misses it — this ALIAS_MAP fallback bridges "Eternal Ltd"→ETERNAL.
-    # The LOCKED dashboard's col-B still reads "ZOMATO"; sync_dashboard_extras.js is now
-    # alias-aware (resolves ZOMATO→ETERNAL.md via the dossier `aliases` field) so the Why
-    # still publishes. (positions/ETERNAL.md is a separate position note, not the grade authority.)
-    "Eternal Ltd": "ETERNAL",
-    "Federal Bank Ltd": "FEDERALBNK",
-    "Inventurus Knowledge Solutions Ltd": "IKS",
-    "NMDC Ltd": "NMDC",
-    "Rail Vikas Nigam Ltd": "RVNL",
-    "Railtel Corporation of India Ltd": "RAILTEL",
-    "Reliance Industries Ltd": "RELIANCE",
-    "Sterlite Technologies Ltd": "STLTECH",
-    "Tata Communications Ltd": "TATACOMM",
-    "Time Technoplast Ltd": "TIMETECHNO",
-    "Titagarh Rail Systems Ltd": "TITAGARH",
-    # Vedanta demerger: INDmoney lists the parent + 4 one-unit demerger stubs as separate
-    # rows; the VEDL dossier covers the consolidated entity, so all map to VEDL. (Generic
-    # normalization can't resolve these — each stub name is genuinely distinct.)
-    "Vedanta Ltd": "VEDL",
-    "Vedanta Aluminium Metal Ltd": "VEDL",
-    "Vedanta Iron & Steel Ltd": "VEDL",
-    "Vedanta Oil and Gas Ltd": "VEDL",
-    "Vedanta Power Ltd": "VEDL",
-}
+ALIAS_MAP = held_company_aliases()
 
 _SUFFIXES = (" ltd", " limited", " ltd.", " corporation", " corp", " company",
              " (india)", " plc")

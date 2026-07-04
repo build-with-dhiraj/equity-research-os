@@ -85,6 +85,16 @@ consult is shelled out (independent process), exactly like 72.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import re
@@ -93,11 +103,8 @@ import sys
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
 SYN_DIR = REPO_ROOT / "extracted" / "portfolio" / "why_synthesis"
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
-MANIFEST_DIR = REPO_ROOT / "data" / "manifests"
-RECALL_ARTIFACT = MANIFEST_DIR / "recall-lancedb-after.json"
+RECALL_ARTIFACT = MANIFESTS_DIR / "recall-lancedb-after.json"
 VAULT = REPO_ROOT / "vault"
 
 COL_N_MAX = 320             # independent constant; mirrors the extractor clamp

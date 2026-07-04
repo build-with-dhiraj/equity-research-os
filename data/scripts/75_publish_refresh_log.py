@@ -37,6 +37,17 @@ STANDARD LIBRARY ONLY (json, argparse, datetime, os, pathlib).
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import spreadsheet_id, tab_gid, tab_title  # noqa: E402
 import argparse
 import json
 import os
@@ -47,8 +58,6 @@ from datetime import date, datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
 REFRESH_LOG = STATE_DIR / "refresh_log.jsonl"
 PENDING_DIR = STATE_DIR / "pending_reviews"
 
@@ -57,15 +66,15 @@ PENDING_DIR = STATE_DIR / "pending_reviews"
 # resolves the 🔄 tab BY TITLE, hard-guards the gid (≠ dashboard), auto-backs-up, and
 # snapshots a before/after checksum of the LOCKED dashboard as the untouched-backstop.
 NODE_BIN = os.environ.get("NODE_BIN", "node")
-NODE_WRITER = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/publish_refresh_log.mjs")
+NODE_WRITER = BRIDGE / "publish_refresh_log.mjs"
 BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
 
 # ---------------------------------------------------------------------------
 # LOCKED Action Dashboard identity — the gid-guard's forbidden target.
 # These are held here so the publisher can ASSERT it never writes the dashboard.
 # ---------------------------------------------------------------------------
-DASHBOARD_FILE_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
-DASHBOARD_GID = "1722681272"     # 🎯 Action Dashboard tab — NEVER a write target here
+DASHBOARD_FILE_ID = spreadsheet_id()
+DASHBOARD_GID = str(tab_gid("dashboard"))     # 🎯 Action Dashboard tab — NEVER a write target here
 
 REFRESH_TAB_TITLE = "🔄 Refresh Log"
 COLUMNS = ["Ticker", "Event date", "Type", "Severity", "Source",

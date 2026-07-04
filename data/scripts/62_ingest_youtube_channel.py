@@ -41,6 +41,16 @@ AZURE_OPENAI_* (distill + checker). Load with `set -a && source .env && set +a`.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import importlib.util
 import json
@@ -53,7 +63,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                 # /Users/Dhiraj/dev/invest
 VAULT = REPO_ROOT / "vault"
 PERSPECTIVES_ROOT = VAULT / "perspectives"
 MANIFEST_PATH = REPO_ROOT / "data/manifests/youtube-scope-c.json"

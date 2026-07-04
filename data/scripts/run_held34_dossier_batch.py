@@ -9,6 +9,16 @@ Usage:
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import re
@@ -32,14 +42,12 @@ from extract_dashboard_why import extract_why_from_dossier
 from run_head_window_batch import collect_slugs, run_brain
 from v2_grade_schema import load_grill_slugs, normalize_slug, validate_grade
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCOPE = ROOT / "extracted/portfolio/stage0_scope_held34.json"
-MODEL_MAP = ROOT / "extracted/portfolio/head_window_model_map_held34.json"
-FUND = ROOT / "extracted/portfolio/fundamentals_held34.json"
-GRADES_DIR = ROOT / "extracted/portfolio/held34_grades"
-PROGRESS = ROOT / "extracted/portfolio/held34_dossier_progress.json"
-DOSSIER_DIR = ROOT / "vault/research/dossiers"
-PYTHON = ROOT / ".venv/bin/python"
+SCOPE = REPO_ROOT / "extracted/portfolio/stage0_scope_held34.json"
+MODEL_MAP = REPO_ROOT / "extracted/portfolio/head_window_model_map_held34.json"
+FUND = REPO_ROOT / "extracted/portfolio/fundamentals_held34.json"
+GRADES_DIR = REPO_ROOT / "extracted/portfolio/held34_grades"
+PROGRESS = REPO_ROOT / "extracted/portfolio/held34_dossier_progress.json"
+PYTHON = REPO_ROOT / ".venv/bin/python"
 
 
 def load_progress() -> dict:

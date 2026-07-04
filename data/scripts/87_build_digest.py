@@ -88,6 +88,16 @@ USAGE
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import importlib.util
 import json
@@ -98,13 +108,11 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCRIPT_DIR = ROOT / "data" / "scripts"
-STATE_DIR = ROOT / "data" / "state"
+STATE_DIR = REPO_ROOT / "data" / "state"
 
 SIGNALS_FILE = STATE_DIR / "dislocation_signals.json"
 EVENT_DB = STATE_DIR / "event_index.sqlite"
-DIGEST_MD = ROOT / "DIGEST.md"                       # repo-root deliverable (tracked, user-visible)
+DIGEST_MD = REPO_ROOT / "DIGEST.md"                       # repo-root deliverable (tracked, user-visible)
 DIGEST_JSONL = STATE_DIR / "value_digest.jsonl"      # append-only machine ledger (gitignored state)
 DIGEST_STATE = STATE_DIR / "value_digest_state.json"  # dedup/snooze state (gitignored)
 # PW-11 decision memory + what-changed inputs (all read-only; degrade-safe when absent):

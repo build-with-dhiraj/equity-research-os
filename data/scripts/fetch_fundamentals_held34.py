@@ -2,14 +2,24 @@
 """Fetch ROCE/ROE/FCF for held34 tickers via yfinance statements."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import yahoo_symbol, yahoo_overrides  # noqa: E402
 import json
 import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCOPE = ROOT / "extracted/portfolio/stage0_scope_held34.json"
-OUT = ROOT / "extracted/portfolio/fundamentals_held34.json"
+SCOPE = REPO_ROOT / "extracted/portfolio/stage0_scope_held34.json"
+OUT = REPO_ROOT / "extracted/portfolio/fundamentals_held34.json"
 
 NSE_OVERRIDES = {"M&M": "M&M.NS"}  # ZOMATO override dropped: not in stage0_scope_held34 scope, override was dead
 
@@ -17,7 +27,7 @@ NSE_OVERRIDES = {"M&M": "M&M.NS"}  # ZOMATO override dropped: not in stage0_scop
 def roce_roe_fcf(ticker: str) -> dict:
     import yfinance as yf
 
-    sym = NSE_OVERRIDES.get(ticker, f"{ticker}.NS")
+    sym = yahoo_symbol(ticker)
     t = yf.Ticker(sym)
     info = {}
     try:

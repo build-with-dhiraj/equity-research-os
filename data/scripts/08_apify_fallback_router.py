@@ -3,7 +3,7 @@
 Apify fallback router — walk actor registry chains for ingestion-failures queue.
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
   python3 data/scripts/seed_ingestion_failures.py
   python3 data/scripts/08_apify_fallback_router.py --rebuild-queue
   python3 data/scripts/08_apify_fallback_router.py --youtube-recovery --limit 5
@@ -11,6 +11,16 @@ Usage:
   python3 data/scripts/08_apify_fallback_router.py --write-vault
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import copy
@@ -23,8 +33,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import (  # noqa: E402
     append_routing,
@@ -41,9 +50,9 @@ from apify_common import (  # noqa: E402
     video_id_from_url,
 )
 
-GATED = ROOT / "data/manifests/youtube-videos-gated.json"
-PROGRESS = ROOT / "data/manifests/transcription-progress.json"
-TRANSCRIPTS = ROOT / "data/transcripts"
+GATED = REPO_ROOT / "data/manifests/youtube-videos-gated.json"
+PROGRESS = REPO_ROOT / "data/manifests/transcription-progress.json"
+TRANSCRIPTS = REPO_ROOT / "data/transcripts"
 API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 
 SKIP_TITLE = re.compile(r"^(private video|deleted video)$", re.I)

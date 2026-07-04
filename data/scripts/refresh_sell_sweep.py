@@ -2,6 +2,16 @@
 """Build sell-sweep decisions with sell_pct, units_to_sell, and execution CSV."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import csv
 import json
 import re
@@ -9,8 +19,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from dossier_fm import (
     MOS_MISSING,
@@ -23,16 +32,16 @@ from dossier_fm import (
     parse_float,
 )
 
-INV = ROOT / "extracted/portfolio/holdings_inventory_sell_sweep.json"
-GRADES_FALLBACK = ROOT / "extracted/portfolio/v2_regrade_held34.json"
-WC_OVERLAY = ROOT / "extracted/portfolio/wc_fv_overlay.json"
-OUT_DEC = ROOT / "extracted/portfolio/sell_sweep_decisions.json"
-OUT_CSV = ROOT / "extracted/portfolio/sell_sweep_execution.csv"
-OUT_TODAY_CSV = ROOT / "extracted/portfolio/sell_sweep_execution_today.csv"
-OUT_OPTIONAL_CSV = ROOT / "extracted/portfolio/sell_sweep_execution_optional.csv"
-OUT_CORE_CSV = ROOT / "extracted/portfolio/sell_sweep_execution_core.csv"
-OUT_SUMMARY = ROOT / "extracted/portfolio/sell_sweep_summary.json"
-BOARD_DELIB = ROOT / "extracted/portfolio/sell_sweep_board_deliberations.json"
+INV = REPO_ROOT / "extracted/portfolio/holdings_inventory_sell_sweep.json"
+GRADES_FALLBACK = REPO_ROOT / "extracted/portfolio/v2_regrade_held34.json"
+WC_OVERLAY = REPO_ROOT / "extracted/portfolio/wc_fv_overlay.json"
+OUT_DEC = REPO_ROOT / "extracted/portfolio/sell_sweep_decisions.json"
+OUT_CSV = REPO_ROOT / "extracted/portfolio/sell_sweep_execution.csv"
+OUT_TODAY_CSV = REPO_ROOT / "extracted/portfolio/sell_sweep_execution_today.csv"
+OUT_OPTIONAL_CSV = REPO_ROOT / "extracted/portfolio/sell_sweep_execution_optional.csv"
+OUT_CORE_CSV = REPO_ROOT / "extracted/portfolio/sell_sweep_execution_core.csv"
+OUT_SUMMARY = REPO_ROOT / "extracted/portfolio/sell_sweep_summary.json"
+BOARD_DELIB = REPO_ROOT / "extracted/portfolio/sell_sweep_board_deliberations.json"
 
 MICRO_MV = 5000
 # CIO Core: Standard Tier A minus these quality micro deferrals (Step 2 board consensus)

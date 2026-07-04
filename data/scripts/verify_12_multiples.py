@@ -1,4 +1,14 @@
 """Cross-check P/E, P/S, EV/Sales for 12 tickers via yfinance STATEMENTS (not .info ratios)."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import time
 import yfinance as yf
@@ -110,6 +120,6 @@ for tk, sym in TICKERS.items():
     out[tk] = rec
     time.sleep(0.4)
 
-with open("/Users/Dhiraj/dev/invest/data/scripts/verify_12_out.json", "w") as f:
+with open(SCRIPTS_DIR / "verify_12_out.json", "w") as f:
     json.dump(out, f, indent=2)
 print("WROTE verify_12_out.json")

@@ -5,6 +5,16 @@ JoVE-style: gate on failure_reason=no_caption only; idempotent registry; slug in
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import os
@@ -16,15 +26,14 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from azure_llm import chat, ensure_azure_env  # noqa: E402
 
-FAILURES = ROOT / "data/manifests/ingestion-failures.json"
-REGISTRY = ROOT / "data/manifests/whisper-transcripts.json"
-TRANSCRIPTS = ROOT / "data/transcripts"
-RAW_DIR = ROOT / "vault/mentors"
+FAILURES = REPO_ROOT / "data/manifests/ingestion-failures.json"
+REGISTRY = REPO_ROOT / "data/manifests/whisper-transcripts.json"
+TRANSCRIPTS = REPO_ROOT / "data/transcripts"
+RAW_DIR = REPO_ROOT / "vault/mentors"
 YTDLP = shutil.which("yt-dlp") or "/opt/homebrew/bin/yt-dlp"
 WHISPER_PYTHON = os.environ.get("WHISPER_PYTHON", "").strip() or str(ROOT / ".venv/bin/python")
 if not Path(WHISPER_PYTHON).exists():

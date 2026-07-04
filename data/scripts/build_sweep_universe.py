@@ -64,6 +64,18 @@ STANDARD LIBRARY ONLY (json, re, subprocess, argparse, datetime, pathlib).
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import dashboard_ticker_aliases  # noqa: E402
+from sheet_config import spreadsheet_id, tab_title  # noqa: E402
 import argparse
 import json
 import os
@@ -75,15 +87,11 @@ from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                       # /Users/Dhiraj/dev/invest
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
-MANIFEST_DIR = REPO_ROOT / "data" / "manifests"
-SNAPSHOT = MANIFEST_DIR / "dashboard_universe.json"
-HELD_SNAPSHOT = MANIFEST_DIR / "held_universe.json"
-BRIDGE_DIR = REPO_ROOT / "tools" / "sheets-bridge"
+SNAPSHOT = MANIFESTS_DIR / "dashboard_universe.json"
+HELD_SNAPSHOT = MANIFESTS_DIR / "held_universe.json"
 
-SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
-SHEET_TAB = "🎯 Action Dashboard"
+SPREADSHEET_ID = spreadsheet_id()
+SHEET_TAB = tab_title("dashboard")
 # Data rows start at B4 (rows 1-2 banner/spacer, row 3 header "Stock"). We read a generous
 # window and detect the legend boundary in python, so a few extra/changed rows never break us.
 FIRST_DATA_ROW = 4
@@ -93,9 +101,7 @@ READ_RANGE = "B1:B400"
 # dossier does NOT (yet) carry under its `aliases:` list. Verified mappings only — never
 # guess. (ZOMATO is resolved via ETERNAL.md's `aliases:[ZOMATO]`, so it is NOT needed here;
 # IGIL is kept as a belt-and-braces fallback in case the dossier alias is ever dropped.)
-ALIAS_MAP = {
-    "IGIL": "IGI",   # dashboard sometimes carries IGIL; dossier is IGI.md (ticker IGI)
-}
+ALIAS_MAP = dashboard_ticker_aliases()
 
 # Legend label/author cells that may appear in col B below the data block. Used ONLY as a
 # secondary guard; the PRIMARY legend cut is the first blank cell at/after FIRST_DATA_ROW.
@@ -217,7 +223,7 @@ def resolve_node_bin() -> str:
         f"{_NODE_FALLBACKS} are executable. Install node or set NODE_BIN to its path.")
 
 
-def read_dashboard_colb_raw(bridge_dir: Path = BRIDGE_DIR,
+def read_dashboard_colb_raw(bridge_dir: Path = BRIDGE,
                             spreadsheet_id: str = SPREADSHEET_ID,
                             tab: str = SHEET_TAB,
                             read_range: str = READ_RANGE) -> list[tuple[int, object]]:
