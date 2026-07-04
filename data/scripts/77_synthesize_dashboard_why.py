@@ -232,7 +232,7 @@ _PRICE_PRINCIPLE_RE = re.compile(
 def _ground(consult_brain, company: str, model: str, step: str, k: int = 6) -> list[dict]:
     """Return the binding brain's cited principles for one angle (best/worst)."""
     try:
-        res = consult_brain(company, model, step, k=k, corpus="binding")
+        res = consult_brain(company, model, step, k=k, corpus="binding-desk")
     except Exception as exc:  # noqa: BLE001
         print(f"  [warn] brain consult failed ({step}): {exc}", file=sys.stderr)
         return []

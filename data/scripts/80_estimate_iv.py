@@ -419,7 +419,7 @@ def _consult_iv_slugs(company: str, model: str) -> tuple[list[str], bool]:
     cmd = [
         sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
         "--company", company, "--model", model or "general",
-        "--step", "intrinsic-value", "--corpus", "binding",
+        "--step", "intrinsic-value", "--corpus", "binding-desk",
         "--json-out", str(out),
     ]
     try:
