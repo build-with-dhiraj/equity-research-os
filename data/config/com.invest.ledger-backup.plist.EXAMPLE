@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  com.invest.ledger-backup.plist.EXAMPLE — TEMPLATE, NOT INSTALLED (PW-21).
+
+  Nightly 02:00 off-machine backup of the decision-audit set (data/ledger/ +
+  event_index.sqlite snapshot + LanceDB __manifest) via data/scripts/backup_ledger.sh.
+  StartCalendarInterval uses the Mac's LOCAL clock — this machine runs on IST, so
+  Hour=2 fires at 02:00 IST. launchd coalesces a missed interval on wake, so a
+  laptop asleep at 02:00 runs the job when it next wakes.
+
+  Until .secrets/backup-target.env exists, the script exits 0 with a loud
+  "BACKUP SKIPPED" line — loading this agent early is harmless.
+
+  FOUNDER: to arm (do NOT commit the live copy anywhere):
+    cp data/config/com.invest.ledger-backup.plist.EXAMPLE \
+       ~/Library/LaunchAgents/com.invest.ledger-backup.plist
+    launchctl load ~/Library/LaunchAgents/com.invest.ledger-backup.plist
+  To verify:  launchctl list | grep com.invest.ledger-backup
+  Log:        data/state/ledger-backup.cron.log
+-->
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/Dhiraj</string>
+		<key>PATH</key>
+		<string>/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:/usr/local/bin</string>
+	</dict>
+	<key>Label</key>
+	<string>com.invest.ledger-backup</string>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>/Users/Dhiraj/dev/invest/data/scripts/backup_ledger.sh</string>
+	</array>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>StandardErrorPath</key>
+	<string>/Users/Dhiraj/dev/invest/data/state/ledger-backup.cron.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/Dhiraj/dev/invest/data/state/ledger-backup.cron.log</string>
+	<key>StartCalendarInterval</key>
+	<array>
+		<dict>
+			<key>Hour</key>
+			<integer>2</integer>
+			<key>Minute</key>
+			<integer>0</integer>
+		</dict>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/Dhiraj/dev/invest</string>
+</dict>
+</plist>

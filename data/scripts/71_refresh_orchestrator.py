@@ -81,6 +81,10 @@ from held_universe import sweep_tickers  # noqa: E402  (snapshot-backed, degrade
 # Phase-3 IV-event re-grade: the earning-power discriminator + the price-independent IV
 # estimator. The gate is PURE logic (no network); the estimator is injectable in tests.
 from coln_iv_event_gate import is_earning_power_event  # noqa: E402  (pure logic)
+# PW-21 decision ledger — the append-only regulatory audit trail. Every graded-field change
+# this orchestrator APPLIES writes one immutable row (old->new, trigger, actor, code+corpus
+# version). A ledger-write failure is loud but NEVER aborts the apply (emit() returns bool).
+import decision_ledger  # noqa: E402
 
 # Severity ordering, mirrors 70_detect_material_events.py.
 SEVERITY_RANK = {"INFO": 0, "MATERIAL": 1, "RED": 2}
@@ -940,13 +944,21 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
         pending_dir: Path = PENDING_DIR, log_path: Path = REFRESH_LOG,
         state_md: Path = STATE_MD, coln_runner=subprocess.run,
         iv_estimator=None, board_checker=None, panel_runner=None,
-        iv_fundamentals: dict | None = None) -> dict:
+        iv_fundamentals: dict | None = None, ledger_emit=None) -> dict:
     """Orchestrate one refresh cycle. The Phase-3 IV-event injectables
     (iv_estimator / board_checker / panel_runner / iv_fundamentals) default to the real
     80_estimate_iv + board/panel helpers; the self-test injects fakes so the IV-event
-    branch runs offline with NO network and NO real dossier/sheet writes."""
+    branch runs offline with NO network and NO real dossier/sheet writes.
+
+    PW-21: `ledger_emit` is the decision-ledger writer used at each graded-field APPLY
+    point. It defaults to the real append-only decision_ledger.emit (writes
+    data/ledger/decision_ledger.jsonl); the self-test injects a capturing stub so rows can
+    be asserted with no real write. It is called ONLY on a real --apply that moves a graded
+    field, and a ledger failure is loud but never aborts the apply."""
     today = date.today()
     today_iso = today.isoformat()
+    if ledger_emit is None:
+        ledger_emit = decision_ledger.emit
 
     if loop_paused(state_md):
         print("[71_refresh] STATE.md kill-switch ACTIVE (loop-pause-all). No-op, exit 0.")
@@ -1051,7 +1063,7 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
                     log_path=log_path, today_iso=today_iso, summary=summary,
                     coln_runner=coln_runner, iv_estimator=iv_estimator,
                     board_checker=board_checker, panel_runner=panel_runner,
-                    iv_fundamentals=iv_fundamentals)
+                    iv_fundamentals=iv_fundamentals, ledger_emit=ledger_emit)
 
     # =======================================================================
     # PHASE C: BACKLOG events — the founder-gated drain. Consulted ONLY under DRAIN_GO=1,
@@ -1076,7 +1088,7 @@ def run(db_path: Path, *, apply: bool, apply_sheet: bool,
                         log_path=log_path, today_iso=today_iso, summary=summary,
                         coln_runner=coln_runner, iv_estimator=iv_estimator,
                         board_checker=board_checker, panel_runner=panel_runner,
-                        iv_fundamentals=iv_fundamentals)
+                        iv_fundamentals=iv_fundamentals, ledger_emit=ledger_emit)
     elif backlog_q:
         for ticker, fm, body, stale, ev in backlog_q:
             summary["backlog_held"].append((ticker, ev["event_date"], ev["severity"]))
@@ -1101,7 +1113,7 @@ def _triage_one(ticker: str, fm: dict, body: str, stale: int, ev, *, con, apply:
                 apply_sheet: bool, injected: dict | None, pending_dir: Path,
                 log_path: Path, today_iso: str, summary: dict, coln_runner,
                 iv_estimator=None, board_checker=None, panel_runner=None,
-                iv_fundamentals: dict | None = None) -> None:
+                iv_fundamentals: dict | None = None, ledger_emit=None) -> None:
     """Process ONE selected triage event for one ticker (run()'s old inline loop body, extracted
     verbatim for the PW-20 review fix). In a REAL run this costs exactly ONE consult — either the
     IV-event estimator + binding consult, or decide_delta's binding consult — which is why run()
@@ -1123,7 +1135,8 @@ def _triage_one(ticker: str, fm: dict, body: str, stale: int, ev, *, con, apply:
             log_path=log_path, today_iso=today_iso, stale=stale, summary=summary,
             ep_reason=ep_reason,
             estimator=iv_estimator, board_checker=board_checker,
-            panel_runner=panel_runner, fundamentals=iv_fundamentals)
+            panel_runner=panel_runner, fundamentals=iv_fundamentals,
+            ledger_emit=ledger_emit)
         con.commit()
         return
 
@@ -1181,7 +1194,8 @@ def _triage_one(ticker: str, fm: dict, body: str, stale: int, ev, *, con, apply:
               f"Needs a manual dossier/IV.")
         return
     if apply:
-        _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet)
+        _apply_l1(ticker, fm, body, decision, thesis, ev, apply_sheet,
+                  ledger_emit=ledger_emit)
         mark_event_state(con, ev, "applied-L1")
         # PW-20: routed (applied-L1) → advance the processed watermark.
         stamp_processed(con, ticker, ev["event_date"] or today_iso)
@@ -1233,7 +1247,7 @@ def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
                      pending_dir: Path, log_path: Path, today_iso: str, stale: int,
                      summary: dict, ep_reason: str,
                      estimator=None, board_checker=None, panel_runner=None,
-                     fundamentals: dict | None = None) -> dict:
+                     fundamentals: dict | None = None, ledger_emit=None) -> dict:
     """Route an EARNING-POWER event through the IV re-grade. Writes NO live sheet; the only
     real-state writes are (a) an L2 pending proposal JSON and (b) — ONLY under --apply and
     ONLY when NOT a forever-promotion/needs_review — a head-window re-freeze via
@@ -1320,7 +1334,10 @@ def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
         # Re-freeze the dossier head with the NEW IV/conviction/verdict/MoS. This is the
         # auto IV re-grade APPLY — it edits ONLY the head window via the existing apply path
         # (NEVER the sheet, NEVER a re-rank). 82 (gated by RERANK_AUTO) does the publish.
-        _apply_iv_regrade(ticker, fm, body, decision, thesis, head_patch)
+        # PW-21: pass the ledger emitter + event provenance so the re-grade records its
+        # graded-field deltas (old fm -> new head_patch) as loop-L2 rows.
+        _apply_iv_regrade(ticker, fm, body, decision, thesis, head_patch,
+                          ledger_emit=ledger_emit, trigger_event_id=_event_ref(ev))
         try:
             mark_event_state(con, ev, "applied-L1")
             # PW-20: IV-event auto-applied (applied-L1) → advance processed watermark.
@@ -1346,13 +1363,100 @@ def _handle_iv_event(ticker: str, fm: dict, body: str, ev, *, con, apply: bool,
     return {"route": "auto", "status": status, "rerank_auto": rerank_auto}
 
 
+# ---------------------------------------------------------------------------
+# PW-21 decision-ledger wiring helpers.
+#
+# The ledger records the graded fields that a head-window APPLY actually moves. We
+# read the OLD value from the dossier frontmatter (`fm`, live at the call site,
+# BEFORE apply_grade writes) and the NEW value from the head_patch that apply_grade
+# is about to write, and emit exactly one row per field that genuinely changed.
+# A ledger failure is loud (emit() prints) but never aborts the apply.
+# ---------------------------------------------------------------------------
+
+# Map (fm frontmatter key, head_patch key) -> canonical ledger field name. Only the
+# graded fields the loop is allowed to move are recorded; head-window snapshot churn
+# (thesis, last_event_checked, current_price) is NOT a decision and is not ledgered.
+_LEDGER_GRADE_FIELDS = (
+    # (ledger_field,   fm_key,                head_patch_key)
+    ("verdict_v2",   "verdict_v2",          "verdict"),   # head_patch stores it as `verdict`
+    ("conviction",   "conviction_level",    "conviction_level"),
+    ("iv_base",      "iv_base",             "iv_base"),
+    ("iv_low",       "iv_low",              "iv_low"),
+    ("iv_high",      "iv_high",             "iv_high"),
+    ("buy_below",    "buy_below",           "buy_below"),
+    ("sell_target",  "sell_target",         "sell_target"),
+    ("mos",          "margin_of_safety_pct", "margin_of_safety_pct"),
+)
+
+
+def _event_ref(ev) -> str | None:
+    """Composite provenance key for the triggering event, joinable back to the
+    event_index `events` table (see data/ledger/RESTORE.md). Format:
+    "ticker|event_date|event_type|source". Returns None if ev is missing/unusable.
+    We deliberately do NOT use the sqlite rowid (SELECT * FROM events never surfaces
+    it; adding it would change that query contract) — the composite key is stable."""
+    if ev is None:
+        return None
+    try:
+        return "|".join(str(ev[k] if ev[k] is not None else "")
+                        for k in ("ticker", "event_date", "event_type", "source"))
+    except Exception:
+        return None
+
+
+def _norm_ledger_value(v):
+    """Coerce a frontmatter/head_patch value to a stable JSON scalar for old/new
+    comparison + recording. Verdicts upper-cased; numerics parsed to int/float; the
+    rest left as-is. Keeps old==new comparisons honest across '4' vs 4 etc."""
+    if v is None:
+        return None
+    if isinstance(v, (int, float)):
+        return v
+    s = str(v).strip()
+    if s == "":
+        return None
+    # numeric?
+    try:
+        f = float(s)
+        return int(f) if f.is_integer() else f
+    except ValueError:
+        return s.upper()
+
+
+def _emit_grade_deltas(ticker: str, fm: dict, head_patch: dict, *, actor: str,
+                       trigger_event_id: str | None, ledger_emit) -> int:
+    """Emit one ledger row for every graded field whose value changes between the
+    dossier's CURRENT frontmatter (`fm`, old) and the `head_patch` being applied
+    (new). Returns the number of rows emitted. NEVER raises — ledger_emit is the
+    non-aborting emit() by contract, and this whole helper is called inside the
+    apply functions AFTER the write has succeeded, wrapped defensively by callers."""
+    n = 0
+    for ledger_field, fm_key, hp_key in _LEDGER_GRADE_FIELDS:
+        if hp_key not in head_patch:
+            continue
+        old = _norm_ledger_value(fm.get(fm_key))
+        new = _norm_ledger_value(head_patch.get(hp_key))
+        if old == new:
+            continue
+        ok = ledger_emit(ticker=ticker, field=ledger_field, old=old, new=new,
+                         trigger_event_id=trigger_event_id, actor=actor)
+        if ok:
+            n += 1
+    return n
+
+
 def _apply_iv_regrade(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
-                      head_patch: dict) -> None:
+                      head_patch: dict, *, ledger_emit=None,
+                      trigger_event_id: str | None = None) -> None:
     """Apply an IV-event re-grade head-window edit via apply_head_window_grade (the existing
     apply path). Unlike _apply_l1 (which keeps verdict/conviction), THIS writes the new
     verdict/conviction/IV/MoS that the IV re-grade produced — but still ONLY the head window
     (frontmatter + one-line thesis), NEVER the sheet and NEVER a re-rank. The whole-set
-    re-rank/publish is 82 (RERANK_AUTO-gated)."""
+    re-rank/publish is 82 (RERANK_AUTO-gated).
+
+    PW-21: after the write lands, record one decision-ledger row per graded field that the
+    re-grade actually moved (actor=loop-L2 — this IS the L2 re-grade machinery). The ledger
+    write is best-effort: a failure is loud but never aborts the already-applied re-grade."""
     from apply_head_window_grade import apply_grade  # reuse; do not reinvent
     patch = dict(head_patch)
     patch["graded"] = fm.get("graded") or date.today().isoformat()
@@ -1360,13 +1464,28 @@ def _apply_iv_regrade(ticker: str, fm: dict, body: str, decision: dict, thesis: 
     # strict_slugs=False: IV-event cites come from the live binding consult (80), not a grill.
     apply_grade(patch, dry_run=False, strict_slugs=False)
 
+    # ---- PW-21 ledger: record the graded-field deltas this re-grade applied ----
+    if ledger_emit is not None:
+        try:
+            _emit_grade_deltas(ticker, fm, head_patch, actor="loop-L2",
+                               trigger_event_id=trigger_event_id, ledger_emit=ledger_emit)
+        except Exception as exc:  # noqa: BLE001 — audit is best-effort; never abort the apply
+            print(f"[LEDGER][WARN] {ticker}: IV-regrade ledger recording failed: {exc} "
+                  f"(re-grade already applied; not reverted)", file=sys.stderr)
+
 
 def _apply_l1(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
-              ev: sqlite3.Row, apply_sheet: bool) -> None:
+              ev: sqlite3.Row, apply_sheet: bool, *, ledger_emit=None) -> None:
     """Apply an L1 head-window edit via apply_head_window_grade (HEAD_LIMIT=4000).
 
     L1 keeps verdict/conviction unchanged — only the one-line thesis and
-    last_event_checked stamp move. Reuses the existing apply path; no logic duplicated."""
+    last_event_checked stamp move. Reuses the existing apply path; no logic duplicated.
+
+    PW-21: an L1 refresh is BY DEFINITION not a graded-field change (verdict/conviction/
+    IV are carried unchanged), so the ledger delta-scan normally emits ZERO rows. We still
+    run the compare-then-emit (actor=loop-L1) so that if a field ever DID move on an L1 path
+    it would be recorded — the ledger is driven by what actually changed, not by the tier
+    label. Best-effort: a ledger failure is loud but never aborts the applied edit."""
     from apply_head_window_grade import apply_grade  # reuse, do not reinvent
 
     patch = build_head_patch(ticker, fm, decision["proposed"], body,
@@ -1375,6 +1494,15 @@ def _apply_l1(ticker: str, fm: dict, body: str, decision: dict, thesis: str,
     patch["last_event_checked"] = date.today().isoformat()
     # strict_slugs=False: L1 cites come from the live brain consult, not a grill JSON.
     apply_grade(patch, dry_run=False, strict_slugs=False)
+
+    # ---- PW-21 ledger: record any graded-field delta (expected: none on a pure L1) ----
+    if ledger_emit is not None and patch is not None:
+        try:
+            _emit_grade_deltas(ticker, fm, patch, actor="loop-L1",
+                               trigger_event_id=_event_ref(ev), ledger_emit=ledger_emit)
+        except Exception as exc:  # noqa: BLE001 — audit is best-effort; never abort the apply
+            print(f"[LEDGER][WARN] {ticker}: L1 ledger recording failed: {exc} "
+                  f"(L1 edit already applied; not reverted)", file=sys.stderr)
 
     if apply_sheet:
         # Sheet propagation is GATED behind --apply-sheet and OFF by default.
@@ -1482,6 +1610,16 @@ def test_mode() -> int:
     print("\n" + "=" * 64)
     print("71_refresh_orchestrator.py  --test  (forced L2, throwaway state)")
     print("=" * 64)
+
+    # PW-21: pin the REAL decision-ledger writer to a no-op for the WHOLE self-test so no
+    # test path (present or future) can append fixture rows to the real tracked ledger
+    # (data/ledger/decision_ledger.jsonl). run() resolves decision_ledger.emit at call time,
+    # so pinning the module attribute covers every run(...) below that does not inject its
+    # own emitter; the dedicated PW-21 tests inject capturing/raising emitters explicitly
+    # (which take precedence). Restored just before return. Mirrors 82's pinning pattern.
+    _saved_ledger_emit = decision_ledger.emit
+    decision_ledger.emit = (
+        lambda ticker, field, old, new, *, trigger_event_id, actor, **kw: True)
 
     # 1. throwaway copy of the real event index so REAL state is untouched.
     tmp = Path(tempfile.mkdtemp(prefix="refresh71_test_"))
@@ -2023,6 +2161,176 @@ def test_mode() -> int:
     ok &= cond
 
     # =======================================================================
+    # PW-21 — DECISION LEDGER wiring. Asserts that a graded-field APPLY records exactly the
+    # right append-only rows (old->new, trigger, actor, code/corpus stamps), that a pure L1
+    # (no graded delta) records NOTHING, that the event-provenance key is well-formed, and —
+    # critically — that a ledger-write FAILURE is loud but NEVER aborts the applied change.
+    # All offline: a CAPTURING ledger_emit + apply_grade monkeypatched to a no-op so NO real
+    # dossier is written (dossier stays byte-identical) and NO real ledger file is touched.
+    # =======================================================================
+    print("\n" + "-" * 64)
+    print("  PW-21 — decision-ledger: graded-field delta rows, L1 no-op, fail-safe")
+    print("-" * 64)
+
+    # A capturing emitter with the SAME signature as decision_ledger.emit. Returns True so the
+    # helper's success-count is meaningful; records every call for assertion.
+    def _mk_capturing_emit(sink: list):
+        def _emit(*, ticker, field, old, new, trigger_event_id, actor):
+            sink.append({"ticker": ticker, "field": field, "old": old, "new": new,
+                         "trigger_event_id": trigger_event_id, "actor": actor})
+            return True
+        return _emit
+
+    # ---- (L1) _emit_grade_deltas emits NOTHING when no graded field moves ----
+    fm_stub = {"ticker": tk, "verdict_v2": "WATCH", "conviction_level": "3",
+               "iv_base": "380", "iv_low": "300", "iv_high": "470",
+               "buy_below": "285", "sell_target": "470", "margin_of_safety_pct": "10.0"}
+    hp_same = {"verdict": "WATCH", "conviction_level": 3, "iv_base": 380, "iv_low": 300,
+               "iv_high": 470, "buy_below": 285, "sell_target": 470,
+               "margin_of_safety_pct": 10.0}
+    sink_l1: list = []
+    n_l1 = _emit_grade_deltas(tk, fm_stub, hp_same, actor="loop-L1",
+                              trigger_event_id="X|2099-01-01|RESULTS|indmoney",
+                              ledger_emit=_mk_capturing_emit(sink_l1))
+    cond = n_l1 == 0 and sink_l1 == []
+    print(f"[{'PASS' if cond else 'FAIL'}] (L1) no graded delta -> ZERO ledger rows "
+          f"(emitted={n_l1})")
+    ok &= cond
+
+    # ---- (L2) _emit_grade_deltas emits ONE row per CHANGED graded field, old<-fm new<-patch ----
+    hp_regrade = {"verdict": "COMPOUND", "conviction_level": 4, "iv_base": 420, "iv_low": 300,
+                  "iv_high": 470, "buy_below": 315, "sell_target": 470,
+                  "margin_of_safety_pct": 18.0}
+    sink_l2: list = []
+    n_l2 = _emit_grade_deltas(tk, fm_stub, hp_regrade, actor="loop-L2",
+                              trigger_event_id="X|2099-05-05|DEAL|indmoney",
+                              ledger_emit=_mk_capturing_emit(sink_l2))
+    changed_fields = {r["field"] for r in sink_l2}
+    # verdict_v2 WATCH->COMPOUND, conviction 3->4, iv_base 380->420, buy_below 285->315,
+    # mos 10.0->18.0 change; iv_low/iv_high/sell_target unchanged -> NOT recorded.
+    expect_fields = {"verdict_v2", "conviction", "iv_base", "buy_below", "mos"}
+    cond = n_l2 == 5 and changed_fields == expect_fields
+    print(f"[{'PASS' if cond else 'FAIL'}] (L2) one row per CHANGED field only "
+          f"(fields={sorted(changed_fields)})")
+    ok &= cond
+    # verify old/new/actor/trigger on the verdict row specifically
+    vrow = next((r for r in sink_l2 if r["field"] == "verdict_v2"), None)
+    cond = (vrow is not None and vrow["old"] == "WATCH" and vrow["new"] == "COMPOUND"
+            and vrow["actor"] == "loop-L2"
+            and vrow["trigger_event_id"] == "X|2099-05-05|DEAL|indmoney")
+    print(f"[{'PASS' if cond else 'FAIL'}] (L2) verdict row carries old=WATCH new=COMPOUND "
+          f"actor=loop-L2 + event provenance")
+    ok &= cond
+    # numeric normalization: '3'(str fm) vs 4(int patch) compares as 3!=4, records int old
+    crow = next((r for r in sink_l2 if r["field"] == "conviction"), None)
+    cond = crow is not None and crow["old"] == 3 and crow["new"] == 4
+    print(f"[{'PASS' if cond else 'FAIL'}] (L2) conviction row normalizes '3'->3 (int), new=4 "
+          f"(no false '3'!=3 churn)")
+    ok &= cond
+
+    # ---- (prov) _event_ref builds the joinable composite key from a real event row ----
+    _fresh_db(tmp / "iv_event_prov.sqlite")
+    _insert_event(tmp / "iv_event_prov.sqlite", "2099-06-06", "RESULTS", "MATERIAL",
+                  "prov headline", "prov desc")
+    _cprov = connect(tmp / "iv_event_prov.sqlite")
+    _evrow = _cprov.execute(
+        "SELECT * FROM events WHERE ticker=? AND event_date='2099-06-06'", (tk,)).fetchone()
+    _cprov.close()
+    ref = _event_ref(_evrow)
+    cond = ref == f"{tk}|2099-06-06|RESULTS|indmoney"
+    print(f"[{'PASS' if cond else 'FAIL'}] (prov) _event_ref -> joinable key '{ref}'")
+    ok &= cond
+    cond = _event_ref(None) is None
+    print(f"[{'PASS' if cond else 'FAIL'}] (prov) _event_ref(None) -> None (no fabrication)")
+    ok &= cond
+
+    # ---- (int) FULL run(apply=True) auto IV-regrade with apply_grade STUBBED (no real write) +
+    #      a capturing emitter -> the expected loop-L2 rows land; dossier byte-identical. ----
+    import apply_head_window_grade as _ahwg
+    _saved_apply = _ahwg.apply_grade
+    applied_patches: list = []
+
+    def _stub_apply_grade(grade, *, dry_run=False, strict_slugs=True):
+        applied_patches.append(dict(grade))
+        return dpath  # pretend we wrote; touch NOTHING on disk
+
+    db_led = tmp / "iv_event_ledger.sqlite"
+    _fresh_db(db_led)
+    _insert_event(db_led, "2099-07-07", "DEAL", "MATERIAL",
+                  "Company bags order worth Rs 8000 crore",
+                  "large multi-year supply agreement; earning power steps up")
+    before_led = dpath.read_bytes()
+    sink_int: list = []
+    _ahwg.apply_grade = _stub_apply_grade
+    try:
+        summary_led = run(db_led, apply=True, apply_sheet=False, injected=None, only_ticker=tk,
+                          pending_dir=tmp / "pending_iv_ledger",
+                          log_path=tmp / "log_iv_ledger.jsonl",
+                          iv_estimator=fake_estimator_grounded,
+                          board_checker=fake_board_aligned,
+                          iv_fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0},
+                          ledger_emit=_mk_capturing_emit(sink_int))
+    finally:
+        _ahwg.apply_grade = _saved_apply
+    # the auto path DID apply (patch captured) and DID emit loop-L2 ledger rows
+    cond = (len(applied_patches) >= 1
+            and any(t == tk for t, *_ in summary_led.get("iv_events", []))
+            and len(sink_int) >= 1
+            and all(r["actor"] == "loop-L2" for r in sink_int)
+            and all(r["trigger_event_id"] == f"{tk}|2099-07-07|DEAL|indmoney"
+                    for r in sink_int))
+    print(f"[{'PASS' if cond else 'FAIL'}] (int) run(apply) auto-regrade emits loop-L2 rows "
+          f"with event provenance ({len(sink_int)} row(s), fields="
+          f"{sorted({r['field'] for r in sink_int})})")
+    ok &= cond
+    # every emitted field is a legal ledger field (schema sanity on the integration path)
+    cond = all(r["field"] in decision_ledger.FIELD_ENUM for r in sink_int)
+    print(f"[{'PASS' if cond else 'FAIL'}] (int) all emitted fields are valid ledger fields")
+    ok &= cond
+    # dossier untouched (apply_grade stubbed) — the ledger test writes NO real state
+    cond = dpath.read_bytes() == before_led
+    print(f"[{'PASS' if cond else 'FAIL'}] (int) dossier {tk}.md byte-identical "
+          f"(apply_grade stubbed; ledger test writes no real dossier)")
+    ok &= cond
+
+    # ---- (fail) a ledger-write FAILURE is loud but NEVER aborts the applied re-grade ----
+    def _raising_emit(*, ticker, field, old, new, trigger_event_id, actor):
+        raise RuntimeError("simulated ledger I/O failure")
+
+    applied_patches.clear()
+    db_fail = tmp / "iv_event_ledger_fail.sqlite"
+    _fresh_db(db_fail)
+    _insert_event(db_fail, "2099-08-08", "DEAL", "MATERIAL",
+                  "Company bags order worth Rs 9000 crore",
+                  "earning power steps up; ledger emitter will raise")
+    before_fail = dpath.read_bytes()
+    _ahwg.apply_grade = _stub_apply_grade
+    crashed = False
+    try:
+        summary_fail = run(db_fail, apply=True, apply_sheet=False, injected=None,
+                           only_ticker=tk, pending_dir=tmp / "pending_iv_fail",
+                           log_path=tmp / "log_iv_fail.jsonl",
+                           iv_estimator=fake_estimator_grounded,
+                           board_checker=fake_board_aligned,
+                           iv_fundamentals={"eps": 25.0, "roce_pct": 22.0, "roe_pct": 20.0},
+                           ledger_emit=_raising_emit)
+    except Exception:
+        crashed = True
+    finally:
+        _ahwg.apply_grade = _saved_apply
+    # the run did NOT crash, and the re-grade STILL applied (patch captured) despite the
+    # ledger raising on every emit — the audit failure is contained, the apply proceeds.
+    cond = (not crashed and len(applied_patches) >= 1
+            and any(t == tk for t, *_ in summary_fail.get("iv_events", [])))
+    print(f"[{'PASS' if cond else 'FAIL'}] (fail) ledger emitter raising does NOT abort the "
+          f"applied re-grade (run ok, patch applied)")
+    ok &= cond
+    cond = dpath.read_bytes() == before_fail
+    print(f"[{'PASS' if cond else 'FAIL'}] (fail) dossier still byte-identical on the "
+          f"ledger-failure path (apply_grade stubbed)")
+    ok &= cond
+
+    # =======================================================================
     # PW-20 — event-lifecycle repair: checked ≠ processed, onboarding backfill, drain planner,
     # and the REVIEW-FIX consult budget (fresh-first, backlog behind DRAIN_GO). All offline:
     # explicit EMPTY-SCHEMA throwaway DBs (never a copy of the live index, so these pass
@@ -2407,6 +2715,10 @@ def test_mode() -> int:
         shutil.copy(pending_path, example)
 
     shutil.rmtree(tmp, ignore_errors=True)
+
+    # PW-21: restore the real ledger writer pinned at the top of test_mode.
+    decision_ledger.emit = _saved_ledger_emit
+
     print("\n" + "=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
     print(f"documented example proposal → {example}")
