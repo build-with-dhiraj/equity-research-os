@@ -34,6 +34,10 @@ refines:
 - '[[invest-in-businesses-with-enduring-competitive-advantages]]'
 source_count: 1
 canonical_weight: 1.0
+retrieval_terms:
+- 'evaluating a consumer-brand business model'
+- 'sticky products and customer loyalty create a durable moat'
+- 'brand strength drives strong returns on capital'
 ---
 
 # Invest in businesses with products that are deeply integrated into customers' lives and exhibit strong loyalty, as these characteristics create durable competitive advantages.

@@ -33,6 +33,10 @@ tension_with:
 - '[[scale-creates-self-reinforcing-moats]]'
 source_count: 1
 canonical_weight: 1.0
+retrieval_terms:
+- 'evaluating a utility-psu business model'
+- 'risks of institutional monopolies for investors'
+- 'monopoly degrades service quality and efficiency'
 ---
 
 # Monopolistic institutions tend to reduce service quality and efficiency, making them poor investments.

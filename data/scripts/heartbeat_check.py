@@ -68,6 +68,12 @@ SHEET_WRITE_FAIL = STATE / "news_refresh.sheet_write_fail"
 # a drift is a data-hygiene alert, not a loop stop-condition — 73 writes it WITHOUT touching
 # last_status. This probe fires on the marker's presence and is quiet when it's absent (clean board).
 DASHBOARD_DRIFT = STATE / "news_refresh.dashboard_drift"
+# PW-7 probe: the brain-reverted marker 73's stage 3b writes when a post-L1 index rebuild dropped
+# Recall@10 into the WARN band (kept, no revert) or the HARD-FAIL band (last-good index restored).
+# Its presence == the LIVE brain is NOT this cycle's rebuild (a bad rebuild was caught + rolled back,
+# or flagged). Distinct from DEGRADED (stale INPUT): this is a degraded OUTPUT (bad rebuild). Cleared
+# at cycle start; fires on presence, quiet when absent (healthy rebuild). Same marker-probe pattern.
+BRAIN_REVERTED = STATE / "news_refresh.brain_reverted"
 
 DEFAULT_MAX_AGE_HOURS = 30
 # Lower bound on plausible signal age (failclosed-4, mirrors 72.SKEW_TOLERANCE_HOURS). A
@@ -180,6 +186,7 @@ def collect_reasons(
     last_status_path: Path = LAST_STATUS,
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
+    brain_reverted_path: Path = BRAIN_REVERTED,
 ) -> list[str]:
     """Return the list of alert reasons. Empty list == healthy.
 
@@ -358,6 +365,25 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"dashboard-drift (marker check failed: {e})")
 
+    # (g) BRAIN REVERTED (PW-7): 73's stage 3b wrote news_refresh.brain_reverted because a post-L1
+    #     index rebuild dropped Recall@10 into the WARN band (kept, no revert) or the HARD-FAIL band
+    #     (last-good index restored). The marker's PRESENCE is the alert; we surface its first line
+    #     (the reason 73 wrote, incl. the recall + band). Marker ABSENT == healthy rebuild (73 clears
+    #     it at cycle start, re-writes only on warn/revert). Same marker-presence pattern as (b)/(f);
+    #     degrade-safe on an unreadable/empty body.
+    try:
+        if brain_reverted_path.exists():
+            first_line = ""
+            try:
+                body = brain_reverted_path.read_text(encoding="utf-8").strip()
+                first_line = body.splitlines()[0].strip() if body else ""
+            except Exception:  # noqa: BLE001
+                first_line = "(marker present, body unreadable)"
+            first_line = first_line or "(marker present, empty)"
+            reasons.append(f"brain-reverted: {first_line}")
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"brain-reverted (marker check failed: {e})")
+
     return reasons
 
 
@@ -374,6 +400,7 @@ def run_check(
     last_status_path: Path = LAST_STATUS,
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
+    brain_reverted_path: Path = BRAIN_REVERTED,
 ) -> int:
     """Run the watchdog. Returns exit code (0 healthy, 1 alert)."""
     if now is None:
@@ -389,6 +416,7 @@ def run_check(
         last_status_path=last_status_path,
         sheet_write_fail_path=sheet_write_fail_path,
         dashboard_drift_path=dashboard_drift_path,
+        brain_reverted_path=brain_reverted_path,
     )
 
     # Best-effort read of last_success age for the healthy message.
@@ -493,6 +521,8 @@ def _run_tests() -> int:
             kw["sheet_write_fail_path"] = state / "news_refresh.sheet_write_fail"  # absent
         if "dashboard_drift_path" not in kw:
             kw["dashboard_drift_path"] = state / "news_refresh.dashboard_drift"  # absent == clean
+        if "brain_reverted_path" not in kw:
+            kw["brain_reverted_path"] = state / "news_refresh.brain_reverted"  # absent == healthy rebuild
         return run_check(**kw)
 
     # --- Test 1: fresh last_success + fresh dump -> OK / exit 0 / no notify.
@@ -889,6 +919,47 @@ def _run_tests() -> int:
         )
         check("(PW-6 f) all-green loop incl. clean board -> exit 0", rc == 0)
         check("(PW-6 f) all-green loop -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 12 (PW-7 probe g): brain-reverted MARKER present (73 stage 3b reverted/warned a bad
+    #     index rebuild) alerts, and the marker's first line (recall+band) is surfaced. Everything
+    #     else healthy -> ONLY (g) fires.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        br = tmp / "news_refresh.brain_reverted"
+        br.write_text("brain-reverted 2026-07-04T10:00:00+05:30\n"
+                      "recall_at_10=0.8600 band=revert (<0.90) — restored last-good index\n",
+                      encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            brain_reverted_path=br,
+        )
+        check("(PW-7 g) brain-reverted marker present -> exit 1", rc == 1)
+        check("(PW-7 g) brain-reverted marker present -> notified", len(notifier.calls) == 1)
+        check(
+            "(PW-7 g) brain-reverted marker -> 'brain-reverted' reason + first line surfaced",
+            bool(notifier.calls) and "brain-reverted:" in notifier.calls[0][1]
+            and "2026-07-04T10:00:00+05:30" in notifier.calls[0][1],
+        )
+
+    # --- Test 12b (PW-7 g): NO brain-reverted marker (healthy rebuild) -> quiet (exit 0, no notify).
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            brain_reverted_path=tmp / "absent.brain_reverted",  # healthy rebuild == no marker
+        )
+        check("(PW-7 g) no brain-reverted marker (healthy rebuild) -> exit 0 (no alert)", rc == 0)
+        check("(PW-7 g) no brain-reverted marker -> no notification", len(notifier.calls) == 0)
 
     print()
     if failed == 0:

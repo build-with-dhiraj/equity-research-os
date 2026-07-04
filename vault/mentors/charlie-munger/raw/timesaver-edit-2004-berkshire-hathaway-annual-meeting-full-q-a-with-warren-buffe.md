@@ -18,6 +18,9 @@ topics:
 - '[[owner-earnings]]'
 - '[[temperament-and-patience]]'
 entities: ["[[allstate]]", "[[andrew-kilpatrick]]", "[[armand-hammer]]", "[[arthur-levitt]]", "[[bank-of-england]]", "[[barry-diller]]", "[[ben-franklin]]", "[[ben-graham]]", "[[benjamin-graham]]", "[[berkshire-hathaway]]", "[[bernie-ebbers]]", "[[bill-fisher]]", "[[bp]]", "[[chuck-petersen]]", "[[citibank]]", "[[coca-cola]]", "[[costco]]", "[[dell]]", "[[dick-kovacevich]]", "[[don-wurster]]", "[[enron]]", "[[exxon]]", "[[fasb]]", "[[felicia]]", "[[fidelity-magellan-fund]]", "[[geico]]", "[[gen-re]]", "[[google]]", "[[jack-ringwalt]]", "[[jd-edwards]]", "[[john-maynard-keynes]]", "[[johns-manville]]", "[[jpmorgan-chase]]", "[[kenneth-lay]]", "[[lendingtree]]", "[[leo-goodwin]]", "[[les-schwab]]", "[[lillian-goodwin]]", "[[lou-simpson]]", "[[manville-personal-injury-trust]]", "[[matt-lynch]]", "[[maxwell]]", "[[michael-dell]]", "[[midamerican-energy]]", "[[national-indemnity]]", "[[petrochina]]", "[[philip-fisher]]", "[[progressive]]", "[[rolly-miller]]", "[[royal-dutch-shell]]", "[[salomon]]", "[[sam-walton]]", "[[scott-fetzer-company]]", "[[see-s-candies]]", "[[shell]]", "[[state-farm]]", "[[teledyne]]", "[[usaa]]", "[[walmart]]", "[[washington-post]]", "[[wells-fargo]]", "[[west-texas-intermediate]]", "[[whitney-tilson]]", "[[whole-foods-market]]", "[[world-herald]]"]
+retrieval_terms:
+- 'GEICO''s business model, direct marketing, and lowest-cost structure in auto insurance'
+- 'Buffett and Munger evaluate GEICO''s competitive advantages'
 ---
 # TIMESAVER EDIT - 2004 Berkshire Hathaway Annual Meeting FULL Q&A with Warren Buffett Charlie Munger
 
