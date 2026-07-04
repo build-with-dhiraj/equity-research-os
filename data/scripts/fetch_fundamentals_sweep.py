@@ -55,6 +55,7 @@ from repo import (  # noqa: E402
 )
 
 from nse_symbols import yahoo_symbol, yahoo_overrides
+import fetch_fundamentals as ff  # noqa: E402
 NSE_OVERRIDES = yahoo_overrides()  # noqa: E402
 import argparse
 import json
@@ -120,88 +121,11 @@ def _latest_value(df, *rows) -> float | None:
 
 # --------------------------------------------------------------------------- core fetch
 def fetch_one(ticker: str) -> dict | None:
-    """Price-independent earning-power record for one ticker, STATEMENTS ONLY.
-
-    Returns the record dict, or None if the ticker is unfetchable (caller skips + logs).
-    Never fabricates: an uncomputable field is omitted, not guessed."""
-    import yfinance as yf
-
-    sym = yahoo_symbol(ticker)
-    t = yf.Ticker(sym)
-
-    try:
-        inc = t.income_stmt
-        bs = t.balance_sheet
-        cf = t.cashflow
-    except Exception as exc:
-        return {"__error__": f"statements fetch failed: {exc}"}
-
-    inc_empty = inc is None or getattr(inc, "empty", True)
-    bs_empty = bs is None or getattr(bs, "empty", True)
-    if inc_empty and bs_empty:
-        return {"__error__": "empty income_stmt and balance_sheet"}
-
-    # ---- balance-sheet anchors — each metric to its own newest non-NaN cell ----
-    # (Equity, shares, debt may each land in a different column when yfinance leaves a
-    # leading stub period partially filled; resolve them independently.)
-    equity = _latest_value(bs, "Stockholders Equity", "Common Stock Equity")
-    shares = _latest_value(bs, "Ordinary Shares Number", "Share Issued")
-    debt = _latest_value(bs, "Total Debt", "Long Term Debt") or 0.0
-
-    # ---- income anchors — each metric to its own newest non-NaN cell ----
-    net_income = _latest_value(inc, "Net Income",
-                               "Net Income Common Stockholders",
-                               "Net Income From Continuing Operation Net Minority Interest")
-    ebit = _latest_value(inc, "EBIT", "Operating Income")
-    diluted_shares = _latest_value(inc, "Diluted Average Shares", "Basic Average Shares")
-
-    # ---- EPS (diluted preferred; else basic; else NI / diluted-avg-shares) ----
-    eps = _latest_value(inc, "Diluted EPS", "Basic EPS")
-    if eps is None and net_income is not None and diluted_shares and diluted_shares > 0:
-        eps = net_income / diluted_shares
-    if eps is None and net_income is not None and shares and shares > 0:
-        eps = net_income / shares
-
-    # ---- BVPS (equity / shares) — price-free; never from market cap ----
-    sh_for_book = shares if (shares and shares > 0) else diluted_shares
-    bvps = (equity / sh_for_book) if (equity and sh_for_book and sh_for_book > 0) else None
-
-    # ---- ROCE / ROE (ratios from statements) ----
-    roce = None
-    if ebit is not None and equity is not None and (equity + debt) > 0:
-        roce = round(ebit / (equity + debt) * 100, 2)
-    roe = None
-    if net_income is not None and equity and equity > 0:
-        roe = round(net_income / equity * 100, 2)
-
-    # ---- FCF series (4yr, positive-year count) ----
-    fcf_years: list[float] = []
-    if cf is not None and not getattr(cf, "empty", True) and "Free Cash Flow" in cf.index:
-        for col in list(cf.columns)[:4]:           # already newest-first
-            v = _cell(cf, "Free Cash Flow", col)
-            if v is not None:
-                fcf_years.append(v)
-
-    rec: dict = {"symbol": sym, "source": "yfinance-statements",
-                 "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
-    # Only persist fields we actually computed (omit -> 80's degrade still fires for it).
-    if roce is not None:
-        rec["roce_pct"] = roce
-    if roe is not None:
-        rec["roe_pct"] = roe
-    if eps is not None:
-        rec["eps"] = round(eps, 4)
-    if bvps is not None:
-        rec["book_value_ps"] = round(bvps, 4)
-    if fcf_years:
-        rec["fcf_4yr"] = fcf_years
-        rec["fcf_positive_years"] = sum(1 for x in fcf_years if x > 0)
-
-    # A record with NEITHER an IV anchor (eps/bvps) NOR a returns figure is useless — treat
-    # as unfetchable so the caller logs it as skipped rather than persisting an empty husk.
-    if not any(k in rec for k in ("eps", "book_value_ps", "roce_pct", "roe_pct")):
-        return {"__error__": "no computable price-free anchor (eps/bvps/roce/roe all missing)"}
-    return rec
+    """Delegate to fetch_fundamentals (PW-23 unified puller)."""
+    bundle = ff.fetch_bundle(ticker)
+    if bundle.get("error"):
+        return {"__error__": bundle["error"]}
+    return bundle.get("dynamic")
 
 
 # --------------------------------------------------------------------------- driver
