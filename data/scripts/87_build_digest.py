@@ -89,6 +89,7 @@ USAGE
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import re
 import sqlite3
@@ -110,6 +111,7 @@ DIGEST_STATE = STATE_DIR / "value_digest_state.json"  # dedup/snooze state (giti
 ADJUDICATION_FILE = STATE_DIR / "board_contradiction_adjudication.json"  # the 14 adjudicated names
 VALUE_DECISIONS_FILE = STATE_DIR / "value_decisions.json"  # {ticker → {decision, date, note, ...}}
 REFRESH_LOG_FILE = STATE_DIR / "refresh_log.jsonl"        # the loop's own applied/queued log
+CANDIDATE_QUEUE_FILE = STATE_DIR / "candidate_queue.jsonl"  # PW-14 new-name signals (human-gated)
 
 sys.path.insert(0, str(SCRIPT_DIR))
 
@@ -843,6 +845,39 @@ def build_boring_affirmation(signals: dict, meta: dict, fired_any: bool) -> str:
     return "\n".join(lines)
 
 
+
+
+def build_candidate_signals_section(candidates: list[dict]) -> str:
+    """PW-14 — read-only new-name signals (not yet onboarded). Never auto-onboards."""
+    if not candidates:
+        return ""
+    lines = [
+        "## 🔭 New-name signals (not yet onboarded)",
+        "",
+        "*Human-gated discovery pass — MATERIAL/RED filings for symbols outside the sweep "
+        "universe. Review before any onboarding; the loop never auto-adds names.*",
+        "",
+    ]
+    for row in candidates[:15]:
+        sym = row.get("symbol") or row.get("ticker") or "?"
+        name = row.get("sm_name") or ""
+        title = row.get("title") or row.get("desc") or "(filing)"
+        url = row.get("url") or ""
+        reason = row.get("quality_reason") or ""
+        et = row.get("event_type") or ""
+        sev = row.get("severity") or ""
+        cite = f" [{url}]({url})" if url else ""
+        label = f"**{sym}**"
+        if name:
+            label += f" ({name})"
+        lines.append(f"- {label} — {et}/{sev}: {title}{cite}"
+                     + (f" · *{reason}*" if reason else ""))
+    if len(candidates) > 15:
+        lines.append(f"- …and {len(candidates) - 15} more in `{CANDIDATE_QUEUE_FILE.name}`.")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def build_silent_note(signals: dict, gov_count: int) -> str:
     """§6 — the demoted one-line dated note: stake deltas / ratings / price chatter go quiet."""
     today = date.today().isoformat()
@@ -1017,7 +1052,8 @@ def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
 def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe: set[str],
                     rf: float, prior_state: dict, ledger_top_n: int | None = 25,
                     decisions: dict | None = None, log_rows: list[dict] | None = None,
-                    today_iso: str | None = None) -> dict:
+                    today_iso: str | None = None,
+                    candidate_entries: list[dict] | None = None) -> dict:
     """PURE orchestrator. Build every section, run dedup + the self-check, return
     {"markdown": str, "jsonl_rows": [...], "next_state": {...}, "self_check_fails": [...], "counts": {...}}.
 
@@ -1043,6 +1079,7 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     gov_md, gov_rows = build_governance_section(gov_events, universe)
     led_md, led_rows = build_ledger(signals, rf, top_n=ledger_top_n)
     dec_md = build_decided_tail(decided_tail_rows)
+    cand_md = build_candidate_signals_section(candidate_entries or [])
 
     fired_any = bool(act_rows or reg_rows or ero_rows or gov_rows)
     sections_rows = {"ACT_NOW": act_rows, "RE_GRILL_FIRST": reg_rows, "EROSION": ero_rows,
@@ -1093,6 +1130,10 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     # PW-11: the decided tail (quiet home for adjudicated names) sits after the loud sections.
     if dec_md:
         body.append(dec_md)
+        body.append("\n---\n")
+
+    if cand_md:
+        body.append(cand_md)
         body.append("\n---\n")
 
     body.append(build_silent_note(signals, len(gov_rows)))
@@ -1249,6 +1290,16 @@ def run(args) -> int:
     value_decisions_raw = load_json(VALUE_DECISIONS_FILE)
     decisions = normalize_decisions(adjudication_raw, value_decisions_raw)
     log_rows = load_jsonl(REFRESH_LOG_FILE)
+    # PW-14: new-name candidate queue (read-only surfacing; never auto-onboards).
+    candidate_entries: list[dict] = []
+    try:
+        _dc_spec = importlib.util.spec_from_file_location("_discover_candidates", SCRIPT_DIR / "discover_candidates.py")
+        _discover = importlib.util.module_from_spec(_dc_spec)
+        _dc_spec.loader.exec_module(_discover)
+        candidate_entries = _discover.load_recent_candidates()
+    except Exception as exc:  # noqa: BLE001 — degrade-safe; digest still builds
+        print(f"[87][WARN] candidate queue unreadable ({exc}) — new-name section skipped.", file=sys.stderr)
+
     today_iso = date.today().isoformat()
     if decisions:
         print(f"[87] decision memory: {len(decisions)} decided name(s) loaded "
@@ -1257,7 +1308,8 @@ def run(args) -> int:
 
     result = assemble_digest(signals, meta, gov_events, universe, rf, prior_state,
                              ledger_top_n=args.ledger_top_n, decisions=decisions,
-                             log_rows=log_rows, today_iso=today_iso)
+                             log_rows=log_rows, today_iso=today_iso,
+                             candidate_entries=candidate_entries)
 
     out_md = Path(args.out) if args.out else DIGEST_MD
     out_md.write_text(result["markdown"])
