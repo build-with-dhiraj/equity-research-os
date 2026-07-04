@@ -298,31 +298,49 @@ def _legacy_sweep_dynamic(inc, bs, cf, sym: str) -> dict | None:
     return build_dynamic_record(inc, bs, cf, ticker="LEGACY", sym=sym)
 
 
-def _make_fixture_frames():
-    import pandas as pd
+class _MockDF:
+    """Minimal statement frame for offline self-test (no pandas on CI)."""
 
-    cols = ["2025-03-31", "2024-03-31", "2023-03-31"]
-    inc = pd.DataFrame({
-        "2025-03-31": {"EBIT": 400.0, "Net Income": 300.0, "Diluted EPS": 12.5,
-                       "Diluted Average Shares": 24.0, "Gross Profit": 600.0, "Total Revenue": 1000.0},
-        "2024-03-31": {"EBIT": 360.0, "Net Income": 280.0, "Diluted EPS": 11.0,
-                       "Diluted Average Shares": 24.0, "Gross Profit": 580.0, "Total Revenue": 950.0},
-        "2023-03-31": {"EBIT": 320.0, "Net Income": 260.0, "Diluted EPS": 10.0,
-                       "Diluted Average Shares": 24.0, "Gross Profit": 560.0, "Total Revenue": 900.0},
-    }).T
-    inc = inc.T
-    bs = pd.DataFrame({
-        "2025-03-31": {"Stockholders Equity": 1200.0, "Ordinary Shares Number": 24.0, "Total Debt": 100.0},
-        "2024-03-31": {"Stockholders Equity": 1100.0, "Ordinary Shares Number": 24.0, "Total Debt": 100.0},
-        "2023-03-31": {"Stockholders Equity": 1000.0, "Ordinary Shares Number": 24.0, "Total Debt": 100.0},
-    }).T
-    bs = bs.T
-    cf = pd.DataFrame({
-        "2025-03-31": {"Free Cash Flow": 250.0, "Operating Cash Flow": 320.0},
-        "2024-03-31": {"Free Cash Flow": 230.0, "Operating Cash Flow": 300.0},
-        "2023-03-31": {"Free Cash Flow": 210.0, "Operating Cash Flow": 280.0},
-    }).T
-    cf = cf.T
+    def __init__(self, rows: dict[str, dict[str, float]]):
+        self._rows = rows
+        self.index = list(rows.keys())
+        cols: set[str] = set()
+        for d in rows.values():
+            cols.update(d.keys())
+        self.columns = sorted(cols, reverse=True)
+        self.empty = not self.index
+
+    class _Loc:
+        def __init__(self, rows):
+            self._rows = rows
+
+        def __getitem__(self, key):
+            row, col = key
+            return self._rows.get(row, {}).get(col)
+
+    @property
+    def loc(self):
+        return self._Loc(self._rows)
+
+
+def _make_fixture_frames():
+    inc = _MockDF({
+        "EBIT": {"2025-03-31": 400.0, "2024-03-31": 360.0, "2023-03-31": 320.0},
+        "Net Income": {"2025-03-31": 300.0, "2024-03-31": 280.0, "2023-03-31": 260.0},
+        "Diluted EPS": {"2025-03-31": 12.5, "2024-03-31": 11.0, "2023-03-31": 10.0},
+        "Diluted Average Shares": {"2025-03-31": 24.0, "2024-03-31": 24.0, "2023-03-31": 24.0},
+        "Gross Profit": {"2025-03-31": 600.0, "2024-03-31": 580.0, "2023-03-31": 560.0},
+        "Total Revenue": {"2025-03-31": 1000.0, "2024-03-31": 950.0, "2023-03-31": 900.0},
+    })
+    bs = _MockDF({
+        "Stockholders Equity": {"2025-03-31": 1200.0, "2024-03-31": 1100.0, "2023-03-31": 1000.0},
+        "Ordinary Shares Number": {"2025-03-31": 24.0, "2024-03-31": 24.0, "2023-03-31": 24.0},
+        "Total Debt": {"2025-03-31": 100.0, "2024-03-31": 100.0, "2023-03-31": 100.0},
+    })
+    cf = _MockDF({
+        "Free Cash Flow": {"2025-03-31": 250.0, "2024-03-31": 230.0, "2023-03-31": 210.0},
+        "Operating Cash Flow": {"2025-03-31": 320.0, "2024-03-31": 300.0, "2023-03-31": 280.0},
+    })
     return inc, bs, cf
 
 
