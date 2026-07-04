@@ -23,8 +23,6 @@ iv_low: 925
 iv_base: 1156
 iv_high: 1446
 intrinsic_value_estimate: 1156
-intrinsic_value_low: 2080
-intrinsic_value_high: 3040
 buy_below: 983
 sell_target: 1446
 current_price: 2084.1
@@ -33,7 +31,6 @@ required_mos_pct: 15
 clears_bar: false
 created: 2026-06-16
 - "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: "even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
-sell: 3040
 cites_principles:
   - "[[stability-required-for-intrinsic-value-estimation]]"
   - "[[demand-margin-of-safety-in-valuations]]"

@@ -31,7 +31,6 @@ created: 2026-06-16
 - "Earnings cyclicality proves structural, not transient: "the FY26 PAT decline (-13.5%) extends into a multi-year de-growth as the FY24-25 demat-account / IPO / retail-trading boom unwinds. ~75% of revenue is geared to retail account activity and new-account additions, NOT to a sticky asset-value base — so a prolonged retail-participation winter (a bear market that stops new demat openings and slows transactions) shrinks the toll, not just its growth rate. Watch incremental demat-account adds AND per-account monetization, not the headline 18-crore account milestone."
 beats_index_hurdle: false
 expected_irr_pct: 4.5
-sell: 1206
 cites_principles:
   - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[margin-of-safety]]"

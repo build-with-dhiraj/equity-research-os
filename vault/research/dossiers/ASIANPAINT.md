@@ -21,8 +21,6 @@ iv_low: 1600
 iv_base: 2175
 iv_high: 2900
 intrinsic_value_estimate: 2175
-intrinsic_value_low: 1600
-intrinsic_value_high: 2900
 buy_below: 1631
 sell_target: 2900
 current_price: 2733.2

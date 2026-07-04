@@ -27,7 +27,6 @@ data_quality: OK
 irr_pct: -1.8
 live_price: 3566.70
 mos_pct: -39.9
-sell: 3250
 cites_principles:
   - "[[judge-management-by-capital-allocation-and-owner-treatment]]"
   - "[[moats-are-hard-to-maintain]]"
