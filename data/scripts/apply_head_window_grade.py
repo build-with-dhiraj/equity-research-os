@@ -81,8 +81,6 @@ FM_KEYS_ORDER = [
     "iv_base",
     "iv_high",
     "intrinsic_value_estimate",
-    "intrinsic_value_low",
-    "intrinsic_value_high",
     "buy_below",
     "sell_target",
     "current_price",
@@ -120,6 +118,8 @@ def _merge_fm(fm: dict, grade: dict) -> dict:
         out["forensic_verdict"] = grade["forensic_verdict"]
     if grade.get("clears_bar") is not None:
         out["clears_bar"] = "true" if grade["clears_bar"] else "false"
+    for legacy in ("intrinsic_value_low", "intrinsic_value_high", "sell"):
+        out.pop(legacy, None)
     return out
 
 
