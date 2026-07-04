@@ -1,4 +1,5 @@
 .venv/
+.venv.broken-py314/
 **/__pycache__/
 *.pyc
 vault/.lancedb/
