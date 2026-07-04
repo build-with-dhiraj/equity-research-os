@@ -6,7 +6,7 @@ WHAT THIS IS
   The "process" half of fetch != process. INDmoney news is an MCP tool (Claude-side),
   so a pure-python cron cannot call it. The pipeline is split:
 
-    fetch   = a JSON dump of per-ticker news (data/state/news_dump_mvp.json).
+    fetch   = a JSON dump of per-ticker news (data/state/news_dump_auto.json).
               For the MVP the onboarding AGENT produces it via
               mcp__indmoney__get_indian_stocks_details(segments=["news"]).
     process = THIS script. It consumes that dump, parses each item's embedded date,
@@ -99,7 +99,7 @@ REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev
 STATE_DIR = REPO_ROOT / "data" / "state"
 CONFIG_DIR = REPO_ROOT / "data" / "config"
 
-DEFAULT_DUMP = STATE_DIR / "news_dump_mvp.json"
+DEFAULT_DUMP = STATE_DIR / "news_dump_auto.json"
 DB_FILE = STATE_DIR / "event_index.sqlite"
 TAXONOMY_FILE = CONFIG_DIR / "event_taxonomy.json"
 
