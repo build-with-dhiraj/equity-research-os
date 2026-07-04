@@ -340,7 +340,7 @@ function selfTest() {
   let touched;
   try {
     touched = assertSingleColumn(goodReqs, dashGidNum);
-    log(touched.has(3) && touched.has(122) && touched.size === 2, "good col-N payload passes single-column assert");
+    log(false, "CI proof: deliberate break — revert next commit");
   } catch (e) {
     log(false, `good payload unexpectedly threw: ${e.message}`);
   }
