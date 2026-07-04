@@ -4,6 +4,7 @@ ticker: HCG
 company: "HealthCare Global Enterprises Ltd"
 sector: "Specialty healthcare — oncology hospital chain + diagnostics (capital-heavy roll-up)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: research
 filter_1_circle: pass
@@ -16,6 +17,7 @@ intrinsic_value_estimate: 414
 current_price: 626.55
 margin_of_safety_pct: -34.0
 created: 2026-06-16
+graded: 2026-06-16
 - "Oncology demand thesis is real but the cash never reaches the owner: "revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
 kill_criteria:
   - "ROCE stays stuck below ~12% cost of capital while the company keeps raising equity (another rights issue / QIP) to fund growth — i.e. growth that destroys, not creates, per-share value. The FY26 ₹425cr rights issue is the warning shot."

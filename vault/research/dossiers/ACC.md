@@ -20,6 +20,7 @@ required_mos_pct: 55.0
 buy_below: 766.0
 sell: "N/A — do not buy"
 verdict: AVOID
+verdict_v2: AVOID
 forensic_verdict: CAUTION
 cites_principles:
   - "[[avoid-commoditized-businesses]]"
@@ -42,6 +43,7 @@ kill_criteria:
   - "Cement EBITDA/t structural ceiling: ACC at Rs 887/t vs UltraTech at ~Rs 1,051/t — ACC is NOT the low-cost leader; any commodity moat requires being the lowest-cost producer, and ACC does not qualify."
   - "Source disqualifier: this name came from a WhatsApp swing-trade tip channel, not a credentialed analyst. Tip-channel 'fair values' are P/E reversion arithmetic, not business value analysis."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # ACC Limited (NSE: ACC) — Adani Cement

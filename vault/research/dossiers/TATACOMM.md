@@ -5,6 +5,7 @@ company: "Tata Communications Ltd"
 sector: "Global digital connectivity — subsea fibre, enterprise data, cloud/security"
 brain_model: utility-psu
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: watch
 filter_1_circle: partial
@@ -23,6 +24,7 @@ current_price: 1947.4
 margin_of_safety_pct: -34.2
 required_mos_pct: 40
 created: 2026-06-19
+graded: 2026-06-19
 kill_criteria:
   - "Net debt/EBITDA reverses above 2.5× for two quarters — deleveraging thesis breaks; hard-asset leverage becomes the story ([[margin-of-safety-essential-in-utility-and-investment-decisions]])."
   - "Data EBITDA margin fails to reach the 23–25% FY28 target while capex stays at 9–10% of sales — growth capex without margin lift is value destruction."

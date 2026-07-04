@@ -35,6 +35,7 @@ kill_criteria:
   - "Pharma-CDMO leg fails to convert — if the April-2023 pharma API/CDMO acquisition is still pre-revenue-of-scale 2-3 years out, the diversification thesis is dead and the capex was value-destructive."
   - "Multiple stays rich into falling earnings — if the market keeps paying 30x+ on a shrinking, FCF-negative book, there is no price at which the risk/reward works; the de-rating must complete before this is investable."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # PI Industries Ltd (PIIND)

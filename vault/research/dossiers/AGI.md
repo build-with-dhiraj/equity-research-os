@@ -41,6 +41,7 @@ kill_criteria:
   - "The aluminum-can greenfield (₹850cr into CANPACK/Ball oversupply) impairs returns — a capital-allocation mistake that converts the clean historical record into empire-building."
   - "Price never reaches the margin-of-safety zone (~₹333 base IV, demand >40% discount → buy-below ~₹200). If it stays expensive, it stays AVOID — there is no obligation to own a commodity cyclical."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # AGI Greenpac Ltd (AGI)

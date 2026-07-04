@@ -39,6 +39,7 @@ kill_criteria:
   - "Debt covenant / refinancing stress: net debt has gone Rs 50cr -> Rs 4,177cr in four years against negative FCF every year; a funding squeeze during a between-orders trough is the terminal risk."
   - "Technology obsolescence: a product generation (optical/5G/BharatNet gear) ages out before the next order cycle pays back the R&D capitalised against it — moat-erosion and write-off arriving together ('hit twice')."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Tejas Networks Ltd (TEJASNET)

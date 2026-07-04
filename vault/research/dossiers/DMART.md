@@ -20,6 +20,7 @@ required_mos_pct: 25
 buy_below: 927
 sell: 1482
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -40,6 +41,7 @@ kill_criteria:
   - "Radhakishan Damani exits or materially reduces his ~74.5% stake — the owner-operator alignment is the management moat."
   - "DMart Ready pivot consumes >Rs 1000 cr/yr capex with no path to profitability: empire-building, not compounding."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Avenue Supermarts Ltd (DMart) — DMART

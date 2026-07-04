@@ -16,6 +16,7 @@ intrinsic_value_estimate: 191.4
 current_price: 230.5
 margin_of_safety_pct: -20.4
 created: 2026-06-16
+graded: 2026-06-16
 - "Promoter governance: "any renewed pledging (promoters pledged stake in FY20 to fund a stake hike) or capital-allocation that does not deleverage / fund the value-added shift."
 kill_criteria:
   - "New-Age premium mix (Pride of Cows, Avvatar whey) stalls or stops out-growing the commodity dairy base — the entire bull thesis is the mix-shift toward value-added; without it this is a low-ROCE milk processor."

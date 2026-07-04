@@ -39,6 +39,7 @@ kill_criteria:
   - "Continued goodwill/intangible impairments (Q4 FY26 took Rs 176 Cr) signalling the acquired CDMO/CHG asset base is worth less than carried."
   - "CDMO order book / RFP momentum that management cites does not convert to recognised revenue within 2-3 quarters — the 'trust migration' narrative stays a narrative."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Piramal Pharma Ltd (PPLPHARMA)

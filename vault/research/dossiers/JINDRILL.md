@@ -31,6 +31,7 @@ kill_criteria:
   - "Re-leveraging for another rig-capex wave — FY25 capex of Rs 834cr drove debt to Rs 771cr before the FY26 paydown. A repeat capex super-cycle bought at the top of day-rates destroys FCF and the clean-balance-sheet thesis."
   - "Customer concentration shock — loss, renegotiation, or delayed renewal of ONGC contracts (the bulk of revenue) with no diversified pricing power to fall back on."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Jindal Drilling & Industries Ltd (JINDRILL)

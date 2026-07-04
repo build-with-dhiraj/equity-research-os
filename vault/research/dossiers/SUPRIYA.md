@@ -59,6 +59,7 @@ kill_criteria:
   - "A USFDA escalation from the Feb-2026 VAI (clean) to an OAI / import alert / warning letter on the Lote plant — for a single-site-concentrated API exporter this directly threatens regulated-market revenue."
   - "Erosion of one of the 3 lead molecules (Ketamine HCl, Chlorpheniramine Maleate, Salbutamol Sulphate ≈ 60% of sales) via Chinese price competition or generic over-supply in mature anaesthetic/anti-histamine therapies — the moat is cost+regulatory-filing depth, not a brand, and it is contestable."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Supriya Lifescience Ltd (SUPRIYA)

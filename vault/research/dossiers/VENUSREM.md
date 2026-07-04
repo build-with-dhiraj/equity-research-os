@@ -40,6 +40,7 @@ kill_criteria:
   - "Pipeline (VRP-034 / MET-X) burns cash for years without a confirmed regulatory/commercial milestone — by the writer's own admission it is zero-value optionality, so any capex pulled forward into it is a drag, not a catalyst."
   - "The post-2.5x re-rate (13x → ~23x reported / ~30x normalized) reverses; from here the multiple is the risk, not the cushion."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Venus Remedies Ltd (VENUSREM)

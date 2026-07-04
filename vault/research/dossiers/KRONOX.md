@@ -21,6 +21,7 @@ sell_target: 142.0
 current_price: 134.57
 margin_of_safety_pct: -17.0
 created: 2026-06-13
+graded: 2026-06-13
 beats_index_hurdle: false
 expected_irr_pct: 6.0
 kill_criteria:

@@ -43,6 +43,7 @@ kill_criteria:
   - "Sustained per-unit margin compression in the core liner business (already visible: EBITDA margin Q3 FY26 crashed 24%→14% YoY, flagged company-specific) — if it persists past integration noise, the moat is thinner than the bull thesis assumes."
   - "Multiple stays elevated (40x+ fwd) while normalized growth decelerates — the de-rating risk that drives the negative expected IRR simply takes longer to arrive, but it arrives."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Tega Industries Ltd (TEGA)

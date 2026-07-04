@@ -50,6 +50,7 @@ kill_criteria:
   - "Capex stays elevated (Rs 200-620cr/yr) without a corresponding step-up in ROIC — confirms a capital sink, not a compounder."
   - "Persistent discount-to-book (P/B 0.42) is value-trap signature, not opportunity, unless ROE durably crosses the cost of capital."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Dishman Carbogen Amcis Limited (DCAL)

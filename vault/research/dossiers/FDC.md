@@ -20,6 +20,7 @@ required_margin_of_safety_pct: 40
 buy_below: 201.0
 sell_target: 400.0
 verdict: AVOID
+verdict_v2: AVOID
 cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[seek-moats-and-owner-minded-management]]"
@@ -45,6 +46,7 @@ kill_criteria:
   - "Revenue growth stays stuck at ~6-7% AND ROE stays ~11% for another 2-3 years — confirms a structurally low-reinvestment, low-return compounder that cannot out-earn the index even with a fortress balance sheet."
   - "Buyback culture stops (no buyback for 2+ years) while cash piles up unproductively — the one management signal that currently passes the capital-allocation test would have broken."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # FDC Limited (FDC)

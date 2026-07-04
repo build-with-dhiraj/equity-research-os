@@ -5,6 +5,7 @@ company: "Federal Bank Ltd"
 sector: "Private-sector commercial banking (Kerala-origin, no promoter group)"
 brain_model: bank
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: watch
 filter_1_circle: pass
@@ -23,6 +24,7 @@ current_price: 320.6
 margin_of_safety_pct: -10.5
 required_mos_pct: 40
 created: 2026-06-19
+graded: 2026-06-19
 kill_criteria:
   - "GNPA reverses above 2.0% for two consecutive quarters without a disclosed one-off — credit culture breach ([[avoid-fads-and-bad-loans-in-banking]], [[culture-controls-risk]])."
   - "Core NIM (ex one-offs) falls below 3.0% while loan growth stays double-digit — growth funded by expensive liabilities, ROE slides back below 11%."

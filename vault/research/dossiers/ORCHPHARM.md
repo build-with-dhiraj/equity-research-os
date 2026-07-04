@@ -43,6 +43,7 @@ kill_criteria:
   - "ROCE failing to climb back through the cost of capital. FY26 ROCE ~4.9% is roughly a third of a reasonable Ke (~13%). If ROCE stays mid-single-digit, the business is destroying value regardless of narrative."
   - "Buying anywhere near the current ~52-week-high price: at ~Rs 917 (~238x trailing / ~30x forward P/E) there is negative margin of safety. Paying up for a cyclical at the top of its multiple is the single most reliable way to lose money here."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Orchid Pharma Ltd (ORCHPHARM)

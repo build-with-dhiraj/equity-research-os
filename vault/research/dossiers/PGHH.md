@@ -20,6 +20,7 @@ required_mos_pct: 40
 buy_below: 2748
 sell: 5111
 verdict: AVOID
+verdict_v2: AVOID
 forensic_verdict: CAUTION
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -41,6 +42,7 @@ kill_criteria:
   - "Parent P&G launching any significant new category in India through PGHP instead of PGHH — each such decision permanently narrows the reinvestment TAM for listed shareholders."
   - "Price does not fall to ₹2,748 or below within a reasonable horizon — opportunity cost of waiting is itself a kill criterion when alternatives exist at better prices."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Procter & Gamble Hygiene and Health Care Ltd (PGHH)

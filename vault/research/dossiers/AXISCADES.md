@@ -15,6 +15,7 @@ intrinsic_value_estimate: 411
 current_price: 1858.3
 margin_of_safety_pct: -352
 verdict: AVOID
+verdict_v2: AVOID
 cites_principles:
   - "[[invest-in-your-circle-of-competence]]"
   - "[[circle-of-competence]]"
@@ -38,6 +39,7 @@ kill_criteria:
   - "The 'Rs 9,000cr / +677% ambition' narrative not converting to actual cash earnings — if the gap between promotional guidance and delivered owner-earnings widens, the thesis is a story, not a business."
   - "ROCE failing to durably clear ~15%+ and FCF failing to convert (FY26 FCF was negative -Rs 136cr) — the quality case never arrives and it stays a ~12-13%-return capital-hungry services shop on a 100x+ multiple."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # AXISCADES Technologies Ltd (AXISCADES)

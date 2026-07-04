@@ -54,6 +54,7 @@ kill_criteria:
   - "Zero-MDR on UPI is made permanent / extended with no offsetting monetisation, so the rails stay a cost centre and the entire profit case rests on out-monetising rivals in lending distribution where Paytm is a distributor, not the lender — i.e. it does not own the credit risk OR the customer-of-record economics."
   - "A debt-funded acquisition or aggressive buyback that burns the ~₹14,400cr net-cash fortress (the single genuine strength) before the operating business proves it can self-fund — destroying the one thing currently protecting downside."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # One97 Communications Ltd (Paytm) (PAYTM)

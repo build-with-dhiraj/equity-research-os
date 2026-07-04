@@ -5,6 +5,7 @@ company: "Titagarh Rail Systems Ltd"
 sector: "Rail equipment OEM — freight wagons, passenger/metro coaches, shipbuilding"
 brain_model: capital-goods
 verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 2
 status: avoid
 filter_1_circle: pass
@@ -23,6 +24,7 @@ current_price: 937.0
 margin_of_safety_pct: -64.5
 required_mos_pct: 40
 created: 2026-06-19
+graded: 2026-06-19
 - "Passenger-rail execution slips: "FY27 coach deliveries miss the 200-unit guide or margins stay below 10% OPM despite Rs 10,600cr passenger backlog — the growth engine is narrative, not economics."
 - "Wagon cycle downturn plus order-book cancellation: "monthly dispatches fall sustainably below 600 units with no offset from passenger — cyclical double-hit on already-weak FY26 owner earnings."
 kill_criteria:

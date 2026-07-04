@@ -21,6 +21,7 @@ sell_target: 480.0
 current_price: 348.0
 margin_of_safety_pct: 13.0
 created: 2026-06-13
+graded: 2026-06-13
 - "PFC merger swap ratio settles materially worse than the indicative ~9: "8 (REC holders short-changed), OR the merged entity's combined concentration/leverage profile is worse than standalone REC on a look-through basis."
 author: "G. Agrawal (91capital)"
 beats_index_hurdle: true

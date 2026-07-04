@@ -40,6 +40,7 @@ kill_criteria:
   - "Founder-conviction risk inverts. The bull case leans on Habil Khorakiwala's multi-decade R&D persistence. The same temperament that funds moonshots can keep funding losers; if R&D intensity stays high while approvals don't convert to cash, 'duration of conviction' becomes 'duration of capital destruction.'"
   - "Any FDA/quality or financing setback. The company spent FY23-25 in losses with choppy/negative FCF; a manufacturing/regulatory black-eye (Wockhardt has a USFDA import-alert history) or a dilutive raise to fund R&D would hit a stock priced for perfection."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Wockhardt Ltd (WOCKPHARMA)

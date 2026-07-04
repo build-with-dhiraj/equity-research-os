@@ -20,6 +20,7 @@ required_mos_pct: 40
 buy_below: 4320
 sell: 9100
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CAUTION
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -42,6 +43,7 @@ kill_criteria:
   - "Domestic 2W market share falls below 10% (currently ~14-15%) as Hero and Honda consolidate ICE dominance and Bajaj's premium/export-skew leaves it volume-vulnerable."
   - "Bajaj Auto Credit or Bajaj Auto Technology subsidiaries grow into capital-heavy businesses that structurally impair standalone D/E and dilute ROCE."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Bajaj Auto Ltd (BAJAJAUTO)

@@ -44,6 +44,7 @@ kill_criteria:
   - "FCF conversion stays structurally below ~0.6× of PAT — if capex keeps eating operating cash, reported PAT growth is not owner-earnings growth and the 'P/E 26' is paying for accounting profit that never reaches the owner."
   - "Margin compression in the domestic/CDMO mix — operating margin is already ~7%; any pricing pressure from clients or input-cost spikes the business cannot pass through turns thin profit into no profit."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Windlas Biotech Ltd (WINDLAS)
