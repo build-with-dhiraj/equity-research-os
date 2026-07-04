@@ -6,6 +6,7 @@ sector: "Pharma API / CDMO (ARV antiretrovirals + diversifying to CDMO/bio)"
 brain_model: general
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -24,7 +25,7 @@ intrinsic_value_estimate: 815
 buy_below: 611
 sell_target: 1100
 current_price: 1398.8
-margin_of_safety_pct: -41.4
+margin_of_safety_pct: -71.6
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-12
@@ -32,8 +33,8 @@ created: 2026-06-12
 cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[advantages-of-scale-and-moats]]"
+  - "[[actively-seek-disconfirming-evidence]]"
   - "[[moats-are-hard-to-maintain]]"
-  - "[[moats-are-constantly-under-threat]]"
 ---
 
 # Laurus Labs Ltd (LAURUSLABS)
@@ -48,8 +49,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Global scale and regulatory approvals give a moat in ARV APIs and sticky CDMO relationships [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
-**Worst:** ARV API business faces ongoing price competition and risk of moat erosion [[moats-are-hard-to-maintain]] [[moats-are-constantly-under-threat]]
+**Best:** Global scale and regulatory approvals anchor Laurus as the leading ARV API supplier [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
+**Worst:** Stock trades far above intrinsic value with high ARV and CDMO concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
+**News:** 2026-07-03 — Credit Rating
 
 
 ## What the business actually does (in plain terms)

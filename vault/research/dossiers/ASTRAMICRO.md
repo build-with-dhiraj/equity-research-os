@@ -6,6 +6,7 @@ sector: "Defence electronics — RF/microwave subsystems (missile, radar, space)
 brain_model: general
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -24,14 +25,14 @@ intrinsic_value_estimate: 900
 buy_below: 675
 sell_target: 1150
 current_price: 1689.9
-margin_of_safety_pct: -35.5
+margin_of_safety_pct: -87.8
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-12
 cites_principles:
   - "[[seek-enduring-moats]]"
-  - "[[advantages-of-scale-and-moats]]"
   - "[[actively-seek-disconfirming-evidence]]"
+  - "[[moats-are-hard-to-maintain]]"
 ---
 
 # Astra Microwave Products Ltd (ASTRAMICRO)
@@ -48,9 +49,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics [[seek-enduring-moats]] [[advantages-of-scale-and-moats]]
-**Worst:** Stock trades 55% above intrinsic value and faces severe de-rating risk if growth disappoints [[actively-seek-disconfirming-evidence]]
-**News:** 2026-03-31 — ASTRAMICRO DII stake +0.7pp to 15.42%
+**Best:** Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics [[seek-enduring-moats]]
+**Worst:** Stock trades far above intrinsic value with no pricing power and high customer concentration risk [[actively-seek-disconfirming-evidence]] [[moats-are-hard-to-maintain]]
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

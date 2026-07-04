@@ -3,9 +3,14 @@ note_type: dossier
 ticker: HCG
 company: "HealthCare Global Enterprises Ltd"
 sector: "Specialty healthcare — oncology hospital chain + diagnostics (capital-heavy roll-up)"
+brain_model: general
+machinery: v2
+graded: 2026-07-04
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
+understanding: in
 status: research
 filter_1_circle: pass
 filter_2_moat: partial
@@ -13,9 +18,16 @@ filter_3_owner_earnings: fail
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
+iv_low: 310
+iv_base: 414
+iv_high: 559
 intrinsic_value_estimate: 414
+buy_below: 248
+sell_target: 559
 current_price: 626.55
-margin_of_safety_pct: -34.0
+margin_of_safety_pct: -51.3
+required_mos_pct: 40
+clears_bar: false
 created: 2026-06-16
 graded: 2026-06-16
 - "Oncology demand thesis is real but the cash never reaches the owner: "revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
@@ -25,9 +37,7 @@ kill_criteria:
   - "Oncology demand thesis is real but the cash never reaches the owner: revenue keeps growing double-digit while reported PAT stays near zero because D&A on LINACs/beds + interest eat it — the roll-up runs to stand still."
   - "Single-asset / key-doctor concentration or a clinical-quality / regulatory event in a trust-sensitive specialty (oncology) impairs the brand the moat rests on."
 cites_principles:
-  - "[[focus-on-long-term-brand-value]]"
-  - "[[customer-love-as-indicator-of-moat]]"
-  - "[[seek-moats-and-owner-minded-management]]"
+  - "[[seek-enduring-moats]]"
 ---
 
 # HealthCare Global Enterprises Ltd (HCG)
@@ -43,9 +53,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Trusted oncology brand and referral network keep patients loyal and revenue sticky [[focus-on-long-term-brand-value]] [[customer-love-as-indicator-of-moat]]
-**Worst:** Growth destroys value as returns on capital stay low and cash never reaches owners [[seek-moats-and-owner-minded-management]]
-**News:** 2026-03-31 — HCG DII stake +0.6pp to 18.91%
+**Best:** Brand and clinical reputation in oncology create patient stickiness and referral-network advantages [[seek-enduring-moats]]
+**Worst:** NEEDS_REVIEW
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

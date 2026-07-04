@@ -6,6 +6,7 @@ sector: "PSU oil refining & marketing (commodity cyclical, price-controlled)"
 brain_model: utility-psu
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
@@ -24,13 +25,14 @@ intrinsic_value_estimate: 112
 buy_below: 67
 sell_target: 151
 current_price: 144.01
-margin_of_safety_pct: -16.4
+margin_of_safety_pct: -28.6
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-12
 cites_principles:
   - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
   - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[seek-predictable-businesses]]"
 ---
 
 # Indian Oil Corporation Ltd (IOC)
@@ -44,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** India's largest refiner is essential to the country's fuel supply chain [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Government price freezes can instantly wipe out profits and are impossible to predict [[beware-of-unsustainable-government-dependency]]
+**Best:** Essential to India's fuel supply with a vast refining and distribution network [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Government price freezes can instantly wipe out profits and are impossible to predict [[beware-of-unsustainable-government-dependency]] [[seek-predictable-businesses]]
+**News:** 2026-07-02 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

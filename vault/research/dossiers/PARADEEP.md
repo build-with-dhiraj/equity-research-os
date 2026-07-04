@@ -3,10 +3,15 @@ note_type: dossier
 ticker: PARADEEP
 company: "Paradeep Phosphates Ltd"
 sector: "Phosphatic fertilizers (commodity-cyclical, backward-integrated)"
+brain_model: commodity-cyclical
 model: commodity-cyclical
+machinery: v2
+graded: 2026-07-04
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
+understanding: in
 status: owned
 filter_1_circle: pass
 filter_2_moat: partial
@@ -17,12 +22,13 @@ filter_6_opportunity_cost: partial
 iv_low: 95
 iv_base: 125
 iv_high: 155
-intrinsic_value_estimate: 125.0
+intrinsic_value_estimate: 125
 buy_below: 75
 sell_target: 155
 current_price: 137.0
 margin_of_safety_pct: -9.6
 required_mos_pct: 40
+clears_bar: false
 created: 2026-06-19
 graded: 2026-06-19
 kill_criteria:
@@ -48,8 +54,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Backward integration and scale can give a cost edge in essential fertilizers [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
-**Worst:** Government subsidy changes can crush profits for years in this commodity business [[avoid-commoditized-businesses]]
+**Best:** Backward integration and scale give a real low-cost edge in an essential industry [[low-cost-producer-as-strong-moat]] [[reasonable-returns-are-acceptable-in-essential-industries]]
+**Worst:** Earnings and cash flow depend on government subsidy policy beyond the company's control [[avoid-commoditized-businesses]]
+**News:** 2026-07-02 — Reply to Clarification- Financial results
 
 
 ## What the business actually does (in plain terms)

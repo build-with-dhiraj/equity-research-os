@@ -6,6 +6,7 @@ sector: "Pharma — API (CMS/GDS) + emerging CDMO platform (peptides, commercial
 brain_model: platform
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -23,10 +24,10 @@ iv_high: 14465
 intrinsic_value_estimate: 10360
 intrinsic_value_low: 6830
 intrinsic_value_high: 14465
-buy_below: 10360
+buy_below: 7770
 sell_target: 14465
 current_price: 17260.0
-margin_of_safety_pct: -66.0
+margin_of_safety_pct: -66.6
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-13
@@ -48,8 +49,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Peptide and commercial-stage CDMO work create stickier, higher-margin customer relationships [[seek-moats-and-owner-minded-management]]
-**Worst:** High price far above intrinsic value with moat durability still unproven [[moats-are-hard-to-maintain]]
+**Best:** Peptide and commercial-stage CDMO work create high-margin, sticky customer relationships [[seek-moats-and-owner-minded-management]]
+**Worst:** Price is far above intrinsic value, so even best-case returns lag the index [[moats-are-hard-to-maintain]]
+**News:** 2026-07-02 — SEBI filing
 
 
 ## What the business actually does (in plain terms)
