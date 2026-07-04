@@ -39,6 +39,7 @@ kill_criteria:
   - "Licensed-brand model: the brands (Tommy Hilfiger, UCB) are RENTED, not owned. Any licensor non-renewal, royalty step-up, or channel shift collapses the franchise. There is no owned intangible to protect."
   - "Valuation: 210.7x trailing P/E against 1.3% ROE — a price that requires near-perfect multi-year recovery the fundamentals are moving away from. A re-rating to a defensible multiple (low double digits) on RECOVERED earnings would be needed before margin of safety exists."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Brand Concepts Ltd (BRANDCONC)

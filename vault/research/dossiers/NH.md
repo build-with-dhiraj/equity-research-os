@@ -36,6 +36,7 @@ kill_criteria:
   - "Net debt is paid down and the balance sheet returns toward net-cash, restoring the asset-light, high-ROCE signature the original bull thesis rested on."
   - "Hospital price-cap / regulatory action (CGHS rate caps, state price controls, NPPA stent/knee-implant caps) structurally compresses the per-bed economics the IV leans on."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Narayana Hrudayalaya Ltd (Narayana Health) (NH)

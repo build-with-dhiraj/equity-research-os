@@ -22,6 +22,7 @@ current_price: 346.9
 margin_of_safety_pct: -17.6
 required_mos_pct: 40
 created: 2026-06-13
+graded: 2026-06-13
 author: "A. Kanodia (zennivesh)"
 beats_index_hurdle: false
 expected_irr_pct: 10

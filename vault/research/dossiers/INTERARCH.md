@@ -39,6 +39,7 @@ kill_criteria:
   - "Margin compression becomes structural rather than steel-price-lag noise — Q4FY26 PAT already fell 5.4% YoY on +8.7% revenue; if EBITDA margin trends down for several quarters as competition (Kirby, Tata BlueScope, Pennar) bids for the same warehousing/industrial work, the earnings-power base I valued is wrong."
   - "Promoter capital allocation turns empire-building — further large debt-funded or dilutive capex beyond demonstrated demand, or acquisitions outside the PEB circle, would invert the currently-clean owner-minded read."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Interarch Building Solutions Ltd (INTERARCH)

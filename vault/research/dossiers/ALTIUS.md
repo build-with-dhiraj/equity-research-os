@@ -4,6 +4,7 @@ ticker: ALTIUS
 company: "Altius Telecom Infrastructure Trust (formerly Data Infrastructure Trust)"
 sector: "Telecom tower infrastructure (InvIT — yield instrument)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: watchlist
 filter_1_circle: pass
@@ -20,6 +21,7 @@ current_price: 170.0
 margin_of_safety_pct: -22.0
 required_mos_pct: 40
 created: 2026-06-11
+graded: 2026-06-11
 cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[margin-of-safety]]"

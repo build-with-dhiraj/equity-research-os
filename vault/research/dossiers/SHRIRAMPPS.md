@@ -39,6 +39,7 @@ kill_criteria:
   - "Net debt (₹438 Cr, net D/E 0.30x) plus a rate up-cycle or South-India demand slowdown tips Altman-Z (1.23, distress-adjacent) further into the distress zone."
   - "Any reliance on the 'Shriram' brand halo or 'cheap vs realty peers' framing as the thesis — that is the Pavlovian trap, not a moat."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Shriram Properties Ltd (SHRIRAMPPS)

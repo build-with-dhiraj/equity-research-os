@@ -37,6 +37,7 @@ kill_criteria:
   - "Abandon any future interest entirely if leverage keeps climbing (D/E already 0.83 and rising) while ROCE stays sub-cost-of-capital — that is value destruction funded by debt."
   - "The thesis is not even the right company: do not confuse this with Aarti Pharmalabs (AARTIPHARM), the demerged CDMO arm the source writer actually covered."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Aarti Industries Ltd (AARTIIND)

@@ -38,6 +38,7 @@ kill_criteria:
   - "Provenance never resolves: no source analyst (claimed pitch by antifragilethinking is false — verified against 173 posts) ever actually covers this name, leaving it a permanent orphan with no independent thesis backing it."
   - "Senior-living occupancy/ramp stalls or the real-estate-heavy model keeps consuming capital at low asset turns, so ROCE stays structurally negative rather than crossing into positive returns on capital."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Max India Limited (MAXIND)

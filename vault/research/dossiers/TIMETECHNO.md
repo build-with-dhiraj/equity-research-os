@@ -5,6 +5,7 @@ company: "Time Technoplast Ltd"
 sector: "Industrial polymer packaging & composite cylinders (capital goods / industrial products)"
 model: capital-goods
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: owned
 filter_1_circle: pass
@@ -23,6 +24,7 @@ current_price: 180.0
 margin_of_safety_pct: 7.7
 required_mos_pct: 25
 created: 2026-06-19
+graded: 2026-06-19
 kill_criteria:
   - "Market-share loss in domestic industrial packaging (IBCs/drums) to lower-cost regional competitors — the ~55% share is the moat; if it erodes below ~45% structurally, the thesis breaks."
   - "Composite-cylinder growth (CNG/LPG/hydrogen) stalls for 2+ years while capex continues — the value-added mix shift from 27% toward 35% is the growth engine; failure turns the capex into a capital sink."

@@ -4,6 +4,7 @@ ticker: NMDC
 company: "NMDC Ltd"
 sector: "Iron-ore mining (commodity-cyclical, PSU)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: owned
 filter_1_circle: pass
@@ -22,6 +23,7 @@ current_price: 89.0
 margin_of_safety_pct: -3.5
 required_mos_pct: 25
 created: 2026-06-19
+graded: 2026-06-19
 kill_criteria:
   - "Iron-ore price cycle rolls over structurally — don't mistake FY26 peak-flavoured ROCE 28% for sustainable; through-cycle ROCE ~15–18% is the honest base."
   - "Export-duty or policy intervention compresses realisations below cost-plus — PSU pricing is a political variable, not purely economic."

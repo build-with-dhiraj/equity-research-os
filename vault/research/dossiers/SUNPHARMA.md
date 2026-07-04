@@ -4,6 +4,7 @@ ticker: SUNPHARMA
 company: "Sun Pharmaceutical Industries Ltd"
 sector: "Pharmaceuticals (India branded generics #1 + US specialty/generics + global generics)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: graded
 filter_1_circle: pass
@@ -18,6 +19,7 @@ intrinsic_value_high: 1698.0
 current_price: 1800.7
 margin_of_safety_pct: -25.7
 created: 2026-06-16
+graded: 2026-06-16
 kill_criteria:
   - "A major USFDA action (warning letter / import alert / OAI) on a high-revenue plant — the Halol/Mohali history shows this is a recurring, thesis-relevant tail; one import alert can erase a year of US specialty earnings."
   - "Specialty franchise stall — Ilumya/Winlevi/Leqselvi/Cequa fail to scale or face early generic/biosimilar entry, collapsing the only genuine pricing-power leg back into commodity generics."

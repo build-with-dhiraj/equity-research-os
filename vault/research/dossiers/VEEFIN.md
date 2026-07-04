@@ -42,6 +42,7 @@ kill_criteria:
   - "Buy-vs-build wins: HDFC/Bajaj in-house SCF modules, TReDS (RXIL/M1xchange), or Vayana's data-moat (20%+ GST e-invoicing share) compress Veefin's take-rate or anchor count before the toll-booth compounds."
   - "Management-consistency break confirmed: the acquire-to-grow -> fire-revenue-to-purify reversal (Shail's objection) repeats as a third strategy pivot, signalling promoters optimise for the narrative/share price (preferential at Rs 390 vs Rs 285 market) rather than per-share intrinsic value."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Veefin Solutions Ltd (VEEFIN)

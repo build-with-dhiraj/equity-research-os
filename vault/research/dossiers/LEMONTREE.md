@@ -21,6 +21,7 @@ current_price: 112.85
 margin_of_safety_pct: -15.6
 required_mos_pct: 40
 created: 2026-06-16
+graded: 2026-06-16
 - "Capital-cycle/asset-inflation: "Blackstone/Brookfield bid up the same distressed standing hotels, Fleur is forced to overpay (~₹1.2 Cr/key), and the buy-vs-build arbitrage that IS the second moat evaporates. The 'Pac-Man' eats nothing."
 - "Leverage spiral: "the +₹2,500 Cr debt expansion lands on a cyclical hotel balance sheet (D/E already ~96%) just as occupancy rolls over, so interest eats the fee income and the equity is structurally subordinated. The re-leveraging U-turn becomes the thing that kills it, not the thing that compounds it."
 - "The renovation J-curve (Pune→Aerocity 'change-of-use arbitrage') opens corroded plumbing/HVAC and ROCE drops toward 8% instead of rising — the author's own 'Lynch Risk.' Watch ROCE quarterly: "it must keep climbing off 13.7%, not stall, for the entire bull case to hold."

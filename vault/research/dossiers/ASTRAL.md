@@ -4,6 +4,7 @@ ticker: ASTRAL
 company: "Astral Ltd"
 sector: "Building materials — CPVC/PVC pipes & fittings + adhesives/paints (consumer-brand + cyclical)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: candidate
 filter_1_circle: pass
@@ -20,6 +21,7 @@ current_price: 1568.1
 margin_of_safety_pct: -264.7
 required_mos_pct: 25.0
 created: 2026-06-16
+graded: 2026-06-16
 - "Price stays heroic: "at Rs 1,568 the reverse-DCF prices in ~31% owner-earnings growth for a decade; the business has delivered ~8.5% revenue CAGR and FLAT PAT over FY24-FY26. There is no margin of safety — the gap, not the business, is why this is a WATCH not a BUY."
 - "The second leg (paints & adhesives) is a competitive cash-drain, not yet a moat: "Q4 FY26 segment EBITDA margin collapsed 13.3% -> 8.7% on brand-building spend. If it never earns its keep, it is empire-building dressed as diversification."
 beats_index: false

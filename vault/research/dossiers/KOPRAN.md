@@ -37,6 +37,7 @@ kill_criteria:
   - "A demonstrated, durable forward rate-of-change turn (the source writer's own 'Rule 1') with rising PAT for ≥4 consecutive clean quarters — reversing the FY24→FY26 earnings halving — before any quality re-rating is credible."
   - "Removal from the SEBI 'Trade for Trade' surveillance bucket plus initiation of real analyst/institutional coverage — i.e. the illiquidity/elevated-risk flag heals rather than persists."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Kopran Ltd (KOPRAN)

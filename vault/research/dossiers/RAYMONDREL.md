@@ -20,6 +20,7 @@ required_margin_of_safety_pct: 55.0
 expected_irr_pct: -9.3
 beats_index_hurdle: false
 verdict: AVOID
+verdict_v2: AVOID
 buy_below: 90.0
 sell_target: 530.0
 cites_principles:
@@ -56,6 +57,7 @@ kill_criteria:
   - "Execution slip on the very large Thane projects (Ten X District 9, 10M+ sq ft pipeline) — cost overruns or absorption misses on concentrated mega-projects."
   - "It never earns a real moat — RE development is structurally low-moat, so even flawless execution leaves a commodity, cyclical, capital-hungry business that fails the quality test regardless of price."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Raymond Realty Ltd (RAYMONDREL)

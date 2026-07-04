@@ -45,6 +45,7 @@ kill_criteria:
   - "Two more years of sub-cost-of-capital ROCE (<9-10%) with PAT not durably turning positive — confirms no earnings power and no moat, only a commodity API balance-sheet repair."
   - "New management (complete change Feb-2025) shows it cannot allocate capital or hold the 'value over volume' margin discipline — reverts to low-margin commodity ibuprofen volume game."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Solara Active Pharma Sciences Ltd (SOLARA)

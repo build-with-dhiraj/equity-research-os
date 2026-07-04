@@ -32,6 +32,7 @@ kill_criteria:
   - "The non-ADHO diversification (Banjara's / Vishal Personal Care) fails to scale to the ₹500cr aspiration, leaving the company a single-brand business with a slow-growth category and no second leg."
   - "Promoter capital allocation reverts to idle-cash / non-accretive M&A — the pre-recovery decade pattern."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Bajaj Consumer Care Ltd (BAJAJCON)

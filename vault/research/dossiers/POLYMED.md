@@ -4,6 +4,7 @@ ticker: POLYMED
 company: "Poly Medicure Ltd"
 sector: "Medical devices — consumable/disposable (infusion therapy, IV access, critical care)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: reviewed
 filter_1_circle: pass
@@ -16,6 +17,7 @@ intrinsic_value_estimate: 1066
 current_price: 1516.0
 margin_of_safety_pct: -42.2
 created: 2026-06-16
+graded: 2026-06-16
 - "Owner-earnings never inflect positive: "capex stays > operating cash flow for years, so reported profit never converts to free cash an owner could take out — the FCF deficit becomes structural, not a one-cycle expansion phase."
 kill_criteria:
   - "Owner-earnings never inflect positive: capex stays > operating cash flow for years, so reported profit never converts to free cash an owner could take out — the FCF deficit becomes structural, not a one-cycle expansion phase."

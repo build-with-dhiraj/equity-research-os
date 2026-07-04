@@ -20,6 +20,7 @@ required_mos_pct: 25
 buy_below: 661
 sell: 1101
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -41,6 +42,7 @@ kill_criteria:
   - "Colgate-Palmolive USA (parent) initiates a strategic review of the India subsidiary — any restructuring / brand-licence change would impair the standalone moat."
   - "Price drops to Rs 661 or below (iv_base at 25% MoS) — only then does the arithmetic clear the Nifty-hurdle bar."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Colgate-Palmolive (India) Ltd (COLPAL)

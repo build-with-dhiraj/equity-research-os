@@ -43,6 +43,7 @@ kill_criteria:
   - "Service/AMC annuity share of revenue erodes or fails to lift blended returns — i.e. the one part of the model that could be a moat does not actually show up in ROCE."
   - "Advent (PE sponsor) begins sustained block-distribution, converting the ownership overhang into real supply at a premium valuation."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Eureka Forbes Ltd (EUREKAFORBE)

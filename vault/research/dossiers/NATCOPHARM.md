@@ -36,6 +36,7 @@ kill_criteria:
   - "Per-molecule cash-flow concentration repeats: the next 'blockbuster' (if any) again carries the company, recreating the same fragility the 2026 cliff just exposed."
   - "High inventory days (8–12 months held) trigger a large inventory write-down when a held generic's end-price collapses on new entrants."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Natco Pharma Ltd (NATCOPHARM)

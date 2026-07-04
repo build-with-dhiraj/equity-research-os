@@ -20,6 +20,7 @@ sell_target: 4800.0
 current_price: 4890.5
 margin_of_safety_pct: -28.7
 created: 2026-06-16
+graded: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 6.0
 pitched_by: "antifragilethinking (Sajal Kapoor)"

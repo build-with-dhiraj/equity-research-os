@@ -21,6 +21,7 @@ required_mos_pct: 40.0
 buy_below: 100.0
 sell: "N/A — not a buy"
 verdict: AVOID
+verdict_v2: AVOID
 forensic_verdict: CAUTION
 cites_principles:
   - "[[complexity-increases-risk-of-error-and-fraud]]"
@@ -45,6 +46,7 @@ kill_criteria:
   - "Promoter group (Ambani/Reliance) uses the listed entity as a cheap funding vehicle or for related-party transactions at the expense of minority shareholders."
   - "JioFinance app fails to gain sticky user behaviour versus incumbent banks and payment apps — customer acquisition cost rises without the cross-sell moat materialising."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Jio Financial Services Ltd (JIOFIN)

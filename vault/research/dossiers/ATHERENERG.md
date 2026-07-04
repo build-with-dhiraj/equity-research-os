@@ -35,6 +35,7 @@ kill_criteria:
   - "Buy-trigger, not kill: a price far below intrinsic value (a real margin of safety) rather than ~4% off the 52-week high — the current entry has negative margin of safety against any conservative IV."
   - "Permanent disqualifier if it ever fires: capital raised repeatedly to fund operating losses (equity dilution to plug the cash burn) rather than to fund growth that earns a return — the signature of a business that destroys owner value while growing the top line."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Ather Energy Ltd (ATHERENERG)

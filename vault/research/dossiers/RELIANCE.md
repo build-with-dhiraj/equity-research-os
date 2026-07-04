@@ -4,6 +4,7 @@ ticker: RELIANCE
 company: "Reliance Industries Ltd"
 sector: "Conglomerate — O2C/Petrochemicals, Telecom/Digital (Jio), Retail, New Energy"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 forensic_verdict: CAUTION
 status: watch
@@ -20,6 +21,7 @@ current_price: 1330.90
 margin_of_safety_pct: -33.8
 required_mos_pct: 40
 created: 2026-06-18
+graded: 2026-06-18
 intrinsic_value_base: 995
 sell: 1221
 kill_criteria:

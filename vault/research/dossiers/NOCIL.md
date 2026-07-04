@@ -6,6 +6,7 @@ sector: "Specialty / commodity chemicals — rubber chemicals (accelerators & an
 model: general
 graded: 2026-06-16
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: graded
 filter_1_circle: pass
