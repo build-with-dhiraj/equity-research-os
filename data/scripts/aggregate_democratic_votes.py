@@ -21,6 +21,16 @@ DEPRECATED as a scheduled mechanism — PW-30 (2026-07-03). DO NOT WIRE INTO THE
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import csv
 import json
@@ -31,11 +41,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
 
 DEC = REPO_ROOT / "extracted/portfolio/sell_sweep_decisions.json"
 REG = REPO_ROOT / "data/config/board_directors.json"
-OUT_DIR = REPO_ROOT / "extracted/portfolio/democratic_board"
+OUT_DIR = PORTFOLIO_DIR
 VOTES_DIR = OUT_DIR / "votes"
 QUORUM = 29
 RUNOFF_MARGIN = 1  # top two within 1 vote triggers runoff

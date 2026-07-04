@@ -13,10 +13,9 @@ import hashlib, json, re, sys, time, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-RAW_DIR = ROOT / "vault/mentors/warren-buffett/raw"
-INV = ROOT / "data/cnbc_archive/agm_sessions_inventory.json"
-LEDGER = ROOT / "data/state/cnbc_agm_ingest_progress.json"
+RAW_DIR = REPO_ROOT / "vault/mentors/warren-buffett/raw"
+INV = REPO_ROOT / "data/cnbc_archive/agm_sessions_inventory.json"
+LEDGER = REPO_ROOT / "data/state/cnbc_agm_ingest_progress.json"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 MIN_CHARS = 50000
 

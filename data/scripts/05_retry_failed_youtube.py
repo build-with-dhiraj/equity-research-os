@@ -2,6 +2,16 @@
 """Retry failed YouTube transcriptions via alternate search + Apify."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import os
 import re
@@ -10,14 +20,13 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import enqueue_failure, resolve_failure  # noqa: E402
 
-PROGRESS = ROOT / "data/manifests/transcription-progress.json"
-GATED = ROOT / "data/manifests/youtube-videos-gated.json"
-ALTERNATES_MANIFEST = ROOT / "data/manifests/youtube-alternate-retries.json"
+PROGRESS = REPO_ROOT / "data/manifests/transcription-progress.json"
+GATED = REPO_ROOT / "data/manifests/youtube-videos-gated.json"
+ALTERNATES_MANIFEST = REPO_ROOT / "data/manifests/youtube-alternate-retries.json"
 
 API_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 APIFY_TOKEN = os.environ.get("APIFY_TOKEN", "").strip()

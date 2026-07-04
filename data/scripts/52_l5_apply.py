@@ -31,6 +31,16 @@ Dry-run by default; --apply to write.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import re
@@ -40,12 +50,11 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-VAULT = ROOT / "vault"
+VAULT = REPO_ROOT / "vault"
 ARCHIVE = VAULT / "_archive/merged-atomics"
-CLUSTERS = ROOT / "data/state/l5_clusters.json"
-LEDGER = ROOT / "data/state/l5_dedup_progress.json"
-PLAN = ROOT / "data/state/l5_merge_plan.json"
+CLUSTERS = REPO_ROOT / "data/state/l5_clusters.json"
+LEDGER = REPO_ROOT / "data/state/l5_dedup_progress.json"
+PLAN = REPO_ROOT / "data/state/l5_merge_plan.json"
 TODAY = "2026-06-12"
 MAX_QUOTES = 4
 MAX_THEMES = 5

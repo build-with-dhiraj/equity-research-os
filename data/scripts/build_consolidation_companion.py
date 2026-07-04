@@ -1,10 +1,19 @@
 #!/usr/bin/env python3
 """Build and publish companion tab updates for consolidation batch."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json, glob, re, subprocess
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-GDRIVE = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge")
+GDRIVE = BRIDGE
 ORDER_DASH = json.load(open(ROOT / "extracted/portfolio/consolidation_order_20260619.json"))
 GRADES = {g["ticker"]: g for g in json.load(open(ROOT / "extracted/portfolio/v2_regrade_20260619.json"))}
 FUND = json.load(open(ROOT / "extracted/portfolio/fundamentals_holdings_t1_20260619.json"))

@@ -21,6 +21,16 @@ regex and is intentionally left untouched (those are already wikilinks).
 Run with system python:
     /usr/bin/python3 23_resolve_theme_links.py
 """
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import glob
 import hashlib
 import json
@@ -30,7 +40,7 @@ import sys
 from collections import Counter
 from datetime import date
 
-VAULT_ROOT = "/Users/Dhiraj/dev/invest/vault"
+VAULT_ROOT = str(VAULT_DIR)
 ATOMIC_GLOB = os.path.join(VAULT_ROOT, "mentors", "*", "atomic", "*.md")
 THEMES_DIR = os.path.join(VAULT_ROOT, "_moc", "themes")
 STAMP_DATE = date.today().isoformat()

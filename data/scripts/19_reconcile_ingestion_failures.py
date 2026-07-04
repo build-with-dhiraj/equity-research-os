@@ -2,15 +2,24 @@
 """Reconcile ingestion-failures.json against vault state post-CNBC/STT."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-FAILURES = ROOT / "data/manifests/ingestion-failures.json"
-WHISPER_REG = ROOT / "data/manifests/whisper-transcripts.json"
-RAW = ROOT / "vault/mentors/warren-buffett/raw"
+FAILURES = REPO_ROOT / "data/manifests/ingestion-failures.json"
+WHISPER_REG = REPO_ROOT / "data/manifests/whisper-transcripts.json"
+RAW = REPO_ROOT / "vault/mentors/warren-buffett/raw"
 MIN_CNBC = 5000
 
 

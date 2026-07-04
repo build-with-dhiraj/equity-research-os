@@ -43,6 +43,16 @@ NEVER fabricate. NEVER change the verdict_v2/conviction/iv.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import importlib.util
 import json
@@ -52,8 +62,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
-OUT_DIR = REPO_ROOT / "extracted" / "portfolio" / "why_synthesis"
+OUT_DIR = PORTFOLIO_DIR
 LEDGER = REPO_ROOT / "data" / "state" / "upgrade_progress.json"
 
 sys.path.insert(0, str(SCRIPT_DIR))

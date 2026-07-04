@@ -1,10 +1,20 @@
 #!/usr/bin/env python3
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 # DEPRECATED: over-counts top-hub-share; use the canonical obsidian-graph-audit CLI for graph health.
 """
 24_graph_metrics.py — Read-only Obsidian graph-health auditor.
 
 Implements the 8-dimension graph-health rubric:
-  /Users/Dhiraj/.claude/skills/obsidian-vault-architect/references/graph-health-rubric.md
+  ~/.claude/skills/obsidian-vault-architect/references/graph-health-rubric.md
 
 Nodes  = every *.md file under the vault (node id = filename stem, no .md).
 Edges  = every [[target]] occurrence in BOTH frontmatter values AND body text.
@@ -16,7 +26,7 @@ Degree / community metrics treat edges as UNDIRECTED.
 Link density uses DIRECTED edge count (total directed edges / total notes).
 
 Run with the venv Python (3.11) for Louvain modularity:
-    /Users/Dhiraj/dev/invest/.venv/bin/python 24_graph_metrics.py --out <path>
+    .venv/bin/python 24_graph_metrics.py --out <path>
 If networkx / python-louvain are unavailable, a clearly-labeled
 connected-components modularity PROXY is computed instead.
 
@@ -29,7 +39,7 @@ import re
 import sys
 from collections import defaultdict
 
-VAULT_ROOT = "/Users/Dhiraj/dev/invest/vault"
+VAULT_ROOT = str(VAULT_DIR)
 
 # [[target]] / [[target|alias]] / [[target#heading]] / [[target#^block]]
 WIKILINK_RE = re.compile(r"\[\[([^\]]+?)\]\]")

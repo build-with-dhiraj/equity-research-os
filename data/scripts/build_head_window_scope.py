@@ -2,12 +2,21 @@
 """Build prioritized head-window upgrade work queue from metadata audit."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-AUDIT = ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
-OUT = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
+AUDIT = REPO_ROOT / "extracted/portfolio/dossier_v2_metadata_audit_20260619.json"
+OUT = REPO_ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
 
 PRIORITY_AVOID_DRIFT = ["EXICOM", "COALINDIA", "JAINRESL", "HINDCOPPER"]
 PRIORITY_PARTIAL_MOS = [

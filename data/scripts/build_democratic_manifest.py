@@ -2,16 +2,25 @@
 """Build democratic board execution manifest for grill-me approval gate."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import csv
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent.parent
-SUMMARY = ROOT / "extracted/portfolio/democratic_sell_summary.json"
-DECISIONS = ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
-CSV_EXECUTE = ROOT / "extracted/portfolio/sell_sweep_execution_democratic.csv"
-OUT = ROOT / "extracted/portfolio/democratic_board_manifest.json"
+SUMMARY = REPO_ROOT / "extracted/portfolio/democratic_sell_summary.json"
+DECISIONS = REPO_ROOT / "extracted/portfolio/democratic_board/democratic_decisions.json"
+CSV_EXECUTE = REPO_ROOT / "extracted/portfolio/sell_sweep_execution_democratic.csv"
+OUT = REPO_ROOT / "extracted/portfolio/democratic_board_manifest.json"
 
 
 def main() -> int:

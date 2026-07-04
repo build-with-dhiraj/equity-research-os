@@ -2,15 +2,24 @@
 """Parse Wealth Compass WhatsApp export into wc_fv_overlay.json."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-ZIP_PATH = ROOT / "WhatsApp Chat - The Wealth Compass - Unified.zip"
-OUT = ROOT / "extracted/portfolio/wc_fv_overlay.json"
+ZIP_PATH = REPO_ROOT / "WhatsApp Chat - The Wealth Compass - Unified.zip"
+OUT = REPO_ROOT / "extracted/portfolio/wc_fv_overlay.json"
 
 TICKER_ALIASES = {
     "BAJAJ_AUTO": "BAJAJAUTO",

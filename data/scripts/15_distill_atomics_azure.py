@@ -2,13 +2,23 @@
 """Distill atomic principles from raw vault notes using Azure GPT-4.1.
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
   python3 data/scripts/15_distill_atomics_azure.py --limit 50
   python3 data/scripts/15_distill_atomics_azure.py --all
   python3 data/scripts/15_distill_atomics_azure.py --raw berkshire-letter-2024
   python3 data/scripts/15_distill_atomics_azure.py --force --raw berkshire-letter-1986
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import json
@@ -17,14 +27,13 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from azure_llm import distill_atomic_from_raw  # noqa: E402
 
-RAW_ROOT = ROOT / "vault/mentors"
-ATOMIC_ROOT = ROOT / "vault/mentors"
-MANIFEST = ROOT / "data/manifests/atomic-distillation-azure.json"
+RAW_ROOT = REPO_ROOT / "vault/mentors"
+ATOMIC_ROOT = REPO_ROOT / "vault/mentors"
+MANIFEST = REPO_ROOT / "data/manifests/atomic-distillation-azure.json"
 MIN_BODY = 1500
 
 

@@ -1,0 +1,45 @@
+{
+  "_doc": "Single NSE/symbol alias authority (PW-22). Keys are UPPERCASE dashboard tickers unless noted.",
+  "nse_symbol": {
+    "IGI": "IGIL"
+  },
+  "screener_slug": {
+    "IGI": "IGIL"
+  },
+  "dashboard_ticker": {
+    "IGIL": "IGI"
+  },
+  "yahoo_suffix": {
+    "M&M": "M&M.NS",
+    "IGI": "IGIL.NS",
+    "AJAX": "AJAXENGG.NS",
+    "ECOS": "ECOSMOBLTY.NS",
+    "MSTC": "MSTCLTD.NS",
+    "SHARDA": "SHARDACROP.NS",
+    "SHILCHAR": "SHILCTECH.NS",
+    "TINNA": "TINNARUBR.NS",
+    "ZOMATO": "ETERNAL.NS"
+  },
+  "bse_suffix": {
+    "543225": ".BO"
+  },
+  "held_company_name": {
+    "Billionbrains Garage Ventures Ltd": "GROWW",
+    "Eternal Ltd": "ETERNAL",
+    "Federal Bank Ltd": "FEDERALBNK",
+    "Inventurus Knowledge Solutions Ltd": "IKS",
+    "NMDC Ltd": "NMDC",
+    "Rail Vikas Nigam Ltd": "RVNL",
+    "Railtel Corporation of India Ltd": "RAILTEL",
+    "Reliance Industries Ltd": "RELIANCE",
+    "Sterlite Technologies Ltd": "STLTECH",
+    "Tata Communications Ltd": "TATACOMM",
+    "Time Technoplast Ltd": "TIMETECHNO",
+    "Titagarh Rail Systems Ltd": "TITAGARH",
+    "Vedanta Ltd": "VEDL",
+    "Vedanta Aluminium Metal Ltd": "VEDL",
+    "Vedanta Iron & Steel Ltd": "VEDL",
+    "Vedanta Oil and Gas Ltd": "VEDL",
+    "Vedanta Power Ltd": "VEDL"
+  }
+}

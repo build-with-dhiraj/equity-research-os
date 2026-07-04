@@ -1,0 +1,29 @@
+{
+  "_doc": "Google Sheet fileId + tab gids for the Action Dashboard workbook (PW-22).",
+  "spreadsheet_id": "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY",
+  "locked_dashboard_gid": 1722681272,
+  "tabs": {
+    "dashboard": {
+      "gid": 1722681272,
+      "title": "🎯 Action Dashboard",
+      "locked": true
+    },
+    "conviction": {
+      "gid": 1264181600,
+      "title": "🔍 Conviction & MoS v2"
+    },
+    "deep": {
+      "gid": 508986127,
+      "title": "Buffett-Munger Deep Ranking"
+    },
+    "global": {
+      "gid": 1626172876,
+      "title": "🌍 Global & Passive Base"
+    },
+    "refresh_log": {
+      "gid": null,
+      "title": "🔄 Refresh Log",
+      "resolve_by_title": true
+    }
+  }
+}

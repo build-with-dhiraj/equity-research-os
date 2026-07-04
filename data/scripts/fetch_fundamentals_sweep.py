@@ -44,6 +44,18 @@ USAGE
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import yahoo_symbol, yahoo_overrides
+NSE_OVERRIDES = yahoo_overrides()  # noqa: E402
 import argparse
 import json
 import math
@@ -55,9 +67,7 @@ from pathlib import Path
 
 warnings.filterwarnings("ignore")
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCRIPT_DIR = ROOT / "data" / "scripts"
-STATE_DIR = ROOT / "data" / "state"
+STATE_DIR = REPO_ROOT / "data" / "state"
 OUT = STATE_DIR / "fundamentals_dynamic.json"
 
 sys.path.insert(0, str(SCRIPT_DIR))
@@ -66,17 +76,6 @@ sys.path.insert(0, str(SCRIPT_DIR))
 # against the dossier's company name (never guessed — picking the wrong listing would
 # fabricate the wrong company's fundamentals). The remaining genuine misses (ALTIUS,
 # JAINRESL) have NO populated Yahoo statements under any tried variant -> stay skipped.
-NSE_OVERRIDES = {
-    "M&M": "M&M.NS",
-    "IGI": "IGIL.NS",            # International Gemological Institute (India) Ltd (FOREVER hold)
-    "AJAX": "AJAXENGG.NS",       # Ajax Engineering Ltd
-    "ECOS": "ECOSMOBLTY.NS",     # ECOS (India) Mobility & Hospitality Ltd
-    "MSTC": "MSTCLTD.NS",        # MSTC Ltd (PSU e-commerce/e-auction)
-    "SHARDA": "SHARDACROP.NS",   # Sharda Cropchem Ltd (agrochem; NOT SHARDAMOTR)
-    "SHILCHAR": "SHILCTECH.NS",  # Shilchar Technologies Ltd
-    "TINNA": "TINNARUBR.NS",     # Tinna Rubber & Infrastructure Ltd
-}
-
 
 # --------------------------------------------------------------------------- helpers
 def _is_num(v) -> bool:
@@ -127,7 +126,7 @@ def fetch_one(ticker: str) -> dict | None:
     Never fabricates: an uncomputable field is omitted, not guessed."""
     import yfinance as yf
 
-    sym = NSE_OVERRIDES.get(ticker.upper(), f"{ticker.upper()}.NS")
+    sym = yahoo_symbol(ticker)
     t = yf.Ticker(sym)
 
     try:
@@ -230,7 +229,7 @@ def main(argv: list[str]) -> int:
         import yfinance  # noqa: F401
     except ImportError:
         print("[fatal] yfinance not importable — activate the .venv "
-              "(source /Users/Dhiraj/dev/invest/.venv/bin/activate).", file=sys.stderr)
+              "(source <repo>/.venv/bin/activate).", file=sys.stderr)
         return 2
 
     universe = resolve_universe(args)

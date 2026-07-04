@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
 """TTM multiples from yfinance STATEMENTS (not .info ratios) for verification."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import time, json
 import yfinance as yf
 
@@ -80,6 +90,6 @@ for tk in TICKERS:
     print(tk, json.dumps({k:rec.get(k) for k in ("mcap","ttm_rev","ttm_ni","total_debt","cash","pe","ps","evs")}, default=str))
     time.sleep(0.3)
 
-with open("/Users/Dhiraj/dev/invest/extracted/research/verify_multiples_yf.json","w") as f:
+with open(EXTRACTED_DIR / "research/verify_multiples_yf.json","w") as f:
     json.dump(out, f, indent=2, default=str)
 print("DONE")

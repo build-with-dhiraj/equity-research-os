@@ -5,18 +5,27 @@ Writes data/manifests/cnbc-meetings.json with hub + session URLs per year.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import load_token, run_chain_for_task  # noqa: E402
 
-OUT = ROOT / "data/manifests/cnbc-meetings.json"
+OUT = REPO_ROOT / "data/manifests/cnbc-meetings.json"
 ARCHIVE_HUB = "https://buffett.cnbc.com/warren-buffett-archive/"
 YEARS = list(range(1994, 2025))
 

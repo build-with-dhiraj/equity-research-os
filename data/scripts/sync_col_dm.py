@@ -76,6 +76,17 @@ it does NOT import 79; it reuses dossier_fm (the shared frontmatter loader) for 
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import spreadsheet_id, tab_gid, tab_title  # noqa: E402
 import argparse
 import json
 import os
@@ -86,17 +97,15 @@ import tempfile
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent  # /Users/Dhiraj/dev/invest
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 
 # Headless OAuth col-D/E/H/M writer (shares credentials.json + node_modules with the other
 # sanctioned writers). It enforces the 3 safety layers.
 NODE_BIN = os.environ.get("NODE_BIN", "node")
-NODE_WRITER = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge/write_col_dm.mjs")
+NODE_WRITER = BRIDGE / "write_col_dm.mjs"
 
 # LOCKED Action Dashboard identity. col D + E + H + M are the ONLY columns this writer may move.
-DASHBOARD_FILE_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
-DASHBOARD_GID = "1722681272"  # 🎯 Action Dashboard tab
+DASHBOARD_FILE_ID = spreadsheet_id()
+DASHBOARD_GID = str(tab_gid("dashboard"))  # 🎯 Action Dashboard tab
 DASHBOARD_TAB = "🎯 Action Dashboard"
 
 # env gate (default OFF → dry-run), mirroring 79's COL_N_DASHBOARD_WRITE.

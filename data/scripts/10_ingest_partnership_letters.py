@@ -2,6 +2,16 @@
 """Ingest Buffett Partnership letters (1957-1969) via csinvesting.org + Apify fallback."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import hashlib
 import json
 import re
@@ -11,15 +21,14 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import enqueue_failure, load_token, run_chain_for_task  # noqa: E402
 from azure_llm import split_partnership_letters  # noqa: E402
 
-MANIFEST = ROOT / "data/manifests/partnership-letters.json"
-RAW_DIR = ROOT / "vault/mentors/warren-buffett/raw"
-OUT_MANIFEST = ROOT / "data/manifests/partnership-letters-ingested.json"
+MANIFEST = REPO_ROOT / "data/manifests/partnership-letters.json"
+RAW_DIR = REPO_ROOT / "vault/mentors/warren-buffett/raw"
+OUT_MANIFEST = REPO_ROOT / "data/manifests/partnership-letters-ingested.json"
 COMPLETE_PDF_URLS = [
     "https://www.ivey.uwo.ca/media/2975913/buffett-partnership-letters.pdf",
     "https://www.safalniveshak.com/wp-content/uploads/2013/12/Warren-Buffett-Berkshire-Letters-1957-2012.pdf",

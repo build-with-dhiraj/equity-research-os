@@ -2,13 +2,22 @@
 """Build per-ticker facts JSON for democratic board (non-binding)."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from dossier_fm import (
     get_conviction,
@@ -19,9 +28,9 @@ from dossier_fm import (
     parse_float,
 )
 
-DEC = ROOT / "extracted/portfolio/sell_sweep_decisions.json"
-WC = ROOT / "extracted/portfolio/wc_fv_overlay.json"
-OUT_DIR = ROOT / "extracted/portfolio/democratic_board"
+DEC = REPO_ROOT / "extracted/portfolio/sell_sweep_decisions.json"
+WC = REPO_ROOT / "extracted/portfolio/wc_fv_overlay.json"
+OUT_DIR = REPO_ROOT / "extracted/portfolio/democratic_board"
 
 
 def wc_status(ticker: str, live: float | None, wc: dict) -> dict:

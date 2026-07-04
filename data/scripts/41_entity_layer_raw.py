@@ -29,12 +29,22 @@ Design / cost discipline (this is the heaviest one-time Azure pass):
     untouched unless this pass adds raw provenance to them.
 
 Usage:
-  set -a && source /Users/Dhiraj/dev/invest/.env && set +a
+  set -a && source <repo>/.env && set +a
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --limit 5      # smoke
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --all          # full pass
   /usr/bin/python3 data/scripts/41_entity_layer_raw.py --rebuild-hubs # re-emit hubs only
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import hashlib
@@ -44,15 +54,14 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 from azure_llm import chat  # noqa: E402
 
-VAULT = ROOT / "vault"
+VAULT = REPO_ROOT / "vault"
 RAW = sorted(VAULT.glob("mentors/*/raw/*.md"))
 ATOMIC = sorted(VAULT.glob("mentors/*/atomic/*.md"))
 ENTITIES_DIR = VAULT / "entities"
-STATE_DIR = ROOT / "data/state"
+STATE_DIR = REPO_ROOT / "data/state"
 PROGRESS = STATE_DIR / "raw_entity_progress.json"      # raw vp -> body-hash (done marker)
 GRAPH = STATE_DIR / "raw_entity_graph.json"            # slug -> {name,type,raw_sources,atomics}
 

@@ -16,6 +16,16 @@ Usage:
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import hashlib
 import json
@@ -25,15 +35,14 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import load_token, run_chain_for_task  # noqa: E402
 from azure_llm import chat  # noqa: E402
 
-RAW_DIR = ROOT / "vault/mentors/charlie-munger/raw"
-SUBS_DIR = ROOT / "data/djco_subs"
-OUT_MANIFEST = ROOT / "data/manifests/djco-meetings-ingested.json"
+RAW_DIR = REPO_ROOT / "vault/mentors/charlie-munger/raw"
+SUBS_DIR = REPO_ROOT / "data/djco_subs"
+OUT_MANIFEST = REPO_ROOT / "data/manifests/djco-meetings-ingested.json"
 MIN_CHARS = 20_000  # hard gate: reject anything that isn't a full meeting
 
 # Canonical FULL-meeting video per year (verified ~90-150 min, AUTO_EN captions).

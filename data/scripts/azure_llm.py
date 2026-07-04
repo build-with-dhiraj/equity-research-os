@@ -2,14 +2,24 @@
 """Azure OpenAI chat helper for vault ingestion LLM tasks."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import os
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-LOCAL_SECRETS = Path("/Users/Dhiraj/dev/invest/.secrets/azure-openai.env")
-PROJECT_ENV = Path("/Users/Dhiraj/dev/invest/.env")
+LOCAL_SECRETS = Path(str(REPO_ROOT / ".secrets" / "azure-openai.env"))
+PROJECT_ENV = REPO_ROOT / ".env"
 
 
 def _load_env_file(path: Path) -> None:
@@ -37,7 +47,7 @@ def azure_config() -> tuple[str, str, str, str]:
     if not all([endpoint, api_key, deployment]):
         raise RuntimeError(
             "Azure OpenAI not configured. Set AZURE_OPENAI_* in "
-            "/Users/Dhiraj/dev/invest/.secrets/azure-openai.env (see "
+            f"{REPO_ROOT}/.secrets/azure-openai.env (see "
             "tools/sheets-bridge/RESTORE-CREDENTIALS.md) or project .env"
         )
     return endpoint, api_key, api_version, deployment

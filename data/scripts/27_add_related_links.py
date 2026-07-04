@@ -25,12 +25,22 @@ Idempotent: if `related` already present we MERGE-dedupe (never duplicate, never
 existing curated set below what we'd add). Re-running with the same index is a no-op.
 
 Run AFTER the index is built:
-  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/27_add_related_links.py \
-    --vault /Users/Dhiraj/dev/invest/vault --db /Users/Dhiraj/dev/invest/vault/.lancedb \
+  .venv/bin/python data/scripts/27_add_related_links.py \
+    --vault <repo>/vault --db <repo>/vault/.lancedb \
     --k 5 --threshold 0.6 [--apply]
 Without --apply it's a DRY RUN (reports counts, writes nothing).
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import hashlib

@@ -20,6 +20,16 @@ DEPRECATED as a scheduled mechanism — PW-30 (2026-07-03). DO NOT WIRE INTO THE
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import sys
@@ -27,7 +37,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from board_vote import cast_vote  # noqa: E402
@@ -35,7 +44,7 @@ from board_vote import cast_vote  # noqa: E402
 DEC = REPO_ROOT / "extracted/portfolio/sell_sweep_decisions.json"
 REG = REPO_ROOT / "data/config/board_directors.json"
 WC = REPO_ROOT / "extracted/portfolio/wc_fv_overlay.json"
-OUT_DIR = REPO_ROOT / "extracted/portfolio/democratic_board"
+OUT_DIR = PORTFOLIO_DIR
 VOTES_DIR = OUT_DIR / "votes"
 
 

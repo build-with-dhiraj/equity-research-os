@@ -5,6 +5,16 @@ Caption path first (Apify supreme_coder); tags canonical_source: true for Tier-S
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import hashlib
 import json
@@ -15,15 +25,14 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-sys.path.insert(0, str(ROOT / "data/scripts"))
+sys.path.insert(0, str(SCRIPT_DIR))
 
 from apify_common import actor_ref, load_token, wait_for_run  # noqa: E402
 
-LEARNING_MD = ROOT / "Buffett Munger YouTube Learning Resources.md"
-REGISTRY = ROOT / "data/manifests/supplemental-youtube.json"
-TRANSCRIPTS = ROOT / "data/transcripts"
-RAW = ROOT / "vault/mentors"
+LEARNING_MD = REPO_ROOT / "Buffett Munger YouTube Learning Resources.md"
+REGISTRY = REPO_ROOT / "data/manifests/supplemental-youtube.json"
+TRANSCRIPTS = REPO_ROOT / "data/transcripts"
+RAW = REPO_ROOT / "vault/mentors"
 ACTOR = "supreme_coder/youtube-transcript-scraper"
 APIFY_BASE = "https://api.apify.com/v2"
 

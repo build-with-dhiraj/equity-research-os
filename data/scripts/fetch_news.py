@@ -119,12 +119,23 @@ CLI
   70_detect_material_events.py /tmp/news.json
 
 ENV/VENV (repo pattern): run under the repo venv
-  /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/fetch_news.py
+  .venv/bin/python data/scripts/fetch_news.py
   No creds needed (public API). STANDARD LIBRARY ONLY (urllib, http.cookiejar, json, re, argparse,
   datetime, time, pathlib) — no new deps, mirrors 70/44/fetch_shareholding/coln_news_segment.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import nse_symbol, screener_slug  # noqa: E402
 import argparse
 import http.cookiejar
 import importlib.util
@@ -141,8 +152,6 @@ from pathlib import Path
 # Paths (mirror fetch_shareholding.py / 70_detect_material_events.py)
 # ---------------------------------------------------------------------------
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent                         # /Users/Dhiraj/dev/invest
-STATE_DIR = REPO_ROOT / "data" / "state"
 DEFAULT_OUT = STATE_DIR / "news_dump_auto.json"
 
 # Source tag carried in _meta (honest provenance: this dump IS from nseindia, unlike the
@@ -192,18 +201,10 @@ _UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 # Dashboard-ticker -> NSE symbol overrides for the handful where the exchange symbol differs from
 # the dashboard ticker. EXTEND as real mismatches are found; a missing/unknown symbol 404s and is
 # SKIPPED + logged, never guessed. (IGI confirmed: the dashboard uses IGI, NSE lists it as IGIL.)
-KNOWN_SYMBOL_ALIASES = {
-    "IGI": "IGIL",
-}
-
 # Screener.in second source (PW-12): per-company announcements HTML on the company page.
 # Slug aliases mirror fetch_shareholding.KNOWN_SLUG_ALIASES (dashboard ticker -> screener slug).
 SCREENER_SOURCE = "screener.in"
 SCREENER_URL = "https://www.screener.in/company/{slug}/"
-KNOWN_SLUG_ALIASES = {
-    "IGI": "IGIL",
-}
-
 # Parse screener announcement list items (company page or /announcements/recent/<id>/ fragment).
 _SCREENER_ANN_LI_RE = re.compile(
     r'<li class="overflow-wrap-anywhere">\s*'
@@ -660,7 +661,7 @@ def _slug(s: str) -> str:
 
 def resolve_slug(ticker: str) -> str:
     """Dashboard ticker -> screener.in company slug (mirrors fetch_shareholding.resolve_slug)."""
-    return KNOWN_SLUG_ALIASES.get(ticker.upper(), ticker.upper())
+    return screener_slug(ticker)
 
 
 def parse_screener_smaller_date(detail: str, *, now: datetime) -> datetime | None:
@@ -807,7 +808,7 @@ def _merge_news_items(primary: list[dict], secondary: list[dict]) -> list[dict]:
 # Orchestrate the sweep (degrade-safe, rate-limited) — mirrors fetch_shareholding.fetch_universe
 # ---------------------------------------------------------------------------
 def resolve_symbol(ticker: str) -> str:
-    return KNOWN_SYMBOL_ALIASES.get(ticker.upper(), ticker.upper())
+    return nse_symbol(ticker)
 
 
 def fetch_universe(tickers: list[str], *, since_hours: int, sleep_s: float,

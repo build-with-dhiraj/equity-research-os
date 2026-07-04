@@ -2,6 +2,16 @@
 """Shared Apify REST helpers for vault ingestion scripts."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import copy
 import json
 import os
@@ -14,11 +24,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-REGISTRY_PATH = ROOT / "data/config/apify-actor-registry.json"
-FAILURES_PATH = ROOT / "data/manifests/ingestion-failures.json"
-ROUTING_PATH = ROOT / "data/manifests/ingestion-routing.json"
-APIFY_RUNS_DIR = ROOT / "data/apify_runs"
+REGISTRY_PATH = REPO_ROOT / "data/config/apify-actor-registry.json"
+FAILURES_PATH = REPO_ROOT / "data/manifests/ingestion-failures.json"
+ROUTING_PATH = REPO_ROOT / "data/manifests/ingestion-routing.json"
+APIFY_RUNS_DIR = REPO_ROOT / "data/apify_runs"
 APIFY_BASE = "https://api.apify.com/v2"
 
 

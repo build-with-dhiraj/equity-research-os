@@ -2,6 +2,18 @@
 """Build fresh holdings inventory from INDmoney MCP snapshot for sell sweep."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from nse_symbols import yahoo_symbol, yahoo_overrides  # noqa: E402
+from sheet_config import node_sheet_vars  # noqa: E402
 import json
 import subprocess
 import sys
@@ -9,10 +21,9 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-IND_RAW = ROOT / "extracted/portfolio/_mcp_holdings_raw_sell_sweep.json"
-OLD_INV = ROOT / "extracted/portfolio/holdings_inventory_held34.json"
-OUT_INV = ROOT / "extracted/portfolio/holdings_inventory_sell_sweep.json"
+IND_RAW = REPO_ROOT / "extracted/portfolio/_mcp_holdings_raw_sell_sweep.json"
+OLD_INV = REPO_ROOT / "extracted/portfolio/holdings_inventory_held34.json"
+OUT_INV = REPO_ROOT / "extracted/portfolio/holdings_inventory_sell_sweep.json"
 
 ETF_REIT_NAMES = {
     "Aditya Birla Sun Life Nifty 50 ETF",
@@ -39,13 +50,10 @@ EXTRA_MAP = {
     "Billionbrains Garage Ventures Ltd (Swiggy)": "SWIGGY",
 }
 
-NSE_OVERRIDES = {"M&M": "M&M.NS", "ZOMATO": "ETERNAL.NS"}
-
 
 def fetch_sheet_tickers() -> set[str]:
-    script = r"""
-import { google } from 'googleapis'; import { promises as fs } from 'node:fs';
-const ROOT='/Users/Dhiraj/dev/invest/tools/sheets-bridge'; const SS='1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY'; const TAB='\uD83C\uDFAF Action Dashboard';
+    script = node_sheet_vars(bridge=BRIDGE) + r"""
+import { google } from 'googleapis'; import { promises as fs } from 'node:fs'; import path from 'node:path';
 const c=JSON.parse(await fs.readFile(path.join(ROOT,'credentials.json'),'utf8'));
 const auth=new google.auth.OAuth2(c.client_id,c.client_secret); auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:'v4',auth});
@@ -54,7 +62,7 @@ console.log(JSON.stringify((r.data.values||[]).map(x=>x[0]).filter(Boolean)));
 """
     out = subprocess.check_output(
         ["node", "--input-type=module", "-e", script],
-        cwd="/Users/Dhiraj/dev/invest/tools/sheets-bridge",
+        cwd=str(BRIDGE),
         text=True,
     )
     return set(json.loads(out))
@@ -79,7 +87,7 @@ def fetch_live_prices(tickers: list[str]) -> dict[str, float | None]:
         return {t: None for t in tickers}
     out: dict[str, float | None] = {}
     for i, t in enumerate(tickers):
-        sym = NSE_OVERRIDES.get(t, f"{t}.NS")
+        sym = yahoo_overrides().get(t, f"{t}.NS")
         try:
             hist = yf.Ticker(sym).history(period="5d")
             out[t] = round(float(hist["Close"].iloc[-1]), 2) if not hist.empty else None

@@ -1,20 +1,31 @@
 #!/usr/bin/env python3
 """Compare live Action Dashboard rank vs v2 lexicographic sort key."""
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from sheet_config import node_sheet_vars, spreadsheet_id, tab_title  # noqa: E402
+
 import json
 import re
 import subprocess
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-DOSSIER = ROOT / "vault/research/dossiers"
-GDRIVE = Path("/Users/Dhiraj/dev/invest/tools/sheets-bridge")
+DOSSIER = REPO_ROOT / "vault/research/dossiers"
+GDRIVE = BRIDGE
 
 VERDICT_ORDER = {"FOREVER": 0, "COMPOUND": 1, "WATCH": 2, "AVOID": 3, "TOO_HARD": 4}
 REQ_MOS = {5: 10, 4: 15, 3: 25, 2: 40, 1: 55}
 
 
 def fetch_sheet_rows():
-    node = """
+    node = node_sheet_vars(bridge=GDRIVE) + """
 import { google } from "googleapis";
 import { readFileSync } from "fs";
 const c=JSON.parse(readFileSync("credentials.json"));
@@ -22,8 +33,8 @@ const auth=new google.auth.OAuth2(c.client_id,c.client_secret);
 auth.setCredentials({refresh_token:c.refresh_token});
 const sheets=google.sheets({version:"v4",auth});
 const got=await sheets.spreadsheets.values.get({
-  spreadsheetId:"1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY",
-  range:"'🎯 Action Dashboard'!A4:M300",
+  spreadsheetId:SS,
+  range:`'${TAB}'!A4:M300`,
   valueRenderOption:"UNFORMATTED_VALUE",
 });
 console.log(JSON.stringify(got.data.values||[]));

@@ -2,16 +2,25 @@
 """Build ingestion-failures.json from existing manifests."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import json
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-PROGRESS = ROOT / "data/manifests/transcription-progress.json"
-BERKSHIRE = ROOT / "data/manifests/berkshire-letters.json"
-GATED = ROOT / "data/manifests/youtube-videos-gated.json"
-OUT = ROOT / "data/manifests/ingestion-failures.json"
+PROGRESS = REPO_ROOT / "data/manifests/transcription-progress.json"
+BERKSHIRE = REPO_ROOT / "data/manifests/berkshire-letters.json"
+GATED = REPO_ROOT / "data/manifests/youtube-videos-gated.json"
+OUT = REPO_ROOT / "data/manifests/ingestion-failures.json"
 
 SKIP_TITLE = re.compile(r"^(private video|deleted video)$", re.I)
 

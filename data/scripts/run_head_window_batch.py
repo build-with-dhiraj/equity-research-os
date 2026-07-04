@@ -8,6 +8,16 @@ Usage:
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import re
@@ -36,14 +46,13 @@ from dossier_fm import (
 from extract_dashboard_why import extract_why_from_dossier
 from v2_grade_schema import load_grill_slugs, normalize_slug
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-SCOPE = ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
-MODEL_MAP = ROOT / "extracted/portfolio/head_window_model_map.json"
-GRILL_DIR = ROOT / "extracted/grilling"
-GRADES_DIR = ROOT / "extracted/portfolio/head_window_grades"
-PROGRESS = ROOT / "extracted/portfolio/head_window_upgrade_progress.json"
-PYTHON = ROOT / ".venv/bin/python"
-BRAIN = ROOT / "data/scripts/32_consult_brain.py"
+SCOPE = REPO_ROOT / "extracted/portfolio/head_window_upgrade_scope.json"
+MODEL_MAP = REPO_ROOT / "extracted/portfolio/head_window_model_map.json"
+GRILL_DIR = REPO_ROOT / "extracted/grilling"
+GRADES_DIR = REPO_ROOT / "extracted/portfolio/head_window_grades"
+PROGRESS = REPO_ROOT / "extracted/portfolio/head_window_upgrade_progress.json"
+PYTHON = REPO_ROOT / ".venv/bin/python"
+BRAIN = REPO_ROOT / "data/scripts/32_consult_brain.py"
 
 SHEET_AVOID_HINT = {"EXICOM", "COALINDIA", "JAINRESL", "HINDCOPPER"}
 

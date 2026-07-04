@@ -12,10 +12,20 @@ Azure cost is bounded: one scope-classification call per question per set
 Azure-free. scoped+rerank adds one rerank call per question when enabled.
 
 Usage:
-    set -a && source /Users/Dhiraj/dev/invest/.env && set +a
-    /Users/Dhiraj/dev/invest/.venv/bin/python data/scripts/eval_scoped_run.py [--rerank]
+    set -a && source <repo>/.env && set +a
+    .venv/bin/python data/scripts/eval_scoped_run.py [--rerank]
 """
 from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
 
 import argparse
 import importlib.util
@@ -24,7 +34,6 @@ import sys
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from obsidian_brain_eval.eval import load_gold

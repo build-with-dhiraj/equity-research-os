@@ -2,6 +2,16 @@
 """Stage 4 selective Opus inversion for COMPOUND/FOREVER candidates (default demote)."""
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
 import argparse
 import json
 import subprocess
@@ -12,11 +22,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from dossier_fm import get_conviction, get_verdict, load_all_dossiers
 
-ROOT = Path("/Users/Dhiraj/dev/invest")
-GRILL_DIR = ROOT / "extracted/grilling"
-PYTHON = ROOT / ".venv/bin/python"
-BRAIN = ROOT / "data/scripts/32_consult_brain.py"
-OUT = ROOT / "extracted/portfolio/opus_inversion_results.json"
+GRILL_DIR = REPO_ROOT / "extracted/grilling"
+PYTHON = REPO_ROOT / ".venv/bin/python"
+BRAIN = REPO_ROOT / "data/scripts/32_consult_brain.py"
+OUT = REPO_ROOT / "extracted/portfolio/opus_inversion_results.json"
 
 
 def run_inversion(company: str, model: str, ticker: str) -> dict:

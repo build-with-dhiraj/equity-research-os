@@ -41,6 +41,17 @@ STANDARD LIBRARY + v2_grade_schema (mechanical gate) only.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from repo import (  # noqa: E402
+    REPO_ROOT, STATE_DIR, CONFIG_DIR, MANIFESTS_DIR, BRIDGE,
+    SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
+)
+
+from thresholds import HEAD_LIMIT, RECALL_FLOOR, FRESH_MAX_HOURS, SKEW_TOLERANCE_HOURS, STALE_NEW_GRACE_DAYS  # noqa: E402
 import argparse
 import json
 import re
@@ -51,14 +62,10 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SCRIPT_DIR.parent.parent
-STATE_DIR = REPO_ROOT / "data" / "state"
-MANIFEST_DIR = REPO_ROOT / "data" / "manifests"
-DOSSIER_DIR = REPO_ROOT / "vault" / "research" / "dossiers"
 POSITIONS_DIR = REPO_ROOT / "vault" / "positions"
 PENDING_DIR = STATE_DIR / "pending_reviews"
 DB_FILE = STATE_DIR / "event_index.sqlite"
-RECALL_ARTIFACT = MANIFEST_DIR / "recall-lancedb-after.json"
+RECALL_ARTIFACT = MANIFESTS_DIR / "recall-lancedb-after.json"
 # The PRIMARY news dump 70 ingests (written by fetch_news.py, promoted by 73 stage 1d).
 # The freshness gate below reads its _meta.fetched_at INDEPENDENTLY of the swept table.
 NEWS_DUMP_FILE = STATE_DIR / "news_dump_auto.json"
@@ -66,18 +73,14 @@ NEWS_DUMP_FILE = STATE_DIR / "news_dump_auto.json"
 # Written when the primary dump is stale/missing/malformed; cleared when it is fresh.
 DEGRADED_FLAG = STATE_DIR / "DEGRADED"
 
-HEAD_LIMIT = 4000           # independent constant; mirrors apply_head_window_grade
-RECALL_FLOOR = 0.95         # independent constant; mirrors the skill's hard floor
 # Freshness ceiling for the primary news dump. The daily cron re-fetches every ~24h; 26h gives
 # one cron-period of slack (a late/slow run is still "fresh") while still failing CLOSED on a
 # genuinely stale input (a skipped day, a wedged fetcher). Independent of last_event_checked.
-FRESH_MAX_HOURS = 26.0
 # Lower bound on plausible dump age. A FUTURE-dated _meta.fetched_at (clock skew / a bad server
 # date / a corrupted dump) yields a NEGATIVE age that would otherwise (a) pass the upper-bound
 # "fresh" check AND (b) let clear_degraded() erase a legitimately-set DEGRADED flag. We tolerate a
 # small benign skew (host clock vs the writer's clock), then fail CLOSED: an age below
 # -SKEW_TOLERANCE_HOURS is implausible and must be treated as STALE, never as fresh.
-SKEW_TOLERANCE_HOURS = 2.0
 # Valid terminal/inflight states for a MATERIAL event. 'applied' is the LEGACY Phase-1
 # MVP value (the manual BEL head-thickening round-trip) that predates the Phase-4
 # vocabulary 'applied-L1'/'queued-L2'; it is recognised here so the checker does not
@@ -95,7 +98,6 @@ VALID_STATES = {"stamped", "new", "applied", "applied-L1", "queued-L2"}
 # MATERIAL/RED with a NULL event_date cannot be aged, and an un-triaged undatable material event
 # is itself anomalous → treated as stale (fail-CLOSED), reported on its own line so the count is
 # honest. This gate shares NO decision code with 71 — it reads the events table directly.
-STALE_NEW_GRACE_DAYS = 2
 
 sys.path.insert(0, str(SCRIPT_DIR))
 from v2_grade_schema import validate_grade  # mechanical gate only
