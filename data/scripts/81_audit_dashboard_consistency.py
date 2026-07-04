@@ -84,11 +84,27 @@ THE CHECKS (each finding is classified by class 1..10)
      machinery writes) is a data-hygiene regression the backfill (backfill_v2_stamps.py) exists to
      close. class-10 REPORTS the missing fields per row; does NOT gate (PW-25 deferral).
 
-  DEFERRED PUBLISH-GATE ESCALATION (PW-25): classes 8/9/10 are REPORT-ONLY for now — they never
-  flip the exit code, not even under --strict. Escalating any of them into a publish-BLOCKING gate
-  depends on a founder decision about col-D semantics (Linear PW-25: is col-D a raw grade or a
-  news-aware verdict, and may col-D and col-N legitimately differ?). Until PW-25 lands we only
-  surface these; we do not block. See GATING_CLASSES / REPORT_ONLY_CLASSES below and exit_code_for.
+ 11. col-D verdict ENUM == canonical dossier verdict (PW-25, GATING). The LIVE col-D cell must
+     equal the dossier verdict enum (dossier_fm.get_verdict → the raw FOREVER/COMPOUND/WATCH/
+     AVOID/TOO_HARD word from frontmatter verdict/verdict_v2 — the PW-26 source of truth). This
+     is the check that makes the TRUE verdict — including a FOREVER/COMPOUND that would otherwise
+     never surface — provably reach col-D. It is DISTINCT from class-2 (col-N plain word vs
+     frontmatter) and class-9 (col-D vs col-N, report-only): class-11 asks "is col-D itself the
+     canonical grade?". A wrong col-D is a corrupt primary decision cell, so class-11 GATES (it is
+     in GATING_CLASSES). The price-state (BUY ZONE / WAIT — the live col-I chip, mirrored by
+     coln_verdict_word.price_state_chip) is a SEPARATE chip and is NOT part of this check: a name
+     reads "FOREVER · WAIT" as two distinct chips. The remedy for a class-11 finding is the
+     already-sanctioned sync_col_dm.py (dry-run first).
+
+  HOLDINGS VIEW (PW-25 part b, non-gating annotation). col-F "My avg ₹" non-blank == a holding.
+  The auditor surfaces a derived holdings view (summary.n_held + summary.holdings) by REUSING the
+  existing col-F cell — no column is added to the LOCKED grid. It is informational only.
+
+  DEFERRED PUBLISH-GATE ESCALATION (PW-25): classes 8/9/10 are REPORT-ONLY — they never flip the
+  exit code, not even under --strict. Their escalation to a publish-BLOCKING gate depends on the
+  col-D-vs-col-N semantics decision. PW-25's DECIDED scope (col-D must equal the canonical dossier
+  verdict) is now enforced as the GATING class 11 above; the col-D↔col-N reconciliation rule
+  (class 9) remains report-only. See GATING_CLASSES / REPORT_ONLY_CLASSES below and exit_code_for.
 
 THE RANK-MoS BASIS (the single most important correctness requirement)
   The ranker (build_consolidation_publish.py:152) FREEZES margin-of-safety at grade time:
@@ -181,17 +197,21 @@ DASHBOARD_TAB = "🎯 Action Dashboard"
 BRIDGE = REPO_ROOT / "tools" / "sheets-bridge"
 
 # Dashboard column map (0-based) within A4:P300 (mirrors 82._read_live_grid):
-#   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  H(7)=sell  M(12)=conv  N(13)=why
-COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_SELL, COL_CONV, COL_WHY = 0, 1, 3, 4, 7, 12, 13
+#   A(0)=rank  B(1)=ticker  D(3)=verdict  E(4)=buy_below  F(5)=my_avg  H(7)=sell  M(12)=conv  N(13)=why
+# F ("My avg ₹") is the HELD marker (PW-25 part b): a non-blank col-F encodes a holding — we
+# reuse it as a derived VIEW rather than adding any column to the LOCKED grid.
+COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_MYAVG, COL_SELL, COL_CONV, COL_WHY = 0, 1, 3, 4, 5, 7, 12, 13
 
 COL_N_MAX = 320            # independent constant; mirrors the extractor/78 clamp
 DEFAULT_STALE_DAYS = 14
-N_CLASSES = 10             # classes are numbered 1..10 (8/9/10 added PW-6, report-only)
+N_CLASSES = 11             # classes 1..11 (8/9/10 added PW-6 report-only; 11 added PW-25, GATING)
 
 # The gating classes — a NEW finding in any of these flips the exit code by DEFAULT.
 # Class 7 (E/H value drift) is NON-gating by default (warn-only, like 3/4/6) and gates only
 # under --strict — see the module docstring for the rationale.
-GATING_CLASSES = (1, 2, 5)
+# Class 11 (PW-25) — col-D verdict-enum drift — GATES by default: col-D is the primary decision
+# cell and must never disagree with the canonical dossier verdict (PW-26 source of truth).
+GATING_CLASSES = (1, 2, 5, 11)
 # Warn classes that additionally gate under --strict (but NOT by default). (Report-only classes
 # 8/9/10 are intentionally EXCLUDED here — see REPORT_ONLY_CLASSES.)
 STRICT_EXTRA_CLASSES = (3, 4, 6, 7)
@@ -253,8 +273,8 @@ const rows=[];
 for (const row of (r.data.values||[])){
   const a=row[0]; if(a===''||a==null) continue;
   let tk=row[1]; if(typeof tk==="string"){const m=tk.match(/,\s*"([^"]+)"\)\s*$/); if(m) tk=m[1];}
-  rows.push({rank:Number(a), ticker:tk, verdict:row[3], buy_below:row[4], sell:row[7],
-             conv:row[12], why:row[13]});
+  rows.push({rank:Number(a), ticker:tk, verdict:row[3], buy_below:row[4], my_avg:row[5],
+             sell:row[7], conv:row[12], why:row[13]});
 }
 console.log(JSON.stringify(rows));
 """
@@ -580,6 +600,15 @@ def _check_staleness(ticker: str, fm: dict, *, stale_days: int, today: date,
 # and re-implements the dashboard's valueFor case-7 col-H special case HERE. It does NOT import
 # write_col_dm / sync_col_dm or any decision module.
 # ===========================================================================
+def _is_held(my_avg) -> bool:
+    """PW-25 part b — the HELD marker, derived from col-F "My avg ₹" WITHOUT adding a column.
+    A holding is a row with a real positive avg-cost in col-F; a blank / 0 / non-numeric cell
+    (incl. the '=HYPERLINK' formula noise) is NOT held. This is the documented derived view that
+    reuses the existing col-F cell — the LOCKED grid is untouched."""
+    v = _num_cell(my_avg)
+    return v is not None and v > 0
+
+
 def _num_cell(val) -> float | None:
     """Parse a live ₹ value cell (col E / col H) to a number, stripping ₹, commas, spaces.
     Returns None when empty or non-numeric (e.g. the col-H "DON'T SELL" string)."""
@@ -754,6 +783,51 @@ def _check_grade_completeness(ticker: str, fm: dict, *, live_is_legacy: bool) ->
 
 
 # ===========================================================================
+# CHECK 11 (PW-25, GATING) — col-D verdict ENUM == canonical dossier verdict.
+# ===========================================================================
+def _check_verdict_enum(ticker: str, live_verdict_cell: str, fm: dict) -> list[dict]:
+    """class-11 findings: the LIVE col-D verdict cell must equal the CANONICAL dossier verdict
+    enum (dossier_fm.get_verdict → the raw FOREVER/COMPOUND/WATCH/AVOID/TOO_HARD word, from the
+    frontmatter `verdict`/`verdict_v2` field — the PW-26 source of truth).
+
+    This is the PW-25 enum gate and it is DISTINCT from the other verdict checks:
+      * class-2 compares col-N's PLAIN leading word (BUY/WATCH/SELL) to the frontmatter-derived
+        plain word — it does NOT look at col-D.
+      * class-9 compares col-D against col-N (do the two live cells agree?) — report-only.
+      * class-11 (HERE) compares col-D against the DOSSIER verdict enum (is col-D itself right?).
+        This is what makes the true verdict — including a FOREVER/COMPOUND that would otherwise
+        never surface — provably reach col-D, and it GATES (a wrong col-D is a corrupt decision
+        cell, exactly the failure PW-25 exists to prevent).
+
+    We compare the RAW grade vocabulary on both sides: the live col-D leading ALL-CAPS token vs
+    dossier_fm.get_verdict(fm). A dossier with NO valid verdict enum (get_verdict → None) is not
+    flagged here (that is the class-10 grade-completeness concern); we only fire when the dossier
+    HAS a canonical verdict and col-D disagrees with it."""
+    want = dossier_fm.get_verdict(fm)   # FOREVER/COMPOUND/WATCH/AVOID/TOO_HARD or None
+    if not want:
+        return []                        # no canonical verdict to gate against (class-10 territory)
+    # An EMPTY col-D cell is not an "enum disagreement" — it is a missing value the live board never
+    # actually has (col-D is a FORMULA-rendered cell that always carries a word). Skip the empty
+    # case here (a blank col-D on a real row surfaces via class-1/class-10); only a NON-empty col-D
+    # is gated against the canonical verdict, so an under-specified fixture row (no col-D) is inert.
+    if not str(live_verdict_cell or "").strip():
+        return []
+    live = _cold_grade_word(live_verdict_cell)  # raw col-D grade token, upper, or None
+    if live is None:
+        return [{"class": 11, "ticker": ticker, "kind": "verdict_enum_unreadable",
+                 "detail": f"col-D {live_verdict_cell!r} carries no readable verdict enum but the "
+                           f"dossier verdict is {want!r} (col-D must show the canonical verdict)",
+                 "col_d": live_verdict_cell, "expected": want}]
+    if live != want:
+        return [{"class": 11, "ticker": ticker, "kind": "verdict_enum_mismatch",
+                 "detail": f"col-D verdict {live!r} != canonical dossier verdict {want!r} "
+                           f"(PW-26 source of truth). The true verdict is not reaching col-D — "
+                           f"run sync_col_dm.py --only {ticker} (dry-run first).",
+                 "col_d": live, "expected": want}]
+    return []
+
+
+# ===========================================================================
 # Per-row audit (classes 1,2,3,4,6,7 — class 5 is computed across the whole set after).
 # ===========================================================================
 def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver,
@@ -765,7 +839,7 @@ def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver
     ticker = (live_row.get("ticker") or "").upper().strip()
     cell = live_row.get("why") or ""
     res: dict = {"ticker": ticker, "dossier_ticker": None, "joined": False,
-                 "known_held": False, "skip_reason": None,
+                 "known_held": False, "skip_reason": None, "held": _is_held(live_row.get("my_avg")),
                  "findings": [], "notes": [], "sort_key": None}
 
     dt, drec = _join_dossier(ticker, dossiers)
@@ -869,6 +943,12 @@ def audit_row(live_row: dict, dossiers: dict, *, check_citations: bool, resolver
 
     # ---- CHECK 10 (PW-6, report-only) — published row whose dossier lacks the grade-stamp fields ----
     res["findings"] += _check_grade_completeness(ticker, fm, live_is_legacy=live_is_legacy)
+
+    # ---- CHECK 11 (PW-25, GATING) — col-D verdict enum == canonical dossier verdict ----
+    res["findings"] += _check_verdict_enum(ticker, live_row.get("verdict") or "", fm)
+
+    # ---- HELD VIEW (PW-25 part b) — col-F "My avg ₹" non-blank == a holding (reuse, no new col) ----
+    res["held"] = _is_held(live_row.get("my_avg"))
 
     # tag every finding with the row's known_held flag (for separate reporting)
     for f in res["findings"]:
@@ -983,11 +1063,16 @@ def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
         held = [f for f in by_class[cls] if f.get("known_held")]
         return new, held
 
+    # PW-25 part b — holdings VIEW derived from col-F (My avg ₹), reusing an existing cell.
+    holdings = sorted(r["ticker"] for r in per_row if r.get("held"))
+
     summary = {
         "n_rows": len(live_rows),
         "n_joined": sum(1 for r in per_row if r["joined"]),
         "n_unresolved": len(unresolved),
         "n_known_held_rows": sum(1 for r in per_row if r["known_held"]),
+        "n_held": len(holdings),        # PW-25: count of positions (col-F non-blank)
+        "holdings": holdings,           # PW-25: the derived holdings view (reuses col-F)
         "by_class_counts": {c: len(by_class[c]) for c in range(1, N_CLASSES + 1)},
         "new_drift_counts": {c: len(split(c)[0]) for c in range(1, N_CLASSES + 1)},
         "known_held_counts": {c: len(split(c)[1]) for c in range(1, N_CLASSES + 1)},
@@ -1026,6 +1111,7 @@ CLASS_NAMES = {
     8: "Placeholder leak (report-only)",
     9: "Verdict-token contradiction (report-only)",
     10: "Grade completeness (report-only)",
+    11: "col-D verdict enum == dossier",
 }
 
 
@@ -1061,6 +1147,12 @@ def print_report(report: dict, *, strict: bool) -> None:
           + (f"   unverifiable: {s['citations_unverifiable']}"
              if s['citations_unverifiable'] else ""))
     print(f"stale-days   : {s['stale_days']}")
+    # PW-25 part b — holdings view (col-F non-blank == held), reusing an existing cell.
+    if "n_held" in s:
+        print(f"holdings     : {s['n_held']} held (col-F non-blank) / {s['n_rows']} rows "
+              f"→ {s['n_rows'] - s['n_held']} watchlist")
+        if s.get("holdings"):
+            print(f"               held: {', '.join(s['holdings'])}")
     print("-" * 78)
     print("per-class findings (NEW drift / known-held expected-skips):")
     by_class = {int(k): v for k, v in report["by_class"].items()}
@@ -1336,6 +1428,53 @@ def _test() -> int:
           any(f["kind"] == "cell_render_mismatch" for f in cls1))
     check("(1) class 1 is a gating contradiction -> exit 1",
           exit_code_for(rep1, strict=False) == 1)
+
+    # =====================================================================
+    # INJECTED CONTRADICTION 11 (PW-25) — col-D verdict enum != dossier verdict (class 11, GATES).
+    # The dossier says FOREVER but the live col-D still shows WATCH (the exact "true verdict never
+    # reaches col-D" failure PW-25 exists to catch). A structured col-N render is supplied so ONLY
+    # the col-D enum drift is under test (col-N/rank stay clean).
+    # =====================================================================
+    ev = make_dossier("ENUM1", verdict_v2="FOREVER", status="watch", conviction=5, mos=30, req=10,
+                      buy_below=400, sell_target=900)
+    live11 = [{"rank": 1, "ticker": "ENUM1", "verdict": "WATCH",  # col-D STALE at WATCH
+              "why": expected_cell(*ev), **clean_eh(ev[1])}]
+    rep11 = run_audit(live_rows=live11, dossiers={"ENUM1": ev}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls11 = rep11["by_class"]["11"]
+    check("(11) col-D WATCH but dossier FOREVER -> class 11 enum mismatch caught",
+          any(f["kind"] == "verdict_enum_mismatch" and f.get("col_d") == "WATCH"
+              and f.get("expected") == "FOREVER" for f in cls11))
+    check("(11) class 11 GATES by default -> exit 1",
+          exit_code_for(rep11, strict=False) == 1)
+    # control: col-D IN SYNC with the dossier enum -> zero class-11, exit 0.
+    live11ok = [{"rank": 1, "ticker": "ENUM1", "verdict": "FOREVER",
+                "why": expected_cell(*ev), **clean_eh(ev[1])}]
+    rep11ok = run_audit(live_rows=live11ok, dossiers={"ENUM1": ev}, check_citations=False,
+                        resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    check("(11-control) col-D FOREVER == dossier FOREVER -> no class 11, exit 0",
+          len(rep11ok["by_class"]["11"]) == 0 and exit_code_for(rep11ok, strict=False) == 0)
+
+    # =====================================================================
+    # HELD VIEW (PW-25 part b) — col-F "My avg ₹" non-blank == held (reuse, no new column).
+    # =====================================================================
+    hv = make_dossier("HELDX", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8,
+                      buy_below=410, sell_target=652)
+    wv = make_dossier("WATCHX", verdict_v2="WATCH", status="watch", conviction=4, mos=22.8,
+                      buy_below=410, sell_target=652)
+    live_hv = [
+        {"rank": 1, "ticker": "HELDX", "verdict": "WATCH", "my_avg": "₹350",
+         "why": expected_cell(*hv), **clean_eh(hv[1])},          # held (col-F set)
+        {"rank": 2, "ticker": "WATCHX", "verdict": "WATCH", "my_avg": "",
+         "why": expected_cell(*wv), **clean_eh(wv[1])},          # watchlist (col-F blank)
+    ]
+    rep_hv = run_audit(live_rows=live_hv, dossiers={"HELDX": hv, "WATCHX": wv},
+                       check_citations=False, resolver=None, board=NB, event_db=n_db,
+                       stale_days=14, today=today)
+    check("(b) col-F non-blank -> holdings view = [HELDX] only (WATCHX is watchlist)",
+          rep_hv["summary"]["holdings"] == ["HELDX"] and rep_hv["summary"]["n_held"] == 1)
+    check("(b) holdings view does NOT gate (informational) -> exit 0",
+          exit_code_for(rep_hv, strict=False) == 0)
 
     # =====================================================================
     # INJECTED CONTRADICTION 2 — verdict-vs-rank: AVOID ranked ABOVE FOREVER (class 5).
