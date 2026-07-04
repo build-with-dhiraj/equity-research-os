@@ -451,6 +451,26 @@ def test_mode() -> int:
           f"PUBLISHES col-N — board is advisory, not a veto")
     ok &= cond
 
+    # (2b) ADVISORY-ONLY REGRESSION GUARD (PW-30). Assert DIRECTLY, on a freshly
+    # constructed record, that a board-UNALIGNED name whose needs_review INCLUDES
+    # "board" but which has a VALID best/worst still classifies as PUBLISHABLE —
+    # i.e. classify_record returns (True, None). This locks the invariant that the
+    # advisory board can NEVER silently become a col-N publication veto: if a future
+    # edit re-introduces a board gate, this assertion fails loudly.
+    board_veto_guard = {
+        "ticker": "GUARD", "verdict_word": "AVOID",
+        "board_aligned": False, "needs_review": ["board", "governance"],
+        "best": "durable franchise with pricing power",
+        "worst": "trading well above a conservative IV",
+        "rendered_col_n": "AVOID · ✅ best: durable franchise · ⚠️ worst: rich price",
+    }
+    guard_result = classify_record(board_veto_guard)
+    cond = guard_result == (True, None)
+    print(f"[{'PASS' if cond else 'FAIL'}] ADVISORY-ONLY GUARD (PW-30): "
+          f"board_aligned False + needs_review[board] + valid best/worst -> "
+          f"classify_record == (True, None)  [got {guard_result!r}]")
+    ok &= cond
+
     # (3) FOO skipped for NEEDS_REVIEW verdict; BAR for empty render; THIN for both-NR.
     cond = (classified["FOO"][1] == SkipReason.NEEDS_REVIEW_VERDICT
             and classified["BAR"][1] == SkipReason.NO_RENDERED

@@ -1,7 +1,23 @@
 #!/usr/bin/env python3
-"""Per-director equal-weight vote for democratic sell board.
+"""Per-director KEYWORD-ALIGNMENT SCREEN over each director's vault prose.
 
-One director, one ticker, one ballot. No _layer_weight, no binding corpus.
+WHAT THIS ACTUALLY IS (honest mechanism description — PW-30)
+  This is NOT per-director reasoning or deliberation. There is no model in the
+  loop that "thinks like" a director. Each so-called "vote" is a deterministic
+  KEYWORD-REGEX SCREEN run over the top-few atomics retrieved (hybrid FTS+vector,
+  equal-weight RRF) from inside that director's own vault path_prefix. The screen
+  counts SELL_KW / HOLD_KW / DEFER_KW / TRIM_KW hits in the retrieved prose and
+  emits the highest-scoring ballot (SELL_100 / TRIM_50 / HOLD / DEFER / ABSTAIN),
+  nudged by a few non-authoritative fact tie-breakers. "Director" here means only
+  "which vault folder we scoped retrieval to" — the ballot reflects vocabulary
+  present in that folder's notes, not a considered per-person judgment.
+
+  One director folder, one ticker, one keyword-screened ballot. No _layer_weight,
+  no binding corpus, equal weight across folders.
+
+NOTE (function/flag names are unchanged for call-site compatibility): the public
+symbols still read `cast_vote` / `classify_ballot` / `runoff_ballot` / `--director`.
+Read every "vote"/"ballot" as "the keyword-alignment ballot for that vault folder".
 """
 from __future__ import annotations
 
@@ -175,7 +191,12 @@ def retrieve_director(prefix: str, query: str, k: int = 5) -> list[dict]:
 
 
 def classify_ballot(atomics: list[dict], facts: dict) -> tuple[str, str, str]:
-    """Heuristic ballot from top claims. Returns (ballot, cited_path, excerpt)."""
+    """KEYWORD-ALIGNMENT ballot from top retrieved claims — NOT a reasoned judgment.
+
+    Scores the top-3 retrieved atomics by SELL/HOLD/DEFER/TRIM keyword-regex hits
+    (plus non-authoritative fact tie-breakers) and returns the highest-scoring
+    ballot. Returns (ballot, cited_path, excerpt). This is a lexical screen over
+    that director folder's prose; it does not deliberate."""
     if not atomics:
         return "ABSTAIN", "", "No atomics matched for this director"
 
@@ -216,7 +237,10 @@ def classify_ballot(atomics: list[dict], facts: dict) -> tuple[str, str, str]:
 def runoff_ballot(
     atomics: list[dict], option_a: str, option_b: str
 ) -> tuple[str, str, str]:
-    """Force choice between two ballots using claim keywords."""
+    """Force a two-way ballot by KEYWORD-REGEX hit-count over the retrieved claims.
+
+    Same lexical screen as classify_ballot, restricted to two options — not a
+    reasoned tie-break, just which option's keyword class appears more."""
     if not atomics:
         return option_a, "", "runoff default"
 
@@ -297,7 +321,10 @@ def cast_vote(
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Equal-weight per-director board vote")
+    ap = argparse.ArgumentParser(
+        description="Per-director-folder keyword-alignment screen over vault prose "
+        "(equal-weight; emits a SELL/TRIM/HOLD/DEFER/ABSTAIN ballot — not a reasoned vote)"
+    )
     ap.add_argument("--ticker", required=True)
     ap.add_argument("--director", required=True)
     ap.add_argument("--facts-json", required=True)
