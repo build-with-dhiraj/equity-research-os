@@ -1,0 +1,86 @@
+# =============================================================================
+# self-tests — SECRET-FREE offline battery for the LOCKED-dashboard write path
+# and news/refresh loop invariants (PW-8).
+#
+# Runs only stdlib/offline fixtures — no sheet, no brain consult, no network.
+# Triggered on changes to tools/sheets-bridge/** or data/scripts/**.
+# =============================================================================
+
+name: self-tests
+
+on:
+  pull_request:
+    paths:
+      - 'tools/sheets-bridge/**'
+      - 'data/scripts/**'
+      - '.github/workflows/self-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/sheets-bridge/**'
+      - 'data/scripts/**'
+      - '.github/workflows/self-tests.yml'
+
+concurrency:
+  group: self-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  offline-self-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install sheets-bridge deps (import-time only; self-tests do not call the API)
+        working-directory: tools/sheets-bridge
+        run: npm ci
+
+      - name: Run write-path + loop self-test battery
+        run: |
+          set -euo pipefail
+          PY=python
+          NODE=node
+          ROOT="${{ github.workspace }}"
+
+          echo "=== Node: sheets-bridge write-path self-tests ==="
+          $NODE "$ROOT/tools/sheets-bridge/write_col_n.mjs" --self-test
+          $NODE "$ROOT/tools/sheets-bridge/write_col_l.mjs" --self-test
+          $NODE "$ROOT/tools/sheets-bridge/write_col_dm.mjs" --self-test
+          $NODE "$ROOT/tools/sheets-bridge/write_col_global.mjs" --self-test
+          $NODE --test "$ROOT/tools/sheets-bridge/test/phase5.test.mjs"
+
+          echo "=== Python: loop / gate self-tests (offline) ==="
+          $PY "$ROOT/data/scripts/82_rerank_guard.py" --self-test
+          $PY "$ROOT/data/scripts/81_audit_dashboard_consistency.py" --test
+          $PY "$ROOT/data/scripts/70_detect_material_events.py" --test
+          $PY "$ROOT/data/scripts/72_verify_refresh.py" --test
+          $PY "$ROOT/data/scripts/heartbeat_check.py" --test
+          $PY "$ROOT/data/scripts/decision_ledger.py" --test
+          $PY "$ROOT/data/scripts/coln_verdict_word.py" --test
+
+          echo "=== Bash: 73 write-gate regression ==="
+          bash "$ROOT/data/scripts/73_write_gate_test.sh"
+
+          echo "self-tests: ALL offline batteries passed"
+
+      # Scripts with --test/--self-test that need LanceDB/Azure/network/brain and are
+      # intentionally EXCLUDED from this secret-free job:
+      #   32_consult_brain.py --self-test (brain daemon)
+      #   78_verify_dashboard_why.py --test (heavy synthesis fixtures)
+      #   77_synthesize_dashboard_why.py --test (brain path)
+      #   fetch_*.py --test (network)
+      #   87_build_digest.py --test (large fixture I/O)
