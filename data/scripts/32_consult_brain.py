@@ -56,6 +56,14 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 RRF_C = 60  # standard RRF constant for merging the per-question rankings
 
+# PW-24: when the corpus admits desk (binding-desk / blended), fetch this much
+# deeper so desk atomics (which carry analyst_role but no applies_to_model, so the
+# scoped backend never injects them and they rank ~40+ on pure hybrid) actually
+# enter the candidate pool. Desk notes are then scored at a desk-LOCAL rank (see
+# the merge) so the most-relevant desk note per question competes near the top —
+# still at the 0.9 layer weight, so binding (1.0) stays supreme.
+DESK_POOL_FETCH = 200
+
 # ---------------------------------------------------------------------------
 # Step -> applies_to_filter mapping (the 7 vault-BINDING pipeline touchpoints)
 # ---------------------------------------------------------------------------
@@ -262,14 +270,26 @@ _ALLOWED = re.compile(_BINDING_RE)
 
 # NOTE: binding/perspectives/canon are UNCHANGED — desk/ is added to `blended`
 # ONLY, so `--corpus binding` (the pipeline's no-flag call) stays byte-identical.
+#
+# PW-24 binding-supreme blend: `binding-desk` admits binding + desk ONLY (NOT
+# canon/perspectives — those stay pitch-side/method-only). It is the corpus the
+# AUTOMATED grade path (71/80/77/72/78) points at, so the desk method layer
+# (justified-P/B, deposit-franchise-is-float, EV/VNB, forever-as-commitment-trap,
+# Kelly-vs-catastrophic-loss …) becomes retrievable in automated grading. Binding
+# stays SUPREME because desk carries the 0.9 RRF down-weight below binding's 1.0
+# (see _LAYER_WEIGHTS), so a binding note wins every tie. Crucially `binding` and
+# `_ALLOWED` are LEFT UNTOUCHED, so the warm daemon's atomic-floor blend
+# (33_brain_server / 29_vault_chat reuse cb._ALLOWED) stays pure-binding.
+_BINDING_DESK_RE = "|".join((_BINDING_RE, _DESK_RE))
 _CORPUS_PATTERNS: dict[str, re.Pattern] = {
     "binding":      _ALLOWED,
+    "binding-desk": re.compile(_BINDING_DESK_RE),
     "perspectives": re.compile(_PERSPECTIVES_RE),
     "canon":        re.compile(_CANON_RE),
     "blended":      re.compile(
         "|".join((_BINDING_RE, _PERSPECTIVES_RE, _CANON_RE, _DESK_RE))),
 }
-CORPORA = ["binding", "perspectives", "canon", "blended"]
+CORPORA = ["binding", "binding-desk", "perspectives", "canon", "blended"]
 
 
 def _allowed_for(corpus: str) -> re.Pattern:
@@ -425,6 +445,11 @@ def consult_brain(company: str, model: str, step: str,
     filters = STEP_FILTERS[step]
     questions = build_questions(company, model, step)
     fetch_n = max(2 * k + 10, 20)   # over-fetch to survive the hygiene filter
+    # PW-24 binding-supreme desk blend: only the desk-admitting corpora fetch
+    # deeper. corpus=binding keeps fetch_n unchanged -> byte-identical behavior.
+    admits_desk = corpus in ("binding-desk", "blended")
+    if admits_desk:
+        fetch_n = max(fetch_n, DESK_POOL_FETCH)
 
     scoped_route = (model != "general") or bool(entities)
     azure_calls = 0
@@ -476,10 +501,20 @@ def consult_brain(company: str, model: str, step: str,
     rrf: dict[str, float] = {}
     hit_qs: dict[str, set[int]] = {}
     for qi, paths in enumerate(per_q_paths):
+        desk_local = 0  # desk notes get a desk-LOCAL rank (0,1,2…) within this question
         for rank, p in enumerate(paths):
             if not allowed.match(p):
                 continue
-            rrf[p] = rrf.get(p, 0.0) + _layer_weight(p) / (RRF_C + rank)
+            # PW-24: promote desk candidates to their desk-local rank so the best
+            # desk note per question competes near the top (still weighted 0.9, so a
+            # binding note at the same effective rank wins). For corpus=binding this
+            # branch never fires (no desk admitted) -> global-rank behavior unchanged.
+            if admits_desk and p.startswith("vault/desk/"):
+                eff_rank = desk_local
+                desk_local += 1
+            else:
+                eff_rank = rank
+            rrf[p] = rrf.get(p, 0.0) + _layer_weight(p) / (RRF_C + eff_rank)
             hit_qs.setdefault(p, set()).add(qi)
     ordered = sorted(rrf, key=lambda p: (-rrf[p], p))
 
@@ -547,7 +582,52 @@ def _render(result: dict) -> str:
     return "\n".join(lines)
 
 
+def _self_test() -> int:
+    """PW-24 guard (pure-logic, no index): binding-supreme blend is correct.
+
+    Asserts: binding-desk admits binding + desk; EXCLUDES canon + perspectives;
+    pure `binding` still excludes desk (byte-identical invariant preserved); the
+    per-layer weights keep binding (1.0) above desk (0.9); and on a same-rank tie
+    a binding note outranks a desk note in the RRF merge.
+    """
+    ok = True
+
+    def check(cond, msg):
+        nonlocal ok
+        print(("PASS" if cond else "FAIL") + " — " + msg)
+        ok = ok and bool(cond)
+
+    binding = _allowed_for("binding")
+    bd = _allowed_for("binding-desk")
+    mentor = "vault/mentors/charlie-munger/atomic/culture-controls-risk.md"
+    synth = "vault/_synthesis/moat-float-patience.md"
+    desk = "vault/desk/banks/atomic/deposit-franchise-is-bank-float.md"
+    canon = "vault/canon/damodaran/atomic/excess-return-model.md"
+    persp = "vault/perspectives/sajal/atomic/a-view.md"
+
+    check(bd.match(mentor) and bd.match(synth), "binding-desk admits mentor + _synthesis")
+    check(bool(bd.match(desk)), "binding-desk admits desk atomics")
+    check(not bd.match(canon) and not bd.match(persp),
+          "binding-desk EXCLUDES canon + perspectives")
+    check(not binding.match(desk), "pure `binding` still EXCLUDES desk (unchanged)")
+    check(binding.pattern == _ALLOWED.pattern, "binding regex byte-identical to _ALLOWED")
+    check(_layer_weight(mentor) == 1.0 and _layer_weight(synth) == 1.0, "binding weight = 1.0")
+    check(_layer_weight(desk) == 0.9, "desk weight = 0.9 (below binding)")
+    check(_layer_weight(mentor) > _layer_weight(desk), "binding outweighs desk")
+    # tie-break: both retrieved at the SAME rank by one question -> binding ranks first
+    rrf = {}
+    for p in (desk, mentor):  # desk listed FIRST to prove weight (not insertion order) wins
+        rrf[p] = rrf.get(p, 0.0) + _layer_weight(p) / (RRF_C + 0)
+    ordered = sorted(rrf, key=lambda p: (-rrf[p], p))
+    check(ordered[0] == mentor, "on a tie, the binding note outranks the desk note")
+
+    print("SELF-TEST " + ("PASS" if ok else "FAIL"))
+    return 0 if ok else 1
+
+
 def main() -> int:
+    if "--self-test" in sys.argv:
+        return _self_test()
     ap = argparse.ArgumentParser(
         description="Consult the Munger/Buffett brain for one pipeline step.")
     ap.add_argument("--company", required=True)

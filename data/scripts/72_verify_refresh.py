@@ -407,7 +407,7 @@ def _brain_slugs(fm: dict, step: str = "conviction") -> set[str] | None:
     out = STATE_DIR / f"_verify_brain_{fm.get('ticker','x')}_{step}.json"
     cmd = [sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
            "--company", company, "--model", model or "general",
-           "--step", step, "--corpus", "binding", "--json-out", str(out)]
+           "--step", step, "--corpus", "binding-desk", "--json-out", str(out)]
     try:
         subprocess.run(cmd, cwd=str(REPO_ROOT), capture_output=True, text=True,
                        timeout=120, check=True)

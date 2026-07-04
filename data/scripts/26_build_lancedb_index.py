@@ -234,6 +234,9 @@ def main() -> int:
     ap.add_argument("--db", type=Path, required=True)
     ap.add_argument("--sidecar", type=Path, default=None,
                     help="content-hash sidecar JSON (default: <db>/.content_hashes.json)")
+    ap.add_argument("--no-reload", action="store_true",
+                    help="skip the daemon kickstart at the end (for scratch/experimental "
+                         "--db builds; NEVER disturb the armed live brain daemon).")
     ap.add_argument("--index-entity-hubs", action="store_true",
                     help="ALSO index vault/entities/*.md hub-notes as retrievable docs. "
                          "OFF by default: doing so dropped Recall@10 0.975->0.925 (Gate 2). "
@@ -369,6 +372,9 @@ def main() -> int:
     # D1: best-effort daemon reload so the warm server never serves a stale index.
     # Wrapped in try/except — a reindex must NOT fail if kickstart fails (e.g. agent
     # not loaded, or running outside a user launchd session).
+    if args.no_reload:
+        print("daemon reload skipped (--no-reload)")
+        return 0
     import os
     import subprocess
     try:

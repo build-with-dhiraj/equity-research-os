@@ -552,7 +552,7 @@ def _consult_binding_slugs(fm: dict, ev: sqlite3.Row) -> list[str]:
     cmd = [
         sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
         "--company", company, "--model", model or "general",
-        "--step", "conviction", "--corpus", "binding",
+        "--step", "conviction", "--corpus", "binding-desk",
         "--json-out", str(out),
     ]
     try:

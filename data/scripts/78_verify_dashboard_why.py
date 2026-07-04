@@ -177,7 +177,7 @@ def _resolvable_slugs(company: str, model: str) -> set[str] | None:
         out.parent.mkdir(parents=True, exist_ok=True)
         cmd = [sys.executable, str(SCRIPT_DIR / "32_consult_brain.py"),
                "--company", company or "x", "--model", model or "general",
-               "--step", step, "--corpus", "binding", "--json-out", str(out)]
+               "--step", step, "--corpus", "binding-desk", "--json-out", str(out)]
         try:
             subprocess.run(cmd, cwd=str(REPO_ROOT), capture_output=True, text=True,
                            timeout=180, check=True)
