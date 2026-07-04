@@ -96,6 +96,7 @@ from repo import (  # noqa: E402
 )
 
 from nse_symbols import yahoo_symbol, yahoo_overrides
+import fetch_fundamentals as ff  # noqa: E402
 NSE_OVERRIDES = yahoo_overrides()  # noqa: E402
 import argparse
 import json
@@ -656,28 +657,34 @@ def _assess_coverage(raw: dict) -> tuple[str, list[str]]:
     return "full", notes
 
 
-def fetch_one(ticker: str) -> dict:
+def fetch_one(ticker: str, *, use_cache: bool = False) -> dict:
     """Multi-period erosion-vitals record for ONE ticker (STATEMENTS ONLY).
 
-    Returns a per-ticker record dict (always — with coverage:'none' + a note if unfetchable,
-    NEVER fabricated numbers). yfinance is imported LAZILY here so --test/pure-logic need no
-    yfinance/pandas (mirrors fetch_fundamentals_sweep)."""
-    import yfinance as yf                       # LAZY — pure logic + --test never import this
-
+    When use_cache=True, reads raw series from fetch_fundamentals cache (no yfinance hit).
+    """
     sym = yahoo_symbol(ticker)
     as_of = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     base = {"symbol": sym, "source": "yfinance-statements", "as_of": as_of}
 
-    t = yf.Ticker(sym)
-    try:
-        inc = t.income_stmt
-        bs = t.balance_sheet
-        cf = t.cashflow
-    except Exception as exc:
-        return {**base, "coverage": "none", "coverage_notes": [f"statements fetch failed: {exc}"],
-                "erosion_flag": None, "tier": "none"}
+    raw = None
+    if use_cache:
+        cached = ff.get_cached_bundle(ticker)
+        if cached and cached.get("raw"):
+            raw = cached["raw"]
+            sym = cached.get("symbol", sym)
+            base["symbol"] = sym
 
-    raw = _extract_raw(inc, bs, cf)
+    if raw is None:
+        import yfinance as yf                       # LAZY — pure logic + --test never import this
+        t = yf.Ticker(sym)
+        try:
+            inc = t.income_stmt
+            bs = t.balance_sheet
+            cf = t.cashflow
+        except Exception as exc:
+            return {**base, "coverage": "none", "coverage_notes": [f"statements fetch failed: {exc}"],
+                    "erosion_flag": None, "tier": "none"}
+        raw = _extract_raw(inc, bs, cf)
     coverage, notes = _assess_coverage(raw)
     if coverage == "none":
         return {**base, "coverage": "none", "coverage_notes": notes,
@@ -863,7 +870,7 @@ def run_universe(args) -> int:
     print(f"[timeseries] {len(universe)} tickers → {out_path}")
     for i, tk in enumerate(universe, 1):
         try:
-            rec = fetch_one(tk)
+            rec = fetch_one(tk, use_cache=getattr(args, "use_cache", False))
         except Exception as exc:                # degrade-safe: never crash the sweep
             rec = {"symbol": tk, "source": "yfinance-statements",
                    "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
@@ -1184,6 +1191,8 @@ def test_mode() -> None:
 # --------------------------------------------------------------------------- main
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description="Multi-period fundamentals time series + erosion flag.")
+    ap.add_argument("--use-cache", action="store_true",
+                    help="Read raw statement series from fetch_fundamentals cache (PW-23).")
     ap.add_argument("--test", action="store_true", help="Fixture-driven self-test (no network).")
     ap.add_argument("--backfill", action="store_true",
                     help="Deliverable B: baseline at-grade snapshot for every graded dossier.")

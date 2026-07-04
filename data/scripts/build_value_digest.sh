@@ -82,10 +82,21 @@ log "=================================================================="
 log "[start] build_value_digest  net_mode=${NET_FLAG:-yfinance}"
 
 # ---------------------------------------------------------------------------
+# (0) Unified fundamentals pull — one yfinance hit per ticker (PW-23).
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/fetch_fundamentals.py" --pull --universe conv3-held >> "${LOG}" 2>&1
+PULL=$?
+if [ "${PULL}" -eq 0 ]; then
+  log "[stage 0] fetch_fundamentals pull OK (cache + fundamentals_dynamic.json)"
+else
+  log "[stage 0] fetch_fundamentals pull exit=${PULL} — 84 may re-fetch per ticker"
+fi
+
+# ---------------------------------------------------------------------------
 # (1) 84 — refresh the fundamentals time-series (vitals + trends + erosion_flag).
 #     Degrade-safe: a failure is logged; 85 falls back to the last good timeseries.
 # ---------------------------------------------------------------------------
-"${PY}" "${SCRIPTS}/84_fetch_fundamentals_timeseries.py" >> "${LOG}" 2>&1
+"${PY}" "${SCRIPTS}/84_fetch_fundamentals_timeseries.py" --use-cache >> "${LOG}" 2>&1
 FETCH=$?
 if [ "${FETCH}" -eq 0 ]; then
   log "[stage 1] 84 fundamentals-timeseries OK"

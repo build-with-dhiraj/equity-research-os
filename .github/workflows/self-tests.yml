@@ -74,6 +74,10 @@ jobs:
           $PY "$ROOT/data/scripts/decision_ledger.py" --test
           $PY "$ROOT/data/scripts/coln_verdict_word.py" --test
           $PY "$ROOT/data/scripts/test_skill_commands.py"
+          $PY "$ROOT/data/scripts/script_reachability.py" --self-test
+          $PY "$ROOT/data/scripts/fetch_fundamentals.py" --self-test
+          $PY "$ROOT/data/scripts/84_fetch_fundamentals_timeseries.py" --test
+          $PY "$ROOT/data/scripts/80_estimate_iv.py" --test
 
           echo "=== Bash: 73 write-gate regression ==="
           bash "$ROOT/data/scripts/73_write_gate_test.sh"
