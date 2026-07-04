@@ -204,7 +204,7 @@ COL_RANK, COL_TICKER, COL_VERDICT, COL_BUY, COL_MYAVG, COL_SELL, COL_CONV, COL_W
 
 COL_N_MAX = 320            # independent constant; mirrors the extractor/78 clamp
 DEFAULT_STALE_DAYS = 14
-N_CLASSES = 11             # classes 1..11 (8/9/10 added PW-6 report-only; 11 added PW-25, GATING)
+N_CLASSES = 12             # classes 1..11 (8/9/10 added PW-6 report-only; 11 added PW-25, GATING)
 
 # The gating classes — a NEW finding in any of these flips the exit code by DEFAULT.
 # Class 7 (E/H value drift) is NON-gating by default (warn-only, like 3/4/6) and gates only
@@ -220,7 +220,7 @@ STRICT_EXTRA_CLASSES = (3, 4, 6, 7)
 # founder decision on col-D semantics lands (is col-D a raw grade or a news-aware verdict; may
 # col-D and col-N legitimately differ?). Do NOT add these to GATING_CLASSES/STRICT_EXTRA_CLASSES
 # until PW-25 resolves — that is a deliberate, ticket-scoped deferral, not an oversight.
-REPORT_ONLY_CLASSES = (8, 9, 10)
+REPORT_ONLY_CLASSES = (8, 9, 10, 12)
 # The placeholder token that must never appear inside a PUBLISHED (structured) col-N cell (class 8).
 PLACEHOLDER_TOKEN = "NEEDS_REVIEW"
 # The frontmatter fields a PUBLISHED row's dossier must carry (class-10 completeness invariant).
@@ -1015,6 +1015,24 @@ def _key_str(k: tuple[int, float, float]) -> str:
     return f"({verdict}, conv={int(-k[1])}, mos={-k[2]:.1f})"
 
 
+
+def audit_dossier_dual_iv(dossiers: dict) -> list[dict]:
+    """class-12 (PW-38, report-only): dossier carries two DISAGREEING IV field sets."""
+    findings = []
+    for ticker, triple in dossiers.items():
+        _fp, fm, _text = triple
+        bad, reasons = dossier_fm.legacy_iv_disagrees_with_v2(fm)
+        if not bad:
+            continue
+        findings.append({
+            "class": 12,
+            "ticker": ticker,
+            "kind": "dossier_dual_iv_field_sets",
+            "detail": "; ".join(reasons),
+            "reasons": reasons,
+        })
+    return findings
+
 # ===========================================================================
 # Orchestration / report assembly
 # ===========================================================================
@@ -1056,6 +1074,9 @@ def run_audit(*, live_rows: list[dict], dossiers: dict, check_citations: bool,
 
     for f in rank_findings:
         by_class[5].append(f)
+
+    for f in audit_dossier_dual_iv(dossiers):
+        by_class[12].append(f)
 
     # split each gating-relevant class into NEW vs known-held for the summary
     def split(cls: int):
@@ -1112,6 +1133,7 @@ CLASS_NAMES = {
     9: "Verdict-token contradiction (report-only)",
     10: "Grade completeness (report-only)",
     11: "col-D verdict enum == dossier",
+    12: "Dossier dual legacy IV sets (report-only)",
 }
 
 
@@ -1856,6 +1878,26 @@ def _test() -> int:
                        resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
     check("(too_hard) TOO_HARD row on the board -> class-5 too_hard_on_board anomaly",
           any(f["kind"] == "too_hard_on_board" for f in rep_th["by_class"]["5"]))
+
+
+    # =====================================================================
+    # CLASS 12 (PW-38, REPORT-ONLY) — dossier carries two disagreeing IV field sets.
+    # =====================================================================
+    v12 = make_dossier("IVD12", verdict_v2="WATCH", status="owned", conviction=4, mos=22.8)
+    v12[1]["iv_low"] = "1500"
+    v12[1]["iv_base"] = "2000"
+    v12[1]["iv_high"] = "2600"
+    v12[1]["sell_target"] = "2600"
+    v12[1]["intrinsic_value_low"] = "2080"
+    v12[1]["intrinsic_value_high"] = "3040"
+    v12[1]["sell"] = "3040"
+    rep12 = run_audit(live_rows=[], dossiers={"IVD12": v12}, check_citations=False,
+                      resolver=None, board=NB, event_db=n_db, stale_days=14, today=today)
+    cls12 = rep12["by_class"]["12"]
+    check("(12) dual disagreeing IV sets -> class 12 dossier_dual_iv_field_sets",
+          any(f["kind"] == "dossier_dual_iv_field_sets" for f in cls12))
+    check("(12) class 12 does NOT gate even under --strict (report-only)",
+          12 not in _gating_classes_for(True))
 
     # =====================================================================
     # ALIAS JOIN: a live col-B alias resolves to the canonical dossier (write a dossier with

@@ -1458,9 +1458,11 @@ def _apply_iv_regrade(ticker: str, fm: dict, body: str, decision: dict, thesis: 
     re-grade actually moved (actor=loop-L2 — this IS the L2 re-grade machinery). The ledger
     write is best-effort: a failure is loud but never aborts the already-applied re-grade."""
     from apply_head_window_grade import apply_grade  # reuse; do not reinvent
+    cycle = date.today().isoformat()
     patch = dict(head_patch)
-    patch["graded"] = fm.get("graded") or date.today().isoformat()
-    patch["last_event_checked"] = date.today().isoformat()
+    # PW-38: L2 re-grade moves verdict/conviction/IV — bump graded to the cycle date.
+    patch["graded"] = cycle
+    patch["last_event_checked"] = cycle
     # strict_slugs=False: IV-event cites come from the live binding consult (80), not a grill.
     apply_grade(patch, dry_run=False, strict_slugs=False)
 
@@ -2291,6 +2293,18 @@ def test_mode() -> int:
     cond = dpath.read_bytes() == before_led
     print(f"[{'PASS' if cond else 'FAIL'}] (int) dossier {tk}.md byte-identical "
           f"(apply_grade stubbed; ledger test writes no real dossier)")
+    ok &= cond
+
+    # ---- (PW-38) L2 re-grade bumps graded to cycle date ----
+    _cycle_t = date.today().isoformat()
+    cond = (len(applied_patches) >= 1
+            and applied_patches[-1].get("graded") == _cycle_t)
+    print(f"[{'PASS' if cond else 'FAIL'}] (PW-38) IV re-grade apply patch graded={_cycle_t} "
+          f"(was {applied_patches[-1].get('graded') if applied_patches else '?'})")
+    ok &= cond
+    cond = all(k not in (applied_patches[-1] if applied_patches else {})
+               for k in ("intrinsic_value_low", "intrinsic_value_high", "sell"))
+    print(f"[{'PASS' if cond else 'FAIL'}] (PW-38) apply patch carries no legacy IV keys")
     ok &= cond
 
     # ---- (fail) a ledger-write FAILURE is loud but NEVER aborts the applied re-grade ----

@@ -139,6 +139,37 @@ def _extract_mos_from_body(body: str) -> float | None:
     return None
 
 
+LEGACY_IV_FM_KEYS = ("intrinsic_value_low", "intrinsic_value_high", "sell")
+V2_IV_FM_KEYS = ("iv_low", "iv_base", "iv_high", "sell_target")
+
+
+def has_complete_v2_iv_set(fm: dict[str, str]) -> bool:
+    return all(parse_float(fm.get(k)) for k in V2_IV_FM_KEYS)
+
+
+def has_legacy_iv_extras(fm: dict[str, str]) -> bool:
+    return any(str(fm.get(k, "")).strip() for k in LEGACY_IV_FM_KEYS)
+
+
+def _iv_int(fm: dict[str, str], key: str) -> int | None:
+    v = parse_float(fm.get(key))
+    return int(v) if v is not None else None
+
+
+def legacy_iv_disagrees_with_v2(fm: dict[str, str]) -> tuple[bool, list[str]]:
+    """True when both v2 and legacy IV keys are present and any pair disagrees."""
+    if not has_complete_v2_iv_set(fm) or not has_legacy_iv_extras(fm):
+        return False, []
+    reasons: list[str] = []
+    for v2k, legk in (("iv_low", "intrinsic_value_low"),
+                      ("iv_high", "intrinsic_value_high"),
+                      ("sell_target", "sell")):
+        leg, v2 = _iv_int(fm, legk), _iv_int(fm, v2k)
+        if leg is not None and v2 is not None and leg != v2:
+            reasons.append(f"{legk}={leg} vs {v2k}={v2}")
+    return bool(reasons), reasons
+
+
 def get_iv_triple(fm: dict[str, str], body: str = "") -> tuple[float, float, float]:
     base = parse_float(fm.get("iv_base") or fm.get("intrinsic_value_estimate"), 0) or 0
     low = parse_float(fm.get("iv_low") or fm.get("intrinsic_value_low"), 0) or 0
