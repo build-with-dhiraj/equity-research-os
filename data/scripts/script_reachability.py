@@ -32,6 +32,8 @@ PIN_LIVE = frozenset({
     "discover_candidates.py",
     "coln_board_align.py", "coln_director_panel.py", "coln_news_segment.py",
     "coln_verdict_word.py", "apply_head_window_grade.py",
+    "build_consolidation_publish.py", "build_companion_publish.py",
+    "build_consolidation_companion.py", "extract_dashboard_why.py",
 })
 
 STDLIB_AND_THIRD = frozenset({
@@ -90,6 +92,8 @@ def refs_in_py(path: Path) -> set[str]:
         if f:
             out.add(f)
     for m in re.finditer(r'data/scripts/([a-zA-Z0-9_./-]+\.py)', text):
+        out.add(Path(m.group(1)).name)
+    for m in re.finditer(r'SCRIPT_DIR\s*/\s*["\']([a-zA-Z0-9_./-]+\.py)["\']', text):
         out.add(Path(m.group(1)).name)
     return out
 
