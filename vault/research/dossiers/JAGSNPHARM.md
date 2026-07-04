@@ -37,6 +37,7 @@ kill_criteria:
   - "PAT continues to decline post-FY26 (-22% YoY already) without a clear category/optionality trigger — the 'modest growth' the writer flags turns into stagnation."
   - "Net cash gets deployed into off-moat M&A or empire-building rather than returned or reinvested at high incremental ROIC."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Jagsonpal Pharmaceuticals Ltd (JAGSNPHARM)

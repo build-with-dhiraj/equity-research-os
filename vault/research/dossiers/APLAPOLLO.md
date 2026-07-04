@@ -4,6 +4,7 @@ ticker: APLAPOLLO
 company: "APL Apollo Tubes Ltd"
 sector: "Structural steel tubes & hollow sections (steel converter / building material)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: graded
 filter_1_circle: pass
@@ -18,6 +19,7 @@ intrinsic_value_high: 2326.0
 current_price: 1842.0
 margin_of_safety_pct: -10.0
 created: 2026-06-16
+graded: 2026-06-16
 - "Loss of the low-cost-producer edge: "a competitor matches DFT (direct-forming) scale economics, or steel input access erodes the cost gap, turning the moat into pure commodity competition."
 - "Promoter (Sanjay Gupta family) capital-allocation drift: "empire-building acquisitions, related-party leakage, or pledge build-up against the currently clean balance sheet."
 kill_criteria:

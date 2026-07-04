@@ -20,6 +20,7 @@ required_mos_pct: 25
 buy_below: 704
 sell: "NLEM expansion to Augmentin or Trelegy; parent raises royalty rates materially; management integrity failure; FCF yield drops below 1.5%"
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[circle-of-competence]]"
@@ -50,6 +51,7 @@ kill_criteria:
   - "FCF yield at current price drops below 1.5% (roughly price >Rs 3,400) — at that level even a bull-case IV cannot justify the multiple."
   - "Parent GSK Plc initiates a full buyout below intrinsic value — minority shareholders receive a suboptimal exit forced by the parent's ownership control."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # GlaxoSmithKline Pharmaceuticals Limited (GLAXO)

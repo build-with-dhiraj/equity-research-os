@@ -20,6 +20,7 @@ required_mos_pct: 40
 buy_below: 622
 sell: 1398
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CAUTION
 cites_principles:
   - "[[stay-within-circle-of-competence]]"
@@ -49,6 +50,7 @@ kill_criteria:
   - "Large empire-building M&A (>$1bn deal at >5x revenue) that breaks the 85% FCF return discipline — management integrity signal reversal."
   - "EBIT margin falls below 17% and does not recover within 2 years — signals irreversible competitive commoditization."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Infosys Ltd (INFY)

@@ -4,6 +4,7 @@ ticker: VAIBHAVGBL
 company: "Vaibhav Global Ltd"
 sector: "Omni-channel direct retail — fashion jewellery, gemstones & lifestyle (TV home-shopping + digital)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 forensic_verdict: CLEAN
 status: reviewed
@@ -21,6 +22,7 @@ margin_of_safety_pct: 1.5
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-18
+graded: 2026-06-18
 - "EBITDA margin failing to expand toward 12%+ over 3 years: "the structural thesis rests on operating leverage from digital mix-shift and in-house manufacturing; flat-or-declining margin in a business with 8% revenue CAGR is not a compounder."
 - "Secular cord-cutting accelerating beyond the digital-sales offset: "if US/UK TV household reach declines materially and digital does not compensate, the distribution moat dissolves and unit economics collapse."
 kill_criteria:

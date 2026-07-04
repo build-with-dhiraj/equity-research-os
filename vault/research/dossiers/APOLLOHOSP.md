@@ -21,6 +21,7 @@ current_price: 8468.5
 margin_of_safety_pct: -64.9
 required_mos_pct: 40
 created: 2026-06-16
+graded: 2026-06-16
 beats_index_hurdle: false
 expected_irr_pct: 7.4
 kill_criteria:

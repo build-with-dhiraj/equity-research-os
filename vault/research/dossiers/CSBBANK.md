@@ -33,6 +33,7 @@ kill_criteria:
   - "Deposit franchise fails to mature — CASA / low-cost-funding ratio stagnates or deteriorates, confirming there is no durable funding moat and the bank is a perpetual price-taker on liabilities."
   - "Any governance / culture red flag in a leveraged, opaque balance sheet — the inversion failure mode ([[culture-controls-risk]], [[align-incentives-with-downside-risk]])."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # CSB Bank Limited (CSBBANK)

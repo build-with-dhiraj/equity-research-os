@@ -4,6 +4,7 @@ ticker: EMMBI
 company: "Emmbi Industries Ltd"
 sector: "HDPE / polymer flexible packaging — FIBC (bulk bags), woven sacks, water-conservation (ponds/tanks), drip irrigation, specialty packaging"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 status: candidate
 filter_1_circle: pass
@@ -19,6 +20,7 @@ buy_below: 47
 current_price: 87.0
 margin_of_safety_pct: -11.5
 created: 2026-06-16
+graded: 2026-06-16
 - "NSE 'under surveillance' flag escalates / promoter or related-party governance event in a nano-cap that the public investor cannot diligence (Sajal's own framing: "'screen WITHOUT meeting the promoter' — i.e. you are flying blind on management)."
 beats_index: false
 data_quality: GOOD

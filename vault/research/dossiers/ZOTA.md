@@ -15,6 +15,7 @@ intrinsic_value_estimate: 504
 current_price: 1220.4
 margin_of_safety_pct: -142.1
 verdict: AVOID
+verdict_v2: AVOID
 cites_principles:
   - "[[seek-enduring-moats]]"
   - "[[prioritize-quality-and-moats]]"
@@ -36,6 +37,7 @@ kill_criteria:
   - "Stop pretending there is a moat: 'cheaper generic retail' has no pricing power and competes with 1mg, Apollo/MedPlus/Netmeds, PM-JanAushadhi — replicable, thin-margin, capital-hungry."
   - "Capital-allocation red flag: roll-out funded by a Rs 350 Cr QIP dilution + rights issues rather than internal owner-earnings; equity jumped Rs 224 Cr -> Rs 693 Cr in one year mostly from raised cash, not retained profit."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Zota Health Care Ltd (ZOTA)

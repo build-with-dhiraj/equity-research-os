@@ -33,6 +33,7 @@ kill_criteria:
   - "PAT keeps falling while revenue rises — confirms negative operating leverage / margin compression with no path to scale economics."
   - "Equity base jumping 415→599 cr in FY26 against a ~358 cr market cap signals dilution funding the burn — owner value transferred away from existing holders."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Shivalik Rasayan Ltd (SHIVALIK)

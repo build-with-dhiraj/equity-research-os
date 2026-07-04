@@ -4,6 +4,7 @@ ticker: HDFCBANK
 company: "HDFC Bank Ltd"
 sector: "Private sector banking (retail, corporate, mortgage, MSME)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 2
 forensic_verdict: CAUTION
 status: watch
@@ -20,6 +21,7 @@ current_price: 787
 margin_of_safety_pct: -3.3
 required_mos_pct: 40
 created: 2026-06-18
+graded: 2026-06-18
 intrinsic_value_base: 762
 sell: 1074
 kill_criteria:

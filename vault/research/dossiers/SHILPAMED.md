@@ -39,6 +39,7 @@ kill_criteria:
   - "Recombinant albumin slips a THIRD time (already slipped Q4 FY26 → H1 FY27) — the biggest blue-sky asset becomes a perpetual 'next year' story and the optionality is worthless."
   - "Margin ceiling proves lower than the 31-33% the CFO would only guide to (he declined the 35% number) — operating leverage from here is thinner than the bull model assumes."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # Shilpa Medicare Ltd (SHILPAMED)

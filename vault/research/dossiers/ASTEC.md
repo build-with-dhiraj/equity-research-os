@@ -46,6 +46,7 @@ kill_criteria:
   - "China AI-price dumping / global active-ingredient deflation becomes structural rather than cyclical — permanent margin compression in triazole AIs removes any path to a sensible-price entry."
   - "Promoter (Godrej Agrovet) dilutes minority holders to fund the balance sheet (rights/preferential issue at depressed prices) instead of supporting on arm's-length terms."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Astec LifeSciences Ltd (ASTEC)

@@ -40,6 +40,7 @@ kill_criteria:
   - "Already triggered — there is nothing to kill. The buy thesis was never established: thesis is 100% qualitative talent-narrative with the author's own 'NOT for buy/sell' disclaimer, the body is AI-generated, and the P&L shows ~Rs 0.2cr PAT on Rs 269cr revenue at 113x earnings / 289x book / 12.6x sales."
   - "WATCH re-entry would require: (1) net margin demonstrably crossing ~8% for 2+ consecutive years (real profit, not the FY24 one-off), (2) FCF turning sustainably positive, and (3) price below ~Rs 290 to give a margin of safety on even an optimistic IV. None are remotely close."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # TechNVision Ventures Ltd (TECHNVI / BSE 501421)

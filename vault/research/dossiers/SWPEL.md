@@ -48,6 +48,7 @@ kill_criteria:
   - "Negative FCF persists: capex keeps outrunning operating cash (FCF was negative 3 of last 4 years), so reported PAT never converts to owner-earnings and growth is permanently financed by capital rather than self-funded."
   - "Commodity / exploration-budget down-cycle hits when leverage (D/E 0.39) and idle-rig fixed costs (depreciation, maintenance, manpower) are high — exploration spend is 'among the first to be cut' (writer's words)."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # South West Pinnacle Exploration Ltd (SWPEL)

@@ -20,6 +20,7 @@ required_mos_pct: 40.0
 buy_below: 276.0
 sell: "ROCE falls below 15% for two consecutive years; or Campa achieves >25% national market share in PepsiCo territory categories; or PepsiCo restructures/terminates the EBA"
 verdict: WATCH
+verdict_v2: WATCH
 forensic_verdict: CLEAN
 cites_principles:
   - "[[seek-moats-and-owner-minded-management]]"
@@ -39,6 +40,7 @@ kill_criteria:
   - "EBITDA margins compress below 20% on a trailing-4-quarter basis — Campa/price-war damage is structural, not cyclical."
   - "VBL makes a large (>$300m) acquisition with unclear return profile — destroys capital in a low-ROIC period already."
 created: 2026-06-18
+graded: 2026-06-18
 ---
 
 # Varun Beverages Ltd (VBL)

@@ -37,6 +37,7 @@ kill_criteria:
   - "Governance failure: student lending business re-enters with mis-selling (BYJU's playbook replay)."
   - "Revenue growth decelerates below ~25% for two consecutive years with no improvement in owner-level profitability."
 created: 2026-06-12
+graded: 2026-06-12
 ---
 
 # PhysicsWallah Ltd (PW)

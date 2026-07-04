@@ -29,6 +29,7 @@ kill_criteria:
   - "New promoter group (Dr. Hari Babu / Viyash) deploys the merged-entity balance sheet into empire-building M&A or related-party transactions rather than return-on-capital discipline — the Carlyle exit removes the prior governance anchor."
   - "Reversion to the historical loss-making pattern (FY23 -1,212 cr, FY24 -359 cr): one bad regulatory/FX/pricing year in EU/Asia veterinary or API and the 2-year positive-PAT streak breaks."
 created: 2026-06-13
+graded: 2026-06-13
 ---
 
 # SeQuent Scientific Ltd → Viyash Scientific Ltd (SEQUENT / VIYA / BSE 512529)

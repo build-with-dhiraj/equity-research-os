@@ -46,6 +46,7 @@ kill_criteria:
   - "The forward-P/E recovery story (13.8x) fails to materialise: if PAT does not durably re-rate back above the FY23 Rs 84.5cr peak, the 47x trailing multiple is unsupported and the equity is a value trap."
   - "ROCE stays in the low-teens (FY26 13.2%, down from FY23 21.7%) rather than recovering — confirming the business never re-clears the ~15% quality bar and earns below a fair cost of capital through the cycle."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Landmark Cars Ltd (LANDMARK)

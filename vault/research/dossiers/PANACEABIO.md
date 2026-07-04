@@ -40,6 +40,7 @@ kill_criteria:
   - "Re-entry would require: (a) 2-3 consecutive years of positive net income AND positive free cash flow, proving the vaccine platform earns real owner-earnings, not just revenue; AND (b) a price that offers a margin of safety to a conservative sales/earnings-based IV — i.e. well below ~Rs 280, not Rs 540."
   - "Disconfirming-evidence trip: if the paywalled antifragilethinking thesis (uncaptured) contains a contracted, named, multi-year revenue catalyst (e.g. a signed multi-year WHO/UNICEF supply contract at disclosed economics) that the public numbers don't yet reflect, the optionality case strengthens — but the IRR/MoS gate still binds at this price."
 created: 2026-06-16
+graded: 2026-06-16
 ---
 
 # Panacea Biotec Ltd (PANACEABIO)

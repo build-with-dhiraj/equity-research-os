@@ -4,6 +4,7 @@ ticker: SUNDRMFAST
 company: "Sundram Fasteners Ltd"
 sector: "Auto components — precision fasteners, forgings, powder-metal & assemblies (TVS group)"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 3
 status: study
 filter_1_circle: pass

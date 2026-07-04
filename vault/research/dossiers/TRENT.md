@@ -4,6 +4,7 @@ ticker: TRENT
 company: "Trent Ltd"
 sector: "Value & fast-fashion retail (Westside / Zudio / Star) — Tata Group"
 verdict: WATCH
+verdict_v2: WATCH
 conviction_level: 4
 status: researched
 filter_1_circle: pass
@@ -18,6 +19,7 @@ intrinsic_value_high: 2214
 current_price: 2904.0
 margin_of_safety_pct: -152.6
 created: 2026-06-16
+graded: 2026-06-16
 - "Fast-fashion fashion-risk: "a sustained collection-miss / inventory-write-down cycle (the structural fragility of apparel vs a Coca-Cola-style 'inevitable' product the vault explicitly warns about)."
 - "Multiple de-rating: "the thesis is ~90x earnings; even flawless execution can lose money if the P/E normalizes. The valuation IS the dominant risk, not the business."
 kill_criteria:
