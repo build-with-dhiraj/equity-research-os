@@ -1,0 +1,17 @@
+---
+description: Paise se Paisa investing OS — shared landmines for Claude + Cursor
+alwaysApply: true
+---
+
+Read `CLAUDE.md` at repo root and `.kernel/KERNEL.md` before substantive edits.
+
+**Landmines (never violate):**
+- Action Dashboard layout is **LOCKED** — live sheet wins; never restyle/restructure.
+- Stock grades live in `vault/research/dossiers/<TICKER>.md` only — not `_archive/positions/`.
+- Dossier head (~4k chars + frontmatter) = refresh-editable; body below = frozen.
+- v2 machinery (`stock-onboarding-pipeline`); v1 `stock-pick-ranker` is dead.
+- Never fabricate financials. De-dup before onboarding. Commit real work; never commit secrets.
+
+**Build discipline:** Ponytail (full) is the default for CODE work (`data/scripts/`, `tools/`, `scripts/`) — YAGNI, reuse, stdlib, shortest working diff, one runnable check. NEVER on vault prose, frozen dossier bodies, recorded financials, or the LOCKED sheet. Complexity backlog: `BACKLOG.md` §P.
+
+**Session:** Start from KERNEL hand-offs + `BACKLOG.md`. End with *Continue from hand-off, or pivot?*
