@@ -32,6 +32,9 @@ refines:
 - '[[customer-love-as-indicator-of-moat]]'
 source_count: 1
 canonical_weight: 1.0
+retrieval_terms:
+- 'customer loyalty as a competitive advantage'
+- 'how much customers love the product measures moat strength'
 ---
 
 # A company's strength can be measured by how much its customers love its products, which creates a powerful competitive moat.

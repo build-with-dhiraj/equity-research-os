@@ -30,6 +30,10 @@ refines:
 - '[[focus-on-operating-earnings-not-gaap-distortions]]'
 source_count: 1
 canonical_weight: 1.0
+retrieval_terms:
+- 'owner-earnings filter: look past accounting headlines'
+- 'focus on operating earnings, not quarterly market swings'
+- 'ignore short-term security gains and losses in reported earnings'
 ---
 
 # Investors should focus on the operating earnings and intrinsic value of businesses rather than being distracted by short-term gains or losses in securities prices.

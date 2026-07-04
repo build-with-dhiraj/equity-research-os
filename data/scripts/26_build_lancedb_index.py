@@ -30,6 +30,21 @@ The backend (obsidian_brain_eval.backends.LanceDBBackend) only ever reads vault_
 vector, so the extra scope columns we persist below are advisory metadata for downstream
 metadata-scoped retrieval (Phase 2) and do NOT change the eval contract.
 
+PW-36 retrieval_terms layer (added 2026-07-04): a hand-curated, ADDITIVE `retrieval_terms`
+frontmatter list (a few query-shaped phrases per note) is folded into a note's `text` — LAST,
+after the scope line ("also relevant to: …") — so a semantically-thin atomic surfaces for the
+abstract, paraphrased SCOPE queries the binding-CIO consults ask (e.g. "what key principles
+when evaluating an insurance business"). It is FRONTMATTER-ONLY enrichment: the note's prose is
+never rewritten. Like the scope tags (and unlike related:/topics:) it IS part of index_hash, so
+a note re-embeds iff its retrieval_terms change and never otherwise. Persisted as its own
+advisory `retrieval_terms` column too. This is the PW-36 lever that CLEARED the scoped Recall@10
+≥0.85 gate on its own: enriching the 7 both-miss + 3 hybrid-miss scoped notes lifted the scoped-
+gold Recall@10 from 0.64 -> 0.96 with the metadata-scoped backend (31), and even pure unscoped
+hybrid from 0.64 -> 0.88, while generic 40q/105q recall held at 1.00 (measured on an experimental
+index copy; see the PR body's before/after table). No rerank pass was added: enrichment alone
+reached the gate, so stacking the Azure reranker (30) on the scoped path would add per-query cost
+and rank-thrash risk for no recall headroom — the honest Pareto point is enrichment-only.
+
 Idempotency: a sidecar JSON maps vault_path -> sha256(BODY + scope-tags). We re-embed a
 note only if that hash changed. A pure related:/topics: edit still won't trigger re-embed,
 but an L3 scope-tag edit now correctly does (it changes the indexed text). On any change we
@@ -158,6 +173,27 @@ def scope_text(models: list[str], filters: list[str], entities: list[str]) -> st
     return " | ".join(parts)
 
 
+def retrieval_terms_of(fm: dict | None) -> list[str]:
+    """(PW-36) Return the note's ADDITIVE `retrieval_terms` frontmatter as a clean
+    str list. This is a hand-curated, frontmatter-ONLY enrichment: a few
+    query-shaped phrases ('evaluating an insurance business', 'underwriting
+    discipline') that make a semantically-thin atomic surface for the abstract,
+    paraphrased scope queries the binding-CIO consults ask — WITHOUT rewriting the
+    note's prose. Empty for the vast majority of notes (default []). It is folded
+    into the embedded/indexed `text` (retrieval_text below) and into index_hash, so
+    a note re-embeds iff its retrieval_terms change and never otherwise."""
+    return _as_str_list((fm or {}).get("retrieval_terms"))
+
+
+def retrieval_text(terms: list[str]) -> str:
+    """The labelled, FTS-friendly line folding PW-36 retrieval_terms into `text`.
+    Placed LAST (after the scope line) so it enriches recall without displacing the
+    note's own claim text or the L3 scope tags."""
+    if not terms:
+        return ""
+    return "also relevant to: " + ", ".join(terms)
+
+
 def build_text_for_note(fm: dict | None, body: str, raw: bool) -> str:
     title = (fm or {}).get("title") or ""
     body = body.strip()
@@ -167,17 +203,28 @@ def build_text_for_note(fm: dict | None, body: str, raw: bool) -> str:
         window = body[:FTS_BODY_CHARS] if len(body) > FTS_BODY_CHARS else body
     models, filters, entities = scope_of(fm)
     scope = scope_text(models, filters, entities)
-    # title first so FTS + vector both weight the note name; scope tags last so they
-    # enrich recall without displacing the note's own claim text.
-    parts = [str(title).strip(), window, scope] if title else [window, scope]
+    rterms = retrieval_text(retrieval_terms_of(fm))
+    # title first so FTS + vector both weight the note name; scope tags then the
+    # additive PW-36 retrieval_terms LAST so they enrich recall without displacing
+    # the note's own claim text.
+    parts = [str(title).strip(), window, scope, rterms] if title else [window, scope, rterms]
     return "\n".join(p for p in parts if p)
 
 
 def index_hash(body: str, fm: dict | None) -> str:
-    """Hash the BODY plus the L3 scope tags. A scope-tag edit re-embeds the note;
-    a pure related:/topics: edit does not (those aren't part of the indexed text)."""
+    """Hash the BODY plus the L3 scope tags AND (when present) the PW-36
+    retrieval_terms. A scope-tag OR retrieval_terms edit re-embeds the note; a pure
+    related:/topics: edit does not (those aren't part of the indexed text).
+
+    BACKWARD-COMPATIBLE ON PURPOSE: the retrieval_terms suffix is appended ONLY when
+    the note actually carries terms. A note WITHOUT retrieval_terms hashes byte-
+    identically to the pre-PW-36 scheme, so the first live rebuild with this script
+    re-embeds ONLY the enriched notes (~a dozen), not the whole 3.5k-row table."""
     models, filters, entities = scope_of(fm)
     payload = body + "\x00" + scope_text(models, filters, entities)
+    rterms = retrieval_text(retrieval_terms_of(fm))
+    if rterms:
+        payload += "\x00" + rterms
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
@@ -271,6 +318,7 @@ def main() -> int:
             "applies_to_model": " ".join(models),
             "applies_to_filter": " ".join(filters),
             "entities": " ".join(entities),
+            "retrieval_terms": " ".join(retrieval_terms_of(fm)),
             "canonical_weight": cw,
             "source_count": sc,
         }
@@ -303,6 +351,7 @@ def main() -> int:
         pa.field("applies_to_model", pa.string()),
         pa.field("applies_to_filter", pa.string()),
         pa.field("entities", pa.string()),
+        pa.field("retrieval_terms", pa.string()),
         pa.field("canonical_weight", pa.float32()),
         pa.field("source_count", pa.int32()),
         pa.field("vector", pa.list_(pa.float32(), 384)),

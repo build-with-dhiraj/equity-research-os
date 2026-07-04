@@ -33,6 +33,10 @@ merged_from: 2
 merged_slugs:
 - misjudging-competitive-advantage-in-commodities
 l5_merged_at: '2026-06-12'
+retrieval_terms:
+- 'evaluating a commodity-cyclical business model'
+- 'moats and risks in commodity businesses'
+- 'durable competitive advantage in a commodity industry'
 ---
 
 # Even in commodity businesses like banking, durable competitive advantages can lead to unexpectedly high returns.

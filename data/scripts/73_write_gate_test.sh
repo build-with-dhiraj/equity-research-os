@@ -233,6 +233,59 @@ ROLLUP_FIRST_STATUS=$(grep -n 'set_status "stale-input"' "${CYCLE}" | head -1 | 
 chk "$([ -n "${AUDIT_LINE}" ] && [ -n "${ROLLUP_FIRST_STATUS}" ] && [ "$(sed -n "${AUDIT_LINE},$((ROLLUP_FIRST_STATUS-1))p" "${CYCLE}" | grep -c 'set_status')" -eq 0 ] && echo 1 || echo 0)" \
     "stage 6d region (81 audit -> rollup) contains NO set_status — 81 never flips last_status"
 
+# ---- (7) PW-7: stage-3b canary — alarm-band classification, backup→revert byte-identity, and
+#          the static invariants (backup BEFORE rebuild, revert on hard-fail, marker + heartbeat probe).
+say "------------------------------------------------------------------"
+say " PW-7: stage 3b canary — alarm band + backup/revert (byte-identical)"
+say "------------------------------------------------------------------"
+
+# band(): the EXACT recall->band classifier 73 stage 3b uses, over injectable recall values.
+band() {
+  "${PY}" -c "
+r='$1'
+try: v=float(r)
+except Exception: print('revert'); raise SystemExit
+print('healthy' if v>=0.95 else 'withhold' if v>=0.93 else 'warn' if v>=0.90 else 'revert')"
+}
+chk "$([ "$(band 0.98)" = "healthy" ] && echo 1 || echo 0)"  "recall 0.98 -> healthy (publish proceeds)"
+chk "$([ "$(band 0.94)" = "withhold" ] && echo 1 || echo 0)" "recall 0.94 -> withhold (below publish floor, no revert)"
+chk "$([ "$(band 0.95)" = "healthy" ] && echo 1 || echo 0)"  "recall 0.95 -> healthy (floor is inclusive)"
+chk "$([ "$(band 0.92)" = "warn" ] && echo 1 || echo 0)"     "recall 0.92 -> warn (marker, NO revert)"
+chk "$([ "$(band 0.90)" = "warn" ] && echo 1 || echo 0)"     "recall 0.90 -> warn (hard-fail floor is inclusive)"
+chk "$([ "$(band 0.89)" = "revert" ] && echo 1 || echo 0)"   "recall 0.89 -> revert (hard-fail, restore last-good)"
+chk "$([ "$(band ERR)" = "revert" ] && echo 1 || echo 0)"    "recall ERR (unreadable) -> revert (fail-closed)"
+
+# backup -> revert restores a BYTE-IDENTICAL index. Build a fake index dir, hash it, back it up
+# (cp -R), CORRUPT the live copy (simulate a bad rebuild), then restore (rm -rf + mv) and re-hash.
+IDXDIR="${TMP}/idx"; SNAP="${TMP}/idx.snapshot"
+mkdir -p "${IDXDIR}/items.lance"
+printf 'row-a\nrow-b\nrow-c\n' > "${IDXDIR}/items.lance/data.bin"
+printf '{"hashes":1}' > "${IDXDIR}/.content_hashes.json"
+dirhash() { find "$1" -type f -exec shasum {} \; 2>/dev/null | sed "s#$1##" | sort | shasum | cut -d' ' -f1; }
+H_BEFORE="$(dirhash "${IDXDIR}")"
+cp -R "${IDXDIR}" "${SNAP}"                                   # backup BEFORE rebuild
+printf 'CORRUPTED-BAD-REBUILD\n' > "${IDXDIR}/items.lance/data.bin"  # bad rebuild mutates the live dir
+H_CORRUPT="$(dirhash "${IDXDIR}")"
+chk "$([ "${H_BEFORE}" != "${H_CORRUPT}" ] && echo 1 || echo 0)" "corrupt rebuild changes the index hash (sanity)"
+rm -rf "${IDXDIR}" && mv "${SNAP}" "${IDXDIR}"                # revert (the exact 73 hard-fail branch)
+H_AFTER="$(dirhash "${IDXDIR}")"
+chk "$([ "${H_BEFORE}" = "${H_AFTER}" ] && echo 1 || echo 0)" "revert restores BYTE-IDENTICAL index (hash before == after)"
+chk "$([ ! -e "${SNAP}" ] && echo 1 || echo 0)" "revert consumes the snapshot (mv, not cp — no leftover)"
+
+# STATIC: stage 3b backs up BEFORE the 26 rebuild.
+BACKUP_LINE=$(grep -n 'cp -R "\${LANCEDB}" "\${BACKUP}"' "${CYCLE}" | head -1 | cut -d: -f1)
+# Match the INVOCATION line (prefixed by the venv python), not the NOTE comment that names the script.
+REBUILD_LINE=$(grep -n '"\${PY}" "\${SCRIPTS}/26_build_lancedb_index.py"' "${CYCLE}" | head -1 | cut -d: -f1)
+chk "$([ -n "${BACKUP_LINE}" ] && [ -n "${REBUILD_LINE}" ] && [ "${BACKUP_LINE}" -lt "${REBUILD_LINE}" ] && echo 1 || echo 0)" \
+    "stage 3b backs up the index (line ${BACKUP_LINE}) BEFORE the 26 rebuild (line ${REBUILD_LINE})"
+# STATIC: the hard-fail branch restores via mv and writes the brain-reverted marker.
+chk "$(grep -q 'mv "\${BACKUP}" "\${LANCEDB}"' "${CYCLE}" && echo 1 || echo 0)" \
+    "stage 3b hard-fail branch restores the backup (mv snapshot -> live)"
+chk "$(grep -q 'BRAIN_REVERTED_MARKER' "${CYCLE}" && echo 1 || echo 0)" \
+    "stage 3b writes the BRAIN_REVERTED_MARKER (heartbeat probe-g input)"
+chk "$(grep -q 'rm -f "\${BRAIN_REVERTED_MARKER}"' "${CYCLE}" && echo 1 || echo 0)" \
+    "73 clears the brain-reverted marker at cycle start (a past revert never wedges the probe)"
+
 say "=================================================================="
 if [ "${FAIL}" -eq 0 ]; then
   say "ALL TESTS PASSED (${PASS} assertions)"

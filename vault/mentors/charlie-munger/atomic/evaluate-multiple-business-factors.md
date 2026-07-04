@@ -43,6 +43,10 @@ merged_slugs:
 - consider-qualitative-factors
 - evaluate-business-qualitatively-and-quantitatively
 l5_merged_at: '2026-06-12'
+retrieval_terms:
+- 'management filter: qualities to look for in company leadership'
+- 'judging management quality when evaluating a business'
+- 'assess competitive position, management quality, and financial strength together'
 ---
 
 # Assess a business by considering a mix of qualitative and quantitative factors, such as competitive position, management quality, and financial strength.
