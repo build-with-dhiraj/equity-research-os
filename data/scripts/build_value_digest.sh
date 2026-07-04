@@ -7,6 +7,8 @@
 #     84_fetch_fundamentals_timeseries.py   (multi-period vitals + erosion_flag)
 #  -> 85_compute_dislocation.py             (join price+grade+vitals+events -> signals)
 #  -> 87_build_digest.py                    (inverted-loudness DIGEST.md + ledger)
+#  -> send_digest_email.mjs                 (PW-11: BEST-EFFORT email of DIGEST.md, only if
+#                                            DIGEST_EMAIL=1; never fails the build)
 #
 # This is the manual / on-demand mirror of the NEW stage 6c that 73_refresh_cycle.sh
 # runs on the scheduled loop. It exists so the user can refresh DIGEST.md any time with
@@ -38,6 +40,8 @@
 #   2  87 could not build at all (no signals state; run 85 first)
 #   (84/85 non-zero exits are logged but do NOT by themselves fail this runner — the digest
 #    is rebuilt from the last good state; the pipeline degrades loudly, never silently.)
+#   (The PW-11 email stage is BEST-EFFORT: DIGEST_EMAIL=1 gates it, default OFF; a scope-missing or
+#    send failure is logged but NEVER changes this runner's exit code — the digest file always lands.)
 # =============================================================================
 set -uo pipefail   # NOT -e: we want every stage to run and be logged, then key on 87.
 
@@ -46,6 +50,12 @@ PY="${REPO_ROOT}/.venv/bin/python"
 SCRIPTS="${REPO_ROOT}/data/scripts"
 STATE_DIR="${REPO_ROOT}/data/state"
 LOG="${STATE_DIR}/value_digest.cron.log"
+DIGEST_MD="${REPO_ROOT}/DIGEST.md"
+# Node for the best-effort email sender. Resolve robustly (LaunchAgents have a bare PATH):
+# env NODE_BIN wins; else the common Homebrew path; else whatever `command -v node` finds.
+NODE_BIN="${NODE_BIN:-/opt/homebrew/bin/node}"
+if [ ! -x "${NODE_BIN}" ]; then NODE_BIN="$(command -v node 2>/dev/null || echo node)"; fi
+EMAIL_SENDER="${REPO_ROOT}/tools/sheets-bridge/send_digest_email.mjs"
 
 mkdir -p "${STATE_DIR}"
 
@@ -104,5 +114,32 @@ fi
 DIGEST=$?
 log "[stage 3] 87 build-digest exit=${DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals-state)"
 
+# ---------------------------------------------------------------------------
+# (4) EMAIL DELIVERY (PW-11) — BEST-EFFORT, behind env DIGEST_EMAIL=1 (default OFF in code).
+#     The value-digest's delivery surface (founder decision) is a plain-text email of DIGEST.md to
+#     dhiraj.defi@gmail.com. This runs ONLY when DIGEST_EMAIL=1 (the founder/EM flips it in the
+#     LaunchAgent plist AFTER running the one-time Gmail consent: `cd tools/sheets-bridge && node
+#     auth.js`). Email is BEST-EFFORT: a scope-missing (exit 3) or send failure (exit 4) is LOGGED
+#     but NEVER changes the runner's exit code — the DIGEST.md file has already landed. The digest
+#     stays READ-ONLY / ZERO-consult; this only DELIVERS it.
+#     Only attempt a send if 87 actually produced/updated a digest (exit 0 or 1 = written+flagged).
+# ---------------------------------------------------------------------------
+if [ "${DIGEST_EMAIL:-0}" = "1" ]; then
+  if [ "${DIGEST}" -le 1 ] && [ -s "${DIGEST_MD}" ]; then
+    "${NODE_BIN}" "${EMAIL_SENDER}" "${DIGEST_MD}" >> "${LOG}" 2>&1
+    MAIL=$?
+    case "${MAIL}" in
+      0) log "[stage 4] email sent to dhiraj.defi@gmail.com (DIGEST_EMAIL=1)" ;;
+      3) log "[stage 4] email SKIPPED — GMAIL SCOPE MISSING. Run: cd tools/sheets-bridge && node auth.js (best-effort; digest still written)" ;;
+      *) log "[stage 4] email FAILED exit=${MAIL} (best-effort; digest still written — see log)" ;;
+    esac
+  else
+    log "[stage 4] email skipped — no fresh digest to send (87 exit=${DIGEST} / DIGEST.md empty)"
+  fi
+else
+  log "[stage 4] email OFF (set DIGEST_EMAIL=1 in the plist to deliver; requires one-time Gmail consent)"
+fi
+
 log "[done] value-digest rebuilt (84=${FETCH} 85=${DISLOC} 87=${DIGEST}); DIGEST.md at ${REPO_ROOT}/DIGEST.md"
+# The runner's exit code stays keyed on 87 ONLY (email is best-effort and never fails the build).
 exit "${DIGEST}"

@@ -7,7 +7,14 @@ import { spawn } from "node:child_process";
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const OAUTH_PATH = process.env.GDRIVE_OAUTH_PATH || path.join(ROOT, "gcp-oauth.keys.json");
 const CREDENTIALS_PATH = process.env.GDRIVE_CREDENTIALS_PATH || path.join(ROOT, "credentials.json");
-const SCOPES = ["https://www.googleapis.com/auth/drive", "https://www.googleapis.com/auth/spreadsheets"];
+// gmail.send is added (PW-11) so the NEXT consent run mints a token that can send the daily Value
+// Digest email (send_digest_email.mjs). Existing Drive+Sheets writers are unaffected. Re-running
+// `node auth.js` re-consents ALL scopes and rewrites credentials.json with the superset token.
+const SCOPES = [
+  "https://www.googleapis.com/auth/drive",
+  "https://www.googleapis.com/auth/spreadsheets",
+  "https://www.googleapis.com/auth/gmail.send",
+];
 const REDIRECT_URI = "http://localhost:3000/oauth2callback";
 
 async function readOAuthClient() {

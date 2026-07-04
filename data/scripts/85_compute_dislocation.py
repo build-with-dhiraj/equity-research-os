@@ -123,6 +123,7 @@ TIMESERIES_FILE = STATE_DIR / "fundamentals_timeseries.json"
 AT_GRADE_FILE = STATE_DIR / "fundamentals_at_grade.json"
 EVENT_DB = STATE_DIR / "event_index.sqlite"
 TAXONOMY_FILE = CONFIG_DIR / "event_taxonomy.json"
+TRANCHE_SIZING_FILE = CONFIG_DIR / "tranche_sizing.json"
 OUT = STATE_DIR / "dislocation_signals.json"
 PENDING_DIR = STATE_DIR / "pending_reviews"
 
@@ -143,6 +144,19 @@ TRAP_LEV_ABS_JUMP = 0.5        # Total Debt/Equity up > 0.5x (absolute) since gr
 TRAP_LEV_REL_JUMP = 0.50       # ...OR a >50% relative jump in D/E (guards low-base names)
 
 VALID_VERDICTS = frozenset({"FOREVER", "COMPOUND", "WATCH", "AVOID", "TOO_HARD"})
+
+# --- TRANCHE SIZE (PW-11) — the conviction-scaled rupee CEILING for the digest's ACT_NOW line ---
+# The live LOCKED dashboard has NO 'Max size' column (deleted 2026-06-17; letter M is now 'Conv'),
+# so there is no per-name rupee value to carry. Instead we DERIVE a ceiling from the ONLY documented
+# source of truth for max-size — the conviction-scaled % caps in the `portfolio-sizing` skill —
+# applied to a founder-tunable deployable-capital base. Both live in data/config/tranche_sizing.json
+# so they tune in ONE place; the literals below are the documented fallback if that file is absent.
+# This is a CEILING (informational), never a buy order, never a dashboard write. See the config
+# file's _README and the PW-11 PR for the full reconciliation rationale.
+DEFAULT_DEPLOYABLE_CAPITAL_INR = 2_450_000   # ~₹24.5L book/net-worth base (memory: income-and-situation)
+DEFAULT_CONVICTION_MAX_SIZE_PCT = {1: 3, 2: 6, 3: 12, 4: 20, 5: 25}  # mirrors portfolio-sizing caps
+TRANCHE_SIZING_LABEL_FALLBACK = ("conviction-scaled ceiling (portfolio-sizing skill) × deployable "
+                                 "base — NOT a sheet col")
 
 
 # --------------------------------------------------------------------------- small helpers
@@ -208,6 +222,50 @@ def _de_ratio(vitals_record: dict | None):
     if e0 <= 0:
         return None
     return d0 / e0
+
+
+# --------------------------------------------------------------------------- tranche size (pure)
+def compute_max_size(conviction, sizing_cfg: dict | None = None) -> dict:
+    """PURE. Derive the conviction-scaled rupee tranche CEILING for one name (PW-11).
+
+    Returns a self-describing block:
+        {"pct": <int|None>,          # the conviction cap as % of the deployable base
+         "rupee": <int|None>,        # pct/100 × deployable_capital_inr, rounded to whole ₹
+         "capital_base_inr": <int>,  # the base the % was applied to (echoed for transparency)
+         "conviction": <int|None>,   # the conviction the cap was keyed on
+         "label": <str>,             # provenance ("...NOT a sheet col")
+         "basis": "conviction-cap"}  # always this — never a live col-M sheet value
+
+    `sizing_cfg` is the parsed tranche_sizing.json (or None → documented literals). A conviction
+    outside 1-5 (or non-int) yields pct=None/rupee=None (no fabricated size). This is a CEILING an
+    ACT_NOW position may grow to, NOT a buy order; it never sets verdict/conviction/rank/IV and is
+    never written to the LOCKED dashboard."""
+    cfg = sizing_cfg or {}
+    base = cfg.get("deployable_capital_inr")
+    try:
+        base = int(base)
+    except (TypeError, ValueError):
+        base = DEFAULT_DEPLOYABLE_CAPITAL_INR
+    # cap table: JSON keys arrive as strings; normalise to an int→int map, fall back to the literal.
+    raw_caps = cfg.get("conviction_max_size_pct") or {}
+    caps: dict[int, float] = {}
+    for k, v in raw_caps.items():
+        try:
+            caps[int(k)] = float(v)
+        except (TypeError, ValueError):
+            continue
+    if not caps:
+        caps = {int(k): float(v) for k, v in DEFAULT_CONVICTION_MAX_SIZE_PCT.items()}
+    label = cfg.get("label") or TRANCHE_SIZING_LABEL_FALLBACK
+
+    pct = None
+    if isinstance(conviction, int) and conviction in caps:
+        pct = caps[conviction]
+    rupee = int(round(base * (pct / 100.0))) if pct is not None else None
+    return {"pct": (int(pct) if pct is not None and float(pct).is_integer() else pct),
+            "rupee": rupee, "capital_base_inr": base,
+            "conviction": conviction if isinstance(conviction, int) else None,
+            "label": label, "basis": "conviction-cap"}
 
 
 # --------------------------------------------------------------------------- value-trap core
@@ -399,12 +457,15 @@ def classify_signal(
     taxonomy: dict | None,
     today: date,
     price_source: str = "unknown",
+    sizing_cfg: dict | None = None,
 ) -> dict:
     """THE PURE CORE. Classify ONE ticker into a signal record. No I/O, no network, no pandas.
 
     `grade` is a plain dict with: verdict, conviction, iv_base, buy_below, margin_of_safety_pct,
     graded, filter_4_management, filter_5_margin_of_safety. `ts_vitals` is 84's per-ticker record
     (or None). `at_grade` is the at-grade snapshot (or None). `events` is a list of event dicts.
+    `sizing_cfg` is the parsed tranche_sizing.json (or None → documented literals) used to derive
+    the conviction-scaled max-size CEILING (PW-11).
 
     Returns the signal record dict (see module docstring / OUT schema). NEVER mutates its inputs
     and NEVER returns a grade change — an erosion crack yields a human_review PROPOSAL object.
@@ -449,6 +510,11 @@ def classify_signal(
         "margin_of_safety_pct": _round(mos, 1),
         "graded": graded,
         "grade_age_days": grade_age,
+        # PW-11: conviction-scaled rupee CEILING (informational; NOT a live col-M sheet value).
+        "max_size": compute_max_size(conviction, sizing_cfg),
+        # PW-11: top-level mirror of value_trap.baseline_ref so the digest can annotate lines whose
+        # delta rests on a backfill baseline (209/242) vs a true at-grade freeze. Filled below.
+        "baseline_ref": None,
         "value_trap": {"is_trap": False, "baseline_ref": None, "reasons": [], "notes": []},
         "erosion": erosion_block,
         "human_review": human_review,
@@ -467,6 +533,7 @@ def classify_signal(
     trap = evaluate_value_trap(ticker, grade, ts_vitals, at_grade, events, taxonomy, today)
     rec["value_trap"] = {"is_trap": trap["is_trap"], "baseline_ref": trap["baseline_ref"],
                          "reasons": trap["reasons"], "notes": trap.get("notes", [])}
+    rec["baseline_ref"] = trap["baseline_ref"]   # PW-11 top-level mirror (True/False/None)
     rec["evidence"].update(trap["evidence"])
 
     # ---- if erosion is live, the dominant SELL-side state is EROSION ----
@@ -698,6 +765,12 @@ def run(args) -> int:
     ts_store = load_json(TIMESERIES_FILE) or {}
     at_grade_store = load_json(AT_GRADE_FILE) or {}
     events_by_ticker = load_events_by_ticker()
+    # PW-11: the conviction→rupee tranche-ceiling config (tunable in ONE place). Degrade-safe:
+    # absent/unreadable → compute_max_size falls back to the documented literals (never crashes).
+    sizing_cfg = load_json(TRANCHE_SIZING_FILE)
+    if sizing_cfg is None:
+        print("[85][WARN] tranche_sizing.json absent — using documented default caps "
+              f"(base ₹{DEFAULT_DEPLOYABLE_CAPITAL_INR:,}).", file=sys.stderr)
     taxonomy = None
     try:
         taxonomy = _import_m84().load_taxonomy()
@@ -768,7 +841,7 @@ def run(args) -> int:
         events = events_by_ticker.get(tk, [])
 
         rec = classify_signal(tk, grade, live_price, ts_vitals, at_grade, events, taxonomy,
-                              today, price_source=price_source)
+                              today, price_source=price_source, sizing_cfg=sizing_cfg)
         signals[tk] = rec
 
         # tallies
@@ -818,6 +891,13 @@ def run(args) -> int:
             "min_conviction": MIN_CONVICTION, "trap_roic_drop_bps": TRAP_ROIC_DROP_BPS * 100,
             "trap_margin_drop_bps": TRAP_MARGIN_DROP_BPS * 100, "trap_fcf_drop": TRAP_FCF_DROP,
             "trap_lev_abs_jump": TRAP_LEV_ABS_JUMP,
+        },
+        # PW-11: tranche-ceiling provenance so the digest/reader can see the base + source.
+        "tranche_sizing": {
+            "source": "data/config/tranche_sizing.json" if sizing_cfg is not None else "defaults",
+            "capital_base_inr": (sizing_cfg or {}).get("deployable_capital_inr",
+                                                       DEFAULT_DEPLOYABLE_CAPITAL_INR),
+            "basis": "conviction-cap (portfolio-sizing skill) — NOT a live dashboard col",
         },
     }
     payload = {"_meta": meta, "signals": signals}
@@ -935,6 +1015,12 @@ def test_mode() -> None:
     assert rec["signal"] == "DISLOCATION", rec
     assert rec["tier"] == "ACT_NOW", rec
     assert rec["human_review"] is None
+    # PW-11: an ACT_NOW record carries a conviction-scaled max_size block + a top-level baseline_ref
+    # mirror. conv 3 → 12% of the default ₹24.5L base = ₹294,000 (independent recompute).
+    assert rec["max_size"]["basis"] == "conviction-cap", rec["max_size"]
+    assert rec["max_size"]["pct"] == 12 and rec["max_size"]["rupee"] == 294000, rec["max_size"]
+    assert rec["max_size"]["capital_base_inr"] == DEFAULT_DEPLOYABLE_CAPITAL_INR
+    assert rec["baseline_ref"] is False, rec["baseline_ref"]   # at_a is a true at-grade freeze
     print("[PASS] (a) cheap + intact vitals → signal=DISLOCATION, tier=ACT_NOW")
 
     # ---------- (b1) cheap + down-direction event since grade → VALUE_TRAP / RE_GRILL_FIRST ----
@@ -1029,7 +1115,32 @@ def test_mode() -> None:
     # a name with no snapshot but clean → NOT auto-trapped (the note is not a hard flag)
     assert rec_none["value_trap"]["is_trap"] is False, rec_none["value_trap"]
     assert rec_none["signal"] == "DISLOCATION" and rec_none["tier"] == "ACT_NOW", rec_none
-    print("[PASS] (e) baseline_ref: baseline=True / at-grade=False / no-snapshot=None (note-only)")
+    # PW-11: the top-level baseline_ref mirror tracks value_trap.baseline_ref across all 3 cases.
+    assert rec_bl["baseline_ref"] is True and rec_bl["value_trap"]["baseline_ref"] is True
+    assert rec_true["baseline_ref"] is False and rec_true["value_trap"]["baseline_ref"] is False
+    assert rec_none["baseline_ref"] is None and rec_none["value_trap"]["baseline_ref"] is None
+    print("[PASS] (e) baseline_ref: baseline=True / at-grade=False / no-snapshot=None (note-only) "
+          "+ top-level mirror tracks it")
+
+    # ---------- (e2) PW-11 tranche size: config threads through; None/out-of-range fabricate nothing
+    cfg = {"deployable_capital_inr": 1_000_000, "conviction_max_size_pct": {"4": 20, "3": 12},
+           "label": "TESTBASE"}
+    rec_sz = classify_signal("SIZED", _grade(verdict="WATCH", conv=4, buy_below=150), live_price=140,
+                             ts_vitals=intact, at_grade=at_a, events=[], taxonomy=tax, today=today,
+                             sizing_cfg=cfg)
+    # INDEPENDENT: conv 4 → 20% of ₹10,00,000 = ₹2,00,000; label + base echoed from the config.
+    assert rec_sz["max_size"]["pct"] == 20 and rec_sz["max_size"]["rupee"] == 200000, rec_sz["max_size"]
+    assert rec_sz["max_size"]["capital_base_inr"] == 1_000_000, rec_sz["max_size"]
+    assert rec_sz["max_size"]["label"] == "TESTBASE", rec_sz["max_size"]
+    # conviction OUTSIDE 1-5 (or None) → pct/rupee None (never a fabricated size), base still echoed.
+    assert compute_max_size(7, cfg)["rupee"] is None and compute_max_size(7, cfg)["pct"] is None
+    assert compute_max_size(None, cfg)["rupee"] is None
+    assert compute_max_size(7, cfg)["capital_base_inr"] == 1_000_000
+    # a malformed config (no caps, bad base) degrades to the documented literals, never crashes.
+    degraded = compute_max_size(3, {"deployable_capital_inr": "oops"})
+    assert degraded["capital_base_inr"] == DEFAULT_DEPLOYABLE_CAPITAL_INR and degraded["pct"] == 12
+    print("[PASS] (e2) PW-11 tranche size: config base+cap threaded; out-of-range/None → no "
+          "fabricated size; malformed cfg → documented-literal fallback")
 
     # ---------- (f) APPROACHING + NEVER a ×1.25 tier ----------
     # buy_below 150, price 160 → 160 ≤ 165 (150×1.10) and > 150 → APPROACHING.
