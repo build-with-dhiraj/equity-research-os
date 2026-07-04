@@ -246,6 +246,62 @@ PLAIN_FROM_WORD = {  # display polish: the cell shows Title-case verbs
     "BUY": "BUY", "HOLD": "HOLD", "WATCH": "WATCH", "SELL": "SELL", "AVOID": "AVOID",
 }
 
+
+# ---------------------------------------------------------------------------
+# Price-state chip (PW-25 part a) — the SEPARATE price-mechanics chip so a name
+# reads e.g. "FOREVER · WAIT". This is already LIVE on the LOCKED dashboard as the
+# col-I "Status (live)" FORMULA; this helper is the Python mirror of that exact
+# formula so 81 and the PW-25 dry-run can re-derive what col-I shows WITHOUT
+# touching the sheet. It keeps the verdict (col-D) and the price-state (col-I)
+# as two DISTINCT chips — never merged. (ponytail: mirror the live col-I formula
+# verbatim; do NOT invent a new price-state vocabulary.)
+#
+#   Live col-I formula (verbatim, from the 🎯 Action Dashboard):
+#     =IF($D="AVOID","⛔ AVOID",
+#        IF($D="FOREVER",
+#           IF($G<=$E,"🟢 BUY ZONE → re-grill",
+#              IF($G<=$E*1.1,"🟡 APPROACHING","🔒 HOLD / wait price")),
+#           IF($G<=$E,"🟢 BUY ZONE → re-grill+verify",
+#              IF($G<=$E*1.1,"🟡 APPROACHING","⏳ WAIT"))))
+# where $D=verdict, $G=live price, $E=buy-below.
+PRICE_STATE_AVOID = "⛔ AVOID"
+PRICE_STATE_BUY_ZONE_FOREVER = "🟢 BUY ZONE → re-grill"
+PRICE_STATE_BUY_ZONE = "🟢 BUY ZONE → re-grill+verify"
+PRICE_STATE_APPROACHING = "🟡 APPROACHING"
+PRICE_STATE_HOLD_FOREVER = "🔒 HOLD / wait price"
+PRICE_STATE_WAIT = "⏳ WAIT"
+PRICE_STATE_UNKNOWN = "—"  # no live price / no buy-below to compare (never fabricated)
+
+
+def price_state_chip(verdict, live_price=None, buy_below=None) -> str:
+    """Return the col-I price-state chip for (verdict, live_price, buy_below), replicating
+    the LOCKED dashboard's col-I FORMULA EXACTLY. This is the SEPARATE price-mechanics chip
+    (BUY ZONE / APPROACHING / WAIT / HOLD / AVOID) — verdict (col-D) stays its own chip, so a
+    name reads e.g. "FOREVER · 🔒 HOLD / wait price" or "WATCH · ⏳ WAIT".
+
+    AVOID short-circuits to "⛔ AVOID" (price is irrelevant to a name you won't buy). Otherwise
+    the chip is a pure function of (live vs buy-below): in-zone (live<=buy) → BUY ZONE; within
+    +10% → APPROACHING; else WAIT (or HOLD for FOREVER). When live price or buy-below is missing
+    we return "—" (the formula can't be evaluated) rather than inventing a state.
+    """
+    v = (verdict or "").upper().strip()
+    if v == "AVOID":
+        return PRICE_STATE_AVOID
+    g = _to_float(live_price)
+    e = _to_float(buy_below)
+    if g is None or e is None or e <= 0:
+        return PRICE_STATE_UNKNOWN
+    in_zone = g <= e
+    approaching = g <= e * 1.1
+    if v == "FOREVER":
+        if in_zone:
+            return PRICE_STATE_BUY_ZONE_FOREVER
+        return PRICE_STATE_APPROACHING if approaching else PRICE_STATE_HOLD_FOREVER
+    # WATCH / COMPOUND / TOO_HARD / anything else -> the non-FOREVER branch
+    if in_zone:
+        return PRICE_STATE_BUY_ZONE
+    return PRICE_STATE_APPROACHING if approaching else PRICE_STATE_WAIT
+
 # The 📰 news segment is appended LAST and reserved its own char budget so it can
 # never eat the verdict word or the best/worst tail beyond its share. The full
 # `📰 <YYYY-MM-DD>: <clause>` prefix (emoji + date + ": ") is always preserved; only
@@ -563,6 +619,39 @@ def _test() -> int:
     check("**News:** absent from a no-news block", "**News:**" not in blk_no_news)
     check("render_col_n(no-news dict) renders NO 📰",
           "📰" not in render_col_n(parsed_no_news))
+
+    # -----------------------------------------------------------------------
+    # PW-25 — price-state chip (the SEPARATE col-I chip, "verdict · price-state")
+    # Mirrors the live col-I formula exactly; the two-chip read must stay distinct.
+    # -----------------------------------------------------------------------
+    # AVOID short-circuits regardless of price.
+    check("AVOID -> ⛔ AVOID (price irrelevant)",
+          price_state_chip("AVOID", live_price=100, buy_below=200) == PRICE_STATE_AVOID)
+    # WATCH branch: in-zone / approaching / wait
+    check("WATCH in-zone (live<=buy) -> BUY ZONE (verify)",
+          price_state_chip("WATCH", live_price=90, buy_below=100) == PRICE_STATE_BUY_ZONE)
+    check("WATCH within +10% -> APPROACHING",
+          price_state_chip("WATCH", live_price=105, buy_below=100) == PRICE_STATE_APPROACHING)
+    check("WATCH above +10% -> WAIT",
+          price_state_chip("WATCH", live_price=200, buy_below=100) == PRICE_STATE_WAIT)
+    # FOREVER branch: distinct BUY ZONE / HOLD strings
+    check("FOREVER in-zone -> BUY ZONE → re-grill (FOREVER variant)",
+          price_state_chip("FOREVER", live_price=90, buy_below=100) == PRICE_STATE_BUY_ZONE_FOREVER)
+    check("FOREVER above +10% -> HOLD / wait price (FOREVER variant)",
+          price_state_chip("FOREVER", live_price=300, buy_below=100) == PRICE_STATE_HOLD_FOREVER)
+    check("FOREVER within +10% -> APPROACHING",
+          price_state_chip("FOREVER", live_price=108, buy_below=100) == PRICE_STATE_APPROACHING)
+    # missing price / buy-below -> "—" (never fabricated), and AVOID still overrides.
+    check("WATCH with no live price -> — (unknown, not fabricated)",
+          price_state_chip("WATCH", live_price=None, buy_below=100) == PRICE_STATE_UNKNOWN)
+    check("WATCH with no buy-below -> — (unknown)",
+          price_state_chip("WATCH", live_price=100, buy_below=None) == PRICE_STATE_UNKNOWN)
+    # the two-chip read a name shows: "<verdict> · <price-state>" — chips stay DISTINCT.
+    two_chip = f"IGI: WATCH · {price_state_chip('WATCH', 373, 410)}"
+    check("two-chip read keeps verdict + price-state distinct (IGI WATCH · BUY ZONE)",
+          two_chip == "IGI: WATCH · 🟢 BUY ZONE → re-grill+verify")
+    print("--- IGI two-chip read (verdict · price-state) ---")
+    print(two_chip)
 
     print("=" * 64)
     print("ALL TESTS PASSED" if ok else "TESTS FAILED")
