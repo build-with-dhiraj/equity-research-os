@@ -17,6 +17,9 @@ created: 2026-06-09
 
 # Full Company Name (TICKER)
 
+> [!warning] RETIRED template (PW-26, 2026-07-03)
+> The `position` note type and the `positions/` folder are **retired** (never integrated; superseded v1 7-factor rubric). Do **not** author new stock theses from this template. The canonical stock-thesis carrier is now the **dossier** — use `_system/templates/candidate-dossier.md`, which writes `research/dossiers/<TICKER>.md` (`note_type: dossier`). See `vault/CLAUDE.md` §3 and `_archive/positions/README.md`. This template is kept only so archived `_archive/positions/*.md` notes remain interpretable.
+
 > [!info] Position snapshot
 > Quantity: 0 · Avg cost: 0.0 · Current price: 0.0 · Market value: 0.0 · P&L %: 0.0%
 > Master score (from pipeline): 0 · Sector: 

@@ -1,22 +1,23 @@
 ---
 note_type: index
 mentor: warren-buffett
-last_updated: 2026-06-09
+last_updated: 2026-07-03
 status: draft
 ---
 
 # Warren Buffett — Index
 
-Hand-curated table of contents for the Warren Buffett corpus. Regenerated on milestone events (every ~20 new atomic notes, or quarterly), NOT auto-rebuilt.
+Hand-curated, **structure-only** table of contents for the Warren Buffett corpus. Regenerated on milestone events, NOT auto-rebuilt — and by design it carries **no note counts or note listings**: numbers hardcoded here drift the moment the next note lands (an earlier revision of this page under-reported the directory by more than 4x). Counts live in the Bases dashboard, never here (PW-26; the same anti-count rule as the README and CLAUDE §7 Mistake-Fix #1).
 
 > [!info] Persona card
 > See [[warren-buffett|the persona card]] for voice, frameworks, abstention rules, and source chronology.
 
-## Status
+## What lives here (structure, not counts)
 
-As of 9 Jun 2026: **300 raw** notes ingested, **5 atomic** principles distilled. This page is an empty stub; it grows as you populate the corpus.
+- `raw/` — immutable captured sources: Berkshire shareholder letters, annual-meeting transcripts, interviews. Never edited after capture.
+- `atomic/` — distilled principles, one claim per note, each block-anchored (`^p-N` / `^ts-N`) back to its raw source.
 
-For live counts, open `_system/vault.base` and look at the "By mentor" view filtered to `mentor == "warren-buffett"`.
+**Live counts and listings:** open `_system/vault.base` — the "By mentor" view filtered to `mentor == "warren-buffett"`, plus "Atomic by kind" and "By theme".
 
 ## Sources to ingest first (priority order)
 
@@ -50,45 +51,14 @@ These are the sources I'd ingest before any others to ground the corpus in Buffe
 
 ## Atomic notes by theme
 
-(Populate as atomic notes accumulate. Group by theme; sub-group by `kind`.)
+Per-theme listings are **not maintained here** (they drift; Bases aggregates them live). Browse via:
 
-### [[moats]]
-
-- (empty — populate)
-
-### [[circle-of-competence]]
-
-- (empty — populate)
-
-### [[intrinsic-value]]
-
-- (empty — populate)
-
-### [[owner-earnings]]
-
-- (empty — populate)
-
-### [[margin-of-safety]]
-
-- (empty — populate)
-
-### [[capital-allocation]]
-
-- (empty — populate)
-
-### [[temperament-and-patience]]
-
-- (empty — populate)
-
-### [[quality-vs-price]]
-
-- (empty — populate)
+- the Bases "By theme" view in `_system/vault.base`, or
+- the theme MOCs directly: [[moats]] · [[circle-of-competence]] · [[intrinsic-value]] · [[owner-earnings]] · [[margin-of-safety]] · [[capital-allocation]] · [[temperament-and-patience]] · [[quality-vs-price]] (plus the rest of the canonical 11 in `_moc/themes/`).
 
 ## Raw sources captured
 
-(Populate as raw notes accumulate. List in date order from earliest Partnership letter to most recent letter/meeting.)
-
-- (empty — populate)
+Not listed here (drifts). Browse via the Bases "Source notes (raw)" view, grouped by mentor and ordered by `published` — earliest Partnership letter to most recent letter/meeting.
 
 ## Berkshire meetings — joint-speaker handling
 
@@ -103,12 +73,13 @@ Annual meetings are multi-speaker (primarily Buffett + Munger, sometimes guest s
 
 | Trigger | Action |
 |---|---|
-| Every 20 new atomic notes | Re-curate this index by hand; promote ≥5 to "load-bearing" status |
-| After ingesting a new shareholder letter | Add to "Raw sources captured" section in date order |
+| Milestone events (or quarterly) | Re-curate the STRUCTURE of this index by hand (sections, priority sources, pointers) |
+| Always | NEVER hardcode note counts or per-note listings here — counts live in `_system/vault.base` |
+| After ingesting a new shareholder letter | Nothing to update here — it appears in the Bases "Source notes (raw)" view automatically |
 | Quarterly | Walk the Bases dashboard "By mentor" view; flag stale drafts |
 
 ## How to use this index when researching
 
-1. Position-thesis work? Skim the Atomic notes section by theme; follow wikilinks to atomic notes → raw sources. Most Buffett wisdom on a given topic clusters in 2-3 letters; this index points you at the load-bearing ones.
+1. Working on a stock thesis (a dossier in `research/dossiers/`)? Browse the theme MOCs or the Bases "By theme" view; follow wikilinks to atomic notes → raw sources. The Tier-S source list above points at the load-bearing letters and meetings.
 2. Need Buffett's voice on a topic he avoided? See the [[warren-buffett|persona card]] abstention rule — no fabrication, paraphrase or refuse.
 3. Want to compare Munger and Buffett on a theme? Open the corresponding theme MOC (e.g. [[moats]]); it aggregates atomic notes from both mentors.

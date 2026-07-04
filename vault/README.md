@@ -11,7 +11,7 @@ A second-brain of wisdom from Charlie Munger and Warren Buffett, designed to be 
 
 1. **Hold wisdom verbatim** — Berkshire letters, Munger speeches, annual meetings, interviews — captured in `mentors/<slug>/raw/` and never edited after capture.
 2. **Distill principles** — one claim per note in `mentors/<slug>/atomic/`, each citing back to a specific paragraph (`^p-N`) or timestamp (`^ts-N`) in a raw source.
-3. **Anchor stock theses** — every position note in `positions/` cites the principles its conviction rests on. The investing pipeline (in `/Users/Dhiraj/dev/invest/extracted/`) and this vault are now linked by `cites_principles:`.
+3. **Anchor stock theses** — every dossier in `research/dossiers/<TICKER>.md` (`note_type: dossier`) cites the principles its conviction rests on. The investing pipeline (in `/Users/Dhiraj/dev/invest/extracted/`) and this vault are linked by `cites_principles:`. (The dossier layer replaced the retired `positions/` folder — see the integration section below.)
 
 ## Folder layout (at a glance)
 
@@ -27,9 +27,10 @@ A second-brain of wisdom from Charlie Munger and Warren Buffett, designed to be 
 | `personas/charlie-munger.md` | Voice, frameworks, abstention rules | `persona` |
 | `personas/warren-buffett.md` | Same, for Buffett | `persona` |
 | `_moc/themes/<theme>.md` | 11 fixed theme MOCs (moats, MoS, CoC, etc.) | `moc` |
-| `positions/<TICKER>.md` | Your stock-thesis notes | `position` |
+| `research/dossiers/<TICKER>.md` | Your stock-thesis notes — the canonical grade + citation carrier | `dossier` |
+| `_archive/positions/<TICKER>.md` | RETIRED v1 stock theses (never integrated; history only) | `position` (retired) |
 | `_system/vault.base` | Obsidian Bases dashboard (live counts, orphans, drafts) | — |
-| `_system/templates/` | Templates for new atomic / raw / position notes | — |
+| `_system/templates/` | Templates for new atomic / raw / dossier notes (`candidate-dossier.md`) | — |
 
 ## Status transitions (this is the forcing function)
 
@@ -38,14 +39,14 @@ Every note has a `status:` property that moves through three states. Movements a
 ```mermaid
 flowchart LR
     Draft[draft<br/>just captured] -->|read end-to-end<br/>+ factual claims verified| Reviewed[reviewed]
-    Reviewed -->|cited from 3+ positions<br/>OR linked from 3+ atomics| Evergreen[evergreen]
+    Reviewed -->|cited from 3+ dossiers<br/>OR linked from 3+ atomics| Evergreen[evergreen]
     Draft -.-|abandoned 90 days| Stale[manual triage:<br/>delete or revive]
 ```
 
 The Bases dashboard surfaces:
 - **Drafts older than 30 days** — your "review queue"
 - **Atomic notes with no `themes:`** — orphan risk
-- **Position notes with empty `cites_principles:`** — thesis incomplete
+- **Dossiers with empty `cites_principles:`** — thesis incomplete
 - **Mentor `_index.md` last-touched dates** — stale TOC warning
 
 ## The populating workflow (your day-to-day)
@@ -59,7 +60,7 @@ flowchart TD
     Anchor --> Read[Read it once carefully]
     Read --> Extract[Extract 3-10 atomic principles<br/>into mentors/MENTOR/atomic/]
     Extract --> Link[Each atomic note:<br/>source_note + themes: array]
-    Link --> Position[When researching a stock,<br/>open positions/TICKER.md]
+    Link --> Position[When researching a stock,<br/>open research/dossiers/TICKER.md]
     Position --> Cite[List the atomic principles<br/>your thesis rests on in cites_principles]
     Cite --> Review[Weekly: open vault.base,<br/>review the 4 health views]
 ```
@@ -73,21 +74,23 @@ Concretely, a typical session is 30-45 min:
 
 ## How this vault integrates with your investing pipeline
 
-The integration is via **`positions/<TICKER>.md`** notes. They are NEW in this vault (the prior reference vaults didn't have them). The pattern:
+The integration is via **`research/dossiers/<TICKER>.md`** notes (`note_type: dossier`) — the canonical grade + citation carrier written by the `stock-onboarding-pipeline` / `news-results-refresh` skills. The dossier frontmatter holds the live `verdict` / `conviction_level` / `intrinsic_value_estimate` / `margin_of_safety_pct`, and its `cites_principles` array links back into the wisdom graph. The pattern:
 
 ```mermaid
 flowchart LR
-    Position["positions/STLTECH.md<br/>cites_principles: <br/>[[circle-of-competence]],<br/>[[margin-of-safety]]"]
+    Dossier["research/dossiers/STLTECH.md<br/>note_type: dossier<br/>cites_principles: <br/>[[circle-of-competence]],<br/>[[margin-of-safety]]"]
     Moats["_moc/themes/moats.md"]
     Atomic1["atomic/the-key-is-finding-businesses..."]
     Raw["raw/1989-shareholder-letter.md"]
-    Position -->|wikilink| Moats
-    Position -->|wikilink| Atomic1
+    Dossier -->|wikilink| Moats
+    Dossier -->|wikilink| Atomic1
     Atomic1 -->|themes:| Moats
     Atomic1 -->|source_note:| Raw
 ```
 
-This makes every investment thesis forensically traceable: position → principles → atomic notes → original verbatim source. If you change your mind on a position, you can see exactly which principles you relied on and whether they still hold.
+This makes every investment thesis forensically traceable: dossier → principles → atomic notes → original verbatim source. If you change your mind on a name, you can see exactly which principles you relied on and whether they still hold.
+
+> **Retired:** an earlier `positions/<TICKER>.md` layer (v1, `master_score` + 7-factor rubric) was declared the integration layer but was never wired in (0 inbound links, only 20 notes vs 307 dossiers). It is archived under `_archive/positions/` for history — see [[CLAUDE]] §3.
 
 ## The 11 canonical themes
 
@@ -127,7 +130,7 @@ Fixed slugs. See [[CLAUDE]] Section 9 for the rubric-factor mapping.
 This vault sits inside the `/Users/Dhiraj/dev/invest` workspace, which has its own conventions:
 
 - The `stock-pick-ranker` skill at `/Users/Dhiraj/.claude/skills/stock-pick-ranker/` uses a 7-factor rubric (F1 Moat 0.20, F3 Capital Efficiency 0.20, F2 Margin of Safety 0.15, F4 Antifragility 0.15, F6 Management 0.10, F5 Asymmetry 0.10, F7 Convergence 0.10). The 11 theme MOCs here anchor those factors.
-- The pipeline JSONs live in `/Users/Dhiraj/dev/invest/extracted/`. The vault doesn't duplicate them — `position` notes reference them.
+- The pipeline JSONs live in `/Users/Dhiraj/dev/invest/extracted/`. The vault doesn't duplicate them — `dossier` notes reference them.
 - Session decisions are logged in `/Users/Dhiraj/dev/invest/PORTFOLIO_REBALANCE_*.md` files. Those are NOT vault content; they're session-level records.
 
 ## Maintenance schedule (the only thing the README maintains)
