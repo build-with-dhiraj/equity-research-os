@@ -4,7 +4,7 @@ kind: technical
 mentor: desk-synthesis
 themes: ["[[intrinsic-value]]", "[[owner-earnings]]", "[[margin-of-safety]]"]
 source_note: "[[damodaran-banks-source]]"
-status: draft
+status: reviewed
 created: 2026-07-03
 distillation_path: pw-34-fund-valuation
 source_layer: desk-synthesis
