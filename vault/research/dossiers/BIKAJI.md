@@ -6,6 +6,7 @@ sector: "FMCG — Ethnic snacks / namkeen / sweets"
 brain_model: commodity-cyclical
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -17,22 +18,28 @@ filter_3_owner_earnings: partial
 filter_4_management: partial
 filter_5_margin_of_safety: fail
 filter_6_opportunity_cost: fail
-iv_low: 368
-iv_base: 490
-iv_high: 662
-intrinsic_value_estimate: 490
-buy_below: 368
-sell_target: 662
+iv_low: 70
+iv_base: 93
+iv_high: 112
+intrinsic_value_estimate: 93
+buy_below: 70
+sell_target: 112
 current_price: 660.75
-margin_of_safety_pct: -27.1
+margin_of_safety_pct: -610.5
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-12
 - "Founder-death succession risk: "family fragmentation or strategic disagreement among Agarwal heirs erodes operational focus — watch for executive attrition or promoter entity complexity."
 - "Governance deterioration: "MD penalty for insider trading (minor, already occurred) escalates to SEBI enforcement action / promoter pledge / significant related-party abuse."
 cites_principles:
-  - "[[underappreciated-moats-in-commodity-businesses]]"
   - "[[avoid-commoditized-businesses]]"
+  - "[[technology-can-destroy-commodity-businesses]]"
+  - "[[reasonable-returns-are-acceptable-in-essential-industries]]"
+  - "[[moats-matter-in-commodity-industries]]"
+  - "[[avoid-easy-lending-bubbles]]"
+  - "[[low-cost-producer-as-strong-moat]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[underappreciated-moats-in-commodity-businesses]]"
 ---
 
 # Bikaji Foods International Ltd (BIKAJI)
@@ -47,9 +54,7 @@ cites_principles:
 
 ## One-line thesis
 
-**Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** The Bikaji brand lets them charge a premium for a daily staple snack [[underappreciated-moats-in-commodity-businesses]]
-**Worst:** Big FMCG rivals could erode Bikaji's growth in its core markets [[avoid-commoditized-businesses]]
+IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV ₹93 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
 
 
 ## What the business actually does (in plain terms)

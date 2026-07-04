@@ -6,6 +6,7 @@ sector: "PSU railway telecom & ICT infrastructure (OFC network, data centre, pro
 brain_model: utility-psu
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 2
@@ -24,13 +25,13 @@ intrinsic_value_estimate: 215
 buy_below: 129
 sell_target: 290
 current_price: 320.85
-margin_of_safety_pct: -49.8
+margin_of_safety_pct: -49.2
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-19
 cites_principles:
   - "[[seek-businesses-with-durable-competitive-advantages]]"
-  - "[[beware-of-unsustainable-government-dependency]]"
+  - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
 # RailTel Corporation of India Ltd (RAILTEL)
@@ -45,8 +46,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 2/5)
-**Best:** Pan-India optic-fibre network gives durable advantage in railway telecom services [[seek-businesses-with-durable-competitive-advantages]]
-**Worst:** Heavy government control risks RailTel being sidelined or used as a cash cow [[beware-of-unsustainable-government-dependency]]
+**Best:** Owns a pan-India railway fibre network that competitors cannot easily replicate [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Current price offers no margin of safety despite PSU and governance risks [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**News:** 2026-07-02 — Bagging/Receiving of orders/contracts
 
 
 ## What the business actually does (in plain terms)

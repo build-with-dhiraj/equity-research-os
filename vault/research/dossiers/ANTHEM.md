@@ -6,6 +6,7 @@ sector: "Pharmaceuticals — CRDMO (contract research, development & manufacturi
 brain_model: general
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -21,10 +22,10 @@ iv_low: 420
 iv_base: 559
 iv_high: 756
 intrinsic_value_estimate: 559
-buy_below: 420
+buy_below: 419
 sell_target: 756
 current_price: 794.75
-margin_of_safety_pct: -40.9
+margin_of_safety_pct: -42.2
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-13
@@ -48,7 +49,7 @@ cites_principles:
 **Verdict:** AVOID (AVOID, conviction 3/5)
 **Best:** High-margin, sticky contracts from unique fermentation and synthetic biology capabilities [[seek-enduring-moats]]
 **Worst:** Stock trades far above intrinsic value with no margin of safety [[margin-of-safety]]
-**News:** 2026-03-31 — ANTHEM DII stake +4pp to 11.55%
+**News:** 2026-07-03 — Credit Rating
 
 
 ## What the business actually does (in plain terms)

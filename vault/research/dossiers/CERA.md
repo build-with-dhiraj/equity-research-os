@@ -6,6 +6,7 @@ sector: "Sanitaryware & bath fittings (asset-light, branded, outsourced manufact
 brain_model: consumer-brand
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -24,7 +25,7 @@ intrinsic_value_estimate: 5000
 buy_below: 3750
 sell_target: 6750
 current_price: 6373.5
-margin_of_safety_pct: -14.5
+margin_of_safety_pct: -27.5
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-12
@@ -47,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Cera's brand and dealer network help command a premium over unbranded competitors [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
-**Worst:** Faucetware moat is thin since quality depends on third-party vendors, not engineering [[seek-moats-and-owner-minded-management]] [[focus-on-long-term-brand-value]]
+**Best:** Cera's strong brand and distribution depth support premium pricing over unorganised players [[focus-on-long-term-brand-value]] [[intangible-assets-can-be-as-real-as-tangible-assets]]
+**Worst:** Faucetware moat is thin since quality depends on third-party vendors, not Cera's control [[seek-moats-and-owner-minded-management]]
+**News:** 2026-07-03 — Credit Rating
 
 
 ## What the business actually does (in plain terms)

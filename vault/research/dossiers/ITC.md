@@ -6,6 +6,7 @@ sector: "'FMCG + Cigarettes (diversified: agri, paper, hotels-stake)'"
 brain_model: utility-psu
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: AVOID
 verdict_v2: AVOID
 conviction_level: 3
@@ -26,13 +27,14 @@ intrinsic_value_high: 340
 buy_below: 218
 sell_target: 340
 current_price: 289.55
-margin_of_safety_pct: -14.9
+margin_of_safety_pct: 0.2
 required_mos_pct: 25
 clears_bar: false
 created: 2026-06-12
 intrinsic_value_base: 290
 cites_principles:
   - "[[seek-businesses-with-durable-competitive-advantages]]"
+  - "[[beware-of-unsustainable-government-dependency]]"
   - "[[margin-of-safety-essential-in-utility-and-investment-decisions]]"
 ---
 
@@ -41,8 +43,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** AVOID (AVOID, conviction 3/5)
-**Best:** Cigarette business enjoys near-total pricing power and lasting market dominance [[seek-businesses-with-durable-competitive-advantages]]
-**Worst:** Group profits rely almost entirely on one product with little margin of safety [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**Best:** Cigarettes enjoy near-total pricing power and a dominant 75% market share in India [[seek-businesses-with-durable-competitive-advantages]]
+**Worst:** Earnings rely on one product vulnerable to sudden tax hikes and regulatory shocks [[beware-of-unsustainable-government-dependency]] [[margin-of-safety-essential-in-utility-and-investment-decisions]]
+**News:** 2026-07-03 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

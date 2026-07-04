@@ -6,8 +6,9 @@ sector: "B2B online marketplace / classifieds (supplier-subscription platform)"
 brain_model: platform
 machinery: v2
 graded: 2026-06-19
-verdict: WATCH
-verdict_v2: WATCH
+last_event_checked: 2026-07-04
+verdict: AVOID
+verdict_v2: AVOID
 conviction_level: 4
 understanding: in
 forensic_verdict: CLEAN
@@ -18,33 +19,36 @@ filter_3_owner_earnings: pass
 filter_4_management: pass
 filter_5_margin_of_safety: pass
 filter_6_opportunity_cost: pass
-iv_low: 2080
-iv_base: 2500
-iv_high: 3040
-intrinsic_value_estimate: 2500
+iv_low: 925
+iv_base: 1156
+iv_high: 1446
+intrinsic_value_estimate: 1156
 intrinsic_value_low: 2080
 intrinsic_value_high: 3040
-buy_below: 2125
-sell_target: 3040
+buy_below: 983
+sell_target: 1446
 current_price: 2084.1
-margin_of_safety_pct: 16.6
+margin_of_safety_pct: -80.3
 required_mos_pct: 15
-clears_bar: true
+clears_bar: false
 created: 2026-06-16
 - "A credible B2B-discovery substitute scaling — Amazon Business / Udaan / JioMart B2B or an AI-native buyer-supplier matching layer that disintermediates the lead-gen monetization; Munger: "even dominant moats can be lost to technological change ([[moats-are-hard-to-maintain]])."
 sell: 3040
 cites_principles:
-  - "[[seek-moats-and-owner-minded-management]]"
-  - "[[seek-businesses-with-wide-moats-and-strong-earnings]]"
-  - "[[moats-are-hard-to-maintain]]"
+  - "[[stability-required-for-intrinsic-value-estimation]]"
+  - "[[demand-margin-of-safety-in-valuations]]"
+  - "[[intrinsic-value-over-accounting-figures]]"
+  - "[[use-long-term-averages-and-conservative-estimates]]"
+  - "[[intrinsic-value-over-formulas]]"
+  - "[[thoughtful-analysis-trumps-automated-calculators]]"
+  - "[[focus-on-intrinsic-business-value]]"
+  - "[[focus-on-intrinsic-value-over-accounting-metrics]]"
 ---
 
 # IndiaMART InterMESH (INDIAMART) — v2 dossier
 ## One-line thesis
 
-**Verdict:** WATCH (WATCH, conviction 4/5)
-**Best:** Strong network-effect moat and owner-minded management drive high returns and clean cash flow [[seek-moats-and-owner-minded-management]] [[seek-businesses-with-wide-moats-and-strong-earnings]]
-**Worst:** Moat is contestable and vulnerable to technological disruption and supplier churn [[moats-are-hard-to-maintain]]
+IV-event re-grade: FILING (MATERIAL) 2026-07-03: Disclosure under SEBI Takeover Regulations. new IV ₹1156 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)
 
 
 ## What the business is (circle gate: PASS)

@@ -6,6 +6,7 @@ sector: "'Solar EPC transitioning to integrated energy infrastructure (Waaree 2.
 brain_model: general
 machinery: v2
 graded: 2026-06-19
+last_event_checked: 2026-07-04
 verdict: WATCH
 verdict_v2: WATCH
 conviction_level: 2
@@ -24,14 +25,14 @@ intrinsic_value_estimate: 710
 buy_below: 426
 sell_target: 959
 current_price: 987.3
-margin_of_safety_pct: -26.8
+margin_of_safety_pct: -39.1
 required_mos_pct: 40
 clears_bar: false
 created: 2026-06-11
 - 'Waaree 2.0 fails to monetise: "ASPL transmission integration stalls or BESS/data-centre stays sub-scale, so the ''infra re-rating'' optionality the price already pays for never arrives.'"
 - 'Working-capital reversal: "debtor days re-expand (the 114→80-day collection win unwinds) and the receivables-to-revenue gap forces fresh debt/dilution as revenue scales — owner earnings stay far below reported PAT.'"
 cites_principles:
-  - "[[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]"
+  - "[[seek-enduring-moats]]"
   - "[[moats-are-hard-to-maintain]]"
 ---
 
@@ -47,8 +48,9 @@ cites_principles:
 ## One-line thesis
 
 **Verdict:** WATCH (WATCH, conviction 2/5)
-**Best:** Parent guarantees module supply and credibility, supporting high returns on capital [[seek-businesses-with-high-returns-on-capital-and-low-capital-requirements]]
-**Worst:** Margins and working capital are fragile in a low-moat, price-competitive EPC business [[moats-are-hard-to-maintain]]
+**Best:** India's solar buildout ensures steady demand for its core EPC business [[seek-enduring-moats]]
+**Worst:** Thin margins and no pricing power make profits highly vulnerable to competition [[moats-are-hard-to-maintain]]
+**News:** 2026-07-02 — SEBI filing
 
 
 ## What the business actually does (in plain terms)

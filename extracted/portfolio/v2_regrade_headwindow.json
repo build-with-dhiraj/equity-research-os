@@ -13,19 +13,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "INDIAMART",
-    "company": "IndiaMART InterMESH Ltd",
-    "verdict": "WATCH",
-    "conv": 4,
-    "mos": 16.6,
-    "buy_below": 2125.0,
-    "sell_target": 3040.0,
-    "current_price": 2084.1,
-    "why": "WATCH \u00b7 \u2705 best: Strong network-effect moat and owner-minded management drive high returns and clean cash flow \u00b7 \u26a0\ufe0f worst: Moat is contestable and vulnerable to technological disruption and supplier churn",
-    "symbol": "INDIAMART",
-    "exch": "NSE"
-  },
-  {
     "ticker": "3MINDIA",
     "company": "3M India Limited",
     "verdict": "WATCH",
@@ -121,11 +108,11 @@
     "company": "Newgen Software Technologies Ltd",
     "verdict": "WATCH",
     "conv": 3,
-    "mos": 11.7,
+    "mos": 11.1,
     "buy_below": 400.0,
     "sell_target": 660.0,
     "current_price": 473.85,
-    "why": "WATCH \u00b7 \u2705 best: Recurring subscription revenue and painful switching costs anchor a durable moat \u00b7 \u26a0\ufe0f worst: AI-native automation could erode the moat and compress renewal pricing",
+    "why": "WATCH \u00b7 \u2705 best: Recurring subscription revenue and high switching costs anchor a durable platform moat \u00b7 \u26a0\ufe0f worst: AI-native automation could erode the platform's moat and compress renewal pricing \u00b7 \ud83d\udcf0 2026-07-02: Outcome of Board Meeting",
     "symbol": "NEWGEN",
     "exch": "NSE"
   },
@@ -312,19 +299,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "IKS",
-    "company": "Inventurus Knowledge Solutions Ltd (IKS Health)",
-    "verdict": "WATCH",
-    "conv": 3,
-    "mos": -24.5,
-    "buy_below": 939.0,
-    "sell_target": 1690.0,
-    "current_price": 1678.4,
-    "why": "WATCH \u00b7 \u2705 best: Deep workflow integration creates painful switching costs for US healthcare clients \u00b7 \u26a0\ufe0f worst: AI-driven automation threatens to erode the labour-based moat",
-    "symbol": "IKS",
-    "exch": "NSE"
-  },
-  {
     "ticker": "ASHOKA",
     "company": "Ashoka Buildcon Ltd",
     "verdict": "WATCH",
@@ -407,11 +381,11 @@
     "company": "Dodla Dairy Ltd",
     "verdict": "WATCH",
     "conv": 3,
-    "mos": -36.0,
+    "mos": -38.8,
     "buy_below": 602.0,
     "sell_target": 930.0,
     "current_price": 1114.9,
-    "why": "WATCH \u00b7 \u2705 best: Owner-minded management and real regional brand give a modest but genuine moat \u00b7 \u26a0\ufe0f worst: Thin, regional, and replicable moat with weak customer stickiness and overvalued price",
+    "why": "WATCH \u00b7 \u2705 best: Owner-minded management with a real but narrow regional brand moat \u00b7 \u26a0\ufe0f worst: Thin, regional, and replicable moat with weak pricing power and overstretched valuation \u00b7 \ud83d\udcf0 2026-07-02: SEBI filing",
     "symbol": "DODLA",
     "exch": "NSE"
   },
@@ -439,19 +413,6 @@
     "current_price": 3499.6,
     "why": "WATCH \u00b7 \u2705 best: Owner-minded management and fortress balance sheet support above-cost returns \u00b7 \u26a0\ufe0f worst: Moat is contestable and margins swing with commodity resin prices and tough rivals",
     "symbol": "SUPREMEIND",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "MARKSANS",
-    "company": "Marksans Pharma Ltd",
-    "verdict": "WATCH",
-    "conv": 3,
-    "mos": -40.4,
-    "buy_below": 111.0,
-    "sell_target": 200.0,
-    "current_price": 259.73,
-    "why": "WATCH \u00b7 \u2705 best: Entrenched US store-brand OTC position with regulatory credentials and high margins \u00b7 \u26a0\ufe0f worst: Regulatory action on a core site could break the business's moat overnight",
-    "symbol": "MARKSANS",
     "exch": "NSE"
   },
   {
@@ -543,6 +504,19 @@
     "current_price": 1333.9,
     "why": "WATCH \u00b7 \u2705 best: Radiology-heavy mix makes its local moat harder for asset-light rivals to copy \u00b7 \u26a0\ufe0f worst: Regional moat can be breached by national chains eroding price and returns",
     "symbol": "VIJAYA",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "MARKSANS",
+    "company": "Marksans Pharma Ltd",
+    "verdict": "WATCH",
+    "conv": 3,
+    "mos": -75.5,
+    "buy_below": 111.0,
+    "sell_target": 200.0,
+    "current_price": 259.73,
+    "why": "WATCH \u00b7 \u2705 best: Entrenched low-cost supplier with regulatory credentials to major US and UK retailers \u00b7 \u26a0\ufe0f worst: No pricing power in a price-eroding, easily-switchable OTC generics market \u00b7 \ud83d\udcf0 2026-07-03: Outcome of Board Meeting",
+    "symbol": "MARKSANS",
     "exch": "NSE"
   },
   {
@@ -684,7 +658,7 @@
     "buy_below": 570.0,
     "sell_target": 1282.0,
     "current_price": 786.9,
-    "why": "WATCH \u00b7 \u2705 best: In-house origination and underwriting align incentives for disciplined lending \u00b7 \u26a0\ufe0f worst: ALM stress or rising funding costs could quickly erode spreads and threaten solvency",
+    "why": "WATCH \u00b7 \u2705 best: In-house origination and underwriting align incentives and support lending discipline \u00b7 \u26a0\ufe0f worst: A liquidity crunch or funding stress could quickly erode spreads and threaten survival \u00b7 \ud83d\udcf0 2026-07-03: SEBI filing",
     "symbol": "INDIASHLTR",
     "exch": "NSE"
   },
@@ -866,7 +840,7 @@
     "buy_below": 75.0,
     "sell_target": 155.0,
     "current_price": 137.0,
-    "why": "WATCH \u00b7 \u2705 best: Backward integration and scale can give a cost edge in essential fertilizers \u00b7 \u26a0\ufe0f worst: Government subsidy changes can crush profits for years in this commodity business",
+    "why": "WATCH \u00b7 \u2705 best: Backward integration and scale give a real low-cost edge in an essential industry \u00b7 \u26a0\ufe0f worst: Earnings and cash flow depend on government subsidy policy beyond the company's control \u00b7 \ud83d\udcf0 2026-07-02: Reply to Clarification- Financial results",
     "symbol": "PARADEEP",
     "exch": "NSE"
   },
@@ -923,19 +897,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "IOC",
-    "company": "Indian Oil Corporation Ltd",
-    "verdict": "WATCH",
-    "conv": 2,
-    "mos": -16.4,
-    "buy_below": 67.0,
-    "sell_target": 151.0,
-    "current_price": 144.01,
-    "why": "WATCH \u00b7 \u2705 best: India's largest refiner is essential to the country's fuel supply chain \u00b7 \u26a0\ufe0f worst: Government price freezes can instantly wipe out profits and are impossible to predict",
-    "symbol": "IOC",
-    "exch": "NSE"
-  },
-  {
     "ticker": "COALINDIA",
     "company": "Coal India Ltd",
     "verdict": "WATCH",
@@ -983,7 +944,7 @@
     "buy_below": 152.0,
     "sell_target": 320.0,
     "current_price": 299.6,
-    "why": "WATCH \u00b7 \u2705 best: Scale and compliance make it the lowest-cost, trusted cash logistics operator \u00b7 \u26a0\ufe0f worst: UPI and CBDC are eroding the cash substrate that the whole franchise depends on \u00b7 \ud83d\udcf0 2026-06-30: CMSINFO DII stake -0.6pp to 34.61%",
+    "why": "WATCH \u00b7 \u2705 best: Dominates cash logistics with scale and regulatory trust moat \u00b7 \u26a0\ufe0f worst: Core business erodes as digital payments shrink cash usage \u00b7 \ud83d\udcf0 2026-06-30: CMSINFO DII stake -0.6pp to 34.61%",
     "symbol": "CMSINFO",
     "exch": "NSE"
   },
@@ -1040,16 +1001,16 @@
     "exch": "NSE"
   },
   {
-    "ticker": "WAAREERTL",
-    "company": "Waaree Renewable Technologies Ltd",
+    "ticker": "IOC",
+    "company": "Indian Oil Corporation Ltd",
     "verdict": "WATCH",
     "conv": 2,
-    "mos": -26.8,
-    "buy_below": 426.0,
-    "sell_target": 959.0,
-    "current_price": 987.3,
-    "why": "WATCH \u00b7 \u2705 best: Parent guarantees module supply and credibility, supporting high returns on capital \u00b7 \u26a0\ufe0f worst: Margins and working capital are fragile in a low-moat, price-competitive EPC business",
-    "symbol": "WAAREERTL",
+    "mos": -28.6,
+    "buy_below": 67.0,
+    "sell_target": 151.0,
+    "current_price": 144.01,
+    "why": "WATCH \u00b7 \u2705 best: Essential to India's fuel supply with a vast refining and distribution network \u00b7 \u26a0\ufe0f worst: Government price freezes can instantly wipe out profits and are impossible to predict \u00b7 \ud83d\udcf0 2026-07-02: SEBI filing",
+    "symbol": "IOC",
     "exch": "NSE"
   },
   {
@@ -1105,19 +1066,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "HCG",
-    "company": "HealthCare Global Enterprises Ltd",
-    "verdict": "WATCH",
-    "conv": 2,
-    "mos": -34.0,
-    "buy_below": 248,
-    "sell_target": 559,
-    "current_price": 626.55,
-    "why": "WATCH \u00b7 \u2705 best: Trusted oncology brand and referral network keep patients loyal and revenue sticky \u00b7 \u26a0\ufe0f worst: Growth destroys value as returns on capital stay low and cash never reaches owners \u00b7 \ud83d\udcf0 2026-03-31: HCG DII stake +0.6pp to 18.91%",
-    "symbol": "HCG",
-    "exch": "NSE"
-  },
-  {
     "ticker": "TATACOMM",
     "company": "Tata Communications Ltd",
     "verdict": "WATCH",
@@ -1167,6 +1115,19 @@
     "current_price": 122.79,
     "why": "WATCH \u00b7 \u2705 best: Simple, asset-light toll model with dominant market share and clear revenue driver \u00b7 \u26a0\ufe0f worst: Regulatory changes could erase the moat and high returns almost overnight",
     "symbol": "IEX",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "WAAREERTL",
+    "company": "Waaree Renewable Technologies Ltd",
+    "verdict": "WATCH",
+    "conv": 2,
+    "mos": -39.1,
+    "buy_below": 426.0,
+    "sell_target": 959.0,
+    "current_price": 987.3,
+    "why": "WATCH \u00b7 \u2705 best: India's solar buildout ensures steady demand for its core EPC business \u00b7 \u26a0\ufe0f worst: Thin margins and no pricing power make profits highly vulnerable to competition \u00b7 \ud83d\udcf0 2026-07-02: SEBI filing",
+    "symbol": "WAAREERTL",
     "exch": "NSE"
   },
   {
@@ -1300,6 +1261,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "HCG",
+    "company": "HealthCare Global Enterprises Ltd",
+    "verdict": "WATCH",
+    "conv": 2,
+    "mos": -51.3,
+    "buy_below": 248.0,
+    "sell_target": 559.0,
+    "current_price": 626.55,
+    "why": "WATCH \u00b7 \u2705 best: Brand and clinical reputation in oncology create patient stickiness and referral-network advantages \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW \u00b7 \ud83d\udcf0 2026-07-03: SEBI filing",
+    "symbol": "HCG",
+    "exch": "NSE"
+  },
+  {
     "ticker": "WENDT",
     "company": "Wendt (India) Ltd",
     "verdict": "WATCH",
@@ -1430,6 +1404,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "GODREJIND",
+    "company": "Godrej Industries Ltd",
+    "verdict": "WATCH",
+    "conv": 1,
+    "mos": 5.8,
+    "buy_below": 554.0,
+    "sell_target": 1421.0,
+    "current_price": 1160.7,
+    "why": "WATCH \u00b7 \u2705 best: Management is evaluated on capital allocation and shareholder treatment \u00b7 \u26a0\ufe0f worst: No durable moat or margin of safety at current price",
+    "symbol": "GODREJIND",
+    "exch": "NSE"
+  },
+  {
     "ticker": "BAJAJHLDNG",
     "company": "Bajaj Holdings & Investment Ltd",
     "verdict": "WATCH",
@@ -1495,6 +1482,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "INDIAMART",
+    "company": "IndiaMART InterMESH Ltd",
+    "verdict": "AVOID",
+    "conv": 4,
+    "mos": -80.3,
+    "buy_below": 983.0,
+    "sell_target": 1446.0,
+    "current_price": 2084.1,
+    "why": "IV-event re-grade: FILING (MATERIAL) 2026-07-03: Disclosure under SEBI Takeover Regulations. new IV \u20b91156 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)",
+    "symbol": "INDIAMART",
+    "exch": "NSE"
+  },
+  {
     "ticker": "DAMCAPITAL",
     "company": "DAM Capital Advisors Ltd",
     "verdict": "AVOID",
@@ -1505,6 +1505,19 @@
     "current_price": 154.99,
     "why": "AVOID \u00b7 \u2705 best: Strong returns persist due to a narrow but real trust-based moat in a tough market \u00b7 \u26a0\ufe0f worst: Key-man risk means the moat could vanish if senior leaders exit",
     "symbol": "DAMCAPITAL",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "ITC",
+    "company": "ITC Ltd",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": 0.2,
+    "buy_below": 218.0,
+    "sell_target": 340.0,
+    "current_price": 289.55,
+    "why": "AVOID \u00b7 \u2705 best: Cigarettes enjoy near-total pricing power and a dominant 75% market share in India \u00b7 \u26a0\ufe0f worst: Earnings rely on one product vulnerable to sudden tax hikes and regulatory shocks \u00b7 \ud83d\udcf0 2026-07-03: SEBI filing",
+    "symbol": "ITC",
     "exch": "NSE"
   },
   {
@@ -1586,32 +1599,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "CERA",
-    "company": "Cera Sanitaryware Ltd",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -14.5,
-    "buy_below": 3750.0,
-    "sell_target": 6750.0,
-    "current_price": 6373.5,
-    "why": "AVOID \u00b7 \u2705 best: Cera's brand and dealer network help command a premium over unbranded competitors \u00b7 \u26a0\ufe0f worst: Faucetware moat is thin since quality depends on third-party vendors, not engineering",
-    "symbol": "CERA",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "ITC",
-    "company": "ITC Ltd",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -14.9,
-    "buy_below": 218.0,
-    "sell_target": 340.0,
-    "current_price": 289.55,
-    "why": "AVOID \u00b7 \u2705 best: Cigarette business enjoys near-total pricing power and lasting market dominance \u00b7 \u26a0\ufe0f worst: Group profits rely almost entirely on one product with little margin of safety",
-    "symbol": "ITC",
-    "exch": "NSE"
-  },
-  {
     "ticker": "VOLTAMP",
     "company": "Voltamp Transformers Ltd",
     "verdict": "AVOID",
@@ -1651,16 +1638,16 @@
     "exch": "NSE"
   },
   {
-    "ticker": "BIKAJI",
-    "company": "Bikaji Foods International Ltd",
+    "ticker": "CERA",
+    "company": "Cera Sanitaryware Ltd",
     "verdict": "AVOID",
     "conv": 3,
-    "mos": -27.1,
-    "buy_below": 368.0,
-    "sell_target": 662.0,
-    "current_price": 660.75,
-    "why": "AVOID \u00b7 \u2705 best: The Bikaji brand lets them charge a premium for a daily staple snack \u00b7 \u26a0\ufe0f worst: Big FMCG rivals could erode Bikaji's growth in its core markets",
-    "symbol": "BIKAJI",
+    "mos": -27.5,
+    "buy_below": 3750.0,
+    "sell_target": 6750.0,
+    "current_price": 6373.5,
+    "why": "AVOID \u00b7 \u2705 best: Cera's strong brand and distribution depth support premium pricing over unorganised players \u00b7 \u26a0\ufe0f worst: Faucetware moat is thin since quality depends on third-party vendors, not Cera's control \u00b7 \ud83d\udcf0 2026-07-03: Credit Rating",
+    "symbol": "CERA",
     "exch": "NSE"
   },
   {
@@ -1729,19 +1716,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "ASTRAMICRO",
-    "company": "Astra Microwave Products Ltd",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -35.5,
-    "buy_below": 675.0,
-    "sell_target": 1150.0,
-    "current_price": 1689.9,
-    "why": "AVOID \u00b7 \u2705 best: Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics \u00b7 \u26a0\ufe0f worst: Stock trades 55% above intrinsic value and faces severe de-rating risk if growth disappoints \u00b7 \ud83d\udcf0 2026-03-31: ASTRAMICRO DII stake +0.7pp to 15.42%",
-    "symbol": "ASTRAMICRO",
-    "exch": "NSE"
-  },
-  {
     "ticker": "DATAPATTNS",
     "company": "Data Patterns (India) Ltd",
     "verdict": "AVOID",
@@ -1768,19 +1742,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "ANTHEM",
-    "company": "Anthem Biosciences Ltd",
-    "verdict": "AVOID",
-    "conv": 3,
-    "mos": -40.9,
-    "buy_below": 420.0,
-    "sell_target": 756.0,
-    "current_price": 794.75,
-    "why": "AVOID \u00b7 \u2705 best: High-margin, sticky contracts from unique fermentation and synthetic biology capabilities \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-03-31: ANTHEM DII stake +4pp to 11.55%",
-    "symbol": "ANTHEM",
-    "exch": "NSE"
-  },
-  {
     "ticker": "TATAELXSI",
     "company": "Tata Elxsi Ltd",
     "verdict": "AVOID",
@@ -1794,16 +1755,16 @@
     "exch": "NSE"
   },
   {
-    "ticker": "LAURUSLABS",
-    "company": "Laurus Labs Ltd",
+    "ticker": "ANTHEM",
+    "company": "Anthem Biosciences Ltd",
     "verdict": "AVOID",
     "conv": 3,
-    "mos": -41.4,
-    "buy_below": 611.0,
-    "sell_target": 1100.0,
-    "current_price": 1398.8,
-    "why": "AVOID \u00b7 \u2705 best: Global scale and regulatory approvals give a moat in ARV APIs and sticky CDMO relationships \u00b7 \u26a0\ufe0f worst: ARV API business faces ongoing price competition and risk of moat erosion",
-    "symbol": "LAURUSLABS",
+    "mos": -42.2,
+    "buy_below": 419.0,
+    "sell_target": 756.0,
+    "current_price": 794.75,
+    "why": "AVOID \u00b7 \u2705 best: High-margin, sticky contracts from unique fermentation and synthetic biology capabilities \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-07-03: Credit Rating",
+    "symbol": "ANTHEM",
     "exch": "NSE"
   },
   {
@@ -1837,11 +1798,11 @@
     "company": "Neuland Laboratories Ltd",
     "verdict": "AVOID",
     "conv": 3,
-    "mos": -66.0,
-    "buy_below": 10360.0,
+    "mos": -66.6,
+    "buy_below": 7770.0,
     "sell_target": 14465.0,
     "current_price": 17260.0,
-    "why": "AVOID \u00b7 \u2705 best: Peptide and commercial-stage CDMO work create stickier, higher-margin customer relationships \u00b7 \u26a0\ufe0f worst: High price far above intrinsic value with moat durability still unproven",
+    "why": "AVOID \u00b7 \u2705 best: Peptide and commercial-stage CDMO work create high-margin, sticky customer relationships \u00b7 \u26a0\ufe0f worst: Price is far above intrinsic value, so even best-case returns lag the index \u00b7 \ud83d\udcf0 2026-07-02: SEBI filing",
     "symbol": "NEULANDLAB",
     "exch": "NSE"
   },
@@ -1859,6 +1820,19 @@
     "exch": "NSE"
   },
   {
+    "ticker": "LAURUSLABS",
+    "company": "Laurus Labs Ltd",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -71.6,
+    "buy_below": 611.0,
+    "sell_target": 1100.0,
+    "current_price": 1398.8,
+    "why": "AVOID \u00b7 \u2705 best: Global scale and regulatory approvals anchor Laurus as the leading ARV API supplier \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with high ARV and CDMO concentration risk \u00b7 \ud83d\udcf0 2026-07-03: Credit Rating",
+    "symbol": "LAURUSLABS",
+    "exch": "NSE"
+  },
+  {
     "ticker": "MSUMI",
     "company": "Motherson Sumi Wiring India Ltd",
     "verdict": "AVOID",
@@ -1867,7 +1841,7 @@
     "buy_below": 16.0,
     "sell_target": 28.0,
     "current_price": 37.6,
-    "why": "SELL \u00b7 \u2705 best: Business passes moat and quality tests for long-term value \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no margin of safety",
+    "why": "SELL \u00b7 \u2705 best: Growing competitive advantage supports long-term earnings power \u00b7 \u26a0\ufe0f worst: Stock price far exceeds intrinsic value with no margin of safety \u00b7 \ud83d\udcf0 2026-07-02: Credit Rating",
     "symbol": "MSUMI",
     "exch": "NSE"
   },
@@ -1898,6 +1872,32 @@
     "exch": "NSE"
   },
   {
+    "ticker": "ASTRAMICRO",
+    "company": "Astra Microwave Products Ltd",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -87.8,
+    "buy_below": 675.0,
+    "sell_target": 1150.0,
+    "current_price": 1689.9,
+    "why": "AVOID \u00b7 \u2705 best: Design-in lock and scarce RF expertise make Astra hard to replace in defence electronics \u00b7 \u26a0\ufe0f worst: Stock trades far above intrinsic value with no pricing power and high customer concentration risk \u00b7 \ud83d\udcf0 2026-07-03: SEBI filing",
+    "symbol": "ASTRAMICRO",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "IKS",
+    "company": "Inventurus Knowledge Solutions Ltd (IKS Health)",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -185.4,
+    "buy_below": 441.0,
+    "sell_target": 736.0,
+    "current_price": 1678.4,
+    "why": "IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV \u20b9588 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)",
+    "symbol": "IKS",
+    "exch": "NSE"
+  },
+  {
     "ticker": "KFINTECH",
     "company": "KFin Technologies Ltd",
     "verdict": "AVOID",
@@ -1908,6 +1908,32 @@
     "current_price": 874.15,
     "why": "AVOID \u00b7 \u2705 best: Runs a fee-on-assets duopoly with high returns and low capital needs \u00b7 \u26a0\ufe0f worst: Stock price is far above intrinsic value, so margin of safety is lacking",
     "symbol": "KFINTECH",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "BIKAJI",
+    "company": "Bikaji Foods International Ltd",
+    "verdict": "AVOID",
+    "conv": 3,
+    "mos": -610.5,
+    "buy_below": 70.0,
+    "sell_target": 112.0,
+    "current_price": 660.75,
+    "why": "IV-event re-grade: DEAL (MATERIAL) 2026-07-02: Acquisition. new IV \u20b993 (method via 80; price-free). board: board says EXIT; col-N word AVOID does not contradict (not a buy)",
+    "symbol": "BIKAJI",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "HCLTECH",
+    "company": "HCL Technologies Ltd",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": 14.8,
+    "buy_below": 787.0,
+    "sell_target": 1750.0,
+    "current_price": 1117.9,
+    "why": "AVOID \u00b7 \u2705 best: ER&D and software segments have narrow moats with recurring revenue and owner-minded management \u00b7 \u26a0\ufe0f worst: AI-native delivery threatens to erode ITBS margins and compress the overall moat \u00b7 \ud83d\udcf0 2026-07-03: Bagging/Receiving of orders/contracts",
+    "symbol": "HCLTECH",
     "exch": "NSE"
   },
   {
@@ -2103,19 +2129,6 @@
     "current_price": 112.85,
     "why": "SELL \u00b7 \u2705 best: Owns most hotels and can earn steady fees as a specialised real-estate asset manager \u00b7 \u26a0\ufe0f worst: Heavy debt and asset inflation risk make profits fragile in a commoditised hotel market",
     "symbol": "LEMONTREE",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "HCLTECH",
-    "company": "HCL Technologies Ltd",
-    "verdict": "AVOID",
-    "conv": 2,
-    "mos": -16.7,
-    "buy_below": 788.0,
-    "sell_target": 1750.0,
-    "current_price": 1117.9,
-    "why": "AVOID \u00b7 \u2705 best: ER&D and software segments have narrow but defensible moats with recurring revenue streams \u00b7 \u26a0\ufe0f worst: AI and margin pressure are eroding the main business moat and threaten long-term returns",
-    "symbol": "HCLTECH",
     "exch": "NSE"
   },
   {
@@ -2348,7 +2361,7 @@
     "buy_below": 274.0,
     "sell_target": 616.0,
     "current_price": 638.4,
-    "why": "AVOID \u00b7 \u2705 best: Global scale in pyridine-chain chemicals gives some cost advantage in a tough industry \u00b7 \u26a0\ufe0f worst: Core business earns below its cost of capital and remains exposed to commodity cycles",
+    "why": "AVOID \u00b7 \u2705 best: Global scale in pyridine-chain chemicals gives some cost advantage in a tough market \u00b7 \u26a0\ufe0f worst: Returns on capital remain below the cost of capital in a cyclical, price-taking business \u00b7 \ud83d\udcf0 2026-07-03: SEBI filing",
     "symbol": "JUBLINGREA",
     "exch": "NSE"
   },
@@ -2461,25 +2474,12 @@
     "company": "RailTel Corporation of India Ltd",
     "verdict": "AVOID",
     "conv": 2,
-    "mos": -49.8,
+    "mos": -49.2,
     "buy_below": 129.0,
     "sell_target": 290.0,
     "current_price": 320.85,
-    "why": "AVOID \u00b7 \u2705 best: Pan-India optic-fibre network gives durable advantage in railway telecom services \u00b7 \u26a0\ufe0f worst: Heavy government control risks RailTel being sidelined or used as a cash cow",
+    "why": "AVOID \u00b7 \u2705 best: Owns a pan-India railway fibre network that competitors cannot easily replicate \u00b7 \u26a0\ufe0f worst: Current price offers no margin of safety despite PSU and governance risks \u00b7 \ud83d\udcf0 2026-07-02: Bagging/Receiving of orders/contracts",
     "symbol": "RAILTEL",
-    "exch": "NSE"
-  },
-  {
-    "ticker": "TEXRAIL",
-    "company": "Texmaco Rail & Engineering Ltd",
-    "verdict": "AVOID",
-    "conv": 2,
-    "mos": -52.0,
-    "buy_below": 45.0,
-    "sell_target": 103.0,
-    "current_price": 114.24,
-    "why": "SELL \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: NEEDS_REVIEW",
-    "symbol": "TEXRAIL",
     "exch": "NSE"
   },
   {
@@ -2493,6 +2493,19 @@
     "current_price": 392.0,
     "why": "AVOID \u00b7 \u2705 best: Silver-plated busbar certifications create real switching costs for OEM customers \u00b7 \u26a0\ufe0f worst: Thin margins and volatile commodity prices make profits highly sensitive and risky",
     "symbol": "BHAGYANGR",
+    "exch": "NSE"
+  },
+  {
+    "ticker": "TEXRAIL",
+    "company": "Texmaco Rail & Engineering Ltd",
+    "verdict": "AVOID",
+    "conv": 2,
+    "mos": -52.3,
+    "buy_below": 45.0,
+    "sell_target": 103.0,
+    "current_price": 114.24,
+    "why": "SELL \u00b7 \u2705 best: Rail-infra EPC and signalling are growing, higher-margin segments diversifying the business \u00b7 \u26a0\ufe0f worst: Through-cycle returns stay low while the market prices in a cyclical super-cycle \u00b7 \ud83d\udcf0 2026-07-02: Bagging/Receiving of orders/contracts",
+    "symbol": "TEXRAIL",
     "exch": "NSE"
   },
   {
@@ -2977,19 +2990,6 @@
     "exch": "NSE"
   },
   {
-    "ticker": "GODREJIND",
-    "company": "Godrej Industries Ltd",
-    "verdict": "AVOID",
-    "conv": 1,
-    "mos": 5.8,
-    "buy_below": 554.0,
-    "sell_target": 1421.0,
-    "current_price": 1160.7,
-    "why": "SELL \u00b7 \u2705 best: Management quality is assessed by capital allocation and owner treatment \u00b7 \u26a0\ufe0f worst: No durable moat and margin of safety is deeply negative",
-    "symbol": "GODREJIND",
-    "exch": "NSE"
-  },
-  {
     "ticker": "NHPC",
     "company": "NHPC Ltd",
     "verdict": "AVOID",
@@ -3037,7 +3037,7 @@
     "buy_below": 171.0,
     "sell_target": 513.0,
     "current_price": 542.7,
-    "why": "SELL \u00b7 \u2705 best: Management shows some focus on owner earnings and capital allocation \u00b7 \u26a0\ufe0f worst: No durable moat and shares trade far above intrinsic value \u00b7 \ud83d\udcf0 2026-06-30: BRIGADE DII stake +0.8pp to 25.53%",
+    "why": "SELL \u00b7 \u2705 best: NEEDS_REVIEW \u00b7 \u26a0\ufe0f worst: No durable moat and shares trade far above intrinsic value \u00b7 \ud83d\udcf0 2026-06-30: BRIGADE DII stake +0.8pp to 25.53%",
     "symbol": "BRIGADE",
     "exch": "NSE"
   },
