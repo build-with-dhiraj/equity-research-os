@@ -4,7 +4,7 @@ kind: heuristic
 mentor: desk-synthesis
 themes: ["[[margin-of-safety]]", "[[temperament-and-patience]]"]
 source_note: "[[grilling-exercise-2026-06-17]]"
-status: draft
+status: reviewed
 created: 2026-06-17
 distillation_path: grilling-synthesis
 source_layer: desk-synthesis

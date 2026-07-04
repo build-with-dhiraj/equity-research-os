@@ -4,7 +4,7 @@ kind: heuristic
 mentor: desk-synthesis
 themes: ["[[moats]]", "[[capital-allocation]]", "[[intrinsic-value]]"]
 source_note: "[[grilling-exercise-2026-06-17]]"
-status: draft
+status: reviewed
 created: 2026-07-03
 distillation_path: grilling-synthesis
 source_layer: desk-synthesis

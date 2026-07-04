@@ -4,7 +4,7 @@ kind: technical
 mentor: desk-synthesis
 themes: ["[[intrinsic-value]]", "[[moats]]"]
 source_note: "[[grilling-exercise-2026-06-17]]"
-status: draft
+status: reviewed
 created: 2026-06-17
 distillation_path: grilling-synthesis
 source_layer: desk-synthesis
