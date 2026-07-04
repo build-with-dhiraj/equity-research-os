@@ -89,6 +89,13 @@ SHEET_WRITE_FAIL_FILE="${STATE_DIR}/news_refresh.sheet_write_fail"
 # cleared at the START of each cycle so THIS run's audit alone decides them.
 DASHBOARD_DRIFT_MARKER="${STATE_DIR}/news_refresh.dashboard_drift"
 DASHBOARD_CONSISTENCY_REPORT="${STATE_DIR}/dashboard_consistency_report.json"
+# Brain-reverted marker (PW-7): written by stage 3b when a post-L1 index rebuild drops
+# Recall@10 below the HARD floor and the pre-rebuild LanceDB backup is restored. Its PRESENCE
+# means the LIVE brain is the LAST-GOOD index, NOT this cycle's rebuild — a degraded rebuild
+# was caught and rolled back instead of being served. The heartbeat's brain-reverted probe reads
+# it. Like DEGRADED / dashboard-drift it is CLEARED at cycle start so only THIS run's rebuild
+# decides it. Distinct from DEGRADED (stale INPUT) — this is a degraded OUTPUT (bad rebuild).
+BRAIN_REVERTED_MARKER="${STATE_DIR}/news_refresh.brain_reverted"
 
 CEILING="${REFRESH_TOKEN_CEILING:-200000}"
 
@@ -160,6 +167,10 @@ rm -f "${SHEET_WRITE_FAIL_FILE}" 2>/dev/null || true
 # audit alone decides it — a past drift never perpetually wedges the drift probe once the board is
 # reconciled. (Only the MARKER is cleared here; the report JSON is overwritten in place by 81.)
 rm -f "${DASHBOARD_DRIFT_MARKER}" 2>/dev/null || true
+# Same lifecycle for the brain-reverted marker (PW-7): clear it now so THIS cycle's stage-3b
+# rebuild alone decides it — a past revert never perpetually wedges the brain-reverted probe once
+# a later rebuild is healthy again.
+rm -f "${BRAIN_REVERTED_MARKER}" 2>/dev/null || true
 
 # ---------------------------------------------------------------------------
 # (1b) BUILD SWEEP UNIVERSE — re-derive the FULL Action Dashboard (~241) from the LIVE
@@ -323,11 +334,32 @@ ORCH=$?
 log "[stage 3] 71 orchestrate (${APPLY_FLAG:-dry-run}) exit=${ORCH}"
 
 # ---------------------------------------------------------------------------
-# (3b) REINDEX + RECALL GATE — only when REFRESH_APPLY is on AND 71 actually applied ≥1
-#      L1 head edit THIS run. An L1 head edit mutates a dossier's one-line-thesis /
-#      head-window, which is embedded in the brain; we must rebuild the LanceDB index and
-#      re-prove retrieval quality before publishing. If Recall@10 < 0.95 we DO NOT publish
-#      (skip stage 4) — a degraded brain is a stop condition.
+# (3b) REINDEX + RECALL GATE (PW-7 canary hardening) — only when REFRESH_APPLY is on AND 71
+#      actually applied ≥1 L1 head edit THIS run. An L1 head edit mutates a dossier's
+#      one-line-thesis / head-window, which is embedded in the brain; we must rebuild the LanceDB
+#      index and re-prove retrieval quality before publishing.
+#
+#      BEFORE PW-7 the rebuild was IN-PLACE and a recall drop only set SKIP_PUBLISH — the DEGRADED
+#      index STAYED LIVE, serving the :8077 daemon a worse brain until the next healthy cycle. PW-7
+#      makes the rebuild ATOMIC + REVERTIBLE and grades recall on a 3-band alarm:
+#
+#        BACKUP: cp -R the live LanceDB dir to a gitignored snapshot (vault/.lancedb.snapshot-<ts>)
+#                BEFORE the rebuild. Restore = replace the dir with the snapshot -> byte-identical
+#                last-good index (the restore test hashes before/after to prove it).
+#
+#        ALARM BAND (graded on the committed gold-set, recall_at_k):
+#          recall >= 0.95  -> HEALTHY. publish proceeds. (unchanged publish floor)
+#          0.93 <= r < 0.95-> WITHHOLD publish (SKIP_PUBLISH) — as before; new index kept, no revert.
+#          0.90 <= r < 0.93-> WARN. log + write brain-reverted-band WARN marker; keep the new index
+#                             (a warn is a heads-up, not a rollback); SKIP_PUBLISH. NO revert.
+#          r < 0.90        -> HARD-FAIL. RESTORE the backup (last-good index goes back LIVE), log
+#                             BRAIN-REVERTED, write the brain-reverted marker (heartbeat probe input);
+#                             SKIP_PUBLISH. The degraded rebuild NEVER serves the daemon.
+#          r == ERR (artifact unreadable) -> treated as HARD-FAIL (fail-closed): restore + revert.
+#
+#      Thresholds are deliberately BELOW the 0.95 publish floor: a 0.93–0.95 dip withholds publish
+#      but is common enough (rank churn on a legit head edit) that reverting on it would thrash the
+#      index; a <0.90 collapse is a genuinely broken rebuild that must not be served.
 #
 #      "≥1 L1 applied" SIGNAL (most reliable): 71 appends one JSON row per action to
 #      refresh_log.jsonl. A REAL applied L1 row has status exactly "applied-L1" (the
@@ -359,6 +391,20 @@ if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ] && [ "${APPLI
   GOLD="${REPO_ROOT}/data/manifests/vault-gold.jsonl"
   RECALL_ARTIFACT="${REPO_ROOT}/data/manifests/recall-lancedb-after.json"
 
+  # PW-7 (1): BACK UP the live index BEFORE the rebuild, so a degraded rebuild can be rolled back
+  # to the byte-identical last-good index. The snapshot path is gitignored (vault/.lancedb.snapshot-*).
+  # cp -R preserves the directory contents exactly; restore = swap the dir back.
+  BACKUP="${VAULT}/.lancedb.snapshot-$(date '+%Y%m%d%H%M%S')"
+  BACKED_UP=0
+  if [ -d "${LANCEDB}" ]; then
+    if cp -R "${LANCEDB}" "${BACKUP}" 2>>"${LOG}"; then
+      BACKED_UP=1
+      log "[stage 3b] backed up live index -> ${BACKUP} (pre-rebuild last-good)"
+    else
+      log "[stage 3b] WARNING: index backup FAILED — a bad rebuild cannot be reverted this cycle"
+    fi
+  fi
+
   "${PY}" "${SCRIPTS}/26_build_lancedb_index.py" --vault "${VAULT}" --db "${LANCEDB}" --sidecar "${SIDECAR}" >> "${LOG}" 2>&1
   REIDX=$?
   log "[stage 3b] 26 reindex exit=${REIDX}"
@@ -371,7 +417,7 @@ if [ "${REFRESH_APPLY:-0}" != "0" ] && [ -n "${REFRESH_APPLY:-}" ] && [ "${APPLI
   EVAL=$?
   log "[stage 3b] obsidian-brain-eval score exit=${EVAL}"
 
-  # Read recall_at_k and enforce the ≥0.95 floor (mirrors 72's RECALL_FLOOR).
+  # Read recall_at_k.
   RECALL=$("${PY}" - "${RECALL_ARTIFACT}" <<'PYEOF'
 import json, sys
 try:
@@ -382,19 +428,60 @@ except Exception:
 PYEOF
 )
   REINDEX_DONE=1
-  log "[stage 3b] Recall@10=${RECALL} (floor 0.95)"
-  if [ "${RECALL}" = "ERR" ]; then
-    log "[stage 3b] recall artifact unreadable — SKIPPING publish (stage 4)"
-    SKIP_PUBLISH=1
-  else
-    BELOW=$("${PY}" -c "import sys; print('1' if float('${RECALL}') < 0.95 else '0')" 2>/dev/null || echo 1)
-    if [ "${BELOW}" = "1" ]; then
-      log "[stage 3b] Recall@10=${RECALL} < 0.95 — brain DEGRADED. SKIPPING publish (stage 4)."
-      SKIP_PUBLISH=1
-    else
+  log "[stage 3b] Recall@10=${RECALL} (publish floor 0.95, warn 0.93, hard-fail/revert 0.90)"
+
+  # Classify recall into the alarm band (see block header). BAND ∈ {healthy, withhold, warn, revert}.
+  BAND=$("${PY}" -c "
+import sys
+r = '${RECALL}'
+try:
+    v = float(r)
+except Exception:
+    print('revert'); sys.exit()   # ERR -> fail-closed (revert)
+if v >= 0.95: print('healthy')
+elif v >= 0.93: print('withhold')
+elif v >= 0.90: print('warn')
+else: print('revert')
+" 2>/dev/null || echo revert)
+
+  case "${BAND}" in
+    healthy)
       log "[stage 3b] Recall@10=${RECALL} >= 0.95 — brain healthy, proceeding to publish."
-    fi
-  fi
+      ;;
+    withhold)
+      SKIP_PUBLISH=1
+      log "[stage 3b] Recall@10=${RECALL} in [0.93,0.95) — below publish floor. WITHHOLD publish; new index kept, NO revert."
+      ;;
+    warn)
+      SKIP_PUBLISH=1
+      log "[stage 3b] Recall@10=${RECALL} in [0.90,0.93) — WARN. new index kept (no revert); withholding publish."
+      printf 'brain-reverted WARN %s\nrecall_at_10=%s band=warn (>=0.90,<0.93) — new index kept, publish withheld, NO revert\n' \
+        "$(date '+%Y-%m-%dT%H:%M:%S%z')" "${RECALL}" > "${BRAIN_REVERTED_MARKER}" 2>/dev/null || true
+      ;;
+    revert|*)
+      SKIP_PUBLISH=1
+      if [ "${BACKED_UP}" = "1" ]; then
+        # Restore the byte-identical last-good index: remove the degraded rebuild, move the snapshot
+        # back into place. rm -rf + mv (not cp) so the restored dir IS the backup, exactly.
+        rm -rf "${LANCEDB}" 2>>"${LOG}"
+        if mv "${BACKUP}" "${LANCEDB}" 2>>"${LOG}"; then
+          BACKED_UP=0   # snapshot consumed by the restore
+          log "[stage 3b] Recall@10=${RECALL} < 0.90 — HARD-FAIL. BRAIN-REVERTED: restored last-good index (byte-identical). Degraded rebuild NOT served."
+        else
+          log "[stage 3b] Recall@10=${RECALL} < 0.90 — HARD-FAIL but RESTORE FAILED (mv). Degraded index may still be live — MANUAL restore needed."
+        fi
+      else
+        log "[stage 3b] Recall@10=${RECALL} < 0.90 — HARD-FAIL but NO backup to restore. Degraded index is live — publish withheld, MANUAL rebuild needed."
+      fi
+      printf 'brain-reverted %s\nrecall_at_10=%s band=revert (<0.90) — restored last-good index (backup_present=%s)\n' \
+        "$(date '+%Y-%m-%dT%H:%M:%S%z')" "${RECALL}" "$([ "${BACKED_UP}" = "0" ] && echo yes || echo no)" \
+        > "${BRAIN_REVERTED_MARKER}" 2>/dev/null || true
+      ;;
+  esac
+
+  # Housekeeping: on a healthy/withhold/warn outcome the pre-rebuild snapshot is no longer the live
+  # index — drop it (the revert branch already consumed it via mv). Keeps snapshots from piling up.
+  [ "${BACKED_UP}" = "1" ] && rm -rf "${BACKUP}" 2>/dev/null || true
 else
   log "[stage 3b] reindex skipped (apply=${REFRESH_APPLY:-0}, applied-L1-this-run=${APPLIED_L1_THIS_RUN})"
 fi

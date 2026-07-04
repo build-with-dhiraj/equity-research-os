@@ -34,6 +34,10 @@ refines:
 - '[[reserve-conservatively-for-worst-case]]'
 source_count: 1
 canonical_weight: 1.0
+retrieval_terms:
+- 'evaluating an insurance business model'
+- 'key principles of insurance risk management'
+- 'conservative worst-case loss reserving'
 ---
 
 # Insurance reserves should be set conservatively, often on a worst-case basis, to ensure financial strength and protect against unforeseen risks.
