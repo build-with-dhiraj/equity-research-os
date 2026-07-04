@@ -4,6 +4,14 @@
 vault/.lancedb/
 vault/.lancedb.snapshot-*/
 data/state/
+# PW-21 tracked/cache split — the DECISION LEDGER (data/ledger/) is the append-only,
+# git-TRACKED, nightly-backed-up system of record for grade changes. It is a SIBLING of
+# the gitignored data/state/ cache above and is intentionally NOT ignored: the whole point
+# is that it survives a laptop wipe. The block below is documentation, not an override —
+# data/ledger/ is already outside the data/state/ ignore, so its .jsonl + README + RESTORE.md
+# + _EXAMPLE.jsonl are tracked by default. Do NOT add data/ledger/ to this ignore file.
+# (See data/ledger/README.md for the full contract.)
+!data/ledger/
 # brain-daemon / runtime logs (not source; *.log already covers *.log but not *.out)
 logs/
 data/apify_runs/

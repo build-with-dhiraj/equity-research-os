@@ -75,6 +75,23 @@ BACKUP_ROOT = REPO_ROOT / "data" / "state" / "rerank_backups"
 # 82 is the LAST line of defense here (belt-and-braces to 73's stage-3c gate). See run_guard().
 DEGRADED_FLAG = REPO_ROOT / "data" / "state" / "DEGRADED"
 
+
+def _default_ledger_emit():
+    """Resolve the PW-21 decision-ledger writer for a REAL run: decision_ledger.emit
+    (append-only data/ledger/decision_ledger.jsonl). A module-level indirection — NOT an
+    inline import in run_guard — so test_mode() can pin it to a no-op for the WHOLE
+    self-test (the same globals()-pinning pattern as DEGRADED_FLAG above): without the pin,
+    every RERANK_AUTO=1 success-path test that doesn't inject ledger_emit would write its
+    FIXTURE rank rows into the REAL tracked ledger. Returns None (loud) if the module is
+    unavailable — the publish is already verified by then and must not be aborted."""
+    try:
+        import decision_ledger  # resolves via SCRIPT_DIR on sys.path (as dossier_fm does)
+        return decision_ledger.emit
+    except Exception as exc:  # noqa: BLE001
+        print(f"[82][LEDGER][WARN] could not import decision_ledger ({exc}); "
+              f"skipping ledger (re-rank already published + verified)", file=sys.stderr)
+        return None
+
 SPREADSHEET_ID = "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY"
 # The THREE tabs a re-rank touches (backed up before any write).
 TABS = {
@@ -734,7 +751,8 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
               read_current=None, build_order=None, do_publish=None,
               read_tabs=None,
               backup_dir: Path | None = None,
-              degraded_flag: Path | None = None) -> dict:
+              degraded_flag: Path | None = None,
+              ledger_emit=None) -> dict:
     """Guarded Stage-6 publish orchestration.
 
     Steps (RERANK_AUTO default OFF):
@@ -961,6 +979,29 @@ def run_guard(*, tag: str, dossiers=None, runner=subprocess.run,
 
     print("[82] LIVE publish OK; post-write consistency re-asserted PASS "
           "(set integrity + verdict/conv vs oracle + col-N vs oracle + all-3-tabs order).")
+
+    # ---- PW-21 DECISION LEDGER: record the rank changes this re-rank PUBLISHED. ----
+    # We are here only AFTER wrote_live=True AND all four post-write consistency checks
+    # passed, so every rank delta in check.rank_changes was actually applied to the LOCKED
+    # dashboard and verified. One append-only row per ticker (field=rank, actor=rerank,
+    # trigger=null — a re-rank is a consequence of prior graded-field changes, not a single
+    # event). Best-effort: a ledger failure is loud but must NEVER abort or revert a
+    # correctly-published, already-verified re-rank.
+    if ledger_emit is None:
+        ledger_emit = _default_ledger_emit()
+    if ledger_emit is not None:
+        recorded = 0
+        for t, old_r, new_r in result.get("rank_changes", []):
+            try:
+                if ledger_emit(ticker=t, field="rank", old=old_r, new=new_r,
+                               trigger_event_id=None, actor="rerank"):
+                    recorded += 1
+            except Exception as exc:  # noqa: BLE001 — audit is best-effort by contract
+                print(f"[82][LEDGER][WARN] failed to record rank change {t} "
+                      f"{old_r}->{new_r}: {exc} (re-rank NOT aborted)", file=sys.stderr)
+        result["ledger_rows"] = recorded
+        print(f"[82] decision ledger: recorded {recorded} rank-change row(s).")
+
     return result
 
 
@@ -1198,6 +1239,16 @@ def test_mode() -> int:
     _absent_degraded = Path(_tempfile.mkdtemp(prefix="rerank_nodegraded_")) / "DEGRADED"
     globals()["DEGRADED_FLAG"] = _absent_degraded
 
+    # PW-21: pin the module's default ledger resolver to a NO-OP for the whole self-test
+    # (same pinning pattern as DEGRADED_FLAG above). Without this, every RERANK_AUTO=1
+    # success-path test that does not inject its own ledger_emit would fall through to the
+    # REAL decision_ledger.emit and append FIXTURE rank rows to the real tracked ledger.
+    # The dedicated PW-21 tests below inject their own capturing/raising emitters, which
+    # take precedence over this default. Restored alongside DEGRADED_FLAG at the end.
+    _saved_ledger_default = globals()["_default_ledger_emit"]
+    globals()["_default_ledger_emit"] = lambda: (
+        lambda *, ticker, field, old, new, trigger_event_id, actor: True)
+
     # A synthetic CURRENT dashboard (3 names) and the dossier oracle that matches it.
     current = [
         {"ticker": "IGI", "rank": 1, "verdict": "WATCH", "conv": 4, "iv_base": 400,
@@ -1297,11 +1348,22 @@ def test_mode() -> int:
     print("\n--- (v-b) RERANK_AUTO=1 + safe reorder -> guarded live publish path ---")
     publish_called["hit"] = False
     os.environ["RERANK_AUTO"] = "1"
+    # PW-21: a CAPTURING ledger emitter (same signature as decision_ledger.emit). The safe
+    # pure_reorder moves 2 ranks (AWL 3->2, BEL 2->3), so a successful guarded publish must
+    # append EXACTLY 2 rank-change rows (actor=rerank, trigger=null).
+    ledger_sink: list = []
+
+    def _capturing_ledger(*, ticker, field, old, new, trigger_event_id, actor):
+        ledger_sink.append({"ticker": ticker, "field": field, "old": old, "new": new,
+                            "trigger_event_id": trigger_event_id, "actor": actor})
+        return True
+
     try:
         res2 = run_guard(tag="selftest", dossiers=fake_dossiers,
                          read_current=lambda: current,        # post-write read == proposed-safe
                          build_order=lambda tag: pure_reorder,
-                         do_publish=fake_publish)
+                         do_publish=fake_publish,
+                         ledger_emit=_capturing_ledger)
     finally:
         os.environ.pop("RERANK_AUTO", None)
     # NOTE: post-write read returns `current` (unchanged names/verdicts) which still satisfies
@@ -1313,6 +1375,43 @@ def test_mode() -> int:
     # the clean post-write grid (== current) must NOT trip the new direct-oracle check either.
     check("(v-b) clean post-write grid does NOT trip the verdict/conv oracle check",
           assert_after_matches_oracle(current, expected).ok is True)
+    # PW-21 ledger: exactly 2 rank-change rows appended, all actor=rerank, trigger=null.
+    check("(v-b) PW-21: 2 rank-change ledger rows recorded (AWL 3->2, BEL 2->3)",
+          len(ledger_sink) == 2 and res2.get("ledger_rows") == 2)
+    check("(v-b) PW-21: every ledger row is field=rank actor=rerank trigger=null",
+          all(r["field"] == "rank" and r["actor"] == "rerank"
+              and r["trigger_event_id"] is None for r in ledger_sink))
+    _awl = next((r for r in ledger_sink if r["ticker"] == "AWL"), None)
+    _bel = next((r for r in ledger_sink if r["ticker"] == "BEL"), None)
+    check("(v-b) PW-21: AWL row old=3 new=2, BEL row old=2 new=3 (exact deltas)",
+          _awl is not None and _awl["old"] == 3 and _awl["new"] == 2
+          and _bel is not None and _bel["old"] == 2 and _bel["new"] == 3)
+
+    # ---- (v-b2) a ledger-write FAILURE is loud but NEVER aborts/reverts a verified publish ----
+    print("\n--- (v-b2) PW-21: ledger emitter raising must NOT abort a verified re-rank ---")
+    publish_called["hit"] = False
+    os.environ["RERANK_AUTO"] = "1"
+
+    def _raising_ledger(*, ticker, field, old, new, trigger_event_id, actor):
+        raise RuntimeError("simulated ledger I/O failure")
+
+    ledger_crashed = False
+    try:
+        res2b = run_guard(tag="selftest", dossiers=fake_dossiers,
+                          read_current=lambda: current,
+                          build_order=lambda tag: pure_reorder,
+                          do_publish=fake_publish,
+                          ledger_emit=_raising_ledger)
+    except Exception:
+        ledger_crashed = True
+    finally:
+        os.environ.pop("RERANK_AUTO", None)
+    check("(v-b2) ledger emitter raising did NOT propagate (run_guard returned)",
+          ledger_crashed is False)
+    check("(v-b2) publish still succeeded + verified (wrote_live=True, ok=True)",
+          res2b["wrote_live"] is True and res2b["ok"] is True)
+    check("(v-b2) ledger_rows==0 recorded on the failing emitter (loud, contained)",
+          res2b.get("ledger_rows") == 0)
 
     # ---- (vi-oracle) assert_after_matches_oracle PURE unit tests (post-write blind-spot) ----
     print("\n--- (vi-oracle) assert_after_matches_oracle: direct after-grid vs oracle ---")
@@ -2040,8 +2139,9 @@ def test_mode() -> int:
           'env["COMP_ORDER_FILE"] = comp_order_file' in _lp_src
           and 'comp_order_{tag}.json' in _lp_src)
 
-    # restore the pinned module DEGRADED_FLAG default.
+    # restore the pinned module DEGRADED_FLAG + PW-21 ledger-resolver defaults.
     globals()["DEGRADED_FLAG"] = _saved_degraded_default
+    globals()["_default_ledger_emit"] = _saved_ledger_default
 
     print("\n" + "=" * 70)
     print("ALL SELF-TESTS PASSED" if ok else "SELF-TESTS FAILED")
