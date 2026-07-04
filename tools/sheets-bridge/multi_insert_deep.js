@@ -36,7 +36,7 @@ console.log(`order file: ${ORDER_FILE}`);
 const order = JSON.parse(await fs.readFile(ORDER_FILE, "utf8"));
 const newRows = JSON.parse(await fs.readFile(DEEP_ROWS_FILE, "utf8")); // {TICKER:[22 vals B..W]}
 
-const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:W400`, valueRenderOption: "UNFORMATTED_VALUE" });
+const cur = await sheets.spreadsheets.values.get({ spreadsheetId: SS, range: `'${SHEET}'!A2:W600`, valueRenderOption: "UNFORMATTED_VALUE" });
 const rows = (cur.data.values || []).filter(r => r.length && /^\d+$/.test(String(r[0]))).map(r => { const x = r.slice(); while (x.length < 23) x.push(""); return x; });
 const byTicker = {};
 for (const r of rows) byTicker[r[1]] = r;

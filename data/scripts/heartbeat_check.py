@@ -74,6 +74,10 @@ DASHBOARD_DRIFT = STATE / "news_refresh.dashboard_drift"
 # or flagged). Distinct from DEGRADED (stale INPUT): this is a degraded OUTPUT (bad rebuild). Cleared
 # at cycle start; fires on presence, quiet when absent (healthy rebuild). Same marker-probe pattern.
 BRAIN_REVERTED = STATE / "news_refresh.brain_reverted"
+# PW-37 probe: 82_rerank_guard wrote news_refresh.rerank_corrupt when _auto_revert
+# returned False (LOCKED sheet may be mid-corruption). NOT cleared at cycle start —
+# operator must restore manually then clear. Distinct from sheet-write-fail (clean abort).
+RERANK_CORRUPT = STATE / "news_refresh.rerank_corrupt"
 # PW-12 probe: 44_price_alerts daily buy-zone crossing checker (com.invest.price-alerts @ 16:00 IST).
 PRICE_ALERT_STATE = STATE / "price_alert_state.json"
 PRICE_ALERT_CRON_LOG = STATE / "price_alerts.cron.log"
@@ -191,6 +195,7 @@ def collect_reasons(
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
     brain_reverted_path: Path = BRAIN_REVERTED,
+    rerank_corrupt_path: Path = RERANK_CORRUPT,
     price_alert_state_path: Path = PRICE_ALERT_STATE,
     price_alert_cron_log_path: Path = PRICE_ALERT_CRON_LOG,
     price_alert_max_age_hours: float = PRICE_ALERT_MAX_AGE_HOURS,
@@ -391,6 +396,23 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"brain-reverted (marker check failed: {e})")
 
+
+    # (i) RERANK CORRUPT (PW-37): 82 wrote news_refresh.rerank_corrupt when programmatic
+    #     auto-revert failed after a re-rank write anomaly — the LOCKED sheet may be mid-
+    #     corruption. Marker persists until operator clears (NOT cleared at cycle start).
+    try:
+        if rerank_corrupt_path.exists():
+            first_line = ""
+            try:
+                body = rerank_corrupt_path.read_text(encoding="utf-8").strip()
+                first_line = body.splitlines()[0].strip() if body else ""
+            except Exception:  # noqa: BLE001
+                first_line = "(marker present, body unreadable)"
+            first_line = first_line or "(marker present, empty)"
+            reasons.append(f"rerank-corrupt: {first_line}")
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"rerank-corrupt (marker check failed: {e})")
+
     # (h) PRICE ALERTS STALE (PW-12): 44_price_alerts has not run recently. The LaunchAgent
     #     com.invest.price-alerts fires daily at 16:00 IST and writes price_alert_state.json
     #     (`updated` = local naive 'YYYY-MM-DD HH:MM'). We also accept a fresh cron-log mtime as
@@ -443,6 +465,7 @@ def run_check(
     sheet_write_fail_path: Path = SHEET_WRITE_FAIL,
     dashboard_drift_path: Path = DASHBOARD_DRIFT,
     brain_reverted_path: Path = BRAIN_REVERTED,
+    rerank_corrupt_path: Path = RERANK_CORRUPT,
     price_alert_state_path: Path = PRICE_ALERT_STATE,
     price_alert_cron_log_path: Path = PRICE_ALERT_CRON_LOG,
     price_alert_max_age_hours: float = PRICE_ALERT_MAX_AGE_HOURS,
@@ -462,6 +485,7 @@ def run_check(
         sheet_write_fail_path=sheet_write_fail_path,
         dashboard_drift_path=dashboard_drift_path,
         brain_reverted_path=brain_reverted_path,
+        rerank_corrupt_path=rerank_corrupt_path,
         price_alert_state_path=price_alert_state_path,
         price_alert_cron_log_path=price_alert_cron_log_path,
         price_alert_max_age_hours=price_alert_max_age_hours,
@@ -571,6 +595,8 @@ def _run_tests() -> int:
             kw["dashboard_drift_path"] = state / "news_refresh.dashboard_drift"  # absent == clean
         if "brain_reverted_path" not in kw:
             kw["brain_reverted_path"] = state / "news_refresh.brain_reverted"  # absent == healthy rebuild
+        if "rerank_corrupt_path" not in kw:
+            kw["rerank_corrupt_path"] = state / "news_refresh.rerank_corrupt"  # absent == no corrupt re-rank
         if "price_alert_state_path" not in kw:
             # Fresh price-alert state (naive local ts like 44_price_alerts writes).
             pa = state / "price_alert_state.json"
@@ -1019,7 +1045,43 @@ def _run_tests() -> int:
         check("(PW-7 g) no brain-reverted marker (healthy rebuild) -> exit 0 (no alert)", rc == 0)
         check("(PW-7 g) no brain-reverted marker -> no notification", len(notifier.calls) == 0)
 
-    # --- Test 13 (PW-12 probe h): stale/missing price-alert run alerts; fresh state is quiet.
+
+    # --- Test 13 (PW-37 probe i): rerank-corrupt MARKER present (82 auto-revert failed) -> alert.
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        rc_marker = tmp / "news_refresh.rerank_corrupt"
+        rc_marker.write_text("RERANK_CORRUPT 2026-07-04T10:00:00+05:30\nreason: post-write revert failed\n", encoding="utf-8")
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            rerank_corrupt_path=rc_marker,
+        )
+        check("(PW-37 i) rerank-corrupt marker present -> exit 1", rc == 1)
+        check("(PW-37 i) rerank-corrupt marker present -> notified", len(notifier.calls) == 1)
+        check(
+            "(PW-37 i) rerank-corrupt marker -> reason surfaced",
+            bool(notifier.calls) and "rerank-corrupt:" in notifier.calls[0][1],
+        )
+
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        ls, dg, nd, lg = make_env(tmp)
+        ls.write_text(iso(FIXED_NOW), encoding="utf-8")
+        write_fresh_dump(nd, FIXED_NOW)
+        notifier = FakeNotifier()
+        rc = _run(
+            max_age_hours=30, notifier=notifier, now=FIXED_NOW,
+            last_success_path=ls, degraded_path=dg, news_dump_path=nd, log_path=lg,
+            rerank_corrupt_path=tmp / "absent.rerank_corrupt",
+        )
+        check("(PW-37 i) no rerank-corrupt marker -> exit 0 (no alert)", rc == 0)
+        check("(PW-37 i) no rerank-corrupt marker -> no notification", len(notifier.calls) == 0)
+
+    # --- Test 14 (PW-12 probe h): stale/missing price-alert run alerts; fresh state is quiet.
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
         ls, dg, nd, lg = make_env(tmp)
