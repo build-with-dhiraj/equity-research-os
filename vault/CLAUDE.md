@@ -21,7 +21,7 @@ Three core uses:
 
 1. **Wisdom storage** — verbatim sources (letters, speeches, interview transcripts) in `mentors/<slug>/raw/`
 2. **Distilled principles** — atomic, one-claim-per-note notes in `mentors/<slug>/atomic/`
-3. **Position citation backbone** — every stock thesis in `positions/` cites the specific principles its conviction rests on
+3. **Dossier citation backbone** — every stock thesis is a dossier in `research/dossiers/<TICKER>.md` (`note_type: dossier`) whose frontmatter carries the live verdict / conviction / IV / margin-of-safety and a `cites_principles` array naming the specific principles its conviction rests on
 
 ## 2. Folder Structure
 
@@ -34,7 +34,8 @@ vault/
 │   └── templates/
 │       ├── atomic.md
 │       ├── raw.md
-│       └── position.md
+│       ├── candidate-dossier.md      (the live stock-thesis template)
+│       └── position.md               (RETIRED v1 template — see §3)
 ├── mentors/
 │   ├── charlie-munger/
 │   │   ├── _index.md
@@ -59,8 +60,10 @@ vault/
 │   ├── inversion.md
 │   ├── quality-vs-price.md
 │   └── intrinsic-value.md
-└── positions/                         (your stock theses)
-    └── README.md
+├── research/
+│   └── dossiers/                      (the canonical stock-thesis layer — one <TICKER>.md per company, note_type: dossier)
+└── _archive/
+    └── positions/                     (RETIRED v1 stock theses — see §3; do not update)
 ```
 
 ## 3. Note Types (the `note_type` ontology)
@@ -74,7 +77,8 @@ The `note_type` frontmatter property is the load-bearing classifier. Every note 
 | `atomic` | `mentors/<slug>/atomic/` | A single distilled principle. One claim, one note. The retrieval unit. | 15-30 lines |
 | `persona` | `personas/` | A voice card per mentor — how they speak, what frameworks they reach for, what they refuse to discuss. | 150-200 lines |
 | `moc` | `_moc/themes/` | A Map of Content for a cross-cutting theme (e.g. "moats"). Links to atomic notes from BOTH mentors. | 50-150 lines |
-| `position` | `positions/` | A stock-thesis note that cites the principles your conviction rests on. The integration layer with the investing pipeline. | 30-60 lines |
+| `dossier` | `research/dossiers/<TICKER>.md` | **The canonical per-company research dossier and the integration layer with the investing pipeline.** Frontmatter carries the live grade — `verdict` / `verdict_v2` / `conviction_level` / `intrinsic_value_estimate` (+ `iv_low`/`iv_base`/`iv_high`) / `margin_of_safety_pct` / `required_mos_pct` / `graded` / `clears_bar` / `buy_below` / `sell_target` — plus a `cites_principles` array of atomic-note wikilinks. **Head-window contract:** the frontmatter + first ~4,000 chars is the RAG-embedded, refresh-editable region (edited by the news-refresh loop); the prose below is frozen research. | ~120-260 lines |
+| `position` | `_archive/positions/` | **RETIRED (2026-07-03, PW-26).** The superseded v1 stock-thesis note carrying the dead 7-factor rubric (`f1_moat…f7_convergence`, `master_score`). Never integrated (0 inbound links); replaced by `dossier`. Kept in `_archive/` for history only — see `_archive/positions/README.md`. Do not create new ones. | 30-60 lines |
 | `index` | `mentors/<slug>/_index.md` | The mentor's table of contents. Human-curated, NOT auto-regenerated. | Grows over time |
 
 **Hard rule:** every note MUST have `note_type` in frontmatter. No exceptions.
@@ -84,7 +88,7 @@ The `note_type` frontmatter property is the load-bearing classifier. Every note 
 ### 4.1 Common to all notes
 
 ```yaml
-note_type: <one of the 7 values above>
+note_type: <one of the 8 values above>
 status: draft | reviewed | evergreen
 created: YYYY-MM-DD
 ```
@@ -92,7 +96,7 @@ created: YYYY-MM-DD
 `status` semantics:
 - `draft` — captured but not yet vetted. Default state on creation.
 - `reviewed` — read end-to-end at least once, factual claims verified against source.
-- `evergreen` — cited from ≥3 positions OR ≥3 atomic notes link to it. Stable enough to depend on.
+- `evergreen` — cited from ≥3 dossiers OR ≥3 atomic notes link to it. Stable enough to depend on.
 
 Transitions are EXPLICIT manual edits — never automatic.
 
@@ -143,20 +147,44 @@ rubric_factor: F1                        # which stock-pick-ranker factor this t
 status: draft
 ```
 
-**`position`** (stock-thesis notes):
+**`dossier`** (the canonical stock-thesis notes — `research/dossiers/<TICKER>.md`; template `_system/templates/candidate-dossier.md`):
 ```yaml
-note_type: position
+note_type: dossier
 ticker: TICKER
 company: "Full Company Name"
 sector: ""
-date_opened: YYYY-MM-DD
-avg_cost: 0.0
+brain_model: ""                          # the v2 valuation model used (commodity-cyclical | platform | bank | …)
+machinery: v2
+graded: YYYY-MM-DD                        # date the verdict was last graded
+verdict: ""                              # the reformed v2 verdict (FOREVER | BUY | WATCH | AVOID | TOO_HARD)
+verdict_v2: ""                           # same, explicit v2 field
+conviction_level: 0                      # 1 (speculative) … 5 (lifetime conviction)
+understanding: ""                        # in | out — the Circle-of-Competence gate
+forensic_verdict: ""                     # CLEAN | CAUTION | RED — governance screen
+filter_1_circle: ""                      # pass | fail | partial (filters 1–6, the buffett-munger-checklist)
+filter_2_moat: ""
+filter_3_owner_earnings: ""
+filter_4_management: ""
+filter_5_margin_of_safety: ""
+filter_6_opportunity_cost: ""
+iv_low: 0                                # conservative intrinsic-value range (price-independent)
+iv_base: 0
+iv_high: 0
+intrinsic_value_estimate: 0             # the base IV
+margin_of_safety_pct: 0.0               # (IV - price) / IV * 100 ; negative = overvalued
+required_mos_pct: 0                      # conviction-scaled MoS bar
+buy_below: 0
+sell_target: 0
 current_price: 0.0
-master_score: 0                          # from extracted/_final_v2.json
-cites_principles: []                     # array of "[[atomic-note]]" wikilinks
-verdict: ""                              # the one-line thesis
-status: draft
+clears_bar: false                        # margin_of_safety_pct >= required_mos_pct
+cites_principles: []                     # array of "[[atomic-note]]" wikilinks the verdict rests on
+kill_criteria: []                        # the specific events/metrics that would make this NOT a holding
+created: YYYY-MM-DD
 ```
+
+**Head-window contract (load-bearing):** the frontmatter + the first ~4,000 chars of a dossier is the RAG-embedded, refresh-editable region — the news-refresh loop (`news-results-refresh`) may rewrite this head window on a detected material event. Everything below the head window is **frozen research prose** — never silently rewritten. The `cites_principles` array is the citation backbone; a dossier without it is incomplete (surfaced by the Bases dashboard).
+
+**`position`** (RETIRED — `_archive/positions/`): the superseded v1 stock-thesis note. Its frontmatter carried the dead 7-factor rubric (`master_score`, `f1_moat…f7_convergence`). **Do not author new `position` notes** — use a `dossier`. Retained under `_archive/positions/` for history only; schema kept here so archived files remain interpretable.
 
 **`index`** (mentor TOC):
 ```yaml
@@ -257,10 +285,10 @@ These slugs are FIXED. Don't invent variants. They are also the rubric-factor an
 
 ## 10. Integration with the Investing Workspace
 
-This vault is INSIDE `/Users/Dhiraj/dev/invest`, the active investing workspace. The integration is via the `positions/` folder:
+This vault is INSIDE `/Users/Dhiraj/dev/invest`, the active investing workspace. The integration is via the **dossier layer** — `research/dossiers/<TICKER>.md` (`note_type: dossier`; the `DOSSIER_DIR` constant in `data/scripts/dossier_fm.py`). One dossier per company; its frontmatter is the live grade and its `cites_principles` array is the link back into the wisdom graph:
 
 ```
-positions/<TICKER>.md
+research/dossiers/<TICKER>.md   (note_type: dossier; carries verdict / conviction / IV / MoS)
   ↓ cites_principles: [[circle-of-competence]], [[moats]]
 _moc/themes/<theme>.md
   ↓ aggregates atomic principles
@@ -269,13 +297,15 @@ mentors/<mentor>/atomic/<principle>.md
 mentors/<mentor>/raw/<source>.md
 ```
 
-When you research a new stock (via `stock-pick-ranker`), the resulting position note pulls in:
-- Live financials from `/Users/Dhiraj/dev/invest/extracted/enriched/batch_*.json`
-- Pipeline rank from `/Users/Dhiraj/dev/invest/extracted/_final_v2.json`
-- Valuation read from `/Users/Dhiraj/dev/invest/extracted/valuation/v2/*.json`
-- Principles cited from THIS vault
+When you research or re-grade a stock (via the `stock-onboarding-pipeline` / `news-results-refresh` skills), the dossier is the artifact that gets written, and it pulls in:
+- Live financials + pipeline data from `/Users/Dhiraj/dev/invest/extracted/`
+- Principles cited from THIS vault (the binding Munger/Buffett CIO gates conviction / verdict / MoS)
 
-The `cites_principles` array is the load-bearing field. A position note without it is incomplete.
+**The binding CIO is unchanged:** Charlie Munger & Warren Buffett (`mentors/`) remain the binding Chief Investment Officer by construction (the default consult corpus is `binding`; `canon/` and `perspectives/` are non-binding, down-weighted layers). The v2 inversion / strict-FOREVER gate and the "act rarely — FOREVER is rare by design" discipline are unchanged. This section corrects only *where the grade lives* (the dossier layer), not *how conviction is decided*.
+
+The `cites_principles` array is the load-bearing field. A dossier without it is incomplete (surfaced by the Bases dashboard).
+
+> **Retired:** the former `positions/<TICKER>.md` layer (v1, `master_score` + 7-factor rubric) was never integrated and is archived under `_archive/positions/`. See §3.
 
 ## 11. Operating Rules for Future AI Agents
 
@@ -288,7 +318,7 @@ If you (a future Claude / GPT / agent) edit this vault, respect these rules:
 5. **No `status: evergreen` self-promotion.** Only humans transition a note's status. Default is `draft`.
 6. **Tags are signals, not structure.** Section 6 is enforced.
 7. **Dedup before creating.** Run the Section 8 triple-validation. If a duplicate is detected, add `also_seen_in:` to the canonical note instead of creating a new one.
-8. **Position notes cite ≥1 principle.** Empty `cites_principles: []` flagged as incomplete by the Bases dashboard.
+8. **Dossiers cite ≥1 principle.** Empty `cites_principles: []` flagged as incomplete by the Bases dashboard. (The retired `positions/` layer is not a write target — grades live in `research/dossiers/`.)
 
 ## 12. Ingestion and Apify Fallback Policy
 
@@ -316,5 +346,6 @@ Batch recovery: `python3 data/scripts/08_apify_fallback_router.py --youtube-reco
 
 | Version | Date | Change |
 |---|---|---|
-| 1.0.0 | 2026-06-09 | Initial schema.
-| 1.1.0 | 2026-06-09 | Apify fallback ingestion policy (Section 12). | Inherited v2 (Council of Mentors) architecture; 8 mistake-fixes applied. |
+| 1.0.0 | 2026-06-09 | Initial schema. |
+| 1.1.0 | 2026-06-09 | Apify fallback ingestion policy (Section 12). Inherited v2 (Council of Mentors) architecture; 8 mistake-fixes applied. |
+| 1.2.0 | 2026-07-03 | **PW-26 manual-truth correction.** Retired the never-integrated `positions/` layer to `_archive/positions/`; named `research/dossiers/*.md` (`note_type: dossier`) the canonical grade + citation carrier. Added the `dossier` note_type to the §3 ontology and §4.2 frontmatter spec (incl. the head-window contract); rewrote §1, §2, §10, and §11 rule 8 accordingly. Corrects plumbing documentation only — the binding Munger/Buffett CIO, the strict-FOREVER gate, and the act-rarely discipline are unchanged. |

@@ -6,7 +6,7 @@ filters:
 formulas:
   days_since_created: '(now() - file.ctime).days'
   is_orphan: 'file.backlinks.length == 0'
-  no_principles_cited: 'note_type == "position" && (!cites_principles || cites_principles.length == 0)'
+  no_principles_cited: 'note_type == "dossier" && (!cites_principles || cites_principles.length == 0)'
   no_themes: 'note_type == "atomic" && (!themes || themes.length == 0)'
   stale_draft: 'status == "draft" && (now() - file.ctime).days > 30'
 
@@ -29,8 +29,10 @@ properties:
     displayName: "Src kind"
   ticker:
     displayName: "Ticker"
-  master_score:
-    displayName: "Master"
+  verdict:
+    displayName: "Verdict"
+  conviction_level:
+    displayName: "Conviction"
   formula.days_since_created:
     displayName: "Age (d)"
   formula.is_orphan:
@@ -134,17 +136,17 @@ views:
       - formula.days_since_created
 
   - type: table
-    name: "Positions"
+    name: "Dossiers"
     filters:
       and:
-        - 'note_type == "position"'
+        - 'note_type == "dossier"'
     order:
       - file.name
       - ticker
-      - master_score
+      - verdict
+      - conviction_level
       - cites_principles
       - status
-      - verdict
 
   - type: table
     name: "Orphans"
@@ -186,14 +188,14 @@ views:
       - formula.days_since_created
 
   - type: table
-    name: "Positions without principles"
+    name: "Dossiers without principles"
     filters:
       and:
         - 'formula.no_principles_cited == true'
     order:
       - file.name
       - ticker
-      - master_score
+      - verdict
       - status
       - formula.days_since_created
 
