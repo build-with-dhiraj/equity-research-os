@@ -70,6 +70,7 @@ jobs:
           $PY "$ROOT/data/scripts/72_verify_refresh.py" --test
           $PY "$ROOT/data/scripts/heartbeat_check.py" --test
           $PY "$ROOT/data/scripts/fetch_news.py" --test
+          $PY "$ROOT/data/scripts/discover_candidates.py" --test
           $PY "$ROOT/data/scripts/decision_ledger.py" --test
           $PY "$ROOT/data/scripts/coln_verdict_word.py" --test
 
