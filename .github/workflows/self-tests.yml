@@ -45,6 +45,10 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install sheets-bridge deps (import-time only; self-tests do not call the API)
+        working-directory: tools/sheets-bridge
+        run: npm ci
+
       - name: Run write-path + loop self-test battery
         run: |
           set -euo pipefail
