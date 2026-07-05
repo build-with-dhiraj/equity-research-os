@@ -26,6 +26,7 @@ ALWAYS_LIVE = frozenset({
 })
 
 PIN_LIVE = frozenset({
+    "fetch_global_nav.py", "publish_global_nav.py",
     "fetch_fundamentals_sweep.py", "84_fetch_fundamentals_timeseries.py",
     "85_compute_dislocation.py", "87_build_digest.py", "80_estimate_iv.py",
     "build_value_digest.sh", "73_write_gate_test.sh", "76_autocommit_refresh.sh",

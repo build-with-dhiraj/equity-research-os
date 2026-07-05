@@ -456,6 +456,24 @@ def collect_reasons(
     except Exception as e:  # noqa: BLE001
         reasons.append(f"price-alerts stale/missed (check failed: {e})")
 
+    # (i) global sleeve NAV freshness (PW-15) — distinct from stock DEGRADED (stale news input)
+    global_nav_path = STATE / "global_tab_nav.json"
+    try:
+        if global_nav_path.exists():
+            gdata = json.loads(global_nav_path.read_text(encoding="utf-8"))
+            if gdata.get("status") == "degraded":
+                stamp = (gdata.get("as_of_stamp") or "source unreachable")[:120]
+                reasons.append(f"global sleeve NAV degraded: {stamp}")
+            else:
+                funds = gdata.get("funds") or []
+                stale_n = sum(1 for f in funds if f.get("status") == "stale")
+                if stale_n:
+                    reasons.append(
+                        f"global sleeve NAV: {stale_n}/{len(funds)} fund(s) stale"
+                    )
+    except Exception as e:  # noqa: BLE001
+        reasons.append(f"global sleeve NAV (check failed: {e})")
+
     return reasons
 
 

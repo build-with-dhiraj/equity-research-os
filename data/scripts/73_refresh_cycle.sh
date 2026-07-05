@@ -274,6 +274,19 @@ else
 fi
 
 # ---------------------------------------------------------------------------
+# (1e) GLOBAL SLEEVE NAV (PW-15) — AMFI fetch → cache → sanctioned global-tab publish.
+#      Degrade-safe: global failure NEVER aborts the stock cycle. Live tab writes require
+#      GLOBAL_TAB_WRITE=1 (default dry-run via publish_global_nav.py).
+# ---------------------------------------------------------------------------
+"${PY}" "${SCRIPTS}/fetch_global_nav.py" >> "${LOG}" 2>&1
+GLOBAL_FETCH=$?
+log "[stage 1e] fetch_global_nav exit=${GLOBAL_FETCH} (-> ${STATE_DIR}/global_tab_nav.json)"
+
+"${PY}" "${SCRIPTS}/publish_global_nav.py" >> "${LOG}" 2>&1
+GLOBAL_PUBLISH=$?
+log "[stage 1e] publish_global_nav exit=${GLOBAL_PUBLISH} (GLOBAL_TAB_WRITE=${GLOBAL_TAB_WRITE:-0})"
+
+# ---------------------------------------------------------------------------
 # (2) DETECT — process the news dump into the event index (no live touch). We pass the freshly
 #     fetched ${NEWS_DUMP} (stage 1d) as 70's PRIMARY POSITIONAL dump — 70 then tags its rows
 #     with the dump's own _meta.source ('nseindia', via the USE_DUMP_META_SOURCE resolve) instead

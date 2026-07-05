@@ -1,49 +1,98 @@
 {
-  "_doc": "Config for the 🌍 Global & Passive Base tab automation (PW-15). Loop parity for the ETF/REIT/InvIT sleeve: degrade-safe NAV/TER/AUM fetch + as-of freshness stamping via a sanctioned single-column writer. The Action Dashboard is LOCKED and is NEVER a write target here (see locked_dashboard_gid guard in write_col_global.mjs).",
+  "_doc": "Config for the 🌍 Global & Passive Base tab automation (PW-15). Loop parity for the ETF/REIT/InvIT + intl-FoF sleeve. The Action Dashboard is LOCKED (gid 1722681272) — never a write target (see write_col_global.mjs gid-guard).",
   "spreadsheet_id": "1N87younF990u-YGMOAiT8q6X-EtZ3jVovlWCF44orEY",
   "tab_gid": 1626172876,
   "tab_title": "🌍 Global & Passive Base",
   "locked_dashboard_gid": 1722681272,
-
-  "_schema_note": "OFFLINE-DERIVED. The live tab has 13 columns; the exact letter<->field map below is the DESIGNED schema from extracted/research/global_mf_sleeve_spec.md (fund-adapted). It was NOT read live (offline constraint). CONFIRM every col_index against the live 13-col tab at build time before any live write.",
-  "columns_designed": [
+  "_schema_confirmed": "2026-07-05 live read via google-drive MCP — 13 cols A..M on ETF + MF sections; differs from offline design (nav_or_1yr/as_of cols became Live/Why).",
+  "columns_live": [
     {"idx": 0, "letter": "A", "field": "rank"},
     {"idx": 1, "letter": "B", "field": "vehicle"},
-    {"idx": 2, "letter": "C", "field": "scheme_type"},
+    {"idx": 2, "letter": "C", "field": "trend_exposure"},
     {"idx": 3, "letter": "D", "field": "verdict"},
-    {"idx": 4, "letter": "E", "field": "ter_pct", "auto_writable": true},
-    {"idx": 5, "letter": "F", "field": "open_status"},
-    {"idx": 6, "letter": "G", "field": "tax_bucket"},
-    {"idx": 7, "letter": "H", "field": "valuation_read"},
-    {"idx": 8, "letter": "I", "field": "aum_cr", "auto_writable": true},
-    {"idx": 9, "letter": "J", "field": "nav_or_1yr", "auto_writable": true},
-    {"idx": 10, "letter": "K", "field": "plan_action"},
-    {"idx": 11, "letter": "L", "field": "held_or_role"},
-    {"idx": 12, "letter": "M", "field": "as_of", "auto_writable": true, "role": "freshness_stamp"}
+    {"idx": 4, "letter": "E", "field": "conviction"},
+    {"idx": 5, "letter": "F", "field": "buy_zone"},
+    {"idx": 6, "letter": "G", "field": "live", "auto_writable": true},
+    {"idx": 7, "letter": "H", "field": "upside"},
+    {"idx": 8, "letter": "I", "field": "ter_pct"},
+    {"idx": 9, "letter": "J", "field": "tax"},
+    {"idx": 10, "letter": "K", "field": "pnl"},
+    {"idx": 11, "letter": "L", "field": "max_size"},
+    {"idx": 12, "letter": "M", "field": "why_one_line"}
   ],
-
-  "as_of": {
-    "_note": "The tab's OWN freshness cell. row_index/col_index are PLACEHOLDERS — confirm against the live tab at build. Scope carve-out (PW-15): staleness is surfaced HERE ONLY, not in heartbeat/digest.",
+  "freshness_stamp": {
+    "_note": "Row 2 col A — empty spacer row under the tab banner; freshness line only.",
     "row_index": 1,
-    "col_index": 12
+    "col_index": 0
   },
-
+  "live_nav_col_index": 6,
   "nav_source": {
-    "amfi_navall_url": "https://www.amfiindia.com/spages/NAVAll.txt",
-    "_note": "AMFI daily NAVAll is public, no auth, stdlib-urllib friendly. It carries NAV + NAV-date only. TER/AUM are NOT in NAVAll — they require the richer INDmoney source (get_mf_funds_details) and are left null + flagged source_needed when unavailable, never fabricated."
+    "amfi_navall_url": "https://www.amfiindia.com/spages/NAVAll.txt"
   },
   "staleness_days": 4,
-
-  "_funds_note": "amfi_code and tab_row_index are null until confirmed at build (offline could not resolve them). indmoney_code is from extracted/mf/global_sleeve.json. The fetcher matches by amfi_code when present, else by scheme-name substring against NAVAll, else emits per-fund status=stale (never a fabricated NAV).",
   "funds": [
-    {"scheme": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund Direct Growth", "indmoney_code": "5485", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth", "indmoney_code": "5470", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth", "indmoney_code": "5501", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth", "indmoney_code": "1005498", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Axis Greater China Equity Fund of Fund Direct Growth", "indmoney_code": "1006301", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth", "indmoney_code": "5432", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth", "indmoney_code": "1039583", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "PGIM India Global Equity Opportunities Fund of Funds Direct Plan Growth", "indmoney_code": "5439", "amfi_code": null, "tab_row_index": null},
-    {"scheme": "Franklin U.S. Opportunities Equity Active Fund of Funds Direct Growth", "indmoney_code": "5481", "amfi_code": null, "tab_row_index": null}
+    {
+      "scheme": "Franklin U.S. Opportunities Equity Active Fund of Funds Direct Growth",
+      "tab_vehicle": "Franklin US Opportunities FoF",
+      "indmoney_code": "5481",
+      "amfi_code": "118551",
+      "tab_row_index": 31
+    },
+    {
+      "scheme": "Invesco India Invesco Global Equity Income Fund of Fund Dir Growth",
+      "tab_vehicle": "Invesco Global Equity Income FoF",
+      "indmoney_code": "5501",
+      "amfi_code": "129188",
+      "tab_row_index": 32
+    },
+    {
+      "scheme": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund Direct Growth",
+      "tab_vehicle": "HSBC Asia-Pac ex-Japan Dividend FoF",
+      "indmoney_code": "5485",
+      "amfi_code": "127071",
+      "tab_row_index": 37
+    },
+    {
+      "scheme": "PGIM India Emerging Markets Equity FoF Direct Plan Growth",
+      "tab_vehicle": "PGIM India EM Equity FoF",
+      "indmoney_code": "5432",
+      "amfi_code": "138456",
+      "tab_row_index": 38
+    },
+    {
+      "scheme": "PGIM India Global Equity Opportunities Fund of Funds Direct Plan Growth",
+      "tab_vehicle": "PGIM Global Equity Opps FoF",
+      "indmoney_code": "5439",
+      "amfi_code": "138528",
+      "tab_row_index": 40
+    },
+    {
+      "scheme": "Edelweiss US Technology Equity Fund of Fund Direct Growth",
+      "tab_vehicle": "Edelweiss US Technology FoF",
+      "indmoney_code": "1005498",
+      "amfi_code": "148063",
+      "tab_row_index": 50
+    },
+    {
+      "scheme": "Kotak Global Innovation Overseas Equity Omni FOF Direct Growth",
+      "tab_vehicle": "Kotak Global Innovation FoF",
+      "indmoney_code": "1039583",
+      "amfi_code": "149059",
+      "tab_row_index": 51
+    },
+    {
+      "scheme": "Axis Greater China Equity Fund of Fund Direct Growth",
+      "tab_vehicle": "Axis Greater China FoF",
+      "indmoney_code": "1006301",
+      "amfi_code": "148699",
+      "tab_row_index": 52
+    },
+    {
+      "scheme": "Edelweiss Greater China Equity Off-shore Fund Direct Plan Growth",
+      "tab_vehicle": "Edelweiss Greater China FoF",
+      "indmoney_code": "5470",
+      "amfi_code": "140243",
+      "tab_row_index": 59
+    }
   ]
 }
