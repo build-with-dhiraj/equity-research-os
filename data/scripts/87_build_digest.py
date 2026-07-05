@@ -120,6 +120,7 @@ ADJUDICATION_FILE = STATE_DIR / "board_contradiction_adjudication.json"  # the 1
 VALUE_DECISIONS_FILE = STATE_DIR / "value_decisions.json"  # {ticker → {decision, date, note, ...}}
 REFRESH_LOG_FILE = STATE_DIR / "refresh_log.jsonl"        # the loop's own applied/queued log
 CANDIDATE_QUEUE_FILE = STATE_DIR / "candidate_queue.jsonl"  # PW-14 new-name signals (human-gated)
+GLOBAL_NAV_CACHE_FILE = STATE_DIR / "global_tab_nav.json"  # PW-15 global sleeve NAV cache
 
 sys.path.insert(0, str(SCRIPT_DIR))
 
@@ -1057,11 +1058,35 @@ def run_self_check(signals: dict, sections_rows: dict, rf: float) -> list[str]:
 
 
 # --------------------------------------------------------------------------- assemble the digest
+
+def build_global_sleeve_section(cache: dict | None) -> tuple[str, dict]:
+    """🌍 Global sleeve freshness — omit when cache missing (never fabricate)."""
+    if not cache:
+        return "", {}
+    status = cache.get("status", "unknown")
+    funds = cache.get("funds") or []
+    fresh = sum(1 for f in funds if f.get("status") == "fresh")
+    stale = sum(1 for f in funds if f.get("status") == "stale")
+    stamp = cache.get("as_of_stamp") or ""
+    md = "\n".join([
+        "## 🌍 Global sleeve freshness",
+        "",
+        "*Passive/ETF/InvIT + intl-FoF NAV — AMFI feed · tab-local stamp (not the LOCKED dashboard).*",
+        "",
+        f"**{str(status).upper()}** · {fresh} fresh · {stale} stale · {len(funds)} tracked",
+        "",
+        f"> {stamp}",
+        "",
+    ])
+    return md, {"global_fresh": fresh, "global_stale": stale, "global_status": status}
+
+
 def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe: set[str],
                     rf: float, prior_state: dict, ledger_top_n: int | None = 25,
                     decisions: dict | None = None, log_rows: list[dict] | None = None,
                     today_iso: str | None = None,
-                    candidate_entries: list[dict] | None = None) -> dict:
+                    candidate_entries: list[dict] | None = None,
+                    global_nav_cache: dict | None = None) -> dict:
     """PURE orchestrator. Build every section, run dedup + the self-check, return
     {"markdown": str, "jsonl_rows": [...], "next_state": {...}, "self_check_fails": [...], "counts": {...}}.
 
@@ -1143,6 +1168,12 @@ def assemble_digest(signals: dict, meta: dict, gov_events: list[dict], universe:
     if cand_md:
         body.append(cand_md)
         body.append("\n---\n")
+
+    global_md, global_counts = build_global_sleeve_section(global_nav_cache)
+    if global_md:
+        body.append(global_md)
+        body.append("\n---\n")
+        counts.update(global_counts)
 
     body.append(build_silent_note(signals, len(gov_rows)))
     body.append("")
@@ -1298,6 +1329,7 @@ def run(args) -> int:
     value_decisions_raw = load_json(VALUE_DECISIONS_FILE)
     decisions = normalize_decisions(adjudication_raw, value_decisions_raw)
     log_rows = load_jsonl(REFRESH_LOG_FILE)
+    global_nav_cache = load_json(GLOBAL_NAV_CACHE_FILE)
     # PW-14: new-name candidate queue (read-only surfacing; never auto-onboards).
     candidate_entries: list[dict] = []
     try:
@@ -1317,7 +1349,8 @@ def run(args) -> int:
     result = assemble_digest(signals, meta, gov_events, universe, rf, prior_state,
                              ledger_top_n=args.ledger_top_n, decisions=decisions,
                              log_rows=log_rows, today_iso=today_iso,
-                             candidate_entries=candidate_entries)
+                             candidate_entries=candidate_entries,
+                             global_nav_cache=global_nav_cache)
 
     out_md = Path(args.out) if args.out else DIGEST_MD
     out_md.write_text(result["markdown"])
