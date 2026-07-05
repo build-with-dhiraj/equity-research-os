@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Statement — Paise se Paisa</title>
+<style>
+  /* PW-18 client statement — impeccable product register.
+     Warm paper + ink, one deep-teal accent, muted sage/clay deltas.
+     Editorial single-column statement (letter, not dashboard). No cards, no hero-metric block. */
+  :root {
+    --paper:    oklch(0.985 0.007 85);
+    --paper-2:  oklch(0.965 0.008 82);   /* section rule / recessed rows */
+    --ink:      oklch(0.26 0.015 70);
+    --ink-soft: oklch(0.46 0.012 72);
+    --ink-faint:oklch(0.60 0.010 74);
+    --accent:   oklch(0.46 0.058 195);   /* deep muted teal — the single accent */
+    --rule:     oklch(0.90 0.008 82);
+    --up:       oklch(0.50 0.070 150);   /* muted sage, secondary */
+    --down:     oklch(0.52 0.095 42);    /* muted clay, secondary */
+    --v-forever:oklch(0.44 0.055 195);
+    --v-compound:oklch(0.47 0.050 160);
+    --v-watch:  oklch(0.55 0.030 90);
+    --v-avoid:  oklch(0.54 0.045 40);
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --measure: 40rem;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--sans); font-size: 16px; line-height: 1.5;
+    font-feature-settings: "tnum" 1, "cv05" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  .sheet { max-width: var(--measure); margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Masthead */
+  .mast { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .firm { font-weight: 600; letter-spacing: -0.01em; font-size: 0.95rem; }
+  .firm .en { color: var(--ink-faint); font-weight: 400; }
+  .asof { font-size: 0.8rem; color: var(--ink-faint); text-align: right; }
+  .client { margin: 2.25rem 0 0; font-size: 1.05rem; }
+  .client b { font-weight: 600; }
+  .rule { border: 0; border-top: 1px solid var(--rule); margin: 1.75rem 0; }
+
+  /* The one number — a stated sentence, never a hero-metric block */
+  .headline { font-family: var(--serif); font-size: 1.5rem; line-height: 1.35; letter-spacing: -0.01em; margin: 0; }
+  .headline .val { font-variant-numeric: tabular-nums; }
+  .headline .delta.up { color: var(--up); } .headline .delta.down { color: var(--down); }
+  .subline { margin: 0.6rem 0 0; color: var(--ink-soft); font-size: 0.95rem; }
+
+  /* Manager's note — serif, the thing they pay for */
+  .note { font-family: var(--serif); font-size: 1.075rem; line-height: 1.62; color: var(--ink); }
+  .note p { margin: 0 0 0.9rem; }
+  .kicker { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 0.9rem; }
+  .sign { font-family: var(--serif); font-style: italic; color: var(--ink-soft); margin-top: 1rem; }
+
+  /* Section head */
+  .sec { margin-top: 2.75rem; }
+  .sec > h2 { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); font-weight: 600; margin: 0 0 0.9rem; }
+
+  /* Holdings — a real table, density is a product permission */
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th { text-align: left; font-weight: 500; color: var(--ink-faint); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; padding: 0 0 0.55rem; border-bottom: 1px solid var(--rule); }
+  th.r, td.r { text-align: right; }
+  td { padding: 0.7rem 0; border-bottom: 1px solid var(--paper-2); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  .tk { font-weight: 600; }
+  .co { color: var(--ink-faint); font-size: 0.78rem; }
+  .th1 { color: var(--ink-soft); font-size: 0.82rem; line-height: 1.4; max-width: 22rem; }
+  .wt { color: var(--ink-soft); }
+
+  /* Verdict chip — full-tint, no side-stripe, no border */
+  .chip { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em; padding: 0.12rem 0.45rem; border-radius: 0.3rem; color: var(--paper); }
+  .chip.forever  { background: var(--v-forever); }
+  .chip.compound { background: var(--v-compound); }
+  .chip.watch    { background: var(--v-watch); }
+  .chip.avoid    { background: var(--v-avoid); }
+  .state { font-size: 0.72rem; color: var(--ink-faint); margin-top: 0.2rem; }
+
+  /* What changed — the audit trail, a plain dated list */
+  .ledger { list-style: none; margin: 0; padding: 0; }
+  .ledger li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 0.65rem 0; border-bottom: 1px solid var(--paper-2); }
+  .ledger li:last-child { border-bottom: 0; }
+  .ldate { color: var(--ink-faint); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+  .lmove b { font-weight: 600; }
+  .arrow { color: var(--accent); padding: 0 0.15rem; }
+  .lwhy { color: var(--ink-soft); font-size: 0.85rem; margin-top: 0.15rem; }
+
+  /* Footer / disclosure */
+  .foot { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--ink-faint); font-size: 0.78rem; line-height: 1.6; }
+  .foot a { color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in oklch, var(--accent) 30%, transparent); }
+  .foot .legal { margin-top: 0.9rem; font-size: 0.72rem; color: var(--ink-faint); }
+
+  @media (max-width: 34rem) {
+    .th1 { display: none; }               /* thesis folds away on phone; verdict + numbers carry */
+    .headline { font-size: 1.3rem; }
+    .sheet { padding: 2.5rem 1.15rem 3rem; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <header class="mast">
+    <div class="firm">Paise&nbsp;se&nbsp;Paisa <span class="en">· conviction advisory</span></div>
+    <div class="asof">Statement as of<br>30 June 2026</div>
+  </header>
+
+  <p class="client">Prepared for <b>Dhiraj Singh Pawar</b> · Account PSP-0001 · monthly</p>
+
+  <hr class="rule">
+
+  <p class="headline">
+    Your portfolio holds <span class="val num">₹34.8L</span> across 9 names,
+    <span class="delta up">up 1.9%</span> this month against the Nifty&nbsp;50 at
+    <span class="num">+0.8%</span>.
+  </p>
+  <p class="subline num">Since inception (Jun 2025): +18.4% · Nifty +11.2% · cash held 22% — deliberately, waiting for price.</p>
+
+  <div class="sec">
+    <p class="kicker">The manager’s note</p>
+    <div class="note">
+      <p>A quiet month, which is the point. We did nothing to seven of your nine holdings, because nothing about the businesses changed and their prices did not fall to where more capital is warranted. Patience is the position.</p>
+      <p>Two names moved, and both moved the same direction, away from us. <b>IKS</b> disclosed a debt-funded acquisition (TruBridge) that imports a qualified audit opinion and roughly 3× leverage into a previously pristine book; I re-graded it to Avoid and would not add. <b>IndiaMART</b> a SEBI takeover-code filing; its intrinsic value no longer clears its price. Neither is a sell instruction, only a statement that I would not put your next rupee there.</p>
+      <p>Your best home for new capital this month remains cash, or IGI near its buy-below. I will not manufacture activity to look busy.</p>
+      <p class="sign">— managed on the Buffett/Munger discipline: study first, concentrate, hold.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Holdings</h2>
+    <table>
+      <thead>
+        <tr><th>Name</th><th>View</th><th class="th1-h">Thesis</th><th class="r">Weight</th><th class="r">Cost → Now</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><div class="tk">IGI</div><div class="co">Intl. Gemological</div></td>
+          <td><span class="chip watch">WATCH</span><div class="state">buy zone</div></td>
+          <td class="th1">Trusted-brand moat lets it earn high margins others can’t enter; one credibility scandal is the risk.</td>
+          <td class="r wt num">14%</td>
+          <td class="r num">₹363 → ₹360</td>
+        </tr>
+        <tr>
+          <td><div class="tk">CAMS</div><div class="co">Computer Age Mgmt</div></td>
+          <td><span class="chip watch">WATCH</span><div class="state">wait · rich</div></td>
+          <td class="th1">RTA-duopoly switching-cost moat; a genuine long-runway compounder, held back only by price.</td>
+          <td class="r wt num">11%</td>
+          <td class="r num">₹610 → ₹796</td>
+        </tr>
+        <tr>
+          <td><div class="tk">IKS</div><div class="co">Inventurus Knowledge</div></td>
+          <td><span class="chip avoid">AVOID</span><div class="state">re-graded 2 Jul</div></td>
+          <td class="th1">Sticky RCM moat, but the TruBridge deal imports a qualified audit + 3× leverage; price already full.</td>
+          <td class="r wt num">9%</td>
+          <td class="r num">₹1,606 → ₹1,852</td>
+        </tr>
+        <tr>
+          <td><div class="tk">FEDERALBNK</div><div class="co">Federal Bank</div></td>
+          <td><span class="chip watch">WATCH</span></td>
+          <td class="th1">Deposit-franchise cost-of-funds advantage; valued on through-cycle excess return, not the loan book.</td>
+          <td class="r wt num">8%</td>
+          <td class="r num">₹284 → ₹328</td>
+        </tr>
+        <tr>
+          <td><div class="tk">TITAGARH</div><div class="co">Titagarh Rail</div></td>
+          <td><span class="chip avoid">AVOID</span></td>
+          <td class="th1">Order-book visibility, but the price prices flawless execution for a decade.</td>
+          <td class="r wt num">6%</td>
+          <td class="r num">₹771 → ₹878</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <h2>What changed this period</h2>
+    <ul class="ledger">
+      <li>
+        <span class="ldate">2 Jul</span>
+        <div>
+          <div class="lmove"><b>IKS</b> <span class="arrow">→</span> WATCH to AVOID · intrinsic value ₹1,251 → ₹588</div>
+          <div class="lwhy">Triggered by a material acquisition filing (TruBridge). Re-graded automatically on the discipline; reviewed and upheld.</div>
+        </div>
+      </li>
+      <li>
+        <span class="ldate">3 Jul</span>
+        <div>
+          <div class="lmove"><b>IndiaMART</b> <span class="arrow">→</span> WATCH to AVOID · margin of safety +17% → −80%</div>
+          <div class="lwhy">SEBI takeover-code disclosure; intrinsic value no longer clears the price.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2>On the study list (not owned)</h2>
+    <p class="subline">14 businesses under active study, none yet at a price and conviction to own. Two crossed into their buy-below this month: <b>UNIECOM</b>, <b>REPCOHOME</b>. You will see them here before they ever appear in your holdings.</p>
+  </div>
+
+  <footer class="foot">
+    Full method: <a href="#">how these grades are made</a> · every figure carries an as-of date · past performance is not indicative of future results.
+    <div class="legal">Advisory only. Paise se Paisa is a research/advisory service and <b>never executes trades on your behalf</b>. You act on these signals through your own broker and demat. Grades are opinions, not guarantees. Prepared under the Buffett/Munger discipline; the manager may hold the same positions.</div>
+  </footer>
+
+</main>
+</body>
+</html>
