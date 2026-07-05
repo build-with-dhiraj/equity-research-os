@@ -1,0 +1,28 @@
+{
+  "client_id": "PSP-0000",
+  "name": "Example Client",
+  "account_no": "PSP-0000",
+  "cadence": "monthly",
+  "since_inception_date": "2025-06-01",
+  "cash_weight_pct": 22,
+  "portfolio_value_inr": 3480000,
+  "mandate": {
+    "risk_band": "balanced",
+    "exclusions": ["tobacco", "gambling"],
+    "ticket_size": 250000
+  },
+  "holdings": [
+    {
+      "ticker": "IGI",
+      "cost_basis": 363,
+      "weight_pct": 14,
+      "cost_basis_source": "placeholder"
+    },
+    {
+      "ticker": "CAMS",
+      "cost_basis": 610,
+      "weight_pct": 11,
+      "cost_basis_source": "placeholder"
+    }
+  ]
+}
