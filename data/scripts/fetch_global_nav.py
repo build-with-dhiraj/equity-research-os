@@ -15,9 +15,6 @@ DEGRADE-SAFE CONTRACT (the whole point):
   - TER and AUM are NOT in the AMFI feed. They are left null with source_needed pointing
     at the richer INDmoney source, never guessed.
 
-SCOPE CARVE-OUT (PW-15): staleness is surfaced in the tab's OWN as-of cell ONLY. It is NOT
-wired into heartbeat_check.py or the digest (85/87) — see the TODO below.
-
 USAGE
   python3 data/scripts/fetch_global_nav.py                 # real fetch → writes the cache JSON
   python3 data/scripts/fetch_global_nav.py --out <path>    # override cache path
@@ -40,19 +37,11 @@ from repo import (  # noqa: E402
 import argparse
 import datetime as _dt
 import json
-import sys
 import urllib.error
 import urllib.request
-from pathlib import Path
 
-# repo-root-relative (no /Users/... literal — matches the portable pattern in 70/71/80/fetch_news)
-REPO_ROOT = Path(__file__).resolve().parent.parent.parent
-CONFIG_PATH = REPO_ROOT / "data" / "config" / "global_tab.json"
-DEFAULT_OUT = REPO_ROOT / "data" / "state" / "global_tab_nav.json"
-
-# TODO(PW-15): heartbeat/digest wiring after the sibling agents land — surface this cache's
-# status=="degraded"/stale funds in heartbeat_check.py + the digest (85/87). Deliberately NOT
-# done here per the ticket scope carve-out (those files are owned by other agents right now).
+CONFIG_PATH = CONFIG_DIR / "global_tab.json"
+DEFAULT_OUT = STATE_DIR / "global_tab_nav.json"
 
 _FETCH_TIMEOUT_S = 15
 
