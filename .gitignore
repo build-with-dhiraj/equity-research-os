@@ -1,5 +1,8 @@
 .venv/
 .venv.broken-py314/
+# Client PII (cost basis) — tracked example only
+data/clients/PSP-*.json
+!data/clients/_EXAMPLE.json
 **/__pycache__/
 *.pyc
 vault/.lancedb/
