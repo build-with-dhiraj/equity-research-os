@@ -2,8 +2,9 @@
 """publish_global_nav.py — sanctioned 🌍 Global tab NAV publisher (PW-15).
 
 Reads data/state/global_tab_nav.json + data/config/global_tab.json, builds
-write_col_global.mjs payloads (one column per invocation), default dry-run.
-Live writes require GLOBAL_TAB_WRITE=1.
+write_col_global.mjs payloads (one column per invocation). Live writes follow
+PUBLISH_SHEET=1 (same gate as 75_publish_refresh_log / stage 4); GLOBAL_TAB_WRITE=1
+is a back-compat alias. Default = dry-run.
 """
 from __future__ import annotations
 
@@ -26,7 +27,15 @@ BACKUP_ROOT = REPO_ROOT / "extracted" / "dengine"
 NODE_BIN = os.environ.get("NODE_BIN", "node")
 NODE_WRITER = BRIDGE / "write_col_global.mjs"
 ENV_WRITE_FLAG = "GLOBAL_TAB_WRITE"
+PUBLISH_SHEET_FLAG = "PUBLISH_SHEET"
 LOCKED_DASHBOARD_GID = 1722681272
+
+
+def _publish_live() -> bool:
+    """True when the refresh loop has sheet publish armed (mirrors 75_publish_refresh_log)."""
+    if os.environ.get(ENV_WRITE_FLAG, "") in ("1", "true", "True"):
+        return True
+    return os.environ.get(PUBLISH_SHEET_FLAG, "") not in ("", "0", "false", "False")
 
 
 def _format_nav(nav: float) -> str:
@@ -151,7 +160,7 @@ def main() -> int:
     args = ap.parse_args()
     if args.self_test:
         return _self_test()
-    live = os.environ.get(ENV_WRITE_FLAG) == "1" and not args.dry_run
+    live = _publish_live() and not args.dry_run
     return run(args.cache, live)
 
 

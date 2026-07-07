@@ -12,7 +12,7 @@
 //
 // CONTRACT
 //   node write_col_global.mjs <payload.json> --dry-run        # backup + asserts, NO write (DEFAULT posture)
-//   GLOBAL_TAB_WRITE=1 node write_col_global.mjs <payload.json>   # LIVE write (arming flag REQUIRED)
+//   PUBLISH_SHEET=1 node write_col_global.mjs <payload.json>   # LIVE write (arming flag; GLOBAL_TAB_WRITE=1 alias)
 //   node write_col_global.mjs --self-test                     # mock asserts only, NO network, NO creds
 //
 //   NOTE (PW-15): this ticket ships DRY-RUN ONLY. The live path exists + is arming-gated but is not
@@ -175,8 +175,9 @@ async function main() {
   if (!payloadPath) fail("usage: write_col_global.mjs <payload.json> [--dry-run] | --self-test");
   const payload = JSON.parse(await fs.readFile(payloadPath, "utf8"));
 
-  const live = process.env.GLOBAL_TAB_WRITE === "1" && !args.includes("--dry-run");
-  if (live) console.log("[write_col_global] LIVE mode (GLOBAL_TAB_WRITE=1).");
+  const live = (process.env.PUBLISH_SHEET === "1" || process.env.GLOBAL_TAB_WRITE === "1")
+    && !args.includes("--dry-run");
+  if (live) console.log("[write_col_global] LIVE mode (PUBLISH_SHEET/GLOBAL_TAB_WRITE).");
   await dryRunOrWrite(payload, live);
 }
 
