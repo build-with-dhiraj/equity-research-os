@@ -83,8 +83,11 @@ export function digestDate(markdown, now = new Date()) {
 // send time (Gmail's `raw` field). Kept PURE + header-injection-safe (CR/LF stripped from headers).
 export function buildRfc2822({ from, to, subject, body }) {
   const clean = (s) => String(s == null ? "" : s).replace(/[\r\n]+/g, " ").trim();
+  // The live token carries gmail.send but NO identity scope, so tokeninfo returns no email and we
+  // have no real sender address. `From: me` is not a valid RFC-2822 address — OMIT the header
+  // instead and let Gmail stamp the authenticated account as sender.
   const headers = [
-    `From: ${clean(from)}`,
+    ...(clean(from) && clean(from) !== "me" ? [`From: ${clean(from)}`] : []),
     `To: ${clean(to)}`,
     `Subject: ${clean(subject)}`,
     "MIME-Version: 1.0",
@@ -223,6 +226,11 @@ function selfTest() {
   check(rfc.includes(`Subject: ${subject}`), "RFC-2822 carries the dated Subject header");
   check(/^From: me@example\.com/m.test(rfc), "RFC-2822 carries a From header");
   check(rfc.includes('Content-Type: text/plain; charset="UTF-8"'), "plain-text MIME content-type");
+  // …but the placeholder "me" (what we get when the token has no identity scope) is NOT a valid
+  // RFC-2822 address, so the header is omitted and Gmail stamps the authenticated sender.
+  const noFrom = buildRfc2822({ from: "me", to: TO_ADDR, subject, body: "x" });
+  check(!/^From:/m.test(noFrom.slice(0, noFrom.indexOf("\r\n\r\n"))),
+        "placeholder 'me' sender is OMITTED, not emitted as an invalid From address");
   const split = rfc.indexOf("\r\n\r\n");
   check(split > 0, "headers and body are separated by a blank line (CRLFCRLF)");
   const body = rfc.slice(split + 4);

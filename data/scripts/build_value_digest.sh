@@ -36,7 +36,9 @@
 #
 # EXIT CODES
 #   0  digest rebuilt (87 succeeded; self-check may still flag — see the digest footer)
-#   1  87 reported a maker!=checker self-check failure (digest written but flagged)
+#   1  87 did not complete cleanly: EITHER a maker!=checker self-check failure (digest written but
+#      flagged) OR an uncaught exception (digest NOT written — python also exits 1 for a crash).
+#      The runner tells the two apart by whether DIGEST.md's mtime actually moved, and says so.
 #   2  87 could not build at all (no signals state; run 85 first)
 #   (84/85 non-zero exits are logged but do NOT by themselves fail this runner — the digest
 #    is rebuilt from the last good state; the pipeline degrades loudly, never silently.)
@@ -46,7 +48,7 @@
 set -uo pipefail   # NOT -e: we want every stage to run and be logged, then key on 87.
 
 REPO_ROOT="/Users/Dhiraj/dev/invest"
-PY="${REPO_ROOT}/.venv/bin/python"
+PY="${PY:-${REPO_ROOT}/.venv/bin/python}"   # overridable so the NOT-WRITTEN path can be exercised
 SCRIPTS="${REPO_ROOT}/data/scripts"
 STATE_DIR="${REPO_ROOT}/data/state"
 LOG="${STATE_DIR}/value_digest.cron.log"
@@ -121,9 +123,35 @@ fi
 #     This is the stage the runner KEYS ON: its exit code is the runner's exit code.
 #     87 refuses to write an empty digest (exit 2) if 85 has never produced signals.
 # ---------------------------------------------------------------------------
-"${PY}" "${SCRIPTS}/87_build_digest.py" >> "${LOG}" 2>&1
+#     The exit code alone LIES: python exits 1 both for a self-check flag (digest written) and for
+#     an uncaught exception (digest NOT written). So we key "was it written?" on DIGEST.md's mtime —
+#     the only ground truth — and on failure we ECHO the builder's real output instead of burying it.
+# ponytail: `stat -f` is BSD/macOS; this repo is macOS-only (paths are hardcoded to /Users/Dhiraj).
+mtime_of() { [ -f "$1" ] && stat -f %m "$1" 2>/dev/null || echo 0; }
+DIGEST_MTIME_BEFORE=$(mtime_of "${DIGEST_MD}")
+
+BUILD_OUT="$(mktemp -t value_digest_87)"
+"${PY}" "${SCRIPTS}/87_build_digest.py" > "${BUILD_OUT}" 2>&1
 DIGEST=$?
-log "[stage 3] 87 build-digest exit=${DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals-state)"
+cat "${BUILD_OUT}" >> "${LOG}"
+
+if [ "$(mtime_of "${DIGEST_MD}")" != "${DIGEST_MTIME_BEFORE}" ] && [ -s "${DIGEST_MD}" ]; then
+  DIGEST_WRITTEN=1
+else
+  DIGEST_WRITTEN=0
+fi
+
+if [ "${DIGEST_WRITTEN}" -eq 1 ]; then
+  if [ "${DIGEST}" -eq 0 ]; then
+    log "[stage 3] 87 build-digest exit=0 — DIGEST.md WRITTEN (self-check clean)"
+  else
+    log "[stage 3] 87 build-digest exit=${DIGEST} — DIGEST.md WRITTEN but SELF-CHECK FLAGGED (see digest footer)"
+  fi
+else
+  log "[stage 3] 87 build-digest exit=${DIGEST} — ⛔ DIGEST.md NOT WRITTEN. It is STALE (last written $(date -r "${DIGEST_MTIME_BEFORE}" '+%Y-%m-%d %H:%M:%S' 2>/dev/null || echo never)). Builder's last output:"
+  sed 's/^/  | /' < "${BUILD_OUT}" | tail -n 20 >&2
+fi
+rm -f "${BUILD_OUT}"
 
 # ---------------------------------------------------------------------------
 # (4) EMAIL DELIVERY (PW-11) — BEST-EFFORT, behind env DIGEST_EMAIL=1 (default OFF in code).
@@ -136,21 +164,31 @@ log "[stage 3] 87 build-digest exit=${DIGEST} (0=ok, 1=self-check-flagged, 2=no-
 #     Only attempt a send if 87 actually produced/updated a digest (exit 0 or 1 = written+flagged).
 # ---------------------------------------------------------------------------
 if [ "${DIGEST_EMAIL:-0}" = "1" ]; then
-  if [ "${DIGEST}" -le 1 ] && [ -s "${DIGEST_MD}" ]; then
-    "${NODE_BIN}" "${EMAIL_SENDER}" "${DIGEST_MD}" >> "${LOG}" 2>&1
+  # Gate on "did 87 actually write?", NOT on its exit code — otherwise a crashed build mails
+  # yesterday's stale digest and reports success.
+  if [ "${DIGEST_WRITTEN}" -eq 1 ]; then
+    MAIL_OUT="$(mktemp -t value_digest_mail)"
+    "${NODE_BIN}" "${EMAIL_SENDER}" "${DIGEST_MD}" > "${MAIL_OUT}" 2>&1
     MAIL=$?
+    cat "${MAIL_OUT}" >> "${LOG}"
     case "${MAIL}" in
-      0) log "[stage 4] email sent to dhiraj.defi@gmail.com (DIGEST_EMAIL=1)" ;;
-      3) log "[stage 4] email SKIPPED — GMAIL SCOPE MISSING. Run: cd tools/sheets-bridge && node auth.js (best-effort; digest still written)" ;;
-      *) log "[stage 4] email FAILED exit=${MAIL} (best-effort; digest still written — see log)" ;;
+      0) log "[stage 4] email sent to ${DIGEST_EMAIL_TO:-dhiraj.defi@gmail.com} (DIGEST_EMAIL=1)" ;;
+      3) log "[stage 4] email SKIPPED — GMAIL SCOPE MISSING. Run: cd tools/sheets-bridge && node auth.js (best-effort; the digest itself was written)" ;;
+      *) log "[stage 4] email FAILED exit=${MAIL} (best-effort; the digest itself WAS written). Sender said:"
+         sed 's/^/  | /' < "${MAIL_OUT}" | tail -n 10 >&2 ;;
     esac
+    rm -f "${MAIL_OUT}"
   else
-    log "[stage 4] email skipped — no fresh digest to send (87 exit=${DIGEST} / DIGEST.md empty)"
+    log "[stage 4] email skipped — 87 wrote NO digest this run; refusing to mail a stale DIGEST.md"
   fi
 else
   log "[stage 4] email OFF (set DIGEST_EMAIL=1 in the plist to deliver; requires one-time Gmail consent)"
 fi
 
-log "[done] value-digest rebuilt (84=${FETCH} 85=${DISLOC} 87=${DIGEST}); DIGEST.md at ${REPO_ROOT}/DIGEST.md"
+if [ "${DIGEST_WRITTEN}" -eq 1 ]; then
+  log "[done] DIGEST.md REBUILT (84=${FETCH} 85=${DISLOC} 87=${DIGEST}) at ${DIGEST_MD}"
+else
+  log "[done] ⛔ DIGEST.md NOT REBUILT — it is STALE (84=${FETCH} 85=${DISLOC} 87=${DIGEST}). See the builder output above / ${LOG}"
+fi
 # The runner's exit code stays keyed on 87 ONLY (email is best-effort and never fails the build).
 exit "${DIGEST}"
