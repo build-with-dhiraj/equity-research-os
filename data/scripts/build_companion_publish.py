@@ -10,6 +10,8 @@ from repo import (  # noqa: E402
     SCRIPTS_DIR, VAULT_DIR, DOSSIER_DIR, EXTRACTED_DIR, PORTFOLIO_DIR,
 )
 
+ROOT = REPO_ROOT
+
 import argparse
 import json
 import sys
