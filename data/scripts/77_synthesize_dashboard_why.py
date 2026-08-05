@@ -77,7 +77,7 @@ from apply_head_window_grade import (
     _patch_one_line_thesis,
     _fm_to_yaml,
     _extract_raw_block,
-    PRESERVED_LIST_KEYS,
+    _preserved_blocks,
 )
 
 
@@ -450,11 +450,9 @@ def patch_thesis_and_cites(fp: Path, text: str, thesis_block: str,
     fm_raw = m.group(1)
     fm = dossier_fm.parse_frontmatter(text)
 
-    # preserve multi-line list blocks (kill_criteria) verbatim
-    preserved = {
-        k: blk for k in PRESERVED_LIST_KEYS
-        if (blk := _extract_raw_block(fm_raw, k))
-    }
+    # preserve every block the flat fm dict cannot round-trip (inline lists +
+    # multi-line list blocks such as kill_criteria/tags) verbatim
+    preserved = _preserved_blocks(fm_raw, fm)
     body = _patch_one_line_thesis(text[m.end():], thesis_block)
     new_text = "---\n" + _fm_to_yaml(fm, cites, preserved) + "\n---" + body
 
