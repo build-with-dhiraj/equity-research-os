@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from dossier_fm import load_all_dossiers, parse_frontmatter
+from dossier_fm import LEGACY_IV_FM_KEYS, load_all_dossiers, parse_frontmatter
 from v2_grade_schema import validate_grade
 
 
@@ -133,37 +133,59 @@ def _merge_fm(fm: dict, grade: dict) -> dict:
     return out
 
 
-# Multi-line YAML list fields the flat parse_frontmatter() flattens to "" and
-# would otherwise be silently dropped on round-trip. We preserve their raw block
-# verbatim from the source frontmatter instead. cites_principles is handled
-# separately (rebuilt from the grade), so it is NOT in this set.
-PRESERVED_LIST_KEYS = ("kill_criteria",)
+def _raw_fm_blocks(fm_text: str) -> dict[str, str]:
+    """Every TOP-LEVEL frontmatter key -> its verbatim block (the `key:` line plus
+    any indented continuation lines below it).
+
+    Top-level means an UNINDENTED `key:` line; indented `- item` lines belong to
+    the block above them (even when an item itself contains a `:`, which the flat
+    parse_frontmatter() would misread as a key)."""
+    blocks: dict[str, str] = {}
+    key: str | None = None
+    for line in fm_text.splitlines():
+        m = re.match(r"^([^\s:#][^:]*)\s*:", line)
+        if m:
+            key = m.group(1).strip()
+            blocks[key] = line
+        elif key and line.strip() and re.match(r"^\s", line):
+            blocks[key] += "\n" + line
+        else:
+            key = None
+    return blocks
 
 
 def _extract_raw_block(fm_text: str, key: str) -> str | None:
     """Return the verbatim `key:` block (the key line + its indented `- ` items)
     from a frontmatter body, or None if the key is absent or is a scalar."""
-    lines = fm_text.splitlines()
-    for i, line in enumerate(lines):
-        if re.match(rf"^{re.escape(key)}\s*:", line):
-            block = [line]
-            for nxt in lines[i + 1 :]:
-                if re.match(r"^\s+", nxt) and nxt.strip():
-                    block.append(nxt)
-                else:
-                    break
-            # only treat as a list block if it actually has indented items
-            if len(block) > 1:
-                return "\n".join(block)
-            return None
-    return None
+    blk = _raw_fm_blocks(fm_text).get(key)
+    return blk if blk and "\n" in blk else None
+
+
+def _preserved_blocks(fm_text: str, fm: dict) -> dict[str, str]:
+    """Raw frontmatter blocks that MUST be re-emitted verbatim because the flat
+    `fm` dict cannot round-trip them, which is how keys got silently deleted:
+
+      * absent from `fm` — parse_frontmatter() drops inline lists outright
+        (`aliases: [ZOMATO]`), so rebuilding from `fm` loses the key entirely;
+      * multi-line — a YAML list block (`kill_criteria:`, `tags:`,
+        `cites_principles:`) is flattened to an empty scalar and its items lost.
+
+    Keys that round-trip cleanly as scalars are NOT preserved: they keep flowing
+    through the FM_KEYS_ORDER + sorted-tail path. The legacy IV keys are excluded
+    outright — _merge_fm() deliberately deletes them and preservation must never
+    resurrect them."""
+    return {
+        k: blk
+        for k, blk in _raw_fm_blocks(fm_text).items()
+        if (k not in fm or "\n" in blk) and k not in LEGACY_IV_FM_KEYS
+    }
 
 
 def _fm_to_yaml(fm: dict, cites: list[str], preserved: dict[str, str] | None = None) -> str:
     preserved = preserved or {}
     lines: list[str] = []
     written = set()
-    skip = {"cites_principles", *PRESERVED_LIST_KEYS}
+    skip = {"cites_principles", *preserved}
     for k in FM_KEYS_ORDER:
         if k in skip:
             continue
@@ -181,10 +203,16 @@ def _fm_to_yaml(fm: dict, cites: list[str], preserved: dict[str, str] | None = N
             lines.append(f'{k}: "{v}"')
         else:
             lines.append(f"{k}: {v}")
-    # Re-emit preserved multi-line list blocks verbatim (e.g. kill_criteria).
-    for k in PRESERVED_LIST_KEYS:
-        if preserved.get(k):
-            lines.append(preserved[k])
+    # Re-emit preserved blocks verbatim (inline lists + multi-line list blocks).
+    for k, blk in preserved.items():
+        if k != "cites_principles":          # handled below (rebuilt from the grade)
+            lines.append(blk)
+    # NEVER wipe cites_principles. On the L1 / IV-regrade path `cites` comes from a
+    # live brain consult that frequently returns [] — writing a bare key there would
+    # delete the dossier's existing principles, and vault/CLAUDE.md requires >=1.
+    if not cites and preserved.get("cites_principles"):
+        lines.append(preserved["cites_principles"])
+        return "\n".join(lines)
     lines.append("cites_principles:")
     for c in cites:
         s = c.strip('"')
@@ -228,11 +256,7 @@ def apply_grade(grade: dict, *, dry_run: bool = False, strict_slugs: bool = True
         raise ValueError(f"No frontmatter in {fp}")
     merged = _merge_fm(fm, grade)
     cites = grade.get("cites_principles") or []
-    preserved = {
-        k: blk
-        for k in PRESERVED_LIST_KEYS
-        if (blk := _extract_raw_block(m.group(1), k))
-    }
+    preserved = _preserved_blocks(m.group(1), fm)
     body = _patch_one_line_thesis(text[m.end() :], grade["one_line_thesis"])
     new_text = "---\n" + _fm_to_yaml(merged, cites, preserved) + "\n---" + body
 
