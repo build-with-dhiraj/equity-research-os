@@ -614,7 +614,7 @@ fi
 # ---------------------------------------------------------------------------
 bash "${SCRIPTS}/build_value_digest.sh" >> "${LOG}" 2>&1
 VALUE_DIGEST=$?
-log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=ok, 1=self-check-flagged, 2=no-signals; cycle continues degrade-safe)"
+log "[stage 6c] build_value_digest exit=${VALUE_DIGEST} (0=digest written, 1=self-check flag OR builder crash, 2=no-signals; cycle continues degrade-safe). Whether DIGEST.md was ACTUALLY written is stated by the wrapper's own '[stage 3]/[done]' lines just above — read those, not this exit code."
 
 # ---------------------------------------------------------------------------
 # (6d) DASHBOARD DRIFT AUDIT (PW-6) — run 81_audit_dashboard_consistency's FAST path (citations

@@ -914,6 +914,27 @@ _WHATCHANGED_QUIET = frozenset({"stamped", "budget-deferred", "backlog-held", "s
                                 "iv-event-skipped-no-IV"})
 
 
+# 71 writes proposed_delta as a {field: [old, new]} DICT; a few pre-2026-07 rows carry a plain
+# string. Render either to ONE display string — which also makes it hashable for the dedupe key.
+_DELTA_LABELS = {"verdict_v2": "verdict", "conviction_level": "conv", "iv_base": "IV"}
+
+
+def _fmt_delta(d) -> str:
+    """Display string for a refresh_log `proposed_delta` (dict OR str OR None). Unchanged
+    field pairs are dropped — a Δ that didn't change isn't a Δ."""
+    if not isinstance(d, dict):
+        return str(d or "")
+    parts = []
+    for k, v in d.items():
+        label = _DELTA_LABELS.get(k, k)
+        if isinstance(v, (list, tuple)) and len(v) == 2:
+            if v[0] != v[1]:
+                parts.append(f"{label} {v[0]}→{v[1]}")
+        elif v not in (None, ""):
+            parts.append(f"{label} {v}")
+    return "; ".join(parts)
+
+
 def _log_row_date(r: dict) -> str | None:
     """The loop-run date of a refresh_log row (its 'ts', trimmed to YYYY-MM-DD). None if absent."""
     ts = r.get("ts") or r.get("timestamp") or r.get("generated_at")
@@ -938,7 +959,7 @@ def build_what_changed_section(log_rows: list[dict], today_iso: str) -> tuple[st
             continue
         bucket, label = _WHATCHANGED_BUCKETS.get(status, ("other", status or "other"))
         tk = r.get("ticker") or "—"
-        delta = r.get("proposed_delta") or ""
+        delta = _fmt_delta(r.get("proposed_delta"))
         key = (bucket, tk, status, delta)
         if key in seen:
             continue  # collapse duplicate per-ticker rows in one day
@@ -1763,6 +1784,13 @@ def test_mode() -> None:
         {"ts": today_iso, "ticker": "CCC", "status": "stamped", "event_type": None},   # quiet noise
         {"ts": today_iso, "ticker": "DDD", "status": "coln-refresh"},                  # rerank bucket
         {"ts": yday, "ticker": "OLD", "status": "applied-L1", "proposed_delta": "verdict X→Y"},  # not today
+        # 71's REAL shape: proposed_delta is a {field: [old, new]} DICT. Before the fix this
+        # made the dedupe key unhashable and crashed the whole digest (TypeError: unhashable
+        # type: 'dict'), which silently froze DIGEST.md for 3 days.
+        {"ts": today_iso, "ticker": "EEE", "status": "iv-event-applied", "event_type": "IV",
+         "proposed_delta": {"verdict_v2": ["WATCH", "WATCH"],        # unchanged → must be dropped
+                            "conviction_level": [3, 2],
+                            "iv_base": [667.0, 866]}},
     ]
     wc_md, wc_rows = build_what_changed_section(log_slice, today_iso)
     assert "AAA" in wc_md and "verdict WATCH→COMPOUND" in wc_md, wc_md   # applied w/ delta
@@ -1770,7 +1798,10 @@ def test_mode() -> None:
     assert "DDD" in wc_md, wc_md                                         # rerank
     assert "CCC" not in wc_md, "pure stamped noise must be excluded"
     assert "OLD" not in wc_md, "a non-today row must be excluded"
-    assert {r["ticker"] for r in wc_rows} == {"AAA", "BBB", "DDD"}, wc_rows
+    assert {r["ticker"] for r in wc_rows} == {"AAA", "BBB", "DDD", "EEE"}, wc_rows
+    # dict-shaped Δ renders; the unchanged verdict pair is dropped, the changed ones survive.
+    assert "conv 3→2" in wc_md and "IV 667.0→866" in wc_md, wc_md
+    assert "verdict WATCH→WATCH" not in wc_md, "an unchanged pair must not render as a Δ"
     # an EMPTY day renders the explicit no-change line.
     wc_empty_md, wc_empty_rows = build_what_changed_section([], today_iso)
     assert "No grade changes today" in wc_empty_md and wc_empty_rows == [], wc_empty_md
