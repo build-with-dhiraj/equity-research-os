@@ -22,10 +22,15 @@ ALWAYS_LIVE = frozenset({
     "repo.py", "nse_symbols.py", "sheet_config.py", "thresholds.py",
     "dossier_fm.py", "held_universe.py", "v2_grade_schema.py",
     "test_skill_commands.py", "script_reachability.py", "fetch_fundamentals.py",
+    "test_no_archived_refs.py",
     "screener_polite.py", "apify_common.py", "azure_llm.py",
 })
 
 PIN_LIVE = frozenset({
+    # Loaded dynamically by 32/33 as `_load("vault_chat", "29_vault_chat.py")`, so
+    # the SCRIPT_DIR-literal regex below cannot see them (this blind spot is what
+    # archived them in PW-23 and crash-looped the brain daemon).
+    "29_vault_chat.py", "30_vault_reranker.py", "31_vault_scoped.py",
     "fetch_global_nav.py", "publish_global_nav.py",
     "sync_deep_value_cells.py",
     "fetch_fundamentals_sweep.py", "84_fetch_fundamentals_timeseries.py",
